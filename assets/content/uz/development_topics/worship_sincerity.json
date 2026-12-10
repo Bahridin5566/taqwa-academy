@@ -1,0 +1,512 @@
+{
+  "lessonId": "topic_worship_sincerity",
+  "title": "Ibodatdagi ixlos",
+  "subtitle": "Ixlos — ibodatni faqat Allohning roziligi uchun bajarishdir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Bayyinah 98:5; Az-Zumar 39:11; Al-Kahf 18:110",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari, Sahih Muslim, Sunan an-Nasa'i",
+      "reference": "Al-Bukhari 1, 6499, 7372; Muslim 19, 1907, 2986; An-Nasa'i 3140",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; Sufyan ath-Thawri",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "sincerity_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "sincerity_why_1",
+      "type": "introduction",
+      "text": "Ikki kishi bir xil namoz o‘qishi mumkin."
+    },
+    {
+      "id": "sincerity_why_2",
+      "type": "introduction",
+      "text": "Ular Qur'onni bir xil tarzda tilovat qilishlari mumkin."
+    },
+    {
+      "id": "sincerity_why_3",
+      "type": "introduction",
+      "text": "Ular bir xil miqdorda sadaqa berishlari mumkin."
+    },
+    {
+      "id": "sincerity_why_4",
+      "type": "introduction",
+      "text": "Tashqi tomondan ularning amallari mutlaqo bir xil ko‘rinadi."
+    },
+    {
+      "id": "sincerity_why_5",
+      "type": "introduction",
+      "text": "Ammo Alloh huzurida ulardan biri ulkan ajr olishi, ikkinchisi esa hech qanday mukofot olmasligi mumkin."
+    },
+    {
+      "id": "sincerity_why_6",
+      "type": "introduction",
+      "text": "Nima uchun?"
+    },
+    {
+      "id": "sincerity_why_7",
+      "type": "introduction",
+      "text": "Chunki Alloh insonning faqat amallariga emas, avvalo uning qalbi va niyatiga qaraydi."
+    },
+    {
+      "id": "sincerity_why_8",
+      "type": "introduction",
+      "text": "Aynan ixlos haqiqiy ibodatni odat, riyo yoki odamlarning maqtoviga erishish istagidan ajratib turadi."
+    },
+    {
+      "id": "sincerity_why_9",
+      "type": "introduction",
+      "text": "Shuning uchun ko‘plab buyuk ulamolar niyatni pok saqlash ba'zan yaxshi amalning o‘zini bajarishdan ham qiyinroq ekanini aytganlar."
+    },
+    {
+      "id": "sincerity_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rgangach, siz quyidagilarni bilib olasiz:",
+      "items": [
+        "ixlos nima ekanini;",
+        "nega u har qanday ibodatning qabul bo‘lishidagi eng muhim shart ekanini;",
+        "ixlosni riyodan qanday ajratishni;",
+        "nega kichikgina amal ham ixlos bilan bajarilsa, Alloh huzurida ixlossiz katta amallardan og‘irroq bo‘lishi mumkinligini;",
+        "niyatingizni qanday doimo tekshirib borishni.",
+        "________________________________________"
+      ]
+    },
+    {
+      "id": "sincerity_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "sincerity_main_1",
+      "type": "mainText",
+      "text": "Ixlos — bu har qanday ibodatni faqat Allohning roziligi uchun bajarish, odamlarning maqtovi, shuhrat, dunyoviy manfaat yoki boshqa biror mukofotni ko‘zlamaslikdir."
+    },
+    {
+      "id": "sincerity_main_2",
+      "type": "mainText",
+      "text": "Har qanday ibodat Alloh huzurida faqat ikki shart bilan qabul qilinadi:"
+    },
+    {
+      "id": "sincerity_main_3",
+      "type": "mainText",
+      "text": "Alloh uchun sof ixlos;"
+    },
+    {
+      "id": "sincerity_main_4",
+      "type": "mainText",
+      "text": "Rasululloh ﷺ sunnatlariga muvofiq bo‘lish."
+    },
+    {
+      "id": "sincerity_main_5",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "sincerity_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "sincerity_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Holbuki, ularga faqat Allohga ibodat qilish, dinni faqat U uchun pok tutish va chin ixlos bilan Uning O‘zigagina ibodat qilish buyurilgan edi...\"\n\"Al-Bayyina\" surasi, 98:5."
+    },
+    {
+      "id": "sincerity_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh faqat ibodat qilishni buyurmagan. U ibodatni ixlos bilan ado etishni buyurgan. Bu shuni ko‘rsatadiki, ixlos ibodatning qo‘shimcha fazilati emas, balki uning majburiy shartidir. ________________________________________"
+    },
+    {
+      "id": "sincerity_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ayting: \"Albatta, menga dinimni faqat Alloh uchun poklagan holda Unga ibodat qilish buyurildi.\"\n\"Az-Zumar\" surasi, 39:11."
+    },
+    {
+      "id": "sincerity_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHatto Rasululloh ﷺ ga ham ibodatlarini faqat Alloh uchun poklash buyurilgan. Agar bu amr yer yuzidagi eng ulug‘ inson uchun bo‘lsa, boshqa musulmonlar niyatlarini yanada ko‘proq nazorat qilishlari lozim. ________________________________________"
+    },
+    {
+      "id": "sincerity_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Kim Parvardigoriga ro‘baro‘ bo‘lishni umid qilsa, bas, u solih amal qilsin va Parvardigoriga qilayotgan ibodatida hech kimni sherik qilmasin.\"\n\"Al-Kahf\" surasi, 18:110."
+    },
+    {
+      "id": "sincerity_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nSolih amal faqat Alloh uchun bajarilgandagina qabul qilinadi. Kim ibodatiga odamlarning maqtovi yoki boshqa maqsadlarni aralashtirsa, uning ixlosi buziladi va ibodatining mukammalligi kamayadi. ________________________________________"
+    },
+    {
+      "id": "sincerity_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "sincerity_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Albatta, amallar niyatlarga bog‘liqdir. Har bir kishiga faqat niyat qilgan narsasi beriladi...\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", Hadis №1.\nImom Muslim, \"Sahih\", Hadis №1907."
+    },
+    {
+      "id": "sincerity_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nBu hadis Islomdagi eng muhim hadislardan biridir. Tashqi tomondan bir xil ko‘ringan amallar Alloh huzurida mutlaqo boshqa-boshqa qiymatga ega bo‘lishi mumkin. Buning barchasi insonning niyatiga bog‘liq. ________________________________________"
+    },
+    {
+      "id": "sincerity_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Albatta, Alloh sizlarning jismlaringizga ham, tashqi ko‘rinishingizga ham qaramaydi. U sizlarning qalblaringiz va amallaringizga qaraydi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №2564."
+    },
+    {
+      "id": "sincerity_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nAlloh odamlar ko‘ra olmaydigan narsalarni biladi. Odamlar insonning tashqi ibodatiga qoyil qolishlari mumkin. Ammo Alloh uning qalbining haqiqiy holatini biladi. Shuning uchun mo‘minning eng katta tashvishi odamlarni hayratga solish emas, balki qalbini Alloh uchun pok saqlashdir."
+    },
+    {
+      "id": "sincerity_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "sincerity_companion_1",
+      "type": "hadithEvidence",
+      "text": "Muoz ibn Jabal رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ uni Yamanga yuborayotganlarida dedilar:\n\"Ularni da'vat qiladigan birinchi narsang — Allohga ixlos bilan ibodat qilish bo‘lsin...\"\nBoshqa rivoyatda:\n\"...birinchi bo‘lib ularni \"Allohdan boshqa haq iloh yo‘q\" deb guvohlik berishga chaqirgin.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", Hadis №7372.\nImom Muslim, \"Sahih\", Hadis №19."
+    },
+    {
+      "id": "sincerity_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nRasululloh ﷺ da'vatni namoz, zakot yoki boshqa farzlardan boshlamadilar. Avvalo odamlarni faqat Allohga ixlos bilan ibodat qilishga chaqirdilar. Bu shuni ko‘rsatadiki, har qanday ibodat faqat to‘g‘ri aqida va sof tavhid mavjud bo‘lgandagina qabul qilinadi. ________________________________________"
+    },
+    {
+      "id": "sincerity_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abu Umoma al-Bohiliy رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Albatta, Alloh amallardan faqat O‘zi uchun ixlos bilan bajarilgan va faqat Uning roziligi istalgan amalni qabul qiladi.\"\nRivoyat qilganlar:\nImom an-Nasoiy, \"As-Sunan al-Kubra\", Hadis №3140.\nHadisni bir qator muhaddislar, jumladan shayx al-Alboniy sahih deb baholagan."
+    },
+    {
+      "id": "sincerity_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nYaxshi amalni shunchaki bajarishning o‘zi kifoya emas. Agar amal tashqi tomondan mukammal ko‘rinsa ham, Alloh uni faqat O‘zi uchun bajarilgan bo‘lsa qabul qiladi. Shuning uchun mo‘min nafaqat amalining to‘g‘riligiga, balki qalbining pokligiga ham g‘amxo‘rlik qiladi. ________________________________________"
+    },
+    {
+      "id": "sincerity_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "sincerity_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "sincerity_scholars_2",
+      "type": "quote",
+      "text": "\"Ixlossiz amallar qum to‘ldirilgan qopni ko‘tarib yurgan musofirga o‘xshaydi. U faqat o‘zini charchatadi, ammo undan hech qanday foyda olmaydi.\""
+    },
+    {
+      "id": "sincerity_scholars_3",
+      "type": "mainText",
+      "text": "Manba: \"Al-Favoid\"."
+    },
+    {
+      "id": "sincerity_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar bilan u shuni tushuntirganki, tashqi tomondan ko‘p ibodat qilishning o‘zi yetarli emas."
+    },
+    {
+      "id": "sincerity_scholars_5",
+      "type": "mainText",
+      "text": "Agar qalb Allohga yuzlanmagan bo‘lsa, bunday amallar insonga foyda bermaydi."
+    },
+    {
+      "id": "sincerity_scholars_6",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "sincerity_scholars_7",
+      "type": "mainText",
+      "text": "Imom Sufyon as-Savriy رحمه الله aytganlar:"
+    },
+    {
+      "id": "sincerity_scholars_8",
+      "type": "quote",
+      "text": "\"Men uchun niyatimni doimo to‘g‘rilab turishdan qiyinroq narsa yo‘q. Chunki u doim o‘zgarib turadi.\""
+    },
+    {
+      "id": "sincerity_scholars_9",
+      "type": "mainText",
+      "text": "Manba: Sufyon as-Savriy tarjimai hollari va odob kitoblarida keltirilgan rivoyatlar."
+    },
+    {
+      "id": "sincerity_scholars_10",
+      "type": "mainText",
+      "text": "Bu so‘zlar shuni ko‘rsatadiki, hatto buyuk imomlar ham qalblarini doimo nazorat qilib turganlar."
+    },
+    {
+      "id": "sincerity_scholars_11",
+      "type": "mainText",
+      "text": "Ixlos inson bir marta erishib, keyin unutadigan holat emas."
+    },
+    {
+      "id": "sincerity_scholars_12",
+      "type": "mainText",
+      "text": "U umr bo‘yi davom etadigan ichki kurashdir."
+    },
+    {
+      "id": "sincerity_scholars_13",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "sincerity_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "sincerity_simple_1",
+      "type": "mainText",
+      "text": "Ixlos (الإخلاص) so‘zi arab tilidagi خ ل ص ildizidan olingan bo‘lib, poklik, aralashmalardan xoli bo‘lish, sof bo‘lish va samimiylik ma'nolarini anglatadi."
+    },
+    {
+      "id": "sincerity_simple_2",
+      "type": "mainText",
+      "text": "Shuning uchun ixlos — niyatni Allohning roziligidan boshqa barcha maqsadlardan poklash demakdir."
+    },
+    {
+      "id": "sincerity_simple_3",
+      "type": "mainText",
+      "text": "Bu shuni anglatadiki, inson ibodat qilmaydi:"
+    },
+    {
+      "id": "sincerity_simple_4",
+      "type": "mainText",
+      "text": "odamlar uchun emas;"
+    },
+    {
+      "id": "sincerity_simple_5",
+      "type": "mainText",
+      "text": "maqtov uchun emas;"
+    },
+    {
+      "id": "sincerity_simple_6",
+      "type": "mainText",
+      "text": "hurmat topish uchun emas;"
+    },
+    {
+      "id": "sincerity_simple_7",
+      "type": "mainText",
+      "text": "shuhrat uchun emas;"
+    },
+    {
+      "id": "sincerity_simple_8",
+      "type": "mainText",
+      "text": "moddiy manfaat uchun emas."
+    },
+    {
+      "id": "sincerity_simple_9",
+      "type": "mainText",
+      "text": "Balki faqat Alloh undan rozi bo‘lishi uchun ibodat qiladi."
+    },
+    {
+      "id": "sincerity_simple_10",
+      "type": "mainText",
+      "text": "Qalb ixlos bilan to‘lganida, inson odamlar oldida ham, yolg‘iz qolganida ham Allohga bir xil sidqidildan ibodat qiladi."
+    },
+    {
+      "id": "sincerity_simple_11",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "sincerity_simple_12",
+      "type": "mainText",
+      "text": "Bir xil ikkita sovg‘ani tasavvur qiling."
+    },
+    {
+      "id": "sincerity_simple_13",
+      "type": "mainText",
+      "text": "Bir kishi uni do‘stini chin dildan yaxshi ko‘rgani uchun beradi."
+    },
+    {
+      "id": "sincerity_simple_14",
+      "type": "mainText",
+      "text": "Ikkinchi kishi esa odamlar:"
+    },
+    {
+      "id": "sincerity_simple_15",
+      "type": "mainText",
+      "text": "\"Qarang, qanday saxiy inson ekan!\""
+    },
+    {
+      "id": "sincerity_simple_16",
+      "type": "mainText",
+      "text": "— deb maqtashi uchun beradi."
+    },
+    {
+      "id": "sincerity_simple_17",
+      "type": "mainText",
+      "text": "Tashqi tomondan ikkala sovg‘a ham bir xil."
+    },
+    {
+      "id": "sincerity_simple_18",
+      "type": "mainText",
+      "text": "Ammo ularning haqiqiy qiymati mutlaqo boshqacha."
+    },
+    {
+      "id": "sincerity_simple_19",
+      "type": "mainText",
+      "text": "Ibodat ham xuddi shunday."
+    },
+    {
+      "id": "sincerity_simple_20",
+      "type": "mainText",
+      "text": "Ikki kishi bir xil namoz o‘qishi mumkin."
+    },
+    {
+      "id": "sincerity_simple_21",
+      "type": "mainText",
+      "text": "Ulardan biri faqat Alloh haqida o‘ylab turadi."
+    },
+    {
+      "id": "sincerity_simple_22",
+      "type": "mainText",
+      "text": "Ikkinchisi esa odamlar uning qiroatiga qoyil qolishini o‘ylaydi."
+    },
+    {
+      "id": "sincerity_simple_23",
+      "type": "mainText",
+      "text": "Odamlar uchun bu ikki namoz bir xil ko‘rinishi mumkin."
+    },
+    {
+      "id": "sincerity_simple_24",
+      "type": "mainText",
+      "text": "Ammo Alloh qalblarni biladi."
+    },
+    {
+      "id": "sincerity_simple_25",
+      "type": "mainText",
+      "text": "Shuning uchun har qanday ibodatning haqiqiy qiymatini aynan qalb belgilaydi."
+    },
+    {
+      "id": "sincerity_simple_26",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "sincerity_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "sincerity_life_examples",
+      "type": "list",
+      "items": [
+        "Bir kishi uni do‘stini chin dildan yaxshi ko‘rgani uchun beradi.",
+        "Ikkinchisi esa odamlar uning qiroatiga qoyil qolishini o‘ylaydi.",
+        "Odamlar uchun bu ikki namoz bir xil ko‘rinishi mumkin."
+      ]
+    },
+    {
+      "id": "sincerity_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "sincerity_mistake_1",
+      "type": "commonMistake",
+      "text": "1-xato. \"Agar odamlar mening yaxshi amalimni ko‘rishsa, demak ixlos yo‘q.\" Yo‘q. Agar inson amalni boshidanoq Alloh uchun qilgan bo‘lsa, keyinchalik odamlar uni ko‘rib qolishi ixlosni buzmaydi. Muhimi — amal nimani ko‘zlab boshlanganidir. ________________________________________"
+    },
+    {
+      "id": "sincerity_mistake_2",
+      "type": "commonMistake",
+      "text": "2-xato. \"Odamlar meni hurmat qilishini istashning o‘zi riyo.\" Har doim ham emas. Riyo — ibodatni aynan odamlar ko‘rishi va maqtashi uchun bajarishdir. Agar inson Alloh unga yaxshilik qilishni nasib etganidan xursand bo‘lsa, bu riyo emas. ________________________________________"
+    },
+    {
+      "id": "sincerity_mistake_3",
+      "type": "commonMistake",
+      "text": "3-xato. \"Riyodan qo‘rqib, odamlar oldida yaxshi amal qilmayman.\" Bu ham xato. Ba'zan riyodan qo‘rqib yaxshi amalni tark etish ham shaytonning hiylasidir. To‘g‘ri yo‘l — yaxshi amalni tark etish emas, balki niyatni poklashdir. ________________________________________"
+    },
+    {
+      "id": "sincerity_mistake_4",
+      "type": "commonMistake",
+      "text": "4-xato. \"Ixlos faqat ibodatlarda kerak.\" Yo‘q. Ixlos barcha yaxshi ishlarda zarur: ishda, ilm olishda, farzand tarbiyasida, odamlarga yordam berishda, Islomga da'vat qilishda, va Allohning roziligini ko‘zlab bajariladigan barcha ishlarda. ________________________________________"
+    },
+    {
+      "id": "sincerity_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "sincerity_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga halol javob bering:",
+      "items": [
+        "Men yaxshi amallarni nima uchun qilaman?",
+        "Hech kim ko‘rmasa, xafa bo‘ladigan paytlarim bo‘lganmi?",
+        "Men uchun Allohning roziligi muhimmi yoki odamlarning maqtovimi?",
+        "Har bir muhim ish oldidan niyatimni tekshiramanmi?",
+        "Agar yaxshi amallarimni hech kim bilmasa ham, ularni davom ettirarmidim?",
+        "________________________________________"
+      ]
+    },
+    {
+      "id": "sincerity_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "sincerity_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Har bir ibodatni boshlashdan oldin bir necha soniya to‘xtab, ichingizda shunday deng: \"Ey Alloh! Bu amalni faqat Sening roziliging uchun bajaryapman.\"",
+        "Hech kim bilmaydigan kamida bitta yaxshi amal qiling.",
+        "Kechqurun ilovaga ixlosni saqlashga nima yordam berganini va bugun qaysi amalingizni faqat Alloh uchun bajarganingizni yozib qo‘ying. ________________________________________"
+      ]
+    },
+    {
+      "id": "sincerity_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "sincerity_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Asosiy fikrlarni yodda tuting:",
+      "items": [
+        "Ixlos — har qanday ibodatning qabul bo‘lishidagi asosiy shartdir.",
+        "Alloh faqat O‘zi uchun bajarilgan amallarni qabul qiladi.",
+        "Ixlos ibodatning boshidan oxirigacha saqlanishi kerak.",
+        "Kichikgina amal ham ixlos bilan bajarilsa, Alloh huzurida ixlossiz katta amallardan og‘irroq bo‘lishi mumkin.",
+        "Mo‘min doimo nafaqat amallarini, balki avvalo qalbini ham nazorat qiladi.",
+        "Niyat qanchalik pok bo‘lsa, inson Allohga shunchalik yaqin bo‘ladi."
+      ]
+    }
+  ]
+}

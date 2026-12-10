@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_istikhara",
+  "title": "Istikhara: When and How to Perform It",
+  "subtitle": "Istikhara asks Allah to choose good in a lawful matter whose outcome is unknown. Jabir رضي الله عنه reported that the Prophet ﷺ taught two rak‘ahs and the istikhara supplication (Sahih al-Bukhari, no. 1166).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_istikhara_1",
+      "type": "introduction",
+      "text": "Istikhara asks Allah to choose good in a lawful matter whose outcome is unknown. Jabir رضي الله عنه reported that the Prophet ﷺ taught two rak‘ahs and the istikhara supplication (Sahih al-Bukhari, no. 1166)."
+    },
+    {
+      "id": "worship_istikhara_2",
+      "type": "mainText",
+      "text": "First exclude what is clearly prohibited or obligatory, gather facts, and consult competent people. The answer need not be a dream, colour, or sign. After research and istikhara, choose a lawful path, act, and rely upon Allah. Repetition, special circumstances, and legal details require Hanafi review."
+    }
+  ]
+}

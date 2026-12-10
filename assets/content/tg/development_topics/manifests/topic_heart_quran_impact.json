@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_heart_quran_impact",
+  "type": "topic",
+  "area": "heart",
+  "title": "Таъсири Қуръон ба дил",
+  "sourceLocale": "ru",
+  "locale": "tg",
+  "language": "tg",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 28,
+  "contentFile": "heart_quran_impact",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

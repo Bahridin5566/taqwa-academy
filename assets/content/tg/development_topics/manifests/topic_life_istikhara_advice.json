@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_life_istikhara_advice",
+  "type": "topic",
+  "area": "life_responsibility",
+  "title": "Истихора ва машварат",
+  "sourceLocale": "ru",
+  "locale": "tg",
+  "language": "tg",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 54,
+  "contentFile": "life_istikhara_advice",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

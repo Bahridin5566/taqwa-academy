@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_heart_haya",
+  "type": "topic",
+  "area": "heart",
+  "title": "Ҳаё дар назди Аллоҳ",
+  "sourceLocale": "ru",
+  "locale": "tg",
+  "language": "tg",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 8,
+  "contentFile": "heart_haya",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

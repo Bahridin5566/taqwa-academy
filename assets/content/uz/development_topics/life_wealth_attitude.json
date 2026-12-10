@@ -1,0 +1,237 @@
+{
+  "lessonId": "topic_life_wealth_attitude",
+  "title": "Boylikka munosabat",
+  "subtitle": "Boylikka to‘g‘ri munosabat imonni saqlashga, hasaddan qochishga va Alloh omonat qilgan ne’matlardan to‘g‘ri foydalanishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_wealth_attitude_1",
+      "type": "section",
+      "title": "Boylikka munosabat"
+    },
+    {
+      "id": "life_wealth_attitude_2",
+      "type": "mainText",
+      "text": "Islom boylikning o‘zini qoralamaydi va kambag‘allikni ham o‘z-o‘zidan fazilat deb hisoblamaydi. Boylik — vosita va sinovdir, Allohning muhabbati yoki g‘azabining dalili emas. Bir inson boylik bilan, boshqasi esa muhtojlik bilan sinaladi. Eng muhimi — inson mol-mulkiga qanday munosabatda bo‘lishi va undan qanday foydalanishidir."
+    },
+    {
+      "id": "life_wealth_attitude_3",
+      "type": "mainText",
+      "text": "Muammo boylik hayotning asosiy maqsadiga aylanganda, kibrlanish, ochko‘zlik, hasad yoki Alloh oldidagi beparvolikka sabab bo‘lganda yuzaga keladi. Boshqalar esa, aksincha, har qanday boy odam albatta kambag‘aldan yomonroq, yoki kambag‘allikning o‘zi insonni Allohga yaqinlashtiradi, deb o‘ylay boshlaydilar."
+    },
+    {
+      "id": "life_wealth_attitude_4",
+      "type": "mainText",
+      "text": "Yechim Allohga shukr qilish, mol-mulkni halol yo‘l bilan topish, uni oqilona sarflash, muhtojlarga yordam berish va barcha mol-mulk Allohning omonati ekanini anglashdan iborat. Shukr qilish mo‘tadil zohidlikka zid emas, zohidlik esa halol narsalardan voz kechishni anglatmaydi."
+    },
+    {
+      "id": "life_wealth_attitude_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_wealth_attitude_6",
+      "type": "introduction",
+      "text": "Boylikka to‘g‘ri munosabat imonni saqlashga, hasaddan qochishga va Alloh omonat qilgan ne’matlardan to‘g‘ri foydalanishga yordam beradi."
+    },
+    {
+      "id": "life_wealth_attitude_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_wealth_attitude_8",
+      "type": "mainText",
+      "text": "Boylik — ibodat vositasi va mas’uliyat sinovi bo‘lib, insonning Alloh huzuridagi qadr-qimmatining mezoni emas."
+    },
+    {
+      "id": "life_wealth_attitude_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_wealth_attitude_10",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Mol-mulkingiz va farzandlaringiz faqat bir sinovdir...»\n«At-Tag‘obun» surasi, 64:15.",
+      "_closed": true
+    },
+    {
+      "id": "life_wealth_attitude_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Insonni Parvardigori sinab, uni izzat-ikrom qilib, ne’mat berganida: “Parvardigorim meni ikrom qildi”, deydi. Ammo uni sinab, rizqini tor qilganida esa: “Parvardigorim meni xor qildi”, deydi. Yo‘q!»\n«Al-Fajr» surasi, 89:15–17.",
+      "_closed": true
+    },
+    {
+      "id": "life_wealth_attitude_12",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Alloh sizlarga rizq qilib bergan halol va pok narsalardan yenglar hamda Allohga shukr qilinglar...»\n«An-Nahl» surasi, 16:114.",
+      "_closed": true
+    },
+    {
+      "id": "life_wealth_attitude_13",
+      "type": "mainText",
+      "text": "Bu oyatlar boylik ham, kambag‘allik ham insonning Alloh huzuridagi maqomining belgisi emas, balki sinov ekanini ko‘rsatadi."
+    },
+    {
+      "id": "life_wealth_attitude_14",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_wealth_attitude_15",
+      "type": "hadithEvidence",
+      "text": "Amr ibn Avf رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«...Allohga qasamki, men sizlar uchun kambag‘allikdan qo‘rqmayman. Men sizlar uchun dunyo ne’matlarining mo‘l-ko‘l berilishidan qo‘rqaman... Bu sizlarni ham, sizlardan oldingilarni halok qilganidek, halok qiladi.»\nSahih al-Buxoriy (3158); Sahih Muslim (2961).",
+      "_closed": true
+    },
+    {
+      "id": "life_wealth_attitude_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_wealth_attitude_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari turli darajadagi boylikka ega edilar. Ular orasida mol-mulkini Alloh yo‘lida saxovat bilan sarflagan boy kishilar ham, sabr qilgan kambag‘allar ham bor edi. Ular insonning qadr-qimmati mol-mulki bilan emas, balki taqvosi bilan belgilanishini yaxshi tushunganlar."
+    },
+    {
+      "id": "life_wealth_attitude_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_wealth_attitude_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy boylik va dunyo hayoti haqidagi hadislarni sharhlar ekan, agar mol-mulk halol yo‘l bilan topilgan va halol yo‘lda ishlatilayotgan bo‘lsa, uning o‘zi qoralanmasligini tushuntirgan. Qarang: «Sharh Sahih Muslim», 2961-hadis sharhi."
+    },
+    {
+      "id": "life_wealth_attitude_20",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy «Fath al-Bari»da 3158-hadisni sharhlar ekan, xavf boylikning o‘zida emas, balki unga haddan tashqari bog‘lanib qolish va dunyo ne’matlari uchun o‘zaro raqobat qilishda ekanini ta’kidlagan."
+    },
+    {
+      "id": "life_wealth_attitude_21",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_wealth_attitude_22",
+      "type": "mainText",
+      "text": "Bir inson halol mehnat bilan daromad topadi, qarindoshlariga yordam beradi, zakotini beradi va Allohga shukr qiladi. Boshqa bir inson esa moli kamroq bo‘lsa ham, doimo boshqalarning boyligiga hasad qiladi va o‘z vazifalarini unutadi. Birinchisi boylikni to‘g‘ri vosita sifatida ishlatadi, ikkinchisi esa hasadning qalbini buzishiga yo‘l qo‘yadi."
+    },
+    {
+      "id": "life_wealth_attitude_23",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_wealth_attitude_24",
+      "type": "commonMistake",
+      "text": "Boylikni Allohning muhabbati dalili deb hisoblash."
+    },
+    {
+      "id": "life_wealth_attitude_25",
+      "type": "commonMistake",
+      "text": "Kambag‘allikni solihlik kafolati deb bilish."
+    },
+    {
+      "id": "life_wealth_attitude_26",
+      "type": "commonMistake",
+      "text": "Boshqalarning boyligiga hasad qilish."
+    },
+    {
+      "id": "life_wealth_attitude_27",
+      "type": "commonMistake",
+      "text": "Mol-mulk sabab kibrlanish."
+    },
+    {
+      "id": "life_wealth_attitude_28",
+      "type": "commonMistake",
+      "text": "Boylikdan mas’uliyat hissisiz foydalanish."
+    },
+    {
+      "id": "life_wealth_attitude_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_wealth_attitude_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_wealth_attitude_31",
+      "type": "section",
+      "title": "Allohga menga bergan ne’matlari uchun shukr qilamanmi?"
+    },
+    {
+      "id": "life_wealth_attitude_32",
+      "type": "section",
+      "title": "Boshqalarning boyligiga hasad qilmayapmanmi?"
+    },
+    {
+      "id": "life_wealth_attitude_33",
+      "type": "section",
+      "title": "Mol-mulkimni yaxshilik yo‘lida ishlatayapmanmi?"
+    },
+    {
+      "id": "life_wealth_attitude_34",
+      "type": "section",
+      "title": "Mol-mulk sinov ekanini yodda tutamanmi?"
+    },
+    {
+      "id": "life_wealth_attitude_35",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_wealth_attitude_36",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Mavjud ne’matlar uchun Allohga shukr qiling.",
+        "Ixtiyoriy sadaqa bering.",
+        "Xarajatlaringizni qayta ko‘rib chiqing va isrofdan saqlaning.",
+        "Haqiqatan ham muhtoj bo‘lgan kishiga yordam bering."
+      ]
+    },
+    {
+      "id": "life_wealth_attitude_37",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_wealth_attitude_38",
+      "type": "mainText",
+      "text": "Islom boylikni hayotning maqsadi emas, balki ibodat vositasi va mas’uliyat sinovi sifatida ko‘rishga o‘rgatadi. Shukr, mo‘tadillik, saxovat va mol-mulkni to‘g‘ri boshqarish insonni Allohga yaqinlashtiradi. Hasad, kibrlanish va dunyoga haddan tashqari bog‘lanish esa ma’naviy zarar sababiga aylanishi mumkin. Katta xayriya mablag‘lari, mulkiy majburiyatlar, oilaviy moliya, meros va boshqa huquqiy masalalar bilan bog‘liq murakkab holatlarda ishonchli, ilmli olim hamda tegishli malakali mutaxassisga murojaat qilish lozim."
+    }
+  ]
+}

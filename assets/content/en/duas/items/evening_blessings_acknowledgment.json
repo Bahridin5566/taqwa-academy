@@ -1,0 +1,14 @@
+{
+  "id": "evening_blessings_acknowledgment",
+  "status": "available",
+  "source": "Hadith, Ibn Hibban, No. 861",
+  "notes": "An evening supplication of gratitude for every blessing received by oneself and by Allah's creation.",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "اللَّهُمَّ مَا أَمْسَى بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ، فَمِنْكَ وَحْدَكَ لَا شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ",
+      "transliteration": "Allahumma ma amsa bi min ni‘matin aw bi-ahadin min khalqik, faminka wahdaka la sharika lak, falakal-hamdu wa lakash-shukr.",
+      "translation": "O Allah, whatever blessing has reached me or any of Your creation this evening is from You alone, without partner. To You belongs all praise and all gratitude."
+    }
+  ]
+}

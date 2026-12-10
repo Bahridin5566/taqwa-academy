@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_character_hilm",
+  "type": "topic",
+  "area": "character",
+  "title": "Gentleness",
+  "sourceLocale": "ru",
+  "locale": "en",
+  "language": "en",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 3,
+  "contentFile": "hilm",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

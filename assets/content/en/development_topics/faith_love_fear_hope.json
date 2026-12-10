@@ -1,0 +1,579 @@
+{
+  "lessonId": "topic_faith_love_fear_hope",
+  "title": "Love of Allah, Fear, and Hope",
+  "subtitle": "Worship of the heart is not built on one feeling. Love encourages us to seek the pleasure of Allah, fear keeps us from sin and carelessness, and hope does not allow us to despair of mercy. Healthy balance does not mean equal emotional strength every minute; it means that no feeling destroys the other foundations of faith.",
+  "metadata": {
+    "authoringStatus": "machine_translated_draft",
+    "contentReviewStatus": "pending",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "pending_full_native_review",
+    "sourceVerificationStatus": "pending",
+    "version": "2.0.0-draft",
+    "lastUpdated": "2026-08-22",
+    "publicationStatus": "not_connected"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:165; Ali 'Imran 3:31; Al-A'raf 7:56; Al-Hijr 15:49-50; Al-Anbiya 21:90; Az-Zumar 39:53",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari and Sahih Muslim",
+      "reference": "Sahih al-Bukhari 5999; Sahih Muslim 2752, 2754, 2755, 2877",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Classical Qur’an and hadith commentary",
+      "reference": "Exact Arabic wording, translation, context, and edition references require qualified religious review before publication",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "mentalHealth",
+      "title": "Professional mental-health review",
+      "reference": "Required for passages on anxiety, depression, intrusive thoughts, panic, and self-harm risk",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_love_fear_hope_001",
+      "type": "section",
+      "title": "Why is it important to study this topic?"
+    },
+    {
+      "id": "faith_love_fear_hope_002",
+      "type": "introduction",
+      "text": "Worship of the heart is not built on one experience. Love for Allah directs a person’s desire for His pleasure, fear keeps him from sin, carelessness and injustice, and hope encourages him to repent, continue good deeds and not despair of mercy. These states are not decorative words: they affect choice, worship, attitude towards a trial, and the ability to come back from a mistake."
+    },
+    {
+      "id": "faith_love_fear_hope_003",
+      "type": "introduction",
+      "text": "Disturbance of balance creates various spiritual dangers. Talking only about love sometimes turns into a statement that obedience and boundaries do not matter. Fear without hope can lead to despair and refusal to repent. Hope without fear and action can become self-deception when a person deliberately persists in sin, but demands a sense of security for himself."
+    },
+    {
+      "id": "faith_love_fear_hope_004",
+      "type": "introduction",
+      "text": "Proper balance does not mean that a person feels three feelings with equal emotional intensity every minute. The state changes during times of prosperity, sin, repentance, illness and the approach of death. The conviction remains unchanged: Allah is worthy of the highest love; His punishment is to be feared; His mercy cannot be considered inaccessible; Allah's promise and threat are true."
+    },
+    {
+      "id": "faith_love_fear_hope_005",
+      "type": "introduction",
+      "text": "It is important to distinguish the worship of the heart from the symptoms of illness. Obsessive fear, panic attacks, depression, or emotional insensitivity do not automatically measure the strength of faith. Spiritual practice supports a person, but does not replace diagnosis and treatment. You should not shame the patient with words about weak hope or declare anxiety disorder to be a special degree of fear of God."
+    },
+    {
+      "id": "faith_love_fear_hope_006",
+      "type": "lessonObjective",
+      "title": "After studying the topic you will be able to:",
+      "items": [
+        "explain the role of love, fear and hope in heart worship;",
+        "distinguish fear of God from destructive anxiety and despair;",
+        "distinguish hope for mercy from careless self-deception;",
+        "associate love for Allah with following, gratitude and abandonment of sin;",
+        "respond appropriately to sin, trial, success, and emotional decline;",
+        "Recognize situations in which a scientist and mental health professional are needed."
+      ]
+    },
+    {
+      "id": "faith_love_fear_hope_007",
+      "type": "section",
+      "title": "Main idea"
+    },
+    {
+      "id": "faith_love_fear_hope_008",
+      "type": "mainText",
+      "text": "Love is the core of worship: the believer recognizes the mercies and perfections of his Lord, loves what He loves, and strives to draw closer to Him through permissible deeds. Fear protects the path from overconfidence and boundary violations. Hope gives strength to go after weakness and does not allow a mistake to cause a final break."
+    },
+    {
+      "id": "faith_love_fear_hope_009",
+      "type": "mainText",
+      "text": "These states support each other. Love without fear can be a statement without responsibility. Fear without love becomes a cold expectation of punishment and distorts the understanding of worship. Hope without love does not strive for intimacy, but without fear it ceases to hold back from perseverance. A healthy heart loves, fears and hopes, turning to Allah alone."
+    },
+    {
+      "id": "faith_love_fear_hope_010",
+      "type": "mainText",
+      "text": "The fruits are more important than the volume of the feeling. Love is confirmed by following and gratitude; fear - leaving the forbidden and returning rights; hope - through repentance, dua and good deeds. A strong emotion can come and go, while a sincere decision to continue a commitment shows a steady direction of the heart."
+    },
+    {
+      "id": "faith_love_fear_hope_011",
+      "type": "section",
+      "title": "Love for Allah"
+    },
+    {
+      "id": "faith_love_fear_hope_012",
+      "type": "mainText",
+      "title": "What does love mean",
+      "text": "Love for Allah includes recognition of His perfection, gratitude for obvious and hidden mercies, desire for His pleasure, and preference for obedience over willful violation. It is not like love for creatures and does not describe Allah in terms of human needs. We are talking about the worship of the heart, befitting the greatness of the Creator."
+    },
+    {
+      "id": "faith_love_fear_hope_013",
+      "type": "mainText",
+      "title": "Knowledge fuels love",
+      "text": "One strengthens love by learning the names and attributes of Allah from the Qur'an and the authentic Sunnah, reflecting on favors and noticing guidance in one's life. You cannot build the image of Allah only on emotions, dreams or unverified stories. Knowledge protects love from fantasy."
+    },
+    {
+      "id": "faith_love_fear_hope_014",
+      "type": "mainText",
+      "title": "Following shows direction",
+      "text": "Love is not proven to be infallible: a believer can stumble. But the direction can be seen by whether he returns to obedience, whether he accepts a clear norm and whether he tries to leave behind what alienates him from Allah. Declared love does not turn what is forbidden into what is permitted."
+    },
+    {
+      "id": "faith_love_fear_hope_015",
+      "type": "mainText",
+      "title": "Love and Gratitude",
+      "text": "By noticing the good, the believer gives thanks with the heart, the tongue, and the proper use of the gift. Health, property, ability and influence become means of good, not proof of personal exceptionalism. Gratitude deepens love and reduces the habit of seeing only hardship."
+    },
+    {
+      "id": "faith_love_fear_hope_016",
+      "type": "mainText",
+      "title": "Love does not negate people's rights",
+      "text": "Religious zeal cannot be used as an excuse for failure to fulfill responsibilities to a spouse, children, parents, employee, or creditor. Allah's favorite worship includes justice and fulfillment of rights. An additional case should not be based on the abandonment of the obligatory right of another person."
+    },
+    {
+      "id": "faith_love_fear_hope_017",
+      "type": "section",
+      "title": "Fear of Allah"
+    },
+    {
+      "id": "faith_love_fear_hope_018",
+      "type": "mainText",
+      "title": "The meaning of proper fear",
+      "text": "Fear of Allah is knowledge of the seriousness of sin and responsibility, which keeps one from forbidden things and encourages one to reform. Its fruit is action: a person repays a debt, stops injustice, asks for forgiveness and strengthens what is obligatory. If fear only paralyzes and convinces that return is impossible, it has lost the right direction."
+    },
+    {
+      "id": "faith_love_fear_hope_019",
+      "type": "mainText",
+      "title": "Fear and secret actions",
+      "text": "Fear of God is especially evident where there is no human observation. A person refuses to deceive not only because of the risk of detection, but because he knows that Allah is watching. At the same time, he does not declare his own purity: hidden sincerity does not need to be demonstrated."
+    },
+    {
+      "id": "faith_love_fear_hope_020",
+      "type": "mainText",
+      "title": "Fear and people's rights",
+      "text": "Fear of punishment is not limited to personal rituals. Unpaid wages, humiliation, false accusation, misappropriation of inheritance and breach of trust also require repentance and restoration of rights. Dua is not a substitute for the return of property or the correction of slander."
+    },
+    {
+      "id": "faith_love_fear_hope_021",
+      "type": "mainText",
+      "title": "Fear does not equal despair",
+      "text": "Right fear says, “sin is dangerous, so I must stop and go back.” Despair says: “forgiveness is impossible for me, so there is no point in returning.” The first leads to repentance, the second contradicts the prohibition of despairing of the mercy of Allah."
+    },
+    {
+      "id": "faith_love_fear_hope_022",
+      "type": "mainText",
+      "title": "Fear and psychological state",
+      "text": "Not every heartbeat or obsessive thought is God-fearing. Prolonged anxiety, insomnia, panic, self-harm or disruption to daily life require professional help. A scientist explains the religious meaning, and a qualified doctor or psychologist assesses the state of health."
+    },
+    {
+      "id": "faith_love_fear_hope_023",
+      "type": "section",
+      "title": "Hope in Allah"
+    },
+    {
+      "id": "faith_love_fear_hope_024",
+      "type": "mainText",
+      "title": "The meaning of hope",
+      "text": "Hope is the expectation of mercy and reward when turning to Allah, repentance and using permitted reasons. She supports dua and good work without demanding to know the hidden outcome. The believer hopes for acceptance, but does not declare his cause guaranteed to be accepted."
+    },
+    {
+      "id": "faith_love_fear_hope_025",
+      "type": "mainText",
+      "title": "Hope after sin",
+      "text": "After sin, a person does not put off returning. He stops the violation, expresses regret, asks for forgiveness, intends not to return, and restores the people's rights. Hope helps you complete these steps. It is not permission to continue sinning with the promise of future repentance."
+    },
+    {
+      "id": "faith_love_fear_hope_026",
+      "type": "mainText",
+      "title": "Hope in times of trial",
+      "text": "Illness, job loss and family crisis do not prove abandonment by Allah. A person can cry, get tired and ask for help, while maintaining hope. It connects dua with treatment, job search, advice and legal measures. Denial of pain is not a condition of faith."
+    },
+    {
+      "id": "faith_love_fear_hope_027",
+      "type": "mainText",
+      "title": "Hope and good deeds",
+      "text": "A believer does a deed for the sake of Allah and hopes for a reward, but fears a lack of sincerity and quality. This encourages improvement rather than endless redoing out of compulsion. After reasonable verification, he concludes the matter and asks for acceptance."
+    },
+    {
+      "id": "faith_love_fear_hope_028",
+      "type": "mainText",
+      "title": "Hope for others",
+      "text": "You can hope for good and forgiveness for people, make dua for them and help them return. But one cannot guarantee Heaven or Hell to a specific person without proof of revelation. The final decision regarding the hidden state belongs to Allah."
+    },
+    {
+      "id": "faith_love_fear_hope_029",
+      "type": "section",
+      "title": "What the Qur’an says"
+    },
+    {
+      "id": "faith_love_fear_hope_030",
+      "type": "quranEvidence",
+      "title": "The Strongest Love of Believers",
+      "text": "Allah said that believers love Allah most of all (Al-Baqarah, 2:165; semantic translation). The context warns against equating others with Allah in the love of worship. The verse does not prohibit natural love for family and what is permitted; he establishes the highest place of love for the Creator, to which other affections are subordinate."
+    },
+    {
+      "id": "faith_love_fear_hope_031",
+      "type": "quranEvidence",
+      "title": "Love and following the Messenger ﷺ",
+      "text": "Allah commanded the Prophet ﷺ to say: “If you love Allah, then follow me, and then Allah will love you and forgive you your sins” (Al Imran, 3:31; semantic translation). Love is associated with following, and not just with experiencing. Correct adherence requires knowledge of the authentic Sunnah and does not justify religious innovations with a beautiful goal."
+    },
+    {
+      "id": "faith_love_fear_hope_032",
+      "type": "quranEvidence",
+      "title": "Hope and fear in the dua of the prophets",
+      "text": "Allah described the prophets: they hurried to good deeds and called on Him with hope and fear, showing humility (Al-Anbiya, 21:90; semantic translation). The verse combines internal states with action. Hope did not make them passive, and fear did not stop the dua."
+    },
+    {
+      "id": "faith_love_fear_hope_033",
+      "type": "quranEvidence",
+      "title": "Prohibition of despair",
+      "text": "Allah turns to those who have transgressed against themselves and forbids them to despair of His mercy (Az-Zumar, 39:53; semantic translation). The verse opens the door of repentance even after serious sins. It is not a promise of safety in the event of a conscious refusal to repent and does not negate the need to restore people's rights."
+    },
+    {
+      "id": "faith_love_fear_hope_034",
+      "type": "quranEvidence",
+      "title": "Prayer with fear and hope",
+      "text": "Allah commanded to appeal to Him with fear and hope and announced the closeness of His mercy to those who do good (Al-Araf, 7:56; semantic translation). Fear and hope are not opposed to dua: they cleanse it from self-confident demands and hopeless silence."
+    },
+    {
+      "id": "faith_love_fear_hope_035",
+      "type": "quranEvidence",
+      "title": "A message of forgiveness and a warning of punishment",
+      "text": "Allah ordered to inform the slaves that He is Forgiving, Merciful, and that His punishment is a painful punishment (Al-Hijr, 15:49-50; semantic translation). Two verses do not allow religion to be portrayed as only a threat or only as a promise. Fullness of instruction shows mercy and responsibility together."
+    },
+    {
+      "id": "faith_love_fear_hope_036",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "faith_love_fear_hope_037",
+      "type": "hadithEvidence",
+      "title": "The breadth of Allah's mercy",
+      "text": "The Messenger of Allah ﷺ reported that Allah created one hundred parts of mercy, sent one down among the creations, and saved ninety-nine for the Day of Resurrection (Sahih Muslim, no. 2752; semantic translation). The hadith strengthens hope, but does not allow persistence in injustice: the Prophet ﷺ himself combined hope with warning and repentance."
+    },
+    {
+      "id": "faith_love_fear_hope_038",
+      "type": "hadithEvidence",
+      "title": "Mercy is greater than mother's pity",
+      "text": "Seeing the mother who found the child and hugged him to her, the Prophet ﷺ asked if she would throw him into the fire, and then said that Allah is more merciful to His servants than this mother is to the child (Sahih al-Bukhari, no. 5999; Sahih Muslim, no. 2754; semantic translation). Comparison helps to understand the breadth of mercy without likening Allah to creation."
+    },
+    {
+      "id": "faith_love_fear_hope_039",
+      "type": "hadithEvidence",
+      "title": "Having a good opinion of Allah before death",
+      "text": "The Prophet ﷺ said: “Let none of you die except having a good opinion of Allah” (Sahih Muslim, No. 2877; semantic translation). Especially when death approaches, a person is reminded of mercy and hope. Having a good opinion does not mean denying mistakes; it relies on knowledge of Allah's bounty and sincere return."
+    },
+    {
+      "id": "faith_love_fear_hope_040",
+      "type": "hadithEvidence",
+      "title": "Knowledge of punishment and mercy",
+      "text": "The Prophet ﷺ reported: if a believer fully knew the punishment of Allah, no one would feel guaranteed to reach Paradise; and if the unbeliever fully knew the mercy of Allah, no one would despair of Paradise (Sahih Muslim, No. 2755; semantic translation). The hadith destroys two extremes - self-confident security and absolute despair."
+    },
+    {
+      "id": "faith_love_fear_hope_041",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "faith_love_fear_hope_042",
+      "type": "mainText",
+      "text": "Scholars have described love, fear, and hope as great matters of the heart, without which worship is incomplete. For publication, it is necessary to verify the exact wording with the primary sources; therefore, the lesson conveys the generally accepted meaning rather than attributing to someone a beautiful verbatim quotation without a page or edition."
+    },
+    {
+      "id": "faith_love_fear_hope_043",
+      "type": "mainText",
+      "text": "Commentators on hadiths on mercy explain that they encourage hope and correct opinion about Allah, especially when repenting and approaching death. At the same time, other texts keep you from feeling guaranteed security. The scientist's method is to combine evidence, rather than selecting only those that fit the person's current mood."
+    },
+    {
+      "id": "faith_love_fear_hope_044",
+      "type": "mainText",
+      "text": "In matters of obsessive fear, the scientist must distinguish between religious explanation and medical diagnosis. Repeating ablution, prayer or repentance due to uncontrollable doubts may require the rules of treating waswasa and the help of a mental health professional. Symptoms should not be exacerbated by constant threats or demands for absolute emotional certainty."
+    },
+    {
+      "id": "faith_love_fear_hope_045",
+      "type": "section",
+      "title": "Signs of Healthy Balance"
+    },
+    {
+      "id": "faith_love_fear_hope_046",
+      "type": "mainText",
+      "title": "After sin",
+      "text": "The person does not justify the violation and does not declare himself dead. He stops sin, repents, corrects the harm and hopes for forgiveness."
+    },
+    {
+      "id": "faith_love_fear_hope_047",
+      "type": "mainText",
+      "title": "After a good deed",
+      "text": "He rejoices at the opportunity of worship, thanks Allah, fears a lack of sincerity and hopes for acceptance without demanding praise for himself."
+    },
+    {
+      "id": "faith_love_fear_hope_048",
+      "type": "mainText",
+      "title": "During success",
+      "text": "He sees the mercy of Allah, does not consider success as proof of unconditional contentment and uses the opportunity within what is permitted."
+    },
+    {
+      "id": "faith_love_fear_hope_049",
+      "type": "mainText",
+      "title": "During the loss",
+      "text": "He acknowledges pain, does not speak ill of Allah, uses available reasons, and retains hope for wisdom and redress."
+    },
+    {
+      "id": "faith_love_fear_hope_050",
+      "type": "mainText",
+      "title": "In relationships with people",
+      "text": "Love for Allah leads to justice, fear deters from violating rights, and hope helps to forgive and correct without humiliation."
+    },
+    {
+      "id": "faith_love_fear_hope_051",
+      "type": "mainText",
+      "title": "In secret affairs",
+      "text": "A person leaves sin out of knowledge of Allah's observation and does hidden good, hoping for a reward without human attention."
+    },
+    {
+      "id": "faith_love_fear_hope_052",
+      "type": "section",
+      "title": "Life situations"
+    },
+    {
+      "id": "faith_love_fear_hope_053",
+      "type": "mainText",
+      "title": "1. Sin repeated after repentance",
+      "text": "Situation. The man again committed a sin from which he had already repented, and decided that repenting again would be hypocrisy.\n\nError of understanding. Despair can perpetuate sin. The sincerity of previous repentance is assessed by the state at that moment; a new decline requires a new return, elimination of the causes and, if people are affected, restoration of their rights.\n\nThe right direction. Stop sin, repent again, determine the circumstances of recurrence, establish protective measures and seek help if the addiction or condition cannot be controlled."
+    },
+    {
+      "id": "faith_love_fear_hope_054",
+      "type": "mainText",
+      "title": "2. Fear of an exam or interview",
+      "text": "Situation. The person confuses natural anxiety with weak faith and is ashamed to prepare or ask for support.\n\nError of understanding. Natural fear of uncertainty is not in itself a sin. Tawakkul includes preparation, dua and acceptance of the result.\n\nThe right direction. Make a preparation plan, take care of your sleep and health, make permissible dua, and do not measure Allah’s love with a final grade or job offer."
+    },
+    {
+      "id": "faith_love_fear_hope_055",
+      "type": "mainText",
+      "title": "3. Serious illness",
+      "text": "Situation. The patient hears that a true believer should always be emotionally calm and should not talk about pain.\n\nError of understanding. This requirement adds guilt and may interfere with treatment. The prophets turned to Allah with a complaint about suffering, maintaining adab and hope.\n\nThe right direction. Receive medical care, seek support, perform feasible worship, and discuss religious relief with a competent scholar."
+    },
+    {
+      "id": "faith_love_fear_hope_056",
+      "type": "mainText",
+      "title": "4. Raising a child only with threats",
+      "text": "Situation. The parent tells the child almost exclusively about punishment in order to achieve quick obedience.\n\nError of understanding. A child can associate religion only with danger, learn to hide mistakes and lose hope of return.\n\nThe right direction. Explain grace, love, responsibility, and consequences in age-appropriate ways; show repentance, gentleness and fair boundaries yourself."
+    },
+    {
+      "id": "faith_love_fear_hope_057",
+      "type": "mainText",
+      "title": "5. Self-confidence after a good period",
+      "text": "Situation. After a month of diligent worship, a person considers his position to be guaranteed and begins to humiliate the less active.\n\nError of understanding. A good deed does not give knowledge of acceptance and does not resolve arrogance. Fear of sincerity and hope of acceptance should lead to gratitude.\n\nThe right direction. Hide some of the additional things, continue the obligatory ones, ask for acceptance and do not evaluate the hearts of others by external activity."
+    },
+    {
+      "id": "faith_love_fear_hope_058",
+      "type": "mainText",
+      "title": "6. Hope without ending injustice",
+      "text": "Situation. The employer delays the salary and says that he hopes for Allah's forgiveness.\n\nError of understanding. Hope does not replace the fulfillment of employee rights. Repentance for violation of rights includes payment and correction of harm.\n\nThe right direction. Calculate debts, tell the truth, pay what is owed, and get religious and legal advice in a dispute."
+    },
+    {
+      "id": "faith_love_fear_hope_059",
+      "type": "mainText",
+      "title": "7. Obsessive fear of unbelief",
+      "text": "Situation. A person is tormented by unwanted thoughts, and he repeatedly recites the Shahada, checking whether the faith is preserved.\n\nError of understanding. An unwanted thought is not the same as a belief or a chosen word. Repeated checks can reinforce the obsessional cycle.\n\nThe right direction. Get religious clarification about waswas, stop testing rituals on the advice of competent people and consult a mental health professional."
+    },
+    {
+      "id": "faith_love_fear_hope_060",
+      "type": "mainText",
+      "title": "8. Death of a loved one",
+      "text": "Situation. The mourner feels sad and thinks that tears are contrary to the pleasure of Allah.\n\nError of understanding. Sadness is a human experience. Forbidden discontent and natural grief are not the same thing.\n\nThe right direction. Allow yourself to grieve without forbidden words and actions, accept support, make dua and seek help in case of prolonged severe disruption of life."
+    },
+    {
+      "id": "faith_love_fear_hope_061",
+      "type": "mainText",
+      "title": "9. Fear of people is stronger than principles",
+      "text": "Situation. The employee participates in deception because he is afraid of the boss and loss of income.\n\nError of understanding. Natural fear of consequences requires reasonable measures, but does not automatically turn what is forbidden into what is permitted.\n\nThe right direction. Clarify the norm, document the facts, look for a safe and legal way out, consult with a scientist and labor law specialist."
+    },
+    {
+      "id": "faith_love_fear_hope_062",
+      "type": "mainText",
+      "title": "10. Love declared without follow-up",
+      "text": "Situation. A person speaks of a strong love for Allah, but ridicules clear duties and considers any restriction incompatible with love.\n\nError of understanding. Love for Allah is not determined only by a pleasant feeling. The Qur’an connects it with following the Messenger ﷺ.\n\nThe right direction. Learn obligatory things gradually, stop ridiculing the norm, start with clear responsibilities and ask Allah for love, which is manifested in obedience."
+    },
+    {
+      "id": "faith_love_fear_hope_063",
+      "type": "mainText",
+      "title": "11. Emotional emptiness",
+      "text": "Situation. The believer does what is obligatory, but does not feel the same warmth and decides that worship is useless.\n\nError of understanding. Emotional intensity changes due to fatigue, illness and circumstances. The value of the obligatory does not disappear due to the lack of feeling.\n\nThe right direction. Maintain what is obligatory within your power, check your health and routine, diversify permitted forms of reminders, and avoid artificially arousing emotions."
+    },
+    {
+      "id": "faith_love_fear_hope_064",
+      "type": "mainText",
+      "title": "12. Public Promise of Heaven or Hell",
+      "text": "Situation. In a dispute, people guarantee the deceased a certain outcome based on one known action.\n\nError of understanding. The final outcome of a particular person belongs to the hidden, except for those about whom the proof has come. A general hope or fear does not equal a guarantee.\n\nThe right direction. Speak within the limits of the general rule, make the permitted dua and leave the final judgment to Allah."
+    },
+    {
+      "id": "faith_love_fear_hope_065",
+      "type": "mainText",
+      "title": "13. Success as the only sign of Allah's love",
+      "text": "Situation. The entrepreneur considers income growth to be proof of Allah’s unconditional pleasure, although he violates people’s rights.\n\nError of understanding. Worldly success can be a blessing and a trial. Its religious value depends on the permissibility of the path, gratitude and justice.\n\nThe right direction. Check income, contracts and rights of employees, correct violations and thank them with deeds, not just words."
+    },
+    {
+      "id": "faith_love_fear_hope_066",
+      "type": "mainText",
+      "title": "14. Loss as proof of abandonment",
+      "text": "Situation. After being fired, a person decides that Allah does not love him and that dua no longer makes sense.\n\nError of understanding. An undesirable result does not reveal all wisdom and does not allow us to judge the hidden attitude of Allah towards a particular person.\n\nThe right direction. Acknowledge the pain, use the reasons for looking for a job, ask for support and maintain worship without promising yourself a specific time frame for the result."
+    },
+    {
+      "id": "faith_love_fear_hope_067",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "faith_love_fear_hope_068",
+      "type": "commonMistake",
+      "text": "Measure faith only by the strength of the current emotion."
+    },
+    {
+      "id": "faith_love_fear_hope_069",
+      "type": "commonMistake",
+      "text": "Talking about love as if it abolishes following and responsibilities."
+    },
+    {
+      "id": "faith_love_fear_hope_070",
+      "type": "commonMistake",
+      "text": "Frighten a person so that he ceases to see the possibility of repentance."
+    },
+    {
+      "id": "faith_love_fear_hope_071",
+      "type": "commonMistake",
+      "text": "Calling hope the conscious persistence in sin without return."
+    },
+    {
+      "id": "faith_love_fear_hope_072",
+      "type": "commonMistake",
+      "text": "Consider each test as evidence of Allah's anger towards a specific person."
+    },
+    {
+      "id": "faith_love_fear_hope_073",
+      "type": "commonMistake",
+      "text": "Consider material success as a guarantee of Allah's pleasure."
+    },
+    {
+      "id": "faith_love_fear_hope_074",
+      "type": "commonMistake",
+      "text": "Confusing fear of God with panic, obsessive thoughts, or self-deprecation."
+    },
+    {
+      "id": "faith_love_fear_hope_075",
+      "type": "commonMistake",
+      "text": "Shame a person for seeing a doctor or psychologist."
+    },
+    {
+      "id": "faith_love_fear_hope_076",
+      "type": "commonMistake",
+      "text": "Reserve people's rights, limiting themselves to dua and asking for forgiveness."
+    },
+    {
+      "id": "faith_love_fear_hope_077",
+      "type": "commonMistake",
+      "text": "Guaranteeing a specific person Heaven or Hell without proof."
+    },
+    {
+      "id": "faith_love_fear_hope_078",
+      "type": "commonMistake",
+      "text": "Search only texts about mercy or only texts about threat."
+    },
+    {
+      "id": "faith_love_fear_hope_079",
+      "type": "commonMistake",
+      "text": "Demand the same emotional state from a child, a patient and a person in grief."
+    },
+    {
+      "id": "faith_love_fear_hope_080",
+      "type": "commonMistake",
+      "text": "Mistaking a temporary spiritual decline for a final loss of faith."
+    },
+    {
+      "id": "faith_love_fear_hope_081",
+      "type": "commonMistake",
+      "text": "Using fear to control a spouse, child, or dependent person."
+    },
+    {
+      "id": "faith_love_fear_hope_082",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "faith_love_fear_hope_083",
+      "type": "questions",
+      "title": "Questions for muhasaba",
+      "items": [
+        "What in my daily decisions shows love for Allah?",
+        "Does fear keep me from a specific injustice or does it only cause difficult thoughts?",
+        "Does hope motivate repentance and action, or does it serve as an excuse for delay?",
+        "Am I linking Allah's pleasure only to income, health and success?",
+        "How do I react after sin: do I make excuses, despair, or go back?",
+        "Have I restored the rights of the people affected by my mistake?",
+        "Am I frightening children and loved ones without simultaneously talking about mercy?",
+        "Am I declaring someone else’s anxiety to be weak faith?",
+        "What mercy of Allah has increased my gratitude today?",
+        "What prohibited action will I leave out of fear of liability?",
+        "What good deed can I do with the hope of being accepted?",
+        "Do I need to consult a scientist, doctor or psychologist?"
+      ]
+    },
+    {
+      "id": "faith_love_fear_hope_084",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "faith_love_fear_hope_085",
+      "type": "practice",
+      "title": "Seven Day Balance Practice",
+      "items": [
+        "Day 1: Write down five mercies of Allah and one permissible act of gratitude for each.",
+        "Day 2: Learn the meaning of one name of Allah associated with mercy from a trusted source.",
+        "Day 3: Name one sin or harm that fear of responsibility will help stop, and provide a specific protective measure.",
+        "Day 4: Do a hidden act of kindness with the hope of acceptance, without communicating it unnecessarily.",
+        "Day 5: Fix one human right—a duty, a promise, an apology, or an unfinished duty.",
+        "Day 6: Review your language with your child or loved one: is it graceful, responsible, and correctable?",
+        "Day 7: Assess the three directions of the heart—what increased love, what made fear useful, and what turned hope into action."
+      ]
+    },
+    {
+      "id": "faith_love_fear_hope_086",
+      "type": "section",
+      "title": "Du‘a and the heart’s daily turning to Allah"
+    },
+    {
+      "id": "faith_love_fear_hope_087",
+      "type": "mainText",
+      "text": "In dua, a person combines all three states. He turns to Allah out of love and recognition of His closeness, fears the consequences of his own mistakes and hopes for an answer and mercy. Dua does not require artificially producing a strong emotion: it is enough to understand the meaning of the request, show sincerity and not ask for the forbidden. The answer may not come in the form or time that one imagined, so hope is coupled with trust in the wisdom of Allah. It is helpful to select reliable prophetic supplications, understand their translation, and add permissible personal requests. If anxiety forces you to repeat the dua until exhaustion out of fear that it was not pronounced “correctly enough,” you should learn the rules of attitude towards waswasa and get professional help for persistent symptoms."
+    },
+    {
+      "id": "faith_love_fear_hope_088",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "faith_love_fear_hope_089",
+      "type": "summary",
+      "title": "Brief conclusion",
+      "text": "Love for Allah, fear of Him and hope in Him form the interconnected worship of the heart. Love leads to contentment and following. Fear keeps us from sin, arrogance and violation of rights. Hope opens the way to repentance and supports good work. Balance is seen not in constant emotional intensity, but in correct action in the face of success, error and challenge. Spiritual counseling is not a substitute for treatment for anxiety, depression, or obsessive-compulsive disorder, and the educational material is not intended to judge the ultimate outcome of an individual."
+    },
+    {
+      "id": "faith_love_fear_hope_090",
+      "type": "list",
+      "title": "Remember",
+      "items": [
+        "Love is confirmed by following, gratitude and choosing what is permitted.",
+        "Correct fear leads to correction, not to final despair.",
+        "True hope is accompanied by repentance, dua and action.",
+        "People's rights must be restored; internal regret alone is not enough.",
+        "Emotional state is not the only measure of faith.",
+        "Psychological and medical assistance is compatible with trust in Allah.",
+        "The final judgment regarding the hidden state belongs to Allah."
+      ]
+    }
+  ]
+}

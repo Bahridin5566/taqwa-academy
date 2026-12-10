@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_obligatory_optional",
+  "title": "Balancing Obligatory and Voluntary Worship",
+  "subtitle": "Voluntary worship strengthens the heart but never displaces obligations or people’s rights. In a hadith qudsi, Allah states that the most beloved way a servant draws near begins with what He made obligatory, followed by voluntary deeds (Sahih al-Bukhari, no. 6502; meaning-based translation).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_obligatory_optional_1",
+      "type": "introduction",
+      "text": "Voluntary worship strengthens the heart but never displaces obligations or people’s rights. In a hadith qudsi, Allah states that the most beloved way a servant draws near begins with what He made obligatory, followed by voluntary deeds (Sahih al-Bukhari, no. 6502; meaning-based translation)."
+    },
+    {
+      "id": "worship_obligatory_optional_2",
+      "type": "hadithEvidence",
+      "text": "Salman رضي الله عنه reminded Abu al-Darda رضي الله عنه that the Lord, body, and family have rights; the Prophet ﷺ affirmed his words (Sahih al-Bukhari, no. 1968). Obligations and rights come first, followed by sustainable voluntary practice."
+    },
+    {
+      "id": "worship_obligatory_optional_3",
+      "type": "mainText",
+      "text": "The categories Fard, Wajib, Sunnah Mu’akkadah, and Nafl require precise Hanafi review, particularly for Witr, Eid prayer, qurbani, and Hajj details."
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "lessonId": "topic_life_dangerous_debt",
+  "title": "Qachon qarz xavfli bo‘lib qoladi",
+  "subtitle": "Qarz botqog‘ining dastlabki belgilarini erta aniqlash mol-mulkni, odamlarning ishonchini va qalb xotirjamligini saqlashga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_dangerous_debt_1",
+      "type": "section",
+      "title": "Qachon qarz xavfli bo‘lib qoladi"
+    },
+    {
+      "id": "life_dangerous_debt_2",
+      "type": "mainText",
+      "text": "Islom zarurat tug‘ilganda qarz olishga ruxsat beradi, ammo qarzlarga mas’uliyatsiz munosabatda bo‘lishdan ogohlantiradi. Qarzning o‘zi har doim ham gunoh emas, biroq inson o‘z majburiyatlarini nazorat qila olmay qolsa, u jiddiy moddiy va ma’naviy muammolarga sabab bo‘lishi mumkin. Xavf birdaniga emas, balki asta-sekin yuzaga keladi."
+    },
+    {
+      "id": "life_dangerous_debt_3",
+      "type": "mainText",
+      "text": "Muammo inson eski qarzlarini yopish uchun yangi qarz olsa, zarur bo‘lmagan narsalarni qarzga xarid qilsa, moliyaviy ahvolini oilasidan yashirsa, to‘lovlarni muntazam kechiktirsa, riba bilan bog‘liq bitimlarga rozi bo‘lsa yoki umuman qarzlarini qaytarish rejasiga ega bo‘lmasa boshlanadi. Bunday holat asta-sekin ishonchni yemiradi, xavotirni kuchaytiradi va majburiyatlarni bajarishni qiyinlashtiradi."
+    },
+    {
+      "id": "life_dangerous_debt_4",
+      "type": "mainText",
+      "text": "Yechim muammoni imkon qadar erta tan olish, zarur bo‘lmagan yangi qarzlarni olishni to‘xtatish, o‘z majburiyatlarini halol baholash, qarzlar va ularning muddatlari ro‘yxatini tuzish, qarz bergan kishilar bilan aloqani saqlash, ortiqcha xarajatlarni qisqartirish, ribadan saqlanish va halol yechimlarni izlashdan iborat. Bu qadamlar vaziyatning yanada yomonlashish xavfini kamaytiradi, ammo o‘z-o‘zidan tezkor yechimni kafolatlamaydi."
+    },
+    {
+      "id": "life_dangerous_debt_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_dangerous_debt_6",
+      "type": "introduction",
+      "text": "Qarz botqog‘ining dastlabki belgilarini erta aniqlash mol-mulkni, odamlarning ishonchini va qalb xotirjamligini saqlashga yordam beradi."
+    },
+    {
+      "id": "life_dangerous_debt_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_dangerous_debt_8",
+      "type": "mainText",
+      "text": "Mo‘min qarz bilan bog‘liq muammolarni ortga surmaydi, balki ularni hal qilish uchun halol, oqilona va o‘z vaqtida choralar ko‘radi."
+    },
+    {
+      "id": "life_dangerous_debt_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_dangerous_debt_10",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Ey imon keltirganlar! Agar ma’lum muddatga qarzlashsangiz, uni yozib qo‘ying.»\n«Al-Baqara» surasi, 2:282.",
+      "_closed": true
+    },
+    {
+      "id": "life_dangerous_debt_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Alloh savdoni halol, riboni esa harom qildi.»\n«Al-Baqara» surasi, 2:275.",
+      "_closed": true
+    },
+    {
+      "id": "life_dangerous_debt_12",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Agar qarzdor tang ahvolda bo‘lsa, unga ahvoli yengillashguncha muhlat bering...»\n«Al-Baqara» surasi, 2:280.",
+      "_closed": true
+    },
+    {
+      "id": "life_dangerous_debt_13",
+      "type": "mainText",
+      "text": "Bu oyatlar qarzlarga mas’uliyat bilan munosabatda bo‘lishga, ribadan saqlanishga va haqiqatan ham og‘ir ahvolga tushgan kishiga rahm-shafqat ko‘rsatishga chaqiradi."
+    },
+    {
+      "id": "life_dangerous_debt_14",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_dangerous_debt_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Boy odamning qarzni kechiktirib to‘lashi zulmdir.»\nSahih al-Buxoriy (2400); Sahih Muslim (1564).",
+      "_closed": true
+    },
+    {
+      "id": "life_dangerous_debt_16",
+      "type": "mainText",
+      "text": "Shuningdek, Oisha رضي الله عنها rivoyat qilganlar: Rasululloh ﷺ Allohdan qarzdan panoh so‘rab ko‘p duo qilar edilar. Buning sababi so‘ralganda, qarzga botgan inson yolg‘on gapirishi va va’dasini buzishi mumkinligini aytdilar."
+    },
+    {
+      "id": "life_dangerous_debt_17",
+      "type": "hadithEvidence",
+      "text": "Sahih al-Buxoriy (832).",
+      "_closed": true
+    },
+    {
+      "id": "life_dangerous_debt_18",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_dangerous_debt_19",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari qarzlarga juda jiddiy munosabatda bo‘lganlar va moliyaviy majburiyatlarga beparvo qarashga yo‘l qo‘ymaganlar. Ular odamlarning ishonchi va halollik juda katta qadriyat ekanini yaxshi tushunganlar."
+    },
+    {
+      "id": "life_dangerous_debt_20",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_dangerous_debt_21",
+      "type": "mainText",
+      "text": "Imom an-Navaviy Islomdagi matnlar insonni noumidlikka emas, balki majburiyatlarni mas’uliyat bilan bajarishga va zulmdan voz kechishga undashini tushuntirgan. Qarang: «Sharh Sahih Muslim», 1564-hadis sharhi."
+    },
+    {
+      "id": "life_dangerous_debt_22",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy qarzdan panoh so‘rash haqidagi hadisni sharhlar ekan, haddan tashqari qarzdorlik, agar inson taqvoli bo‘lmasa, ko‘pincha axloqiy xatolarga sabab bo‘lishini bayon qilgan. Qarang: «Fath al-Bari», 832-hadis sharhi."
+    },
+    {
+      "id": "life_dangerous_debt_23",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_dangerous_debt_24",
+      "type": "mainText",
+      "text": "Bir inson eski qarzlarini yangi qarzlar bilan to‘lay boshlaganini anglab yetdi. U zarur bo‘lmagan xaridlarni to‘xtatdi, qarzlar ro‘yxatini tuzdi, oilasiga vaziyatni tushuntirdi, qarz bergan kishilar bilan kelishib oldi va qarzlarini asta-sekin kamaytira boshladi. Boshqa bir inson esa muammolarini yashirishda davom etdi, yangi kreditlar oldi va hammasi o‘z-o‘zidan hal bo‘lishiga umid qildi. Vaqt o‘tishi bilan uning ahvoli yanada og‘irlashdi."
+    },
+    {
+      "id": "life_dangerous_debt_25",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_dangerous_debt_26",
+      "type": "commonMistake",
+      "text": "Eski qarzni yopish uchun chiqish rejasisiz yangi qarz olish."
+    },
+    {
+      "id": "life_dangerous_debt_27",
+      "type": "commonMistake",
+      "text": "Zarur bo‘lmagan narsalarni qarzga sotib olish."
+    },
+    {
+      "id": "life_dangerous_debt_28",
+      "type": "commonMistake",
+      "text": "Moliyaviy muammolarni oiladan yashirish."
+    },
+    {
+      "id": "life_dangerous_debt_29",
+      "type": "commonMistake",
+      "text": "To‘lovlarning kechikishini e’tiborsiz qoldirish va qarz bergan kishilar bilan muloqotdan qochish."
+    },
+    {
+      "id": "life_dangerous_debt_30",
+      "type": "commonMistake",
+      "text": "Riba bilan bog‘liq bitimlarga rozi bo‘lish."
+    },
+    {
+      "id": "life_dangerous_debt_31",
+      "type": "commonMistake",
+      "text": "Qarzlarni to‘lash rejasiga ega bo‘lmaslik."
+    },
+    {
+      "id": "life_dangerous_debt_32",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_dangerous_debt_33",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_dangerous_debt_34",
+      "type": "section",
+      "title": "Qarzlarimning umumiy miqdorini bilamanmi?"
+    },
+    {
+      "id": "life_dangerous_debt_35",
+      "type": "section",
+      "title": "Ularni to‘lash uchun haqiqiy rejam bormi?"
+    },
+    {
+      "id": "life_dangerous_debt_36",
+      "type": "section",
+      "title": "Zaruratsiz yangi qarz olayotganim yo‘qmi?"
+    },
+    {
+      "id": "life_dangerous_debt_37",
+      "type": "section",
+      "title": "Qarz bergan kishilar bilan halol muloqotni saqlayapmanmi?"
+    },
+    {
+      "id": "life_dangerous_debt_38",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_dangerous_debt_39",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Barcha qarzlaringizni va ularning qaytarish muddatlarini yozib chiqing.",
+        "Zarur bo‘lmagan narsalarni qarzga sotib olishdan voz keching.",
+        "Zarurat bo‘lsa, vaziyatni oilangiz bilan muhokama qiling.",
+        "Qarz bergan kishilar bilan bog‘laning va vaziyatingizni halol tushuntiring.",
+        "Xarajatlaringizni qayta ko‘rib chiqing va qarzlarni asta-sekin kamaytirishni boshlang."
+      ]
+    },
+    {
+      "id": "life_dangerous_debt_40",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_dangerous_debt_41",
+      "type": "mainText",
+      "text": "Islom qarz botqog‘ining xavfli belgilarini imkon qadar erta payqashga va vaziyat og‘irlashib ketishidan oldin mas’uliyatli choralar ko‘rishga chaqiradi. Halollik, zarur bo‘lmagan yangi qarzlardan voz kechish, ribadan saqlanish, oqilona rejalashtirish va ochiq muloqot keyingi muammolar xavfini kamaytirishga yordam beradi, ammo darhol yechimni va’da qilmaydi. Qarzlarni qayta tuzish, sud nizolari, bankrotlik, moliyaviy shartnomalar va qonunchilik bilan bog‘liq murakkab masalalarda ishonchli, ilmli olim hamda tegishli malakali mutaxassisga murojaat qilish lozim."
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "lessonId": "topic_character_schadenfreude",
+  "title": "Birovning musibatidan quvonish",
+  "subtitle": "Birovning musibatidan quvonish — boshqalarning baxtsizligi, xatosi yoki kamsitilishidan xursand bo‘lish; mo‘min odamlarga rahm qiladi va ularning sinovlaridan quvonmaydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Hujurat 49:10; Al-Fath 48:29; Al Imran 3:133-134",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sunan at-Tirmidhi; Sahih al-Bukhari; Sahih Muslim",
+      "reference": "At-Tirmidhi 2506; Al-Bukhari; Muslim",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "schadenfreude_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "schadenfreude_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "schadenfreude_why_2",
+      "type": "introduction",
+      "text": "Birinchisi tanishlaridan birining boshiga musibat tushganini eshitadi."
+    },
+    {
+      "id": "schadenfreude_why_3",
+      "type": "introduction",
+      "text": "U yordam bermaydi, hamdardlik ham bildirmaydi, hatto ich-ichidan bundan xursand bo‘ladi."
+    },
+    {
+      "id": "schadenfreude_why_4",
+      "type": "introduction",
+      "text": "U: \"Shunga loyiq edi\", \"O‘zi aybdor\", \"Jazosini oldi\", deb o‘ylaydi."
+    },
+    {
+      "id": "schadenfreude_why_5",
+      "type": "introduction",
+      "text": "Ba'zan bu voqeani boshqalarga tabassum bilan aytib ham beradi."
+    },
+    {
+      "id": "schadenfreude_why_6",
+      "type": "introduction",
+      "text": "U bunday munosabat asta-sekin qalbini qotirib, undagi rahm-shafqatni yo‘qotayotganini sezmaydi."
+    },
+    {
+      "id": "schadenfreude_why_7",
+      "type": "introduction",
+      "text": "Ikkinchi inson ham boshqa birovning musibatga uchraganini biladi."
+    },
+    {
+      "id": "schadenfreude_why_8",
+      "type": "introduction",
+      "text": "Hatto ilgari ular o‘rtasida kelishmovchilik bo‘lgan bo‘lsa ham, u boshqasining kulfatidan xursand bo‘lmaydi."
+    },
+    {
+      "id": "schadenfreude_why_9",
+      "type": "introduction",
+      "text": "U har qanday sinov Allohning irodasi bilan kelishini va ertaga shunday sinov o‘zining boshiga ham kelishi mumkinligini yaxshi biladi."
+    },
+    {
+      "id": "schadenfreude_why_10",
+      "type": "introduction",
+      "text": "Boshqaning musibatidan quvonish o‘rniga, u Allohdan o‘sha insonning ahvolini yengillashtirishni va o‘zini ham shunday sinovlardan asrashni so‘raydi."
+    },
+    {
+      "id": "schadenfreude_why_11",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "schadenfreude_why_12",
+      "type": "introduction",
+      "text": "Alloh qaysi birini sevadi?"
+    },
+    {
+      "id": "schadenfreude_why_13",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "schadenfreude_why_14",
+      "type": "introduction",
+      "text": "Aynan odamlarga hamdard bo‘lish va ularning musibatidan xursand bo‘lmaslik pok qalb va yetuk iymonning belgilaridandir."
+    },
+    {
+      "id": "schadenfreude_why_15",
+      "type": "introduction",
+      "text": "Bu fazilatlar insonni rahmdil qiladi, birodarlikni mustahkamlaydi va jamiyat birligini saqlashga yordam beradi."
+    },
+    {
+      "id": "schadenfreude_why_16",
+      "type": "introduction",
+      "text": "Boshqalarning musibatidan xursand bo‘lish esa buning aksini qiladi."
+    },
+    {
+      "id": "schadenfreude_why_17",
+      "type": "introduction",
+      "text": "U kibrlanishni kuchaytiradi, qalbni qattiqlashtiradi, adovatni ko‘paytiradi va odamlar o‘rtasidagi munosabatlarni buzadi."
+    },
+    {
+      "id": "schadenfreude_why_18",
+      "type": "introduction",
+      "text": "Ko‘pincha inson boshqalarning musibatidan quvonadi-yu, hech kim Allohning sinovlaridan himoyalanmaganini unutadi."
+    },
+    {
+      "id": "schadenfreude_why_19",
+      "type": "introduction",
+      "text": "Bugun sinov boshqaga kelgan bo‘lsa, ertaga uning o‘ziga ham kelishi mumkin."
+    },
+    {
+      "id": "schadenfreude_why_20",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar hatto o‘zlariga yomonlik qilgan odamlarga ham rahm-shafqat ko‘rsatganlar."
+    },
+    {
+      "id": "schadenfreude_why_21",
+      "type": "introduction",
+      "text": "Ular hech qachon boshqalarning musibatidan quvonmaganlar va o‘z ummatlarini mehribonlik hamda hamdardlikka o‘rgatganlar."
+    },
+    {
+      "id": "schadenfreude_why_22",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "schadenfreude_why_23",
+      "type": "introduction",
+      "text": "Hatto dushmanlari mag‘lubiyatga uchraganlarida yoki musibatga duch kelganlarida ham, u zot bundan xursand bo‘lmaganlar, balki odamlarni rahm-shafqatga, adolatga va tavbaga chaqirganlar."
+    },
+    {
+      "id": "schadenfreude_why_24",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni boshqalarga yaxshilik tilaydigan, ularga hamdard bo‘ladigan va ularning kulfatidan quvonmaydigan shaxs qilib tarbiyalaydi."
+    },
+    {
+      "id": "schadenfreude_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda boshqalarning musibatidan xursand bo‘lish nima ekanini;",
+        "nima uchun bu yomon xulqlardan biri hisoblanishini;",
+        "bu sifat kibrlanish va rahm-shafqatning yo‘qligi bilan qanday bog‘liqligini;",
+        "uning inson va jamiyat uchun qanday oqibatlari borligini;",
+        "o‘zingizda hamdardlik va samimiy mehr-shafqatni qanday rivojlantirishni."
+      ]
+    },
+    {
+      "id": "schadenfreude_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "schadenfreude_main_1",
+      "type": "mainText",
+      "text": "Boshqalarning musibatidan xursand bo‘lish — bu boshqa insonning kulfati, xatosi yoki tahqirlanishidan quvonishdir. Mo‘min boshqalarning musibatidan quvonmaydi. Aksincha, ularga hamdardlik bildiradi, Allohdan ularning ahvolini yengillashtirishini so‘raydi va sinov har bir insonning boshiga kelishi mumkinligini unutmaydi."
+    },
+    {
+      "id": "schadenfreude_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "schadenfreude_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, mo‘minlar birodardirlar. Bas, birodarlaringiz orasini isloh qilinglar va Allohdan qo‘rqinglar, shoyad sizlarga rahm qilinsa.\"\n\"Al-Hujurot\" surasi, 49:10."
+    },
+    {
+      "id": "schadenfreude_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nBirodar o‘z birodarining musibatidan quvonmaydi. Haqiqiy birodarlik yordam, qo‘llab-quvvatlash va hamdardlikda namoyon bo‘ladi."
+    },
+    {
+      "id": "schadenfreude_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"...Ular o‘zaro mehribon va rahm-shafqatlidirlar...\"\n\"Al-Fath\" surasi, 48:29."
+    },
+    {
+      "id": "schadenfreude_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMo‘minlarning asosiy sifatlaridan biri — bir-birlariga rahm-shafqat ko‘rsatishdir. Boshqalarning musibatidan quvonish bu fazilatga mutlaqo zid."
+    },
+    {
+      "id": "schadenfreude_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Parvardigoringizning mag‘firatiga va jannatga shoshilinglar... Ular farovonlikda ham, tanglikda ham ehson qiladilar, g‘azablarini yutadilar va odamlarni kechiradilar. Alloh yaxshilik qiluvchilarni sevadi.\"\n\"Oli Imron\" surasi, 3:133–134."
+    },
+    {
+      "id": "schadenfreude_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh qalbi keng va olijanob insonlarni sevadi. Mo‘min kechirishga, yordam berishga va rahm-shafqat ko‘rsatishga intiladi, boshqalarning musibatidan quvonishga emas."
+    },
+    {
+      "id": "schadenfreude_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "schadenfreude_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Vosila ibn Al-Asqa' رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Birodaringning musibatidan quvonma. Aks holda Alloh unga rahm qiladi va seni sinovga duchor qiladi.\"\nRivoyat qilgan:\nImom at-Termiziy, \"Sunan\", Hadis №2506 (*hasan* deb baholangan)."
+    },
+    {
+      "id": "schadenfreude_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nMo‘min boshqalarning musibatidan quvonmasligi kerak. Sinovlar Allohning qo‘lidadir va insonlarning holati juda tez o‘zgarishi mumkin."
+    },
+    {
+      "id": "schadenfreude_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Musulmon musulmonning birodaridir. U unga zulm qilmaydi, uni yordamсиз tashlab qo‘ymaydi va uni kamsitmaydi.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\".\nImom Muslim, \"Sahih\"."
+    },
+    {
+      "id": "schadenfreude_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHaqiqiy birodarlik boshqalarning musibatidan quvonish bilan mutlaqo mos kelmaydi. Mo‘min birodarini qiyinchilikda qo‘llab-quvvatlaydi, uning sinovidan esa hech qachon quvonmaydi."
+    },
+    {
+      "id": "schadenfreude_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "schadenfreude_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Mo‘min o‘z birodari uchun o‘zi istagan yaxshilikni istaydi va uning musibatidan quvonmaydi.\"\nManba:\nBu ma'no sahobalarning nasihatlariga asoslangan Islom axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "schadenfreude_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar haqiqiy iymon boshqalarning musibatidan quvonish bilan mutlaqo mos kelmasligini yaxshi tushunganlar. Agar inson birodariga chin dildan yaxshilik tilasa, u hech qachon uning kulfatidan xursand bo‘lmaydi."
+    },
+    {
+      "id": "schadenfreude_companion_2",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Molik رضي الله عنه aytganlar:\n\"Rasululloh ﷺ odamlar ichida eng rahmli zot edilar. U zot musibatga uchragan odamlarga hamdardlik bildirar edilar va hech qachon boshqalarning sinovidan quvonmaganlar.\"\nBu ma'no Rasululloh ﷺning ulug‘ axloqlari haqida kelgan ko‘plab sahih rivoyatlar bilan tasdiqlangan."
+    },
+    {
+      "id": "schadenfreude_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nRasululloh ﷺ o‘z amallari bilan rahm-shafqat hatto ilgari yomonlik qilgan odamlarga nisbatan ham ko‘rsatilishi kerakligini namoyon qilganlar. Boshqalarning musibatidan quvonish mo‘minning axloqiga xos emas."
+    },
+    {
+      "id": "schadenfreude_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "schadenfreude_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "schadenfreude_scholars_2",
+      "type": "quote",
+      "text": "\"Musulmon o‘z birodari uchun salomatlik va yaxshilikni tilashi, unga zarar yetkazadigan narsalarni esa yomon ko‘rishi mustahabdir. Boshqalarning musibatidan quvonish mukammal iymonga zid keladi.\""
+    },
+    {
+      "id": "schadenfreude_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* ( «Sizlardan birortangiz o‘zi uchun istagan narsani birodari uchun ham istamaguncha haqiqiy mo‘min bo‘la olmaydi», hadisi sharhi)."
+    },
+    {
+      "id": "schadenfreude_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar haqiqiy birodarlik hamdardlik va xayrixohlik ustiga qurilganini ko‘rsatadi."
+    },
+    {
+      "id": "schadenfreude_scholars_5",
+      "type": "mainText",
+      "text": "Inson boshqalarga qancha ko‘p yaxshilik tilasa, uning qalbi shuncha pok bo‘ladi."
+    },
+    {
+      "id": "schadenfreude_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "schadenfreude_scholars_7",
+      "type": "quote",
+      "text": "\"Rahmdil qalb odamlarning musibatidan g‘am chekadi, qattiq qalb esa bundan quvonadi.\""
+    },
+    {
+      "id": "schadenfreude_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb kasalliklari va go‘zal axloq tarbiyasi haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "schadenfreude_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar insonning boshqalarning sinovlariga munosabati uning qalbi qanday holatda ekanini ko‘rsatishini eslatadi."
+    },
+    {
+      "id": "schadenfreude_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "schadenfreude_simple_1",
+      "type": "mainText",
+      "text": "Bu — boshqa bir insonning musibatga, yo‘qotishga, kasallikka, xatoga, tahqirlanishga yoki boshqa sinovga duch kelganidan ichidan yoki ochiqchasiga quvonishdir."
+    },
+    {
+      "id": "schadenfreude_simple_2",
+      "type": "mainText",
+      "text": "Ba'zan bu quvonch ochiq ko‘rinadi."
+    },
+    {
+      "id": "schadenfreude_simple_3",
+      "type": "mainText",
+      "text": "Ba'zan esa inson uni qalbida yashiradi."
+    },
+    {
+      "id": "schadenfreude_simple_4",
+      "type": "mainText",
+      "text": "Ammo har ikkala holatda ham bu rahm-shafqatning zaifligini ko‘rsatadi."
+    },
+    {
+      "id": "schadenfreude_simple_5",
+      "type": "mainText",
+      "text": "Bu yomon sifat quyidagi ko‘rinishlarda namoyon bo‘lishi mumkin:"
+    },
+    {
+      "id": "schadenfreude_simple_6",
+      "type": "mainText",
+      "text": "boshqalarning muvaffaqiyatsizligidan quvonish;"
+    },
+    {
+      "id": "schadenfreude_simple_7",
+      "type": "mainText",
+      "text": "xato qilgan odamni masxara qilish;"
+    },
+    {
+      "id": "schadenfreude_simple_8",
+      "type": "mainText",
+      "text": "boshqalarning musibati haqidagi xabarlarni zavqlanish uchun tarqatish;"
+    },
+    {
+      "id": "schadenfreude_simple_9",
+      "type": "mainText",
+      "text": "\"Shunga loyiq edi\" kabi so‘zlarni aytish;"
+    },
+    {
+      "id": "schadenfreude_simple_10",
+      "type": "mainText",
+      "text": "insonning yanada ko‘proq aziyat chekishini istash;"
+    },
+    {
+      "id": "schadenfreude_simple_11",
+      "type": "mainText",
+      "text": "boshqalarning tahqirlanishidan huzur olish."
+    },
+    {
+      "id": "schadenfreude_simple_12",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "schadenfreude_simple_13",
+      "type": "mainText",
+      "text": "musibatga uchragan odamlarga hamdardlik qiladi;"
+    },
+    {
+      "id": "schadenfreude_simple_14",
+      "type": "mainText",
+      "text": "boshqalarning sinovidan quvonmaydi;"
+    },
+    {
+      "id": "schadenfreude_simple_15",
+      "type": "mainText",
+      "text": "yordamga muhtoj insonlarni qo‘llab-quvvatlaydi;"
+    },
+    {
+      "id": "schadenfreude_simple_16",
+      "type": "mainText",
+      "text": "Allohdan boshqalarga yengillik so‘raydi;"
+    },
+    {
+      "id": "schadenfreude_simple_17",
+      "type": "mainText",
+      "text": "o‘zi ham shunday sinovga duch kelishi mumkinligini unutmaydi;"
+    },
+    {
+      "id": "schadenfreude_simple_18",
+      "type": "mainText",
+      "text": "boshqalardan ustunlik qilish o‘rniga, o‘z ne'matlari uchun Allohga shukr qiladi."
+    },
+    {
+      "id": "schadenfreude_simple_19",
+      "type": "mainText",
+      "text": "Haqiqiy rahm-shafqat boshqalarning musibatidan quvonish bilan birga bo‘la olmaydi."
+    },
+    {
+      "id": "schadenfreude_simple_20",
+      "type": "mainText",
+      "text": "Tasavvur qiling, bir odam sirpanib yiqildi."
+    },
+    {
+      "id": "schadenfreude_simple_21",
+      "type": "mainText",
+      "text": "Siz uning ustidan kulishingiz ham mumkin."
+    },
+    {
+      "id": "schadenfreude_simple_22",
+      "type": "mainText",
+      "text": "Yoki qo‘lidan ushlab, turishiga yordam berishingiz ham mumkin."
+    },
+    {
+      "id": "schadenfreude_simple_23",
+      "type": "mainText",
+      "text": "Birinchi yo‘l qalbni qattiqlashtiradi."
+    },
+    {
+      "id": "schadenfreude_simple_24",
+      "type": "mainText",
+      "text": "Ikkinchi yo‘l esa uni yanada mehribon qiladi."
+    },
+    {
+      "id": "schadenfreude_simple_25",
+      "type": "mainText",
+      "text": "Hayotda ham xuddi shunday."
+    },
+    {
+      "id": "schadenfreude_simple_26",
+      "type": "mainText",
+      "text": "Har safar inson boshqalarning musibatidan quvonsa, uning qalbi rahm-shafqatdan uzoqlashadi."
+    },
+    {
+      "id": "schadenfreude_simple_27",
+      "type": "mainText",
+      "text": "Ammo u hamdardlik bildirib yordam bersa, qalbi poklanadi."
+    },
+    {
+      "id": "schadenfreude_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "schadenfreude_life_examples",
+      "type": "list",
+      "items": [
+        "Yiqilgan odam ustidan kulish mumkin — yoki unga turishga yordam berish mumkin.",
+        "Boshqalarning baxtsizligidan quvonish qalbni qattiq qiladi; rahm esa qalbni poklaydi.",
+        "Har safar inson boshqalarning musibatidan quvonsa, rahmdan mahrum bo‘ladi."
+      ]
+    },
+    {
+      "id": "schadenfreude_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "schadenfreude_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"O‘zi aybdor edi, shuning uchun quvonish mumkin.\" Yo‘q. Hatto inson xato qilgan bo‘lsa ham, bu uning musibatidan quvonishni joiz qilmaydi. Mo‘min gunohni yomon ko‘rishi mumkin, ammo gunohkorning musibatidan quvonmaydi."
+    },
+    {
+      "id": "schadenfreude_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Bu Allohning jazosi, demak kulish mumkin.\" Yo‘q. Agar Alloh kimnidir sinovga duchor qilgan bo‘lsa, bu boshqalarga uni kamsitish yoki uning musibatidan quvonish huquqini bermaydi. Boshqalarning sinovi insonni o‘zini isloh qilishga undashi kerak, kibrlanishga emas."
+    },
+    {
+      "id": "schadenfreude_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Men faqat ichimda quvonaman, buni hech kimga bildirmayman.\" Hatto yashirin quvonch ham qalb kasalligidir. Mo‘min nafaqat amallarini, balki qalbidagi his-tuyg‘ularini ham poklashga intiladi."
+    },
+    {
+      "id": "schadenfreude_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Agar u mening dushmanim bo‘lsa, quvonish mumkin.\" Yo‘q. Islom hatto dushmanlarga nisbatan ham adolatli bo‘lishni o‘rgatadi. Mo‘min o‘ziga yomonlik qilgan odamlarga nisbatan ham Alloh belgilagan chegaralardan chiqmaydi."
+    },
+    {
+      "id": "schadenfreude_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "schadenfreude_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men boshqalarning muammolaridan quvonamanmi?",
+        "Menga yoqmaydigan inson muvaffaqiyatsizlikka uchrasa, bundan ichimda mamnun bo‘lamanmi?",
+        "Musibatga uchragan odamlar uchun Allohdan yengillik so‘raymanmi?",
+        "Ilgari kelishmovchiligimiz bo‘lgan insonga yordam berishga tayyormanmi?",
+        "O‘zimni sinovga uchragan odamlar bilan taqqoslash o‘rniga, ne'matlarim uchun Allohga shukr qilamanmi?"
+      ]
+    },
+    {
+      "id": "schadenfreude_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "schadenfreude_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Agar kimningdir musibatga uchraganini eshitsangiz, quvonish o‘rniga shunday deng: \"Alloh uning ahvolini yengillashtirsin va meni ham shunday sinovlardan asrasin.\"",
+        "Agar ilgari kelishmovchilik bo‘lgan inson qiyinchilikka duch kelsa, hech bo‘lmaganda u uchun chin dildan duo qiling.",
+        "Har kuni kechqurun ilovaga boshqalarning musibatidan quvonish o‘rniga hamdardlik yoki Allohga shukrni tanlagan bir holatingizni yozib boring."
+      ]
+    },
+    {
+      "id": "schadenfreude_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "schadenfreude_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Boshqalarning musibatidan quvonish — bu boshqa insonning kulfati, xatosi yoki tahqirlanishidan xursand bo‘lishdir.",
+        "Rahm-shafqat va boshqalarning musibatidan quvonish bir-biriga zid fazilatlardir.",
+        "Mo‘min odamlarga hamdardlik qiladi, ularning sinovidan esa quvonmaydi.",
+        "Sinovlar Allohning irodasi bilan keladi va har qanday insonning boshiga tushishi mumkin.",
+        "Rasululloh ﷺ hatto o‘zlariga yomonlik qilgan odamlarga ham rahm-shafqat ko‘rsatganlar va hech qachon boshqalarning musibatidan quvonmaganlar.",
+        "Inson Allohning roziligi uchun qalbini boshqalarning musibatidan quvonishdan qanchalik ko‘proq poklasa, undagi rahm-shafqat, birodarlik muhabbati va odamlarning unga bo‘lgan ishonchi shunchalik ortadi hamda u Parvardigorining rahmati va roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

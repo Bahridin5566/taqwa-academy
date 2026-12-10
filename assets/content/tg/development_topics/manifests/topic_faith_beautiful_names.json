@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_faith_beautiful_names",
+  "type": "topic",
+  "area": "faith",
+  "title": "Номҳо ва сифатҳои зебои Аллоҳ",
+  "sourceLocale": "ru",
+  "locale": "tg",
+  "language": "tg",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 5,
+  "contentFile": "beautiful_names",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

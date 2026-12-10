@@ -1,0 +1,497 @@
+{
+  "lessonId": "topic_life_honest_measure",
+  "title": "Adolatli o‘lchov va tarozi",
+  "subtitle": "Savdo ishonchsiz bo‘lishi mumkin emas. Inson biror tovarni sotib olayotganda, aynan pul to‘lagan miqdor, hajm, vazn, sifat va xususiyatlarni olishni kutadi. Shuning uchun sotuvchining vazifasi faqat so‘z bilan aldamaslikdan iborat emas, balki halol o‘lchash, tortish, sanash va tovarning haqiqiy xususiyatlarini ko‘rsatishdan ham iboratdir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_honest_measure_1",
+      "type": "section",
+      "title": "Adolatli o‘lchov va tarozi"
+    },
+    {
+      "id": "life_honest_measure_2",
+      "type": "mainText",
+      "text": "Savdo ishonchsiz bo‘lishi mumkin emas. Inson biror tovarni sotib olayotganda, aynan pul to‘lagan miqdor, hajm, vazn, sifat va xususiyatlarni olishni kutadi. Shuning uchun sotuvchining vazifasi faqat so‘z bilan aldamaslikdan iborat emas, balki halol o‘lchash, tortish, sanash va tovarning haqiqiy xususiyatlarini ko‘rsatishdan ham iboratdir."
+    },
+    {
+      "id": "life_honest_measure_3",
+      "type": "mainText",
+      "text": "Muammo sotuvchi tovarning vazni, hajmi yoki miqdorini ataylab kamaytirganda, noaniq o‘lchov vositalaridan foydalanganda, mahsulotning haqiqiy xususiyatlarini yashirganda yoki aslida mavjud bo‘lmagan sifatlarni da’vo qilganda yuzaga keladi. Zamonaviy dunyoda bu faqat kilogramm va litrga taalluqli emas. Bu, shuningdek, uzunlik, maydon, quvvat, sig‘im, unumdorlik, tarkib, xizmat muddati, komplektatsiya, qadoq ichidagi mahsulot miqdori va xaridorning qaroriga ta’sir qiladigan boshqa xususiyatlarga ham tegishlidir."
+    },
+    {
+      "id": "life_honest_measure_4",
+      "type": "mainText",
+      "text": "Ba’zan bunday buzilish sezilmas bo‘ladi: qadoq to‘la ko‘rinadi, ammo ichida mahsulot kamroq bo‘ladi; asbob noto‘g‘ri vazn ko‘rsatadi; tovar xususiyatlari reklamada bo‘rttirib ko‘rsatiladi; xizmat hajmi va’da qilinganidan kam bo‘ladi; tovar miqdori noaniq ko‘rsatiladi. Bularning barchasi xaridorning huquqlarini buzishi mumkin."
+    },
+    {
+      "id": "life_honest_measure_5",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim"
+    },
+    {
+      "id": "life_honest_measure_6",
+      "type": "mainText",
+      "text": "Ba’zilar kichik og‘ishning ahamiyati yo‘q, ayniqsa xaridor buni sezmasa, deb hisoblaydi. Boshqalar esa noaniqlikni «hamma shunday qiladi» yoki gap arzimas farq haqida ketmoqda, degan bahona bilan oqlaydi."
+    },
+    {
+      "id": "life_honest_measure_7",
+      "type": "mainText",
+      "text": "Ammo Islom odamlarning mulkiy huquqlarini mablag‘ miqdoridan qat’i nazar hurmat qilishni o‘rgatadi. Savdoga bo‘lgan ishonch aynan sotuvchi berishi shart bo‘lgan narsani kamaytirmasligiga bo‘lgan ishonch asosida quriladi."
+    },
+    {
+      "id": "life_honest_measure_8",
+      "type": "mainText",
+      "text": "Noto‘g‘ri o‘lchov va tarozi odamlarga moddiy zarar yetkazadi, ular o‘rtasidagi ishonchni buzadi, nizolarga sabab bo‘ladi va daromadni harom yoki shubhali qilib qo‘yishi mumkin."
+    },
+    {
+      "id": "life_honest_measure_9",
+      "type": "mainText",
+      "text": "Yechim soz o‘lchov vositalaridan foydalanish, ularning aniqligini muntazam tekshirish, tovarning miqdori va xususiyatlarini halol ko‘rsatish, aniqlangan xatolarni o‘z vaqtida tuzatish va boshqalarning bilmasligidan foydalanib manfaat ko‘rmaslikdan iborat."
+    },
+    {
+      "id": "life_honest_measure_10",
+      "type": "section",
+      "title": "Asosiy fikr"
+    },
+    {
+      "id": "life_honest_measure_11",
+      "type": "mainText",
+      "text": "Har bir sotuvchi xaridorga aynan va’da qilingan va puli olingan narsani topshirishi shart."
+    },
+    {
+      "id": "life_honest_measure_12",
+      "type": "mainText",
+      "text": "Bu faqat vazn va hajmga emas, balki tovar yoki xizmatning barcha o‘lchanadigan xususiyatlariga ham tegishlidir: miqdor, uzunlik, maydon, quvvat, sig‘im, unumdorlik, tarkib, komplektatsiya, xizmat muddati va boshqa muhim xususiyatlar."
+    },
+    {
+      "id": "life_honest_measure_13",
+      "type": "mainText",
+      "text": "Tovar miqdorini ataylab kamaytirish, nosoz yoki qasddan noto‘g‘ri sozlangan o‘lchov vositalaridan foydalanish, mahsulot xususiyatlarini oshirib ko‘rsatish yoki haqiqiy ko‘rsatkichlarni yashirish joiz emas."
+    },
+    {
+      "id": "life_honest_measure_14",
+      "type": "mainText",
+      "text": "Shu bilan birga, inson haqiqatan bilmagan va oqilona tarzda aniqlay olmagan tasodifiy texnik xato yoki nosozlikning o‘zi uni aldamchi qilib qo‘ymaydi. Ammo muammo aniqlangandan keyin u xatoni tuzatishi, haqiqatni aytishi va adolatli yechimga intilishi shart."
+    },
+    {
+      "id": "life_honest_measure_15",
+      "type": "mainText",
+      "text": "Xaridor ham halollikka rioya qilishi shart. U tovarni almashtirmasligi, o‘lchov natijalarini o‘zgartirmasligi, pul to‘lagan miqdoridan ortig‘ini talab qilmasligi yoki boshqalarning xatosidan o‘z foydasi uchun foydalanmasligi kerak."
+    },
+    {
+      "id": "life_honest_measure_16",
+      "type": "mainText",
+      "text": "Shunday qilib, adolatli o‘lchov va tarozi har ikki tomonning huquqlarini himoya qiladi: sotuvchi aynan va’da qilgan narsani beradi, xaridor esa faqat haqiqatan haqqi bo‘lgan narsani talab qiladi."
+    },
+    {
+      "id": "life_honest_measure_17",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_honest_measure_18",
+      "type": "quranEvidence",
+      "text": "Alloh dedi:\n«O‘lchovni to‘liq bering va zarar yetkazuvchilardan bo‘lmang. To‘g‘ri tarozi bilan torting. Odamlarning haqini kamaytirmang va yer yuzida buzg‘unchilik qilib, yomonlik tarqatmang.»\n«Ash-Shuaro» surasi, 26:181–183.",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_measure_19",
+      "type": "mainText",
+      "text": "Bu oyatlar savdoda adolatning umumiy tamoyilini belgilaydi. Ular odamlarning huquqlarini kamaytirishni taqiqlaydi va o‘lchashda aniqlikni talab qiladi. Bu tamoyil faqat vazn va hajmga emas, balki bitimning bir qismi bo‘lgan tovar yoki xizmatning barcha xususiyatlariga ham tatbiq etiladi."
+    },
+    {
+      "id": "life_honest_measure_20",
+      "type": "quranEvidence",
+      "text": "Alloh yana dedi:\n«O‘lchov va tarozidan urib qoluvchilarga halokat bo‘lsin. Ular odamlardan o‘lchab olganlarida to‘liq oladilar, ammo odamlarga o‘lchab yoki tortib berganlarida zarar yetkazadilar.»\n«Al-Mutaffifin» surasi, 83:1–3.",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_measure_21",
+      "type": "mainText",
+      "text": "Bu oyatlar ikki xil mezonni qoralaydi: inson o‘z huquqlarining to‘liq bajarilishini talab qiladi, ammo o‘zi boshqalarning huquqlarini kamaytiradi. Bu xaridor pul to‘lagan narsasidan kam oladigan barcha holatlarga tegishlidir, bu vazn, hajm, miqdor yoki tovarning boshqa muhim xususiyatlari bilan bog‘liq bo‘lishidan qat’i nazar."
+    },
+    {
+      "id": "life_honest_measure_22",
+      "type": "quranEvidence",
+      "text": "Alloh yana dedi:\n«Ey iymon keltirganlar! Bir-biringizning molingizni nohaq yo‘l bilan yemang, balki o‘zaro rozilik asosidagi savdo orqali bo‘lsin.»\n«An-Niso» surasi, 4:29.",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_measure_23",
+      "type": "mainText",
+      "text": "Haqiqiy o‘zaro rozilik faqat har ikki tomon bitim mavzusi aynan nima ekanini bilganida mumkin bo‘ladi. Agar sotuvchi tovar miqdorini ataylab kamaytirsa yoki uning muhim xususiyatlarini buzib ko‘rsatsa, bunday xatti-harakat halol savdoning ma’nosiga zid bo‘ladi."
+    },
+    {
+      "id": "life_honest_measure_24",
+      "type": "section",
+      "title": "Sahih Sunnat nima deydi"
+    },
+    {
+      "id": "life_honest_measure_25",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ bir uyum don yonidan o‘tib qoldilar, qo‘llarini uning ichiga kiritib, namlikni sezib qoldilar. U zot so‘radilar:\n«Bu nima, ey don egasi?»\nU javob berdi:\n«Uni yomg‘ir ho‘lladi, ey Rasululloh.»\nShunda u zot dedilar:\n«Nega uni odamlar ko‘rishi uchun ustiga qo‘ymading? Kim bizni aldasa, u bizdan emas.»\nSahih Muslim (102).",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_measure_26",
+      "type": "mainText",
+      "text": "Garchi bu hadis tovarning yashirin nuqsoni haqida bo‘lsa-da, uning umumiy ma’nosi xaridorni chalg‘itishning barcha usullariga, jumladan tovarning miqdori, vazni, hajmi yoki boshqa muhim xususiyatlarini nohalol ko‘rsatishga ham tegishlidir."
+    },
+    {
+      "id": "life_honest_measure_27",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ yana dedilar:\n«Agar sotuvchi va xaridor rostgo‘y bo‘lsalar va hamma narsani bayon qilsalar, ularning savdosiga baraka beriladi. Agar yashirsalar va yolg‘on gapirsalar, savdolarining barakasi yo‘q qilinadi.»\nSahih al-Buxoriy (2079); Sahih Muslim (1532).",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_measure_28",
+      "type": "mainText",
+      "text": "Bu hadis savdodagi barakani ikki sifat bilan bog‘laydi: rostgo‘ylik va ochiq bayon qilish. Shu sababli sotuvchi faqat tovarning nuqsonlari haqida emas, balki uning barcha muhim xususiyatlari, jumladan miqdori, vazni, hajmi va xaridorning qaroriga ta’sir qiladigan boshqa ko‘rsatkichlari haqida ham halol ma’lumot berishi shart."
+    },
+    {
+      "id": "life_honest_measure_29",
+      "type": "mainText",
+      "text": "Agar o‘lchashdagi xato qasdsiz sodir bo‘lgan va sotuvchi undan haqiqatan bexabar bo‘lgan bo‘lsa, buni avtomatik ravishda ataylab aldash deb hisoblash mumkin emas. Ammo xato aniqlangandan keyin u uni tuzatishi, haqiqatni aytishi va adolatli yechimga intilishi shart."
+    },
+    {
+      "id": "life_honest_measure_30",
+      "type": "mainText",
+      "text": "O‘lchashdagi yo‘l qo‘yiladigan xatoliklar, texnik standartlar, tijorat shartnomalari, o‘lchov vositalarini tekshirish, iste’molchilar huquqlarini himoya qilish, qonunchilik va mulkiy nizolar bilan bog‘liq murakkab masalalarda ishonchli, bilimli olimga va tegishli malakali mutaxassisga murojaat qilish talab etiladi."
+    },
+    {
+      "id": "life_honest_measure_31",
+      "type": "section",
+      "title": "Rasululloh ﷺning sahobalari buni qanday tushunganlar"
+    },
+    {
+      "id": "life_honest_measure_32",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari savdoda adolat o‘lchash va tortishda to‘liq halolliksiz mumkin emasligini tushunganlar. Ular odamlarga haq sifatida tegishli bo‘lgan narsani kamaytirish, hatto xaridor buni darhol sezmasa ham, adolatsizlik ekanini bilganlar."
+    },
+    {
+      "id": "life_honest_measure_33",
+      "type": "mainText",
+      "text": "Hakim ibn Hizam رضي الله عنه Rasululloh ﷺning shunday deganlarini rivoyat qilgan:"
+    },
+    {
+      "id": "life_honest_measure_34",
+      "type": "mainText",
+      "text": "«Agar sotuvchi va xaridor rostgo‘y bo‘lsalar va hamma narsani bayon qilsalar, ularning savdosiga baraka beriladi. Agar yashirsalar va yolg‘on gapirsalar, savdolarining barakasi yo‘q qilinadi.»"
+    },
+    {
+      "id": "life_honest_measure_35",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (2079); Sahih Muslim (1532)."
+    },
+    {
+      "id": "life_honest_measure_36",
+      "type": "mainText",
+      "text": "Sahobalar rostgo‘ylik faqat so‘zlarni emas, balki bitimning o‘zini ham halol bajarishni o‘z ichiga olishini tushunganlar. Agar insonga tovarning muayyan vazni, hajmi, miqdori yoki boshqa muhim xususiyatlari va’da qilingan bo‘lsa, u aynan shularni olishi kerak."
+    },
+    {
+      "id": "life_honest_measure_37",
+      "type": "mainText",
+      "text": "Abu Hurayra رضي الله عنه ham Rasululloh ﷺning uyum ichiga yashirilgan nam donni topib, shunday deganlarini rivoyat qilgan:"
+    },
+    {
+      "id": "life_honest_measure_38",
+      "type": "mainText",
+      "text": "«Nega uni odamlar ko‘rishi uchun ustiga qo‘ymading? Kim bizni aldasa, u bizdan emas.»"
+    },
+    {
+      "id": "life_honest_measure_39",
+      "type": "mainText",
+      "text": "Sahih Muslim (102)."
+    },
+    {
+      "id": "life_honest_measure_40",
+      "type": "mainText",
+      "text": "Bu hadis xaridorni na tovarning tashqi ko‘rinishi, na uning yashirin xususiyatlari, na miqdor, sifat yoki boshqa muhim xususiyatlar haqidagi ma’lumotni buzib ko‘rsatish orqali chalg‘itish mumkin emasligini ko‘rsatadi."
+    },
+    {
+      "id": "life_honest_measure_41",
+      "type": "section",
+      "title": "Olimlar qanday tushuntirganlar"
+    },
+    {
+      "id": "life_honest_measure_42",
+      "type": "mainText",
+      "text": "Imom an-Navaviy «Kim bizni aldasa, u bizdan emas» hadisiga sharh berib, bu hadis musulmonlar o‘rtasidagi munosabatlarda har qanday aldovdan qattiq ogohlantirish ekanini hamda firibgarlik, nuqsonlarni yashirish va odamlarni chalg‘itishning boshqa usullari haromligiga dalolat qilishini yozgan. Qarang: «Sharh Sahih Muslim», 101–102-hadislarga sharh."
+    },
+    {
+      "id": "life_honest_measure_43",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy sotuvchi va xaridorning rostgo‘yligi haqidagi hadisni tushuntirar ekan, savdoning barakasi halollik va unga ta’sir qiladigan ma’lum holatlarni bayon qilish bilan bog‘liq ekanini qayd etgan. Qarang: «Fath al-Boriy», 2079-hadisga sharh."
+    },
+    {
+      "id": "life_honest_measure_44",
+      "type": "mainText",
+      "text": "Bundan sotuvchi bitim shartlarini halol bajarishi va xaridorning huquqlarini na vaznda, na hajmda, na miqdorda va na tovarning boshqa xususiyatlarida kamaytirmasligi shartligi kelib chiqadi. Agar xato qasdsiz sodir bo‘lgan bo‘lsa, u aniqlangandan keyin uni halol va adolatli ravishda tuzatish kerak."
+    },
+    {
+      "id": "life_honest_measure_45",
+      "type": "section",
+      "title": "Sodda tushuntirish"
+    },
+    {
+      "id": "life_honest_measure_46",
+      "type": "mainText",
+      "text": "Ikki sotuvchini tasavvur qiling."
+    },
+    {
+      "id": "life_honest_measure_47",
+      "type": "mainText",
+      "text": "Ikkalasi ham bir xil tovarni sotadi."
+    },
+    {
+      "id": "life_honest_measure_48",
+      "type": "mainText",
+      "text": "Birinchisi xaridor pul to‘lagan miqdordan biroz kamroq olishi uchun tarozini ataylab noto‘g‘ri sozlaydi va hech kim buni sezmaydi, deb umid qiladi."
+    },
+    {
+      "id": "life_honest_measure_49",
+      "type": "mainText",
+      "text": "Ikkinchisi soz uskunadan foydalanadi va uning aniqligini muntazam tekshiradi. Keyinchalik o‘lchov asbobi kutilmaganda buzilgani ma’lum bo‘ladi. Sotuvchi darhol undan foydalanishni to‘xtatadi, xaridorlarga muammo haqida xabar beradi va uning oqibatlarini tuzatishga harakat qiladi."
+    },
+    {
+      "id": "life_honest_measure_50",
+      "type": "mainText",
+      "text": "Tashqi tomondan, har ikki holat ham xaridorning noto‘g‘ri miqdordagi tovarni olishiga olib kelishi mumkin."
+    },
+    {
+      "id": "life_honest_measure_51",
+      "type": "mainText",
+      "text": "Ammo Alloh huzurida ular o‘rtasida asosiy farq bor."
+    },
+    {
+      "id": "life_honest_measure_52",
+      "type": "mainText",
+      "text": "Birinchi holatda inson boshqa birovning huquqini ongli ravishda buzgan."
+    },
+    {
+      "id": "life_honest_measure_53",
+      "type": "mainText",
+      "text": "Ikkinchi holatda xato aldash niyatisiz yuz bergan. U aniqlangandan keyin halollik muammoni yashirishni emas, vaziyatni tuzatishni talab qiladi."
+    },
+    {
+      "id": "life_honest_measure_54",
+      "type": "mainText",
+      "text": "Shuning uchun Islom faqat natijaning o‘zini emas, balki insonning niyatini, bilimini va aniqlangan xatoga bo‘lgan keyingi munosabatini ham baholaydi."
+    },
+    {
+      "id": "life_honest_measure_55",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_honest_measure_56",
+      "type": "mainText",
+      "text": "Sabzavot sotuvchisi tarozilarining aniqligini muntazam tekshiradi va aniqlangan nosozlikni darhol bartaraf etadi."
+    },
+    {
+      "id": "life_honest_measure_57",
+      "type": "mainText",
+      "text": "Do‘kon qadoqning haqiqiy vaznini halol ko‘rsatadi va uni o‘z foydasiga yaxlitlamaydi."
+    },
+    {
+      "id": "life_honest_measure_58",
+      "type": "mainText",
+      "text": "Ishlab chiqaruvchi akkumulyatorning haqiqiy sig‘imini, qurilmaning unumdorligini va boshqa texnik xususiyatlarni sun’iy ravishda oshirib ko‘rsatmasdan ma’lum qiladi."
+    },
+    {
+      "id": "life_honest_measure_59",
+      "type": "mainText",
+      "text": "Internet-do‘kon tovarning haqiqiy komplektatsiyasini ko‘rsatadi va aslida mavjud bo‘lmagan buyumlar ham to‘plamga kiradi, degan taassurot uyg‘otadigan fotosuratlardan foydalanmaydi."
+    },
+    {
+      "id": "life_honest_measure_60",
+      "type": "mainText",
+      "text": "Xizmat ko‘rsatuvchi tomon ishning haqiqiy hajmi, bajarilish muddati va mavjud cheklovlarni oldindan ma’lum qiladi hamda bajara olmaydigan narsani va’da qilmaydi."
+    },
+    {
+      "id": "life_honest_measure_61",
+      "type": "mainText",
+      "text": "Xaridor ham halol yo‘l tutadi: o‘lchov natijalarini o‘zgartirishga urinmaydi, pul to‘laganidan ortiq miqdorni talab qilmaydi va sotuvchining yaqqol xatosidan o‘z foydasi uchun foydalanmaydi."
+    },
+    {
+      "id": "life_honest_measure_62",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_honest_measure_63",
+      "type": "commonMistake",
+      "text": "Xaridor sezmasa, tovarning vazni, hajmi yoki miqdorini biroz kamaytirishni joiz deb hisoblash."
+    },
+    {
+      "id": "life_honest_measure_64",
+      "type": "commonMistake",
+      "text": "Ataylab noaniq yoki nosoz o‘lchov vositalaridan foydalanish."
+    },
+    {
+      "id": "life_honest_measure_65",
+      "type": "commonMistake",
+      "text": "Tovarning texnik xususiyatlarini reklama yoki tavsifda oshirib ko‘rsatish."
+    },
+    {
+      "id": "life_honest_measure_66",
+      "type": "commonMistake",
+      "text": "Xaridor oladigan narsaga mos kelmaydigan komplektatsiyani ko‘rsatish."
+    },
+    {
+      "id": "life_honest_measure_67",
+      "type": "commonMistake",
+      "text": "Kichik qoidabuzarlikning ahamiyati yo‘q, deb hisoblash."
+    },
+    {
+      "id": "life_honest_measure_68",
+      "type": "commonMistake",
+      "text": "Boshqalarning texnik xatosidan o‘z foydasi uchun foydalanish."
+    },
+    {
+      "id": "life_honest_measure_69",
+      "type": "commonMistake",
+      "text": "Yetarli bilimga ega bo‘lmasdan murakkab tijorat nizolari yuzasidan mustaqil ravishda qat’iy diniy yoki huquqiy hukmlar chiqarish."
+    },
+    {
+      "id": "life_honest_measure_70",
+      "type": "section",
+      "title": "O‘zingizni tekshiring"
+    },
+    {
+      "id": "life_honest_measure_71",
+      "type": "questions",
+      "title": "O‘zingizni tekshiring",
+      "text": "Quyidagi savollar haqida o‘ylab ko‘ring.",
+      "items": []
+    },
+    {
+      "id": "life_honest_measure_72",
+      "type": "section",
+      "title": "Men o‘lchov vositalarimning sozligini tekshiryapmanmi?"
+    },
+    {
+      "id": "life_honest_measure_73",
+      "type": "section",
+      "title": "Xaridor aynan pul to‘lagan miqdordagi tovarni olyaptimi?"
+    },
+    {
+      "id": "life_honest_measure_74",
+      "type": "section",
+      "title": "Tovarning tavsifi va xususiyatlari haqiqatga mos keladimi?"
+    },
+    {
+      "id": "life_honest_measure_75",
+      "type": "section",
+      "title": "Men xaridorda tovarning xususiyatlari haqida yolg‘on taassurot uyg‘otmayapmanmi?"
+    },
+    {
+      "id": "life_honest_measure_76",
+      "type": "section",
+      "title": "Xatolarni aniqlaganimdan keyin darhol tuzatyapmanmi?"
+    },
+    {
+      "id": "life_honest_measure_77",
+      "type": "section",
+      "title": "Boshqalarning xatolaridan o‘z foydam uchun foydalanmayapmanmi?"
+    },
+    {
+      "id": "life_honest_measure_78",
+      "type": "mainText",
+      "text": "O‘lchovlar, shartnomalar, qonunchilik yoki mulkiy nizolar bilan bog‘liq murakkab masalalarga duch kelganimda bilimli kishilarga murojaat qilyapmanmi?"
+    },
+    {
+      "id": "life_honest_measure_79",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_honest_measure_80",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Bu hafta davomida quyidagi ishlarni bajarishga harakat qiling.",
+      "items": [
+        "Foydalanilayotgan tarozilar, o‘lchov asboblari va hisob dasturlarining aniqligini tekshiring.",
+        "Tovarlaringiz tavsifini ularning haqiqiy xususiyatlari bilan solishtiring.",
+        "Fotosuratlar, qadoqlash va reklama yolg‘on taassurot uyg‘otmasligiga ishonch hosil qiling.",
+        "Tovarning miqdori, vazni, hajmi yoki xususiyatlarida xato aniqlasangiz, uni kechiktirmasdan tuzating va bu haqda halol xabar bering.",
+        "Har bir ish kunining oxirida o‘zingizdan so‘rang: «Bugun har bir xaridor aynan pul to‘lagan narsasini oldimi?»",
+        "Allohdan sizga halollik, savdoda baraka berishini va odamlarning huquqlarini buzishdan asrashini so‘rang."
+      ]
+    },
+    {
+      "id": "life_honest_measure_81",
+      "type": "section",
+      "title": "Qisqa xulosa"
+    },
+    {
+      "id": "life_honest_measure_82",
+      "type": "mainText",
+      "text": "Yodingizda tuting:"
+    },
+    {
+      "id": "life_honest_measure_83",
+      "type": "mainText",
+      "text": "✔ Adolatli o‘lchov va tarozi har bir musulmonning majburiyatidir."
+    },
+    {
+      "id": "life_honest_measure_84",
+      "type": "mainText",
+      "text": "✔ Bu tamoyil faqat vazn va hajmga emas, balki tovar yoki xizmatning barcha muhim xususiyatlariga ham tegishlidir."
+    },
+    {
+      "id": "life_honest_measure_85",
+      "type": "mainText",
+      "text": "✔ Tovar miqdorini ongli ravishda kamaytirish yoki uning xususiyatlarini buzib ko‘rsatish aldov shakllaridan biridir."
+    },
+    {
+      "id": "life_honest_measure_86",
+      "type": "mainText",
+      "text": "✔ Tasodifiy xatoning o‘zi insonni aldamchi qilib qo‘ymaydi, ammo xato aniqlangandan keyin u halol yo‘l tutishi shart."
+    },
+    {
+      "id": "life_honest_measure_87",
+      "type": "mainText",
+      "text": "✔ Rostgo‘ylik, aniqlik va ochiqlik savdoda barakaga sabab bo‘ladi."
+    },
+    {
+      "id": "life_honest_measure_88",
+      "type": "mainText",
+      "text": "✔ Umumiy tamoyillar adolat, odamlarning mulkiy huquqlarini hurmat qilish va bitim shartlarini vijdonan bajarishdan iborat."
+    },
+    {
+      "id": "life_honest_measure_89",
+      "type": "mainText",
+      "text": "✔ O‘lchashdagi yo‘l qo‘yiladigan xatoliklar, texnik standartlar, tijorat shartnomalari, qonunchilik, iste’molchilar huquqlarini himoya qilish va mulkiy nizolar bilan bog‘liq murakkab masalalarda ishonchli, bilimli olimga va tegishli malakali mutaxassisga murojaat qilish talab etiladi."
+    }
+  ]
+}

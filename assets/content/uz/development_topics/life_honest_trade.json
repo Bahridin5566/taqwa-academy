@@ -1,0 +1,441 @@
+{
+  "lessonId": "topic_life_honest_trade",
+  "title": "Savdoda halollik",
+  "subtitle": "Savdo inson hayotida deyarli har kuni uchraydi. Hatto uning o‘zi hech narsa sotmasa ham, muntazam ravishda xaridor bo‘ladi. Jamiyatdagi ishonch, mol-mulkning saqlanishi, oilalarning xotirjamligi va odamlar o‘rtasidagi munosabatlarning adolatli bo‘lishi sotuvchilar va xaridorlarning halolligiga bog‘liq.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_honest_trade_1",
+      "type": "section",
+      "title": "Savdoda halollik"
+    },
+    {
+      "id": "life_honest_trade_2",
+      "type": "mainText",
+      "text": "Har kuni odamlar nimanidir sotib oladi va sotadi. Ba’zilar do‘konlarda ishlaydi, boshqalar biznes yuritadi, xizmat ko‘rsatadi, internet orqali mahsulot sotadi, ishlab chiqarish yoki vositachilik bilan shug‘ullanadi. Savdo jamiyat hayotining tabiiy bir qismidir. Biroq Islom nafaqat foydaga, balki uning qanday yo‘l bilan qo‘lga kiritilishiga ham e’tibor qaratadi."
+    },
+    {
+      "id": "life_honest_trade_3",
+      "type": "mainText",
+      "text": "Ba’zan inson mahsulotning afzalliklarini biroz bo‘rttirib ko‘rsatishning ahamiyati yo‘q, deb o‘ylaydi. Kimdir xaridor nuqsonni o‘zi payqamagan bo‘lsa, bu haqda aytish shart emas, deb hisoblaydi. Boshqasi esa aldovni: «Hamma shunday qiladi», degan so‘zlar bilan oqlaydi. Asta-sekin bunday odatlar taqvoni susaytiradi, odamlar o‘rtasidagi ishonchni buzadi va mol-mulkni barakadan mahrum qiladi."
+    },
+    {
+      "id": "life_honest_trade_4",
+      "type": "mainText",
+      "text": "Shuning uchun har bir musulmon savdoda halollik nima sababdan Allohga ibodatning bir qismi ekanini, u odamlarning huquqlarini qanday himoya qilishini va o‘z bitimlarining pokligini qanday saqlashni tushunishi foydalidir."
+    },
+    {
+      "id": "life_honest_trade_5",
+      "type": "section",
+      "title": "Nega bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_honest_trade_6",
+      "type": "introduction",
+      "text": "Savdo inson hayotida deyarli har kuni uchraydi. Hatto uning o‘zi hech narsa sotmasa ham, muntazam ravishda xaridor bo‘ladi. Jamiyatdagi ishonch, mol-mulkning saqlanishi, oilalarning xotirjamligi va odamlar o‘rtasidagi munosabatlarning adolatli bo‘lishi sotuvchilar va xaridorlarning halolligiga bog‘liq."
+    },
+    {
+      "id": "life_honest_trade_7",
+      "type": "introduction",
+      "text": "Bu mavzuni o‘rganish nafaqat ochiq-oydin aldovdan saqlanishga yordam beradi, balki rostgo‘ylik, mas’uliyat, boshqalarning mol-mulkiga hurmat va Alloh odamlar ko‘rmaydigan narsalarni ham bilishini anglashni tarbiyalaydi."
+    },
+    {
+      "id": "life_honest_trade_8",
+      "type": "introduction",
+      "text": "Bu bilimlar, shuningdek, haqiqiy aldovni odatiy reklamadan, xaridorni joiz tarzda ishontirishni harom yolg‘ondan, oqilona tijorat sirini esa mahsulotning muhim nuqsonlarini yashirishdan ajratishga yordam beradi."
+    },
+    {
+      "id": "life_honest_trade_9",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_honest_trade_10",
+      "type": "mainText",
+      "text": "Savdoda halollik mahsulot yoki xizmat haqida haqiqatni aytish, kelishuvlarga rioya qilish, odamlarning huquqlarini buzmaslik hamda foyda uchun yolg‘on, firibgarlik yoki adolatsizlikdan foydalanmaslikni anglatadi."
+    },
+    {
+      "id": "life_honest_trade_11",
+      "type": "mainText",
+      "text": "Joiz mahsulot sotishning o‘zi yetarli emas. Bitimning o‘zi ham halol tarzda amalga oshirilishi muhim."
+    },
+    {
+      "id": "life_honest_trade_12",
+      "type": "mainText",
+      "text": "Ba’zan mahsulotning o‘zi joiz bo‘ladi, biroq uni sotish usuli gunohga sabab bo‘ladi."
+    },
+    {
+      "id": "life_honest_trade_13",
+      "type": "mainText",
+      "text": "Masalan, inson soz mahsulotni sotadi, ammo uning jiddiy nuqsonini ataylab yashiradi. Yoki mahsulotda mavjud bo‘lmagan xususiyatlarni va’da qiladi. Yoki mahsulotning sifati haqida ataylab yolg‘on tasavvur hosil qiladi."
+    },
+    {
+      "id": "life_honest_trade_14",
+      "type": "mainText",
+      "text": "Boshqa tomondan, ba’zan inson mahsulotni halol tarzda tavsiflaydi, ma’lum bo‘lgan barcha nuqsonlardan ogohlantiradi va xaridorga ongli ravishda qaror qabul qilish imkonini beradi. Bunday savdo Islom axloqiga muvofiqdir."
+    },
+    {
+      "id": "life_honest_trade_15",
+      "type": "mainText",
+      "text": "Shuning uchun uch narsani bir-biridan farqlash foydalidir."
+    },
+    {
+      "id": "life_honest_trade_16",
+      "type": "mainText",
+      "text": "Birinchisi — mahsulot yoki xizmatning o‘zi."
+    },
+    {
+      "id": "life_honest_trade_17",
+      "type": "mainText",
+      "text": "Ikkinchisi — bitim tuzish usuli."
+    },
+    {
+      "id": "life_honest_trade_18",
+      "type": "mainText",
+      "text": "Uchinchisi — bitim ishtirokchilarining xulq-atvori."
+    },
+    {
+      "id": "life_honest_trade_19",
+      "type": "mainText",
+      "text": "Bunday farqlash joiz narsani harom deb e’lon qilmasdan va aldovni faqat foyda keltirgani uchun oqlamasdan, vaziyatga adolat bilan yondashishga yordam beradi."
+    },
+    {
+      "id": "life_honest_trade_20",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_honest_trade_21",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«...Odamlarning narsalarini kamaytirmang va yer yuzida buzg‘unchilik qilib, fasod tarqatmang.»\n«Al-A’rof» surasi, 7:85.",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_trade_22",
+      "type": "mainText",
+      "text": "Bu oyat odamlarning mulkiy huquqlarini buzish Alloh harom qilgan adolatsizlik ekanini eslatadi."
+    },
+    {
+      "id": "life_honest_trade_23",
+      "type": "quranEvidence",
+      "text": "Alloh yana aytdi:\n«O‘lchovdan urib qoluvchilarga vayl bo‘lsin! Ular odamlardan o‘lchab olganlarida to‘la oladilar, ammo odamlarga o‘lchab yoki tortib berganlarida, kam beradilar.»\n«Al-Mutaffifin» surasi, 83:1–3.",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_trade_24",
+      "type": "mainText",
+      "text": "Bu oyatlar savdodagi har qanday adolatsizlikni, uning miqdori qanday bo‘lishidan qat’i nazar, qoralaydi."
+    },
+    {
+      "id": "life_honest_trade_25",
+      "type": "quranEvidence",
+      "text": "Alloh yana aytdi:\n«...Ahdga vafo qiling. Albatta, ahd haqida so‘raladi.»\n«Al-Isro» surasi, 17:34.",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_trade_26",
+      "type": "mainText",
+      "text": "Musulmon Alloh oldida bergan va’dalari va tuzgan kelishuvlari uchun javobgardir."
+    },
+    {
+      "id": "life_honest_trade_27",
+      "type": "section",
+      "title": "Sahih Sunnat nima deydi"
+    },
+    {
+      "id": "life_honest_trade_28",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ bir kuni bir uyum don yonidan o‘tayotgan edilar. Qo‘llarini uning ichiga tiqdilar va namlikni sezib qoldilar. Sotuvchidan so‘radilar:\n«Bu nima?»\nU javob berdi:\n«Uni yomg‘ir ho‘lladi, ey Allohning Rasuli.»\nShunda Payg‘ambar ﷺ dedilar:\n«Nega uni odamlar ko‘rishi uchun ustiga qo‘ymading? Kim bizni aldasa, bizdan emas.»\nSahih Muslim (102).",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_trade_29",
+      "type": "mainText",
+      "text": "Bu hadis mahsulotning muhim nuqsonini yashirish aldov ekanini ko‘rsatadi."
+    },
+    {
+      "id": "life_honest_trade_30",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ yana dedilar:\n«Rostgo‘y va ishonchli savdogar payg‘ambarlar, siddiq zotlar va shahidlar bilan birga bo‘ladi.»\nSunan at-Termiziy (1209). Hadis bir qator ulamolar, jumladan, shayx al-Alboniy tomonidan yaxshi (hasan) deb baholangan.",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_trade_31",
+      "type": "mainText",
+      "text": "Bu hadis halol savdoning yuksak fazilatini ko‘rsatadi."
+    },
+    {
+      "id": "life_honest_trade_32",
+      "type": "hadithEvidence",
+      "text": "Boshqa bir sahih hadisda Rasululloh ﷺ dedilar:\n«Xaridor va sotuvchi ajralib ketmagunlaricha tanlash huquqiga egadirlar. Agar ular rostgo‘y bo‘lib, hamma narsani ochiq tushuntirsalar, bitimlariga baraka beriladi. Agar yashirsalar va yolg‘on gapirsalar, bitimlarining barakasi yo‘q qilinadi.»\nSahih al-Buxoriy (2079); Sahih Muslim (1532).",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_trade_33",
+      "type": "mainText",
+      "text": "Demak, baraka nafaqat foydaning miqdoriga, balki bitim ishtirokchilarining halolligiga ham bog‘liq."
+    },
+    {
+      "id": "life_honest_trade_34",
+      "type": "mainText",
+      "text": "Agar zamonaviy shartnomalar, marketpleyslar, elektron tijorat, intellektual mulk, bank vositalari, soliqlar, korporativ munosabatlar yoki qonunchilik bilan bog‘liq murakkab savollar yuzaga kelsa, ishonchli va ilmli olim hamda tegishli soha mutaxassisiga murojaat qilish lozim."
+    },
+    {
+      "id": "life_honest_trade_35",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar"
+    },
+    {
+      "id": "life_honest_trade_36",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari savdoda halollik taqvoning bir qismi ekanini tushunganlar. Ular odamlar hech narsani payqamasligi mumkin bo‘lgan holatlarda ham Alloh oldidagi javobgarlikdan qo‘rqib, adolatsizlikdan saqlanishga intilganlar."
+    },
+    {
+      "id": "life_honest_trade_37",
+      "type": "mainText",
+      "text": "Rivoyat qilinishicha, Abdulloh ibn Umar رضي الله عنه mulkiy masalalarda juda ehtiyotkor bo‘lgan va shubhali foydaga olib kelishi mumkin bo‘lgan har qanday narsadan saqlangan. Uning munosabati sahobalarning o‘z mol-mulkini pok saqlashga bo‘lgan intilishini ko‘rsatadi."
+    },
+    {
+      "id": "life_honest_trade_38",
+      "type": "mainText",
+      "text": "Shuningdek, sahobalar kelishuvlarni bajarishga jiddiy munosabatda bo‘lganlari va odamlarning huquqlariga rioya qilishni Alloh oldidagi majburiyat deb bilganlari ma’lum."
+    },
+    {
+      "id": "life_honest_trade_39",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar"
+    },
+    {
+      "id": "life_honest_trade_40",
+      "type": "mainText",
+      "text": "Imom an-Navaviy sotuvchi va xaridorning rostgo‘yligi haqidagi hadisni sharhlar ekan, bitimning barakasi rostgo‘ylik va mahsulot nuqsonlarini ochiq bayon qilish bilan bog‘liq ekanini, yolg‘on va yashirish esa barakaning yo‘qolishiga sabab bo‘lishini tushuntirgan. Qarang: «Sharh Sahih Muslim», 1532-hadis sharhi."
+    },
+    {
+      "id": "life_honest_trade_41",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy ham ushbu hadisni «Fath al-Boriy» asarida sharhlar ekan, sotuvchining vazifasi o‘ziga ma’lum bo‘lgan mahsulot nuqsonlarini yashirmaslik ekanini, chunki bu musulmonlarga nisbatan xolislik jumlasidan bo‘lishini bayon qilgan."
+    },
+    {
+      "id": "life_honest_trade_42",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_honest_trade_43",
+      "type": "mainText",
+      "text": "Ikki sotuvchini tasavvur qiling."
+    },
+    {
+      "id": "life_honest_trade_44",
+      "type": "mainText",
+      "text": "Ikkalasi ham bir xil mahsulotni bir xil narxda sotadi."
+    },
+    {
+      "id": "life_honest_trade_45",
+      "type": "mainText",
+      "text": "Birinchisi halol aytadi:"
+    },
+    {
+      "id": "life_honest_trade_46",
+      "type": "mainText",
+      "text": "«Mana bu yerda kichik tirnalgan joy bor. U mahsulotning ishlashiga ta’sir qilmaydi.»"
+    },
+    {
+      "id": "life_honest_trade_47",
+      "type": "mainText",
+      "text": "Xaridor barcha ma’lumotni biladi va mustaqil ravishda qaror qabul qiladi."
+    },
+    {
+      "id": "life_honest_trade_48",
+      "type": "mainText",
+      "text": "Ikkinchisi esa ayni shu nuqsonni ataylab yashiradi."
+    },
+    {
+      "id": "life_honest_trade_49",
+      "type": "mainText",
+      "text": "Xariddan keyin xaridor muammoni aniqlaydi va o‘zini aldangan deb his qiladi."
+    },
+    {
+      "id": "life_honest_trade_50",
+      "type": "mainText",
+      "text": "Mahsulot bir xil."
+    },
+    {
+      "id": "life_honest_trade_51",
+      "type": "mainText",
+      "text": "Narx bir xil."
+    },
+    {
+      "id": "life_honest_trade_52",
+      "type": "mainText",
+      "text": "Farq halollikdadir."
+    },
+    {
+      "id": "life_honest_trade_53",
+      "type": "mainText",
+      "text": "Bitim barakali bo‘lish-bo‘lmasligini aynan shu belgilaydi."
+    },
+    {
+      "id": "life_honest_trade_54",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_honest_trade_55",
+      "type": "mainText",
+      "text": "Xaridor tasodifan sotuvchiga kerakli miqdordan ortiq pul o‘tkazadi. Sotuvchi xatoni payqaydi va ortiqcha mablag‘ni darhol qaytaradi."
+    },
+    {
+      "id": "life_honest_trade_56",
+      "type": "mainText",
+      "text": "Internet-do‘kon xaridorlarni chalg‘itishi mumkin bo‘lgan begona reklama suratlari o‘rniga mahsulotning haqiqiy suratlarini joylashtiradi."
+    },
+    {
+      "id": "life_honest_trade_57",
+      "type": "mainText",
+      "text": "Ijrochi buyurtmani va’da qilingan muddatda bajara olmasligini tushunadi. U behuda va’dalar berish o‘rniga buyurtmachini oldindan ogohlantiradi va yangi yechim taklif qiladi."
+    },
+    {
+      "id": "life_honest_trade_58",
+      "type": "mainText",
+      "text": "Yetkazib beruvchi mahsulot jo‘natilganidan keyin ishlab chiqarish nuqsonini aniqlaydi. U bu haqda xaridorga xabar beradi va vaziyatni hal qilishning mumkin bo‘lgan yo‘llarini taklif qiladi."
+    },
+    {
+      "id": "life_honest_trade_59",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_honest_trade_60",
+      "type": "commonMistake",
+      "text": "Mahsulotning ma’lum nuqsonlarini yashirish."
+    },
+    {
+      "id": "life_honest_trade_61",
+      "type": "commonMistake",
+      "text": "Oldindan bajarishning imkoni yo‘qligi ma’lum bo‘lgan va’dalarni berish."
+    },
+    {
+      "id": "life_honest_trade_62",
+      "type": "commonMistake",
+      "text": "Yolg‘on sharhlar, soxta suratlar yoki mahsulotning mavjud bo‘lmagan xususiyatlaridan foydalanish."
+    },
+    {
+      "id": "life_honest_trade_63",
+      "type": "commonMistake",
+      "text": "Xaridorga bosim o‘tkazib, uni shoshilinch qaror qabul qilishga majburlash."
+    },
+    {
+      "id": "life_honest_trade_64",
+      "type": "commonMistake",
+      "text": "Foyda uchun aytilgan kichik yolg‘onning ahamiyati yo‘q, deb hisoblash."
+    },
+    {
+      "id": "life_honest_trade_65",
+      "type": "commonMistake",
+      "text": "Insonning halolligi haqida faqat biznesining tashqi muvaffaqiyatiga qarab hukm chiqarish."
+    },
+    {
+      "id": "life_honest_trade_66",
+      "type": "section",
+      "title": "O‘zingizni tekshiring"
+    },
+    {
+      "id": "life_honest_trade_67",
+      "type": "questions",
+      "title": "O‘zingizni tekshiring",
+      "text": "Quyidagi savollar ustida o‘ylab ko‘ring.",
+      "items": []
+    },
+    {
+      "id": "life_honest_trade_68",
+      "type": "section",
+      "title": "Men xaridorlarga doimo haqiqatni aytamanmi?"
+    },
+    {
+      "id": "life_honest_trade_69",
+      "type": "section",
+      "title": "Men boshqa tomonning qaroriga ta’sir qilishi mumkin bo‘lgan ma’lumotni yashirmayapmanmi?"
+    },
+    {
+      "id": "life_honest_trade_70",
+      "type": "section",
+      "title": "Bergan va’dalarimni bajaryapmanmi?"
+    },
+    {
+      "id": "life_honest_trade_71",
+      "type": "mainText",
+      "text": "Agar sotuvchi menga men boshqalarga qilayotganim kabi munosabatda bo‘lsa, bu mahsulotni sotib olishga rozi bo‘larmidim?"
+    },
+    {
+      "id": "life_honest_trade_72",
+      "type": "section",
+      "title": "Odamlar hech narsani payqamagan taqdirda ham Alloh hamma narsani bilishini eslaymanmi?"
+    },
+    {
+      "id": "life_honest_trade_73",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_honest_trade_74",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Ushbu hafta davomida quyidagi amallarni bajarishga harakat qiling.",
+      "items": [
+        "Har bir bitimdan oldin o‘zingizdan so‘rang: «Agar men boshqa tomonning o‘rnida bo‘lganimda, bu bitimni halol deb hisoblagan bo‘larmidim?»",
+        "Mahsulot yoki xizmatlaringiz tavsifini tekshirib chiqing va odamlarni chalg‘itishi mumkin bo‘lgan barcha narsalarni olib tashlang.",
+        "Agar avval mahsulotning ma’lum nuqsonini yashirgan yoki xatoga yo‘l qo‘ygan bo‘lsangiz, vaziyatni imkon qadar tuzatishga harakat qiling.",
+        "Har kuni o‘zingizga odamlarning ishonchi yillar davomida qozonilishi, ammo juda tez yo‘qotilishini eslatib turing.",
+        "Allohdan bitimlaringizni halol, pok va barakali qilishini so‘rang."
+      ]
+    },
+    {
+      "id": "life_honest_trade_75",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_honest_trade_76",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Yodingizda tuting:",
+      "items": [
+        "Halollik — Islomiy savdoning asosidir.",
+        "Rostgo‘ylik baraka keltiradi, yolg‘on esa undan mahrum qiladi.",
+        "Mahsulotning joizligi uni nohalol usulda sotishni oqlamaydi.",
+        "Odamlarning huquqlariga rioya qilish Alloh oldidagi majburiyatdir.",
+        "Murakkab moliyaviy-huquqiy masalalar ishonchli va ilmli olim hamda tegishli soha mutaxassisiga murojaat qilishni talab qiladi.",
+        "Mo‘min nafaqat foyda olishga, balki, avvalo, halollik, adolat va odamlarning ishonchi orqali Allohning roziligiga erishishga intiladi."
+      ]
+    }
+  ]
+}

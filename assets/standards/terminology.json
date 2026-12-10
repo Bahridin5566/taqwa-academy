@@ -1,0 +1,771 @@
+{
+  "schemaVersion": 1,
+  "statusLegend": {
+    "approved": "Locked normative form — apply in new and revised content",
+    "editoriallyApproved": "Editorial/linguistic rule — no scholar sign-off required",
+    "requiresReligiousReview": "Do not enforce legal/theological wording until scholar approval",
+    "pendingArchitecture": "Policy agreed; technical wiring not complete",
+    "legacy": "Current runtime only; do not use as template for new content"
+  },
+  "masterLanguagePolicy": {
+    "status": "approved",
+    "uiSourceLocale": "tg",
+    "educationalContentSourceLocale": "ru",
+    "literalTranslationForbidden": true,
+    "independentLocaleEditingRequired": true
+  },
+  "terms": [
+    {
+      "conceptId": "allah",
+      "status": "approved",
+      "arabic": "الله",
+      "tg": "Аллоҳ",
+      "ru": "Аллах",
+      "en": "Allah",
+      "uz": "Alloh",
+      "allowedVariants": {
+        "tg": ["Аллоҳи Таоло"],
+        "uz": ["Alloh taolo"]
+      },
+      "forbiddenVariants": {
+        "tg": ["Алла"],
+        "ru": ["Алах"]
+      },
+      "contextNotes": {
+        "all": "Divine name; never translate"
+      }
+    },
+    {
+      "conceptId": "messenger",
+      "status": "approved",
+      "arabic": "رسول الله ﷺ",
+      "tg": "Расули Худо ﷺ",
+      "ru": "Посланник Аллаха ﷺ",
+      "en": "Messenger of Allah ﷺ",
+      "uz": "Rasululloh ﷺ",
+      "allowedVariants": {
+        "en": ["Prophet Muhammad ﷺ"]
+      },
+      "forbiddenVariants": {
+        "all": ["First mention without ﷺ in educational content"]
+      },
+      "contextNotes": {
+        "all": "Attach ﷺ on first mention per lesson"
+      }
+    },
+    {
+      "conceptId": "quran",
+      "status": "approved",
+      "arabic": "القرآن",
+      "tg": "Қуръон",
+      "ru": "Коран",
+      "en": "Qur'an",
+      "uz": "Qur'on",
+      "allowedVariants": {
+        "en": ["Quran"]
+      },
+      "forbiddenVariants": {
+        "all": ["Mixed spellings within one resource"]
+      },
+      "contextNotes": {
+        "all": "Book title; ayah translations require separate quran_translation concept"
+      }
+    },
+    {
+      "conceptId": "quran_translation",
+      "status": "requiresReligiousReview",
+      "tg": null,
+      "ru": null,
+      "en": null,
+      "uz": null,
+      "allowedVariants": {},
+      "forbiddenVariants": {},
+      "contextNotes": {
+        "all": "No canonical four-locale ayah edition locked; see DECISIONS_PENDING P-3"
+      }
+    },
+    {
+      "conceptId": "sunnah",
+      "status": "approved",
+      "arabic": "السنة",
+      "tg": "Суннат",
+      "ru": "сунна",
+      "en": "Sunnah",
+      "uz": "sunnat",
+      "allowedVariants": {},
+      "forbiddenVariants": {
+        "uz": ["sunna"]
+      },
+      "contextNotes": {
+        "all": "General tradition; distinct from legal sunnah categories"
+      }
+    },
+    {
+      "conceptId": "hadith",
+      "status": "approved",
+      "arabic": "الحديث",
+      "tg": "ҳадис",
+      "ru": "хадис",
+      "en": "hadith",
+      "uz": "hadis",
+      "allowedVariants": {},
+      "forbiddenVariants": {},
+      "contextNotes": {
+        "all": "Capitalize at block start when sentence-initial"
+      }
+    },
+    {
+      "conceptId": "islam",
+      "status": "approved",
+      "arabic": "الإسلام",
+      "tg": "Ислом",
+      "ru": "Ислам",
+      "en": "Islam",
+      "uz": "Islom",
+      "allowedVariants": {},
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "iman",
+      "status": "approved",
+      "arabic": "الإيمان",
+      "tg": "имон",
+      "ru": "иман",
+      "en": "iman",
+      "uz": "imon",
+      "allowedVariants": {
+        "en": ["faith"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "aqidah",
+      "status": "approved",
+      "arabic": "العقيدة",
+      "tg": "ақида",
+      "ru": "акыда",
+      "en": "aqidah",
+      "uz": "aqida",
+      "allowedVariants": {},
+      "forbiddenVariants": {},
+      "contextNotes": {
+        "all": "Creed topics only"
+      }
+    },
+    {
+      "conceptId": "taqwa",
+      "status": "approved",
+      "arabic": "التقوى",
+      "tg": "такво",
+      "ru": "таква",
+      "en": "taqwa",
+      "uz": "taqvo",
+      "allowedVariants": {},
+      "forbiddenVariants": {
+        "all": ["Translating brand name Taqwa Academy"]
+      },
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "ihsan",
+      "status": "approved",
+      "arabic": "الإحسان",
+      "tg": "ихсон",
+      "ru": "ихсан",
+      "en": "ihsan",
+      "uz": "ihson",
+      "allowedVariants": {
+        "en": ["excellence"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "akhlaq",
+      "status": "editoriallyApproved",
+      "arabic": "الأخلاق",
+      "tg": "Ахлоқ",
+      "ru": "ахлоқ",
+      "en": "character",
+      "uz": "axloq",
+      "allowedVariants": {
+        "en": ["ethics"]
+      },
+      "forbiddenVariants": {
+        "tg": ["Using хулқ for section/nav labels"]
+      },
+      "contextNotes": {
+        "all": "Direction, discipline, section, program area — not interchangeable with khulq"
+      }
+    },
+    {
+      "conceptId": "khulq",
+      "status": "editoriallyApproved",
+      "arabic": "الخلق",
+      "tg": "Хулқ",
+      "ru": "характер",
+      "en": "character trait",
+      "uz": "xulq",
+      "allowedVariants": {
+        "tg": ["хулқи нек", "хулқи бад"],
+        "ru": ["нрав", "характер человека"]
+      },
+      "forbiddenVariants": {
+        "tg": ["Using Ахлоқ for individual moral quality"]
+      },
+      "contextNotes": {
+        "all": "Specific moral quality or person's character — not section labels"
+      }
+    },
+    {
+      "conceptId": "nafs",
+      "status": "approved",
+      "arabic": "النفس",
+      "tg": "нафс",
+      "ru": "нафс",
+      "en": "nafs",
+      "uz": "nafs",
+      "allowedVariants": {
+        "ru": ["душа"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {
+        "ru": "душа allowed as one-time gloss"
+      }
+    },
+    {
+      "conceptId": "qalb",
+      "status": "approved",
+      "arabic": "القلب",
+      "tg": "қалб",
+      "ru": "сердце",
+      "en": "qalb",
+      "uz": "qalb",
+      "allowedVariants": {
+        "en": ["heart"],
+        "ru": ["қалб"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "fard",
+      "status": "approved",
+      "arabic": "فرض",
+      "tg": "фарз",
+      "ru": "фард",
+      "en": "Fard",
+      "uz": "farz",
+      "allowedVariants": {},
+      "forbiddenVariants": {
+        "tg": ["фард"]
+      },
+      "contextNotes": {
+        "all": "Spelling approved; legal definition vs wajib requires religious review"
+      }
+    },
+    {
+      "conceptId": "wajib",
+      "status": "requiresReligiousReview",
+      "arabic": "واجب",
+      "tg": "воҷиб",
+      "ru": "ваджиб",
+      "en": "Wajib",
+      "uz": "vojib",
+      "allowedVariants": {},
+      "forbiddenVariants": {
+        "tg": ["вожиб"]
+      },
+      "contextNotes": {
+        "all": "Spelling forms listed; juristic distinction from fard not locked — DECISIONS_PENDING P-4"
+      }
+    },
+    {
+      "conceptId": "sunnah_muakkadah",
+      "status": "approved",
+      "arabic": "سنة مؤكدة",
+      "tg": "суннати муаккада",
+      "ru": "сунна муаккада",
+      "en": "Sunnah Mu\u2019akkadah",
+      "uz": "sunnati muakkada",
+      "allowedVariants": {},
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "sunnah_ghayr_muakkadah",
+      "status": "approved",
+      "arabic": "سنة غير مؤكدة",
+      "tg": "суннати ғайри муаккада",
+      "ru": "сунна гайр муаккада",
+      "en": "Sunnah Ghayr Mu\u2019akkadah",
+      "uz": "sunnati g'ayri muakkada",
+      "allowedVariants": {},
+      "forbiddenVariants": {
+        "en": ["Sunnah Ghayr-Mu'akkadah", "Sunnah ghayr muakkadah"],
+        "uz": ["sunnati gayri muakkada"]
+      },
+      "contextNotes": {
+        "all": "Typography approved Stage 5B; wording on omitting this sunnah requires religious review"
+      }
+    },
+    {
+      "conceptId": "nafl",
+      "status": "approved",
+      "arabic": "نفل",
+      "tg": "нафл",
+      "ru": "нафль",
+      "en": "Nafl",
+      "uz": "nafl",
+      "allowedVariants": {},
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "witr",
+      "status": "requiresReligiousReview",
+      "arabic": "وتر",
+      "tg": "витр",
+      "ru": "витр",
+      "en": "Witr",
+      "uz": "Vitr",
+      "allowedVariants": {
+        "tg": ["намози витр"]
+      },
+      "forbiddenVariants": {
+        "all": ["Declaring wajib/fard without scholar approval"]
+      },
+      "contextNotes": {
+        "all": "Legal category conflict overview vs course — DECISIONS_PENDING P-1; do not harmonize"
+      }
+    },
+    {
+      "conceptId": "pillar_of_prayer",
+      "status": "requiresReligiousReview",
+      "arabic": null,
+      "tg": null,
+      "ru": null,
+      "en": null,
+      "uz": null,
+      "allowedVariants": {},
+      "forbiddenVariants": {},
+      "contextNotes": {
+        "all": "«Столп религии» vs «столп Ислама» etc. — DECISIONS_PENDING P-2"
+      }
+    },
+    {
+      "conceptId": "rakah",
+      "status": "approved",
+      "arabic": "ركعة",
+      "tg": "ракат",
+      "ru": "ракаат",
+      "en": "rak'ah",
+      "uz": "rakat",
+      "allowedVariants": {
+        "tg": ["ракатҳо"],
+        "en": ["rak'ahs"],
+        "uz": ["rakatlar"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "hanafi_madhhab",
+      "status": "editoriallyApproved",
+      "arabic": "المذهب الحنفي",
+      "tg": "мазҳаби ҳанафӣ",
+      "ru": "ханафитский мазхаб",
+      "en": "Hanafi school",
+      "uz": "hanafiy mazhab",
+      "allowedVariants": {
+        "en": ["Hanafi madhhab"],
+        "ru": ["мазхабу ханифи"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {
+        "en": "Hanafi school in user-facing UI; Hanafi madhhab in metadata and academic citations",
+        "ru": "мазхабу ханифи allowed in classical citation only"
+      }
+    },
+    {
+      "conceptId": "taharah",
+      "status": "approved",
+      "arabic": "الطهارة",
+      "tg": "таҳорат",
+      "ru": "тахарат",
+      "en": "taharah",
+      "uz": "tahorat",
+      "allowedVariants": {
+        "ru": ["очищение"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "wudu",
+      "status": "approved",
+      "arabic": "الوضوء",
+      "tg": "вузу",
+      "ru": "вуду",
+      "en": "wudu",
+      "uz": "tahorat",
+      "allowedVariants": {
+        "ru": ["омовение"]
+      },
+      "forbiddenVariants": {
+        "uz": ["tahorat when context is ghusl"]
+      },
+      "contextNotes": {
+        "uz": "tahorat only for ablution context"
+      }
+    },
+    {
+      "conceptId": "ghusl",
+      "status": "approved",
+      "arabic": "الغسل",
+      "tg": "ғусл",
+      "ru": "гусль",
+      "en": "ghusl",
+      "uz": "g'usl",
+      "allowedVariants": {
+        "ru": ["полное омовение"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "niyyah",
+      "status": "approved",
+      "arabic": "النية",
+      "tg": "нийат",
+      "ru": "нийат",
+      "en": "niyyah",
+      "uz": "niyat",
+      "allowedVariants": {
+        "ru": ["намерение"],
+        "en": ["intention"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "khushu",
+      "status": "approved",
+      "arabic": "الخشوع",
+      "tg": "хушӯъ",
+      "ru": "хушу",
+      "en": "khushu",
+      "uz": "xushu",
+      "allowedVariants": {
+        "tg": ["хушуъ"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "tawbah",
+      "status": "approved",
+      "arabic": "التوبة",
+      "tg": "тавба",
+      "ru": "тавба",
+      "en": "tawbah",
+      "uz": "tavba",
+      "allowedVariants": {
+        "ru": ["покаяние"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "ikhlas",
+      "status": "approved",
+      "arabic": "الإخلاص",
+      "tg": "ихлос",
+      "ru": "ихлас",
+      "en": "ikhlas",
+      "uz": "ixlos",
+      "allowedVariants": {
+        "ru": ["искренность"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "sabr",
+      "status": "approved",
+      "arabic": "الصبر",
+      "tg": "Сабр",
+      "ru": "сабр",
+      "en": "sabr",
+      "uz": "Sabr",
+      "allowedVariants": {},
+      "forbiddenVariants": {
+        "ru": ["терпение as sole term in educational body"]
+      },
+      "contextNotes": {
+        "all": "Topic name; virtue — not generic «patience» only in ru lessons"
+      }
+    },
+    {
+      "conceptId": "shukr",
+      "status": "approved",
+      "arabic": "الشكر",
+      "tg": "шукр",
+      "ru": "шукр",
+      "en": "shukr",
+      "uz": "shukr",
+      "allowedVariants": {
+        "ru": ["благодарность"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "tawakkul",
+      "status": "approved",
+      "arabic": "التوكل",
+      "tg": "таваккул",
+      "ru": "таваккуль",
+      "en": "tawakkul",
+      "uz": "tawakkul",
+      "allowedVariants": {},
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "rida",
+      "status": "approved",
+      "arabic": "الرضا",
+      "tg": "Ризо",
+      "ru": "ризо",
+      "en": "rida",
+      "uz": "rizo",
+      "allowedVariants": {
+        "ru": ["довольство"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "hilm",
+      "status": "approved",
+      "arabic": "الحلم",
+      "tg": "Ҳилм",
+      "ru": "хильм",
+      "en": "hilm",
+      "uz": "hilm",
+      "allowedVariants": {
+        "ru": ["кротость"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "riya",
+      "status": "approved",
+      "arabic": "الرياء",
+      "tg": "риё",
+      "ru": "рийа",
+      "en": "riya",
+      "uz": "riyo",
+      "allowedVariants": {
+        "ru": ["показуха"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "kibr",
+      "status": "approved",
+      "arabic": "الكبر",
+      "tg": "кибр",
+      "ru": "кибр",
+      "en": "kibr",
+      "uz": "kibr",
+      "allowedVariants": {
+        "ru": ["гордыня"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "hasad",
+      "status": "approved",
+      "arabic": "الحسد",
+      "tg": "ҳасад",
+      "ru": "хасад",
+      "en": "hasad",
+      "uz": "hasad",
+      "allowedVariants": {
+        "ru": ["зависть"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "dhikr",
+      "status": "approved",
+      "arabic": "الذكر",
+      "tg": "зикр",
+      "ru": "зикр",
+      "en": "dhikr",
+      "uz": "zikr",
+      "allowedVariants": {
+        "en": ["remembrance"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "dua",
+      "status": "approved",
+      "arabic": "الدعاء",
+      "tg": "дуо",
+      "ru": "дуа",
+      "en": "du'a",
+      "uz": "duo",
+      "allowedVariants": {
+        "tg": ["дуъо"]
+      },
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "prayer_fajr",
+      "status": "approved",
+      "arabic": "الفجر",
+      "tg": "Бомдод",
+      "ru": "Фаджр",
+      "en": "Fajr",
+      "uz": "Bomdod",
+      "allowedVariants": {},
+      "forbiddenVariants": {
+        "tg": ["Фаҷр"],
+        "uz": ["Fajr"]
+      },
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "prayer_dhuhr",
+      "status": "approved",
+      "arabic": "الظهر",
+      "tg": "Пешин",
+      "ru": "Зухр",
+      "en": "Dhuhr",
+      "uz": "Peshin",
+      "allowedVariants": {},
+      "forbiddenVariants": {
+        "tg": ["Зуҳр"],
+        "uz": ["Zuhr"]
+      },
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "prayer_asr",
+      "status": "approved",
+      "arabic": "العصر",
+      "tg": "Аср",
+      "ru": "Аср",
+      "en": "Asr",
+      "uz": "Asr",
+      "allowedVariants": {},
+      "forbiddenVariants": {},
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "prayer_maghrib",
+      "status": "approved",
+      "arabic": "المغرب",
+      "tg": "Шом",
+      "ru": "Магриб",
+      "en": "Maghrib",
+      "uz": "Shom",
+      "allowedVariants": {},
+      "forbiddenVariants": {
+        "tg": ["Мағриб"]
+      },
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "prayer_isha",
+      "status": "approved",
+      "arabic": "العشاء",
+      "tg": "Хуфтан",
+      "ru": "Иша",
+      "en": "Isha",
+      "uz": "Xufton",
+      "allowedVariants": {},
+      "forbiddenVariants": {
+        "tg": ["Ишо"]
+      },
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "user_note",
+      "status": "editoriallyApproved",
+      "tg": "Қайд",
+      "ru": "Заметка",
+      "en": "Note",
+      "uz": "Qayd",
+      "forms": {
+        "tg": { "singular": "Қайд", "plural": "Қайдҳо" },
+        "ru": { "singular": "Заметка", "plural": "Заметки" },
+        "en": { "singular": "Note", "plural": "Notes" },
+        "uz": { "singular": "Qayd", "plural": "Qaydlar" }
+      },
+      "allowedVariants": {
+        "tg": ["қайд", "қайдҳо", "қайди", "қайдҳои", "қайдҳоро", "қайдро"]
+      },
+      "forbiddenVariants": {
+        "tg": ["Заметка", "Заметкаҳо", "Ёддошт", "Ёддоштҳо", "Сабтҳо"]
+      },
+      "contextNotes": {
+        "tg": "User-facing note UI only. «Сабт кунед» = save action, not note label. «Ёддошт» allowed for editorial/memorandum keys on allowlist.",
+        "all": "Do not use «Сабт» as user note noun."
+      }
+    },
+    {
+      "conceptId": "section_hub",
+      "status": "editoriallyApproved",
+      "tg": "Бахш",
+      "ru": "Раздел",
+      "en": "Section",
+      "uz": "Bo'lim",
+      "allowedVariants": {},
+      "forbiddenVariants": {
+        "tg": ["Раздел"]
+      },
+      "contextNotes": {
+        "tg": "UI section hub title"
+      }
+    },
+    {
+      "conceptId": "reaction",
+      "status": "editoriallyApproved",
+      "tg": "вокуниш",
+      "ru": "реакция",
+      "en": "reaction",
+      "uz": "reaksiya",
+      "allowedVariants": {},
+      "forbiddenVariants": {
+        "tg": ["реаксия", "реаксияи", "реаксияҳо"]
+      },
+      "contextNotes": {}
+    },
+    {
+      "conceptId": "learning_material",
+      "status": "editoriallyApproved",
+      "tg": "мавод",
+      "ru": "материал",
+      "en": "material",
+      "uz": "material",
+      "allowedVariants": {},
+      "forbiddenVariants": {
+        "tg": ["материал", "материалҳо"]
+      },
+      "contextNotes": {}
+    }
+  ]
+}

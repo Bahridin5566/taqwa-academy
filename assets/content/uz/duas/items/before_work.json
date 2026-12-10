@@ -1,0 +1,14 @@
+{
+  "id": "before_work",
+  "status": "available",
+  "source": "Umumiy islomiy yo‘riqnoma; alohida sahih formula belgilanmagan",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ",
+      "transliteration": "Bismillah.",
+      "translation": "Ishni boshlashdan oldin «Bismillah» deng, niyatni to‘g‘rilang, halol rizq izlang, ahdlarga rioya qiling va odamlarga zarar yetkazmang.",
+      "kind": "instruction"
+    }
+  ]
+}

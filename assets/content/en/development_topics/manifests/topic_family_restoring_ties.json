@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_family_restoring_ties",
+  "type": "topic",
+  "area": "family",
+  "title": "Restoring Broken Relationships",
+  "sourceLocale": "ru",
+  "locale": "en",
+  "language": "en",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "notStarted",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 5,
+  "contentFile": "family_restoring_ties",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "lessonId": "topic_life_helping_needy",
+  "title": "Caring for Those in Need",
+  "subtitle": "Caring for those in need purifies the heart from greed and indifference, strengthens brotherhood, eases people's suffering, and helps society become more compassionate.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_helping_needy_1",
+      "type": "section",
+      "title": "Caring for Those in Need"
+    },
+    {
+      "id": "life_helping_needy_2",
+      "type": "mainText",
+      "text": "It is easy to think that helping others is only the responsibility of the wealthy or charitable organizations. Some people ignore the needs of others, while others help in ways that humiliate those in need or expose their situation to everyone around them. Islam teaches us to help with sincerity, respect, and wisdom."
+    },
+    {
+      "id": "life_helping_needy_3",
+      "type": "mainText",
+      "text": "The solution is to notice when people are in need, help them through lawful means whenever possible, protect their dignity, verify genuine need when reasonably possible, and combine personal support with assistance provided through trustworthy charitable organizations."
+    },
+    {
+      "id": "life_helping_needy_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_helping_needy_5",
+      "type": "introduction",
+      "text": "Caring for those in need purifies the heart from greed and indifference, strengthens brotherhood, eases people's suffering, and helps society become more compassionate."
+    },
+    {
+      "id": "life_helping_needy_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_helping_needy_7",
+      "type": "mainText",
+      "text": "A believer strives to help those in need sincerely, wisely, and respectfully, seeking reward only from Allah."
+    },
+    {
+      "id": "life_helping_needy_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_helping_needy_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"...And they give food, despite their love for it, to the poor, the orphan, and the captive.\"\nSurah Al-Insan, 76:8.",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_needy_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"They ask you what they should spend. Say: 'Whatever good you spend is for parents, relatives, orphans, the poor, and the traveler...'.\"\nSurah Al-Baqarah, 2:215.",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_needy_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Charity is only for the poor and the needy...\"\nSurah At-Tawbah, 9:60.",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_needy_12",
+      "type": "mainText",
+      "text": "These verses encourage helping those who are genuinely in need while upholding justice and mercy."
+    },
+    {
+      "id": "life_helping_needy_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_helping_needy_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Ibn Umar رضي الله عنهما that the Messenger of Allah ﷺ said:\n\"A Muslim is the brother of another Muslim: he neither oppresses him nor abandons him without help. Whoever fulfills the need of his brother, Allah will fulfill his need.\"\nSahih al-Bukhari (2442); Sahih Muslim (2580).",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_needy_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"Whoever relieves a believer of one of the hardships of this worldly life, Allah will relieve him of one of the hardships of the Day of Resurrection.\"\nSahih Muslim (2699).",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_needy_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_helping_needy_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ cared for the poor and the needy, spent their wealth seeking the pleasure of Allah, and sought to preserve the dignity of those they helped. They understood that helping others is a manifestation of faith and brotherhood."
+    },
+    {
+      "id": "life_helping_needy_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_helping_needy_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith about helping one's brother, explained that supporting those in need is among the greatest acts of worship and one of the means by which a person receives Allah's help. Ibn Hajar al-Asqalani noted that assistance should provide genuine benefit and should never be accompanied by harm or humiliation. See: Sharh Sahih Muslim, commentary on Hadiths no. 2580 and 2699; Fath al-Bari, commentary on Hadith no. 2442."
+    },
+    {
+      "id": "life_helping_needy_20",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_helping_needy_21",
+      "type": "mainText",
+      "text": "Helping others is not limited to giving money. Sometimes a person needs food, clothing, knowledge, assistance in finding employment, support during illness, or simply a kind word. Whenever reasonably possible, it is beneficial to confirm that the need is genuine so that assistance reaches the person who truly requires it. One should first remember the needs of parents, relatives, neighbors, and members of the local community, while also supporting trustworthy charitable organizations that assist people who cannot be reached personally. When helping others, it is important not to disclose another person's hardship without necessity."
+    },
+    {
+      "id": "life_helping_needy_22",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_helping_needy_23",
+      "type": "mainText",
+      "text": "A family regularly provides groceries to an elderly neighbor without telling others about it. A person learns that a relative is facing financial hardship and helps pay for necessary medical treatment. During a natural disaster, a Muslim donates through a trustworthy charitable organization while also helping affected people in the local community."
+    },
+    {
+      "id": "life_helping_needy_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_helping_needy_25",
+      "type": "commonMistake",
+      "text": "Helping only to receive praise."
+    },
+    {
+      "id": "life_helping_needy_26",
+      "type": "commonMistake",
+      "text": "Humiliating a person in need through words or by reminding them of the help given."
+    },
+    {
+      "id": "life_helping_needy_27",
+      "type": "commonMistake",
+      "text": "Failing to verify clear signs of genuine need when it is reasonably possible to do so."
+    },
+    {
+      "id": "life_helping_needy_28",
+      "type": "commonMistake",
+      "text": "Shifting all responsibility for caring for those in need entirely onto the government or charitable organizations."
+    },
+    {
+      "id": "life_helping_needy_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_helping_needy_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I notice people who genuinely need help?",
+        "Do I preserve the dignity of those whom I help?",
+        "Do I support my relatives and local community alongside charitable initiatives?"
+      ]
+    },
+    {
+      "id": "life_helping_needy_31",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_helping_needy_32",
+      "type": "mainText",
+      "text": "✔ Help one person in need in a way that preserves their dignity."
+    },
+    {
+      "id": "life_helping_needy_33",
+      "type": "mainText",
+      "text": "✔ If possible, make sure the assistance is genuinely needed."
+    },
+    {
+      "id": "life_helping_needy_34",
+      "type": "mainText",
+      "text": "✔ Support a relative, neighbor, or someone in your local community if they are in need."
+    },
+    {
+      "id": "life_helping_needy_35",
+      "type": "mainText",
+      "text": "✔ Make a charitable donation, according to your ability, through a trustworthy charitable organization."
+    },
+    {
+      "id": "life_helping_needy_36",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_helping_needy_37",
+      "type": "mainText",
+      "text": "Islam cultivates mercy, responsibility, and respect for human dignity. A believer helps those in need sincerely, maintains confidentiality, wisely assesses genuine need, does not neglect relatives and the local community, and combines personal assistance with support for trustworthy charitable organizations."
+    }
+  ]
+}

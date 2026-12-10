@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_family_relatives_interference",
+  "type": "topic",
+  "area": "family",
+  "title": "Дахолати хешовандон ба зиндагии оилавӣ",
+  "sourceLocale": "ru",
+  "locale": "tg",
+  "language": "tg",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 21,
+  "contentFile": "family_relatives_interference",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "lessonId": "topic_life_household_budget",
+  "title": "Family Budget",
+  "subtitle": "Sound management of family finances helps preserve peace within the family, avoid unnecessary debt, face difficulties more calmly, and use the provision granted by Allah more responsibly.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_household_budget_1",
+      "type": "section",
+      "title": "Family Budget"
+    },
+    {
+      "id": "life_household_budget_2",
+      "type": "mainText",
+      "text": "Islam encourages spouses to manage the family's finances wisely while preserving justice, trust, and mutual respect. A family budget is not merely a record of income and expenses; it also includes joint planning, fulfilling responsibilities, and caring for the family's future. At the same time, each spouse's personal property remains their own unless they voluntarily agree otherwise. Financial discussions should be based on respect and mutual agreement, not on total control, humiliation, or abuse."
+    },
+    {
+      "id": "life_household_budget_3",
+      "type": "mainText",
+      "text": "Problems arise when spouses hide their income or debts, fail to discuss major purchases, live without a plan, neglect obligatory expenses, or blame one another instead of seeking solutions. This leads to conflict, debt, and the loss of trust."
+    },
+    {
+      "id": "life_household_budget_4",
+      "type": "mainText",
+      "text": "The solution is to plan the budget together, discuss income and obligations honestly, determine spending priorities, repay debts on time, and build a reasonable financial reserve for unexpected circumstances."
+    },
+    {
+      "id": "life_household_budget_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_household_budget_6",
+      "type": "introduction",
+      "text": "Sound management of family finances helps preserve peace within the family, avoid unnecessary debt, face difficulties more calmly, and use the provision granted by Allah more responsibly."
+    },
+    {
+      "id": "life_household_budget_7",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_household_budget_8",
+      "type": "mainText",
+      "text": "Believing spouses plan their family expenses together, fulfill their responsibilities, respect one another's property rights, and make financial decisions through mutual goodwill and agreement."
+    },
+    {
+      "id": "life_household_budget_9",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_household_budget_10",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“...And live with them in kindness.”\nSurah An-Nisa, 4:19.",
+      "_closed": true
+    },
+    {
+      "id": "life_household_budget_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“Let the one of ample means spend according to his means, and the one whose provision is restricted should spend from what Allah has given him...”\nSurah At-Talaq, 65:7.",
+      "_closed": true
+    },
+    {
+      "id": "life_household_budget_12",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“...And do not forget graciousness between yourselves.”\nSurah Al-Baqarah, 2:237.",
+      "_closed": true
+    },
+    {
+      "id": "life_household_budget_13",
+      "type": "mainText",
+      "text": "These verses teach justice, mutual respect, and a wise approach to family spending."
+    },
+    {
+      "id": "life_household_budget_14",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_household_budget_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Sa'd ibn Abu Waqqas رضي الله عنه that the Messenger of Allah ﷺ said:\n“Whatever wealth you spend seeking the Face of Allah, you will be rewarded for it, even the morsel of food that you place in your wife's mouth.”\nSahih al-Bukhari (56); Sahih Muslim (1628).",
+      "_closed": true
+    },
+    {
+      "id": "life_household_budget_16",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Prophet ﷺ said:\n“The best dinar is the dinar that a person spends on their family...”\nSahih Muslim (994).",
+      "_closed": true
+    },
+    {
+      "id": "life_household_budget_17",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_household_budget_18",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that providing for one's family is both a responsibility and an act of worship. They strove to fulfill their financial obligations honestly, without violating one another's rights or allowing wealth to become a cause of conflict."
+    },
+    {
+      "id": "life_household_budget_19",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_household_budget_20",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained that spending on one's family with the correct intention is an act of worship and earns reward. See: Sharh Sahih Muslim, commentary on Hadith no. 994."
+    },
+    {
+      "id": "life_household_budget_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani noted that providing for one's family is among the most virtuous forms of spending. See: Fath al-Bari, commentary on Hadith no. 56."
+    },
+    {
+      "id": "life_household_budget_22",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_household_budget_23",
+      "type": "mainText",
+      "text": "A husband and wife discuss together their income, obligatory expenses, debts, savings, and a reserve for unexpected situations. Both understand the family's shared goals, while each spouse's personal property is respected. In another situation, one spouse hides debts while the other tries to control every purchase, resulting in suspicion and constant arguments. The first approach strengthens trust; the second destroys it."
+    },
+    {
+      "id": "life_household_budget_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_household_budget_25",
+      "type": "commonMistake",
+      "text": "Hiding income, debts, or major purchases."
+    },
+    {
+      "id": "life_household_budget_26",
+      "type": "commonMistake",
+      "text": "Neglecting obligatory expenses for the sake of non-essential desires."
+    },
+    {
+      "id": "life_household_budget_27",
+      "type": "commonMistake",
+      "text": "Completely depriving a spouse of the right to manage their own personal property."
+    },
+    {
+      "id": "life_household_budget_28",
+      "type": "commonMistake",
+      "text": "Using money as a means of pressure, control, or humiliation."
+    },
+    {
+      "id": "life_household_budget_29",
+      "type": "commonMistake",
+      "text": "Failing to build a reserve for unexpected expenses."
+    },
+    {
+      "id": "life_household_budget_30",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_household_budget_31",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": []
+    },
+    {
+      "id": "life_household_budget_32",
+      "type": "section",
+      "title": "Do we discuss our family budget calmly and respectfully?"
+    },
+    {
+      "id": "life_household_budget_33",
+      "type": "section",
+      "title": "Do we know our obligatory expenses and debts?"
+    },
+    {
+      "id": "life_household_budget_34",
+      "type": "mainText",
+      "text": "Does our family have a reasonable financial reserve?"
+    },
+    {
+      "id": "life_household_budget_35",
+      "type": "section",
+      "title": "Do we respect one another's property rights?"
+    },
+    {
+      "id": "life_household_budget_36",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_household_budget_37",
+      "type": "mainText",
+      "text": "✔ Make a shared list of all income and obligatory expenses."
+    },
+    {
+      "id": "life_household_budget_38",
+      "type": "mainText",
+      "text": "✔ Determine a plan for repaying debts."
+    },
+    {
+      "id": "life_household_budget_39",
+      "type": "mainText",
+      "text": "✔ Begin building a small reserve for unexpected situations."
+    },
+    {
+      "id": "life_household_budget_40",
+      "type": "mainText",
+      "text": "✔ Discuss your family's financial goals without blaming one another."
+    },
+    {
+      "id": "life_household_budget_41",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_household_budget_42",
+      "type": "mainText",
+      "text": "Islam teaches that a family budget should be managed on the basis of trust, justice, and mutual respect. Joint planning, fulfilling obligations on time, respecting each spouse's personal property, and discussing finances calmly help strengthen the family. Complex matters involving spouses' property rights, major debts, commercial contracts, inheritance, and financial or legal issues require consultation with a trustworthy and knowledgeable scholar as well as an appropriately qualified financial and legal specialist."
+    }
+  ]
+}

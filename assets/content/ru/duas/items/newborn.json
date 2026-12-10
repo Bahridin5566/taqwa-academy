@@ -1,0 +1,18 @@
+{
+  "id": "newborn",
+  "status": "available",
+  "source": "Общее дозволенное дуа; не фиксированная достоверная формула",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "",
+      "transliteration": "",
+      "translation": "При рождении ребёнка разрешено просить Аллаха о его благословении, праведности, здоровье и защите. Не следует утверждать, что существует одна обязательная формула поздравления.",
+      "kind": "instruction"
+    }
+  ],
+  "related_item_ids": [
+    "children_protection_ibrahim",
+    "righteous_offspring_zakariyya"
+  ]
+}

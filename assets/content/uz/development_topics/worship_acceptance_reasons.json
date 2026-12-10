@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_acceptance_reasons",
+  "title": "Yaxshi amallarning qabul bo‘lish sabablari",
+  "subtitle": "Hech kim ibodatining qabul bo‘lganini kafolatlay olmaydi. Mo‘min amalni Alloh uchun xolis qiladi, Sunnatga ergashadi, shartlarni bajaradi, haromdan saqlanadi va amaldan so‘ng qabulini so‘raydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_acceptance_reasons_1",
+      "type": "introduction",
+      "text": "Hech kim ibodatining qabul bo‘lganini kafolatlay olmaydi. Mo‘min amalni Alloh uchun xolis qiladi, Sunnatga ergashadi, shartlarni bajaradi, haromdan saqlanadi va amaldan so‘ng qabulini so‘raydi."
+    },
+    {
+      "id": "worship_acceptance_reasons_2",
+      "type": "hadithEvidence",
+      "text": "Alloh solih amal va shirkdan pok bo‘lishni buyurdi (Kahf, 18:110), taqvodorlardan qabul qilishini bildirdi (Moida, 5:27). Rasululloh ﷺ Alloh Pok ekanini va faqat pok narsani qabul qilishini aytganlar (Sahih Muslim, №1015). Muayyan insonning amali qabul yoki rad bo‘lganini qat’iy aytib bo‘lmaydi."
+    }
+  ]
+}

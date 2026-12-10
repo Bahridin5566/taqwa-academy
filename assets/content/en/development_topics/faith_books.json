@@ -1,0 +1,565 @@
+{
+  "lessonId": "topic_faith_books",
+  "title": "Belief in the Books of Allah",
+  "subtitle": "Belief in the Books of Allah is one of the six pillars of iman: conviction that Allah revealed scriptures to His prophets, with the Qur'an as the final preserved Book.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:136; Al-Hijr 15:9; Al-Ma'idah 5:48",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Musnad Ahmad",
+      "reference": "Muslim 8; Al-Bukhari 5027",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ash-Shafi'i; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_books_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "faith_books_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "faith_books_why_2",
+      "type": "introduction",
+      "text": "The first person believes in Allah, performs the prayers, and considers himself a Muslim."
+    },
+    {
+      "id": "faith_books_why_3",
+      "type": "introduction",
+      "text": "However, he rarely reads the Qur'an and knows very little about the Books that Allah revealed to His Prophets."
+    },
+    {
+      "id": "faith_books_why_4",
+      "type": "introduction",
+      "text": "He views religion merely as a tradition."
+    },
+    {
+      "id": "faith_books_why_5",
+      "type": "introduction",
+      "text": "When faced with life's challenges, he relies more on people's opinions than on Allah's guidance."
+    },
+    {
+      "id": "faith_books_why_6",
+      "type": "introduction",
+      "text": "Over time, his knowledge becomes superficial, and his faith gradually weakens."
+    },
+    {
+      "id": "faith_books_why_7",
+      "type": "introduction",
+      "text": "The second person also worships Allah."
+    },
+    {
+      "id": "faith_books_why_8",
+      "type": "introduction",
+      "text": "But he knows that Allah has never left humanity without guidance."
+    },
+    {
+      "id": "faith_books_why_9",
+      "type": "introduction",
+      "text": "He believes in every Book that Allah revealed to His Messengers."
+    },
+    {
+      "id": "faith_books_why_10",
+      "type": "introduction",
+      "text": "He knows that Allah revealed the Tawrah to Musa (Moses) عليه السلام, the Zabur to Dawud (David) عليه السلام, the Injil to Isa (Jesus) عليه السلام, and completed the chain of revelation with the Qur'an revealed to Muhammad ﷺ."
+    },
+    {
+      "id": "faith_books_why_11",
+      "type": "introduction",
+      "text": "He understands that the Qur'an is Allah's final, perfect, and perfectly preserved Book."
+    },
+    {
+      "id": "faith_books_why_12",
+      "type": "introduction",
+      "text": "Therefore, he constantly turns to the Qur'an for guidance, reads it regularly, reflects upon its meanings, and strives to live according to it."
+    },
+    {
+      "id": "faith_books_why_13",
+      "type": "introduction",
+      "text": "As time passes, his knowledge becomes deeper, his decisions become wiser, and his faith grows stronger."
+    },
+    {
+      "id": "faith_books_why_14",
+      "type": "introduction",
+      "text": "Which of these two people understands the will of Allah better?"
+    },
+    {
+      "id": "faith_books_why_15",
+      "type": "introduction",
+      "text": "Whose life is more likely to follow the right path?"
+    },
+    {
+      "id": "faith_books_why_16",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "faith_books_why_17",
+      "type": "introduction",
+      "text": "Belief in the Books of Allah is one of the six pillars of Iman. It reminds every believer that Allah has always guided humanity through His revelation."
+    },
+    {
+      "id": "faith_books_why_18",
+      "type": "introduction",
+      "text": "Allah has never left mankind without guidance."
+    },
+    {
+      "id": "faith_books_why_19",
+      "type": "introduction",
+      "text": "Throughout history, He sent Prophets and revealed divine Books so that people would know the truth, worship Allah alone, and live according to His guidance."
+    },
+    {
+      "id": "faith_books_why_20",
+      "type": "introduction",
+      "text": "Every revealed Book was originally the true Word of Allah."
+    },
+    {
+      "id": "faith_books_why_21",
+      "type": "introduction",
+      "text": "However, over time, some of the earlier scriptures were altered by people."
+    },
+    {
+      "id": "faith_books_why_22",
+      "type": "introduction",
+      "text": "Only the Qur'an has been guaranteed by Allah to remain perfectly preserved until the Day of Judgment."
+    },
+    {
+      "id": "faith_books_why_23",
+      "type": "introduction",
+      "text": "Every Prophet called people to follow Allah's revelation."
+    },
+    {
+      "id": "faith_books_why_24",
+      "type": "introduction",
+      "text": "This was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "faith_books_why_25",
+      "type": "introduction",
+      "text": "He taught the Qur'an to his Companions, explained its meanings, and demonstrated how to implement it in everyday life."
+    },
+    {
+      "id": "faith_books_why_26",
+      "type": "introduction",
+      "text": "Therefore, Islam nurtures believers who respect all of Allah's revealed Books, believe that they were originally sent by Allah, but follow the Qur'an as the final and complete revelation."
+    },
+    {
+      "id": "faith_books_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why belief in Allah's Books is an essential part of Iman;",
+        "which Books Allah revealed to His Prophets;",
+        "why the Qur'an holds a unique position among all the revealed Scriptures;",
+        "what the Qur'an and the Sunnah teach about Allah's Books;",
+        "how belief in Allah's Books influences the life of a Muslim."
+      ]
+    },
+    {
+      "id": "faith_books_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "faith_books_main_1",
+      "type": "mainText",
+      "text": "Belief in the Books of Allah is the firm conviction that Allah truly revealed His divine Books to His Messengers for the guidance of humanity, that every revealed Book was originally true, and that the Qur'an is Allah's final, perfect, and perfectly preserved Book, obligatory for all people until the Day of Judgment."
+    },
+    {
+      "id": "faith_books_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "faith_books_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Say, 'We believe in Allah and in what has been revealed to us, and what was revealed to Ibrahim, Isma'il, Ishaq, Ya'qub, and the Descendants, and what was given to Musa, Isa, and the Prophets from their Lord. We make no distinction between any of them, and to Him alone we submit.'\"\nSurah Al-Baqarah, 2:136."
+    },
+    {
+      "id": "faith_books_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nEvery Muslim is required to believe in all the Books that Allah revealed to His Prophets."
+    },
+    {
+      "id": "faith_books_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, it is We who have sent down the Reminder, and surely We will preserve it.\"\nSurah Al-Hijr, 15:9."
+    },
+    {
+      "id": "faith_books_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah Himself has promised to preserve the Qur'an from every alteration until the Day of Judgment."
+    },
+    {
+      "id": "faith_books_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"And We have revealed to you the Book in truth, confirming what came before it of the Scripture and acting as a guardian over it.\"\nSurah Al-Ma'idah, 5:48."
+    },
+    {
+      "id": "faith_books_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe Qur'an confirms the original truth of the earlier revelations and serves as the final criterion over all previous revealed Books."
+    },
+    {
+      "id": "faith_books_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "faith_books_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Umar ibn Al-Khattab رضي الله عنه\nIn the famous Hadith of Jibril, the Messenger of Allah ﷺ said:\n\"Iman is to believe in Allah, His angels, His Books, His Messengers, the Last Day, and divine decree, both its good and its difficult aspects.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 8."
+    },
+    {
+      "id": "faith_books_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nBelief in Allah's Books is one of the six essential pillars of Iman."
+    },
+    {
+      "id": "faith_books_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Uthman ibn Affan رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"The best among you are those who learn the Qur'an and teach it to others.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 5027."
+    },
+    {
+      "id": "faith_books_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nSince the Qur'an is Allah's final revealed Book, learning it, understanding it, and teaching it to others are among the greatest acts of worship."
+    },
+    {
+      "id": "faith_books_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "faith_books_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Abbas رضي الله عنه\nHe said:\n\"Allah commanded this Ummah to follow the Qur'an, and in it are guidance, light, and salvation.\"\nSource:\nThis well-known statement from Ibn Abbas رضي الله عنه is found in the books of Tafsir and the narrations of the Companions."
+    },
+    {
+      "id": "faith_books_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions regarded the Qur'an as Allah's greatest blessing for this Ummah. They studied it, understood its meanings, and built their lives upon its guidance."
+    },
+    {
+      "id": "faith_books_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Abdur-Rahman As-Sulami رحمه الله\nHe said:\n\"Those who taught us the Qur'an, such as Uthman ibn Affan and Abdullah ibn Mas'ud رضي الله عنهما, told us that whenever they learned ten verses from the Prophet ﷺ, they would not move on to the next ten until they had understood their meanings and acted upon them.\"\nNarrated by:\nImam Ahmad, Musnad (with an authentic chain of narration)."
+    },
+    {
+      "id": "faith_books_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this narration?\n\nThe Companions did not limit themselves to merely reciting the Qur'an. They sought to understand it, implement its commands, and develop their character through its teachings."
+    },
+    {
+      "id": "faith_books_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "faith_books_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ash-Shafi'i رحمه الله said:"
+    },
+    {
+      "id": "faith_books_scholars_2",
+      "type": "quote",
+      "text": "\"Every judgment reached by the Muslims is based upon understanding the Qur'an and the Sunnah.\""
+    },
+    {
+      "id": "faith_books_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Ar-Risalah.*"
+    },
+    {
+      "id": "faith_books_scholars_4",
+      "type": "mainText",
+      "text": "These words demonstrate that the Qur'an is the primary foundation of Islamic life and law."
+    },
+    {
+      "id": "faith_books_scholars_5",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "faith_books_scholars_6",
+      "type": "quote",
+      "text": "\"There is no book more beneficial for the heart than the Qur'an. Within it are the life of the heart, light, healing, and guidance.\""
+    },
+    {
+      "id": "faith_books_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Al-Fawa'id.*"
+    },
+    {
+      "id": "faith_books_scholars_8",
+      "type": "mainText",
+      "text": "These words remind us that the Qur'an is not merely a book to be recited, but a guide that gives life to the heart."
+    },
+    {
+      "id": "faith_books_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "faith_books_simple_1",
+      "type": "mainText",
+      "text": "The Books of Allah are the revelations that Allah sent down to His Prophets and Messengers."
+    },
+    {
+      "id": "faith_books_simple_2",
+      "type": "mainText",
+      "text": "Through them, Allah taught humanity faith, worship, morality, and divine law."
+    },
+    {
+      "id": "faith_books_simple_3",
+      "type": "mainText",
+      "text": "A Muslim believes in every Book revealed by Allah, even if the names of some of them are unknown to us."
+    },
+    {
+      "id": "faith_books_simple_4",
+      "type": "mainText",
+      "text": "The best-known revealed Books are:"
+    },
+    {
+      "id": "faith_books_simple_5",
+      "type": "mainText",
+      "text": "the Tawrah, revealed to Prophet Musa (Moses) عليه السلام;"
+    },
+    {
+      "id": "faith_books_simple_6",
+      "type": "mainText",
+      "text": "the Zabur, revealed to Prophet Dawud (David) عليه السلام;"
+    },
+    {
+      "id": "faith_books_simple_7",
+      "type": "mainText",
+      "text": "the Injil, revealed to Prophet Isa (Jesus) عليه السلام;"
+    },
+    {
+      "id": "faith_books_simple_8",
+      "type": "mainText",
+      "text": "the Qur'an, revealed to Prophet Muhammad ﷺ."
+    },
+    {
+      "id": "faith_books_simple_9",
+      "type": "mainText",
+      "text": "We believe that all of these Books were originally the Word of Allah."
+    },
+    {
+      "id": "faith_books_simple_10",
+      "type": "mainText",
+      "text": "However, the earlier scriptures were altered over time by people."
+    },
+    {
+      "id": "faith_books_simple_11",
+      "type": "mainText",
+      "text": "For this reason, Muslims today follow only the Qur'an and the authentic Sunnah of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "faith_books_simple_12",
+      "type": "mainText",
+      "text": "The Qur'an:"
+    },
+    {
+      "id": "faith_books_simple_13",
+      "type": "mainText",
+      "text": "confirms the truth found in the earlier revelations;"
+    },
+    {
+      "id": "faith_books_simple_14",
+      "type": "mainText",
+      "text": "clarifies what had been concealed or altered;"
+    },
+    {
+      "id": "faith_books_simple_15",
+      "type": "mainText",
+      "text": "completes all previous revealed Books;"
+    },
+    {
+      "id": "faith_books_simple_16",
+      "type": "mainText",
+      "text": "has been preserved by Allah from any alteration;"
+    },
+    {
+      "id": "faith_books_simple_17",
+      "type": "mainText",
+      "text": "serves as guidance for all humanity until the end of time."
+    },
+    {
+      "id": "faith_books_simple_18",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "faith_books_simple_19",
+      "type": "mainText",
+      "text": "respects all of Allah's revealed Books;"
+    },
+    {
+      "id": "faith_books_simple_20",
+      "type": "mainText",
+      "text": "believes that they were originally revealed by Allah;"
+    },
+    {
+      "id": "faith_books_simple_21",
+      "type": "mainText",
+      "text": "reads the Qur'an regularly;"
+    },
+    {
+      "id": "faith_books_simple_22",
+      "type": "mainText",
+      "text": "reflects upon its meanings;"
+    },
+    {
+      "id": "faith_books_simple_23",
+      "type": "mainText",
+      "text": "strives to live according to its guidance."
+    },
+    {
+      "id": "faith_books_simple_24",
+      "type": "mainText",
+      "text": "Imagine someone who buys a complex machine."
+    },
+    {
+      "id": "faith_books_simple_25",
+      "type": "mainText",
+      "text": "If that person never reads the instruction manual, they may use it incorrectly and even damage it."
+    },
+    {
+      "id": "faith_books_simple_26",
+      "type": "mainText",
+      "text": "But if they carefully study the manual, they can use the machine properly and gain its full benefit."
+    },
+    {
+      "id": "faith_books_simple_27",
+      "type": "mainText",
+      "text": "Human life is similar."
+    },
+    {
+      "id": "faith_books_simple_28",
+      "type": "mainText",
+      "text": "Allah created human beings and knows them better than anyone else."
+    },
+    {
+      "id": "faith_books_simple_29",
+      "type": "mainText",
+      "text": "Therefore, the Qur'an is the guidance from the One who created us and knows better than anyone what will bring us happiness in this world and salvation in the Hereafter."
+    },
+    {
+      "id": "faith_books_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "faith_books_life_examples",
+      "type": "list",
+      "items": [
+        "If that person never reads the instruction manual, they may use it incorrectly and even damage it.",
+        "But if they carefully study the manual, they can use the machine properly and gain its full benefit.",
+        "Allah created human beings and knows them better than anyone else."
+      ]
+    },
+    {
+      "id": "faith_books_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "faith_books_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"It is enough to keep the Qur'an at home; reading it is not necessary.\" The Qur'an was not revealed to decorate shelves. It was revealed to be read, understood, and followed."
+    },
+    {
+      "id": "faith_books_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"Simply reciting the Qur'an is enough, even without understanding its meaning.\" Reciting the Qur'an brings great reward. However, Allah also commands us to reflect upon its verses and live according to them."
+    },
+    {
+      "id": "faith_books_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"All revealed scriptures are the same today, so any of them can be followed equally.\" A Muslim believes that every revealed Book was originally true. However, after the coming of Prophet Muhammad ﷺ, Muslims are required to follow only the Qur'an and the authentic Sunnah."
+    },
+    {
+      "id": "faith_books_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"The Qur'an was revealed only for scholars.\" The Qur'an was revealed as guidance for all humanity. Every Muslim is responsible for reading it, learning its meanings, and applying its guidance in daily life."
+    },
+    {
+      "id": "faith_books_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "faith_books_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I read the Qur'an regularly?",
+        "Do I strive to understand the meanings of the verses that I read?",
+        "Do I make my decisions according to the guidance of the Qur'an?",
+        "Do I respect all of Allah's revealed Books, believing that they were originally revealed by Him?",
+        "Do I thank Allah for blessing humanity with the Qur'an?"
+      ]
+    },
+    {
+      "id": "faith_books_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "faith_books_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Read at least a few verses of the Qur'an together with their translation and a brief explanation.",
+        "Choose one verse and think about how you can apply it in your life today.",
+        "Every evening, record in the app one lesson you learned from the Qur'an and one action you decided to change based on that lesson."
+      ]
+    },
+    {
+      "id": "faith_books_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "faith_books_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Belief in the Books of Allah is one of the six pillars of Iman.",
+        "Every revealed Book was sent down by Allah as guidance for humanity.",
+        "A Muslim believes in all of Allah's Books as they were originally revealed.",
+        "The Qur'an is Allah's final, perfect, and perfectly preserved Book, serving as guidance for all people until the Day of Judgment.",
+        "The Messenger of Allah ﷺ taught his Ummah to read, understand, and implement the Qur'an in every aspect of life.",
+        "The more a believer reads the Qur'an, reflects upon its meanings, follows its guidance, and builds life upon Allah's revelation, the stronger that believer's faith becomes, the wiser the decisions become, and the closer that believer comes to the mercy and pleasure of Almighty Allah."
+      ]
+    }
+  ]
+}

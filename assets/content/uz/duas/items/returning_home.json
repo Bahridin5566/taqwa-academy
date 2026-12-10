@@ -1,0 +1,8 @@
+{
+  "id": "returning_home",
+  "type": "reference",
+  "status": "available",
+  "related_dua_id": "return_from_travel",
+  "context": "returning_home_after_travel",
+  "notes": "Kartochka safardan keyin uyga qaytishga tegishli va safardan qaytishdagi sobit duoni ochadi. U uyga oddiy kirish duosining o‘rnini bosmaydi."
+}

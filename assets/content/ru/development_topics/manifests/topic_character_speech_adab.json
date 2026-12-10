@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_character_speech_adab",
+  "type": "topic",
+  "area": "character",
+  "title": "Адаб разговора",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 31,
+  "contentFile": "speech_adab",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  },
+  "locale": "ru",
+  "sourceLocale": "ru"
+}

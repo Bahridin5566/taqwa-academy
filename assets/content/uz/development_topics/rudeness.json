@@ -1,0 +1,510 @@
+{
+  "lessonId": "topic_character_rudeness",
+  "title": "Qo‘pollik",
+  "subtitle": "Qo‘pollik — so‘z va ohang bilan boshqalarga aziyat yetkazishdir; mo‘min muloyimlik va hurmatli nutqqa intiladi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al Imran 3:159; Al-Baqarah 2:83; Ta-Ha 20:44",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim; Sunan at-Tirmidhi",
+      "reference": "Muslim 2593; At-Tirmidhi 2002",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "rudeness_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "rudeness_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "rudeness_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri doimo qo‘pol muomala qiladi."
+    },
+    {
+      "id": "rudeness_why_3",
+      "type": "introduction",
+      "text": "U tez-tez ovozini balandlatadi, boshqalarning so‘zini bo‘ladi, odamlarni kamsitadi, haqoratli so‘zlardan foydalanadi va buni kuchli fe'l-atvor belgisi deb hisoblaydi."
+    },
+    {
+      "id": "rudeness_why_4",
+      "type": "introduction",
+      "text": "Odamlar u bilan muloqot qilishdan qochishga harakat qiladilar."
+    },
+    {
+      "id": "rudeness_why_5",
+      "type": "introduction",
+      "text": "Hatto u haq bo‘lganida ham, uning qo‘polligi boshqalarni undan uzoqlashtiradi va munosabatlarni buzadi."
+    },
+    {
+      "id": "rudeness_why_6",
+      "type": "introduction",
+      "text": "Ikkinchi inson ham qat'iy bo‘la oladi."
+    },
+    {
+      "id": "rudeness_why_7",
+      "type": "introduction",
+      "text": "Ammo u xotirjam, hurmat bilan va odobli tarzda gapiradi."
+    },
+    {
+      "id": "rudeness_why_8",
+      "type": "introduction",
+      "text": "U hatto boshqalar bilan rozi bo‘lmaganida ham ularni kamsitmaydi."
+    },
+    {
+      "id": "rudeness_why_9",
+      "type": "introduction",
+      "text": "Uning so‘zlari osonroq qabul qilinadi, odamlar unga ishonadilar va uning nasihatlaridan foyda oladilar."
+    },
+    {
+      "id": "rudeness_why_10",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "rudeness_why_11",
+      "type": "introduction",
+      "text": "Alloh qaysi birini yaxshi ko‘radi?"
+    },
+    {
+      "id": "rudeness_why_12",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "rudeness_why_13",
+      "type": "introduction",
+      "text": "Aynan muloyimlik va qo‘pollikdan tiyilish musulmonning eng go‘zal fazilatlaridan biridir."
+    },
+    {
+      "id": "rudeness_why_14",
+      "type": "introduction",
+      "text": "Bu oilani asraydi, do‘stlikni mustahkamlaydi, odamlarning haqiqatni qabul qilishiga yordam beradi va jamiyatni yanada mehribon qiladi."
+    },
+    {
+      "id": "rudeness_why_15",
+      "type": "introduction",
+      "text": "Qo‘pollik kuch belgisi emas."
+    },
+    {
+      "id": "rudeness_why_16",
+      "type": "introduction",
+      "text": "Ko‘pincha u o‘zini boshqara olmaslik, kibr yoki his-tuyg‘ularni boshqara olmaslikning belgisi bo‘ladi."
+    },
+    {
+      "id": "rudeness_why_17",
+      "type": "introduction",
+      "text": "Hatto inson haqiqatni gapirayotgan bo‘lsa ham, qo‘pol uslub uning foydasini yo‘qotishi mumkin."
+    },
+    {
+      "id": "rudeness_why_18",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar muloyimlik va oliyjanob axloqlari bilan ajralib turganlar."
+    },
+    {
+      "id": "rudeness_why_19",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "rudeness_why_20",
+      "type": "introduction",
+      "text": "U zot odamlar bilan xotirjam, hurmat bilan va sabr-toqat ila gaplashganlar."
+    },
+    {
+      "id": "rudeness_why_21",
+      "type": "introduction",
+      "text": "Hatto xato qilgan yoki o‘zlariga ozor yetkazgan kishilar bilan ham ko‘pincha mehribonlik va muloyimlik bilan muomala qilib, ularning isloh bo‘lishiga umid qilganlar."
+    },
+    {
+      "id": "rudeness_why_22",
+      "type": "introduction",
+      "text": "Shuning uchun Islom nafaqat haqiqatni aytishni, balki uni chiroyli, dono va hurmatli tarzda yetkazishni ham o‘rgatadi."
+    },
+    {
+      "id": "rudeness_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda qo‘pollik nimani anglatishini;",
+        "nima uchun Alloh muloyimlikni sevishini;",
+        "qat'iyat bilan qo‘pollik o‘rtasidagi farqni;",
+        "qo‘pollik munosabatlarni qanday buzishini;",
+        "o‘zingizda odoblilik, hurmat va muloyimlikni qanday tarbiyalashni."
+      ]
+    },
+    {
+      "id": "rudeness_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "rudeness_main_1",
+      "type": "mainText",
+      "text": "Qo‘pollik — bu insonning so‘zlari, ohangi yoki xatti-harakatlari bilan boshqalarga ozor yetkazishi, hikmat va hurmat zarur bo‘lgan joyda esa qattiqqo‘llik ko‘rsatishidir. Mo‘min qo‘pollikdan voz kechishga, muloyim bo‘lishga va haqiqatni munosib tarzda aytishga intiladi. Chunki muloyimlik har qanday ishni bezaydi va insonni Allohning roziligiga yaqinlashtiradi."
+    },
+    {
+      "id": "rudeness_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "rudeness_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Allohning marhamati sababli sen ularga nisbatan muloyim bo‘lding. Agar sen qo‘pol va bag‘ritosh bo‘lganingda, ular albatta sening atrofingdan tarqalib ketgan bo‘lardilar.\"\n\"Oli Imron\" surasi, 3:159."
+    },
+    {
+      "id": "rudeness_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHatto Rasululloh ﷺga ham Alloh muloyimlikning naqadar muhim ekanini eslatgan. Muloyimlik qalblarni birlashtiradi, qo‘pollik esa, hatto haqiqat aytilayotgan bo‘lsa ham, odamlarni uzoqlashtiradi."
+    },
+    {
+      "id": "rudeness_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Odamlarga yaxshi so‘zlarni ayting.\"\n\"Al-Baqara\" surasi, 2:83."
+    },
+    {
+      "id": "rudeness_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh musulmonlarga yaxshi, hurmatli va chiroyli so‘zlarni tanlashni buyuradi. Bu buyruq faqat biz yaxshi ko‘radigan odamlarga emas, balki barcha insonlarga taalluqlidir."
+    },
+    {
+      "id": "rudeness_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo Muso va Horun alayhimassalomga Fir'avn huzuriga yuborayotganida marhamat qildi:\n\"Unga muloyim so‘z aytinglar. Balki u eslatmani qabul qilar yoki qo‘rqar.\"\n\"Toha\" surasi, 20:44."
+    },
+    {
+      "id": "rudeness_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAgar Alloh hatto Fir'avnga ham muloyim gapirishni buyurgan bo‘lsa, musulmon boshqa insonlarga nisbatan yanada odobli va hurmatli bo‘lishi lozim."
+    },
+    {
+      "id": "rudeness_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "rudeness_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Oisha رضي الله عنها rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Albatta, Alloh muloyimdir va muloyimlikni sevadi. U muloyimlik uchun qo‘pollik va boshqa narsalar uchun bermaydigan mukofotni beradi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №2593."
+    },
+    {
+      "id": "rudeness_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nAlloh muloyimlikni sevadi. Ko‘pincha aynan xotirjam va mehribon muomala qo‘pollik va qattiqqo‘llik bilan erishib bo‘lmaydigan natijalarni beradi."
+    },
+    {
+      "id": "rudeness_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu ad-Dardo رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Qiyomat kuni mo‘minning tarozisida go‘zal xulqdan og‘irroq narsa bo‘lmaydi. Albatta, Alloh qo‘pol va fahsh so‘zlovchi kishini yomon ko‘radi.\"\nRivoyat qilgan:\nImom at-Termiziy, \"Sunan\", Hadis №2002 (hasan-sahih)."
+    },
+    {
+      "id": "rudeness_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nQo‘pollik va behayo so‘zlash musulmonning oliyjanob axloqiga zid. Mo‘min nafaqat nima deyayotganiga, balki qanday aytayotganiga ham e'tibor berishi kerak."
+    },
+    {
+      "id": "rudeness_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "rudeness_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Mo‘min qo‘pol, haqorat qiluvchi va yomon so‘zlovchi bo‘lmaydi.\"\nManba:\nBu ma'no sahobalarning nasihatlariga asoslangan Islom axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "rudeness_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar qo‘pollik musulmonning oliyjanob axloqiga mutlaqo mos kelmasligini yaxshi tushunganlar. Hatto haqiqatni himoya qilayotgan paytda ham mo‘min hurmatni, qadr-qimmatni va adolatni saqlashi lozim."
+    },
+    {
+      "id": "rudeness_companion_2",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Molik رضي الله عنه aytganlar:\n\"Rasululloh ﷺ qo‘pol emas edilar, behayo so‘zlarni aytmas edilar va zarurat bo‘lmasa ovozlarini balandlatmas edilar.\"\nBu ma'no Rasululloh ﷺning hayotlari haqidagi ko‘plab sahih rivoyatlar bilan tasdiqlangan."
+    },
+    {
+      "id": "rudeness_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nRasululloh ﷺ o‘z amallari bilan odamlarga hurmat bilan munosabatda bo‘lish mukammal axloqning bir qismi ekanini ko‘rsatganlar. Shuning uchun odamlar u zotni mamnuniyat bilan tinglar va nasihatlarini qabul qilar edilar."
+    },
+    {
+      "id": "rudeness_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "rudeness_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "rudeness_scholars_2",
+      "type": "quote",
+      "text": "\"Muloyimlik so‘zni bezaydi, haqiqatni qabul qilishni osonlashtiradi va qo‘pollik bilan erishib bo‘lmaydigan natijalarga olib keladi.\""
+    },
+    {
+      "id": "rudeness_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* ( \"Albatta, Alloh muloyimdir va muloyimlikni sevadi\" hadisi sharhi)."
+    },
+    {
+      "id": "rudeness_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar musulmonning maqsadi shunchaki bahsda g‘olib chiqish emasligini ko‘rsatadi."
+    },
+    {
+      "id": "rudeness_scholars_5",
+      "type": "mainText",
+      "text": "Asosiy maqsad — haqiqatni eng go‘zal usul bilan yetkazishdir."
+    },
+    {
+      "id": "rudeness_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "rudeness_scholars_7",
+      "type": "quote",
+      "text": "\"So‘zning go‘zalligi qalbning go‘zalligidan kelib chiqadi. Qalb muloyim bo‘lsa, insonning so‘zlari ham muloyim bo‘ladi.\""
+    },
+    {
+      "id": "rudeness_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb tarbiyasi va go‘zal axloq haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "rudeness_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar qo‘pollik avvalo tildan emas, balki qalb holatidan boshlanishini eslatadi."
+    },
+    {
+      "id": "rudeness_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "rudeness_simple_1",
+      "type": "mainText",
+      "text": "Qo‘pollik — bu so‘zlarda, ovoz ohangida yoki xatti-harakatlarda namoyon bo‘ladigan dag‘allik, qattiqqo‘llik va odobsizlik bo‘lib, u boshqalarga ozor yetkazadi yoki ularning qadr-qimmatini kamsitadi."
+    },
+    {
+      "id": "rudeness_simple_2",
+      "type": "mainText",
+      "text": "Qo‘pol inson:"
+    },
+    {
+      "id": "rudeness_simple_3",
+      "type": "mainText",
+      "text": "tez-tez ovozini balandlatadi;"
+    },
+    {
+      "id": "rudeness_simple_4",
+      "type": "mainText",
+      "text": "haqoratli va kamsituvchi iboralardan foydalanadi;"
+    },
+    {
+      "id": "rudeness_simple_5",
+      "type": "mainText",
+      "text": "boshqalarning so‘zini bo‘ladi va tinglashni bilmaydi;"
+    },
+    {
+      "id": "rudeness_simple_6",
+      "type": "mainText",
+      "text": "jahl va dag‘allik bilan javob beradi;"
+    },
+    {
+      "id": "rudeness_simple_7",
+      "type": "mainText",
+      "text": "tanbeh berayotganda odamlarni kamsitadi;"
+    },
+    {
+      "id": "rudeness_simple_8",
+      "type": "mainText",
+      "text": "qo‘pollikni kuch belgisi deb hisoblaydi."
+    },
+    {
+      "id": "rudeness_simple_9",
+      "type": "mainText",
+      "text": "Muloyim inson esa boshqacha yo‘l tutadi."
+    },
+    {
+      "id": "rudeness_simple_10",
+      "type": "mainText",
+      "text": "U rozi bo‘lmasligi, xatolarni tuzatishi va hatto achchiq haqiqatni aytishi mumkin."
+    },
+    {
+      "id": "rudeness_simple_11",
+      "type": "mainText",
+      "text": "Ammo buni hurmat, xotirjamlik va adolat bilan amalga oshiradi."
+    },
+    {
+      "id": "rudeness_simple_12",
+      "type": "mainText",
+      "text": "Muloyimlik zaiflik degani emas."
+    },
+    {
+      "id": "rudeness_simple_13",
+      "type": "mainText",
+      "text": "Bu hatto qiyin suhbatlarda ham o‘z qadr-qimmati va boshqalarga bo‘lgan hurmatni saqlay olish qobiliyatidir."
+    },
+    {
+      "id": "rudeness_simple_14",
+      "type": "mainText",
+      "text": "Ikki asbobni tasavvur qiling."
+    },
+    {
+      "id": "rudeness_simple_15",
+      "type": "mainText",
+      "text": "Biri qulfga aynan mos keladigan kalit."
+    },
+    {
+      "id": "rudeness_simple_16",
+      "type": "mainText",
+      "text": "Ikkinchisi esa og‘ir bolg‘a."
+    },
+    {
+      "id": "rudeness_simple_17",
+      "type": "mainText",
+      "text": "Kalit eshikni tinchgina va zarar yetkazmasdan ochadi."
+    },
+    {
+      "id": "rudeness_simple_18",
+      "type": "mainText",
+      "text": "Bolg‘a ham eshikni ochishi mumkin, ammo uni sindirish orqali."
+    },
+    {
+      "id": "rudeness_simple_19",
+      "type": "mainText",
+      "text": "Insonning so‘zlari ham xuddi shu asboblarga o‘xshaydi."
+    },
+    {
+      "id": "rudeness_simple_20",
+      "type": "mainText",
+      "text": "Muloyim so‘zlar qalblarni ochadi."
+    },
+    {
+      "id": "rudeness_simple_21",
+      "type": "mainText",
+      "text": "Qo‘pol so‘zlar esa ko‘pincha munosabatlarni buzadi."
+    },
+    {
+      "id": "rudeness_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "rudeness_life_examples",
+      "type": "list",
+      "items": [
+        "Kalit eshikni tinchgina va zarar yetkazmasdan ochadi.",
+        "Bolg‘a ham eshikni ochishi mumkin, ammo uni sindirish orqali.",
+        "Insonning so‘zlari ham xuddi shu asboblarga o‘xshaydi."
+      ]
+    },
+    {
+      "id": "rudeness_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "rudeness_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Agar muloyim gapirsam, odamlar meni zaif deb o‘ylaydilar.\" Yo‘q. Muloyimlik zaiflik degani emas. Inson bir vaqtning o‘zida ham qat'iy, ham hurmatli bo‘lishi mumkin. Rasululloh ﷺ aynan shunday edilar."
+    },
+    {
+      "id": "rudeness_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Men faqat haqiqatni gapiraman, shuning uchun qo‘pol gapirishim mumkin.\" Yo‘q. Islomda nafaqat nima deyish, balki qanday aytish ham muhim. Qo‘pollik bilan aytilgan haqiqat ko‘pincha foydadan ko‘ra ko‘proq zarar keltiradi."
+    },
+    {
+      "id": "rudeness_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Agar kimdir menga qo‘pol muomala qilsa, men ham shunday javob berishim kerak.\" Yo‘q. Mo‘min eng yaxshi usul bilan javob berishga harakat qiladi. Bu o‘z huquqini himoya qilishdan voz kechish degani emas, balki zulm va qo‘pollikdan voz kechish deganidir."
+    },
+    {
+      "id": "rudeness_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Bu mening fe'l-atvorim, uni o‘zgartirib bo‘lmaydi.\" Yo‘q. Go‘zal axloqni tarbiyalash mumkin. Agar inson chin dildan o‘z ustida ishlasa va Allohdan yordam so‘rasa, uning so‘zlari va muomalasi asta-sekin muloyimlashadi."
+    },
+    {
+      "id": "rudeness_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "rudeness_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Suhbat paytida tez-tez ovozimni balandlatamanmi?",
+        "Mening so‘zlarim boshqalarga ozor yetkazmayaptimi?",
+        "Tanbehni hurmat bilan bera olamanmi?",
+        "Suhbatdoshimning gapini oxirigacha tinglaymanmi yoki uni tez-tez bo‘lib yuboramanmi?",
+        "Yillar o‘tishi bilan nutqim yanada muloyim va mehribon bo‘lib boryaptimi?"
+      ]
+    },
+    {
+      "id": "rudeness_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "rudeness_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Bahsli vaziyatda javob berishdan oldin bir oz to‘xtang va o‘zingizdan so‘rang: \"Mening so‘zlarim vaziyatni yaxshilaydimi yoki yanada yomonlashtiradimi?\"",
+        "Agar birovga tanbeh berishingiz kerak bo‘lsa, suhbatni xotirjam, ovozingizni balandlatmasdan va uni kamsitmasdan boshlang.",
+        "Har kuni kechqurun ilovaga qo‘pol so‘z o‘rniga muloyim so‘z ishlata olganingiz yoki keskin javobdan tiyilganingiz haqida bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "rudeness_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "rudeness_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Qo‘pollik odamlarga ozor yetkazadi va munosabatlarni buzadi.",
+        "Muloyimlik zaiflik emas, balki kuchli fe'l-atvor va donolik belgisidir.",
+        "Islom haqiqatni hurmat va go‘zal uslub bilan yetkazishni o‘rgatadi.",
+        "Hatto kelishmovchilik paytida ham mo‘min o‘z qadr-qimmati va go‘zal axloqini saqlashi kerak.",
+        "Rasululloh ﷺ muomalada muloyimlik, hurmat va oliyjanoblikning eng mukammal namunasi edilar.",
+        "Inson Allohning roziligi uchun so‘zlari va muomalasini qanchalik muloyim qilsa, u odamlarning qalbiga shunchalik chuqurroq ta'sir qiladi, munosabatlari mustahkamlanadi va Parvardigorining roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "after_prayer_istighfar",
+  "status": "available",
+  "source": "Sauban رضي الله عنه hadisi, Muslim, № 591",
+  "notes": "Farz namozi tugagach darhol uch marta aytiladi. Keyin alohida kartochkada mavjud bo‘lgan «اللَّهُمَّ أَنْتَ السَّلَامُ...» duosi o‘qiladi.",
+  "repeat": 3,
+  "entries": [
+    {
+      "arabic": "أَسْتَغْفِرُ اللَّهَ",
+      "transliteration": "Astaghfirullah.",
+      "translation": "Allohdan mag‘firat so‘rayman."
+    }
+  ]
+}

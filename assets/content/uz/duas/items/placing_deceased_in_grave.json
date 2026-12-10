@@ -1,0 +1,14 @@
+{
+  "id": "placing_deceased_in_grave",
+  "status": "available",
+  "source": "Hadis, Abu Dovud; Ahmad, at-Tirmiziy va Ibn Majahda ham variantlar keltirilgan; sahih",
+  "notes": "Marhumni bevosita qabrga qo‘yayotgan kishilar aytadilar. `عَلَى مِلَّةِ رَسُولِ اللَّهِ` so‘zlari bilan kelgan sahih variantlar ham mavjud; variantlarni bitta kartochkada aralashtirmang.",
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ، وَعَلَى سُنَّةِ رَسُولِ اللَّهِ",
+      "transliteration": "Bismillahi, wa ‘ala sunnati Rasulillah.",
+      "translation": "Allohning nomi bilan va Alloh Rasuli sunnati asosida."
+    }
+  ],
+  "repeat": 1
+}

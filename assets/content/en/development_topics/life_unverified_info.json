@@ -1,0 +1,231 @@
+{
+  "lessonId": "topic_life_unverified_info",
+  "title": "Spreading Unverified Information",
+  "subtitle": "Being careful when sharing information protects people's honor, strengthens trust, reduces false rumors, and helps preserve justice.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_unverified_info_1",
+      "type": "section",
+      "title": "Spreading Unverified Information"
+    },
+    {
+      "id": "life_unverified_info_2",
+      "type": "mainText",
+      "text": "Many people forward messages immediately after receiving them, believing that \"just in case\" it is better to warn others. Others publish news, images, or religious quotations without checking the source or the context. However, false or distorted information can harm people, spread fear and anxiety, and lead to injustice. Islam teaches that information should be verified before it is shared."
+    },
+    {
+      "id": "life_unverified_info_3",
+      "type": "mainText",
+      "text": "The solution is to verify the source, content, and context of information, refrain from spreading doubtful messages, avoid forwarding rumors, and, if a mistake has been made, acknowledge it and correct the publication."
+    },
+    {
+      "id": "life_unverified_info_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_unverified_info_5",
+      "type": "introduction",
+      "text": "Being careful when sharing information protects people's honor, strengthens trust, reduces false rumors, and helps preserve justice."
+    },
+    {
+      "id": "life_unverified_info_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_unverified_info_7",
+      "type": "mainText",
+      "text": "A believer does not spread information until they are confident of its authenticity and have understood it correctly."
+    },
+    {
+      "id": "life_unverified_info_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_unverified_info_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! If a wicked person comes to you with news, verify it, lest you harm people out of ignorance and then become regretful for what you have done.\"\nSurah Al-Hujurat, 49:6.",
+      "_closed": true
+    },
+    {
+      "id": "life_unverified_info_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...Do not pursue that of which you have no knowledge...\"\nSurah Al-Isra', 17:36.",
+      "_closed": true
+    },
+    {
+      "id": "life_unverified_info_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"When news comes to them concerning security or fear, they spread it. But if they had referred it to the Messenger and to those in authority among them, those qualified to draw conclusions would have known its true meaning.\"\nSurah An-Nisa', 4:83.",
+      "_closed": true
+    },
+    {
+      "id": "life_unverified_info_12",
+      "type": "mainText",
+      "text": "These verses call upon believers to verify information, refrain from spreading unconfirmed news, and refer to trustworthy sources."
+    },
+    {
+      "id": "life_unverified_info_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_unverified_info_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"It is enough of a lie for a person to narrate everything that he hears.\"\nSahih Muslim (5).",
+      "_closed": true
+    },
+    {
+      "id": "life_unverified_info_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Hafsah رضي الله عنها that the Messenger of Allah ﷺ said:\n\"It is sufficient for a person to be considered a liar if he relates everything that he hears.\"\nSunan Abu Dawud (4992). The hadith is authentic.",
+      "_closed": true
+    },
+    {
+      "id": "life_unverified_info_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_unverified_info_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ were careful when transmitting information. They did not rush to repeat what they had heard until they were confident of its authenticity, understanding that they were accountable for every word they conveyed."
+    },
+    {
+      "id": "life_unverified_info_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_unverified_info_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained that the prohibition against repeating everything one hears is because what people hear inevitably includes falsehoods and mistakes. Ibn Hajar al-Asqalani emphasized the importance of verifying reports before spreading them. See: Sharh Sahih Muslim, commentary on Hadith no. 5; Fath al-Bari, commentaries on the hadiths concerning the necessity of verifying reports."
+    },
+    {
+      "id": "life_unverified_info_20",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_unverified_info_21",
+      "type": "mainText",
+      "text": "Before forwarding news, an image, a video, a religious quotation, or an urgent message, verify the source, understand the context, and make sure the information is authentic. If it cannot be verified, it is better not to share it. If incorrect information has already been published, it should be removed or corrected, and those who may have been misled should be informed."
+    },
+    {
+      "id": "life_unverified_info_22",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_unverified_info_23",
+      "type": "mainText",
+      "text": "A person does not forward an alarming message without verifying it. A user confirms the authenticity of a religious quotation before publishing it. An administrator corrects an inaccurate news post after receiving reliable information. A friend does not publish an old image as though it depicts a recent event."
+    },
+    {
+      "id": "life_unverified_info_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_unverified_info_25",
+      "type": "commonMistake",
+      "text": "Forwarding messages that say, \"Urgently send this to everyone,\" without verification."
+    },
+    {
+      "id": "life_unverified_info_26",
+      "type": "commonMistake",
+      "text": "Publishing religious quotations without confirming their authenticity."
+    },
+    {
+      "id": "life_unverified_info_27",
+      "type": "commonMistake",
+      "text": "Spreading rumors, photographs, or news without understanding the context."
+    },
+    {
+      "id": "life_unverified_info_28",
+      "type": "commonMistake",
+      "text": "Failing to correct one's own inaccurate publication."
+    },
+    {
+      "id": "life_unverified_info_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_unverified_info_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I verify the source and context before publishing information?",
+        "Am I confident that what I forward is authentic?",
+        "Am I willing to acknowledge and correct my own mistakes?"
+      ]
+    },
+    {
+      "id": "life_unverified_info_31",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_unverified_info_32",
+      "type": "mainText",
+      "text": "✔ Do not forward a single doubtful message without verification."
+    },
+    {
+      "id": "life_unverified_info_33",
+      "type": "mainText",
+      "text": "✔ Verify the source of religious quotations and news."
+    },
+    {
+      "id": "life_unverified_info_34",
+      "type": "mainText",
+      "text": "✔ If you discover your own mistake, remove or correct the publication."
+    },
+    {
+      "id": "life_unverified_info_35",
+      "type": "mainText",
+      "text": "✔ Let your pages share only authentic and beneficial information."
+    },
+    {
+      "id": "life_unverified_info_36",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_unverified_info_37",
+      "type": "mainText",
+      "text": "Islam teaches believers to treat all information responsibly. A believer verifies the source and context, does not spread rumors, doubtful messages, unconfirmed news, images, or religious quotations, and, if they make a mistake, corrects it, remembering that truthfulness and responsibility are part of noble character."
+    }
+  ]
+}

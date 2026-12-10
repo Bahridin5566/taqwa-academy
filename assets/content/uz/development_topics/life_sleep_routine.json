@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_sleep_routine",
+  "title": "Uyqu va tonggi tartib",
+  "subtitle": "Oqilona kun tartibi farz vazifalarni osonroq bajarishga, vaqtni yaxshiroq boshqarishga va foydali ishlarda barqaror bo‘lishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_sleep_routine_1",
+      "type": "section",
+      "title": "Uyqu va tonggi tartib"
+    },
+    {
+      "id": "life_sleep_routine_2",
+      "type": "mainText",
+      "text": "Ba’zilar ish sababli uyqudan voz kechadilar, boshqalar esa zarurat bo‘lmasa ham kech yotadilar va kunni zo‘rg‘a boshlaydilar. Natijada ibodat, ish, oila va ichki tartib zarar ko‘radi. Islom uyquga joiz ehtiyoj sifatida, tongga esa ibodat va foydali ishlar uchun barakali vaqt sifatida qarashni o‘rgatadi. Shu bilan birga, kun tartibini o‘z-o‘zicha maqsadga aylantirmaslik lozim."
+    },
+    {
+      "id": "life_sleep_routine_3",
+      "type": "mainText",
+      "text": "Yechim uyqu odoblariga amal qilish, imkon qadar o‘z vaqtida uxlash va uyg‘onish, tongni Allohga ibodat hamda foydali vazifalar bilan boshlashdan iborat. Agar uyqu bilan bog‘liq muammolar uzoq davom etsa, shifokorga murojaat qilish kerak."
+    },
+    {
+      "id": "life_sleep_routine_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_sleep_routine_5",
+      "type": "introduction",
+      "text": "Oqilona kun tartibi farz vazifalarni osonroq bajarishga, vaqtni yaxshiroq boshqarishga va foydali ishlarda barqaror bo‘lishga yordam beradi."
+    },
+    {
+      "id": "life_sleep_routine_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_sleep_routine_7",
+      "type": "mainText",
+      "text": "Mo‘min uyquni ibodat va mas’uliyatlarni bajarish uchun vosita sifatida ishlatib, vaqtini va kuchini asraydi. U uyquni beparvolik yoki o‘zini ortiqcha holdan toydirish uchun bahona qilmaydi."
+    },
+    {
+      "id": "life_sleep_routine_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_sleep_routine_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«U sizlar uchun kechani libos, uyquni orom, kunduzni esa faoliyat vaqti qildi.»\n«Al-Furqon» surasi, 25:47.",
+      "_closed": true
+    },
+    {
+      "id": "life_sleep_routine_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Namozni ado et... va ayniqsa tong paytidagi Qur’on tilovatini. Albatta, tongdagi Qur’on tilovati guvohlik qilinadigan amaldir.»\n«Al-Isro» surasi, 17:78.",
+      "_closed": true
+    },
+    {
+      "id": "life_sleep_routine_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Uning alomatlaridan biri — kechasi va kunduzgi uyqungiz hamda Uning fazlidan rizq izlashingizdir...»\n«Ar-Rum» surasi, 30:23.",
+      "_closed": true
+    },
+    {
+      "id": "life_sleep_routine_12",
+      "type": "mainText",
+      "text": "Bu oyatlar uyqu Allohning ne’mati ekanini, tong esa ibodat va foydali faoliyat vaqti ekanini eslatadi."
+    },
+    {
+      "id": "life_sleep_routine_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_sleep_routine_14",
+      "type": "hadithEvidence",
+      "text": "Al-Baro ibn Ozib رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Uxlash uchun yotganingda namoz uchun oladigan tahorat kabi tahorat ol, so‘ng o‘ng yonboshing bilan yot...»\nSahih al-Buxoriy (247); Sahih Muslim (2710).",
+      "_closed": true
+    },
+    {
+      "id": "life_sleep_routine_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Sizlardan biri uxlaganida shayton uning ensasiga uchta tugun tugadi... Agar u uyg‘onsa, Allohni zikr qilsa, tahorat olsa va namoz o‘qisa, tetik va xushkayfiyat bo‘lib tong ottiradi...»\nSahih al-Buxoriy (1142); Sahih Muslim (776).",
+      "_closed": true
+    },
+    {
+      "id": "life_sleep_routine_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_sleep_routine_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari erta vaqtning qadrini bilganlar, namozlarni o‘z vaqtida ado etishga harakat qilganlar va uyquni ibodat hamda mas’uliyatlarni bajarish uchun kuchni tiklash vositasi deb bilganlar."
+    },
+    {
+      "id": "life_sleep_routine_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_sleep_routine_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy uyg‘onish haqidagi hadisni sharhlar ekan, Allohni zikr qilish, tahorat olish va namoz o‘qish insonga kunni ibodat va g‘ayrat bilan boshlashga yordam berishini tushuntirgan. Ibn Hajar al-Asqaloniy esa uyqudan oldin tahorat olish haqidagi hadisni sharhlar ekan, bu odobga amal qilishning fazilatini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 776-raqamli hadis sharhi; «Fath al-Bari», 247-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_sleep_routine_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_sleep_routine_21",
+      "type": "mainText",
+      "text": "Islom imkon qadar kam uxlashni talab qilmaydi. Yetarli uyqu va oqilona tonggi tartib insonga o‘z vazifalarini yaxshiroq bajarishga yordam beradi. Agar uyqusizlik, kuchli uyquchanlik yoki boshqa uyqu buzilishlari uzoq vaqt davom etsa, shifokorga murojaat qilish kerak."
+    },
+    {
+      "id": "life_sleep_routine_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_sleep_routine_23",
+      "type": "mainText",
+      "text": "Inson o‘z vaqtida uxlash uchun oldindan chalg‘ituvchi qurilmalarni o‘chiradi. Uyg‘ongach Allohni zikr qiladi, bomdod namozini o‘qiydi, so‘ng ish yoki o‘qishga kirishadi. Ota-onalar farzandlariga ortiqcha shoshilmasdan, xotirjam kechki tartibni shakllantirishga yordam beradilar."
+    },
+    {
+      "id": "life_sleep_routine_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_sleep_routine_25",
+      "type": "commonMistake",
+      "text": "Zarurat bo‘lmasa ham kech yotish."
+    },
+    {
+      "id": "life_sleep_routine_26",
+      "type": "commonMistake",
+      "text": "Beparvolik sababli bomdod namozini o‘tkazib yuborish."
+    },
+    {
+      "id": "life_sleep_routine_27",
+      "type": "commonMistake",
+      "text": "Uyqu odoblariga amal qilmaslik."
+    },
+    {
+      "id": "life_sleep_routine_28",
+      "type": "commonMistake",
+      "text": "Kam uxlab o‘zini holdan toydirishni tirishqoqlik belgisi deb hisoblash."
+    },
+    {
+      "id": "life_sleep_routine_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_sleep_routine_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_sleep_routine_31",
+      "type": "section",
+      "title": "Uzrli sababsiz o‘z vaqtida uxlayapmanmi?"
+    },
+    {
+      "id": "life_sleep_routine_32",
+      "type": "section",
+      "title": "Tongni Allohni zikr qilish va farz namoz bilan boshlayapmanmi?"
+    },
+    {
+      "id": "life_sleep_routine_33",
+      "type": "section",
+      "title": "Kun tartibim mas’uliyatlarimni yaxshiroq bajarishga yordam beryaptimi?"
+    },
+    {
+      "id": "life_sleep_routine_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_sleep_routine_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Imkon qadar har kuni bir vaqtda uxlang va uyg‘oning.",
+        "Uxlashdan oldin tahorat oling va Sunnatda kelgan kechki zikrlarni o‘qing.",
+        "Uyg‘onganingizdan keyin kunni Allohni zikr qilish va bomdod namozi bilan boshlang.",
+        "Agar uyqu bilan bog‘liq muammolar uzoq vaqt davom etsa, shifokorga murojaat qiling."
+      ]
+    },
+    {
+      "id": "life_sleep_routine_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_sleep_routine_37",
+      "type": "mainText",
+      "text": "Islomda uyqu va tonggi tartib me’yor, Allohga shukr qilish va farz ishlarda barqarorlik asosida quriladi. Mo‘min uyqu odoblariga amal qiladi, yangi kunni oqilona boshlaydi, kuchini asraydi va uni ibodat, oila, mehnat hamda boshqa foydali ishlarga sarflaydi."
+    }
+  ]
+}

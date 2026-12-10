@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_family_parent_responsibility",
+  "type": "topic",
+  "area": "family",
+  "title": "Parents' Responsibilities",
+  "sourceLocale": "ru",
+  "locale": "en",
+  "language": "en",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 25,
+  "contentFile": "family_parent_responsibility",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

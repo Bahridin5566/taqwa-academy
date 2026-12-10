@@ -1,0 +1,30 @@
+{
+  "id": "sneezing_etiquette",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "الْحَمْدُ لِلَّهِ",
+      "transliteration": "Al-hamdu lillah.",
+      "translation": "Хвала Аллаху.",
+      "source": "Хадис, аль-Бухари, № 6224",
+      "notes": "Произносится человеком, который чихнул.",
+      "repeat": 1
+    },
+    {
+      "arabic": "يَرْحَمُكَ اللَّهُ",
+      "transliteration": "Yarhamukallah.",
+      "translation": "Да помилует тебя Аллах.",
+      "source": "Хадис, аль-Бухари, № 6224",
+      "notes": "Так отвечает мусульманин, услышавший, что чихнувший восхвалил Аллаха.",
+      "repeat": 1
+    },
+    {
+      "arabic": "يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+      "transliteration": "Yahdikumullahu wa yuslihu balakum.",
+      "translation": "Да наставит вас Аллах и исправит ваше положение.",
+      "source": "Хадис, аль-Бухари, № 6224",
+      "notes": "Так чихнувший отвечает тому, кто сказал ему «Ярхамукаллах».",
+      "repeat": 1
+    }
+  ]
+}

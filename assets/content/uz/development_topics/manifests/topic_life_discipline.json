@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_life_discipline",
+  "type": "topic",
+  "area": "life_responsibility",
+  "title": "Intizom",
+  "sourceLocale": "ru",
+  "locale": "uz",
+  "language": "uz",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "notStarted",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 35,
+  "contentFile": "life_discipline",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

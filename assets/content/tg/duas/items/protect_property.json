@@ -1,0 +1,13 @@
+{
+  "id": "protect_property",
+  "type": "collection",
+  "status": "available",
+  "item_ids": [
+    "entering_home",
+    "leaving_home",
+    "stopping_place",
+    "new_home",
+    "from_harm"
+  ],
+  "notes": "Дуо зарурати қулф кардани молу мулк, риояи бехатарии сӯхтор, шартҳои нигоҳдорӣ ва истифодаи воситаҳои қонунии муҳофизатро бекор намекунад."
+}

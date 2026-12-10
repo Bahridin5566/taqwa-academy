@@ -1,0 +1,13 @@
+{
+  "id": "anger_refuge",
+  "status": "available",
+  "source": "Хадис, аль-Бухари и Муслим",
+  "notes": "Произносится при возникновении сильного гнева.",
+  "entries": [
+    {
+      "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "transliteration": "A‘udhu billahi minash-shaytanir-rajim.",
+      "translation": "Прибегаю к защите Аллаха от проклятого шайтана."
+    }
+  ]
+}

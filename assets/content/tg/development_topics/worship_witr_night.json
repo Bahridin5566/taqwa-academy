@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_witr_night",
+  "title": "Витр ва намозҳои шаб",
+  "subtitle": "Витр намозҳои шабро бо адади тоқ анҷом медиҳад. Расули Худо ﷺ фармуданд, ки охирин намози шаб витр бошад (Саҳеҳ Бухорӣ, №998; Саҳеҳ Муслим, №751).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_witr_night_1",
+      "type": "introduction",
+      "text": "Витр намозҳои шабро бо адади тоқ анҷом медиҳад. Расули Худо ﷺ фармуданд, ки охирин намози шаб витр бошад (Саҳеҳ Бухорӣ, №998; Саҳеҳ Муслим, №751)."
+    },
+    {
+      "id": "worship_witr_night_2",
+      "type": "mainText",
+      "text": "Дар мазҳаби ҳанафӣ витр воҷиб аст, аммо тафсилоти ракаатҳо, қунут, вақт ва қазо бояд аз ҷониби олими ҳанафӣ тасдиқ шавад. Намози шаб набояд сабаби аз даст рафтани Бомдод ё ҳуқуқи оила гардад."
+    }
+  ]
+}

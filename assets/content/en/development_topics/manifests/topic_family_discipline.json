@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_family_discipline",
+  "type": "topic",
+  "area": "family",
+  "title": "Gentleness and Discipline",
+  "sourceLocale": "ru",
+  "locale": "en",
+  "language": "en",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 28,
+  "contentFile": "family_discipline",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_tawbah",
+  "title": "Repentance as Worship",
+  "subtitle": "Tawbah is return to Allah by stopping the sin, regretting it, and firmly intending not to return. When another person’s right was violated, restoration or safe reconciliation is also required. Allah commands sincere repentance (At-Tahrim 66:8) and forbids despair of His mercy (Az-Zumar 39:53).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_tawbah_1",
+      "type": "introduction",
+      "text": "Tawbah is return to Allah by stopping the sin, regretting it, and firmly intending not to return. When another person’s right was violated, restoration or safe reconciliation is also required. Allah commands sincere repentance (At-Tahrim 66:8) and forbids despair of His mercy (Az-Zumar 39:53)."
+    },
+    {
+      "id": "worship_tawbah_2",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ described Allah’s immense joy at a servant’s repentance (Sahih Muslim, no. 2747). Violence, debt, crime, and continuing harm require restoration guided by qualified religious and legal professionals."
+    }
+  ]
+}

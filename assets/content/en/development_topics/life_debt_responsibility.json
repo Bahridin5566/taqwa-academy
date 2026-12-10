@@ -1,0 +1,235 @@
+{
+  "lessonId": "topic_life_debt_responsibility",
+  "title": "Debt and the Debtor's Responsibility",
+  "subtitle": "A responsible attitude toward debt preserves trust between people, protects the rights of both parties, and helps prevent injustice.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_debt_responsibility_1",
+      "type": "section",
+      "title": "Debt and the Debtor's Responsibility"
+    },
+    {
+      "id": "life_debt_responsibility_2",
+      "type": "mainText",
+      "text": "Islam permits a person to borrow when there is a genuine need, but it requires this to be approached with great responsibility. Debt is not merely a financial matter; it is an obligation before both people and Allah. If a person falls into hardship, that is not in itself a sin. However, deliberately avoiding repayment, making false promises, and abusing people's trust are grave wrongs."
+    },
+    {
+      "id": "life_debt_responsibility_3",
+      "type": "mainText",
+      "text": "The problem arises when a person borrows without a sincere intention to repay, hides from the creditor, continually delays repayment despite having the means, or leaves no record of their outstanding obligations. On the other hand, not everyone who is genuinely unable to repay a debt on time should be accused of dishonesty."
+    },
+    {
+      "id": "life_debt_responsibility_4",
+      "type": "mainText",
+      "text": "The solution is to borrow only when necessary, record the debt and the agreed repayment date, maintain communication with the creditor, promptly inform them of any difficulties, make at least partial repayments whenever possible, and inform one's family or heirs about any outstanding debts if there is a risk of not being able to settle them."
+    },
+    {
+      "id": "life_debt_responsibility_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_debt_responsibility_6",
+      "type": "introduction",
+      "text": "A responsible attitude toward debt preserves trust between people, protects the rights of both parties, and helps prevent injustice."
+    },
+    {
+      "id": "life_debt_responsibility_7",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_debt_responsibility_8",
+      "type": "mainText",
+      "text": "A believer strives to fulfill their financial obligations honestly, and if repayment becomes genuinely impossible, they explain the situation openly and do everything within their ability to repay the debt."
+    },
+    {
+      "id": "life_debt_responsibility_9",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_debt_responsibility_10",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“O you who believe! When you contract a debt for a fixed term, write it down.”\nSurah Al-Baqarah, 2:282.",
+      "_closed": true
+    },
+    {
+      "id": "life_debt_responsibility_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“But if the debtor is in hardship, then grant him time until it becomes easier for him...”\nSurah Al-Baqarah, 2:280.",
+      "_closed": true
+    },
+    {
+      "id": "life_debt_responsibility_12",
+      "type": "mainText",
+      "text": "These verses teach believers to record debts, uphold the rights of both parties, and show mercy to a person who is genuinely experiencing hardship."
+    },
+    {
+      "id": "life_debt_responsibility_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_debt_responsibility_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n“Delaying repayment by a wealthy person is injustice.”\nSahih al-Bukhari (2400); Sahih Muslim (1564).",
+      "_closed": true
+    },
+    {
+      "id": "life_debt_responsibility_15",
+      "type": "hadithEvidence",
+      "text": "It is also narrated from Abu Hurayrah رضي الله عنه that the Prophet ﷺ said:\n“Whoever takes people's wealth intending to repay it, Allah will help him repay it. But whoever takes it intending to keep it for himself, Allah will destroy him.”\nSahih al-Bukhari (2387).",
+      "_closed": true
+    },
+    {
+      "id": "life_debt_responsibility_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_debt_responsibility_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ took debt obligations very seriously. They strove to repay their debts on time, safeguard people's trust, and never treated borrowing lightly."
+    },
+    {
+      "id": "life_debt_responsibility_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_debt_responsibility_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadiths concerning debt, explained that deliberately refusing to repay despite having the means is an act of injustice, whereas a person who is genuinely unable to repay deserves an extension. See: Sharh Sahih Muslim, commentary on Hadith no. 1564."
+    },
+    {
+      "id": "life_debt_responsibility_20",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, in Fath al-Bari, commenting on the hadiths concerning debt, explained that a sincere intention to repay is a sign of honesty, while deception and the deliberate appropriation of another person's property are grave sins."
+    },
+    {
+      "id": "life_debt_responsibility_21",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_debt_responsibility_22",
+      "type": "mainText",
+      "text": "One person lost their job, immediately informed the creditor about the difficulty, agreed on a new repayment schedule, and regularly repaid at least part of the debt. Another person had the ability to pay but avoided the creditor, made excuses, and spent money on unnecessary purchases. The first strives to fulfill an obligation, while the second deliberately violates the rights of others."
+    },
+    {
+      "id": "life_debt_responsibility_23",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_debt_responsibility_24",
+      "type": "commonMistake",
+      "text": "Borrowing without intending to repay."
+    },
+    {
+      "id": "life_debt_responsibility_25",
+      "type": "commonMistake",
+      "text": "Failing to record the debt and the agreed repayment terms."
+    },
+    {
+      "id": "life_debt_responsibility_26",
+      "type": "commonMistake",
+      "text": "Cutting off communication with the creditor."
+    },
+    {
+      "id": "life_debt_responsibility_27",
+      "type": "commonMistake",
+      "text": "Failing to inform one's family or heirs about outstanding debts."
+    },
+    {
+      "id": "life_debt_responsibility_28",
+      "type": "commonMistake",
+      "text": "Humiliating a debtor who is genuinely experiencing severe hardship."
+    },
+    {
+      "id": "life_debt_responsibility_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_debt_responsibility_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I fulfill my debt obligations on time?",
+        "Do I communicate honestly when difficulties arise?",
+        "Have I properly recorded my debt obligations?"
+      ]
+    },
+    {
+      "id": "life_debt_responsibility_31",
+      "type": "section",
+      "title": "Do my loved ones know about my debts if necessary?"
+    },
+    {
+      "id": "life_debt_responsibility_32",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_debt_responsibility_33",
+      "type": "mainText",
+      "text": "✔ Check whether you have any overdue debts."
+    },
+    {
+      "id": "life_debt_responsibility_34",
+      "type": "mainText",
+      "text": "✔ Contact your creditor if you need to discuss repayment deadlines."
+    },
+    {
+      "id": "life_debt_responsibility_35",
+      "type": "mainText",
+      "text": "✔ If possible, make at least a partial repayment."
+    },
+    {
+      "id": "life_debt_responsibility_36",
+      "type": "mainText",
+      "text": "✔ Record your debt obligations and keep the relevant information in a safe place."
+    },
+    {
+      "id": "life_debt_responsibility_37",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_debt_responsibility_38",
+      "type": "mainText",
+      "text": "Islam cultivates honesty, responsibility, and respect for the rights of others. Deliberately avoiding repayment of a debt is prohibited, whereas a person who is genuinely facing hardship should be given the opportunity to fulfill their obligations without humiliation or unjust pressure. Complex issues involving loan agreements, security for obligations, bankruptcy, inheritance, legal disputes, and legislation require consultation with a trustworthy and knowledgeable scholar as well as an appropriately qualified specialist."
+    }
+  ]
+}

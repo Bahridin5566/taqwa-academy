@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_life_early_morning",
+  "type": "topic",
+  "area": "life_responsibility",
+  "title": "Фоидаи барвақт оғоз кардани рӯз",
+  "sourceLocale": "ru",
+  "locale": "tg",
+  "language": "tg",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "notStarted",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 37,
+  "contentFile": "life_early_morning",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

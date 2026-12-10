@@ -1,0 +1,14 @@
+{
+  "id": "stopping_place",
+  "status": "available",
+  "source": "Хадис, Муслим, № 2708",
+  "notes": "Произносится при остановке в гостинице, доме, лагере или любом новом месте пребывания.",
+  "entries": [
+    {
+      "arabic": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+      "transliteration": "A‘udhu bikalimatillahit-tammati min sharri ma khalaq.",
+      "translation": "Прибегаю к защите совершенных слов Аллаха от зла всего, что Он сотворил."
+    }
+  ],
+  "repeat": 1
+}

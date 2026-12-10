@@ -1,0 +1,480 @@
+{
+  "lessonId": "topic_character_rahma",
+  "title": "Mercy",
+  "subtitle": "Mercy is the noble quality that motivates care and compassion toward Allah's creation.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Anbiya 21:107; Aal 'Imran 3:159; Al-A'raf 7:56",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Sunan at-Tirmidhi; Sunan Abu Dawud",
+      "reference": "At-Tirmidhi 1924; Abu Dawud 4941; Al-Bukhari 7376; Muslim 2319",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "rahma_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "rahma_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "rahma_why_2",
+      "type": "introduction",
+      "text": "One walks past the suffering of others without caring."
+    },
+    {
+      "id": "rahma_why_3",
+      "type": "introduction",
+      "text": "He ignores the weak, does not help those in need, and thinks only about himself."
+    },
+    {
+      "id": "rahma_why_4",
+      "type": "introduction",
+      "text": "The other notices people's pain, feels compassion for them, helps them as much as he can, and sincerely wishes good for everyone."
+    },
+    {
+      "id": "rahma_why_5",
+      "type": "introduction",
+      "text": "Which one is closer to Allah?"
+    },
+    {
+      "id": "rahma_why_6",
+      "type": "introduction",
+      "text": "Which one will people love more?"
+    },
+    {
+      "id": "rahma_why_7",
+      "type": "introduction",
+      "text": "Which one will receive Allah's mercy?"
+    },
+    {
+      "id": "rahma_why_8",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "rahma_why_9",
+      "type": "introduction",
+      "text": "It is mercy that is one of the greatest qualities Islam nurtures within the human heart."
+    },
+    {
+      "id": "rahma_why_10",
+      "type": "introduction",
+      "text": "Mercy is not merely feeling sorry for someone."
+    },
+    {
+      "id": "rahma_why_11",
+      "type": "introduction",
+      "text": "It is the desire to do good, relieve the suffering of others, and refrain from causing them harm."
+    },
+    {
+      "id": "rahma_why_12",
+      "type": "introduction",
+      "text": "This was the character of all the Prophets."
+    },
+    {
+      "id": "rahma_why_13",
+      "type": "introduction",
+      "text": "It was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "rahma_why_14",
+      "type": "introduction",
+      "text": "He showed mercy to children and adults, to the poor and the wealthy, to the sick and the weak, to animals, and even to his enemies."
+    },
+    {
+      "id": "rahma_why_15",
+      "type": "introduction",
+      "text": "That is why Islam teaches that a true believer does not live only for himself."
+    },
+    {
+      "id": "rahma_why_16",
+      "type": "introduction",
+      "text": "He cares for Allah's creation because he hopes for the mercy of his Lord."
+    },
+    {
+      "id": "rahma_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what mercy means in Islam;",
+        "why mercy is one of the qualities most beloved to Allah;",
+        "how mercy is shown toward people and animals;",
+        "why cruelty hardens the heart;",
+        "how to develop true mercy within yourself."
+      ]
+    },
+    {
+      "id": "rahma_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "rahma_main_1",
+      "type": "mainText",
+      "text": "Mercy is the noble quality that motivates a person to show kindness, compassion, and care toward Allah's creation. A merciful person hopes for Allah's mercy, benefits others, refrains from harming them, and strives to relieve their suffering."
+    },
+    {
+      "id": "rahma_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "rahma_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"We have not sent you except as a mercy to all the worlds.\"\nSurah Al-Anbiya, 21:107."
+    },
+    {
+      "id": "rahma_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe Messenger of Allah ﷺ was not sent only to one group of people. He was sent as a mercy for all humanity and for all of Allah's creation. Therefore, every Muslim should strive to follow his example of mercy."
+    },
+    {
+      "id": "rahma_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"It is by the mercy of Allah that you were gentle with them. Had you been harsh and hard-hearted, they would certainly have dispersed from around you.\"\nSurah Aal 'Imran, 3:159."
+    },
+    {
+      "id": "rahma_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nMercy brings people's hearts together. Cruelty, on the other hand, destroys relationships and can even drive people away from the truth."
+    },
+    {
+      "id": "rahma_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, the mercy of Allah is near to those who do good.\"\nSurah Al-A'raf, 7:56."
+    },
+    {
+      "id": "rahma_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThose who show kindness and mercy to others have a special hope of receiving Allah's mercy. Every good deed brings a person closer to his Lord."
+    },
+    {
+      "id": "rahma_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "rahma_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Amr رضي الله عنهما\nThe Messenger of Allah ﷺ said:\n\"The Most Merciful shows mercy to those who are merciful. Show mercy to those on the earth, and the One above the heavens will show mercy to you.\"\nNarrated by:\nImam At-Tirmidhi, Sunan, Hadith No. 1924.\nImam Abu Dawud, Sunan, Hadith No. 4941."
+    },
+    {
+      "id": "rahma_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nReceiving Allah's mercy is closely connected to the way we treat others. Whoever shows mercy to Allah's creation becomes deserving of Allah's mercy."
+    },
+    {
+      "id": "rahma_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Jarir ibn Abdullah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Whoever does not show mercy to people will not be shown mercy.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 7376.\nImam Muslim, Sahih, Hadith No. 2319."
+    },
+    {
+      "id": "rahma_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nCruelty and lack of compassion deprive a person of a tremendous blessing. A believer should cultivate compassion, care, and the desire to benefit others while hoping for Allah's mercy."
+    },
+    {
+      "id": "rahma_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "rahma_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Khattab رضي الله عنه said:\n\"Whoever does not show mercy will not be shown mercy.\"\nThis advice reflects the Companions' understanding of the words of the Messenger of Allah ﷺ and was frequently repeated when teaching good character."
+    },
+    {
+      "id": "rahma_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that Allah's mercy is closely connected to the way a person treats others. A person who has no compassion for Allah's creation should not expect to receive Allah's mercy."
+    },
+    {
+      "id": "rahma_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"A heart that contains no mercy is far from every kind of goodness.\"\nSource:\nThis well-known statement of Ibn Mas'ud رضي الله عنه is recorded in early collections of narrations from the Companions and in books on Islamic ethics."
+    },
+    {
+      "id": "rahma_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nWhen a person loses compassion for others, his heart gradually becomes hard. Such a heart finds it increasingly difficult to perform good deeds, accept sincere advice, and remain grateful to Allah."
+    },
+    {
+      "id": "rahma_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "rahma_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "rahma_scholars_2",
+      "type": "quote",
+      "text": "\"Mercy is compassion that motivates a person to benefit Allah's creation and to refrain from harming them.\""
+    },
+    {
+      "id": "rahma_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim* (his commentary on the hadiths about mercy)."
+    },
+    {
+      "id": "rahma_scholars_4",
+      "type": "mainText",
+      "text": "This teaches us that mercy is not merely an emotion."
+    },
+    {
+      "id": "rahma_scholars_5",
+      "type": "mainText",
+      "text": "It must be expressed through kind words, helpful actions, and sincere care for others."
+    },
+    {
+      "id": "rahma_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "rahma_scholars_7",
+      "type": "quote",
+      "text": "\"Mercy is the fruit of a living heart. The more alive the heart is, the greater its compassion for Allah's creation.\""
+    },
+    {
+      "id": "rahma_scholars_8",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about purification of the heart and spiritual development."
+    },
+    {
+      "id": "rahma_scholars_9",
+      "type": "mainText",
+      "text": "These words show that cruelty is a sign of a diseased heart, while mercy is a sign of a spiritually living heart."
+    },
+    {
+      "id": "rahma_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "rahma_simple_1",
+      "type": "mainText",
+      "text": "Mercy (rahmah, الرحمة) is a quality of the heart that motivates a person to feel compassion for others, wish them well, and help them for the sake of Allah."
+    },
+    {
+      "id": "rahma_simple_2",
+      "type": "mainText",
+      "text": "Mercy is not limited to feelings."
+    },
+    {
+      "id": "rahma_simple_3",
+      "type": "mainText",
+      "text": "It is expressed through actions."
+    },
+    {
+      "id": "rahma_simple_4",
+      "type": "mainText",
+      "text": "A merciful person:"
+    },
+    {
+      "id": "rahma_simple_5",
+      "type": "mainText",
+      "text": "shows compassion to those who are suffering;"
+    },
+    {
+      "id": "rahma_simple_6",
+      "type": "mainText",
+      "text": "helps the weak and those in need;"
+    },
+    {
+      "id": "rahma_simple_7",
+      "type": "mainText",
+      "text": "cares for parents, children, and relatives;"
+    },
+    {
+      "id": "rahma_simple_8",
+      "type": "mainText",
+      "text": "forgives when forgiveness is appropriate;"
+    },
+    {
+      "id": "rahma_simple_9",
+      "type": "mainText",
+      "text": "does not harm people or animals;"
+    },
+    {
+      "id": "rahma_simple_10",
+      "type": "mainText",
+      "text": "wishes for others the same good that he wishes for himself."
+    },
+    {
+      "id": "rahma_simple_11",
+      "type": "mainText",
+      "text": "True mercy grows from strong faith."
+    },
+    {
+      "id": "rahma_simple_12",
+      "type": "mainText",
+      "text": "The more a person realizes Allah's mercy toward him, the more mercy he shows toward others."
+    },
+    {
+      "id": "rahma_simple_13",
+      "type": "mainText",
+      "text": "Imagine a gardener."
+    },
+    {
+      "id": "rahma_simple_14",
+      "type": "mainText",
+      "text": "Every day he waters the trees, takes care of them, and protects them from harm."
+    },
+    {
+      "id": "rahma_simple_15",
+      "type": "mainText",
+      "text": "With time, the garden becomes beautiful and full of fruit."
+    },
+    {
+      "id": "rahma_simple_16",
+      "type": "mainText",
+      "text": "But if he neglects it, the trees begin to wither."
+    },
+    {
+      "id": "rahma_simple_17",
+      "type": "mainText",
+      "text": "The same is true of the human heart."
+    },
+    {
+      "id": "rahma_simple_18",
+      "type": "mainText",
+      "text": "Every act of kindness and every act of mercy gives new life to the heart."
+    },
+    {
+      "id": "rahma_simple_19",
+      "type": "mainText",
+      "text": "Cruelty, indifference, and selfishness gradually dry it out."
+    },
+    {
+      "id": "rahma_simple_20",
+      "type": "mainText",
+      "text": "Mercy benefits not only the one who receives it."
+    },
+    {
+      "id": "rahma_simple_21",
+      "type": "mainText",
+      "text": "It first purifies the heart of the one who shows it."
+    },
+    {
+      "id": "rahma_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "rahma_life_examples",
+      "type": "list",
+      "items": [
+        "Every day he waters the trees, takes care of them, and protects them from harm.",
+        "With time, the garden becomes beautiful and full of fruit.",
+        "Every act of kindness and every act of mercy gives new life to the heart."
+      ]
+    },
+    {
+      "id": "rahma_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "rahma_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"Mercy is a sign of weakness.\" No. Showing mercy often requires far greater strength than showing harshness or taking revenge."
+    },
+    {
+      "id": "rahma_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"Mercy means ignoring every form of wrongdoing.\" No. Islam calls for mercy but never abolishes justice. Sometimes true mercy means stopping evil in a just and lawful manner."
+    },
+    {
+      "id": "rahma_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"Feeling sorry for people is enough.\" No. True mercy is demonstrated through action. If a person is able to help but refuses without a valid reason, sympathy alone is not enough."
+    },
+    {
+      "id": "rahma_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Mercy should only be shown to Muslims.\" No. The Messenger of Allah ﷺ showed mercy to children, neighbors, the poor, travelers, animals, and even to his enemies. Mercy is a characteristic of a Muslim toward all of Allah's creation within the limits set by Islamic law."
+    },
+    {
+      "id": "rahma_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "rahma_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I notice people who need help?",
+        "Is it easy for me to forgive when forgiveness brings benefit?",
+        "Do I show mercy to my parents, spouse, children, and relatives?",
+        "Do I treat animals with kindness and care?",
+        "Would I want Allah to treat me the same way that I treat other people?"
+      ]
+    },
+    {
+      "id": "rahma_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "rahma_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Perform at least one good deed purely for the sake of Allah without expecting gratitude or praise.",
+        "Try to help someone in need through your words, your actions, or your support.",
+        "Every evening, write in the app one occasion when you showed mercy or experienced Allah's mercy toward yourself."
+      ]
+    },
+    {
+      "id": "rahma_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "rahma_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Mercy is one of the qualities most beloved to Allah.",
+        "It begins in the heart and must be reflected in actions.",
+        "Mercy opens the doors to Allah's mercy.",
+        "Cruelty hardens the heart and distances a person from goodness.",
+        "The Messenger of Allah ﷺ was the greatest example of mercy toward all of Allah's creation.",
+        "The more mercy a person shows to others for the sake of Allah, the greater his hope of receiving the mercy of his Lord."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "lessonId": "topic_faith_religious_doubts",
+  "title": "Diniy shubhalarga qanday munosabatda bo‘lish kerak",
+  "subtitle": "Bilim etishmasligi, noto'g'ri tushunilgan matn, hissiy shok, polemik materiallarni doimiy ko'rish yoki obsesif fikr tufayli shubha paydo bo'lishi mumkin. Savol paydo bo'lishining o'zi odamni imonsiz qilib qo'ymaydi. Savolni yashirmaslik va unga tasodifiy javoblar bermaslik, balki uning turini xotirjamlik bilan aniqlash va ishonchli bilimga murojaat qilish muhimdir.",
+  "metadata": {
+    "authoringStatus": "machine_translated_draft",
+    "contentReviewStatus": "pending",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "pending_full_native_review",
+    "sourceVerificationStatus": "pending",
+    "version": "2.0.0-draft",
+    "lastUpdated": "2026-08-22",
+    "publicationStatus": "not_connected"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Ali 'Imran 3:7; An-Nisa 4:82; An-Nahl 16:43; Al-Isra 17:36; Al-Hujurat 49:6",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari and Sahih Muslim",
+      "reference": "Sahih al-Bukhari 52 and 3276; Sahih Muslim 1599, 132a, 134a",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Classical tafsir and hadith commentary",
+      "reference": "Qualified review required for exact wording, context, and edition references",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "mentalHealth",
+      "title": "Professional review of obsessive doubt",
+      "reference": "Clinical review required where repetitive reassurance, OCD, anxiety, or depression is discussed",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_religious_doubts_001",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o'rganish muhim?"
+    },
+    {
+      "id": "faith_religious_doubts_002",
+      "type": "introduction",
+      "text": "Diniy savolning o'zi e'tiqodga qarshi jinoyat emas. Inson dalillarni bilmasligi, tarjimani noto'g'ri tushunishi, ko'rinadigan qarama-qarshilikka duch kelishi yoki hissiy idrokini o'zgartirgan tajribani boshdan kechirishi mumkin. To'g'ri munosabat uyatdan yoki shoshqaloq javob berishdan emas, balki aniq nima shubhada ekanligini va qanday bilim kerakligini aniq belgilashdan boshlanadi."
+    },
+    {
+      "id": "faith_religious_doubts_003",
+      "type": "introduction",
+      "text": "Turli masalalar chalkashib ketganda, shubhalar kuchayadi. Tarixiy fakt axloqiy baho, hissiy og‘riq mantiqiy rad etish, noto‘g‘ri iqtibos islomiy pozitsiya, musulmon xatosi esa dinning yolg‘onligiga dalil sifatida muhokama qilinadi. Darajalarni ajratish muammoni avtomatik ravishda hal qilmaydi, lekin bu halol so'rovni amalga oshirishga imkon beradi."
+    },
+    {
+      "id": "faith_religious_doubts_004",
+      "type": "introduction",
+      "text": "Ikki ekstremal bir xil darajada zararli. Birinchisi, har qanday savolni taqiqlash va savol beruvchini ayblashdir, bu esa uni tashvish va shubhali manbalar bilan yolg'iz qoldiradi. Ikkinchisi, har bir shubhani intellektual ustunlik belgisi deb bilish va asoslarni o'rganmasdan, polemik tarkibni cheksiz iste'mol qilishdir. Yetuk yo'l savolga hurmat, dalillar intizomi va sabr-toqatni birlashtiradi."
+    },
+    {
+      "id": "faith_religious_doubts_005",
+      "type": "introduction",
+      "text": "Ba'zida savol ko'p javoblardan keyin qaytib keladi, shakli o'zgaradi va yangi kafolat talab qiladi. Keyin muammo nafaqat ma'lumot etishmasligi, balki aniqlik uchun obsesif qidiruv bo'lishi mumkin. Bunday holda, qo'shimcha sporlar tsiklni saqlab turishga qodir. Diniy qoida va doimiy tashvish yoki hayotni buzish holatlarida, ruhiy salomatlik bo'yicha mutaxassisning yordami kerak."
+    },
+    {
+      "id": "faith_religious_doubts_006",
+      "type": "lessonObjective",
+      "title": "Mavzuni o'rganganingizdan so'ng, siz:",
+      "items": [
+        "intellektual so'roq, hissiy og'riq, noto'g'ri ma'lumot va intruziv shubhani farqlash;",
+        "umumiy chalkashlik hissi o'rniga bitta tekshiriladigan savolni shakllantirish;",
+        "iqtibos, tarjima, tarixiy bayonot va mantiqiy asosni tekshirish;",
+        "ko'rib chiqilayotgan masala bo'yicha malakali mutaxassisni tanlash;",
+        "javob izlaganda farz namozni saqlash;",
+        "Qachon cheksiz qidiruvni to'xtatish va klinik yordam so'rash kerakligini biling."
+      ]
+    },
+    {
+      "id": "faith_religious_doubts_007",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_religious_doubts_008",
+      "type": "mainText",
+      "text": "Shubha insonga yakuniy hukm sifatida emas, balki to'g'ri tavsiflanishi kerak bo'lgan vazifa sifatida ko'riladi. Ba'zi savollarni manbani tekshirish orqali, boshqalari arab tili yoki tarixni o'rganish orqali, boshqalari e'tiqod asoslarini tushunish orqali hal qilinishi mumkin, ba'zilari esa vaqt, ma'naviy yordam yoki tibbiy yordamni talab qiladi. Xuddi shu javob shubhaning barcha turlariga taalluqli emas."
+    },
+    {
+      "id": "faith_religious_doubts_009",
+      "type": "mainText",
+      "text": "Samimiy so'rov qoidalarni qabul qiladi: boshqa tomonning pozitsiyasini buzmang, har bir javobdan keyin savolni o'zgartirmang, isbotlangan va ehtimolni ajrating, bilim chegaralarini tan oling va o'z asosingizni tuzatishga tayyor bo'ling. Maqsad - haqiqat va yo'l-yo'riq, bahsda g'alaba qozonish yoki cheksiz intellektual rag'batlantirish hissi emas."
+    },
+    {
+      "id": "faith_religious_doubts_010",
+      "type": "mainText",
+      "text": "Bu masala tekshirilayotganda, imonning butun amaliyotini yo'q qilish shart emas. Farz deb bilgan narsasini saqlaydi, duo qiladi, ochiq-oydin haromlardan saqlaydi va yordam oladi. Bitta dalilning noaniqligi boshqa barcha e'tiqod asoslarini avtomatik ravishda yolg'onga aylantirmaydi."
+    },
+    {
+      "id": "faith_religious_doubts_011",
+      "type": "section",
+      "title": "Diniy shubhalarning asosiy turlari"
+    },
+    {
+      "id": "faith_religious_doubts_012",
+      "type": "mainText",
+      "title": "Asosiy bilimlarning etishmasligi",
+      "text": "Bu atama yoki pozitsiya g'alati tuyuladi, chunki odam mavzuning fonini o'rganmagan. Bir vaqtning o'zida eng murakkab argument emas, balki izchil kirish kursi foydalidir."
+    },
+    {
+      "id": "faith_religious_doubts_013",
+      "type": "mainText",
+      "title": "Tarjima yoki kotirovka xatosi",
+      "text": "Bahs oyatning noto‘g‘ri tarjimasi, olimning yirtilgan iborasi yoki sahihlik darajasi bo‘lmagan hadisga asoslanadi. Birinchi qadam matnni tekshirishdir."
+    },
+    {
+      "id": "faith_religious_doubts_014",
+      "type": "mainText",
+      "title": "Ko'rinadigan qarama-qarshilik",
+      "text": "Ikki matn yoki diniy bayonot va ilmiy haqiqat mos kelmaydigan ko'rinadi. Ikkalasining ishonchliligini, bayonotlar doirasini va kelishuvning tan olingan usullarini aniqlashtirish kerak."
+    },
+    {
+      "id": "faith_religious_doubts_015",
+      "type": "mainText",
+      "title": "Axloqiy ikkilanish",
+      "text": "Odamga norma yoki tarixiy voqeaning hikmatini tushunish qiyin. Me'yorning aniq tavsifini madaniy amaliyotdan ajratish va maqsadlar, shartlar va cheklovlarni tekshirish kerak."
+    },
+    {
+      "id": "faith_religious_doubts_016",
+      "type": "mainText",
+      "title": "Og'riqdan keyin hissiy shubha",
+      "text": "O'lim, kasallik yoki adolatsizlikdan keyin \"nima uchun?\" nafaqat argument qidirishni, balki qayg'uni ham keltiradi. Empatiyasiz quruq bahs foydasiz bo'lishi mumkin."
+    },
+    {
+      "id": "faith_religious_doubts_017",
+      "type": "mainText",
+      "title": "Ijtimoiy shubha",
+      "text": "Tengdoshlarining bosimi yoki musulmonlarning salbiy tasvirlari tufayli odam o'z e'tiqodidan uyaladi. Bu bilim, xavfsiz hamjamiyat va xotirjam suhbatlashish qobiliyatidir."
+    },
+    {
+      "id": "faith_religious_doubts_018",
+      "type": "mainText",
+      "title": "Obsesif shubha",
+      "text": "Javob bir necha daqiqaga osonroq bo'ladi, keyin yangi \"nima bo'lsa\" paydo bo'ladi. Asosiysi, yangi dalil emas, balki reaktsiyaning o'zgarishi va kafolatlarning cheklanishi."
+    },
+    {
+      "id": "faith_religious_doubts_019",
+      "type": "mainText",
+      "title": "Shubha bahona sifatida ishlatiladi",
+      "text": "Ba'zida odam foydali gunohni tark etishni xohlamaydi va faqat qarorni kechiktirish uchun savollarni to'playdi. Buni boshqalar haqida bilimsiz taxmin qilish mumkin emas, lekin o'zingizning motivatsiyangizni halol tekshirish foydalidir."
+    },
+    {
+      "id": "faith_religious_doubts_020",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "faith_religious_doubts_021",
+      "type": "quranEvidence",
+      "title": "Bilimlilar bilan bog'laning",
+      "text": "Alloh taolo: “Agar bilmasangiz, ilm ahlidan so‘rang”, dedi (Naxl, 43-oyat). Oyat jaholat holatini e’tirof etib, amaliy chiqish yo‘lini ko‘rsatadi. Bu har qanday mashhur odamga ishonishni anglatmaydi: ma'lum bir sohada malaka, ishonchlilik va tushunishni izlash kerak."
+    },
+    {
+      "id": "faith_religious_doubts_022",
+      "type": "quranEvidence",
+      "title": "Muqaddas Bitik ustida meditatsiya",
+      "text": "Alloh taolo Qur’on haqida tafakkur qilishga chorlaydi va agar u Alloh tomonidan bo'lmaganida, unda ko'p ziddiyatlar topilishiga ishora qiladi (Niso, 4:82; semantik tarjima). Tafakkur kontekstni o'qish va tafsir bilan maslahatlashishni talab qiladi; birgina tarjima qilingan parchadan xulosa chiqarishdan farq qiladi."
+    },
+    {
+      "id": "faith_religious_doubts_023",
+      "type": "quranEvidence",
+      "title": "Aniq va talqinni talab qiladigan oyatlar",
+      "text": "Qur’on Muqaddas Bitikning asosini tashkil etuvchi aniq oyatlar va to'g'ri tushunishni talab qiladigan boshqa oyatlar haqida xabar beradi; qochadigan odamlar chalkashlik uchun noaniq so'zlarga ergashadilar (Oli Imron, 3:7; semantik tarjima). Murakkab matn o'rganmasdan butunni yo'q qilish uchun emas, balki aniq asoslar asosida talqin qilinadi."
+    },
+    {
+      "id": "faith_religious_doubts_024",
+      "type": "quranEvidence",
+      "title": "Xabar tekshirilmoqda",
+      "text": "Alloh taolo bilmagan holda odamlarga zarar yetkazmaslik va keyin pushaymon bo‘lmaslik uchun muhim bir xabarni tekshirishni buyurgan (Hujurot, 49:6; semantik tarjima). Printsip, ayniqsa, manbani aniqlashdan oldin shubha tug'diradigan virusli ayblovlar, tarixiy rasmlar va iqtiboslar uchun juda muhimdir."
+    },
+    {
+      "id": "faith_religious_doubts_025",
+      "type": "quranEvidence",
+      "title": "Bilimsiz ergashmang",
+      "text": "Alloh taolo: “O‘zing bilmagan narsaga ergashma”, dedi va eshitish, ko‘rish va qalb mas’uliyatini eslatdi (Al-Isro, 17:36; semantik tarjima). Javobni ko'r-ko'rona qabul qilish va shubhani ko'r-ko'rona qabul qilish ikkalasini ham sinab ko'rish kerak."
+    },
+    {
+      "id": "faith_religious_doubts_026",
+      "type": "section",
+      "title": "Sahih sunnat nima deydi"
+    },
+    {
+      "id": "faith_religious_doubts_027",
+      "type": "hadithEvidence",
+      "title": "Savol berish va tsiklni tugatish",
+      "text": "Rasululloh sollallohu alayhi vasallam nomaqbullik darajasiga qadar davom etishi mumkin bo'lgan qo'zg'atuvchi savollar zanjiri haqida xabar berib, Allohdan panoh so'rashni va to'xtatishni buyurdilar (Sahih al-Buxoriy, № 3276; Sahih Muslim, № 134a; semantik tarjima). Hadis ixlos bilan o'rganishni man qilmaydi; u cheksiz bilimga intilmaydigan cheksiz tsiklga javob beradi."
+    },
+    {
+      "id": "faith_religious_doubts_028",
+      "type": "hadithEvidence",
+      "title": "Og'ir beixtiyor fikrlar",
+      "text": "Sahobalar aytish qiyin bo'lgan fikrlarni aytishdi. Rasululloh sollallohu alayhi vasallam ularning bunday fikrlardan nafratlanishini aniq iymon deb atadilar (Sahih Muslim, № 132a; semantik tarjima). Keraksiz fikr va ongli ravishda qabul qilingan e'tiqod bir xil narsa emas."
+    },
+    {
+      "id": "faith_religious_doubts_029",
+      "type": "hadithEvidence",
+      "title": "Aniq va shubhali",
+      "text": "Rasululloh sollallohu alayhi vasallam ruxsat etilgan narsa aniq, harom narsa aniq va ular orasida ko'pchilik uchun noma'lum bo'lgan shubhali masalalar borligini tushuntirdilar. shubhali narsalardan saqlansa, din va nomusni himoya qiladi (Sahih al-Buxoriy, No52; Sahih Muslim, No1599; semantik tarjima). Hadis murakkab masalalarning mavjudligini va ilmga muhtojligini tan oladi va tushunarsiz hamma narsani harom deb e'lon qilishga yo'l qo'ymaydi."
+    },
+    {
+      "id": "faith_religious_doubts_030",
+      "type": "section",
+      "title": "Bitta shubhani tahlil qilish usuli"
+    },
+    {
+      "id": "faith_religious_doubts_031",
+      "type": "mainText",
+      "title": "Savolni bitta jumla bilan yozing",
+      "text": "\"Men hamma narsaga shubha qilaman\" iborasi juda keng. Bitta bayonotni yozing: qaysi matn, voqea yoki xulosa qiyin."
+    },
+    {
+      "id": "faith_religious_doubts_032",
+      "type": "mainText",
+      "title": "Istalgan javobni belgilang",
+      "text": "Tarjima, hadisning ishonchliligi, tarixiy haqiqat, mantiqiy tushuntirish, huquqiy yechim yoki darddan keyin yordam qidiryapsizmi? Bu mutaxassisni aniqlaydi."
+    },
+    {
+      "id": "faith_religious_doubts_033",
+      "type": "mainText",
+      "title": "Izohdan alohida iqtibos",
+      "text": "Oyat yoki hadis qayerda tugashini va muallifning videoni tushuntirishi boshlanganini toping. Ko'pincha bahs-munozaralar noto'g'ri vahiy bilan ifodalangan sharhga qarshi qaratilgan."
+    },
+    {
+      "id": "faith_religious_doubts_034",
+      "type": "mainText",
+      "title": "Asl manbani tekshiring",
+      "text": "Arabcha matn, raqam, toʻliq kontekst va ishonchlilik reytingini toping. Tarix uchun dastlabki manbalar va ixtisoslashgan tadqiqotchilarning ishlarini solishtiring."
+    },
+    {
+      "id": "faith_religious_doubts_035",
+      "type": "mainText",
+      "title": "Mavzuni oshkor qilish",
+      "text": "Qaysi aytilmagan qoida argumentni ishonarli qilishini so'rang: \"Agar og'riq bo'lsa, donolik bo'lmaydi\" yoki \"turli talqinlar haqiqatni anglatmaydi\". Oldin ham dalil talab qiladi."
+    },
+    {
+      "id": "faith_religious_doubts_036",
+      "type": "mainText",
+      "title": "Alohida fakt va baholash",
+      "text": "Fakt nima bo'lganiga javob beradi; baholash - nima uchun bu to'g'ri yoki noto'g'ri. Hodisaning aniq tavsifi aniqlanmaguncha uning axloqi haqida bahslashmang."
+    },
+    {
+      "id": "faith_religious_doubts_037",
+      "type": "mainText",
+      "title": "Vakolatli mutaxassisni toping",
+      "text": "Hadis, falsafa, biologiya, psixologiya va oila fiqhi masalalari turli bilimlarni talab qiladi. Bitta o'qituvchi hamma narsaga javob berishi shart emas."
+    },
+    {
+      "id": "faith_religious_doubts_038",
+      "type": "mainText",
+      "title": "Javob vaqtini bering",
+      "text": "Murakkab muammo o'qish va bir nechta uchrashuvlarni talab qilishi mumkin. Darhol javobning yo'qligi javobning yo'qligini umuman isbotlamaydi."
+    },
+    {
+      "id": "faith_religious_doubts_039",
+      "type": "mainText",
+      "title": "Olingan natijani yozib oling",
+      "text": "Dalillarni, qolgan savollarni va aniqlik darajasini yozing. Bu hech qanday ish bo'lmagandek asl formulaga qaytishni oldini oladi."
+    },
+    {
+      "id": "faith_religious_doubts_040",
+      "type": "mainText",
+      "title": "Obsesif qidiruvni to'xtating",
+      "text": "Agar savolga etarlicha javob berilgan bo'lsa, lekin tashvish yangi ishonchni talab qilsa, kelishilgan qidiruv chegarasini qo'llang va ruhiy salomatlik bo'yicha mutaxassis bilan bog'laning."
+    },
+    {
+      "id": "faith_religious_doubts_041",
+      "type": "section",
+      "title": "Manbani qanday baholash kerak"
+    },
+    {
+      "id": "faith_religious_doubts_042",
+      "type": "mainText",
+      "title": "Mualliflik",
+      "text": "Materialni kim yaratgan, ularning kelib chiqishi nima va mavzu bo'yicha tan olingan malaka bormi? Anonimlik bayonotni noto'g'ri qilmaydi, lekin bu tekshirishni kamaytiradi."
+    },
+    {
+      "id": "faith_religious_doubts_043",
+      "type": "mainText",
+      "title": "Asosiy havolalar",
+      "text": "To'g'ri oyatlar, hadislar, kitoblar, sahifalar, tadqiqot ma'lumotlari bormi? Bibliografiya nafaqat taassurot qoldirmasdan, balki bayonotni tekshirishga imkon berishi kerak."
+    },
+    {
+      "id": "faith_religious_doubts_044",
+      "type": "mainText",
+      "title": "Boshqa tomonning taqdimoti",
+      "text": "Muallif raqibning kuchli va taniqli pozitsiyasini etkazadimi yoki uni karikatura bilan almashtiradimi? Halol tahlil murakkablik va cheklovlarni tan oladi."
+    },
+    {
+      "id": "faith_religious_doubts_045",
+      "type": "mainText",
+      "title": "Ishonch tili",
+      "text": "Materialda tasdiqlangan, ehtimol, bahsli va noma'lum o'rtasidagi farq bormi? Zaif ma'lumotlar bilan kategoriyali bo'lish ogohlantirish belgisidir."
+    },
+    {
+      "id": "faith_religious_doubts_046",
+      "type": "mainText",
+      "title": "Tuzatishlar",
+      "text": "Muallif xatolarni tuzatish va havolalarni yangilash amaliyotiga egami? Obro'-e'tibor uchun har qanday tuzatishlarni rad etish ishonchni pasaytiradi."
+    },
+    {
+      "id": "faith_religious_doubts_047",
+      "type": "mainText",
+      "title": "Hissiy manipulyatsiya",
+      "text": "Masxara, tahdid va hayratlanarli tahrirlar argumentning zaifligidan chalg'itishi mumkin. Kuchli tuyg'u dalil o'rnini bosa olmaydi."
+    },
+    {
+      "id": "faith_religious_doubts_048",
+      "type": "mainText",
+      "title": "Moliyaviy va ijtimoiy manfaatlar",
+      "text": "Material kursni, siyosiy guruhni yoki shaxsiy brendni targ'ib qilishi mumkin. Foiz argumentni inkor etmaydi, lekin uni hisobga olish kerak."
+    },
+    {
+      "id": "faith_religious_doubts_049",
+      "type": "section",
+      "title": "Hayotiy vaziyatlar"
+    },
+    {
+      "id": "faith_religious_doubts_050",
+      "type": "mainText",
+      "title": "1. Ikki tarjima o‘rtasidagi zohiriy ziddiyat",
+      "text": "Vaziyat. Foydalanuvchi oyatning ikkita tarjimasida turli ruscha so‘zlarni ko‘radi va Qur’onni bir-biriga zid deb qaror qiladi.\n\nQaysi aralash. Tarjima boshqa tilning ma'no doirasini bildiradi. Tarjimalardagi farq arabcha asl nusxadagi farqga teng emas.\n\nTahlil qilish tartibi. Arabcha matnni, bir nechta tarjimalarni va tan olingan tafsirlarni solishtiring, til mutaxassisidan grammatika va kontekst haqida so'rang."
+    },
+    {
+      "id": "faith_religious_doubts_051",
+      "type": "mainText",
+      "title": "2. Virusli tarixiy tasvir",
+      "text": "Vaziyat. Nashr shafqatsiz hodisani sana va manbasiz musulmon hukmdori bilan bog‘laydi.\n\nQaysi aralash. Hissiy xulosa faktni tekshirishdan oldin shakllanadi; rasm bir tasdiqlanmagan postdan bir necha marta ko'chiriladi.\n\nTahlil qilish tartibi. Ilk manbani, tarixchi tadqiqotini, davr kontekstini toping va tasdiqlangan, munozarali va uydirmani ajrating."
+    },
+    {
+      "id": "faith_religious_doubts_052",
+      "type": "mainText",
+      "title": "3. Shaxsiy yo'qotishdan keyin yovuzlik muammosi",
+      "text": "Vaziyat. Yaqin kishi vafot etgandan so'ng, inson Allohning rahmati dardga qanday mos kelishini so'raydi.\n\nQaysi aralash. Faqat rasmiy mantiq bilan javob berish, qayg'uga e'tibor bermaslik mumkin; o'limning aniq yashirin sababi haqidagi bayonot bilimsiz nutq bo'ladi.\n\nTahlil qilish tartibi. Avval ayyorlikni qo'llab-quvvatlang, so'ngra tibbiy yoki psixologik yordamni taqiqlamasdan, hayotni qiyinchilik, bilim va umidning cheklanishi sifatida asta-sekin muhokama qiling."
+    },
+    {
+      "id": "faith_religious_doubts_053",
+      "type": "mainText",
+      "title": "4. Ilm va vahiy matni",
+      "text": "Vaziyat. Qisqa klipda aytilishicha, ilmiy maqola oyatni qat'iyan rad etgan.\n\nQaysi aralash. Maqolada aynan nima da'vo qilinayotganini, xulosa qanchalik barqaror ekanligini va oyat haqiqatan ham muallif tomonidan taqdim etilganidek talqin qilinganmi yoki yo'qligini tekshirish kerak.\n\nTahlil qilish tartibi. Alohida ilmiy ma’lumotlar, falsafiy talqin va tafsir; ikkala sohadagi mutaxassislarga murojaat qiling."
+    },
+    {
+      "id": "faith_religious_doubts_054",
+      "type": "mainText",
+      "title": "5. Ishonchsiz hadis shubha uchun asos",
+      "text": "Vaziyat. Tanqidchi dahshatli hisobot beradi va uni faqat eski kitobda bo'lgani uchun ishonchli deb ataydi.\n\nQaysi aralash. To'plamda matnning mavjudligi ishonchlilikni anglatmaydi; zanjirlar, versiyalar va reytinglar farq qilishi mumkin.\n\nTahlil qilish tartibi. Arabcha matnni, manbani, zanjirni va muhaddislarning baholarini toping, so'ngra maqomni o'rnatgandan keyingina ma'nosini muhokama qiling."
+    },
+    {
+      "id": "faith_religious_doubts_055",
+      "type": "mainText",
+      "title": "6. Musulmonning amali",
+      "text": "Vaziyat. Inson diniy rahbarning ikkiyuzlamachiligiga duch keladi va butun dinga shubha qila boshlaydi.\n\nQaysi aralash. Vakilning gunohi og'ir, lekin me'yorning haqiqati va normaning buzilishi boshqa masalalardir.\n\nTahlil qilish tartibi. Jabrlanuvchilarni himoya qiling, javobgarlikni talab qiling va shu bilan birga diniy ta'limotni insoniy huquqbuzarlik bilan emas, balki manbalari bo'yicha baholang."
+    },
+    {
+      "id": "faith_religious_doubts_056",
+      "type": "mainText",
+      "title": "7. Madaniy odat islom deb ataladi",
+      "text": "Vaziyat. Oila qizining qonuniy haq-huquqlarini cheklab, Islom shuni talab qiladi, deb da’vo qiladi.\n\nQaysi aralash. Odat, oilaviy manfaat va huquqiy norma aralash.\n\nTahlil qilish tartibi. To'g'ri dalil so'rang, hanafiylarning vakolatli mutaxassisi bilan bog'laning va mahalliy huquqiy himoyani ko'rib chiqing."
+    },
+    {
+      "id": "faith_religious_doubts_057",
+      "type": "mainText",
+      "title": "8. Javobsiz duo",
+      "text": "Vaziyat. Bir kishi aniq bir natija so'radi va rad etgandan so'ng, u Alloh uni eshitmasligiga ishonadi.\n\nQaysi aralash. Duo - bu shaxs tanlagan shakl va muddat bo'yicha kelishuv emas. Noma'lum javob barcha donolikni ochib bermaydi.\n\nTahlil qilish tartibi. Ruxsat etilgan duoni davom ettiring, sabablardan foydalaning, og'riqni tan oling va ma'lum bir natijani va'da qilmasdan javob shakllari haqidagi matnlarni o'rganing."
+    },
+    {
+      "id": "faith_religious_doubts_058",
+      "type": "mainText",
+      "title": "9. O'smir uchun qiyin savol",
+      "text": "Vaziyat. O'smir taqdir haqida savol beradi, kattalar esa uni zaif imonda ayblaydi.\n\nQaysi aralash. Sharmandalik suhbatni to'xtatadi va o'smirni tasodifiy manbalarga yo'naltiradi.\n\nTahlil qilish tartibi. Ishonchingiz uchun rahmat, savolni aniqlang, bilim chegarasini tan oling va birgalikda barkamol javob toping."
+    },
+    {
+      "id": "faith_religious_doubts_059",
+      "type": "mainText",
+      "title": "10. Debatlarni cheksiz tomosha qilish",
+      "text": "Vaziyat. Talaba har oqshom bahs-munozarani tomosha qiladi, lekin asoslarni o'rganmaydi va tobora xavotirga tushadi.\n\nQaysi aralash. Munozara formati tizimli tushunishdan ko'ra tezlik va ziddiyatni mukofotlaydi.\n\nTahlil qilish tartibi. Tanaffus qiling, asosiy kursdan o'ting, cheklangan savollar ro'yxatini yozing va ularni o'qituvchi bilan muhokama qiling."
+    },
+    {
+      "id": "faith_religious_doubts_060",
+      "type": "mainText",
+      "title": "11. O'z samimiyligingizga shubha qiling",
+      "text": "Vaziyat. Har bir amaldan so'ng, odam butunlay ixlosmi yoki yo'qligini so'raydi va ishni takrorlaydi.\n\nQaysi aralash. To'liq ichki kafolatga erishib bo'lmaydi; takrorlash marosimga aylanishi mumkin.\n\nTahlil qilish tartibi. Biror narsa qilishdan oldin niyatni tekshirish, uni amalga oshirish, qabul qilishni so'rash va faqat tashvish tufayli uni takrorlamaslik oqilona."
+    },
+    {
+      "id": "faith_religious_doubts_061",
+      "type": "mainText",
+      "title": "12. Olimlarning turli javoblari",
+      "text": "Vaziyat. Inson ikki fikrni ko‘rib, diniy ilm yo‘q degan qarorga keladi.\n\nQaysi aralash. Kelishmovchilikning uslubiy sabablari va chegaralari bo'lishi mumkin; Har bir mavzu bir xil darajada bahsli emas.\n\nTahlil qilish tartibi. Ixtilofning holatini, dalilni, mazhabning mavqeini va hukmini o'zingiz uchun bilib oling."
+    },
+    {
+      "id": "faith_religious_doubts_062",
+      "type": "mainText",
+      "title": "13. Falsafiy atamaning tarjimasi",
+      "text": "Vaziyat. “Aql”, “erkinlik” yoki “bilim” so‘zlari tomonlar tomonidan turli ma’nolarda qo‘llaniladi.\n\nQaysi aralash. Ishtirokchilar turli bayonotlarga javob berishsa-da, bahs shartlar bo'yicha davom etmoqda.\n\nTahlil qilish tartibi. Atamani aniqlang, misol keltiring va shundan keyingina argumentni baholang."
+    },
+    {
+      "id": "faith_religious_doubts_063",
+      "type": "mainText",
+      "title": "14. Depressiv epizoddan keyin shubha",
+      "text": "Vaziyat. Inson hissiy jihatdan bir xil ishonchni his qilmaydi va buni mantiqiy xulosa sifatida qabul qiladi.\n\nQaysi aralash. Depressiya hissiyotlarga, e'tiborga va ma'no tuyg'usiga ta'sir qilishi mumkin; bu e'tiqodning haqiqatini hal qilmaydi.\n\nTahlil qilish tartibi. Amaliyotingizni davom ettiring, davolaning va argumentlarni uyalmasdan barqarorroq holatda muhokama qiling."
+    },
+    {
+      "id": "faith_religious_doubts_064",
+      "type": "section",
+      "title": "Diniy shubhasi bor inson bilan qanday suhbatlashish kerak"
+    },
+    {
+      "id": "faith_religious_doubts_065",
+      "type": "mainText",
+      "title": "Avval tinglang",
+      "text": "Birinchi so'zlardan keyin tayyor javob bilan to'sqinlik qilmang. Odamdan fikrni to'ldirishini so'rang va u uchun eng qiyin nima ekanligini aniqlang: argumentning o'zi, hukm qilish qo'rquvi, shaxsiy yo'qotish yoki atrof-muhit bosimi. Tinglash xulosaga rozi bo'lishni anglatmaydi; haqiqiy savolga javob berishga yordam beradi."
+    },
+    {
+      "id": "faith_religious_doubts_066",
+      "type": "mainText",
+      "title": "Yashirin kun tartibini ayblamang",
+      "text": "Odam takabburlik, gunoh qilish istagi yoki dinga nisbatan nafrat tufayli savol berayotganini avtomatik ravishda taxmin qilish mumkin emas. Bunday motivlar mumkin, ammo yashirin bir noqulay savol bilan aniqlanmaydi. Hurmatli suhbat chegaralarini saqlab, til va dalillarni muhokama qiling."
+    },
+    {
+      "id": "faith_religious_doubts_067",
+      "type": "mainText",
+      "title": "Savolni o'z so'zlaringiz bilan takrorlang",
+      "text": "Ayting: \"Men to'g'ri tushundimmi, bu sizni qiyinlashtiradigan narsa?\" Qayta hikoya qilish aralash mavzularni keltirib chiqaradi va odamga ular eshitilganligini ko'rsatadi. Agar u so'zni tuzatsa, eskisiga javob berish o'rniga yangi versiyani kiriting."
+    },
+    {
+      "id": "faith_religious_doubts_068",
+      "type": "mainText",
+      "title": "Bilim chegarasini tan oling",
+      "text": "Halol \"bilmayman\" improvizatsiyadan ko'ra foydaliroqdir. Siz ma'lum bo'lgan narsalarni nomlashingiz mumkin, qolganlarini yozib, mutaxassisga topshirishingiz mumkin. Javob bilan qaytish va'dasi oqilona vaqt ichida bo'lishi kerak; Agar javob topa olmasangiz, to'g'ridan-to'g'ri xabar bering."
+    },
+    {
+      "id": "faith_religious_doubts_069",
+      "type": "mainText",
+      "title": "Havolalarni ortiqcha yuklamang",
+      "text": "O'nlab kitoblar va videolar chalkashlikni kuchaytirishi mumkin. Bitta kirish materialini, bitta asosiy manbani va bitta mos o'qituvchini tanlang. Asoslarni o'zlashtirganingizdan so'ng, kengaytirilgan e'tirozlarga o'ting."
+    },
+    {
+      "id": "faith_religious_doubts_070",
+      "type": "mainText",
+      "title": "Alohida qo'llab-quvvatlash va argument",
+      "text": "Qayg'uga botgan odam dastlab ma'ruza o'qishdan ko'ra hozir bo'lishni va amaliy yordamni talab qilishi mumkin. Keyinchalik u falsafiy savolni muhokama qilishi mumkin. Empatiya haqiqatni inkor etmaydi, balki halol so'rov uchun xavfsiz joy yaratadi."
+    },
+    {
+      "id": "faith_religious_doubts_071",
+      "type": "mainText",
+      "title": "Suhbatni ommaviy tomoshaga aylantirmang",
+      "text": "Murakkab shaxsiy muammo kamdan-kam hollarda kutilmagan nashr yoki guruh bahsidan foyda keltiradi. Tafsilotlarni baham ko'rishdan oldin ruxsat so'rang, shaxsiy ma'lumotlarni olib tashlang va obro' va oilaga zarar yetkazish xavfini ko'rib chiqing."
+    },
+    {
+      "id": "faith_religious_doubts_072",
+      "type": "mainText",
+      "title": "Muayyan keyingi qadam bilan yakunlang",
+      "text": "Oxirida aniq nima tekshirilishi, kim javob berayotgani, qanday material o'qilayotgani va suhbat qachon davom etishi haqida kelishib oling. Keyingi qadamsiz suhbat osongina bir xil umumiy tilga qaytadi."
+    },
+    {
+      "id": "faith_religious_doubts_073",
+      "type": "section",
+      "title": "Nima uchun asoslarni tizimli o'rganish muhim"
+    },
+    {
+      "id": "faith_religious_doubts_074",
+      "type": "mainText",
+      "text": "Shaxsiy e'tirozlar ko'pincha Xudo, vahiy, bashorat yoki axloq haqidagi hech qachon aniq ifodalanmagan g'oyalarga asoslanadi. Shu bois asoslarni ketma-ket o'rganish foydalidir: Allohning borligi va birligi, payg'ambarlikning ma'nosi, Qur’onning saqlanishi va roli, sahih sunnatning o'rni, taqdir va mas'uliyat. Keyin yangi savol umumiy xaritada joylashgan bo'lib, noma'lum bir butunning yo'q qilinishi sifatida qabul qilinmaydi."
+    },
+    {
+      "id": "faith_religious_doubts_075",
+      "type": "mainText",
+      "text": "Mustahkamlik ko'p yillik kurs oxirigacha noqulay savollardan qochish degani emas. Shoshilinch muammoni darhol hal qilish mumkin, biroq ayni paytda inson bazani mustahkamlaydi. Aks holda, har bir yangi video sizni noldan boshlashga majbur qiladi va bilim boshqa birovning kun tartibiga bog'liq bo'lmagan javoblar to'plami bo'lib qoladi."
+    },
+    {
+      "id": "faith_religious_doubts_076",
+      "type": "mainText",
+      "text": "Foydali dastur o'qish, savol berish imkoniyatlari, tushunishni tekshirish va topinish uchun amaliy aloqalarni o'z ichiga oladi. Polemik javoblarning o'zi etarli emas: imon Qur’on, duo, axloqiy tuzatish va sog'lom jamiyat bilan oziqlanadi. Biroq, ruhiy amaliyot intellektual tadqiqotlarni taqiqlash sifatida ishlatilmasligi kerak."
+    },
+    {
+      "id": "faith_religious_doubts_077",
+      "type": "mainText",
+      "text": "Materiallar darajasini tanlash kerak. Murakkab falsafiy atamalar, hadis ilmining nozik jihatlari yoki nodir tarixiy bahslarga asosiy tushunchalarsiz baho berish yangi boshlovchi uchun qiyin. Aniqdan murakkabga o'tish noto'g'ri qarama-qarshiliklarni kamaytiradi va argument bitta so'zning ta'rifiga bog'liqligini tan olishga o'rgatadi."
+    },
+    {
+      "id": "faith_religious_doubts_078",
+      "type": "mainText",
+      "text": "Shaxsiy savollar jurnali taraqqiyotni ko'rishga yordam beradi. Har bir savol uchun sana, aniq matn, shubha manbai, tekshirilgan materiallar, olingan javob va qolgan noaniqlik qayd etiladi. Bir necha hafta o'tgach, tushunish kuchayib bormoqdami yoki qisqa ishonch uchun bir xil savollar takrorlanadimi, sezilarli bo'ladi. Ikkinchi holda, eslatmani cheksiz tekshirishning yangi marosimiga aylantirmasdan, jurnalni mutaxassisga ko'rsatish foydalidir."
+    },
+    {
+      "id": "faith_religious_doubts_079",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "faith_religious_doubts_080",
+      "type": "commonMistake",
+      "text": "Har qanday savolni ishonchsizlik belgisi deb hisoblang."
+    },
+    {
+      "id": "faith_religious_doubts_081",
+      "type": "commonMistake",
+      "text": "Murakkab muammoga darhol javob berishni talab qiling."
+    },
+    {
+      "id": "faith_religious_doubts_082",
+      "type": "commonMistake",
+      "text": "Asl nusxani tekshirmasdan tarjimaga asoslangan."
+    },
+    {
+      "id": "faith_religious_doubts_083",
+      "type": "commonMistake",
+      "text": "Tarixiy faktni aniqlashdan oldin axloqiy bahoni muhokama qiling."
+    },
+    {
+      "id": "faith_religious_doubts_084",
+      "type": "commonMistake",
+      "text": "Virusli iqtibosni islomiy pozitsiya uchun xato qilish."
+    },
+    {
+      "id": "faith_religious_doubts_085",
+      "type": "commonMistake",
+      "text": "Musulmonning jinoyatini diniy norma bilan aralashtirib yuborish."
+    },
+    {
+      "id": "faith_religious_doubts_086",
+      "type": "commonMistake",
+      "text": "Asosiy ma'lumotga ega bo'lmasdan faqat polemikani o'rganing."
+    },
+    {
+      "id": "faith_religious_doubts_087",
+      "type": "commonMistake",
+      "text": "Javobni faqat hissiy yengillikka asoslangan holda tanlang."
+    },
+    {
+      "id": "faith_religious_doubts_088",
+      "type": "commonMistake",
+      "text": "Har bir javobdan keyin savolni o'zgartiring."
+    },
+    {
+      "id": "faith_religious_doubts_089",
+      "type": "commonMistake",
+      "text": "Tan olingan kelishmovchilikni haqiqat yo'qligining dalili sifatida ko'rib chiqing."
+    },
+    {
+      "id": "faith_religious_doubts_090",
+      "type": "commonMistake",
+      "text": "Savol beruvchining savoliga aniqlik kiritish o'rniga uni ayblang."
+    },
+    {
+      "id": "faith_religious_doubts_091",
+      "type": "commonMistake",
+      "text": "Bitta argument barcha hissiy og'riqlarni yo'q qilishiga va'da bering."
+    },
+    {
+      "id": "faith_religious_doubts_092",
+      "type": "commonMistake",
+      "text": "Cheksiz qidiruvning majburiy tabiatiga e'tibor bermang."
+    },
+    {
+      "id": "faith_religious_doubts_093",
+      "type": "commonMistake",
+      "text": "Yangi munozaralar uchun tashvish yoki depressiyani davolashni tark etish."
+    },
+    {
+      "id": "faith_religious_doubts_094",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "faith_religious_doubts_095",
+      "type": "questions",
+      "title": "Halol qidiruv uchun savollar",
+      "items": [
+        "Shubhalarimni bitta aniq jumla bilan yoza olamanmi?",
+        "Menga qanday javob kerak: matn, tarix, mantiq, fiqh yoki yordam?",
+        "Iqtibosning asl manbasini tekshirdimmi?",
+        "Mening xulosam ortida nima bor?",
+        "Men insonning harakatini ta'lim bilan aralashtirib yuboryapmanmi?",
+        "Tanqiddan oldin asosiy pozitsiyani o'rgandimmi?",
+        "Men ushbu sohada mutaxassis bilan maslahatlashdimmi?",
+        "Siz olgan javobingizni allaqachon yozib oldingizmi?",
+        "Savol har bir kafolatdan keyin o'zgaradimi?",
+        "Izlanish uyqu, o'qish va ibodatga putur etkazadimi?",
+        "Mening asosimni to'g'rilaydigan javobni qabul qilishga tayyormanmi?",
+        "Anksiyete yoki depressiya uchun yordam kerakmi?"
+      ]
+    },
+    {
+      "id": "faith_religious_doubts_096",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_religious_doubts_097",
+      "type": "practice",
+      "title": "Bitta savolning etti kunlik yo'nalishi",
+      "items": [
+        "1-kun: bitta savol tuzing va yangi mavzularni qo'shmang.",
+        "2-kun: Asosiy matn va toʻliq kontekstni toping.",
+        "3-kun: faktlarni baholash va hissiyotlardan alohida yozing.",
+        "4-kun: Bitta asosiy shartni aniqlang va uni sinab ko'ring.",
+        "5-kun: manbalarni ilova qilgan holda vakolatli mutaxassisga savol bering.",
+        "6-kun: Javobni, dalillarni va noma'lum qolgan narsalarni yozing.",
+        "7-kun: Kelishilgan vaqt oralig'ida qo'shimcha qidiruvni to'xtating va tizimli mashg'ulotlarga qayting."
+      ]
+    },
+    {
+      "id": "faith_religious_doubts_098",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_religious_doubts_099",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Diniy shubhalarni na ayblovlar bilan bostirish, na cheksiz o'yin-kulgiga aylantirmaslik kerak. U aniq belgilanishi, matn, fakt, asos, baholash va hissiy og'riq bilan ajratilishi, asl manba tomonidan tasdiqlanishi va tegishli mutaxassis bilan bog'lanishi kerak. Murakkab masala vaqt talab qilishi mumkin. Qidiruv davom etayotganda, shaxs ma'lum mas'uliyat va yordamni saqlab qoladi. Agar javoblar faqat qisqacha yengillikni ta'minlasa va savol yangi shakllarda qaytsa, ishonchni cheklash va intruziv yoki klinik komponentni baholash kerak."
+    },
+    {
+      "id": "faith_religious_doubts_100",
+      "type": "list",
+      "title": "Eslab qoling",
+      "items": [
+        "So'roq qilish iymonni tark etish bilan bir xil emas.",
+        "Bitta aniq savol \"men hamma narsaga shubha qilaman\" degan umumiy tuyg'udan ko'ra foydaliroqdir.",
+        "Tarjima, sharh va asl matn farqlanishi kerak.",
+        "Musulmonning xatosi Islom normasiga aylanmaydi.",
+        "Kompetentsiya masala sohasiga mos kelishi kerak.",
+        "Har bir qiyin savolga darhol qisqa javob bo'lmaydi.",
+        "Aniqlik uchun obsesif izlanish ma'lumot etishmasligidan boshqacha yondashuvni talab qiladi."
+      ]
+    }
+  ]
+}

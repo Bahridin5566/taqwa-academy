@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_hajj",
+  "title": "Haj va uning asosiy ma’nolari",
+  "subtitle": "Haj imkon shartlariga ega inson uchun Allohning Uyiga farz ziyoratdir. Alloh qodir bo‘lganlarga hajni farz qildi (Oli Imron, 3:97) va hajda gunoh hamda janjalni man etdi (Baqara, 2:197).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_hajj_1",
+      "type": "introduction",
+      "text": "Haj imkon shartlariga ega inson uchun Allohning Uyiga farz ziyoratdir. Alloh qodir bo‘lganlarga hajni farz qildi (Oli Imron, 3:97) va hajda gunoh hamda janjalni man etdi (Baqara, 2:197)."
+    },
+    {
+      "id": "worship_hajj_2",
+      "type": "mainText",
+      "text": "Ehrom kamtarlikni, talbiya chaqiriqqa javobni, tavof ibodat markazini, Arafot duo va oxiratni eslashni o‘rgatadi. Bu ma’nolar aniq marosim qoidalarining o‘rnini bosmaydi. Sog‘liq, xavfsizlik, qarz, oila va qonuniy safar hanafiy olim hamda mutaxassis bilan tekshiriladi."
+    }
+  ]
+}

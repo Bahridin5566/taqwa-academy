@@ -1,0 +1,502 @@
+{
+  "lessonId": "topic_worship_sincerity",
+  "title": "Sincerity in Worship",
+  "subtitle": "Sincerity means performing worship solely to seek Allah's pleasure.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Bayyinah 98:5; Az-Zumar 39:11; Al-Kahf 18:110",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari, Sahih Muslim, Sunan an-Nasa'i",
+      "reference": "Al-Bukhari 1, 6499, 7372; Muslim 19, 1907, 2986; An-Nasa'i 3140",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; Sufyan ath-Thawri",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "sincerity_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "sincerity_why_1",
+      "type": "introduction",
+      "text": "Two people may perform the same prayer."
+    },
+    {
+      "id": "sincerity_why_2",
+      "type": "introduction",
+      "text": "They may recite the Qur'an in exactly the same way."
+    },
+    {
+      "id": "sincerity_why_3",
+      "type": "introduction",
+      "text": "They may give the same amount in charity."
+    },
+    {
+      "id": "sincerity_why_4",
+      "type": "introduction",
+      "text": "Outwardly, their actions may appear completely identical."
+    },
+    {
+      "id": "sincerity_why_5",
+      "type": "introduction",
+      "text": "Yet before Allah, one of them may receive an immense reward, while the other may receive nothing at all."
+    },
+    {
+      "id": "sincerity_why_6",
+      "type": "introduction",
+      "text": "Why?"
+    },
+    {
+      "id": "sincerity_why_7",
+      "type": "introduction",
+      "text": "Because Allah does not look only at a person's actions. First and foremost, He looks at the person's heart and intention."
+    },
+    {
+      "id": "sincerity_why_8",
+      "type": "introduction",
+      "text": "It is sincerity that distinguishes true worship from mere habit, showing off, or seeking people's praise."
+    },
+    {
+      "id": "sincerity_why_9",
+      "type": "introduction",
+      "text": "For this reason, many of the great scholars said that purifying one's intention is often more difficult than performing the good deed itself."
+    },
+    {
+      "id": "sincerity_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what sincerity (ikhlas) means;",
+        "why it is the primary condition for the acceptance of every act of worship;",
+        "how to distinguish sincerity from showing off (riya);",
+        "why even a small deed performed sincerely may weigh heavier on the Scale than many great deeds performed without sincerity;",
+        "how to continually examine and correct your intentions.",
+        "________________________________________"
+      ]
+    },
+    {
+      "id": "sincerity_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "sincerity_main_1",
+      "type": "mainText",
+      "text": "Sincerity (ikhlas) means performing every act of worship solely to seek the pleasure of Allah, without seeking people's praise, fame, worldly benefit, or any other reward."
+    },
+    {
+      "id": "sincerity_main_2",
+      "type": "mainText",
+      "text": "Every act of worship is accepted by Allah only when two conditions are fulfilled:"
+    },
+    {
+      "id": "sincerity_main_3",
+      "type": "mainText",
+      "text": "sincerity for Allah alone;"
+    },
+    {
+      "id": "sincerity_main_4",
+      "type": "mainText",
+      "text": "conformity with the Sunnah of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "sincerity_main_5",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "sincerity_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "sincerity_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"They were commanded only to worship Allah, devoting their religion sincerely to Him, being upright in faith...\"\nSurah Al-Bayyinah, 98:5."
+    },
+    {
+      "id": "sincerity_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah did not simply command people to worship Him. He commanded them to worship Him with sincerity. This shows that sincerity is not an additional virtue of worship—it is an essential condition for its acceptance. ________________________________________"
+    },
+    {
+      "id": "sincerity_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Say: 'Indeed, I have been commanded to worship Allah, devoting my religion sincerely to Him.'\"\nSurah Az-Zumar, 39:11."
+    },
+    {
+      "id": "sincerity_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nEven the Messenger of Allah ﷺ was commanded to purify his worship exclusively for Allah. If this command was given to the best of mankind, then every Muslim should be even more careful to purify his own intentions. ________________________________________"
+    },
+    {
+      "id": "sincerity_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Whoever hopes to meet his Lord, let him do righteous deeds and associate no one in the worship of his Lord.\"\nSurah Al-Kahf, 18:110."
+    },
+    {
+      "id": "sincerity_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA righteous deed is accepted only when it is performed solely for Allah. Whenever a person mixes the desire for Allah's pleasure with the desire for people's praise, the perfection of sincerity is lost. ________________________________________"
+    },
+    {
+      "id": "sincerity_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "sincerity_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Umar ibn al-Khattab رضي الله عنه:\nThe Messenger of Allah ﷺ said:\n\"Indeed, actions are judged only by intentions, and every person shall have only what he intended...\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 1.\nImam Muslim, Sahih, Hadith No. 1907."
+    },
+    {
+      "id": "sincerity_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThis is one of the most important hadiths in Islam. Two outwardly identical actions may have completely different values before Allah. Everything depends upon the intention behind them. ________________________________________"
+    },
+    {
+      "id": "sincerity_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurayrah رضي الله عنه:\nThe Messenger of Allah ﷺ said:\n\"Indeed, Allah does not look at your bodies or your appearances, but He looks at your hearts and your deeds.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2564."
+    },
+    {
+      "id": "sincerity_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nAllah knows what no human being can see. People may admire a person's outward acts of worship. But Allah knows the true condition of every heart. Therefore, the greatest concern of a believer is not to impress people, but to keep his heart sincere before Allah."
+    },
+    {
+      "id": "sincerity_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "sincerity_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Mu'adh ibn Jabal رضي الله عنه\nWhen the Messenger of Allah ﷺ sent him to Yemen, he said:\n\"Let the first thing to which you invite them be the sincere worship of Allah alone...\"\nIn another narration:\n\"...let the first thing to which you invite them be the testimony that none has the right to be worshipped except Allah.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 7372.\nImam Muslim, Sahih, Hadith No. 19."
+    },
+    {
+      "id": "sincerity_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe Messenger of Allah ﷺ did not begin his call with prayer, zakah, or other religious obligations. He first instructed Mu'adh to call people to worship Allah alone with sincerity. This demonstrates that every act of worship is accepted only when it is founded upon correct belief and pure Tawhid. ________________________________________"
+    },
+    {
+      "id": "sincerity_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Umamah al-Bahili رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Indeed, Allah accepts only those deeds that are performed sincerely for His sake and by which only His Countenance is sought.\"\nNarrated by:\nImam An-Nasa'i, As-Sunan al-Kubra, Hadith No. 3140.\nClassified as authentic by a number of scholars, including Shaykh Al-Albani."
+    },
+    {
+      "id": "sincerity_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nMerely performing a good deed is not enough. Even if an action appears perfect outwardly, Allah accepts it only when it is done sincerely for Him alone. For this reason, a believer cares not only about performing righteous deeds correctly, but also about keeping the heart pure. ________________________________________"
+    },
+    {
+      "id": "sincerity_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "sincerity_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "sincerity_scholars_2",
+      "type": "quote",
+      "text": "\"Actions without sincerity are like a traveler carrying a sack of sand. He only exhausts himself but gains no benefit from it.\""
+    },
+    {
+      "id": "sincerity_scholars_3",
+      "type": "importantNote",
+      "text": "Source: Al-Fawa'id."
+    },
+    {
+      "id": "sincerity_scholars_4",
+      "type": "mainText",
+      "text": "With this statement, he explained that performing many outward acts of worship is of little value if the heart is not sincerely devoted to Allah."
+    },
+    {
+      "id": "sincerity_scholars_5",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "sincerity_scholars_6",
+      "type": "mainText",
+      "text": "Imam Sufyan ath-Thawri رحمه الله said:"
+    },
+    {
+      "id": "sincerity_scholars_7",
+      "type": "quote",
+      "text": "\"Nothing has been more difficult for me than constantly correcting my intention, because it keeps changing.\""
+    },
+    {
+      "id": "sincerity_scholars_8",
+      "type": "importantNote",
+      "text": "Source: Reported in the biographies and works on the conduct of Imam Sufyan ath-Thawri."
+    },
+    {
+      "id": "sincerity_scholars_9",
+      "type": "mainText",
+      "text": "These words show that even the greatest scholars continually examined their hearts."
+    },
+    {
+      "id": "sincerity_scholars_10",
+      "type": "mainText",
+      "text": "Sincerity is not a state that a person achieves once and keeps forever."
+    },
+    {
+      "id": "sincerity_scholars_11",
+      "type": "mainText",
+      "text": "It is a lifelong effort."
+    },
+    {
+      "id": "sincerity_scholars_12",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "sincerity_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "sincerity_simple_1",
+      "type": "mainText",
+      "text": "The Arabic word ikhlas (الإخلاص) comes from the root خ ل ص, which means purity, freedom from impurities, sincerity, and being completely devoted."
+    },
+    {
+      "id": "sincerity_simple_2",
+      "type": "mainText",
+      "text": "Therefore, ikhlas means purifying one's intention from every motive except seeking the pleasure of Allah."
+    },
+    {
+      "id": "sincerity_simple_3",
+      "type": "mainText",
+      "text": "This means that a person does not worship:"
+    },
+    {
+      "id": "sincerity_simple_4",
+      "type": "mainText",
+      "text": "for people,"
+    },
+    {
+      "id": "sincerity_simple_5",
+      "type": "mainText",
+      "text": "for praise,"
+    },
+    {
+      "id": "sincerity_simple_6",
+      "type": "mainText",
+      "text": "for respect,"
+    },
+    {
+      "id": "sincerity_simple_7",
+      "type": "mainText",
+      "text": "for fame,"
+    },
+    {
+      "id": "sincerity_simple_8",
+      "type": "mainText",
+      "text": "or for worldly gain."
+    },
+    {
+      "id": "sincerity_simple_9",
+      "type": "mainText",
+      "text": "Rather, he worships only because he seeks the pleasure of Allah."
+    },
+    {
+      "id": "sincerity_simple_10",
+      "type": "mainText",
+      "text": "When the heart is filled with sincerity, a believer strives to worship Allah in exactly the same way whether people are watching or no one sees him."
+    },
+    {
+      "id": "sincerity_simple_11",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "sincerity_simple_12",
+      "type": "mainText",
+      "text": "Imagine two identical gifts."
+    },
+    {
+      "id": "sincerity_simple_13",
+      "type": "mainText",
+      "text": "One person gives a gift because he genuinely loves his friend."
+    },
+    {
+      "id": "sincerity_simple_14",
+      "type": "mainText",
+      "text": "The other gives the exact same gift only so that people will say:"
+    },
+    {
+      "id": "sincerity_simple_15",
+      "type": "mainText",
+      "text": "\"Look how generous he is!\""
+    },
+    {
+      "id": "sincerity_simple_16",
+      "type": "mainText",
+      "text": "Outwardly, both gifts appear identical."
+    },
+    {
+      "id": "sincerity_simple_17",
+      "type": "mainText",
+      "text": "But their true value is completely different."
+    },
+    {
+      "id": "sincerity_simple_18",
+      "type": "mainText",
+      "text": "The same applies to worship."
+    },
+    {
+      "id": "sincerity_simple_19",
+      "type": "mainText",
+      "text": "Two people may perform exactly the same prayer."
+    },
+    {
+      "id": "sincerity_simple_20",
+      "type": "mainText",
+      "text": "One stands before Allah thinking only of Him."
+    },
+    {
+      "id": "sincerity_simple_21",
+      "type": "mainText",
+      "text": "The other spends the entire prayer wondering how beautiful his recitation sounds to the people around him."
+    },
+    {
+      "id": "sincerity_simple_22",
+      "type": "mainText",
+      "text": "To people, both prayers may look identical."
+    },
+    {
+      "id": "sincerity_simple_23",
+      "type": "mainText",
+      "text": "But Allah knows every heart."
+    },
+    {
+      "id": "sincerity_simple_24",
+      "type": "mainText",
+      "text": "Therefore, the true value of every act of worship is determined by what is in the heart."
+    },
+    {
+      "id": "sincerity_simple_25",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "sincerity_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "sincerity_life_examples",
+      "type": "list",
+      "items": [
+        "The other gives the exact same gift only so that people will say:",
+        "The other spends the entire prayer wondering how beautiful his recitation sounds to the people around him.",
+        "Therefore, the true value of every act of worship is determined by what is in the heart."
+      ]
+    },
+    {
+      "id": "sincerity_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "sincerity_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"If people see my good deed, then I no longer have sincerity.\" No. If a person originally performed the deed for Allah alone, the fact that others later happened to see it does not invalidate sincerity. What matters is why the deed was begun. ________________________________________"
+    },
+    {
+      "id": "sincerity_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"Any desire for people to respect me is showing off (riya).\" Not necessarily. Riya means performing an act of worship specifically so that people will see it and praise you. If a believer simply feels grateful that Allah enabled him to do good, this is not riya. ________________________________________"
+    },
+    {
+      "id": "sincerity_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"I should stop doing good deeds in public to avoid riya.\" No. Sometimes abandoning a righteous deed out of fear of people's opinions is itself a mistake. The solution is not to abandon good deeds, but to purify one's intention. ________________________________________"
+    },
+    {
+      "id": "sincerity_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Sincerity is needed only in acts of worship.\" No. Sincerity is required in every righteous action: at work, while seeking knowledge, when raising children, when helping others, when calling people to Islam, and in every deed through which a person seeks to draw closer to Allah. ________________________________________"
+    },
+    {
+      "id": "sincerity_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "sincerity_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Why do I perform my good deeds?",
+        "Have I ever felt disappointed because no one noticed my worship?",
+        "Do I seek Allah's pleasure more than people's praise?",
+        "Do I examine my intention before every important action?",
+        "If no one ever knew about my good deeds, would I still continue doing them?",
+        "________________________________________"
+      ]
+    },
+    {
+      "id": "sincerity_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "sincerity_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Before every act of worship, pause for a few seconds and say to yourself: \"O Allah, I am doing this solely for Your pleasure.\"",
+        "Perform at least one good deed that no one except Allah will ever know about.",
+        "Every evening, write in the app whether you were able to maintain sincerity and what helped you purify your intention the most. ________________________________________"
+      ]
+    },
+    {
+      "id": "sincerity_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "sincerity_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Sincerity is the foundation for the acceptance of every act of worship.",
+        "Allah accepts only those deeds that are performed solely for His sake.",
+        "Sincerity should accompany every act of worship from beginning to end.",
+        "Even a small deed performed with sincere intention may weigh heavier on the Scale than many great deeds performed without sincerity.",
+        "A believer constantly examines not only his actions, but above all, his heart.",
+        "The purer a person's intention, the closer he becomes to Allah."
+      ]
+    }
+  ]
+}

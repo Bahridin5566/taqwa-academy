@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_faith_prophets",
+  "type": "topic",
+  "area": "faith",
+  "title": "Имон ба паёмбарон ва расулон",
+  "sourceLocale": "ru",
+  "locale": "tg",
+  "language": "tg",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 8,
+  "contentFile": "faith_prophets",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

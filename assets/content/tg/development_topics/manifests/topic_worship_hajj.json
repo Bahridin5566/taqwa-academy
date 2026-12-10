@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_worship_hajj",
+  "type": "topic",
+  "area": "worship",
+  "title": "Ҳаҷ ва маъноҳои асосии он",
+  "sourceLocale": "ru",
+  "locale": "tg",
+  "language": "tg",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 28,
+  "contentFile": "worship_hajj",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

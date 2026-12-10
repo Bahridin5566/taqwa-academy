@@ -1,0 +1,600 @@
+{
+  "lessonId": "topic_character_online",
+  "title": "Islamic Character on the Internet",
+  "subtitle": "Islamic character on the internet means using social networks, messengers, websites, and other digital platforms with truthfulness, respect, responsibility, modesty, and God-consciousness, remembering that every word, message, and action is known to Allah.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Qaf 50:18; Al-Hujurat 49:6; Al-Isra 17:36",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6018; Muslim 47, 5",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; al-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "character_online_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "character_online_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "character_online_why_2",
+      "type": "introduction",
+      "text": "The first person believes that it is acceptable to behave differently on the internet than in real life."
+    },
+    {
+      "id": "character_online_why_3",
+      "type": "introduction",
+      "text": "He easily posts rude comments, shares unverified information, argues simply to win, insults others from anonymous accounts, and writes things that he would never dare say to someone's face."
+    },
+    {
+      "id": "character_online_why_4",
+      "type": "introduction",
+      "text": "He assumes that because no one sees him, he is not accountable."
+    },
+    {
+      "id": "character_online_why_5",
+      "type": "introduction",
+      "text": "Over time, his heart becomes accustomed to harshness, his tongue becomes less restrained, and his sins continue to accumulate, even though he thinks they are nothing more than words on a screen."
+    },
+    {
+      "id": "character_online_why_6",
+      "type": "introduction",
+      "text": "The second person also uses the internet every day."
+    },
+    {
+      "id": "character_online_why_7",
+      "type": "introduction",
+      "text": "However, he remembers that Allah sees him both in public and in private, whether he is with people or sitting alone behind a screen."
+    },
+    {
+      "id": "character_online_why_8",
+      "type": "introduction",
+      "text": "He refuses to write anything that would make him ashamed on the Day of Judgment."
+    },
+    {
+      "id": "character_online_why_9",
+      "type": "introduction",
+      "text": "Before sending a message, he asks himself whether it will bring benefit or harm."
+    },
+    {
+      "id": "character_online_why_10",
+      "type": "introduction",
+      "text": "He does not spread rumors, participate in insults, humiliate others, or forget his Islamic manners, even when nobody knows his identity."
+    },
+    {
+      "id": "character_online_why_11",
+      "type": "introduction",
+      "text": "Over time, such a person earns respect, trust, and preserves the purity of his heart."
+    },
+    {
+      "id": "character_online_why_12",
+      "type": "introduction",
+      "text": "Which of these two people is closer to taqwa?"
+    },
+    {
+      "id": "character_online_why_13",
+      "type": "introduction",
+      "text": "Whose words will weigh heavier on the Scale of good deeds?"
+    },
+    {
+      "id": "character_online_why_14",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "character_online_why_15",
+      "type": "introduction",
+      "text": "Islamic character on the internet is simply an extension of Islamic character in everyday life."
+    },
+    {
+      "id": "character_online_why_16",
+      "type": "introduction",
+      "text": "A phone or computer screen does not remove a Muslim's responsibility before Allah."
+    },
+    {
+      "id": "character_online_why_17",
+      "type": "introduction",
+      "text": "Every message, comment, post, and shared piece of information is an action for which a person will be accountable."
+    },
+    {
+      "id": "character_online_why_18",
+      "type": "introduction",
+      "text": "Very often, people commit online sins that they would never commit face to face."
+    },
+    {
+      "id": "character_online_why_19",
+      "type": "introduction",
+      "text": "The problem is not the internet itself."
+    },
+    {
+      "id": "character_online_why_20",
+      "type": "introduction",
+      "text": "The real problem is forgetting that Allah constantly watches every action."
+    },
+    {
+      "id": "character_online_why_21",
+      "type": "introduction",
+      "text": "All of the Prophets trained their followers to maintain the same noble character whether they were alone or among people."
+    },
+    {
+      "id": "character_online_why_22",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "character_online_why_23",
+      "type": "introduction",
+      "text": "He always spoke the truth, never humiliated anyone, never spread falsehood, and taught Muslims that every word carries responsibility."
+    },
+    {
+      "id": "character_online_why_24",
+      "type": "introduction",
+      "text": "Therefore, Islam teaches believers to use the internet as a means of doing good, calling people to the truth, gaining beneficial knowledge, and helping others—not as a place for sin and irresponsibility."
+    },
+    {
+      "id": "character_online_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why Islamic manners are equally obligatory online and offline;",
+        "how the Qur'an and the Sunnah teach us to treat our words and online posts;",
+        "the most common mistakes Muslims make on social media;",
+        "how to use the internet in a way that brings benefit instead of sin;",
+        "how to earn the pleasure of Allah through your conduct in the digital world."
+      ]
+    },
+    {
+      "id": "character_online_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "character_online_main_1",
+      "type": "mainText",
+      "text": "Islamic character on the internet means using social media, messaging platforms, websites, and all digital spaces with truthfulness, respect, responsibility, modesty, and taqwa, while remembering that every word, message, and action is known to Allah and will be accounted for on the Day of Judgment."
+    },
+    {
+      "id": "character_online_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "character_online_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Not a word does a person utter except that there is an observer ready to record it.\"\nSurah Qaf, 50:18."
+    },
+    {
+      "id": "character_online_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nEvery word a person speaks or writes is recorded."
+    },
+    {
+      "id": "character_online_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! If a sinful person brings you any news, verify it, lest you harm people out of ignorance and then become regretful for what you have done.\"\nSurah Al-Hujurat, 49:6."
+    },
+    {
+      "id": "character_online_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA Muslim has no right to spread unverified information."
+    },
+    {
+      "id": "character_online_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Do not pursue that of which you have no knowledge. Indeed, the hearing, the sight, and the heart—all of them will be questioned.\"\nSurah Al-Isra, 17:36."
+    },
+    {
+      "id": "character_online_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA believer is accountable for every piece of information that he accepts, shares, or supports."
+    },
+    {
+      "id": "character_online_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "character_online_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Whoever believes in Allah and the Last Day should speak what is good or remain silent.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6018.\nImam Muslim, Sahih, Hadith No. 47."
+    },
+    {
+      "id": "character_online_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThis principle applies equally to spoken words and everything we write online."
+    },
+    {
+      "id": "character_online_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"It is enough falsehood for a person to relate everything that he hears.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 5."
+    },
+    {
+      "id": "character_online_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nA Muslim must verify information before forwarding it to others, especially in the age of social media and instant messaging."
+    },
+    {
+      "id": "character_online_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "character_online_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"A believer is not one who insults others, curses others, speaks indecently, or behaves in a vulgar manner.\"\nSource:\nThis understanding is based on the teachings of the Messenger of Allah ﷺ and was transmitted by the Companions in matters of Islamic character."
+    },
+    {
+      "id": "character_online_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that noble character must be displayed at all times, regardless of the place, the time, or the method of communication. If harsh speech is forbidden in face-to-face conversation, it is equally forbidden in messages, comments, and online discussions."
+    },
+    {
+      "id": "character_online_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Khattab رضي الله عنه said:\n\"Before you speak a word, think about its consequences.\"\nSource:\nThis is a well-known piece of advice from Umar رضي الله عنه recorded in books on Islamic ethics."
+    },
+    {
+      "id": "character_online_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions taught people to think before they speak. Today, this principle applies equally to comments, posts, messages, emails, and every piece of text we publish online."
+    },
+    {
+      "id": "character_online_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "character_online_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "character_online_scholars_2",
+      "type": "quote",
+      "text": "\"The tongue is the interpreter of the heart. Whatever is in the heart appears through one's words.\""
+    },
+    {
+      "id": "character_online_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Al-Fawa'id.*"
+    },
+    {
+      "id": "character_online_scholars_4",
+      "type": "mainText",
+      "text": "These words remind us that written messages reveal the condition of the heart just as spoken words do."
+    },
+    {
+      "id": "character_online_scholars_5",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "character_online_scholars_6",
+      "type": "quote",
+      "text": "\"Every sensible person should guard his tongue from all speech except that which brings benefit.\""
+    },
+    {
+      "id": "character_online_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Al-Adhkar.*"
+    },
+    {
+      "id": "character_online_scholars_8",
+      "type": "mainText",
+      "text": "Today, this principle applies not only to speech but also to every post, comment, message, and publication on the internet."
+    },
+    {
+      "id": "character_online_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "character_online_simple_1",
+      "type": "mainText",
+      "text": "In Islam, there is no difference between a person's character in real life and online."
+    },
+    {
+      "id": "character_online_simple_2",
+      "type": "mainText",
+      "text": "Whatever is lawful or unlawful outside the internet remains lawful or unlawful online."
+    },
+    {
+      "id": "character_online_simple_3",
+      "type": "mainText",
+      "text": "A believer knows that a screen cannot hide him from Allah."
+    },
+    {
+      "id": "character_online_simple_4",
+      "type": "mainText",
+      "text": "Every comment, message, post, photograph, video, and shared piece of information becomes part of the record of his deeds."
+    },
+    {
+      "id": "character_online_simple_5",
+      "type": "mainText",
+      "text": "Therefore, he is careful not only about what he says but also about what he writes."
+    },
+    {
+      "id": "character_online_simple_6",
+      "type": "mainText",
+      "text": "Before publishing anything, he asks himself:"
+    },
+    {
+      "id": "character_online_simple_7",
+      "type": "mainText",
+      "text": "\"Will Allah be pleased with this?\""
+    },
+    {
+      "id": "character_online_simple_8",
+      "type": "mainText",
+      "text": "If he is uncertain, he chooses to remain silent."
+    },
+    {
+      "id": "character_online_simple_9",
+      "type": "mainText",
+      "text": "Proper conduct on the internet includes:"
+    },
+    {
+      "id": "character_online_simple_10",
+      "type": "mainText",
+      "text": "truthfulness;"
+    },
+    {
+      "id": "character_online_simple_11",
+      "type": "mainText",
+      "text": "respectful communication;"
+    },
+    {
+      "id": "character_online_simple_12",
+      "type": "mainText",
+      "text": "verifying information before sharing it;"
+    },
+    {
+      "id": "character_online_simple_13",
+      "type": "mainText",
+      "text": "modesty;"
+    },
+    {
+      "id": "character_online_simple_14",
+      "type": "mainText",
+      "text": "responsibility for one's words;"
+    },
+    {
+      "id": "character_online_simple_15",
+      "type": "mainText",
+      "text": "respecting the honor and dignity of others;"
+    },
+    {
+      "id": "character_online_simple_16",
+      "type": "mainText",
+      "text": "using the internet for beneficial purposes."
+    },
+    {
+      "id": "character_online_simple_17",
+      "type": "mainText",
+      "text": "Improper conduct includes:"
+    },
+    {
+      "id": "character_online_simple_18",
+      "type": "mainText",
+      "text": "spreading false information;"
+    },
+    {
+      "id": "character_online_simple_19",
+      "type": "mainText",
+      "text": "participating in gossip and slander;"
+    },
+    {
+      "id": "character_online_simple_20",
+      "type": "mainText",
+      "text": "insults and mockery;"
+    },
+    {
+      "id": "character_online_simple_21",
+      "type": "mainText",
+      "text": "humiliating people in comments;"
+    },
+    {
+      "id": "character_online_simple_22",
+      "type": "mainText",
+      "text": "posting prohibited content;"
+    },
+    {
+      "id": "character_online_simple_23",
+      "type": "mainText",
+      "text": "engaging in pointless arguments;"
+    },
+    {
+      "id": "character_online_simple_24",
+      "type": "mainText",
+      "text": "revealing other people's private information;"
+    },
+    {
+      "id": "character_online_simple_25",
+      "type": "mainText",
+      "text": "anonymous abuse."
+    },
+    {
+      "id": "character_online_simple_26",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "character_online_simple_27",
+      "type": "mainText",
+      "text": "writes only what he would not be ashamed to present before Allah;"
+    },
+    {
+      "id": "character_online_simple_28",
+      "type": "mainText",
+      "text": "verifies information before forwarding it;"
+    },
+    {
+      "id": "character_online_simple_29",
+      "type": "mainText",
+      "text": "avoids arguments that bring no benefit;"
+    },
+    {
+      "id": "character_online_simple_30",
+      "type": "mainText",
+      "text": "does not participate in humiliating others;"
+    },
+    {
+      "id": "character_online_simple_31",
+      "type": "mainText",
+      "text": "uses the internet to gain knowledge, invite people to goodness, and help others;"
+    },
+    {
+      "id": "character_online_simple_32",
+      "type": "mainText",
+      "text": "remembers that Allah knows everything he writes, even if he later deletes it."
+    },
+    {
+      "id": "character_online_simple_33",
+      "type": "mainText",
+      "text": "The internet changes the way people communicate, but it never changes the standards of Islamic character."
+    },
+    {
+      "id": "character_online_simple_34",
+      "type": "mainText",
+      "text": "Imagine that every message you send never disappears."
+    },
+    {
+      "id": "character_online_simple_35",
+      "type": "mainText",
+      "text": "Instead, it is recorded forever in the book of your deeds."
+    },
+    {
+      "id": "character_online_simple_36",
+      "type": "mainText",
+      "text": "Even if you delete it from your phone or computer, its record remains with Allah."
+    },
+    {
+      "id": "character_online_simple_37",
+      "type": "mainText",
+      "text": "Therefore, before pressing the \"Send\" button, ask yourself:"
+    },
+    {
+      "id": "character_online_simple_38",
+      "type": "mainText",
+      "text": "\"Will I be happy to see these words on the Day of Judgment?\""
+    },
+    {
+      "id": "character_online_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "character_online_life_examples",
+      "type": "list",
+      "items": [
+        "Instead, it is recorded forever in the book of your deeds.",
+        "Even if you delete it from your phone or computer, its record remains with Allah.",
+        "Therefore, before pressing the \"Send\" button, ask yourself:"
+      ]
+    },
+    {
+      "id": "character_online_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "character_online_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"It's just an online comment.\" For Allah, there is no difference between words spoken aloud and words typed on a screen."
+    },
+    {
+      "id": "character_online_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"I only forwarded the message, so I'm not responsible.\" Anyone who spreads false or unverified information shares responsibility for spreading it."
+    },
+    {
+      "id": "character_online_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"I can write anything from an anonymous account.\" You may be hidden from people. You can never be hidden from Allah."
+    },
+    {
+      "id": "character_online_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"If I delete the message later, the sin disappears.\" Deleting a message does not erase the record of the deed. Sincere repentance is required, and if another person's rights were violated, those rights must also be restored."
+    },
+    {
+      "id": "character_online_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "character_online_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I verify information before forwarding it?",
+        "Do I avoid pointless arguments and insulting others online?",
+        "Do I refrain from writing things that I would be ashamed to say face to face?",
+        "Do I use the internet to gain beneficial knowledge and spread goodness?",
+        "Do I remember that Allah knows everything I write?"
+      ]
+    },
+    {
+      "id": "character_online_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "character_online_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Before sending any important message, pause for a few seconds and ask yourself: \"Will this bring benefit, and will Allah be pleased with it?\"",
+        "Do not forward any news, photograph, or video until you are certain that it is authentic and permissible to share.",
+        "Every evening, record in the app one occasion when you refrained from posting a pointless comment, avoided an unnecessary argument, or used the internet to perform a good deed."
+      ]
+    },
+    {
+      "id": "character_online_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "character_online_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Islamic character on the internet is no different from Islamic character in everyday life.",
+        "Every written word, message, comment, and post is recorded and will be presented on the Day of Judgment.",
+        "A believer speaks and writes only what is beneficial and does not violate the rights of others.",
+        "A Muslim verifies information, avoids lies, gossip, insults, and pointless arguments.",
+        "The Messenger of Allah ﷺ taught believers to speak good or remain silent, and this principle applies fully to digital communication.",
+        "The more a believer, for the sake of Allah, purifies online communication, uses the internet to gain knowledge, call people to goodness, help others, refrains from sinful content, and remembers that Allah sees every word and action, the purer the heart becomes, the greater the benefit brought to people, and the closer that believer comes to the mercy and pleasure of Allah."
+      ]
+    }
+  ]
+}

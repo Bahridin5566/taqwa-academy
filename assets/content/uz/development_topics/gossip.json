@@ -1,0 +1,525 @@
+{
+  "lessonId": "topic_character_gossip",
+  "title": "G‘iybat",
+  "subtitle": "G‘iybat — odamning g‘aybida unga yoqimsiz bo‘lgan narsani aytish; mo‘min odamlarning obro‘sini asraydi va gunohli nutqdan saqlanadi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Hujurat 49:12; Al-Isra 17:36; Al-Mu'minun 23:1-3",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim; Sunan Abu Dawud",
+      "reference": "Muslim 2589; Abu Dawud 4880",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "gossip_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "gossip_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "gossip_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri boshqalar haqida gapirishni yaxshi ko‘radi."
+    },
+    {
+      "id": "gossip_why_3",
+      "type": "introduction",
+      "text": "U odamlarning kamchiliklarini aytadi, mish-mishlarni tarqatadi, tanishlarining xatolarini muhokama qiladi va buni oddiy suhbat deb hisoblaydi."
+    },
+    {
+      "id": "gossip_why_4",
+      "type": "introduction",
+      "text": "U so‘zlari boshqalarga qanchalik og‘riq yetkazishi mumkinligi haqida kam o‘ylaydi."
+    },
+    {
+      "id": "gossip_why_5",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan odamlar uning har kimni ortidan gapirishini tushunib qoladilar."
+    },
+    {
+      "id": "gossip_why_6",
+      "type": "introduction",
+      "text": "Unga bo‘lgan ishonch yo‘qoladi va bir kun kelib o‘zlari ham uning gapi mavzusiga aylanishidan qo‘rqa boshlaydilar."
+    },
+    {
+      "id": "gossip_why_7",
+      "type": "introduction",
+      "text": "Ikkinchi inson ham odamlarning kamchiliklarini biladi."
+    },
+    {
+      "id": "gossip_why_8",
+      "type": "introduction",
+      "text": "Ammo ularni suhbat mavzusiga aylantirmaydi."
+    },
+    {
+      "id": "gossip_why_9",
+      "type": "introduction",
+      "text": "Agar insonning o‘zini tuzatishiga yordam bera olmasa, sukutni afzal ko‘radi."
+    },
+    {
+      "id": "gossip_why_10",
+      "type": "introduction",
+      "text": "U musulmonning obro‘-e'tibori Alloh huzurida ulkan qadriyat ekanini yaxshi biladi."
+    },
+    {
+      "id": "gossip_why_11",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "gossip_why_12",
+      "type": "introduction",
+      "text": "Alloh qaysi birini sevadi?"
+    },
+    {
+      "id": "gossip_why_13",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "gossip_why_14",
+      "type": "introduction",
+      "text": "Aynan g‘iybatdan tiyilish va odamlarning obro‘sini himoya qilish mo‘minning eng go‘zal fazilatlaridan biridir."
+    },
+    {
+      "id": "gossip_why_15",
+      "type": "introduction",
+      "text": "Bu fazilatlar ishonchni mustahkamlaydi, do‘stlikni saqlaydi, oilalarni asraydi va jamiyatni pokroq qiladi."
+    },
+    {
+      "id": "gossip_why_16",
+      "type": "introduction",
+      "text": "G‘iybat esa buning aksini qiladi."
+    },
+    {
+      "id": "gossip_why_17",
+      "type": "introduction",
+      "text": "U munosabatlarni buzadi, adovat urug‘ini sochadi, shubhalarni tarqatadi va odamlar o‘rtasida nizolarni keltirib chiqaradi."
+    },
+    {
+      "id": "gossip_why_18",
+      "type": "introduction",
+      "text": "Ko‘pincha bitta o‘ylamay aytilgan gap ko‘p yillik do‘stlikni yoki hatto butun bir oilani buzib yuborishi mumkin."
+    },
+    {
+      "id": "gossip_why_19",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar tillarini gunohdan saqlaganlar."
+    },
+    {
+      "id": "gossip_why_20",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "gossip_why_21",
+      "type": "introduction",
+      "text": "U zot odamlarni g‘iybat qilishni taqiqlaganlar, musulmonlarning obro‘sini himoya qilishni o‘rgatganlar va har bir aytilgan so‘z uchun Alloh oldida javob berilishi haqida eslatganlar."
+    },
+    {
+      "id": "gossip_why_22",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni nafaqat amallarini, balki tilini ham nazorat qilishga tarbiyalaydi."
+    },
+    {
+      "id": "gossip_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda g‘iybat nima ekanini;",
+        "nima uchun u katta gunohlardan biri hisoblanishini;",
+        "g‘iybat samimiy nasihat va ogohlantirishdan qanday farq qilishini;",
+        "g‘iybat jamiyatni qanday buzishini;",
+        "faqat foydali va yaxshi so‘zlarni gapirish odatini qanday shakllantirishni."
+      ]
+    },
+    {
+      "id": "gossip_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "gossip_main_1",
+      "type": "mainText",
+      "text": "G‘iybat — bu inson yo‘qligida u eshitsa yoqtirmaydigan narsani aytishdir, hatto aytilgan gap rost bo‘lsa ham. Mo‘min odamlarning obro‘sini asraydi, g‘iybatdan tiyiladi va tilini faqat haqiqat, foyda va Allohning roziligi uchun ishlatadi."
+    },
+    {
+      "id": "gossip_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "gossip_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Bir-biringizni g‘iybat qilmang. Sizlardan birortangiz o‘lgan birodarining go‘shtini yeyishni xohlarmidi? Albatta, bundan nafratlanasiz. Allohdan qo‘rqinglar. Albatta, Alloh tavbalarni qabul qiluvchi va Mehribondir.\"\n\"Al-Hujurot\" surasi, 49:12."
+    },
+    {
+      "id": "gossip_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh g‘iybatni o‘zining o‘lgan birodarining go‘shtini yeyishga qiyos qilgan. Bu Qur'ondagi eng kuchli o‘xshatishlardan biri bo‘lib, bu gunohning naqadar og‘ir ekanini ko‘rsatadi."
+    },
+    {
+      "id": "gossip_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"O‘zing bilmagan narsaga ergashma.\"\n\"Al-Isro\" surasi, 17:36."
+    },
+    {
+      "id": "gossip_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMusulmon mish-mishlar va ishonchliligi tekshirilmagan gaplarni tarqatmasligi kerak. Ko‘pgina g‘iybatlar aynan tasdiqlanmagan ma'lumotlardan boshlanadi."
+    },
+    {
+      "id": "gossip_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Darhaqiqat, mo‘minlar najot topdilar... Ular behuda so‘zlardan yuz o‘giradilar.\"\n\"Al-Mu'minun\" surasi, 23:1–3."
+    },
+    {
+      "id": "gossip_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nNajot topgan mo‘minlarning sifatlaridan biri — foydasiz va gunohli suhbatlardan uzoq turishdir. G‘iybat ham ana shunday suhbatlarga kiradi."
+    },
+    {
+      "id": "gossip_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "gossip_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ so‘radilar:\n\"G‘iybat nima ekanini bilasizlarmi?\"\nSahobalar dedilar:\n\"Alloh va Uning Rasuli yaxshiroq biladilar.\"\nU zot dedilar:\n\"Bu birodaring haqida u eshitsa yoqtirmaydigan narsani aytishingdir.\"\nShunda so‘rashdi:\n\"Agar aytayotgan gapim unda haqiqatan ham bo‘lsa-chi?\"\nU zot dedilar:\n\"Agar unda bo‘lsa, sen g‘iybat qilgan bo‘lasan. Agar unda bo‘lmasa, sen unga bo‘hton qilgan bo‘lasan.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №2589."
+    },
+    {
+      "id": "gossip_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nKo‘p odamlar rost gapirayotgan bo‘lsalar, bu gunoh emas, deb o‘ylaydilar. Ammo Rasululloh ﷺ insonning haqiqiy kamchiligini uning yo‘qligida aytishning o‘zi g‘iybat ekanini aniq tushuntirib berganlar."
+    },
+    {
+      "id": "gossip_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Barza al-Aslamiy رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Ey tillari bilan iymon keltirgan, ammo iymon qalblariga hali kirmagan kishilar! Musulmonlarni g‘iybat qilmanglar va ularning ayblarini qidirmanglar. Kim birodarining aybini izlasa, Alloh uning aybini ochib qo‘yadi. Alloh kimning aybini ochsa, uni o‘z uyida bo‘lsa ham sharmanda qiladi.\"\nRivoyat qilgan:\nImom Abu Dovud, \"Sunan\", Hadis №4880."
+    },
+    {
+      "id": "gossip_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nKim doimo boshqalarning aybini izlab, uni odamlar orasida tarqatsa, o‘zini katta xavf ostiga qo‘yadi. Alloh mo‘min birodarlarining va opa-singillarining obro‘sini to‘kadigan kishilarni sevmaydi."
+    },
+    {
+      "id": "gossip_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "gossip_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنهما aytganlar:\n\"Mo‘min birodarining aybini yopadi va uning xatosidan quvonmaydi.\"\nManba:\nBu ma'no sahobalarning nasihatlariga asoslangan Islom axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "gossip_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar musulmonning obro‘-e'tibori daxlsiz ekanini yaxshi tushunganlar. Mo‘min odamlarning kamchiliklarini tarqatish o‘rniga, ularni yashirishga va insonning o‘zini tuzatishiga yordam berishga harakat qilishi kerak."
+    },
+    {
+      "id": "gossip_companion_2",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Molik رضي الله عنه aytganlar:\n\"Rasululloh ﷺ hech qachon odamlarni orqasidan muhokama qilmaganlar va ularning obro‘sini toptashga yo‘l qo‘ymaganlar.\"\nBu ma'no Rasululloh ﷺning hayotlari haqidagi ko‘plab sahih rivoyatlar bilan tasdiqlangan."
+    },
+    {
+      "id": "gossip_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nRasululloh ﷺ sahobalarni shunday tarbiyalagan edilarki, ular nafaqat o‘z amallariga, balki tillarining pokligiga ham e'tibor berar edilar. Musulmonning obro‘-e'tibori u zot uchun juda ulug‘ qadriyat edi."
+    },
+    {
+      "id": "gossip_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "gossip_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "gossip_scholars_2",
+      "type": "quote",
+      "text": "\"G‘iybat musulmon ulamolarining ijmosiga ko‘ra haromdir. U katta gunohlardan biridir, faqat Shariat qonuniy manfaat uchun ruxsat bergan ayrim holatlar bundan mustasno.\""
+    },
+    {
+      "id": "gossip_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Riyozus-solihin\"* va *\"Sharh Sahih Muslim\"* (g‘iybat haqidagi hadis sharhi)."
+    },
+    {
+      "id": "gossip_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar insonning obro‘sini saqlash Islomning asosiy tamoyillaridan biri ekanini ko‘rsatadi."
+    },
+    {
+      "id": "gossip_scholars_5",
+      "type": "mainText",
+      "text": "Istisnolar faqat adolatni qaror toptirish yoki odamlarni himoya qilish zarur bo‘lgan holatlarda mavjud. Masalan, sudda guvohlik berish, ochiq zarardan ogohlantirish yoki zulmni bartaraf etish uchun yordam so‘rash."
+    },
+    {
+      "id": "gossip_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "gossip_scholars_7",
+      "type": "quote",
+      "text": "\"Til qalblarga shunday jarohatlar yetkazishi mumkinki, ba'zan ular qurol bilan yetkazilgan jarohatlardan ham og‘irroq bo‘ladi.\""
+    },
+    {
+      "id": "gossip_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb kasalliklari va go‘zal axloq tarbiyasi haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "gossip_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar til bilan yetkazilgan zarar ko‘pincha inson o‘ylagandan ham og‘irroq bo‘lishini eslatadi."
+    },
+    {
+      "id": "gossip_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "gossip_simple_1",
+      "type": "mainText",
+      "text": "Islomda g‘iybat — bu inson yo‘qligida u eshitsa xafa bo‘ladigan narsani tilga olishdir."
+    },
+    {
+      "id": "gossip_simple_2",
+      "type": "mainText",
+      "text": "Agar aytilgan gap rost bo‘lsa — bu g‘iybatdir."
+    },
+    {
+      "id": "gossip_simple_3",
+      "type": "mainText",
+      "text": "Agar aytilgan gap yolg‘on bo‘lsa — bu bo‘hton bo‘ladi va uning gunohi yanada og‘irdir."
+    },
+    {
+      "id": "gossip_simple_4",
+      "type": "mainText",
+      "text": "G‘iybat turli ko‘rinishlarda namoyon bo‘ladi:"
+    },
+    {
+      "id": "gossip_simple_5",
+      "type": "mainText",
+      "text": "boshqalarning kamchiliklarini muhokama qilish;"
+    },
+    {
+      "id": "gossip_simple_6",
+      "type": "mainText",
+      "text": "ularning xatolarini aytib yurish;"
+    },
+    {
+      "id": "gossip_simple_7",
+      "type": "mainText",
+      "text": "orqasidan masxara qilish;"
+    },
+    {
+      "id": "gossip_simple_8",
+      "type": "mainText",
+      "text": "kamsituvchi gaplar aytish;"
+    },
+    {
+      "id": "gossip_simple_9",
+      "type": "mainText",
+      "text": "insonni xo‘rlaydigan imo-ishoralar qilish;"
+    },
+    {
+      "id": "gossip_simple_10",
+      "type": "mainText",
+      "text": "mish-mishlar va shaxsiy hayot haqidagi gaplarni tarqatish."
+    },
+    {
+      "id": "gossip_simple_11",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "gossip_simple_12",
+      "type": "mainText",
+      "text": "zarurat bo‘lmasa, boshqalar haqida gapirmaydi;"
+    },
+    {
+      "id": "gossip_simple_13",
+      "type": "mainText",
+      "text": "yo‘q odamning obro‘sini himoya qiladi;"
+    },
+    {
+      "id": "gossip_simple_14",
+      "type": "mainText",
+      "text": "mish-mishlarni tarqatmaydi;"
+    },
+    {
+      "id": "gossip_simple_15",
+      "type": "mainText",
+      "text": "faqat foydali so‘zlarni gapiradi;"
+    },
+    {
+      "id": "gossip_simple_16",
+      "type": "mainText",
+      "text": "gunohli gapdan ko‘ra sukutni afzal ko‘radi;"
+    },
+    {
+      "id": "gossip_simple_17",
+      "type": "mainText",
+      "text": "Alloh har bir so‘zini eshitayotganini unutmaydi."
+    },
+    {
+      "id": "gossip_simple_18",
+      "type": "mainText",
+      "text": "Tilni g‘iybatdan saqlash — yetuk iymon belgilaridan biridir."
+    },
+    {
+      "id": "gossip_simple_19",
+      "type": "mainText",
+      "text": "Oppoq qog‘ozni tasavvur qiling."
+    },
+    {
+      "id": "gossip_simple_20",
+      "type": "mainText",
+      "text": "Har bir yaxshi so‘z unga chiroyli yozilgan satrga o‘xshaydi."
+    },
+    {
+      "id": "gossip_simple_21",
+      "type": "mainText",
+      "text": "Har bir g‘iybat esa katta qora dog‘ga o‘xshaydi."
+    },
+    {
+      "id": "gossip_simple_22",
+      "type": "mainText",
+      "text": "Uni butunlay o‘chirib tashlash deyarli imkonsiz."
+    },
+    {
+      "id": "gossip_simple_23",
+      "type": "mainText",
+      "text": "Insonning obro‘si ham xuddi shunday."
+    },
+    {
+      "id": "gossip_simple_24",
+      "type": "mainText",
+      "text": "Ba'zan bir necha og‘iz so‘z odamlarning unga bo‘lgan munosabatini uzoq vaqtga buzib qo‘yishi mumkin."
+    },
+    {
+      "id": "gossip_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "gossip_life_examples",
+      "type": "list",
+      "items": [
+        "Har bir yaxshi so‘z oq qog‘ozdagi chiroyli yozuvga o‘xshaydi; g‘iybat esa to‘liq o‘chirilmaydigan qora dog‘.",
+        "Ba'zan bir necha so‘z odam haqidagi munosabatni uzoq vaqtga buzish uchun yetadi.",
+        "Tilni g‘iybatdan asrash ishonchni va qalb pokligini mustahkamlaydi."
+      ]
+    },
+    {
+      "id": "gossip_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "gossip_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Men axir rost gapiryapman, demak bu gunoh emas.\" Yo‘q. Rasululloh ﷺ tushuntirganlaridek, insonning haqiqiy kamchiligini uning yo‘qligida aytishning o‘zi g‘iybatdir."
+    },
+    {
+      "id": "gossip_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Biz shunchaki odamlarni muhokama qilyapmiz, buning yomon joyi yo‘q.\" Yo‘q. Agar o‘sha odam bu gapni eshitsa xafa bo‘ladigan bo‘lsa, bu g‘iybat hisoblanadi, hatto suhbat oddiydek tuyulsa ham."
+    },
+    {
+      "id": "gossip_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Men faqat eshitgan gapimni boshqalarga aytdim.\" Yo‘q. G‘iybatni tarqatish ham insonni shu gunohning ishtirokchisiga aylantiradi. Mo‘min boshqalarning obro‘siga zarar yetkazadigan gaplarni yoymaydi."
+    },
+    {
+      "id": "gossip_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Hamma shunday gaplashadi.\" Yo‘q. Ko‘pchilikning gunoh qilishi uni halol qilib qo‘ymaydi. Mo‘min o‘z so‘zlarini Qur'on va Sunnat bilan o‘lchaydi, jamiyat odatlari bilan emas."
+    },
+    {
+      "id": "gossip_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "gossip_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men odamlarni ularning yo‘qligida muhokama qilamanmi?",
+        "Agar o‘sha odam yonimda bo‘lganida, shu gaplarni aytarmidim?",
+        "Mening suhbatlarimdan kimdir foyda ko‘radimi?",
+        "Men tasdiqlanmagan mish-mishlarni tarqatamanmi?",
+        "Yonimda birovni g‘iybat qilishsa, uning obro‘sini himoya qilamanmi?"
+      ]
+    },
+    {
+      "id": "gossip_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "gossip_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Agar suhbat yo‘q odamni muhokama qilishga o‘tib qolsa, mavzuni o‘zgartirishga yoki muloyimlik bilan suhbatni to‘xtatishga harakat qiling.",
+        "Birov haqida gapirishdan oldin o‘zingizdan so‘rang: \"Alloh bu so‘zlarimdan rozi bo‘ladimi?\"",
+        "Har kuni kechqurun ilovaga g‘iybatdan tiyila olganingiz yoki boshqa bir insonning obro‘sini himoya qilganingiz haqida bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "gossip_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "gossip_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "G‘iybat — bu insonning kamchiligini uning yo‘qligida aytishdir, hatto bu gap rost bo‘lsa ham.",
+        "Bo‘hton bundan ham og‘irroq gunohdir, chunki unda g‘iybat bilan birga yolg‘on ham mavjud.",
+        "Mo‘min musulmon birodarlari va opa-singillarining obro‘sini o‘z obro‘sini asragandek himoya qilishi kerak.",
+        "Til inson uchun ulkan foyda ham, ulkan zarar ham keltirishi mumkin.",
+        "Rasululloh ﷺ sahobalarini faqat foydali, rost va yaxshi so‘zlarni gapirishga tarbiya qilganlar.",
+        "Inson Allohning roziligi uchun tilini qanchalik ko‘proq ehtiyot qilsa, uning qalbi shunchalik poklanadi, odamlar bilan munosabatlari mustahkamlanadi va u Parvardigorining rahmati hamda roziligiga shunchalik yaqinlashadi."
+      ]
+    }
+  ]
+}

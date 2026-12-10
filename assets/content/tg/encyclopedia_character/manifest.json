@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "encyclopedia_character",
+  "type": "book",
+  "section": "character",
+  "status": "available",
+  "title": "Энсиклопедияи Ахлоқи Исломӣ",
+  "subtitle": "Китоби тарбияи ахлоқ ва характери исломӣ",
+  "language": "tg",
+  "cover": {
+    "assetPath": null,
+    "fallbackIcon": "menu_book"
+  },
+  "relatedResourceIds": [],
+  "content": {
+    "indexFile": "lessons.json",
+    "itemsDirectory": "lessons",
+    "fallbackItemsDirectory": "assets/book/chapters"
+  },
+  "groups": [
+    {
+      "id": 0,
+      "title": "Муқаддима ва хотима",
+      "subtitle": ""
+    },
+    {
+      "id": 1,
+      "title": "Қисми I",
+      "subtitle": "Тазкиятун-нафс"
+    },
+    {
+      "id": 2,
+      "title": "Қисми II",
+      "subtitle": "Идоракунии ҳаёт"
+    },
+    {
+      "id": 3,
+      "title": "Қисми III",
+      "subtitle": "Ахлоқи нек дар муносибат бо мардум"
+    },
+    {
+      "id": 4,
+      "title": "Қисми IV",
+      "subtitle": "Мақомҳои олии имон"
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "lessonId": "topic_faith_tawhid_meaning",
+  "title": "Tawhid and Its Significance",
+  "subtitle": "Tawhid is the foundation of Islam and Allah's greatest right over His servants: to worship Him alone without associating any partners with Him.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Anbiya 21:25; An-Nisa 4:48, 4:36",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 2856, 4477, 4497; Muslim 30, 86, 92",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "tawhid_meaning_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "tawhid_meaning_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "tawhid_meaning_why_2",
+      "type": "introduction",
+      "text": "The first person strives to perform many good deeds."
+    },
+    {
+      "id": "tawhid_meaning_why_3",
+      "type": "introduction",
+      "text": "He helps others, prays, fasts, gives charity, and tries to live a righteous life."
+    },
+    {
+      "id": "tawhid_meaning_why_4",
+      "type": "introduction",
+      "text": "However, he does not truly understand whom he worships, does not fully comprehend the meaning of Tawhid, and sometimes commits actions that contradict the purity of his faith."
+    },
+    {
+      "id": "tawhid_meaning_why_5",
+      "type": "introduction",
+      "text": "He believes that simply being a good person is enough."
+    },
+    {
+      "id": "tawhid_meaning_why_6",
+      "type": "introduction",
+      "text": "Over time, his worship loses its proper foundation, and some of his good deeds may lose the value they should have in the sight of Allah."
+    },
+    {
+      "id": "tawhid_meaning_why_7",
+      "type": "introduction",
+      "text": "The second person also performs many good deeds."
+    },
+    {
+      "id": "tawhid_meaning_why_8",
+      "type": "introduction",
+      "text": "But above all, he strives to know his Lord correctly."
+    },
+    {
+      "id": "tawhid_meaning_why_9",
+      "type": "introduction",
+      "text": "He knows that Allah alone is the Creator, the Lord, the Sovereign of everything, and the only One worthy of worship."
+    },
+    {
+      "id": "tawhid_meaning_why_10",
+      "type": "introduction",
+      "text": "He directs all of his prayers, supplications, hope, fear, love, trust, and dependence to Allah alone."
+    },
+    {
+      "id": "tawhid_meaning_why_11",
+      "type": "introduction",
+      "text": "He understands that Tawhid is the foundation of the entire religion."
+    },
+    {
+      "id": "tawhid_meaning_why_12",
+      "type": "introduction",
+      "text": "As a result, every act of worship becomes sincere and meaningful."
+    },
+    {
+      "id": "tawhid_meaning_why_13",
+      "type": "introduction",
+      "text": "Over time, his faith grows stronger, his heart becomes peaceful, and his worship gains its true value."
+    },
+    {
+      "id": "tawhid_meaning_why_14",
+      "type": "introduction",
+      "text": "Which of these two people stands on the firmer foundation?"
+    },
+    {
+      "id": "tawhid_meaning_why_15",
+      "type": "introduction",
+      "text": "Whose deeds are more beloved to Allah?"
+    },
+    {
+      "id": "tawhid_meaning_why_16",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "tawhid_meaning_why_17",
+      "type": "introduction",
+      "text": "Tawhid is the foundation of Islam, the basis of faith, and the greatest right that Allah has over His servants."
+    },
+    {
+      "id": "tawhid_meaning_why_18",
+      "type": "introduction",
+      "text": "Without correct Tawhid, no religion can truly exist."
+    },
+    {
+      "id": "tawhid_meaning_why_19",
+      "type": "introduction",
+      "text": "Every Prophet began his mission by calling people to Tawhid."
+    },
+    {
+      "id": "tawhid_meaning_why_20",
+      "type": "introduction",
+      "text": "Before teaching prayer, fasting, charity, or any other act of worship, they first called people to worship Allah alone and abandon every form of shirk (associating partners with Allah)."
+    },
+    {
+      "id": "tawhid_meaning_why_21",
+      "type": "introduction",
+      "text": "For this reason, the most important knowledge for every Muslim is knowledge of Tawhid."
+    },
+    {
+      "id": "tawhid_meaning_why_22",
+      "type": "introduction",
+      "text": "It is Tawhid that gives meaning to a person's entire life."
+    },
+    {
+      "id": "tawhid_meaning_why_23",
+      "type": "introduction",
+      "text": "This truth is clearly seen throughout the lives of all the Prophets."
+    },
+    {
+      "id": "tawhid_meaning_why_24",
+      "type": "introduction",
+      "text": "Every one of them addressed his people with the same essential message:"
+    },
+    {
+      "id": "tawhid_meaning_why_25",
+      "type": "introduction",
+      "text": "\"Worship Allah. You have no true deity besides Him.\""
+    },
+    {
+      "id": "tawhid_meaning_why_26",
+      "type": "introduction",
+      "text": "Therefore, Islam nurtures believers who devote all of their worship, hope, fear, love, trust, sacrifices, supplications, and their entire lives to Allah alone, without associating any partner with Him."
+    },
+    {
+      "id": "tawhid_meaning_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what Tawhid is and why it is the foundation of Islam;",
+        "why every Prophet began his mission by calling people to Tawhid;",
+        "the major categories of Tawhid;",
+        "why Allah does not accept worship without pure Tawhid;",
+        "how to strengthen your Tawhid for the sake of Allah's pleasure."
+      ]
+    },
+    {
+      "id": "tawhid_meaning_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "tawhid_meaning_main_1",
+      "type": "mainText",
+      "text": "Tawhid is the firm belief that Allah alone is the only Lord, Creator, Sovereign, and the only One worthy of every form of worship, love, hope, fear, trust, and obedience, without associating any partner with Him."
+    },
+    {
+      "id": "tawhid_meaning_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "tawhid_meaning_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"We did not send any messenger before you except that We revealed to him: 'There is no true deity except Me, so worship Me alone.'\"\nSurah Al-Anbiya, 21:25."
+    },
+    {
+      "id": "tawhid_meaning_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe central message of every Prophet was the worship of Allah alone."
+    },
+    {
+      "id": "tawhid_meaning_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, Allah does not forgive associating partners with Him, but He forgives anything less than that for whom He wills.\"\nSurah An-Nisa, 4:48."
+    },
+    {
+      "id": "tawhid_meaning_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nShirk is the gravest sin if a person dies without sincerely repenting from it."
+    },
+    {
+      "id": "tawhid_meaning_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Worship Allah and associate nothing with Him.\"\nSurah An-Nisa, 4:36."
+    },
+    {
+      "id": "tawhid_meaning_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nPure worship devoted exclusively to Allah is every person's greatest obligation."
+    },
+    {
+      "id": "tawhid_meaning_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "tawhid_meaning_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Mu'adh ibn Jabal رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Do you know what Allah's right over His servants is, and what the servants' right over Allah is?\"\nHe then said:\n\"Allah's right over His servants is that they worship Him alone and associate nothing with Him. The servants' right over Allah is that He will not punish those who did not associate anything with Him.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 2856.\nImam Muslim, Sahih, Hadith No. 30."
+    },
+    {
+      "id": "tawhid_meaning_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe greatest right that Allah has over every human being is to worship Him alone without associating any partners with Him."
+    },
+    {
+      "id": "tawhid_meaning_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nHe asked:\n\"O Messenger of Allah, which sin is the greatest in the sight of Allah?\"\nThe Messenger of Allah ﷺ replied:\n\"To associate a partner with Allah while He alone created you.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 4477.\nImam Muslim, Sahih, Hadith No. 86."
+    },
+    {
+      "id": "tawhid_meaning_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe greatest sin before Allah is associating partners with Him in worship."
+    },
+    {
+      "id": "tawhid_meaning_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "tawhid_meaning_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Abbas رضي الله عنه\nHe said:\n\"Worship Allah alone and associate no one with Him.\"\nSource:\nThis explanation of the message of all the Prophets is found in the Qur'anic commentaries (tafsir) narrated from Ibn Abbas رضي الله عنه."
+    },
+    {
+      "id": "tawhid_meaning_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that every act of worship must be devoted exclusively to Allah. Any act of worship directed to anyone besides Allah contradicts Tawhid."
+    },
+    {
+      "id": "tawhid_meaning_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nHe said:\n\"Whoever meets Allah without associating anything with Him will enter Paradise. Whoever meets Him while associating partners with Him will enter the Fire.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 4497.\nImam Muslim, Sahih, Hadith No. 92."
+    },
+    {
+      "id": "tawhid_meaning_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nPure Tawhid is the greatest cause of salvation. Shirk is the greatest cause of destruction."
+    },
+    {
+      "id": "tawhid_meaning_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "tawhid_meaning_scholars_1",
+      "type": "mainText",
+      "text": "Shaykh al-Islam Ibn Taymiyyah رحمه الله wrote:"
+    },
+    {
+      "id": "tawhid_meaning_scholars_2",
+      "type": "quote",
+      "text": "\"Tawhid is the beginning of the religion and its end; it is its outward aspect and its very essence.\""
+    },
+    {
+      "id": "tawhid_meaning_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Majmu' Al-Fatawa.*"
+    },
+    {
+      "id": "tawhid_meaning_scholars_4",
+      "type": "mainText",
+      "text": "These words show that the entire religion is built upon worshipping Allah alone."
+    },
+    {
+      "id": "tawhid_meaning_scholars_5",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "tawhid_meaning_scholars_6",
+      "type": "quote",
+      "text": "\"There is no greater happiness, well-being, or peace for the heart than worshipping Allah alone.\""
+    },
+    {
+      "id": "tawhid_meaning_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Madarij As-Salikin.*"
+    },
+    {
+      "id": "tawhid_meaning_scholars_8",
+      "type": "mainText",
+      "text": "These words remind us that true peace of heart is impossible without pure Tawhid."
+    },
+    {
+      "id": "tawhid_meaning_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "tawhid_meaning_simple_1",
+      "type": "mainText",
+      "text": "The word \"Tawhid\" means affirming the absolute oneness of Allah in everything that belongs exclusively to Him."
+    },
+    {
+      "id": "tawhid_meaning_simple_2",
+      "type": "mainText",
+      "text": "It is more than simply believing that Allah exists."
+    },
+    {
+      "id": "tawhid_meaning_simple_3",
+      "type": "mainText",
+      "text": "Even many idol worshippers acknowledged the existence of the Creator."
+    },
+    {
+      "id": "tawhid_meaning_simple_4",
+      "type": "mainText",
+      "text": "True Tawhid means worshipping Allah alone and directing no act of worship to anyone besides Him."
+    },
+    {
+      "id": "tawhid_meaning_simple_5",
+      "type": "mainText",
+      "text": "Every form of worship belongs exclusively to Allah."
+    },
+    {
+      "id": "tawhid_meaning_simple_6",
+      "type": "mainText",
+      "text": "This includes prayer, supplication, sacrifice, reliance, hope, fear, love, vows, and every other act of worship."
+    },
+    {
+      "id": "tawhid_meaning_simple_7",
+      "type": "mainText",
+      "text": "Tawhid consists of three major categories:"
+    },
+    {
+      "id": "tawhid_meaning_simple_8",
+      "type": "mainText",
+      "text": "affirming Allah as the only Lord and Creator of all existence;"
+    },
+    {
+      "id": "tawhid_meaning_simple_9",
+      "type": "mainText",
+      "text": "affirming that Allah alone deserves all worship;"
+    },
+    {
+      "id": "tawhid_meaning_simple_10",
+      "type": "mainText",
+      "text": "affirming Allah's beautiful Names and perfect Attributes exactly as they are mentioned in the Qur'an and the authentic Sunnah, without distortion, denial, likening them to the creation, or asking how they are."
+    },
+    {
+      "id": "tawhid_meaning_simple_11",
+      "type": "mainText",
+      "text": "The opposite of Tawhid is shirk—associating partners with Allah."
+    },
+    {
+      "id": "tawhid_meaning_simple_12",
+      "type": "mainText",
+      "text": "Shirk is the gravest of all sins."
+    },
+    {
+      "id": "tawhid_meaning_simple_13",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "tawhid_meaning_simple_14",
+      "type": "mainText",
+      "text": "worships Allah alone;"
+    },
+    {
+      "id": "tawhid_meaning_simple_15",
+      "type": "mainText",
+      "text": "seeks help first and foremost from Allah;"
+    },
+    {
+      "id": "tawhid_meaning_simple_16",
+      "type": "mainText",
+      "text": "places complete trust only in Allah;"
+    },
+    {
+      "id": "tawhid_meaning_simple_17",
+      "type": "mainText",
+      "text": "fears Allah above everything else;"
+    },
+    {
+      "id": "tawhid_meaning_simple_18",
+      "type": "mainText",
+      "text": "loves Allah more than anyone else;"
+    },
+    {
+      "id": "tawhid_meaning_simple_19",
+      "type": "mainText",
+      "text": "strives to preserve the purity of faith."
+    },
+    {
+      "id": "tawhid_meaning_simple_20",
+      "type": "mainText",
+      "text": "Every other act of worship gains its true value only when it is built upon sincere Tawhid."
+    },
+    {
+      "id": "tawhid_meaning_simple_21",
+      "type": "mainText",
+      "text": "Imagine a large tree."
+    },
+    {
+      "id": "tawhid_meaning_simple_22",
+      "type": "mainText",
+      "text": "If its roots are strong, the tree will grow, bear fruit, and withstand powerful storms."
+    },
+    {
+      "id": "tawhid_meaning_simple_23",
+      "type": "mainText",
+      "text": "But if its roots are rotten, even the most beautiful leaves cannot save it."
+    },
+    {
+      "id": "tawhid_meaning_simple_24",
+      "type": "mainText",
+      "text": "Tawhid is like those roots."
+    },
+    {
+      "id": "tawhid_meaning_simple_25",
+      "type": "mainText",
+      "text": "All of a person's good deeds are like the branches and the fruit."
+    },
+    {
+      "id": "tawhid_meaning_simple_26",
+      "type": "mainText",
+      "text": "The stronger a person's Tawhid is, the stronger the entire foundation of that person's life becomes."
+    },
+    {
+      "id": "tawhid_meaning_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "tawhid_meaning_life_examples",
+      "type": "list",
+      "items": [
+        "If its roots are strong, the tree will grow, bear fruit, and withstand powerful storms.",
+        "But if its roots are rotten, even the most beautiful leaves cannot save it.",
+        "All of a person's good deeds are like the branches and the fruit."
+      ]
+    },
+    {
+      "id": "tawhid_meaning_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "tawhid_meaning_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"The most important thing is simply to be a good person. Learning Tawhid is not that important.\" Every Prophet began his mission with Tawhid. Without correct belief, even the greatest deeds lose their proper foundation."
+    },
+    {
+      "id": "tawhid_meaning_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"Believing that Allah exists is enough.\" Even the idol worshippers during the time of the Prophet ﷺ acknowledged that Allah is the Creator. True Tawhid is not merely believing in Allah's existence—it is worshipping Him alone."
+    },
+    {
+      "id": "tawhid_meaning_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"It is acceptable to make supplication to someone besides Allah if the intention is good.\" Every act of worship, including supplication (du'a), belongs exclusively to Allah. Even good intentions cannot make an act permissible if it contradicts Tawhid."
+    },
+    {
+      "id": "tawhid_meaning_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Tawhid is only for scholars.\" Every Muslim is obligated to learn the fundamentals of Tawhid because the entire faith and all acts of worship are built upon it."
+    },
+    {
+      "id": "tawhid_meaning_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "tawhid_meaning_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I worship Allah alone?",
+        "Do I direct all my supplications, hope, fear, and trust exclusively to Allah?",
+        "Do I study Tawhid in order to strengthen my faith?",
+        "Do I avoid everything that could lead to shirk?",
+        "Do I realize that Tawhid is the foundation of all my good deeds?"
+      ]
+    },
+    {
+      "id": "tawhid_meaning_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "tawhid_meaning_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Repeat the words \"La ilaha illa Allah\" with reflection, thinking carefully about their true meaning.",
+        "In every supplication, request, and act of reliance, consciously turn only to Allah.",
+        "Every evening, record in the app one occasion when you strengthened your trust in Allah, performed an act of worship solely for Him, or learned something new about Tawhid."
+      ]
+    },
+    {
+      "id": "tawhid_meaning_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "tawhid_meaning_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Tawhid is the foundation of Islam and the greatest right that Allah has over His servants.",
+        "Every Prophet began his mission by calling people to worship Allah alone and abandon every form of shirk.",
+        "Every act of worship belongs exclusively to Allah.",
+        "Pure Tawhid is the essential condition for the acceptance of every other act of worship.",
+        "The Messenger of Allah ﷺ explained that worshipping Allah alone without associating any partners with Him is Allah's greatest right over mankind.",
+        "The more a believer comes to know the Lord, purifies Tawhid, devotes every act of worship, love, hope, fear, and trust exclusively to Allah, and protects faith from every form of shirk, the stronger that believer's iman becomes, the more valuable every good deed becomes, and the closer that believer comes to the mercy and pleasure of Almighty Allah."
+      ]
+    }
+  ]
+}

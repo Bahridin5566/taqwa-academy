@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_balance",
+  "title": "Oila, ish va din o‘rtasidagi muvozanat",
+  "subtitle": "To‘g‘ri muvozanat ibodatda bardavom bo‘lishga, oilani mustahkamlashga, halol va vijdonan mehnat qilishga, holdan toyishning oldini olishga hamda o‘z mas’uliyatlarini yanada mas’uliyat bilan bajarishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_balance_1",
+      "type": "section",
+      "title": "Oila, ish va din o‘rtasidagi muvozanat"
+    },
+    {
+      "id": "life_balance_2",
+      "type": "mainText",
+      "text": "Ko‘p odamlar bir vaqtning o‘zida ibodatga, oilaga va ishga yetarlicha e’tibor bera olmayotgandek his qiladilar. Ba’zilar butunlay ishga berilib ketib, yaqinlarini unutadilar. Boshqalar ikkinchi darajali ishlar sababli o‘z mas’uliyatlarini e’tiborsiz qoldiradilar. Yana ayrimlar esa zarur dam olishdan o‘zlarini mahrum qilib, buni tirishqoqlik belgisi deb hisoblaydilar. Islom har bir haq egasiga o‘z haqqini berib, adolatli muvozanatni saqlashni o‘rgatadi."
+    },
+    {
+      "id": "life_balance_3",
+      "type": "mainText",
+      "text": "Yechim avvalo Alloh oldidagi farz vazifalarni bajarish, so‘ng odamlarga nisbatan mas’uliyatlarni vijdonan ado etish, oqilona mehnat qilish va ibodat hamda foydali ishlarga kuchni saqlashga yordam beradigan dam olish uchun vaqt ajratishdan iborat."
+    },
+    {
+      "id": "life_balance_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_balance_5",
+      "type": "introduction",
+      "text": "To‘g‘ri muvozanat ibodatda bardavom bo‘lishga, oilani mustahkamlashga, halol va vijdonan mehnat qilishga, holdan toyishning oldini olishga hamda o‘z mas’uliyatlarini yanada mas’uliyat bilan bajarishga yordam beradi."
+    },
+    {
+      "id": "life_balance_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_balance_7",
+      "type": "mainText",
+      "text": "Mo‘min Allohning haqlarini ham, odamlarning haqlarini ham bir-biriga qarama-qarshi qo‘ymay, vaqt va kuchini hikmat bilan taqsimlab, Allohga tavakkul qilgan holda ularga rioya etishga intiladi."
+    },
+    {
+      "id": "life_balance_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_balance_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Allohga ibodat qiling va Unga hech narsani sherik qilmang. Ota-onaga, qarindoshlarga yaxshilik qiling...»\n«An-Niso» surasi, 4:36.",
+      "_closed": true
+    },
+    {
+      "id": "life_balance_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Alloh senga bergan narsa bilan oxirat diyorini istagin, ammo bu dunyodagi nasibangni ham unutma...»\n«Al-Qasas» surasi, 28:77.",
+      "_closed": true
+    },
+    {
+      "id": "life_balance_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Albatta, Alloh adolatni buyuradi...»\n«An-Nahl» surasi, 16:90.",
+      "_closed": true
+    },
+    {
+      "id": "life_balance_12",
+      "type": "mainText",
+      "text": "Bu oyatlar Allohga ibodat qilishni, odamlarga yaxshilik qilishni, adolatni saqlashni va dunyo hayotiga to‘g‘ri munosabatda bo‘lishni eslatadi."
+    },
+    {
+      "id": "life_balance_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_balance_14",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Amr رضي الله عنهما rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Albatta, Parvardigoringning senda haqqi bor, o‘zingning ham senda haqqing bor va oilangning ham senda haqqi bor. Bas, har bir haq egasiga o‘z haqqini ber.»\nSahih al-Buxoriy (5199).",
+      "_closed": true
+    },
+    {
+      "id": "life_balance_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Odamlar bilan muomala qilib, ularning ozoriga sabr qiladigan mo‘min, odamlar bilan muomala qilmaydigan va ularning ozoriga sabr qilmaydigan mo‘mindan yaxshiroqdir.»\nSunan Ibn Moja (4032). Hadis sahih.",
+      "_closed": true
+    },
+    {
+      "id": "life_balance_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_balance_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari Alloh va odamlar oldidagi burchlarini ado etishga intilganlar. Ular na ibodatni, na oilani va na halol mehnatni e’tiborsiz qoldirmaganlar, chunki har bir haq ado etilishi kerakligini yaxshi bilganlar."
+    },
+    {
+      "id": "life_balance_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_balance_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy Allohning haqlari, insonning o‘z haq-huquqlari va boshqalarning haqlari birining foydasiga boshqasini buzish hisobiga poymol qilinmasligi kerakligini tushuntirgan. Ibn Hajar al-Asqaloniy esa haqlar haqidagi hadisni sharhlar ekan, me’yorni saqlash va muvozanatga rioya qilish zarurligini ta’kidlagan. Qarang: «Fath al-Bari», 5199-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_balance_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_balance_21",
+      "type": "mainText",
+      "text": "Farz namozlarni ish sababli tark etish mumkin emas. Shu bilan birga, mehnat qilish, oilani ta’minlash, va’dalarni bajarish va dam olish ham mas’uliyatli hayotning muhim qismidir. Vaqtni oldindan rejalashtirish foydalidir. Ba’zan vaziyat rejalarni o‘zgartirishni talab qiladi va buni umidsizlikka tushmasdan qabul qilish kerak."
+    },
+    {
+      "id": "life_balance_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_balance_23",
+      "type": "mainText",
+      "text": "Xodim kunini namozlarni o‘z vaqtida o‘qiy oladigan tarzda rejalashtiradi. Ota-onalar har kuni farzandlari bilan muloqot qilish uchun vaqt topadilar. Talaba o‘qishni ibodat va dam olish bilan uyg‘unlashtiradi. Rahbar zarurat bo‘lmasa odamlarni ushlab qolmaydi va oilasiga ham vaqt ajratadi."
+    },
+    {
+      "id": "life_balance_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_balance_25",
+      "type": "commonMistake",
+      "text": "Farz ibodatlarni ish sababli e’tiborsiz qoldirish."
+    },
+    {
+      "id": "life_balance_26",
+      "type": "commonMistake",
+      "text": "Mas’uliyatsizlikni bandlik bilan oqlash."
+    },
+    {
+      "id": "life_balance_27",
+      "type": "commonMistake",
+      "text": "O‘zingizni zarur dam olishdan mahrum qilish."
+    },
+    {
+      "id": "life_balance_28",
+      "type": "commonMistake",
+      "text": "Bitta vazifa boshqa barcha vazifalarni butunlay bekor qiladi deb o‘ylash."
+    },
+    {
+      "id": "life_balance_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_balance_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_balance_31",
+      "type": "section",
+      "title": "Alloh oldidagi farz haqlarni ado etyapmanmi?"
+    },
+    {
+      "id": "life_balance_32",
+      "type": "section",
+      "title": "Oilamga yetarli vaqt ajratyapmanmi?"
+    },
+    {
+      "id": "life_balance_33",
+      "type": "section",
+      "title": "Ishdagi vazifalarimni vijdonan bajaryapmanmi?"
+    },
+    {
+      "id": "life_balance_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_balance_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Haftalik sodda reja tuzing va uni farz namozlardan boshlang.",
+        "Har kuni oila va foydali dam olish uchun vaqt ajrating.",
+        "Ishdagi vazifalaringizni boshqalarning haqlarini buzmagan holda vijdonan bajaring.",
+        "Agar mas’uliyatlar to‘qnashuvi bilan bog‘liq murakkab masalalar yuzaga kelsa, ishonchli va ilmli olimga murojaat qiling."
+      ]
+    },
+    {
+      "id": "life_balance_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_balance_37",
+      "type": "mainText",
+      "text": "Oila, ish va din o‘rtasidagi muvozanat Allohning farz haqlari va odamlarning haqlariga rioya qilish asosida quriladi. Mo‘min ibodatni, oilaga g‘amxo‘rlikni, halol mehnatni va zarur dam olishni uyg‘unlashtirib, vaqtidan oqilona foydalanishga hamda Allohning yordamiga tavakkul qilishga intiladi."
+    }
+  ]
+}

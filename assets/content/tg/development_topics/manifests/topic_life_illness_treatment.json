@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_life_illness_treatment",
+  "type": "topic",
+  "area": "life_responsibility",
+  "title": "Беморӣ ва табобат",
+  "sourceLocale": "ru",
+  "locale": "tg",
+  "language": "tg",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 58,
+  "contentFile": "life_illness_treatment",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

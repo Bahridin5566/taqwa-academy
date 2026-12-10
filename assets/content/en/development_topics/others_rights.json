@@ -1,0 +1,595 @@
+{
+  "lessonId": "topic_character_others_rights",
+  "title": "Respecting the Rights of Others",
+  "subtitle": "Respecting the rights of others means honoring people's lives, property, honor, dignity, promises, contracts, and all their lawful rights, avoiding every form of oppression, and striving for justice for the sake of Allah's pleasure.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Nisa 4:58; Al-Ma'idah 5:1; Al-Baqarah 2:188",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Muslim 2581; Al-Bukhari 10; Muslim 40",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; al-Ghazali",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "others_rights_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "others_rights_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "others_rights_why_2",
+      "type": "introduction",
+      "text": "The first person thinks only about his own rights."
+    },
+    {
+      "id": "others_rights_why_3",
+      "type": "introduction",
+      "text": "He easily breaks promises, uses other people's property without permission, delays repaying debts, cheats in business, or takes advantage of other people's weakness for his own benefit."
+    },
+    {
+      "id": "others_rights_why_4",
+      "type": "introduction",
+      "text": "At the same time, he considers these actions insignificant."
+    },
+    {
+      "id": "others_rights_why_5",
+      "type": "introduction",
+      "text": "Over time, people stop trusting him."
+    },
+    {
+      "id": "others_rights_why_6",
+      "type": "introduction",
+      "text": "His relationships with others deteriorate, and injustice gradually becomes part of his character."
+    },
+    {
+      "id": "others_rights_why_7",
+      "type": "introduction",
+      "text": "The second person also cares about his own rights."
+    },
+    {
+      "id": "others_rights_why_8",
+      "type": "introduction",
+      "text": "However, he constantly remembers the rights of others."
+    },
+    {
+      "id": "others_rights_why_9",
+      "type": "introduction",
+      "text": "He repays his debts on time, keeps his promises, respects other people's property, fulfills agreements, and strives never to oppress anyone."
+    },
+    {
+      "id": "others_rights_why_10",
+      "type": "introduction",
+      "text": "If he unintentionally violates someone's rights, he hastens to correct his mistake and seek forgiveness."
+    },
+    {
+      "id": "others_rights_why_11",
+      "type": "introduction",
+      "text": "Over time, such a person becomes known for honesty and justice."
+    },
+    {
+      "id": "others_rights_why_12",
+      "type": "introduction",
+      "text": "People trust him with their money, property, confidential matters, and important responsibilities."
+    },
+    {
+      "id": "others_rights_why_13",
+      "type": "introduction",
+      "text": "Which of these two people deserves greater respect?"
+    },
+    {
+      "id": "others_rights_why_14",
+      "type": "introduction",
+      "text": "To whom will Allah grant more blessing in life and work?"
+    },
+    {
+      "id": "others_rights_why_15",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "others_rights_why_16",
+      "type": "introduction",
+      "text": "Respecting the rights of others is one of the greatest signs of taqwa (God-consciousness), justice, and noble Islamic character."
+    },
+    {
+      "id": "others_rights_why_17",
+      "type": "introduction",
+      "text": "When people respect one another's rights, society becomes safe, just, and peaceful."
+    },
+    {
+      "id": "others_rights_why_18",
+      "type": "introduction",
+      "text": "When people's rights are violated, hostility, distrust, oppression, and injustice spread."
+    },
+    {
+      "id": "others_rights_why_19",
+      "type": "introduction",
+      "text": "Very often, conflicts arise not because rights do not exist, but because people refuse to respect the rights of others."
+    },
+    {
+      "id": "others_rights_why_20",
+      "type": "introduction",
+      "text": "Even a small violation can lead to great injustice."
+    },
+    {
+      "id": "others_rights_why_21",
+      "type": "introduction",
+      "text": "All of the Prophets called people to respect one another's rights and forbade every form of oppression."
+    },
+    {
+      "id": "others_rights_why_22",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "others_rights_why_23",
+      "type": "introduction",
+      "text": "Even before prophethood, he was known for his honesty and trustworthiness."
+    },
+    {
+      "id": "others_rights_why_24",
+      "type": "introduction",
+      "text": "People entrusted him with their wealth because they knew he would never violate another person's rights."
+    },
+    {
+      "id": "others_rights_why_25",
+      "type": "introduction",
+      "text": "That is why Islam nurtures believers who fear violating even the smallest right of another person, knowing that they will be held accountable before Allah for every act of injustice."
+    },
+    {
+      "id": "others_rights_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why respecting the rights of others is an obligation upon every Muslim;",
+        "how the Qur'an and the Sunnah teach believers to deal with the rights of people;",
+        "the most common violations of people's rights in everyday life;",
+        "why human rights are so important in the sight of Allah;",
+        "how to develop the habit of respecting the rights of others for the sake of Allah's pleasure."
+      ]
+    },
+    {
+      "id": "others_rights_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "others_rights_main_1",
+      "type": "mainText",
+      "text": "Respecting the rights of others means honoring people's lives, property, honor, dignity, promises, contracts, and all their lawful rights, avoiding every form of oppression, and striving for justice for the sake of Allah's pleasure."
+    },
+    {
+      "id": "others_rights_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "others_rights_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, Allah commands you to return trusts to their rightful owners, and when you judge between people, judge with justice.\"\nSurah An-Nisa, 4:58."
+    },
+    {
+      "id": "others_rights_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA believer must return everything entrusted to him and uphold justice in all dealings."
+    },
+    {
+      "id": "others_rights_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! Fulfill all contracts.\"\nSurah Al-Ma'idah, 5:1."
+    },
+    {
+      "id": "others_rights_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nHonoring agreements and contracts is an obligation for every Muslim."
+    },
+    {
+      "id": "others_rights_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Do not consume one another's wealth unlawfully.\"\nSurah Al-Baqarah, 2:188."
+    },
+    {
+      "id": "others_rights_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nIslam strictly forbids every unlawful way of taking another person's property."
+    },
+    {
+      "id": "others_rights_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "others_rights_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Do you know who the bankrupt person is?\"\nThe Companions replied:\n\"The bankrupt among us is the one who has neither money nor property.\"\nThe Messenger of Allah ﷺ then said:\n\"The bankrupt person from my nation is the one who will come on the Day of Resurrection with prayers, fasting, and charity, but he insulted one person, slandered another, unlawfully consumed another's wealth, shed another's blood, or struck another. His good deeds will be given to them. If his good deeds run out before justice is served, their sins will be placed upon him, and then he will be thrown into the Fire.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2581."
+    },
+    {
+      "id": "others_rights_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nPeople's rights are so important that violating them may deprive a person of the reward for all his acts of worship."
+    },
+    {
+      "id": "others_rights_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Amr رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"A Muslim is the one from whose tongue and hands other Muslims are safe.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 10.\nImam Muslim, Sahih, Hadith No. 40."
+    },
+    {
+      "id": "others_rights_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nA true Muslim does not harm other people, whether through words or actions."
+    },
+    {
+      "id": "others_rights_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "others_rights_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abu Bakr As-Siddiq رضي الله عنه said:\n\"The weakest among you will be the strongest in my sight until I restore his rights to him. And the strongest among you will be the weakest in my sight until I take from him the rights of others.\"\nSource:\nThese words are from Abu Bakr's first address after he was appointed as Caliph and are recorded in books of Islamic history."
+    },
+    {
+      "id": "others_rights_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nJustice in Islam is not based on wealth, status, or power. Every person's rights must be protected equally."
+    },
+    {
+      "id": "others_rights_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Khattab رضي الله عنه said:\n\"Since when have you enslaved people when their mothers gave birth to them free?\"\nSource:\nThis famous statement is recorded in books of Islamic history in connection with Umar's restoration of justice in a well-known incident."
+    },
+    {
+      "id": "others_rights_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions considered every form of oppression unacceptable. Even a ruler has no right to violate another person's rights."
+    },
+    {
+      "id": "others_rights_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "others_rights_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Taymiyyah رحمه الله wrote:"
+    },
+    {
+      "id": "others_rights_scholars_2",
+      "type": "quote",
+      "text": "\"Allah supports a just state even if it is non-Muslim, and He does not support an unjust state even if it is Muslim.\""
+    },
+    {
+      "id": "others_rights_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Majmu' Al-Fatawa.*"
+    },
+    {
+      "id": "others_rights_scholars_4",
+      "type": "mainText",
+      "text": "These words demonstrate the immense value of justice in the sight of Allah."
+    },
+    {
+      "id": "others_rights_scholars_5",
+      "type": "mainText",
+      "text": "Imam Al-Ghazali رحمه الله wrote:"
+    },
+    {
+      "id": "others_rights_scholars_6",
+      "type": "quote",
+      "text": "\"The foundation of human relationships is preserving people's rights and refraining from harming them.\""
+    },
+    {
+      "id": "others_rights_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Ihya' Ulum Ad-Din.*"
+    },
+    {
+      "id": "others_rights_scholars_8",
+      "type": "mainText",
+      "text": "These words remind us that respecting the rights of others is the foundation of a healthy society."
+    },
+    {
+      "id": "others_rights_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "others_rights_simple_1",
+      "type": "mainText",
+      "text": "In Islam, the rights of people hold an extremely high status."
+    },
+    {
+      "id": "others_rights_simple_2",
+      "type": "mainText",
+      "text": "Violating another person's rights is considered one of the major sins."
+    },
+    {
+      "id": "others_rights_simple_3",
+      "type": "mainText",
+      "text": "Even if a person performs abundant acts of worship, those acts will not free him from accountability if he has wronged other people."
+    },
+    {
+      "id": "others_rights_simple_4",
+      "type": "mainText",
+      "text": "For this reason, a Muslim not only protects his own rights but also constantly makes sure that he does not wrong anyone else."
+    },
+    {
+      "id": "others_rights_simple_5",
+      "type": "mainText",
+      "text": "The rights of others cover nearly every aspect of life."
+    },
+    {
+      "id": "others_rights_simple_6",
+      "type": "mainText",
+      "text": "They include the right to life, property, honor, reputation, fair treatment, fulfillment of contracts, repayment of debts, keeping promises, and honesty in business dealings."
+    },
+    {
+      "id": "others_rights_simple_7",
+      "type": "mainText",
+      "text": "Respecting the rights of others includes:"
+    },
+    {
+      "id": "others_rights_simple_8",
+      "type": "mainText",
+      "text": "honesty;"
+    },
+    {
+      "id": "others_rights_simple_9",
+      "type": "mainText",
+      "text": "justice;"
+    },
+    {
+      "id": "others_rights_simple_10",
+      "type": "mainText",
+      "text": "keeping promises;"
+    },
+    {
+      "id": "others_rights_simple_11",
+      "type": "mainText",
+      "text": "fulfilling contracts;"
+    },
+    {
+      "id": "others_rights_simple_12",
+      "type": "mainText",
+      "text": "respecting other people's property;"
+    },
+    {
+      "id": "others_rights_simple_13",
+      "type": "mainText",
+      "text": "repaying debts on time;"
+    },
+    {
+      "id": "others_rights_simple_14",
+      "type": "mainText",
+      "text": "respecting people's honor and dignity."
+    },
+    {
+      "id": "others_rights_simple_15",
+      "type": "mainText",
+      "text": "Violating the rights of others may include:"
+    },
+    {
+      "id": "others_rights_simple_16",
+      "type": "mainText",
+      "text": "deception;"
+    },
+    {
+      "id": "others_rights_simple_17",
+      "type": "mainText",
+      "text": "taking another person's property unlawfully;"
+    },
+    {
+      "id": "others_rights_simple_18",
+      "type": "mainText",
+      "text": "breaking promises;"
+    },
+    {
+      "id": "others_rights_simple_19",
+      "type": "mainText",
+      "text": "violating agreements;"
+    },
+    {
+      "id": "others_rights_simple_20",
+      "type": "mainText",
+      "text": "delaying debt repayment without a valid excuse;"
+    },
+    {
+      "id": "others_rights_simple_21",
+      "type": "mainText",
+      "text": "slander;"
+    },
+    {
+      "id": "others_rights_simple_22",
+      "type": "mainText",
+      "text": "oppressing the weak;"
+    },
+    {
+      "id": "others_rights_simple_23",
+      "type": "mainText",
+      "text": "abusing one's position for unjust personal gain."
+    },
+    {
+      "id": "others_rights_simple_24",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "others_rights_simple_25",
+      "type": "mainText",
+      "text": "fears violating another person's rights;"
+    },
+    {
+      "id": "others_rights_simple_26",
+      "type": "mainText",
+      "text": "returns everything entrusted to him;"
+    },
+    {
+      "id": "others_rights_simple_27",
+      "type": "mainText",
+      "text": "keeps promises;"
+    },
+    {
+      "id": "others_rights_simple_28",
+      "type": "mainText",
+      "text": "fulfills agreements;"
+    },
+    {
+      "id": "others_rights_simple_29",
+      "type": "mainText",
+      "text": "does not harm other people;"
+    },
+    {
+      "id": "others_rights_simple_30",
+      "type": "mainText",
+      "text": "if he violates someone's rights, he strives to restore them as quickly as possible."
+    },
+    {
+      "id": "others_rights_simple_31",
+      "type": "mainText",
+      "text": "True taqwa is demonstrated not only through worship of Allah but also through respecting the rights of His creation."
+    },
+    {
+      "id": "others_rights_simple_32",
+      "type": "mainText",
+      "text": "Imagine a balance scale."
+    },
+    {
+      "id": "others_rights_simple_33",
+      "type": "mainText",
+      "text": "If you remove even a small weight from one side and place it on the other, the balance is disturbed."
+    },
+    {
+      "id": "others_rights_simple_34",
+      "type": "mainText",
+      "text": "The rights of people work in the same way."
+    },
+    {
+      "id": "others_rights_simple_35",
+      "type": "mainText",
+      "text": "Even a small act of injustice destroys balance in human relationships."
+    },
+    {
+      "id": "others_rights_simple_36",
+      "type": "mainText",
+      "text": "Respecting people's rights preserves trust, peace, and justice."
+    },
+    {
+      "id": "others_rights_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "others_rights_life_examples",
+      "type": "list",
+      "items": [
+        "If you remove even a small weight from one side and place it on the other, the balance is disturbed.",
+        "Even a small act of injustice destroys balance in human relationships.",
+        "Respecting people's rights preserves trust, peace, and justice."
+      ]
+    },
+    {
+      "id": "others_rights_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "others_rights_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"If someone does not ask for his right, I do not have to return it.\" Another person's right does not disappear simply because they remain silent. Allah knows every act of injustice."
+    },
+    {
+      "id": "others_rights_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"A small act of cheating is not a serious problem.\" In Islam, there is no such thing as a \"small injustice\" when another person's rights are violated. Every act of deception is still deception."
+    },
+    {
+      "id": "others_rights_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"If someone is wealthy, a small loss will not hurt them.\" The prohibition concerns violating the right itself, not the size of the loss. A wealthy person has the same rights as a poor person."
+    },
+    {
+      "id": "others_rights_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"As long as I worship Allah a lot, He will forgive these minor wrongs.\" Sins committed against Allah may be forgiven through sincere repentance. However, violations of people's rights require those rights to be restored or forgiven by the people who were wronged."
+    },
+    {
+      "id": "others_rights_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "others_rights_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I always return everything that has been entrusted to me?",
+        "Do I fulfill my promises and agreements?",
+        "Do I ever violate other people's rights for my own benefit?",
+        "If I wrong someone, do I sincerely try to correct it?",
+        "Do I care about the rights of others as much as I care about my own?"
+      ]
+    },
+    {
+      "id": "others_rights_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "others_rights_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Think about whether you owe anyone a debt, an entrusted item, a promise, or any unfinished obligation, and make every effort to fulfill it as soon as possible.",
+        "Throughout the day, be especially careful not to violate anyone's rights through your words or actions.",
+        "Every evening, record in the app one occasion when you protected someone's rights, fulfilled a promise, or restored justice."
+      ]
+    },
+    {
+      "id": "others_rights_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "others_rights_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Respecting the rights of others means honoring every person's life, property, honor, dignity, and lawful rights.",
+        "Islam forbids every form of oppression, even if it appears insignificant.",
+        "A believer strives to be honest, just, and trustworthy in all relationships.",
+        "People's rights are so important before Allah that violating them may deprive a person of the reward for his acts of worship.",
+        "The Messenger of Allah ﷺ taught that a true Muslim does not harm others with either the tongue or the hands.",
+        "The more a believer, for the sake of Allah, protects the rights of others, returns trusts, fulfills promises, avoids injustice, and hastens to correct mistakes, the purer the faith becomes, the greater the trust earned from people, and the closer that believer comes to the mercy and pleasure of Allah."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5865 @@
+{
+  "methods": [
+    "MWL",
+    "Umm al-Qura",
+    "Egyptian",
+    "Karachi",
+    "ISNA",
+    "Moonsighting Committee",
+    "Dubai",
+    "Kuwait",
+    "Qatar",
+    "Singapore",
+    "Turkey",
+    "Tehran",
+    "Algerian",
+    "France",
+    "Gulf Region",
+    "Indonesian",
+    "Jafari",
+    "Jordan",
+    "Morocco",
+    "Portugal",
+    "Russia",
+    "Tunisia"
+  ],
+  "cities": [
+    "Dushanbe",
+    "Isfara",
+    "Khujand"
+  ],
+  "dates": [
+    "2026-01-15",
+    "2026-04-15",
+    "2026-07-15"
+  ],
+  "timezone": "Asia/Dushanbe",
+  "settings": {
+    "madhab": "Hanafi",
+    "rounding": "nearest",
+    "highLatitudeRule": "recommended",
+    "userAdjustments": "none"
+  },
+  "byMethod": {
+    "MWL": {
+      "fajr_avg": 14.0,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 7.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 7.1,
+      "isha_avg": 9.3,
+      "fajr_signed_avg": -5.6,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -7.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -7.1,
+      "isha_signed_avg": -1.1,
+      "overall_avg": 8.8,
+      "sample_count": 54
+    },
+    "Umm al-Qura": {
+      "fajr_avg": 15.4,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 8.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 7.1,
+      "isha_avg": 7.1,
+      "fajr_signed_avg": -8.8,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -8.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -7.1,
+      "isha_signed_avg": -7.1,
+      "overall_avg": 8.9,
+      "sample_count": 54
+    },
+    "Egyptian": {
+      "fajr_avg": 18.7,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 7.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 7.1,
+      "isha_avg": 9.1,
+      "fajr_signed_avg": -15.6,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -7.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -7.1,
+      "isha_signed_avg": 2.0,
+      "overall_avg": 9.6,
+      "sample_count": 54
+    },
+    "Karachi": {
+      "fajr_avg": 14.0,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 7.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 7.1,
+      "isha_avg": 9.3,
+      "fajr_signed_avg": -5.6,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -7.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -7.1,
+      "isha_signed_avg": 5.3,
+      "overall_avg": 8.8,
+      "sample_count": 54
+    },
+    "ISNA": {
+      "fajr_avg": 13.7,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 7.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 7.1,
+      "isha_avg": 14.1,
+      "fajr_signed_avg": 13.4,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -7.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -7.1,
+      "isha_signed_avg": -13.7,
+      "overall_avg": 9.6,
+      "sample_count": 54
+    },
+    "Moonsighting Committee": {
+      "fajr_avg": 9.7,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 4.0,
+      "asr_avg": 11.2,
+      "maghrib_avg": 4.3,
+      "isha_avg": 18.8,
+      "fajr_signed_avg": -0.3,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -3.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -4.1,
+      "isha_signed_avg": -18.8,
+      "overall_avg": 8.7,
+      "sample_count": 54
+    },
+    "Dubai": {
+      "fajr_avg": 14.8,
+      "sunrise_avg": 2.8,
+      "dhuhr_avg": 5.3,
+      "asr_avg": 12.2,
+      "maghrib_avg": 4.3,
+      "isha_avg": 9.8,
+      "fajr_signed_avg": -7.0,
+      "sunrise_signed_avg": 1.2,
+      "dhuhr_signed_avg": -5.1,
+      "asr_signed_avg": 2.0,
+      "maghrib_signed_avg": -4.1,
+      "isha_signed_avg": 6.7,
+      "overall_avg": 8.2,
+      "sample_count": 54
+    },
+    "Kuwait": {
+      "fajr_avg": 14.0,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 8.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 7.1,
+      "isha_avg": 9.1,
+      "fajr_signed_avg": -5.6,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -8.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -7.1,
+      "isha_signed_avg": 2.0,
+      "overall_avg": 9.0,
+      "sample_count": 54
+    },
+    "Qatar": {
+      "fajr_avg": 14.0,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 8.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 7.1,
+      "isha_avg": 7.1,
+      "fajr_signed_avg": -5.6,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -8.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -7.1,
+      "isha_signed_avg": -7.1,
+      "overall_avg": 8.6,
+      "sample_count": 54
+    },
+    "Singapore": {
+      "fajr_avg": 20.6,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 7.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 7.1,
+      "isha_avg": 9.3,
+      "fajr_signed_avg": -19.0,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -7.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -7.1,
+      "isha_signed_avg": 5.3,
+      "overall_avg": 9.9,
+      "sample_count": 54
+    },
+    "Turkey": {
+      "fajr_avg": 14.0,
+      "sunrise_avg": 4.6,
+      "dhuhr_avg": 4.0,
+      "asr_avg": 12.6,
+      "maghrib_avg": 2.8,
+      "isha_avg": 9.3,
+      "fajr_signed_avg": -5.6,
+      "sunrise_signed_avg": -2.8,
+      "dhuhr_signed_avg": -3.1,
+      "asr_signed_avg": 3.0,
+      "maghrib_signed_avg": -0.1,
+      "isha_signed_avg": -1.1,
+      "overall_avg": 7.9,
+      "sample_count": 54
+    },
+    "Tehran": {
+      "fajr_avg": 13.2,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 8.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 13.8,
+      "isha_avg": 19.9,
+      "fajr_signed_avg": -3.7,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -8.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": 13.8,
+      "isha_signed_avg": -19.9,
+      "overall_avg": 11.7,
+      "sample_count": 54
+    },
+    "Algerian": {
+      "fajr_avg": 14.0,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 8.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 7.1,
+      "isha_avg": 9.3,
+      "fajr_signed_avg": -5.6,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -8.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -7.1,
+      "isha_signed_avg": -1.1,
+      "overall_avg": 9.0,
+      "sample_count": 54
+    },
+    "France": {
+      "fajr_avg": 31.8,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 8.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 7.1,
+      "isha_avg": 32.1,
+      "fajr_signed_avg": 31.8,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -8.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -7.1,
+      "isha_signed_avg": -32.1,
+      "overall_avg": 15.8,
+      "sample_count": 54
+    },
+    "Gulf Region": {
+      "fajr_avg": 18.7,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 8.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 7.1,
+      "isha_avg": 7.1,
+      "fajr_signed_avg": -15.6,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -8.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -7.1,
+      "isha_signed_avg": -7.1,
+      "overall_avg": 9.4,
+      "sample_count": 54
+    },
+    "Indonesian": {
+      "fajr_avg": 20.6,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 7.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 7.1,
+      "isha_avg": 9.3,
+      "fajr_signed_avg": -19.0,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -7.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -7.1,
+      "isha_signed_avg": 5.3,
+      "overall_avg": 9.9,
+      "sample_count": 54
+    },
+    "Jafari": {
+      "fajr_avg": 11.4,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 8.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 10.8,
+      "isha_avg": 19.9,
+      "fajr_signed_avg": 7.2,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -8.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": 10.8,
+      "isha_signed_avg": -19.9,
+      "overall_avg": 10.9,
+      "sample_count": 54
+    },
+    "Jordan": {
+      "fajr_avg": 14.0,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 8.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 3.2,
+      "isha_avg": 9.3,
+      "fajr_signed_avg": -5.6,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -8.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -2.1,
+      "isha_signed_avg": 5.3,
+      "overall_avg": 8.4,
+      "sample_count": 54
+    },
+    "Morocco": {
+      "fajr_avg": 17.1,
+      "sunrise_avg": 2.8,
+      "dhuhr_avg": 4.0,
+      "asr_avg": 11.2,
+      "maghrib_avg": 3.2,
+      "isha_avg": 9.3,
+      "fajr_signed_avg": -12.2,
+      "sunrise_signed_avg": 1.2,
+      "dhuhr_signed_avg": -3.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -2.1,
+      "isha_signed_avg": -1.1,
+      "overall_avg": 7.9,
+      "sample_count": 54
+    },
+    "Portugal": {
+      "fajr_avg": 14.0,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 8.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 4.3,
+      "isha_avg": 20.1,
+      "fajr_signed_avg": -5.6,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -8.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -4.1,
+      "isha_signed_avg": -20.1,
+      "overall_avg": 10.3,
+      "sample_count": 54
+    },
+    "Russia": {
+      "fajr_avg": 11.4,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 8.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 7.1,
+      "isha_avg": 14.1,
+      "fajr_signed_avg": 7.2,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -8.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -7.1,
+      "isha_signed_avg": -13.7,
+      "overall_avg": 9.4,
+      "sample_count": 54
+    },
+    "Tunisia": {
+      "fajr_avg": 14.0,
+      "sunrise_avg": 4.2,
+      "dhuhr_avg": 8.1,
+      "asr_avg": 11.2,
+      "maghrib_avg": 7.1,
+      "isha_avg": 9.3,
+      "fajr_signed_avg": -5.6,
+      "sunrise_signed_avg": 4.2,
+      "dhuhr_signed_avg": -8.1,
+      "asr_signed_avg": -1.0,
+      "maghrib_signed_avg": -7.1,
+      "isha_signed_avg": 5.3,
+      "overall_avg": 9.0,
+      "sample_count": 54
+    }
+  },
+  "details": {
+    "MWL|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:08",
+        "sunrise": "07:41",
+        "dhuhr": "12:35",
+        "asr": "15:48",
+        "maghrib": "17:28",
+        "isha": "18:56"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 10,
+      "sunrise_err": 4,
+      "dhuhr_err": -5,
+      "asr_err": 13,
+      "maghrib_err": -8,
+      "isha_err": -10
+    },
+    "MWL|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:02",
+        "sunrise": "07:38",
+        "dhuhr": "12:28",
+        "asr": "15:36",
+        "maghrib": "17:16",
+        "isha": "18:47"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 13,
+      "sunrise_err": 10,
+      "dhuhr_err": -3,
+      "asr_err": 10,
+      "maghrib_err": -11,
+      "isha_err": -10
+    },
+    "MWL|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:06",
+        "sunrise": "07:42",
+        "dhuhr": "12:32",
+        "asr": "15:39",
+        "maghrib": "17:20",
+        "isha": "18:50"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 15,
+      "sunrise_err": 12,
+      "dhuhr_err": -1,
+      "asr_err": 11,
+      "maghrib_err": -9,
+      "isha_err": -9
+    },
+    "MWL|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:15",
+        "sunrise": "05:49",
+        "dhuhr": "12:26",
+        "asr": "17:07",
+        "maghrib": "19:01",
+        "isha": "20:30"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -6,
+      "sunrise_err": 1,
+      "dhuhr_err": -14,
+      "asr_err": 2,
+      "maghrib_err": -10,
+      "isha_err": -11
+    },
+    "MWL|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:03",
+        "sunrise": "05:40",
+        "dhuhr": "12:19",
+        "asr": "17:00",
+        "maghrib": "18:56",
+        "isha": "20:27"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -9,
+      "sunrise_err": 1,
+      "dhuhr_err": -12,
+      "asr_err": 4,
+      "maghrib_err": -6,
+      "isha_err": -5
+    },
+    "MWL|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:07",
+        "sunrise": "05:44",
+        "dhuhr": "12:23",
+        "asr": "17:04",
+        "maghrib": "19:00",
+        "isha": "20:32"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -7,
+      "sunrise_err": 3,
+      "dhuhr_err": -10,
+      "asr_err": 6,
+      "maghrib_err": -4,
+      "isha_err": -2
+    },
+    "MWL|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:20",
+        "sunrise": "05:13",
+        "dhuhr": "12:32",
+        "asr": "17:37",
+        "maghrib": "19:49",
+        "isha": "21:33"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -17,
+      "sunrise_err": 4,
+      "dhuhr_err": -8,
+      "asr_err": -22,
+      "maghrib_err": -10,
+      "isha_err": 4
+    },
+    "MWL|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:03",
+        "sunrise": "05:01",
+        "dhuhr": "12:24",
+        "asr": "17:32",
+        "maghrib": "19:46",
+        "isha": "21:35"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -25,
+      "sunrise_err": 1,
+      "dhuhr_err": -7,
+      "asr_err": -18,
+      "maghrib_err": -4,
+      "isha_err": 15
+    },
+    "MWL|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:06",
+        "sunrise": "05:04",
+        "dhuhr": "12:29",
+        "asr": "17:37",
+        "maghrib": "19:50",
+        "isha": "21:40"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -24,
+      "sunrise_err": 2,
+      "dhuhr_err": -4,
+      "asr_err": -15,
+      "maghrib_err": -2,
+      "isha_err": 18
+    },
+    "Umm al-Qura|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:05",
+        "sunrise": "07:41",
+        "dhuhr": "12:34",
+        "asr": "15:48",
+        "maghrib": "17:28",
+        "isha": "18:58"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 7,
+      "sunrise_err": 4,
+      "dhuhr_err": -6,
+      "asr_err": 13,
+      "maghrib_err": -8,
+      "isha_err": -8
+    },
+    "Umm al-Qura|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "05:59",
+        "sunrise": "07:38",
+        "dhuhr": "12:27",
+        "asr": "15:36",
+        "maghrib": "17:16",
+        "isha": "18:46"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 10,
+      "sunrise_err": 10,
+      "dhuhr_err": -4,
+      "asr_err": 10,
+      "maghrib_err": -11,
+      "isha_err": -11
+    },
+    "Umm al-Qura|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:04",
+        "sunrise": "07:42",
+        "dhuhr": "12:31",
+        "asr": "15:39",
+        "maghrib": "17:20",
+        "isha": "18:50"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 13,
+      "sunrise_err": 12,
+      "dhuhr_err": -2,
+      "asr_err": 11,
+      "maghrib_err": -9,
+      "isha_err": -9
+    },
+    "Umm al-Qura|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:12",
+        "sunrise": "05:49",
+        "dhuhr": "12:25",
+        "asr": "17:07",
+        "maghrib": "19:01",
+        "isha": "20:31"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -9,
+      "sunrise_err": 1,
+      "dhuhr_err": -15,
+      "asr_err": 2,
+      "maghrib_err": -10,
+      "isha_err": -10
+    },
+    "Umm al-Qura|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:00",
+        "sunrise": "05:40",
+        "dhuhr": "12:18",
+        "asr": "17:00",
+        "maghrib": "18:56",
+        "isha": "20:26"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -12,
+      "sunrise_err": 1,
+      "dhuhr_err": -13,
+      "asr_err": 4,
+      "maghrib_err": -6,
+      "isha_err": -6
+    },
+    "Umm al-Qura|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:04",
+        "sunrise": "05:44",
+        "dhuhr": "12:22",
+        "asr": "17:04",
+        "maghrib": "19:00",
+        "isha": "20:30"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -10,
+      "sunrise_err": 3,
+      "dhuhr_err": -11,
+      "asr_err": 6,
+      "maghrib_err": -4,
+      "isha_err": -4
+    },
+    "Umm al-Qura|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:16",
+        "sunrise": "05:13",
+        "dhuhr": "12:31",
+        "asr": "17:37",
+        "maghrib": "19:49",
+        "isha": "21:19"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -21,
+      "sunrise_err": 4,
+      "dhuhr_err": -9,
+      "asr_err": -22,
+      "maghrib_err": -10,
+      "isha_err": -10
+    },
+    "Umm al-Qura|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "02:59",
+        "sunrise": "05:01",
+        "dhuhr": "12:23",
+        "asr": "17:32",
+        "maghrib": "19:46",
+        "isha": "21:16"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -29,
+      "sunrise_err": 1,
+      "dhuhr_err": -8,
+      "asr_err": -18,
+      "maghrib_err": -4,
+      "isha_err": -4
+    },
+    "Umm al-Qura|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:02",
+        "sunrise": "05:04",
+        "dhuhr": "12:28",
+        "asr": "17:37",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -28,
+      "sunrise_err": 2,
+      "dhuhr_err": -5,
+      "asr_err": -15,
+      "maghrib_err": -2,
+      "isha_err": -2
+    },
+    "Egyptian|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:00",
+        "sunrise": "07:41",
+        "dhuhr": "12:35",
+        "asr": "15:48",
+        "maghrib": "17:28",
+        "isha": "18:58"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 2,
+      "sunrise_err": 4,
+      "dhuhr_err": -5,
+      "asr_err": 13,
+      "maghrib_err": -8,
+      "isha_err": -8
+    },
+    "Egyptian|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "05:54",
+        "sunrise": "07:38",
+        "dhuhr": "12:28",
+        "asr": "15:36",
+        "maghrib": "17:16",
+        "isha": "18:49"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 5,
+      "sunrise_err": 10,
+      "dhuhr_err": -3,
+      "asr_err": 10,
+      "maghrib_err": -11,
+      "isha_err": -8
+    },
+    "Egyptian|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "05:58",
+        "sunrise": "07:42",
+        "dhuhr": "12:32",
+        "asr": "15:39",
+        "maghrib": "17:20",
+        "isha": "18:53"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 7,
+      "sunrise_err": 12,
+      "dhuhr_err": -1,
+      "asr_err": 11,
+      "maghrib_err": -9,
+      "isha_err": -6
+    },
+    "Egyptian|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:06",
+        "sunrise": "05:49",
+        "dhuhr": "12:26",
+        "asr": "17:07",
+        "maghrib": "19:01",
+        "isha": "20:33"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -15,
+      "sunrise_err": 1,
+      "dhuhr_err": -14,
+      "asr_err": 2,
+      "maghrib_err": -10,
+      "isha_err": -8
+    },
+    "Egyptian|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "03:54",
+        "sunrise": "05:40",
+        "dhuhr": "12:19",
+        "asr": "17:00",
+        "maghrib": "18:56",
+        "isha": "20:30"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -18,
+      "sunrise_err": 1,
+      "dhuhr_err": -12,
+      "asr_err": 4,
+      "maghrib_err": -6,
+      "isha_err": -2
+    },
+    "Egyptian|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "03:57",
+        "sunrise": "05:44",
+        "dhuhr": "12:23",
+        "asr": "17:04",
+        "maghrib": "19:00",
+        "isha": "20:35"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -17,
+      "sunrise_err": 3,
+      "dhuhr_err": -10,
+      "asr_err": 6,
+      "maghrib_err": -4,
+      "isha_err": 1
+    },
+    "Egyptian|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:08",
+        "sunrise": "05:13",
+        "dhuhr": "12:32",
+        "asr": "17:37",
+        "maghrib": "19:49",
+        "isha": "21:37"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -29,
+      "sunrise_err": 4,
+      "dhuhr_err": -8,
+      "asr_err": -22,
+      "maghrib_err": -10,
+      "isha_err": 8
+    },
+    "Egyptian|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "02:50",
+        "sunrise": "05:01",
+        "dhuhr": "12:24",
+        "asr": "17:32",
+        "maghrib": "19:46",
+        "isha": "21:39"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -38,
+      "sunrise_err": 1,
+      "dhuhr_err": -7,
+      "asr_err": -18,
+      "maghrib_err": -4,
+      "isha_err": 19
+    },
+    "Egyptian|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "02:53",
+        "sunrise": "05:04",
+        "dhuhr": "12:29",
+        "asr": "17:37",
+        "maghrib": "19:50",
+        "isha": "21:44"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -37,
+      "sunrise_err": 2,
+      "dhuhr_err": -4,
+      "asr_err": -15,
+      "maghrib_err": -2,
+      "isha_err": 22
+    },
+    "Karachi|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:08",
+        "sunrise": "07:41",
+        "dhuhr": "12:35",
+        "asr": "15:48",
+        "maghrib": "17:28",
+        "isha": "19:01"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 10,
+      "sunrise_err": 4,
+      "dhuhr_err": -5,
+      "asr_err": 13,
+      "maghrib_err": -8,
+      "isha_err": -5
+    },
+    "Karachi|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:02",
+        "sunrise": "07:38",
+        "dhuhr": "12:28",
+        "asr": "15:36",
+        "maghrib": "17:16",
+        "isha": "18:52"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 13,
+      "sunrise_err": 10,
+      "dhuhr_err": -3,
+      "asr_err": 10,
+      "maghrib_err": -11,
+      "isha_err": -5
+    },
+    "Karachi|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:06",
+        "sunrise": "07:42",
+        "dhuhr": "12:32",
+        "asr": "15:39",
+        "maghrib": "17:20",
+        "isha": "18:56"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 15,
+      "sunrise_err": 12,
+      "dhuhr_err": -1,
+      "asr_err": 11,
+      "maghrib_err": -9,
+      "isha_err": -3
+    },
+    "Karachi|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:15",
+        "sunrise": "05:49",
+        "dhuhr": "12:26",
+        "asr": "17:07",
+        "maghrib": "19:01",
+        "isha": "20:36"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -6,
+      "sunrise_err": 1,
+      "dhuhr_err": -14,
+      "asr_err": 2,
+      "maghrib_err": -10,
+      "isha_err": -5
+    },
+    "Karachi|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:03",
+        "sunrise": "05:40",
+        "dhuhr": "12:19",
+        "asr": "17:00",
+        "maghrib": "18:56",
+        "isha": "20:33"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -9,
+      "sunrise_err": 1,
+      "dhuhr_err": -12,
+      "asr_err": 4,
+      "maghrib_err": -6,
+      "isha_err": 1
+    },
+    "Karachi|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:07",
+        "sunrise": "05:44",
+        "dhuhr": "12:23",
+        "asr": "17:04",
+        "maghrib": "19:00",
+        "isha": "20:38"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -7,
+      "sunrise_err": 3,
+      "dhuhr_err": -10,
+      "asr_err": 6,
+      "maghrib_err": -4,
+      "isha_err": 4
+    },
+    "Karachi|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:20",
+        "sunrise": "05:13",
+        "dhuhr": "12:32",
+        "asr": "17:37",
+        "maghrib": "19:49",
+        "isha": "21:41"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -17,
+      "sunrise_err": 4,
+      "dhuhr_err": -8,
+      "asr_err": -22,
+      "maghrib_err": -10,
+      "isha_err": 12
+    },
+    "Karachi|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:03",
+        "sunrise": "05:01",
+        "dhuhr": "12:24",
+        "asr": "17:32",
+        "maghrib": "19:46",
+        "isha": "21:43"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -25,
+      "sunrise_err": 1,
+      "dhuhr_err": -7,
+      "asr_err": -18,
+      "maghrib_err": -4,
+      "isha_err": 23
+    },
+    "Karachi|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:06",
+        "sunrise": "05:04",
+        "dhuhr": "12:29",
+        "asr": "17:37",
+        "maghrib": "19:50",
+        "isha": "21:48"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -24,
+      "sunrise_err": 2,
+      "dhuhr_err": -4,
+      "asr_err": -15,
+      "maghrib_err": -2,
+      "isha_err": 26
+    },
+    "ISNA|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:23",
+        "sunrise": "07:41",
+        "dhuhr": "12:35",
+        "asr": "15:48",
+        "maghrib": "17:28",
+        "isha": "18:45"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 25,
+      "sunrise_err": 4,
+      "dhuhr_err": -5,
+      "asr_err": 13,
+      "maghrib_err": -8,
+      "isha_err": -21
+    },
+    "ISNA|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:18",
+        "sunrise": "07:38",
+        "dhuhr": "12:28",
+        "asr": "15:36",
+        "maghrib": "17:16",
+        "isha": "18:36"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 29,
+      "sunrise_err": 10,
+      "dhuhr_err": -3,
+      "asr_err": 10,
+      "maghrib_err": -11,
+      "isha_err": -21
+    },
+    "ISNA|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:23",
+        "sunrise": "07:42",
+        "dhuhr": "12:32",
+        "asr": "15:39",
+        "maghrib": "17:20",
+        "isha": "18:40"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 32,
+      "sunrise_err": 12,
+      "dhuhr_err": -1,
+      "asr_err": 11,
+      "maghrib_err": -9,
+      "isha_err": -19
+    },
+    "ISNA|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:32",
+        "sunrise": "05:49",
+        "dhuhr": "12:26",
+        "asr": "17:07",
+        "maghrib": "19:01",
+        "isha": "20:18"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": 11,
+      "sunrise_err": 1,
+      "dhuhr_err": -14,
+      "asr_err": 2,
+      "maghrib_err": -10,
+      "isha_err": -23
+    },
+    "ISNA|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:21",
+        "sunrise": "05:40",
+        "dhuhr": "12:19",
+        "asr": "17:00",
+        "maghrib": "18:56",
+        "isha": "20:15"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": 9,
+      "sunrise_err": 1,
+      "dhuhr_err": -12,
+      "asr_err": 4,
+      "maghrib_err": -6,
+      "isha_err": -17
+    },
+    "ISNA|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:25",
+        "sunrise": "05:44",
+        "dhuhr": "12:23",
+        "asr": "17:04",
+        "maghrib": "19:00",
+        "isha": "20:20"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": 11,
+      "sunrise_err": 3,
+      "dhuhr_err": -10,
+      "asr_err": 6,
+      "maghrib_err": -4,
+      "isha_err": -14
+    },
+    "ISNA|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:42",
+        "sunrise": "05:13",
+        "dhuhr": "12:32",
+        "asr": "17:37",
+        "maghrib": "19:49",
+        "isha": "21:19"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": 5,
+      "sunrise_err": 4,
+      "dhuhr_err": -8,
+      "asr_err": -22,
+      "maghrib_err": -10,
+      "isha_err": -10
+    },
+    "ISNA|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:27",
+        "sunrise": "05:01",
+        "dhuhr": "12:24",
+        "asr": "17:32",
+        "maghrib": "19:46",
+        "isha": "21:20"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -1,
+      "sunrise_err": 1,
+      "dhuhr_err": -7,
+      "asr_err": -18,
+      "maghrib_err": -4,
+      "isha_err": 0
+    },
+    "ISNA|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:30",
+        "sunrise": "05:04",
+        "dhuhr": "12:29",
+        "asr": "17:37",
+        "maghrib": "19:50",
+        "isha": "21:24"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": 0,
+      "sunrise_err": 2,
+      "dhuhr_err": -4,
+      "asr_err": -15,
+      "maghrib_err": -2,
+      "isha_err": 2
+    },
+    "Moonsighting Committee|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:08",
+        "sunrise": "07:41",
+        "dhuhr": "12:39",
+        "asr": "15:48",
+        "maghrib": "17:31",
+        "isha": "18:56"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 10,
+      "sunrise_err": 4,
+      "dhuhr_err": -1,
+      "asr_err": 13,
+      "maghrib_err": -5,
+      "isha_err": -10
+    },
+    "Moonsighting Committee|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:04",
+        "sunrise": "07:38",
+        "dhuhr": "12:32",
+        "asr": "15:36",
+        "maghrib": "17:19",
+        "isha": "18:45"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 15,
+      "sunrise_err": 10,
+      "dhuhr_err": 1,
+      "asr_err": 10,
+      "maghrib_err": -8,
+      "isha_err": -12
+    },
+    "Moonsighting Committee|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:08",
+        "sunrise": "07:42",
+        "dhuhr": "12:36",
+        "asr": "15:39",
+        "maghrib": "17:23",
+        "isha": "18:49"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 17,
+      "sunrise_err": 12,
+      "dhuhr_err": 3,
+      "asr_err": 11,
+      "maghrib_err": -6,
+      "isha_err": -10
+    },
+    "Moonsighting Committee|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:16",
+        "sunrise": "05:49",
+        "dhuhr": "12:30",
+        "asr": "17:07",
+        "maghrib": "19:04",
+        "isha": "20:14"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -5,
+      "sunrise_err": 1,
+      "dhuhr_err": -10,
+      "asr_err": 2,
+      "maghrib_err": -7,
+      "isha_err": -27
+    },
+    "Moonsighting Committee|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:06",
+        "sunrise": "05:40",
+        "dhuhr": "12:23",
+        "asr": "17:00",
+        "maghrib": "18:59",
+        "isha": "20:08"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -6,
+      "sunrise_err": 1,
+      "dhuhr_err": -8,
+      "asr_err": 4,
+      "maghrib_err": -3,
+      "isha_err": -24
+    },
+    "Moonsighting Committee|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:10",
+        "sunrise": "05:44",
+        "dhuhr": "12:27",
+        "asr": "17:04",
+        "maghrib": "19:03",
+        "isha": "20:12"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -4,
+      "sunrise_err": 3,
+      "dhuhr_err": -6,
+      "asr_err": 6,
+      "maghrib_err": -1,
+      "isha_err": -22
+    },
+    "Moonsighting Committee|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:29",
+        "sunrise": "05:13",
+        "dhuhr": "12:36",
+        "asr": "17:37",
+        "maghrib": "19:52",
+        "isha": "21:03"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -8,
+      "sunrise_err": 4,
+      "dhuhr_err": -4,
+      "asr_err": -22,
+      "maghrib_err": -7,
+      "isha_err": -26
+    },
+    "Moonsighting Committee|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:16",
+        "sunrise": "05:01",
+        "dhuhr": "12:28",
+        "asr": "17:32",
+        "maghrib": "19:49",
+        "isha": "21:00"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -12,
+      "sunrise_err": 1,
+      "dhuhr_err": -3,
+      "asr_err": -18,
+      "maghrib_err": -1,
+      "isha_err": -20
+    },
+    "Moonsighting Committee|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:20",
+        "sunrise": "05:04",
+        "dhuhr": "12:33",
+        "asr": "17:37",
+        "maghrib": "19:53",
+        "isha": "21:04"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -10,
+      "sunrise_err": 2,
+      "dhuhr_err": 0,
+      "asr_err": -15,
+      "maghrib_err": 1,
+      "isha_err": -18
+    },
+    "Dubai|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:07",
+        "sunrise": "07:38",
+        "dhuhr": "12:37",
+        "asr": "15:51",
+        "maghrib": "17:31",
+        "isha": "19:02"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 9,
+      "sunrise_err": 1,
+      "dhuhr_err": -3,
+      "asr_err": 16,
+      "maghrib_err": -5,
+      "isha_err": -4
+    },
+    "Dubai|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:01",
+        "sunrise": "07:35",
+        "dhuhr": "12:30",
+        "asr": "15:39",
+        "maghrib": "17:19",
+        "isha": "18:53"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 12,
+      "sunrise_err": 7,
+      "dhuhr_err": -1,
+      "asr_err": 13,
+      "maghrib_err": -8,
+      "isha_err": -4
+    },
+    "Dubai|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:05",
+        "sunrise": "07:39",
+        "dhuhr": "12:34",
+        "asr": "15:42",
+        "maghrib": "17:23",
+        "isha": "18:57"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 14,
+      "sunrise_err": 9,
+      "dhuhr_err": 1,
+      "asr_err": 14,
+      "maghrib_err": -6,
+      "isha_err": -2
+    },
+    "Dubai|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:14",
+        "sunrise": "05:46",
+        "dhuhr": "12:28",
+        "asr": "17:10",
+        "maghrib": "19:04",
+        "isha": "20:37"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -7,
+      "sunrise_err": -2,
+      "dhuhr_err": -12,
+      "asr_err": 5,
+      "maghrib_err": -7,
+      "isha_err": -4
+    },
+    "Dubai|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:02",
+        "sunrise": "05:37",
+        "dhuhr": "12:21",
+        "asr": "17:03",
+        "maghrib": "18:59",
+        "isha": "20:34"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -10,
+      "sunrise_err": -2,
+      "dhuhr_err": -10,
+      "asr_err": 7,
+      "maghrib_err": -3,
+      "isha_err": 2
+    },
+    "Dubai|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:05",
+        "sunrise": "05:41",
+        "dhuhr": "12:25",
+        "asr": "17:07",
+        "maghrib": "19:03",
+        "isha": "20:39"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -9,
+      "sunrise_err": 0,
+      "dhuhr_err": -8,
+      "asr_err": 9,
+      "maghrib_err": -1,
+      "isha_err": 5
+    },
+    "Dubai|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:18",
+        "sunrise": "05:10",
+        "dhuhr": "12:34",
+        "asr": "17:40",
+        "maghrib": "19:52",
+        "isha": "21:43"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -19,
+      "sunrise_err": 1,
+      "dhuhr_err": -6,
+      "asr_err": -19,
+      "maghrib_err": -7,
+      "isha_err": 14
+    },
+    "Dubai|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:01",
+        "sunrise": "04:58",
+        "dhuhr": "12:26",
+        "asr": "17:35",
+        "maghrib": "19:49",
+        "isha": "21:45"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -27,
+      "sunrise_err": -2,
+      "dhuhr_err": -5,
+      "asr_err": -15,
+      "maghrib_err": -1,
+      "isha_err": 25
+    },
+    "Dubai|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:04",
+        "sunrise": "05:01",
+        "dhuhr": "12:31",
+        "asr": "17:40",
+        "maghrib": "19:53",
+        "isha": "21:50"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -26,
+      "sunrise_err": -1,
+      "dhuhr_err": -2,
+      "asr_err": -12,
+      "maghrib_err": 1,
+      "isha_err": 28
+    },
+    "Kuwait|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:08",
+        "sunrise": "07:41",
+        "dhuhr": "12:34",
+        "asr": "15:48",
+        "maghrib": "17:28",
+        "isha": "18:58"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 10,
+      "sunrise_err": 4,
+      "dhuhr_err": -6,
+      "asr_err": 13,
+      "maghrib_err": -8,
+      "isha_err": -8
+    },
+    "Kuwait|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:02",
+        "sunrise": "07:38",
+        "dhuhr": "12:27",
+        "asr": "15:36",
+        "maghrib": "17:16",
+        "isha": "18:49"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 13,
+      "sunrise_err": 10,
+      "dhuhr_err": -4,
+      "asr_err": 10,
+      "maghrib_err": -11,
+      "isha_err": -8
+    },
+    "Kuwait|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:06",
+        "sunrise": "07:42",
+        "dhuhr": "12:31",
+        "asr": "15:39",
+        "maghrib": "17:20",
+        "isha": "18:53"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 15,
+      "sunrise_err": 12,
+      "dhuhr_err": -2,
+      "asr_err": 11,
+      "maghrib_err": -9,
+      "isha_err": -6
+    },
+    "Kuwait|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:15",
+        "sunrise": "05:49",
+        "dhuhr": "12:25",
+        "asr": "17:07",
+        "maghrib": "19:01",
+        "isha": "20:33"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -6,
+      "sunrise_err": 1,
+      "dhuhr_err": -15,
+      "asr_err": 2,
+      "maghrib_err": -10,
+      "isha_err": -8
+    },
+    "Kuwait|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:03",
+        "sunrise": "05:40",
+        "dhuhr": "12:18",
+        "asr": "17:00",
+        "maghrib": "18:56",
+        "isha": "20:30"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -9,
+      "sunrise_err": 1,
+      "dhuhr_err": -13,
+      "asr_err": 4,
+      "maghrib_err": -6,
+      "isha_err": -2
+    },
+    "Kuwait|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:07",
+        "sunrise": "05:44",
+        "dhuhr": "12:22",
+        "asr": "17:04",
+        "maghrib": "19:00",
+        "isha": "20:35"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -7,
+      "sunrise_err": 3,
+      "dhuhr_err": -11,
+      "asr_err": 6,
+      "maghrib_err": -4,
+      "isha_err": 1
+    },
+    "Kuwait|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:20",
+        "sunrise": "05:13",
+        "dhuhr": "12:31",
+        "asr": "17:37",
+        "maghrib": "19:49",
+        "isha": "21:37"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -17,
+      "sunrise_err": 4,
+      "dhuhr_err": -9,
+      "asr_err": -22,
+      "maghrib_err": -10,
+      "isha_err": 8
+    },
+    "Kuwait|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:03",
+        "sunrise": "05:01",
+        "dhuhr": "12:23",
+        "asr": "17:32",
+        "maghrib": "19:46",
+        "isha": "21:39"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -25,
+      "sunrise_err": 1,
+      "dhuhr_err": -8,
+      "asr_err": -18,
+      "maghrib_err": -4,
+      "isha_err": 19
+    },
+    "Kuwait|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:06",
+        "sunrise": "05:04",
+        "dhuhr": "12:28",
+        "asr": "17:37",
+        "maghrib": "19:50",
+        "isha": "21:44"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -24,
+      "sunrise_err": 2,
+      "dhuhr_err": -5,
+      "asr_err": -15,
+      "maghrib_err": -2,
+      "isha_err": 22
+    },
+    "Qatar|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:08",
+        "sunrise": "07:41",
+        "dhuhr": "12:34",
+        "asr": "15:48",
+        "maghrib": "17:28",
+        "isha": "18:58"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 10,
+      "sunrise_err": 4,
+      "dhuhr_err": -6,
+      "asr_err": 13,
+      "maghrib_err": -8,
+      "isha_err": -8
+    },
+    "Qatar|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:02",
+        "sunrise": "07:38",
+        "dhuhr": "12:27",
+        "asr": "15:36",
+        "maghrib": "17:16",
+        "isha": "18:46"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 13,
+      "sunrise_err": 10,
+      "dhuhr_err": -4,
+      "asr_err": 10,
+      "maghrib_err": -11,
+      "isha_err": -11
+    },
+    "Qatar|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:06",
+        "sunrise": "07:42",
+        "dhuhr": "12:31",
+        "asr": "15:39",
+        "maghrib": "17:20",
+        "isha": "18:50"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 15,
+      "sunrise_err": 12,
+      "dhuhr_err": -2,
+      "asr_err": 11,
+      "maghrib_err": -9,
+      "isha_err": -9
+    },
+    "Qatar|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:15",
+        "sunrise": "05:49",
+        "dhuhr": "12:25",
+        "asr": "17:07",
+        "maghrib": "19:01",
+        "isha": "20:31"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -6,
+      "sunrise_err": 1,
+      "dhuhr_err": -15,
+      "asr_err": 2,
+      "maghrib_err": -10,
+      "isha_err": -10
+    },
+    "Qatar|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:03",
+        "sunrise": "05:40",
+        "dhuhr": "12:18",
+        "asr": "17:00",
+        "maghrib": "18:56",
+        "isha": "20:26"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -9,
+      "sunrise_err": 1,
+      "dhuhr_err": -13,
+      "asr_err": 4,
+      "maghrib_err": -6,
+      "isha_err": -6
+    },
+    "Qatar|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:07",
+        "sunrise": "05:44",
+        "dhuhr": "12:22",
+        "asr": "17:04",
+        "maghrib": "19:00",
+        "isha": "20:30"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -7,
+      "sunrise_err": 3,
+      "dhuhr_err": -11,
+      "asr_err": 6,
+      "maghrib_err": -4,
+      "isha_err": -4
+    },
+    "Qatar|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:20",
+        "sunrise": "05:13",
+        "dhuhr": "12:31",
+        "asr": "17:37",
+        "maghrib": "19:49",
+        "isha": "21:19"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -17,
+      "sunrise_err": 4,
+      "dhuhr_err": -9,
+      "asr_err": -22,
+      "maghrib_err": -10,
+      "isha_err": -10
+    },
+    "Qatar|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:03",
+        "sunrise": "05:01",
+        "dhuhr": "12:23",
+        "asr": "17:32",
+        "maghrib": "19:46",
+        "isha": "21:16"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -25,
+      "sunrise_err": 1,
+      "dhuhr_err": -8,
+      "asr_err": -18,
+      "maghrib_err": -4,
+      "isha_err": -4
+    },
+    "Qatar|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:06",
+        "sunrise": "05:04",
+        "dhuhr": "12:28",
+        "asr": "17:37",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -24,
+      "sunrise_err": 2,
+      "dhuhr_err": -5,
+      "asr_err": -15,
+      "maghrib_err": -2,
+      "isha_err": -2
+    },
+    "Singapore|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "05:57",
+        "sunrise": "07:41",
+        "dhuhr": "12:35",
+        "asr": "15:48",
+        "maghrib": "17:28",
+        "isha": "19:01"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": -1,
+      "sunrise_err": 4,
+      "dhuhr_err": -5,
+      "asr_err": 13,
+      "maghrib_err": -8,
+      "isha_err": -5
+    },
+    "Singapore|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "05:51",
+        "sunrise": "07:38",
+        "dhuhr": "12:28",
+        "asr": "15:36",
+        "maghrib": "17:16",
+        "isha": "18:52"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 2,
+      "sunrise_err": 10,
+      "dhuhr_err": -3,
+      "asr_err": 10,
+      "maghrib_err": -11,
+      "isha_err": -5
+    },
+    "Singapore|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "05:56",
+        "sunrise": "07:42",
+        "dhuhr": "12:32",
+        "asr": "15:39",
+        "maghrib": "17:20",
+        "isha": "18:56"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 5,
+      "sunrise_err": 12,
+      "dhuhr_err": -1,
+      "asr_err": 11,
+      "maghrib_err": -9,
+      "isha_err": -3
+    },
+    "Singapore|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:03",
+        "sunrise": "05:49",
+        "dhuhr": "12:26",
+        "asr": "17:07",
+        "maghrib": "19:01",
+        "isha": "20:36"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -18,
+      "sunrise_err": 1,
+      "dhuhr_err": -14,
+      "asr_err": 2,
+      "maghrib_err": -10,
+      "isha_err": -5
+    },
+    "Singapore|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "03:51",
+        "sunrise": "05:40",
+        "dhuhr": "12:19",
+        "asr": "17:00",
+        "maghrib": "18:56",
+        "isha": "20:33"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -21,
+      "sunrise_err": 1,
+      "dhuhr_err": -12,
+      "asr_err": 4,
+      "maghrib_err": -6,
+      "isha_err": 1
+    },
+    "Singapore|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "03:54",
+        "sunrise": "05:44",
+        "dhuhr": "12:23",
+        "asr": "17:04",
+        "maghrib": "19:00",
+        "isha": "20:38"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -20,
+      "sunrise_err": 3,
+      "dhuhr_err": -10,
+      "asr_err": 6,
+      "maghrib_err": -4,
+      "isha_err": 4
+    },
+    "Singapore|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:04",
+        "sunrise": "05:13",
+        "dhuhr": "12:32",
+        "asr": "17:37",
+        "maghrib": "19:49",
+        "isha": "21:41"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -33,
+      "sunrise_err": 4,
+      "dhuhr_err": -8,
+      "asr_err": -22,
+      "maghrib_err": -10,
+      "isha_err": 12
+    },
+    "Singapore|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "02:45",
+        "sunrise": "05:01",
+        "dhuhr": "12:24",
+        "asr": "17:32",
+        "maghrib": "19:46",
+        "isha": "21:43"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -43,
+      "sunrise_err": 1,
+      "dhuhr_err": -7,
+      "asr_err": -18,
+      "maghrib_err": -4,
+      "isha_err": 23
+    },
+    "Singapore|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "02:48",
+        "sunrise": "05:04",
+        "dhuhr": "12:29",
+        "asr": "17:37",
+        "maghrib": "19:50",
+        "isha": "21:48"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -42,
+      "sunrise_err": 2,
+      "dhuhr_err": -4,
+      "asr_err": -15,
+      "maghrib_err": -2,
+      "isha_err": 26
+    },
+    "Turkey|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:08",
+        "sunrise": "07:34",
+        "dhuhr": "12:39",
+        "asr": "15:52",
+        "maghrib": "17:35",
+        "isha": "18:56"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 10,
+      "sunrise_err": -3,
+      "dhuhr_err": -1,
+      "asr_err": 17,
+      "maghrib_err": -1,
+      "isha_err": -10
+    },
+    "Turkey|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:02",
+        "sunrise": "07:31",
+        "dhuhr": "12:32",
+        "asr": "15:40",
+        "maghrib": "17:23",
+        "isha": "18:47"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 13,
+      "sunrise_err": 3,
+      "dhuhr_err": 1,
+      "asr_err": 14,
+      "maghrib_err": -4,
+      "isha_err": -10
+    },
+    "Turkey|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:06",
+        "sunrise": "07:35",
+        "dhuhr": "12:36",
+        "asr": "15:43",
+        "maghrib": "17:27",
+        "isha": "18:50"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 15,
+      "sunrise_err": 5,
+      "dhuhr_err": 3,
+      "asr_err": 15,
+      "maghrib_err": -2,
+      "isha_err": -9
+    },
+    "Turkey|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:15",
+        "sunrise": "05:42",
+        "dhuhr": "12:30",
+        "asr": "17:11",
+        "maghrib": "19:08",
+        "isha": "20:30"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -6,
+      "sunrise_err": -6,
+      "dhuhr_err": -10,
+      "asr_err": 6,
+      "maghrib_err": -3,
+      "isha_err": -11
+    },
+    "Turkey|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:03",
+        "sunrise": "05:33",
+        "dhuhr": "12:23",
+        "asr": "17:04",
+        "maghrib": "19:03",
+        "isha": "20:27"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -9,
+      "sunrise_err": -6,
+      "dhuhr_err": -8,
+      "asr_err": 8,
+      "maghrib_err": 1,
+      "isha_err": -5
+    },
+    "Turkey|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:07",
+        "sunrise": "05:37",
+        "dhuhr": "12:27",
+        "asr": "17:08",
+        "maghrib": "19:07",
+        "isha": "20:32"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -7,
+      "sunrise_err": -4,
+      "dhuhr_err": -6,
+      "asr_err": 10,
+      "maghrib_err": 3,
+      "isha_err": -2
+    },
+    "Turkey|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:20",
+        "sunrise": "05:06",
+        "dhuhr": "12:36",
+        "asr": "17:41",
+        "maghrib": "19:56",
+        "isha": "21:33"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -17,
+      "sunrise_err": -3,
+      "dhuhr_err": -4,
+      "asr_err": -18,
+      "maghrib_err": -3,
+      "isha_err": 4
+    },
+    "Turkey|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:03",
+        "sunrise": "04:54",
+        "dhuhr": "12:28",
+        "asr": "17:36",
+        "maghrib": "19:53",
+        "isha": "21:35"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -25,
+      "sunrise_err": -6,
+      "dhuhr_err": -3,
+      "asr_err": -14,
+      "maghrib_err": 3,
+      "isha_err": 15
+    },
+    "Turkey|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:06",
+        "sunrise": "04:57",
+        "dhuhr": "12:33",
+        "asr": "17:41",
+        "maghrib": "19:57",
+        "isha": "21:40"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -24,
+      "sunrise_err": -5,
+      "dhuhr_err": 0,
+      "asr_err": -11,
+      "maghrib_err": 5,
+      "isha_err": 18
+    },
+    "Tehran|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:09",
+        "sunrise": "07:41",
+        "dhuhr": "12:34",
+        "asr": "15:48",
+        "maghrib": "17:48",
+        "isha": "18:40"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 11,
+      "sunrise_err": 4,
+      "dhuhr_err": -6,
+      "asr_err": 13,
+      "maghrib_err": 12,
+      "isha_err": -26
+    },
+    "Tehran|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:04",
+        "sunrise": "07:38",
+        "dhuhr": "12:27",
+        "asr": "15:36",
+        "maghrib": "17:37",
+        "isha": "18:30"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 15,
+      "sunrise_err": 10,
+      "dhuhr_err": -4,
+      "asr_err": 10,
+      "maghrib_err": 10,
+      "isha_err": -27
+    },
+    "Tehran|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:08",
+        "sunrise": "07:42",
+        "dhuhr": "12:31",
+        "asr": "15:39",
+        "maghrib": "17:41",
+        "isha": "18:34"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 17,
+      "sunrise_err": 12,
+      "dhuhr_err": -2,
+      "asr_err": 11,
+      "maghrib_err": 12,
+      "isha_err": -25
+    },
+    "Tehran|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:17",
+        "sunrise": "05:49",
+        "dhuhr": "12:25",
+        "asr": "17:07",
+        "maghrib": "19:21",
+        "isha": "20:13"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -4,
+      "sunrise_err": 1,
+      "dhuhr_err": -15,
+      "asr_err": 2,
+      "maghrib_err": 10,
+      "isha_err": -28
+    },
+    "Tehran|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:05",
+        "sunrise": "05:40",
+        "dhuhr": "12:18",
+        "asr": "17:00",
+        "maghrib": "19:16",
+        "isha": "20:09"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -7,
+      "sunrise_err": 1,
+      "dhuhr_err": -13,
+      "asr_err": 4,
+      "maghrib_err": 14,
+      "isha_err": -23
+    },
+    "Tehran|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:09",
+        "sunrise": "05:44",
+        "dhuhr": "12:22",
+        "asr": "17:04",
+        "maghrib": "19:20",
+        "isha": "20:14"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -5,
+      "sunrise_err": 3,
+      "dhuhr_err": -11,
+      "asr_err": 6,
+      "maghrib_err": 16,
+      "isha_err": -20
+    },
+    "Tehran|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:22",
+        "sunrise": "05:13",
+        "dhuhr": "12:31",
+        "asr": "17:37",
+        "maghrib": "20:10",
+        "isha": "21:12"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -15,
+      "sunrise_err": 4,
+      "dhuhr_err": -9,
+      "asr_err": -22,
+      "maghrib_err": 11,
+      "isha_err": -17
+    },
+    "Tehran|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:05",
+        "sunrise": "05:01",
+        "dhuhr": "12:23",
+        "asr": "17:32",
+        "maghrib": "20:08",
+        "isha": "21:12"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -23,
+      "sunrise_err": 1,
+      "dhuhr_err": -8,
+      "asr_err": -18,
+      "maghrib_err": 18,
+      "isha_err": -8
+    },
+    "Tehran|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:08",
+        "sunrise": "05:04",
+        "dhuhr": "12:28",
+        "asr": "17:37",
+        "maghrib": "20:13",
+        "isha": "21:17"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -22,
+      "sunrise_err": 2,
+      "dhuhr_err": -5,
+      "asr_err": -15,
+      "maghrib_err": 21,
+      "isha_err": -5
+    },
+    "Algerian|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:08",
+        "sunrise": "07:41",
+        "dhuhr": "12:34",
+        "asr": "15:48",
+        "maghrib": "17:28",
+        "isha": "18:56"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 10,
+      "sunrise_err": 4,
+      "dhuhr_err": -6,
+      "asr_err": 13,
+      "maghrib_err": -8,
+      "isha_err": -10
+    },
+    "Algerian|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:02",
+        "sunrise": "07:38",
+        "dhuhr": "12:27",
+        "asr": "15:36",
+        "maghrib": "17:16",
+        "isha": "18:47"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 13,
+      "sunrise_err": 10,
+      "dhuhr_err": -4,
+      "asr_err": 10,
+      "maghrib_err": -11,
+      "isha_err": -10
+    },
+    "Algerian|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:06",
+        "sunrise": "07:42",
+        "dhuhr": "12:31",
+        "asr": "15:39",
+        "maghrib": "17:20",
+        "isha": "18:50"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 15,
+      "sunrise_err": 12,
+      "dhuhr_err": -2,
+      "asr_err": 11,
+      "maghrib_err": -9,
+      "isha_err": -9
+    },
+    "Algerian|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:15",
+        "sunrise": "05:49",
+        "dhuhr": "12:25",
+        "asr": "17:07",
+        "maghrib": "19:01",
+        "isha": "20:30"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -6,
+      "sunrise_err": 1,
+      "dhuhr_err": -15,
+      "asr_err": 2,
+      "maghrib_err": -10,
+      "isha_err": -11
+    },
+    "Algerian|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:03",
+        "sunrise": "05:40",
+        "dhuhr": "12:18",
+        "asr": "17:00",
+        "maghrib": "18:56",
+        "isha": "20:27"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -9,
+      "sunrise_err": 1,
+      "dhuhr_err": -13,
+      "asr_err": 4,
+      "maghrib_err": -6,
+      "isha_err": -5
+    },
+    "Algerian|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:07",
+        "sunrise": "05:44",
+        "dhuhr": "12:22",
+        "asr": "17:04",
+        "maghrib": "19:00",
+        "isha": "20:32"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -7,
+      "sunrise_err": 3,
+      "dhuhr_err": -11,
+      "asr_err": 6,
+      "maghrib_err": -4,
+      "isha_err": -2
+    },
+    "Algerian|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:20",
+        "sunrise": "05:13",
+        "dhuhr": "12:31",
+        "asr": "17:37",
+        "maghrib": "19:49",
+        "isha": "21:33"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -17,
+      "sunrise_err": 4,
+      "dhuhr_err": -9,
+      "asr_err": -22,
+      "maghrib_err": -10,
+      "isha_err": 4
+    },
+    "Algerian|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:03",
+        "sunrise": "05:01",
+        "dhuhr": "12:23",
+        "asr": "17:32",
+        "maghrib": "19:46",
+        "isha": "21:35"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -25,
+      "sunrise_err": 1,
+      "dhuhr_err": -8,
+      "asr_err": -18,
+      "maghrib_err": -4,
+      "isha_err": 15
+    },
+    "Algerian|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:06",
+        "sunrise": "05:04",
+        "dhuhr": "12:28",
+        "asr": "17:37",
+        "maghrib": "19:50",
+        "isha": "21:40"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -24,
+      "sunrise_err": 2,
+      "dhuhr_err": -5,
+      "asr_err": -15,
+      "maghrib_err": -2,
+      "isha_err": 18
+    },
+    "France|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:39",
+        "sunrise": "07:41",
+        "dhuhr": "12:34",
+        "asr": "15:48",
+        "maghrib": "17:28",
+        "isha": "18:29"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 41,
+      "sunrise_err": 4,
+      "dhuhr_err": -6,
+      "asr_err": 13,
+      "maghrib_err": -8,
+      "isha_err": -37
+    },
+    "France|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:35",
+        "sunrise": "07:38",
+        "dhuhr": "12:27",
+        "asr": "15:36",
+        "maghrib": "17:16",
+        "isha": "18:19"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 46,
+      "sunrise_err": 10,
+      "dhuhr_err": -4,
+      "asr_err": 10,
+      "maghrib_err": -11,
+      "isha_err": -38
+    },
+    "France|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:39",
+        "sunrise": "07:42",
+        "dhuhr": "12:31",
+        "asr": "15:39",
+        "maghrib": "17:20",
+        "isha": "18:23"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 48,
+      "sunrise_err": 12,
+      "dhuhr_err": -2,
+      "asr_err": 11,
+      "maghrib_err": -9,
+      "isha_err": -36
+    },
+    "France|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:49",
+        "sunrise": "05:49",
+        "dhuhr": "12:25",
+        "asr": "17:07",
+        "maghrib": "19:01",
+        "isha": "20:02"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": 28,
+      "sunrise_err": 1,
+      "dhuhr_err": -15,
+      "asr_err": 2,
+      "maghrib_err": -10,
+      "isha_err": -39
+    },
+    "France|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:38",
+        "sunrise": "05:40",
+        "dhuhr": "12:18",
+        "asr": "17:00",
+        "maghrib": "18:56",
+        "isha": "19:58"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": 26,
+      "sunrise_err": 1,
+      "dhuhr_err": -13,
+      "asr_err": 4,
+      "maghrib_err": -6,
+      "isha_err": -34
+    },
+    "France|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:42",
+        "sunrise": "05:44",
+        "dhuhr": "12:22",
+        "asr": "17:04",
+        "maghrib": "19:00",
+        "isha": "20:02"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": 28,
+      "sunrise_err": 3,
+      "dhuhr_err": -11,
+      "asr_err": 6,
+      "maghrib_err": -4,
+      "isha_err": -32
+    },
+    "France|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:03",
+        "sunrise": "05:13",
+        "dhuhr": "12:31",
+        "asr": "17:37",
+        "maghrib": "19:49",
+        "isha": "20:58"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": 26,
+      "sunrise_err": 4,
+      "dhuhr_err": -9,
+      "asr_err": -22,
+      "maghrib_err": -10,
+      "isha_err": -31
+    },
+    "France|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:49",
+        "sunrise": "05:01",
+        "dhuhr": "12:23",
+        "asr": "17:32",
+        "maghrib": "19:46",
+        "isha": "20:58"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": 21,
+      "sunrise_err": 1,
+      "dhuhr_err": -8,
+      "asr_err": -18,
+      "maghrib_err": -4,
+      "isha_err": -22
+    },
+    "France|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:52",
+        "sunrise": "05:04",
+        "dhuhr": "12:28",
+        "asr": "17:37",
+        "maghrib": "19:50",
+        "isha": "21:02"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": 22,
+      "sunrise_err": 2,
+      "dhuhr_err": -5,
+      "asr_err": -15,
+      "maghrib_err": -2,
+      "isha_err": -20
+    },
+    "Gulf Region|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:00",
+        "sunrise": "07:41",
+        "dhuhr": "12:34",
+        "asr": "15:48",
+        "maghrib": "17:28",
+        "isha": "18:58"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 2,
+      "sunrise_err": 4,
+      "dhuhr_err": -6,
+      "asr_err": 13,
+      "maghrib_err": -8,
+      "isha_err": -8
+    },
+    "Gulf Region|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "05:54",
+        "sunrise": "07:38",
+        "dhuhr": "12:27",
+        "asr": "15:36",
+        "maghrib": "17:16",
+        "isha": "18:46"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 5,
+      "sunrise_err": 10,
+      "dhuhr_err": -4,
+      "asr_err": 10,
+      "maghrib_err": -11,
+      "isha_err": -11
+    },
+    "Gulf Region|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "05:58",
+        "sunrise": "07:42",
+        "dhuhr": "12:31",
+        "asr": "15:39",
+        "maghrib": "17:20",
+        "isha": "18:50"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 7,
+      "sunrise_err": 12,
+      "dhuhr_err": -2,
+      "asr_err": 11,
+      "maghrib_err": -9,
+      "isha_err": -9
+    },
+    "Gulf Region|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:06",
+        "sunrise": "05:49",
+        "dhuhr": "12:25",
+        "asr": "17:07",
+        "maghrib": "19:01",
+        "isha": "20:31"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -15,
+      "sunrise_err": 1,
+      "dhuhr_err": -15,
+      "asr_err": 2,
+      "maghrib_err": -10,
+      "isha_err": -10
+    },
+    "Gulf Region|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "03:54",
+        "sunrise": "05:40",
+        "dhuhr": "12:18",
+        "asr": "17:00",
+        "maghrib": "18:56",
+        "isha": "20:26"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -18,
+      "sunrise_err": 1,
+      "dhuhr_err": -13,
+      "asr_err": 4,
+      "maghrib_err": -6,
+      "isha_err": -6
+    },
+    "Gulf Region|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "03:57",
+        "sunrise": "05:44",
+        "dhuhr": "12:22",
+        "asr": "17:04",
+        "maghrib": "19:00",
+        "isha": "20:30"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -17,
+      "sunrise_err": 3,
+      "dhuhr_err": -11,
+      "asr_err": 6,
+      "maghrib_err": -4,
+      "isha_err": -4
+    },
+    "Gulf Region|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:08",
+        "sunrise": "05:13",
+        "dhuhr": "12:31",
+        "asr": "17:37",
+        "maghrib": "19:49",
+        "isha": "21:19"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -29,
+      "sunrise_err": 4,
+      "dhuhr_err": -9,
+      "asr_err": -22,
+      "maghrib_err": -10,
+      "isha_err": -10
+    },
+    "Gulf Region|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "02:50",
+        "sunrise": "05:01",
+        "dhuhr": "12:23",
+        "asr": "17:32",
+        "maghrib": "19:46",
+        "isha": "21:16"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -38,
+      "sunrise_err": 1,
+      "dhuhr_err": -8,
+      "asr_err": -18,
+      "maghrib_err": -4,
+      "isha_err": -4
+    },
+    "Gulf Region|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "02:53",
+        "sunrise": "05:04",
+        "dhuhr": "12:28",
+        "asr": "17:37",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -37,
+      "sunrise_err": 2,
+      "dhuhr_err": -5,
+      "asr_err": -15,
+      "maghrib_err": -2,
+      "isha_err": -2
+    },
+    "Indonesian|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "05:57",
+        "sunrise": "07:41",
+        "dhuhr": "12:35",
+        "asr": "15:48",
+        "maghrib": "17:28",
+        "isha": "19:01"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": -1,
+      "sunrise_err": 4,
+      "dhuhr_err": -5,
+      "asr_err": 13,
+      "maghrib_err": -8,
+      "isha_err": -5
+    },
+    "Indonesian|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "05:51",
+        "sunrise": "07:38",
+        "dhuhr": "12:28",
+        "asr": "15:36",
+        "maghrib": "17:16",
+        "isha": "18:52"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 2,
+      "sunrise_err": 10,
+      "dhuhr_err": -3,
+      "asr_err": 10,
+      "maghrib_err": -11,
+      "isha_err": -5
+    },
+    "Indonesian|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "05:56",
+        "sunrise": "07:42",
+        "dhuhr": "12:32",
+        "asr": "15:39",
+        "maghrib": "17:20",
+        "isha": "18:56"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 5,
+      "sunrise_err": 12,
+      "dhuhr_err": -1,
+      "asr_err": 11,
+      "maghrib_err": -9,
+      "isha_err": -3
+    },
+    "Indonesian|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:03",
+        "sunrise": "05:49",
+        "dhuhr": "12:26",
+        "asr": "17:07",
+        "maghrib": "19:01",
+        "isha": "20:36"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -18,
+      "sunrise_err": 1,
+      "dhuhr_err": -14,
+      "asr_err": 2,
+      "maghrib_err": -10,
+      "isha_err": -5
+    },
+    "Indonesian|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "03:51",
+        "sunrise": "05:40",
+        "dhuhr": "12:19",
+        "asr": "17:00",
+        "maghrib": "18:56",
+        "isha": "20:33"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -21,
+      "sunrise_err": 1,
+      "dhuhr_err": -12,
+      "asr_err": 4,
+      "maghrib_err": -6,
+      "isha_err": 1
+    },
+    "Indonesian|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "03:54",
+        "sunrise": "05:44",
+        "dhuhr": "12:23",
+        "asr": "17:04",
+        "maghrib": "19:00",
+        "isha": "20:38"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -20,
+      "sunrise_err": 3,
+      "dhuhr_err": -10,
+      "asr_err": 6,
+      "maghrib_err": -4,
+      "isha_err": 4
+    },
+    "Indonesian|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:04",
+        "sunrise": "05:13",
+        "dhuhr": "12:32",
+        "asr": "17:37",
+        "maghrib": "19:49",
+        "isha": "21:41"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -33,
+      "sunrise_err": 4,
+      "dhuhr_err": -8,
+      "asr_err": -22,
+      "maghrib_err": -10,
+      "isha_err": 12
+    },
+    "Indonesian|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "02:45",
+        "sunrise": "05:01",
+        "dhuhr": "12:24",
+        "asr": "17:32",
+        "maghrib": "19:46",
+        "isha": "21:43"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -43,
+      "sunrise_err": 1,
+      "dhuhr_err": -7,
+      "asr_err": -18,
+      "maghrib_err": -4,
+      "isha_err": 23
+    },
+    "Indonesian|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "02:48",
+        "sunrise": "05:04",
+        "dhuhr": "12:29",
+        "asr": "17:37",
+        "maghrib": "19:50",
+        "isha": "21:48"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -42,
+      "sunrise_err": 2,
+      "dhuhr_err": -4,
+      "asr_err": -15,
+      "maghrib_err": -2,
+      "isha_err": 26
+    },
+    "Jafari|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:18",
+        "sunrise": "07:41",
+        "dhuhr": "12:34",
+        "asr": "15:48",
+        "maghrib": "17:45",
+        "isha": "18:40"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 20,
+      "sunrise_err": 4,
+      "dhuhr_err": -6,
+      "asr_err": 13,
+      "maghrib_err": 9,
+      "isha_err": -26
+    },
+    "Jafari|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:13",
+        "sunrise": "07:38",
+        "dhuhr": "12:27",
+        "asr": "15:36",
+        "maghrib": "17:34",
+        "isha": "18:30"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 24,
+      "sunrise_err": 10,
+      "dhuhr_err": -4,
+      "asr_err": 10,
+      "maghrib_err": 7,
+      "isha_err": -27
+    },
+    "Jafari|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:17",
+        "sunrise": "07:42",
+        "dhuhr": "12:31",
+        "asr": "15:39",
+        "maghrib": "17:38",
+        "isha": "18:34"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 26,
+      "sunrise_err": 12,
+      "dhuhr_err": -2,
+      "asr_err": 11,
+      "maghrib_err": 9,
+      "isha_err": -25
+    },
+    "Jafari|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:27",
+        "sunrise": "05:49",
+        "dhuhr": "12:25",
+        "asr": "17:07",
+        "maghrib": "19:18",
+        "isha": "20:13"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": 6,
+      "sunrise_err": 1,
+      "dhuhr_err": -15,
+      "asr_err": 2,
+      "maghrib_err": 7,
+      "isha_err": -28
+    },
+    "Jafari|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:15",
+        "sunrise": "05:40",
+        "dhuhr": "12:18",
+        "asr": "17:00",
+        "maghrib": "19:13",
+        "isha": "20:09"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": 3,
+      "sunrise_err": 1,
+      "dhuhr_err": -13,
+      "asr_err": 4,
+      "maghrib_err": 11,
+      "isha_err": -23
+    },
+    "Jafari|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:19",
+        "sunrise": "05:44",
+        "dhuhr": "12:22",
+        "asr": "17:04",
+        "maghrib": "19:17",
+        "isha": "20:14"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": 5,
+      "sunrise_err": 3,
+      "dhuhr_err": -11,
+      "asr_err": 6,
+      "maghrib_err": 13,
+      "isha_err": -20
+    },
+    "Jafari|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:35",
+        "sunrise": "05:13",
+        "dhuhr": "12:31",
+        "asr": "17:37",
+        "maghrib": "20:07",
+        "isha": "21:12"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -2,
+      "sunrise_err": 4,
+      "dhuhr_err": -9,
+      "asr_err": -22,
+      "maghrib_err": 8,
+      "isha_err": -17
+    },
+    "Jafari|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:19",
+        "sunrise": "05:01",
+        "dhuhr": "12:23",
+        "asr": "17:32",
+        "maghrib": "20:05",
+        "isha": "21:12"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -9,
+      "sunrise_err": 1,
+      "dhuhr_err": -8,
+      "asr_err": -18,
+      "maghrib_err": 15,
+      "isha_err": -8
+    },
+    "Jafari|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:22",
+        "sunrise": "05:04",
+        "dhuhr": "12:28",
+        "asr": "17:37",
+        "maghrib": "20:10",
+        "isha": "21:17"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -8,
+      "sunrise_err": 2,
+      "dhuhr_err": -5,
+      "asr_err": -15,
+      "maghrib_err": 18,
+      "isha_err": -5
+    },
+    "Jordan|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:08",
+        "sunrise": "07:41",
+        "dhuhr": "12:34",
+        "asr": "15:48",
+        "maghrib": "17:33",
+        "isha": "19:01"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 10,
+      "sunrise_err": 4,
+      "dhuhr_err": -6,
+      "asr_err": 13,
+      "maghrib_err": -3,
+      "isha_err": -5
+    },
+    "Jordan|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:02",
+        "sunrise": "07:38",
+        "dhuhr": "12:27",
+        "asr": "15:36",
+        "maghrib": "17:21",
+        "isha": "18:52"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 13,
+      "sunrise_err": 10,
+      "dhuhr_err": -4,
+      "asr_err": 10,
+      "maghrib_err": -6,
+      "isha_err": -5
+    },
+    "Jordan|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:06",
+        "sunrise": "07:42",
+        "dhuhr": "12:31",
+        "asr": "15:39",
+        "maghrib": "17:25",
+        "isha": "18:56"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 15,
+      "sunrise_err": 12,
+      "dhuhr_err": -2,
+      "asr_err": 11,
+      "maghrib_err": -4,
+      "isha_err": -3
+    },
+    "Jordan|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:15",
+        "sunrise": "05:49",
+        "dhuhr": "12:25",
+        "asr": "17:07",
+        "maghrib": "19:06",
+        "isha": "20:36"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -6,
+      "sunrise_err": 1,
+      "dhuhr_err": -15,
+      "asr_err": 2,
+      "maghrib_err": -5,
+      "isha_err": -5
+    },
+    "Jordan|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:03",
+        "sunrise": "05:40",
+        "dhuhr": "12:18",
+        "asr": "17:00",
+        "maghrib": "19:01",
+        "isha": "20:33"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -9,
+      "sunrise_err": 1,
+      "dhuhr_err": -13,
+      "asr_err": 4,
+      "maghrib_err": -1,
+      "isha_err": 1
+    },
+    "Jordan|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:07",
+        "sunrise": "05:44",
+        "dhuhr": "12:22",
+        "asr": "17:04",
+        "maghrib": "19:05",
+        "isha": "20:38"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -7,
+      "sunrise_err": 3,
+      "dhuhr_err": -11,
+      "asr_err": 6,
+      "maghrib_err": 1,
+      "isha_err": 4
+    },
+    "Jordan|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:20",
+        "sunrise": "05:13",
+        "dhuhr": "12:31",
+        "asr": "17:37",
+        "maghrib": "19:54",
+        "isha": "21:41"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -17,
+      "sunrise_err": 4,
+      "dhuhr_err": -9,
+      "asr_err": -22,
+      "maghrib_err": -5,
+      "isha_err": 12
+    },
+    "Jordan|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:03",
+        "sunrise": "05:01",
+        "dhuhr": "12:23",
+        "asr": "17:32",
+        "maghrib": "19:51",
+        "isha": "21:43"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -25,
+      "sunrise_err": 1,
+      "dhuhr_err": -8,
+      "asr_err": -18,
+      "maghrib_err": 1,
+      "isha_err": 23
+    },
+    "Jordan|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:06",
+        "sunrise": "05:04",
+        "dhuhr": "12:28",
+        "asr": "17:37",
+        "maghrib": "19:55",
+        "isha": "21:48"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -24,
+      "sunrise_err": 2,
+      "dhuhr_err": -5,
+      "asr_err": -15,
+      "maghrib_err": 3,
+      "isha_err": 26
+    },
+    "Morocco|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:02",
+        "sunrise": "07:38",
+        "dhuhr": "12:39",
+        "asr": "15:48",
+        "maghrib": "17:33",
+        "isha": "18:56"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 4,
+      "sunrise_err": 1,
+      "dhuhr_err": -1,
+      "asr_err": 13,
+      "maghrib_err": -3,
+      "isha_err": -10
+    },
+    "Morocco|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "05:57",
+        "sunrise": "07:35",
+        "dhuhr": "12:32",
+        "asr": "15:36",
+        "maghrib": "17:21",
+        "isha": "18:47"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 8,
+      "sunrise_err": 7,
+      "dhuhr_err": 1,
+      "asr_err": 10,
+      "maghrib_err": -6,
+      "isha_err": -10
+    },
+    "Morocco|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:01",
+        "sunrise": "07:39",
+        "dhuhr": "12:36",
+        "asr": "15:39",
+        "maghrib": "17:25",
+        "isha": "18:50"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 10,
+      "sunrise_err": 9,
+      "dhuhr_err": 3,
+      "asr_err": 11,
+      "maghrib_err": -4,
+      "isha_err": -9
+    },
+    "Morocco|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:09",
+        "sunrise": "05:46",
+        "dhuhr": "12:30",
+        "asr": "17:07",
+        "maghrib": "19:06",
+        "isha": "20:30"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -12,
+      "sunrise_err": -2,
+      "dhuhr_err": -10,
+      "asr_err": 2,
+      "maghrib_err": -5,
+      "isha_err": -11
+    },
+    "Morocco|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "03:57",
+        "sunrise": "05:37",
+        "dhuhr": "12:23",
+        "asr": "17:00",
+        "maghrib": "19:01",
+        "isha": "20:27"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -15,
+      "sunrise_err": -2,
+      "dhuhr_err": -8,
+      "asr_err": 4,
+      "maghrib_err": -1,
+      "isha_err": -5
+    },
+    "Morocco|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:01",
+        "sunrise": "05:41",
+        "dhuhr": "12:27",
+        "asr": "17:04",
+        "maghrib": "19:05",
+        "isha": "20:32"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -13,
+      "sunrise_err": 0,
+      "dhuhr_err": -6,
+      "asr_err": 6,
+      "maghrib_err": 1,
+      "isha_err": -2
+    },
+    "Morocco|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:12",
+        "sunrise": "05:10",
+        "dhuhr": "12:36",
+        "asr": "17:37",
+        "maghrib": "19:54",
+        "isha": "21:33"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -25,
+      "sunrise_err": 1,
+      "dhuhr_err": -4,
+      "asr_err": -22,
+      "maghrib_err": -5,
+      "isha_err": 4
+    },
+    "Morocco|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "02:54",
+        "sunrise": "04:58",
+        "dhuhr": "12:28",
+        "asr": "17:32",
+        "maghrib": "19:51",
+        "isha": "21:35"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -34,
+      "sunrise_err": -2,
+      "dhuhr_err": -3,
+      "asr_err": -18,
+      "maghrib_err": 1,
+      "isha_err": 15
+    },
+    "Morocco|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "02:57",
+        "sunrise": "05:01",
+        "dhuhr": "12:33",
+        "asr": "17:37",
+        "maghrib": "19:55",
+        "isha": "21:40"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -33,
+      "sunrise_err": -1,
+      "dhuhr_err": 0,
+      "asr_err": -15,
+      "maghrib_err": 3,
+      "isha_err": 18
+    },
+    "Portugal|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:08",
+        "sunrise": "07:41",
+        "dhuhr": "12:34",
+        "asr": "15:48",
+        "maghrib": "17:31",
+        "isha": "18:45"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 10,
+      "sunrise_err": 4,
+      "dhuhr_err": -6,
+      "asr_err": 13,
+      "maghrib_err": -5,
+      "isha_err": -21
+    },
+    "Portugal|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:02",
+        "sunrise": "07:38",
+        "dhuhr": "12:27",
+        "asr": "15:36",
+        "maghrib": "17:19",
+        "isha": "18:33"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 13,
+      "sunrise_err": 10,
+      "dhuhr_err": -4,
+      "asr_err": 10,
+      "maghrib_err": -8,
+      "isha_err": -24
+    },
+    "Portugal|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:06",
+        "sunrise": "07:42",
+        "dhuhr": "12:31",
+        "asr": "15:39",
+        "maghrib": "17:23",
+        "isha": "18:37"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 15,
+      "sunrise_err": 12,
+      "dhuhr_err": -2,
+      "asr_err": 11,
+      "maghrib_err": -6,
+      "isha_err": -22
+    },
+    "Portugal|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:15",
+        "sunrise": "05:49",
+        "dhuhr": "12:25",
+        "asr": "17:07",
+        "maghrib": "19:04",
+        "isha": "20:18"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -6,
+      "sunrise_err": 1,
+      "dhuhr_err": -15,
+      "asr_err": 2,
+      "maghrib_err": -7,
+      "isha_err": -23
+    },
+    "Portugal|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:03",
+        "sunrise": "05:40",
+        "dhuhr": "12:18",
+        "asr": "17:00",
+        "maghrib": "18:59",
+        "isha": "20:13"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -9,
+      "sunrise_err": 1,
+      "dhuhr_err": -13,
+      "asr_err": 4,
+      "maghrib_err": -3,
+      "isha_err": -19
+    },
+    "Portugal|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:07",
+        "sunrise": "05:44",
+        "dhuhr": "12:22",
+        "asr": "17:04",
+        "maghrib": "19:03",
+        "isha": "20:17"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -7,
+      "sunrise_err": 3,
+      "dhuhr_err": -11,
+      "asr_err": 6,
+      "maghrib_err": -1,
+      "isha_err": -17
+    },
+    "Portugal|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:20",
+        "sunrise": "05:13",
+        "dhuhr": "12:31",
+        "asr": "17:37",
+        "maghrib": "19:52",
+        "isha": "21:06"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -17,
+      "sunrise_err": 4,
+      "dhuhr_err": -9,
+      "asr_err": -22,
+      "maghrib_err": -7,
+      "isha_err": -23
+    },
+    "Portugal|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:03",
+        "sunrise": "05:01",
+        "dhuhr": "12:23",
+        "asr": "17:32",
+        "maghrib": "19:49",
+        "isha": "21:03"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -25,
+      "sunrise_err": 1,
+      "dhuhr_err": -8,
+      "asr_err": -18,
+      "maghrib_err": -1,
+      "isha_err": -17
+    },
+    "Portugal|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:06",
+        "sunrise": "05:04",
+        "dhuhr": "12:28",
+        "asr": "17:37",
+        "maghrib": "19:53",
+        "isha": "21:07"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -24,
+      "sunrise_err": 2,
+      "dhuhr_err": -5,
+      "asr_err": -15,
+      "maghrib_err": 1,
+      "isha_err": -15
+    },
+    "Russia|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:18",
+        "sunrise": "07:41",
+        "dhuhr": "12:34",
+        "asr": "15:48",
+        "maghrib": "17:28",
+        "isha": "18:45"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 20,
+      "sunrise_err": 4,
+      "dhuhr_err": -6,
+      "asr_err": 13,
+      "maghrib_err": -8,
+      "isha_err": -21
+    },
+    "Russia|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:13",
+        "sunrise": "07:38",
+        "dhuhr": "12:27",
+        "asr": "15:36",
+        "maghrib": "17:16",
+        "isha": "18:36"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 24,
+      "sunrise_err": 10,
+      "dhuhr_err": -4,
+      "asr_err": 10,
+      "maghrib_err": -11,
+      "isha_err": -21
+    },
+    "Russia|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:17",
+        "sunrise": "07:42",
+        "dhuhr": "12:31",
+        "asr": "15:39",
+        "maghrib": "17:20",
+        "isha": "18:40"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 26,
+      "sunrise_err": 12,
+      "dhuhr_err": -2,
+      "asr_err": 11,
+      "maghrib_err": -9,
+      "isha_err": -19
+    },
+    "Russia|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:27",
+        "sunrise": "05:49",
+        "dhuhr": "12:25",
+        "asr": "17:07",
+        "maghrib": "19:01",
+        "isha": "20:18"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": 6,
+      "sunrise_err": 1,
+      "dhuhr_err": -15,
+      "asr_err": 2,
+      "maghrib_err": -10,
+      "isha_err": -23
+    },
+    "Russia|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:15",
+        "sunrise": "05:40",
+        "dhuhr": "12:18",
+        "asr": "17:00",
+        "maghrib": "18:56",
+        "isha": "20:15"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": 3,
+      "sunrise_err": 1,
+      "dhuhr_err": -13,
+      "asr_err": 4,
+      "maghrib_err": -6,
+      "isha_err": -17
+    },
+    "Russia|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:19",
+        "sunrise": "05:44",
+        "dhuhr": "12:22",
+        "asr": "17:04",
+        "maghrib": "19:00",
+        "isha": "20:20"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": 5,
+      "sunrise_err": 3,
+      "dhuhr_err": -11,
+      "asr_err": 6,
+      "maghrib_err": -4,
+      "isha_err": -14
+    },
+    "Russia|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:35",
+        "sunrise": "05:13",
+        "dhuhr": "12:31",
+        "asr": "17:37",
+        "maghrib": "19:49",
+        "isha": "21:19"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -2,
+      "sunrise_err": 4,
+      "dhuhr_err": -9,
+      "asr_err": -22,
+      "maghrib_err": -10,
+      "isha_err": -10
+    },
+    "Russia|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:19",
+        "sunrise": "05:01",
+        "dhuhr": "12:23",
+        "asr": "17:32",
+        "maghrib": "19:46",
+        "isha": "21:20"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -9,
+      "sunrise_err": 1,
+      "dhuhr_err": -8,
+      "asr_err": -18,
+      "maghrib_err": -4,
+      "isha_err": 0
+    },
+    "Russia|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:22",
+        "sunrise": "05:04",
+        "dhuhr": "12:28",
+        "asr": "17:37",
+        "maghrib": "19:50",
+        "isha": "21:24"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -8,
+      "sunrise_err": 2,
+      "dhuhr_err": -5,
+      "asr_err": -15,
+      "maghrib_err": -2,
+      "isha_err": 2
+    },
+    "Tunisia|2026-01-15|Dushanbe": {
+      "computed": {
+        "fajr": "06:08",
+        "sunrise": "07:41",
+        "dhuhr": "12:34",
+        "asr": "15:48",
+        "maghrib": "17:28",
+        "isha": "19:01"
+      },
+      "reference": {
+        "fajr": "05:58",
+        "sunrise": "07:37",
+        "dhuhr": "12:40",
+        "asr": "15:35",
+        "maghrib": "17:36",
+        "isha": "19:06"
+      },
+      "fajr_err": 10,
+      "sunrise_err": 4,
+      "dhuhr_err": -6,
+      "asr_err": 13,
+      "maghrib_err": -8,
+      "isha_err": -5
+    },
+    "Tunisia|2026-01-15|Isfara": {
+      "computed": {
+        "fajr": "06:02",
+        "sunrise": "07:38",
+        "dhuhr": "12:27",
+        "asr": "15:36",
+        "maghrib": "17:16",
+        "isha": "18:52"
+      },
+      "reference": {
+        "fajr": "05:49",
+        "sunrise": "07:28",
+        "dhuhr": "12:31",
+        "asr": "15:26",
+        "maghrib": "17:27",
+        "isha": "18:57"
+      },
+      "fajr_err": 13,
+      "sunrise_err": 10,
+      "dhuhr_err": -4,
+      "asr_err": 10,
+      "maghrib_err": -11,
+      "isha_err": -5
+    },
+    "Tunisia|2026-01-15|Khujand": {
+      "computed": {
+        "fajr": "06:06",
+        "sunrise": "07:42",
+        "dhuhr": "12:31",
+        "asr": "15:39",
+        "maghrib": "17:20",
+        "isha": "18:56"
+      },
+      "reference": {
+        "fajr": "05:51",
+        "sunrise": "07:30",
+        "dhuhr": "12:33",
+        "asr": "15:28",
+        "maghrib": "17:29",
+        "isha": "18:59"
+      },
+      "fajr_err": 15,
+      "sunrise_err": 12,
+      "dhuhr_err": -2,
+      "asr_err": 11,
+      "maghrib_err": -9,
+      "isha_err": -3
+    },
+    "Tunisia|2026-04-15|Dushanbe": {
+      "computed": {
+        "fajr": "04:15",
+        "sunrise": "05:49",
+        "dhuhr": "12:25",
+        "asr": "17:07",
+        "maghrib": "19:01",
+        "isha": "20:36"
+      },
+      "reference": {
+        "fajr": "04:21",
+        "sunrise": "05:48",
+        "dhuhr": "12:40",
+        "asr": "17:05",
+        "maghrib": "19:11",
+        "isha": "20:41"
+      },
+      "fajr_err": -6,
+      "sunrise_err": 1,
+      "dhuhr_err": -15,
+      "asr_err": 2,
+      "maghrib_err": -10,
+      "isha_err": -5
+    },
+    "Tunisia|2026-04-15|Isfara": {
+      "computed": {
+        "fajr": "04:03",
+        "sunrise": "05:40",
+        "dhuhr": "12:18",
+        "asr": "17:00",
+        "maghrib": "18:56",
+        "isha": "20:33"
+      },
+      "reference": {
+        "fajr": "04:12",
+        "sunrise": "05:39",
+        "dhuhr": "12:31",
+        "asr": "16:56",
+        "maghrib": "19:02",
+        "isha": "20:32"
+      },
+      "fajr_err": -9,
+      "sunrise_err": 1,
+      "dhuhr_err": -13,
+      "asr_err": 4,
+      "maghrib_err": -6,
+      "isha_err": 1
+    },
+    "Tunisia|2026-04-15|Khujand": {
+      "computed": {
+        "fajr": "04:07",
+        "sunrise": "05:44",
+        "dhuhr": "12:22",
+        "asr": "17:04",
+        "maghrib": "19:00",
+        "isha": "20:38"
+      },
+      "reference": {
+        "fajr": "04:14",
+        "sunrise": "05:41",
+        "dhuhr": "12:33",
+        "asr": "16:58",
+        "maghrib": "19:04",
+        "isha": "20:34"
+      },
+      "fajr_err": -7,
+      "sunrise_err": 3,
+      "dhuhr_err": -11,
+      "asr_err": 6,
+      "maghrib_err": -4,
+      "isha_err": 4
+    },
+    "Tunisia|2026-07-15|Dushanbe": {
+      "computed": {
+        "fajr": "03:20",
+        "sunrise": "05:13",
+        "dhuhr": "12:31",
+        "asr": "17:37",
+        "maghrib": "19:49",
+        "isha": "21:41"
+      },
+      "reference": {
+        "fajr": "03:37",
+        "sunrise": "05:09",
+        "dhuhr": "12:40",
+        "asr": "17:59",
+        "maghrib": "19:59",
+        "isha": "21:29"
+      },
+      "fajr_err": -17,
+      "sunrise_err": 4,
+      "dhuhr_err": -9,
+      "asr_err": -22,
+      "maghrib_err": -10,
+      "isha_err": 12
+    },
+    "Tunisia|2026-07-15|Isfara": {
+      "computed": {
+        "fajr": "03:03",
+        "sunrise": "05:01",
+        "dhuhr": "12:23",
+        "asr": "17:32",
+        "maghrib": "19:46",
+        "isha": "21:43"
+      },
+      "reference": {
+        "fajr": "03:28",
+        "sunrise": "05:00",
+        "dhuhr": "12:31",
+        "asr": "17:50",
+        "maghrib": "19:50",
+        "isha": "21:20"
+      },
+      "fajr_err": -25,
+      "sunrise_err": 1,
+      "dhuhr_err": -8,
+      "asr_err": -18,
+      "maghrib_err": -4,
+      "isha_err": 23
+    },
+    "Tunisia|2026-07-15|Khujand": {
+      "computed": {
+        "fajr": "03:06",
+        "sunrise": "05:04",
+        "dhuhr": "12:28",
+        "asr": "17:37",
+        "maghrib": "19:50",
+        "isha": "21:48"
+      },
+      "reference": {
+        "fajr": "03:30",
+        "sunrise": "05:02",
+        "dhuhr": "12:33",
+        "asr": "17:52",
+        "maghrib": "19:52",
+        "isha": "21:22"
+      },
+      "fajr_err": -24,
+      "sunrise_err": 2,
+      "dhuhr_err": -5,
+      "asr_err": -15,
+      "maghrib_err": -2,
+      "isha_err": 26
+    }
+  },
+  "byCity": {
+    "Dushanbe": {
+      "MWL": {
+        "fajr_avg": 11.0,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 9.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 9.3,
+        "isha_avg": 8.3,
+        "overall_avg": 8.8
+      },
+      "Umm al-Qura": {
+        "fajr_avg": 12.3,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 10.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 9.3,
+        "isha_avg": 9.3,
+        "overall_avg": 9.4
+      },
+      "Egyptian": {
+        "fajr_avg": 15.3,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 9.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 9.3,
+        "isha_avg": 8.0,
+        "overall_avg": 9.5
+      },
+      "Karachi": {
+        "fajr_avg": 11.0,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 9.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 9.3,
+        "isha_avg": 7.3,
+        "overall_avg": 8.7
+      },
+      "ISNA": {
+        "fajr_avg": 13.7,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 9.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 9.3,
+        "isha_avg": 18.0,
+        "overall_avg": 10.9
+      },
+      "Moonsighting Committee": {
+        "fajr_avg": 7.7,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 5.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 6.3,
+        "isha_avg": 21.0,
+        "overall_avg": 9.2
+      },
+      "Dubai": {
+        "fajr_avg": 11.7,
+        "sunrise_avg": 1.3,
+        "dhuhr_avg": 7.0,
+        "asr_avg": 13.3,
+        "maghrib_avg": 6.3,
+        "isha_avg": 7.3,
+        "overall_avg": 7.8
+      },
+      "Kuwait": {
+        "fajr_avg": 11.0,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 10.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 9.3,
+        "isha_avg": 8.0,
+        "overall_avg": 8.9
+      },
+      "Qatar": {
+        "fajr_avg": 11.0,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 10.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 9.3,
+        "isha_avg": 9.3,
+        "overall_avg": 9.2
+      },
+      "Singapore": {
+        "fajr_avg": 17.3,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 9.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 9.3,
+        "isha_avg": 7.3,
+        "overall_avg": 9.7
+      },
+      "Turkey": {
+        "fajr_avg": 11.0,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 5.0,
+        "asr_avg": 13.7,
+        "maghrib_avg": 2.3,
+        "isha_avg": 8.3,
+        "overall_avg": 7.4
+      },
+      "Tehran": {
+        "fajr_avg": 10.0,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 10.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 11.0,
+        "isha_avg": 23.7,
+        "overall_avg": 11.7
+      },
+      "Algerian": {
+        "fajr_avg": 11.0,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 10.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 9.3,
+        "isha_avg": 8.3,
+        "overall_avg": 9.0
+      },
+      "France": {
+        "fajr_avg": 31.7,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 10.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 9.3,
+        "isha_avg": 35.7,
+        "overall_avg": 17.0
+      },
+      "Gulf Region": {
+        "fajr_avg": 15.3,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 10.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 9.3,
+        "isha_avg": 9.3,
+        "overall_avg": 9.9
+      },
+      "Indonesian": {
+        "fajr_avg": 17.3,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 9.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 9.3,
+        "isha_avg": 7.3,
+        "overall_avg": 9.7
+      },
+      "Jafari": {
+        "fajr_avg": 9.3,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 10.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 8.0,
+        "isha_avg": 23.7,
+        "overall_avg": 11.1
+      },
+      "Jordan": {
+        "fajr_avg": 11.0,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 10.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 4.3,
+        "isha_avg": 7.3,
+        "overall_avg": 8.0
+      },
+      "Morocco": {
+        "fajr_avg": 13.7,
+        "sunrise_avg": 1.3,
+        "dhuhr_avg": 5.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 4.3,
+        "isha_avg": 8.3,
+        "overall_avg": 7.5
+      },
+      "Portugal": {
+        "fajr_avg": 11.0,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 10.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 6.3,
+        "isha_avg": 22.3,
+        "overall_avg": 10.8
+      },
+      "Russia": {
+        "fajr_avg": 9.3,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 10.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 9.3,
+        "isha_avg": 18.0,
+        "overall_avg": 10.3
+      },
+      "Tunisia": {
+        "fajr_avg": 11.0,
+        "sunrise_avg": 3.0,
+        "dhuhr_avg": 10.0,
+        "asr_avg": 12.3,
+        "maghrib_avg": 9.3,
+        "isha_avg": 7.3,
+        "overall_avg": 8.8
+      }
+    },
+    "Isfara": {
+      "MWL": {
+        "fajr_avg": 15.7,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 7.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 7.0,
+        "isha_avg": 10.0,
+        "overall_avg": 9.1
+      },
+      "Umm al-Qura": {
+        "fajr_avg": 17.0,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 8.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 7.0,
+        "isha_avg": 7.0,
+        "overall_avg": 9.0
+      },
+      "Egyptian": {
+        "fajr_avg": 20.3,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 7.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 7.0,
+        "isha_avg": 9.7,
+        "overall_avg": 9.8
+      },
+      "Karachi": {
+        "fajr_avg": 15.7,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 7.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 7.0,
+        "isha_avg": 9.7,
+        "overall_avg": 9.1
+      },
+      "ISNA": {
+        "fajr_avg": 13.0,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 7.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 7.0,
+        "isha_avg": 12.7,
+        "overall_avg": 9.1
+      },
+      "Moonsighting Committee": {
+        "fajr_avg": 11.0,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 4.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 4.0,
+        "isha_avg": 18.7,
+        "overall_avg": 8.7
+      },
+      "Dubai": {
+        "fajr_avg": 16.3,
+        "sunrise_avg": 3.7,
+        "dhuhr_avg": 5.3,
+        "asr_avg": 11.7,
+        "maghrib_avg": 4.0,
+        "isha_avg": 10.3,
+        "overall_avg": 8.6
+      },
+      "Kuwait": {
+        "fajr_avg": 15.7,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 8.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 7.0,
+        "isha_avg": 9.7,
+        "overall_avg": 9.2
+      },
+      "Qatar": {
+        "fajr_avg": 15.7,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 8.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 7.0,
+        "isha_avg": 7.0,
+        "overall_avg": 8.8
+      },
+      "Singapore": {
+        "fajr_avg": 22.0,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 7.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 7.0,
+        "isha_avg": 9.7,
+        "overall_avg": 10.1
+      },
+      "Turkey": {
+        "fajr_avg": 15.7,
+        "sunrise_avg": 5.0,
+        "dhuhr_avg": 4.0,
+        "asr_avg": 12.0,
+        "maghrib_avg": 2.7,
+        "isha_avg": 10.0,
+        "overall_avg": 8.2
+      },
+      "Tehran": {
+        "fajr_avg": 15.0,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 8.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 14.0,
+        "isha_avg": 19.3,
+        "overall_avg": 11.9
+      },
+      "Algerian": {
+        "fajr_avg": 15.7,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 8.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 7.0,
+        "isha_avg": 10.0,
+        "overall_avg": 9.3
+      },
+      "France": {
+        "fajr_avg": 31.0,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 8.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 7.0,
+        "isha_avg": 31.3,
+        "overall_avg": 15.4
+      },
+      "Gulf Region": {
+        "fajr_avg": 20.3,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 8.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 7.0,
+        "isha_avg": 7.0,
+        "overall_avg": 9.6
+      },
+      "Indonesian": {
+        "fajr_avg": 22.0,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 7.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 7.0,
+        "isha_avg": 9.7,
+        "overall_avg": 10.1
+      },
+      "Jafari": {
+        "fajr_avg": 12.0,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 8.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 11.0,
+        "isha_avg": 19.3,
+        "overall_avg": 10.9
+      },
+      "Jordan": {
+        "fajr_avg": 15.7,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 8.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 2.7,
+        "isha_avg": 9.7,
+        "overall_avg": 8.5
+      },
+      "Morocco": {
+        "fajr_avg": 19.0,
+        "sunrise_avg": 3.7,
+        "dhuhr_avg": 4.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 2.7,
+        "isha_avg": 10.0,
+        "overall_avg": 8.3
+      },
+      "Portugal": {
+        "fajr_avg": 15.7,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 8.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 4.0,
+        "isha_avg": 20.0,
+        "overall_avg": 10.4
+      },
+      "Russia": {
+        "fajr_avg": 12.0,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 8.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 7.0,
+        "isha_avg": 12.7,
+        "overall_avg": 9.1
+      },
+      "Tunisia": {
+        "fajr_avg": 15.7,
+        "sunrise_avg": 4.0,
+        "dhuhr_avg": 8.3,
+        "asr_avg": 10.7,
+        "maghrib_avg": 7.0,
+        "isha_avg": 9.7,
+        "overall_avg": 9.2
+      }
+    },
+    "Khujand": {
+      "MWL": {
+        "fajr_avg": 15.3,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 5.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 5.0,
+        "isha_avg": 9.7,
+        "overall_avg": 8.6
+      },
+      "Umm al-Qura": {
+        "fajr_avg": 17.0,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 6.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 5.0,
+        "isha_avg": 5.0,
+        "overall_avg": 8.2
+      },
+      "Egyptian": {
+        "fajr_avg": 20.3,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 5.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 5.0,
+        "isha_avg": 9.7,
+        "overall_avg": 9.4
+      },
+      "Karachi": {
+        "fajr_avg": 15.3,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 5.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 5.0,
+        "isha_avg": 11.0,
+        "overall_avg": 8.8
+      },
+      "ISNA": {
+        "fajr_avg": 14.3,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 5.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 5.0,
+        "isha_avg": 11.7,
+        "overall_avg": 8.7
+      },
+      "Moonsighting Committee": {
+        "fajr_avg": 10.3,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 3.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 2.7,
+        "isha_avg": 16.7,
+        "overall_avg": 8.2
+      },
+      "Dubai": {
+        "fajr_avg": 16.3,
+        "sunrise_avg": 3.3,
+        "dhuhr_avg": 3.7,
+        "asr_avg": 11.7,
+        "maghrib_avg": 2.7,
+        "isha_avg": 11.7,
+        "overall_avg": 8.2
+      },
+      "Kuwait": {
+        "fajr_avg": 15.3,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 6.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 5.0,
+        "isha_avg": 9.7,
+        "overall_avg": 8.7
+      },
+      "Qatar": {
+        "fajr_avg": 15.3,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 6.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 5.0,
+        "isha_avg": 5.0,
+        "overall_avg": 7.9
+      },
+      "Singapore": {
+        "fajr_avg": 22.3,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 5.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 5.0,
+        "isha_avg": 11.0,
+        "overall_avg": 9.9
+      },
+      "Turkey": {
+        "fajr_avg": 15.3,
+        "sunrise_avg": 4.7,
+        "dhuhr_avg": 3.0,
+        "asr_avg": 12.0,
+        "maghrib_avg": 3.3,
+        "isha_avg": 9.7,
+        "overall_avg": 8.0
+      },
+      "Tehran": {
+        "fajr_avg": 14.7,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 6.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 16.3,
+        "isha_avg": 16.7,
+        "overall_avg": 11.7
+      },
+      "Algerian": {
+        "fajr_avg": 15.3,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 6.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 5.0,
+        "isha_avg": 9.7,
+        "overall_avg": 8.7
+      },
+      "France": {
+        "fajr_avg": 32.7,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 6.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 5.0,
+        "isha_avg": 29.3,
+        "overall_avg": 14.9
+      },
+      "Gulf Region": {
+        "fajr_avg": 20.3,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 6.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 5.0,
+        "isha_avg": 5.0,
+        "overall_avg": 8.8
+      },
+      "Indonesian": {
+        "fajr_avg": 22.3,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 5.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 5.0,
+        "isha_avg": 11.0,
+        "overall_avg": 9.9
+      },
+      "Jafari": {
+        "fajr_avg": 13.0,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 6.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 13.3,
+        "isha_avg": 16.7,
+        "overall_avg": 10.9
+      },
+      "Jordan": {
+        "fajr_avg": 15.3,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 6.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 2.7,
+        "isha_avg": 11.0,
+        "overall_avg": 8.6
+      },
+      "Morocco": {
+        "fajr_avg": 18.7,
+        "sunrise_avg": 3.3,
+        "dhuhr_avg": 3.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 2.7,
+        "isha_avg": 9.7,
+        "overall_avg": 8.0
+      },
+      "Portugal": {
+        "fajr_avg": 15.3,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 6.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 2.7,
+        "isha_avg": 18.0,
+        "overall_avg": 9.7
+      },
+      "Russia": {
+        "fajr_avg": 13.0,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 6.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 5.0,
+        "isha_avg": 11.7,
+        "overall_avg": 8.7
+      },
+      "Tunisia": {
+        "fajr_avg": 15.3,
+        "sunrise_avg": 5.7,
+        "dhuhr_avg": 6.0,
+        "asr_avg": 10.7,
+        "maghrib_avg": 5.0,
+        "isha_avg": 11.0,
+        "overall_avg": 8.9
+      }
+    }
+  },
+  "ranking": [
+    {
+      "rank": 1,
+      "method": "Turkey",
+      "overall_avg": 7.9
+    },
+    {
+      "rank": 2,
+      "method": "Morocco",
+      "overall_avg": 7.9
+    },
+    {
+      "rank": 3,
+      "method": "Dubai",
+      "overall_avg": 8.2
+    },
+    {
+      "rank": 4,
+      "method": "Jordan",
+      "overall_avg": 8.4
+    },
+    {
+      "rank": 5,
+      "method": "Qatar",
+      "overall_avg": 8.6
+    },
+    {
+      "rank": 6,
+      "method": "Moonsighting Committee",
+      "overall_avg": 8.7
+    },
+    {
+      "rank": 7,
+      "method": "MWL",
+      "overall_avg": 8.8
+    },
+    {
+      "rank": 8,
+      "method": "Karachi",
+      "overall_avg": 8.8
+    },
+    {
+      "rank": 9,
+      "method": "Umm al-Qura",
+      "overall_avg": 8.9
+    },
+    {
+      "rank": 10,
+      "method": "Kuwait",
+      "overall_avg": 9.0
+    },
+    {
+      "rank": 11,
+      "method": "Algerian",
+      "overall_avg": 9.0
+    },
+    {
+      "rank": 12,
+      "method": "Tunisia",
+      "overall_avg": 9.0
+    },
+    {
+      "rank": 13,
+      "method": "Gulf Region",
+      "overall_avg": 9.4
+    },
+    {
+      "rank": 14,
+      "method": "Russia",
+      "overall_avg": 9.4
+    },
+    {
+      "rank": 15,
+      "method": "Egyptian",
+      "overall_avg": 9.6
+    },
+    {
+      "rank": 16,
+      "method": "ISNA",
+      "overall_avg": 9.6
+    },
+    {
+      "rank": 17,
+      "method": "Singapore",
+      "overall_avg": 9.9
+    },
+    {
+      "rank": 18,
+      "method": "Indonesian",
+      "overall_avg": 9.9
+    },
+    {
+      "rank": 19,
+      "method": "Portugal",
+      "overall_avg": 10.3
+    },
+    {
+      "rank": 20,
+      "method": "Jafari",
+      "overall_avg": 10.9
+    },
+    {
+      "rank": 21,
+      "method": "Tehran",
+      "overall_avg": 11.7
+    },
+    {
+      "rank": 22,
+      "method": "France",
+      "overall_avg": 15.8
+    }
+  ]
+}

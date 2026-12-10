@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_jumuah",
+  "title": "Намози ҷумъа",
+  "subtitle": "Аллоҳ фармуд, ки ҳангоми азони ҷумъа савдо гузошта шуда, ба зикри Аллоҳ шитоб карда шавад (Ал-Ҷумуа, 62:9). Ҷумъа хутба, намози ҷамоат ва ёдоварии ҳафтаинаро мепайвандад.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_jumuah_1",
+      "type": "introduction",
+      "text": "Аллоҳ фармуд, ки ҳангоми азони ҷумъа савдо гузошта шуда, ба зикри Аллоҳ шитоб карда шавад (Ал-Ҷумуа, 62:9). Ҷумъа хутба, намози ҷамоат ва ёдоварии ҳафтаинаро мепайвандад."
+    },
+    {
+      "id": "worship_jumuah_2",
+      "type": "hadithEvidence",
+      "text": "Ғусл, либоси пок, барвақт омадан ва гӯш кардани хутба аз одобанд. Ҳукми ғусл, шартҳои воҷиб будани ҷумъа ва узрҳо бояд аз рӯи мазҳаби ҳанафӣ санҷида шаванд (Саҳеҳ Бухорӣ, №877, 934; Саҳеҳ Муслим, №846, 851)."
+    }
+  ]
+}

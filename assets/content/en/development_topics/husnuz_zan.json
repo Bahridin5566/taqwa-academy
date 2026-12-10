@@ -1,0 +1,620 @@
+{
+  "lessonId": "topic_character_husnuz_zan",
+  "title": "Thinking Well of Others",
+  "subtitle": "Thinking well of others means interpreting words and actions in the best way until clear evidence proves otherwise; a believer avoids baseless suspicion.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Hujurat 49:12; An-Nur 24:12; Al-Isra 17:36",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6064; Muslim 2563, 2564",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; al-Ghazali",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "husnuz_zan_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "husnuz_zan_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "husnuz_zan_why_2",
+      "type": "introduction",
+      "text": "The first person is quick to think badly of others."
+    },
+    {
+      "id": "husnuz_zan_why_3",
+      "type": "introduction",
+      "text": "If someone forgets to greet him, he immediately assumes he was deliberately ignored."
+    },
+    {
+      "id": "husnuz_zan_why_4",
+      "type": "introduction",
+      "text": "If a person arrives late, he concludes that the person is irresponsible."
+    },
+    {
+      "id": "husnuz_zan_why_5",
+      "type": "introduction",
+      "text": "When he hears something about someone, he immediately chooses the worst possible interpretation."
+    },
+    {
+      "id": "husnuz_zan_why_6",
+      "type": "introduction",
+      "text": "Without any evidence, he forms negative opinions about people, spreads his suspicions, and gradually loses his inner peace."
+    },
+    {
+      "id": "husnuz_zan_why_7",
+      "type": "introduction",
+      "text": "Over time, such a person becomes distrustful, irritable, and lonely."
+    },
+    {
+      "id": "husnuz_zan_why_8",
+      "type": "introduction",
+      "text": "The second person also notices the shortcomings of others."
+    },
+    {
+      "id": "husnuz_zan_why_9",
+      "type": "introduction",
+      "text": "However, he does not rush to judgment."
+    },
+    {
+      "id": "husnuz_zan_why_10",
+      "type": "introduction",
+      "text": "If a person's words or actions can be understood in a good way, he chooses that explanation."
+    },
+    {
+      "id": "husnuz_zan_why_11",
+      "type": "introduction",
+      "text": "He does not accuse people without evidence, does not rely on assumptions, and strives to keep his heart pure."
+    },
+    {
+      "id": "husnuz_zan_why_12",
+      "type": "introduction",
+      "text": "When the truth becomes clear, he accepts it."
+    },
+    {
+      "id": "husnuz_zan_why_13",
+      "type": "introduction",
+      "text": "But until there is clear proof, he prefers to think well of others."
+    },
+    {
+      "id": "husnuz_zan_why_14",
+      "type": "introduction",
+      "text": "Over time, such a person gains inner peace, the respect of others, and strong relationships."
+    },
+    {
+      "id": "husnuz_zan_why_15",
+      "type": "introduction",
+      "text": "Which of these two people lives with greater peace of mind?"
+    },
+    {
+      "id": "husnuz_zan_why_16",
+      "type": "introduction",
+      "text": "Whose character is closer to the teachings of Islam?"
+    },
+    {
+      "id": "husnuz_zan_why_17",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "husnuz_zan_why_18",
+      "type": "introduction",
+      "text": "Thinking well of others is one of the signs of a pure heart, noble character, and strong faith."
+    },
+    {
+      "id": "husnuz_zan_why_19",
+      "type": "introduction",
+      "text": "Having a good opinion of others strengthens trust, reduces conflicts, and protects the heart from suspicion and envy."
+    },
+    {
+      "id": "husnuz_zan_why_20",
+      "type": "introduction",
+      "text": "Having a bad opinion without evidence destroys relationships, creates hostility, and becomes the cause of many injustices."
+    },
+    {
+      "id": "husnuz_zan_why_21",
+      "type": "introduction",
+      "text": "Very often, the real problem is not what people have done but the hasty conclusions we draw about them."
+    },
+    {
+      "id": "husnuz_zan_why_22",
+      "type": "introduction",
+      "text": "Not every unclear action is a sign of bad intentions."
+    },
+    {
+      "id": "husnuz_zan_why_23",
+      "type": "introduction",
+      "text": "Many misunderstandings disappear when we first try to understand people instead of accusing them."
+    },
+    {
+      "id": "husnuz_zan_why_24",
+      "type": "introduction",
+      "text": "All of the Prophets taught their followers to maintain pure hearts, act justly, and avoid baseless suspicion."
+    },
+    {
+      "id": "husnuz_zan_why_25",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "husnuz_zan_why_26",
+      "type": "introduction",
+      "text": "He taught Muslims not to accuse others without evidence, to seek excuses for their brothers and sisters, and to maintain a good opinion of them until the truth became clear."
+    },
+    {
+      "id": "husnuz_zan_why_27",
+      "type": "introduction",
+      "text": "That is why Islam nurtures believers who do not allow suspicion to control their hearts but strive to judge people with justice and mercy for the sake of Allah's pleasure."
+    },
+    {
+      "id": "husnuz_zan_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why thinking well of others is a sign of strong faith;",
+        "how the Qur'an and the Sunnah teach believers to view the actions of others;",
+        "the common mistakes that lead to suspicion and unfair judgments;",
+        "how to distinguish reasonable caution from baseless suspicion;",
+        "how to maintain a good opinion of others in a way that earns the pleasure of Allah."
+      ]
+    },
+    {
+      "id": "husnuz_zan_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "husnuz_zan_main_1",
+      "type": "mainText",
+      "text": "Thinking well of others means striving to interpret their words and actions in the best possible way until clear evidence proves otherwise, avoiding baseless suspicion, judging fairly, and keeping the heart pure for the sake of Allah's pleasure."
+    },
+    {
+      "id": "husnuz_zan_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "husnuz_zan_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! Avoid much suspicion. Indeed, some suspicion is sinful...\"\nSurah Al-Hujurat, 49:12."
+    },
+    {
+      "id": "husnuz_zan_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA believer should never build opinions about people upon baseless suspicion."
+    },
+    {
+      "id": "husnuz_zan_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Why, when you heard it, did the believing men and believing women not think well of one another and say: 'This is an obvious false accusation'?\"\nSurah An-Nur, 24:12."
+    },
+    {
+      "id": "husnuz_zan_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nWhen hearing accusations without evidence, Muslims should first maintain a good opinion of their brothers and sisters."
+    },
+    {
+      "id": "husnuz_zan_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Do not pursue that of which you have no knowledge. Indeed, the hearing, the sight, and the heart—all of them will be questioned.\"\nSurah Al-Isra, 17:36."
+    },
+    {
+      "id": "husnuz_zan_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nIslam forbids making judgments without reliable knowledge and teaches that every person will be accountable for what they hear, see, think, and say."
+    },
+    {
+      "id": "husnuz_zan_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "husnuz_zan_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Beware of suspicion, for suspicion is the most false of speech.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6064.\nImam Muslim, Sahih, Hadith No. 2563."
+    },
+    {
+      "id": "husnuz_zan_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nBaseless suspicion often leads to injustice, conflict, and broken relationships."
+    },
+    {
+      "id": "husnuz_zan_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Do not envy one another, do not artificially raise prices against one another, do not hate one another, do not turn away from one another... and be, O servants of Allah, brothers.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2564."
+    },
+    {
+      "id": "husnuz_zan_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nTrue Muslim brotherhood cannot exist without trust, good manners, and having a good opinion of one another."
+    },
+    {
+      "id": "husnuz_zan_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "husnuz_zan_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Khattab رضي الله عنه said:\n\"Do not think badly of a word spoken by your Muslim brother as long as you can find a good interpretation for it.\"\nSource:\nThis is a well-known piece of advice from Umar رضي الله عنه found in books on Islamic ethics."
+    },
+    {
+      "id": "husnuz_zan_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions always tried to interpret the words and actions of fellow Muslims in the best possible way. They understood that hasty suspicion destroys brotherhood and hardens the heart."
+    },
+    {
+      "id": "husnuz_zan_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"If you hear something about your brother that you dislike, look for an excuse for him. If you cannot find one, then say: 'Perhaps he has an excuse that I do not know.'\"\nSource:\nThis is a well-known piece of advice recorded in books on Islamic ethics."
+    },
+    {
+      "id": "husnuz_zan_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions taught that a Muslim should first search for an excuse for his brother before judging him. This helps preserve the purity of the heart and the unity of the Muslim community."
+    },
+    {
+      "id": "husnuz_zan_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "husnuz_zan_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "husnuz_zan_scholars_2",
+      "type": "quote",
+      "text": "\"A pure heart always seeks excuses for the believer, while a diseased heart searches for his faults.\""
+    },
+    {
+      "id": "husnuz_zan_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Madarij As-Salikin.*"
+    },
+    {
+      "id": "husnuz_zan_scholars_4",
+      "type": "mainText",
+      "text": "These words remind us that the way we think about other people reflects the condition of our own hearts."
+    },
+    {
+      "id": "husnuz_zan_scholars_5",
+      "type": "mainText",
+      "text": "Imam Al-Ghazali رحمه الله wrote:"
+    },
+    {
+      "id": "husnuz_zan_scholars_6",
+      "type": "quote",
+      "text": "\"Whoever constantly suspects people without evidence harms himself before anyone else.\""
+    },
+    {
+      "id": "husnuz_zan_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Ihya' Ulum Ad-Din.*"
+    },
+    {
+      "id": "husnuz_zan_scholars_8",
+      "type": "mainText",
+      "text": "These words teach that baseless suspicion destroys a person's inner peace and damages relationships with others."
+    },
+    {
+      "id": "husnuz_zan_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "husnuz_zan_simple_1",
+      "type": "mainText",
+      "text": "In Islam, thinking well of others is one of the qualities of noble character."
+    },
+    {
+      "id": "husnuz_zan_simple_2",
+      "type": "mainText",
+      "text": "It does not mean being naïve or ignoring obvious wrongdoing."
+    },
+    {
+      "id": "husnuz_zan_simple_3",
+      "type": "mainText",
+      "text": "A Muslim should be wise and cautious."
+    },
+    {
+      "id": "husnuz_zan_simple_4",
+      "type": "mainText",
+      "text": "However, caution must never turn into suspicion."
+    },
+    {
+      "id": "husnuz_zan_simple_5",
+      "type": "mainText",
+      "text": "If there is no clear evidence of wrongdoing, a believer has no right to accuse another person based only on assumptions."
+    },
+    {
+      "id": "husnuz_zan_simple_6",
+      "type": "mainText",
+      "text": "Instead, he seeks excuses for his brother, remembers that people are imperfect, and does not rush to judge."
+    },
+    {
+      "id": "husnuz_zan_simple_7",
+      "type": "mainText",
+      "text": "Even if someone's behavior appears unusual, he first looks for a good explanation."
+    },
+    {
+      "id": "husnuz_zan_simple_8",
+      "type": "mainText",
+      "text": "Only after reliable evidence becomes clear does he draw a conclusion."
+    },
+    {
+      "id": "husnuz_zan_simple_9",
+      "type": "mainText",
+      "text": "A proper attitude toward others includes:"
+    },
+    {
+      "id": "husnuz_zan_simple_10",
+      "type": "mainText",
+      "text": "thinking well of people;"
+    },
+    {
+      "id": "husnuz_zan_simple_11",
+      "type": "mainText",
+      "text": "justice;"
+    },
+    {
+      "id": "husnuz_zan_simple_12",
+      "type": "mainText",
+      "text": "avoiding hasty judgments;"
+    },
+    {
+      "id": "husnuz_zan_simple_13",
+      "type": "mainText",
+      "text": "seeking excuses for others;"
+    },
+    {
+      "id": "husnuz_zan_simple_14",
+      "type": "mainText",
+      "text": "verifying information;"
+    },
+    {
+      "id": "husnuz_zan_simple_15",
+      "type": "mainText",
+      "text": "purity of heart;"
+    },
+    {
+      "id": "husnuz_zan_simple_16",
+      "type": "mainText",
+      "text": "respecting the honor and dignity of others."
+    },
+    {
+      "id": "husnuz_zan_simple_17",
+      "type": "mainText",
+      "text": "An improper attitude may include:"
+    },
+    {
+      "id": "husnuz_zan_simple_18",
+      "type": "mainText",
+      "text": "baseless suspicion;"
+    },
+    {
+      "id": "husnuz_zan_simple_19",
+      "type": "mainText",
+      "text": "hasty accusations;"
+    },
+    {
+      "id": "husnuz_zan_simple_20",
+      "type": "mainText",
+      "text": "always choosing the worst interpretation;"
+    },
+    {
+      "id": "husnuz_zan_simple_21",
+      "type": "mainText",
+      "text": "spreading rumors;"
+    },
+    {
+      "id": "husnuz_zan_simple_22",
+      "type": "mainText",
+      "text": "judging without evidence;"
+    },
+    {
+      "id": "husnuz_zan_simple_23",
+      "type": "mainText",
+      "text": "distrusting everyone;"
+    },
+    {
+      "id": "husnuz_zan_simple_24",
+      "type": "mainText",
+      "text": "constantly expecting the worst."
+    },
+    {
+      "id": "husnuz_zan_simple_25",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "husnuz_zan_simple_26",
+      "type": "mainText",
+      "text": "does not accuse others without evidence;"
+    },
+    {
+      "id": "husnuz_zan_simple_27",
+      "type": "mainText",
+      "text": "tries to understand people;"
+    },
+    {
+      "id": "husnuz_zan_simple_28",
+      "type": "mainText",
+      "text": "verifies information before reaching conclusions;"
+    },
+    {
+      "id": "husnuz_zan_simple_29",
+      "type": "mainText",
+      "text": "does not allow suspicion to control the heart;"
+    },
+    {
+      "id": "husnuz_zan_simple_30",
+      "type": "mainText",
+      "text": "protects the honor of fellow Muslims;"
+    },
+    {
+      "id": "husnuz_zan_simple_31",
+      "type": "mainText",
+      "text": "asks Allah to purify the heart from unjust suspicion."
+    },
+    {
+      "id": "husnuz_zan_simple_32",
+      "type": "mainText",
+      "text": "Thinking well of others purifies the heart and strengthens brotherhood."
+    },
+    {
+      "id": "husnuz_zan_simple_33",
+      "type": "mainText",
+      "text": "Constant suspicion, however, damages first and foremost the heart of the one who harbors it."
+    },
+    {
+      "id": "husnuz_zan_simple_34",
+      "type": "mainText",
+      "text": "Imagine a window."
+    },
+    {
+      "id": "husnuz_zan_simple_35",
+      "type": "mainText",
+      "text": "If the glass is clean, everything outside appears clear."
+    },
+    {
+      "id": "husnuz_zan_simple_36",
+      "type": "mainText",
+      "text": "But if the glass is covered with dirt, even a good person may seem suspicious."
+    },
+    {
+      "id": "husnuz_zan_simple_37",
+      "type": "mainText",
+      "text": "Our hearts are much like that window."
+    },
+    {
+      "id": "husnuz_zan_simple_38",
+      "type": "mainText",
+      "text": "When the heart is free from suspicion, we naturally look for the good in people."
+    },
+    {
+      "id": "husnuz_zan_simple_39",
+      "type": "mainText",
+      "text": "When it is filled with distrust, we begin to see evil even where none exists."
+    },
+    {
+      "id": "husnuz_zan_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "husnuz_zan_life_examples",
+      "type": "list",
+      "items": [
+        "If the glass is clean, everything outside appears clear.",
+        "But if the glass is covered with dirt, even a good person may seem suspicious.",
+        "When the heart is free from suspicion, we naturally look for the good in people."
+      ]
+    },
+    {
+      "id": "husnuz_zan_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "husnuz_zan_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"It is safer to think badly of people from the beginning.\" Constant suspicion does not protect a person. Instead, it destroys trust and hardens the heart."
+    },
+    {
+      "id": "husnuz_zan_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"If someone made a mistake once, I can never trust that person again.\" Every person is capable of repentance, change, and improvement. Islam teaches us to judge people fairly rather than defining them forever by a past mistake."
+    },
+    {
+      "id": "husnuz_zan_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"If I hear a rumor, it is probably true.\" A believer must verify information before believing it or passing it on to others."
+    },
+    {
+      "id": "husnuz_zan_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"If I do not accuse people, I am simply too naïve.\" Thinking well of others does not mean being naïve. Islam teaches believers to be wise, cautious, and just at the same time."
+    },
+    {
+      "id": "husnuz_zan_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "husnuz_zan_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I rush to judge other people?",
+        "Do I try to find a good explanation for their actions?",
+        "Do I verify information before believing it?",
+        "Do I avoid spreading rumors and baseless suspicions?",
+        "Do I strive to keep my heart pure toward other people?"
+      ]
+    },
+    {
+      "id": "husnuz_zan_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "husnuz_zan_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "If someone's behavior seems strange, pause before judging and try to find at least one good explanation for it.",
+        "Do not share negative information about anyone until you are certain that it is true.",
+        "Every evening, record in the app one occasion when you avoided a hasty judgment, maintained a good opinion of someone, or protected the honor of another Muslim."
+      ]
+    },
+    {
+      "id": "husnuz_zan_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "husnuz_zan_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Thinking well of others means interpreting their words and actions in the best possible way until clear evidence proves otherwise.",
+        "Islam forbids building relationships on baseless suspicion and hasty accusations.",
+        "Having a good opinion of others strengthens trust, brotherhood, and inner peace.",
+        "A believer verifies information, avoids rumors, and protects the honor of fellow Muslims.",
+        "The Messenger of Allah ﷺ warned against suspicion because it leads to injustice and destroys relationships.",
+        "The more a believer, for the sake of Allah, purifies the heart from baseless suspicion, looks for the best explanation for others, upholds justice, and restrains the tongue from unsupported accusations, the purer the heart becomes, the stronger relationships become, and the closer that person comes to the mercy and pleasure of Allah."
+      ]
+    }
+  ]
+}

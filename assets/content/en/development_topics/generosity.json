@@ -1,0 +1,495 @@
+{
+  "lessonId": "topic_character_generosity",
+  "title": "Generosity",
+  "subtitle": "Generosity means spending Allah's gifts for His pleasure and to help others.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Munafiqun 63:10; Al-Baqarah 2:274; Aal 'Imran 3:92",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6, 1442; Muslim 2308, 1010",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "generosity_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "generosity_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "generosity_why_2",
+      "type": "introduction",
+      "text": "One constantly fears losing his wealth."
+    },
+    {
+      "id": "generosity_why_3",
+      "type": "introduction",
+      "text": "He dislikes sharing with others, hesitates to spend even on good causes, and thinks mostly about his own benefit."
+    },
+    {
+      "id": "generosity_why_4",
+      "type": "introduction",
+      "text": "The other person understands that everything he owns is a gift from Allah."
+    },
+    {
+      "id": "generosity_why_5",
+      "type": "introduction",
+      "text": "He helps those in need, supports his family and relatives, spends his wealth for good causes, and is not afraid that generosity will make him poor."
+    },
+    {
+      "id": "generosity_why_6",
+      "type": "introduction",
+      "text": "Which of these two people will people love?"
+    },
+    {
+      "id": "generosity_why_7",
+      "type": "introduction",
+      "text": "Which one is beloved to Allah?"
+    },
+    {
+      "id": "generosity_why_8",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "generosity_why_9",
+      "type": "introduction",
+      "text": "Generosity is one of the most beautiful qualities of a Muslim."
+    },
+    {
+      "id": "generosity_why_10",
+      "type": "introduction",
+      "text": "It purifies the heart from greed, strengthens brotherhood among people, and brings blessings into one's wealth."
+    },
+    {
+      "id": "generosity_why_11",
+      "type": "introduction",
+      "text": "Generosity does not mean giving away everything recklessly."
+    },
+    {
+      "id": "generosity_why_12",
+      "type": "introduction",
+      "text": "True generosity means using Allah's blessings wisely and spending them for His pleasure."
+    },
+    {
+      "id": "generosity_why_13",
+      "type": "introduction",
+      "text": "All of the Prophets were known for their generosity."
+    },
+    {
+      "id": "generosity_why_14",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "generosity_why_15",
+      "type": "introduction",
+      "text": "He was the most generous of all people, and during the month of Ramadan his generosity became even greater."
+    },
+    {
+      "id": "generosity_why_16",
+      "type": "introduction",
+      "text": "That is why Islam teaches that wealth is a test."
+    },
+    {
+      "id": "generosity_why_17",
+      "type": "introduction",
+      "text": "A person will be questioned not only about how he earned his wealth but also about how he used it."
+    },
+    {
+      "id": "generosity_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what generosity means in Islam;",
+        "why Allah loves generous people;",
+        "how generosity differs from extravagance;",
+        "why greed corrupts the human heart;",
+        "how to develop the habit of being generous."
+      ]
+    },
+    {
+      "id": "generosity_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "generosity_main_1",
+      "type": "mainText",
+      "text": "Generosity is the quality of willingly giving one's wealth, time, strength, and knowledge for the sake of Allah, helping others without arrogance or expecting worldly rewards. Generosity purifies the heart, strengthens society, and is one of the signs of noble character."
+    },
+    {
+      "id": "generosity_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "generosity_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Spend from what We have provided for you before death comes to one of you...\"\nSurah Al-Munafiqun, 63:10."
+    },
+    {
+      "id": "generosity_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah reminds us that wealth will not remain with us forever. Therefore, we should use it for good while we still have the opportunity."
+    },
+    {
+      "id": "generosity_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Those who spend their wealth by night and by day, secretly and publicly, will have their reward with their Lord. They shall have no fear, nor shall they grieve.\"\nSurah Al-Baqarah, 2:274."
+    },
+    {
+      "id": "generosity_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah promises a great reward to those who sincerely spend their wealth for His sake. True generosity is not dependent on time, place, or whether people see it."
+    },
+    {
+      "id": "generosity_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"You will never attain true righteousness until you spend from that which you love...\"\nSurah Aal 'Imran, 3:92."
+    },
+    {
+      "id": "generosity_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe most valuable charity is giving from what a person truly loves. Such giving purifies the heart and strengthens sincerity."
+    },
+    {
+      "id": "generosity_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "generosity_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Ibn Abbas رضي الله عنهما\nHe said:\n\"The Messenger of Allah ﷺ was the most generous of all people, and he became even more generous during Ramadan when Jibril met him. His generosity was swifter than the sending wind.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6.\nImam Muslim, Sahih, Hadith No. 2308."
+    },
+    {
+      "id": "generosity_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe greatest example of generosity is the Messenger of Allah ﷺ himself. The stronger a person's connection with the Qur'an and worship becomes, the more generous he becomes toward others."
+    },
+    {
+      "id": "generosity_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Every morning two angels descend. One of them says, 'O Allah, give more to the one who spends (in charity).' The other says, 'O Allah, bring loss upon the one who withholds.'\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 1442.\nImam Muslim, Sahih, Hadith No. 1010."
+    },
+    {
+      "id": "generosity_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nTrue generosity never decreases real blessings. Allah promises to replace and bless what is spent sincerely for His sake, while stinginess deprives a person of blessing (barakah)."
+    },
+    {
+      "id": "generosity_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "generosity_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Umar رضي الله عنهما said:\n\"Generosity and nobility were constant qualities of the Messenger of Allah ﷺ, and after him, the best people were those who spent the most for the sake of Allah.\"\nSource:\nThis meaning is conveyed in books on Islamic ethics and biographies of the Companions, describing their eagerness to spend their wealth for the pleasure of Allah."
+    },
+    {
+      "id": "generosity_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that true wealth is not measured by the amount of property a person owns. Real wealth is the willingness to use Allah's blessings in the service of goodness. They did not view their wealth as absolute personal ownership but as a trust from Allah."
+    },
+    {
+      "id": "generosity_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"No one should be envied except two people: a person whom Allah has given wealth and who spends it in the cause of truth, and a person whom Allah has given knowledge, who acts upon it and teaches it to others.\"\nSource:\nThis meaning is based on the well-known hadith narrated by Ibn Mas'ud رضي الله عنه (Imam Al-Bukhari and Imam Muslim)."
+    },
+    {
+      "id": "generosity_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe best use of wealth is to spend it seeking the pleasure of Allah. Generosity raises a person's rank before Allah."
+    },
+    {
+      "id": "generosity_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "generosity_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "generosity_scholars_2",
+      "type": "quote",
+      "text": "\"Praiseworthy generosity is spending one's wealth on lawful, beneficial, and worthy causes without extravagance and without stinginess.\""
+    },
+    {
+      "id": "generosity_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim* (his commentary on the hadiths concerning charity and spending)."
+    },
+    {
+      "id": "generosity_scholars_4",
+      "type": "mainText",
+      "text": "These words show that Islam calls for balanced generosity."
+    },
+    {
+      "id": "generosity_scholars_5",
+      "type": "mainText",
+      "text": "A Muslim should be neither miserly nor wasteful."
+    },
+    {
+      "id": "generosity_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "generosity_scholars_7",
+      "type": "quote",
+      "text": "\"Generosity is the fruit of being pleased with Allah, thinking well of Him, and having certainty that all compensation and provision are in His Hand.\""
+    },
+    {
+      "id": "generosity_scholars_8",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about purification of the heart and spiritual development."
+    },
+    {
+      "id": "generosity_scholars_9",
+      "type": "mainText",
+      "text": "These words remind us that a generous person does not fear poverty because he trusts Allah's promise."
+    },
+    {
+      "id": "generosity_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "generosity_simple_1",
+      "type": "mainText",
+      "text": "Generosity (karam, الكرم) is the willingness to voluntarily give part of what Allah has blessed a person with for the sake of goodness and to earn His pleasure."
+    },
+    {
+      "id": "generosity_simple_2",
+      "type": "mainText",
+      "text": "Generosity is not limited to money."
+    },
+    {
+      "id": "generosity_simple_3",
+      "type": "mainText",
+      "text": "A person can be generous by:"
+    },
+    {
+      "id": "generosity_simple_4",
+      "type": "mainText",
+      "text": "helping those in need;"
+    },
+    {
+      "id": "generosity_simple_5",
+      "type": "mainText",
+      "text": "giving his time to others;"
+    },
+    {
+      "id": "generosity_simple_6",
+      "type": "mainText",
+      "text": "sharing beneficial knowledge;"
+    },
+    {
+      "id": "generosity_simple_7",
+      "type": "mainText",
+      "text": "offering kind words and encouragement;"
+    },
+    {
+      "id": "generosity_simple_8",
+      "type": "mainText",
+      "text": "supporting parents and relatives;"
+    },
+    {
+      "id": "generosity_simple_9",
+      "type": "mainText",
+      "text": "forgiving people;"
+    },
+    {
+      "id": "generosity_simple_10",
+      "type": "mainText",
+      "text": "using his wealth for beneficial causes."
+    },
+    {
+      "id": "generosity_simple_11",
+      "type": "mainText",
+      "text": "A generous person:"
+    },
+    {
+      "id": "generosity_simple_12",
+      "type": "mainText",
+      "text": "helps sincerely;"
+    },
+    {
+      "id": "generosity_simple_13",
+      "type": "mainText",
+      "text": "never humiliates those whom he helps;"
+    },
+    {
+      "id": "generosity_simple_14",
+      "type": "mainText",
+      "text": "does not remind people of his favors;"
+    },
+    {
+      "id": "generosity_simple_15",
+      "type": "mainText",
+      "text": "does not seek praise or gratitude;"
+    },
+    {
+      "id": "generosity_simple_16",
+      "type": "mainText",
+      "text": "knows that the true reward comes only from Allah."
+    },
+    {
+      "id": "generosity_simple_17",
+      "type": "mainText",
+      "text": "True generosity comes from the conviction that all wealth belongs to Allah and that a person is only a temporary trustee of His blessings."
+    },
+    {
+      "id": "generosity_simple_18",
+      "type": "mainText",
+      "text": "Imagine a spring of fresh water."
+    },
+    {
+      "id": "generosity_simple_19",
+      "type": "mainText",
+      "text": "The more clean water flows out of it, the fresher and purer the water inside remains."
+    },
+    {
+      "id": "generosity_simple_20",
+      "type": "mainText",
+      "text": "But if the flow is completely blocked, the water becomes stagnant."
+    },
+    {
+      "id": "generosity_simple_21",
+      "type": "mainText",
+      "text": "The human heart works in the same way."
+    },
+    {
+      "id": "generosity_simple_22",
+      "type": "mainText",
+      "text": "When a person shares the blessings Allah has given him, his heart is purified from greed and becomes softer."
+    },
+    {
+      "id": "generosity_simple_23",
+      "type": "mainText",
+      "text": "But when he constantly keeps everything only for himself, greed gradually takes control of his heart."
+    },
+    {
+      "id": "generosity_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "generosity_life_examples",
+      "type": "list",
+      "items": [
+        "The more clean water flows out of it, the fresher and purer the water inside remains.",
+        "But if the flow is completely blocked, the water becomes stagnant.",
+        "When a person shares the blessings Allah has given him, his heart is purified from greed and becomes softer."
+      ]
+    },
+    {
+      "id": "generosity_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "generosity_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"Only wealthy people can be generous.\" No. Generosity depends on the condition of the heart, not on the amount of wealth. Even a kind word, a smile, a helping hand, or a small charity can be an act of generosity."
+    },
+    {
+      "id": "generosity_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"If I give too much, I will become poor.\" No. Allah has promised blessings and replacement for those who spend sincerely for His sake. True generosity does not decrease one's provision; it brings barakah (blessing)."
+    },
+    {
+      "id": "generosity_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"I should only help people who can repay me later.\" No. Generosity for the sake of Allah expects neither gratitude nor worldly benefit. The true reward comes only from Allah."
+    },
+    {
+      "id": "generosity_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"The more I give away, the better—even if my family suffers.\" No. Islam forbids both stinginess and extravagance. Generosity must be balanced and should never deprive one's family of their rightful needs."
+    },
+    {
+      "id": "generosity_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "generosity_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Is it easy for me to share the blessings Allah has given me?",
+        "Do I help people sincerely, or do I expect appreciation?",
+        "Have I developed the habit of giving charity regularly?",
+        "Do I use my time, knowledge, and abilities to benefit others?",
+        "Does greed ever prevent me from doing good?"
+      ]
+    },
+    {
+      "id": "generosity_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "generosity_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Perform at least one act of generosity purely for the sake of Allah: give charity, help someone, devote some of your time to another person, or share beneficial knowledge.",
+        "Give at least one act of charity secretly, so that no one knows about it except Allah.",
+        "Every evening, write in the app one occasion when you showed generosity through your wealth, your time, your knowledge, or your kindness."
+      ]
+    },
+    {
+      "id": "generosity_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "generosity_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Generosity is one of the most beautiful qualities of a Muslim.",
+        "It is expressed not only through wealth but also through time, knowledge, service, and kindness.",
+        "Allah loves those who spend sincerely and wisely for His sake.",
+        "Greed hardens the heart, while generosity purifies it and brings barakah.",
+        "The Messenger of Allah ﷺ was the most generous of all people and remains the perfect example for every Muslim.",
+        "The more generously a person gives for the sake of Allah, the more blessings he receives in this life and the greater his reward will be in the Hereafter."
+      ]
+    }
+  ]
+}

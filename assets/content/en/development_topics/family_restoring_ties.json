@@ -1,0 +1,1026 @@
+{
+  "lessonId": "topic_family_restoring_ties",
+  "title": "Restoring Broken Relationships",
+  "subtitle": "Almost every family experiences hurt feelings, misunderstandings, emotional distance, arguments, or long periods without speaking. Sometimes a person sincerely wants to make things right but does not know where to begin. At other times, one side is willing to reconcile while the other rejects every attempt.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-20"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "family_restoring_ties_1",
+      "type": "section",
+      "title": "Restoring Broken Relationships"
+    },
+    {
+      "id": "family_restoring_ties_2",
+      "type": "section",
+      "title": "Why Is This Topic Important?"
+    },
+    {
+      "id": "family_restoring_ties_3",
+      "type": "introduction",
+      "text": "Almost every family experiences hurt feelings, misunderstandings, emotional distance, arguments, or long periods without speaking. Sometimes a person sincerely wants to make things right but does not know where to begin. At other times, one side is willing to reconcile while the other rejects every attempt."
+    },
+    {
+      "id": "family_restoring_ties_4",
+      "type": "introduction",
+      "text": "Islam does not encourage families to fall apart because of every mistake. At the same time, it does not require people to endure every form of injustice at any cost. Rather, it teaches believers to seek reconciliation whenever it brings goodness, preserves people's dignity, and does not lead to sin or harm."
+    },
+    {
+      "id": "family_restoring_ties_5",
+      "type": "introduction",
+      "text": "Restoring relationships is not merely about ending a conflict. It means cleansing the heart of hatred, striving for justice, correcting one's own mistakes, and seeking the pleasure of Allah."
+    },
+    {
+      "id": "family_restoring_ties_6",
+      "type": "introduction",
+      "text": "In many cases, the very first step toward reconciliation becomes a means through which Allah restores love, trust, and tranquility to a family. Yet even if a relationship is never fully restored, the sincere effort to do what is right is itself an act of worship."
+    },
+    {
+      "id": "family_restoring_ties_7",
+      "type": "section",
+      "title": "What Does It Mean to Restore a Relationship?"
+    },
+    {
+      "id": "family_restoring_ties_8",
+      "type": "mainText",
+      "text": "In Islam, restoring a relationship means striving to re-establish lawful relationships founded upon justice, respect, mercy, and fulfilling one another's rights."
+    },
+    {
+      "id": "family_restoring_ties_9",
+      "type": "mainText",
+      "text": "This may include:"
+    },
+    {
+      "id": "family_restoring_ties_10",
+      "type": "mainText",
+      "text": "ending mutual hostility;"
+    },
+    {
+      "id": "family_restoring_ties_11",
+      "type": "mainText",
+      "text": "resuming communication after a long separation;"
+    },
+    {
+      "id": "family_restoring_ties_12",
+      "type": "mainText",
+      "text": "acknowledging one's own mistakes;"
+    },
+    {
+      "id": "family_restoring_ties_13",
+      "type": "mainText",
+      "text": "offering a sincere apology;"
+    },
+    {
+      "id": "family_restoring_ties_14",
+      "type": "mainText",
+      "text": "making amends for harm that has been caused, where possible;"
+    },
+    {
+      "id": "family_restoring_ties_15",
+      "type": "mainText",
+      "text": "gradually rebuilding trust when there are valid reasons to do so;"
+    },
+    {
+      "id": "family_restoring_ties_16",
+      "type": "mainText",
+      "text": "maintaining family ties even if the former level of closeness no longer exists."
+    },
+    {
+      "id": "family_restoring_ties_17",
+      "type": "mainText",
+      "text": "Sometimes restoring a relationship truly results in a family becoming stronger than before. However, this is not always the case."
+    },
+    {
+      "id": "family_restoring_ties_18",
+      "type": "mainText",
+      "text": "It is important to understand one essential principle of the Islamic approach."
+    },
+    {
+      "id": "family_restoring_ties_19",
+      "type": "mainText",
+      "text": "Reconciliation does not always mean returning to the same level of closeness that once existed."
+    },
+    {
+      "id": "family_restoring_ties_20",
+      "type": "mainText",
+      "text": "If trust has been seriously damaged through repeated lies, betrayal, abuse, humiliation, or ongoing harm, a person may forgive for the sake of Allah, end the hostility, maintain respectful conduct, and at the same time preserve reasonable and safe boundaries."
+    },
+    {
+      "id": "family_restoring_ties_21",
+      "type": "mainText",
+      "text": "There is no contradiction in this."
+    },
+    {
+      "id": "family_restoring_ties_22",
+      "type": "mainText",
+      "text": "Islam distinguishes between several different concepts that people often confuse with one another."
+    },
+    {
+      "id": "family_restoring_ties_23",
+      "type": "mainText",
+      "text": "Forgiveness means letting go of the desire for revenge and striving to purify one's heart for the sake of Allah."
+    },
+    {
+      "id": "family_restoring_ties_24",
+      "type": "mainText",
+      "text": "Reconciliation means ending conflict and striving to live without mutual hostility."
+    },
+    {
+      "id": "family_restoring_ties_25",
+      "type": "mainText",
+      "text": "Rebuilding trust is a gradual process that depends not only on words but also on genuine changes in behavior."
+    },
+    {
+      "id": "family_restoring_ties_26",
+      "type": "mainText",
+      "text": "Safe boundaries are reasonable limits placed on interaction when there is a risk of repeated harm, pressure, or injustice."
+    },
+    {
+      "id": "family_restoring_ties_27",
+      "type": "mainText",
+      "text": "For this reason, it is not appropriate to expect someone to restore complete trust immediately simply because another person has apologized."
+    },
+    {
+      "id": "family_restoring_ties_28",
+      "type": "mainText",
+      "text": "Trust is earned through consistent actions and over time."
+    },
+    {
+      "id": "family_restoring_ties_29",
+      "type": "section",
+      "title": "What Helps Bring About Genuine Reconciliation?"
+    },
+    {
+      "id": "family_restoring_ties_30",
+      "type": "mainText",
+      "text": "True reconciliation rarely begins with changing another person."
+    },
+    {
+      "id": "family_restoring_ties_31",
+      "type": "mainText",
+      "text": "More often, it begins with asking oneself:"
+    },
+    {
+      "id": "family_restoring_ties_32",
+      "type": "mainText",
+      "text": "\"What can I correct within myself today for the sake of Allah?\""
+    },
+    {
+      "id": "family_restoring_ties_33",
+      "type": "mainText",
+      "text": "This is precisely the perspective that Islam nurtures."
+    },
+    {
+      "id": "family_restoring_ties_34",
+      "type": "mainText",
+      "text": "A person is responsible first and foremost for their own words, actions, and intentions."
+    },
+    {
+      "id": "family_restoring_ties_35",
+      "type": "mainText",
+      "text": "If both parties sincerely seek the pleasure of Allah, acknowledge their mistakes, and are willing to abandon arrogance and injustice, the likelihood of restoring the relationship becomes much greater."
+    },
+    {
+      "id": "family_restoring_ties_36",
+      "type": "mainText",
+      "text": "Among the things that are especially helpful are:"
+    },
+    {
+      "id": "family_restoring_ties_37",
+      "type": "mainText",
+      "text": "sincere intention for the sake of Allah rather than winning an argument;"
+    },
+    {
+      "id": "family_restoring_ties_38",
+      "type": "mainText",
+      "text": "acknowledging one's own responsibility;"
+    },
+    {
+      "id": "family_restoring_ties_39",
+      "type": "mainText",
+      "text": "calm conversation without insults or accusations;"
+    },
+    {
+      "id": "family_restoring_ties_40",
+      "type": "mainText",
+      "text": "willingness to listen;"
+    },
+    {
+      "id": "family_restoring_ties_41",
+      "type": "mainText",
+      "text": "keeping promises;"
+    },
+    {
+      "id": "family_restoring_ties_42",
+      "type": "mainText",
+      "text": "patience;"
+    },
+    {
+      "id": "family_restoring_ties_43",
+      "type": "mainText",
+      "text": "continual supplication to Allah."
+    },
+    {
+      "id": "family_restoring_ties_44",
+      "type": "mainText",
+      "text": "At the same time, Islam teaches people to understand the limits of their own responsibility."
+    },
+    {
+      "id": "family_restoring_ties_45",
+      "type": "section",
+      "title": "What Is a Person Responsible For—and What Are They Not Responsible For?"
+    },
+    {
+      "id": "family_restoring_ties_46",
+      "type": "mainText",
+      "text": "Many people spend years tormenting themselves with thoughts such as:"
+    },
+    {
+      "id": "family_restoring_ties_47",
+      "type": "mainText",
+      "text": "\"If the relationship has not been restored, then it must all be my fault.\""
+    },
+    {
+      "id": "family_restoring_ties_48",
+      "type": "mainText",
+      "text": "This is not a correct conclusion."
+    },
+    {
+      "id": "family_restoring_ties_49",
+      "type": "mainText",
+      "text": "Allah does not burden a person with what is beyond their ability."
+    },
+    {
+      "id": "family_restoring_ties_50",
+      "type": "mainText",
+      "text": "Allah, the Exalted, says:"
+    },
+    {
+      "id": "family_restoring_ties_51",
+      "type": "mainText",
+      "text": "\"Allah does not burden any soul beyond its capacity.\""
+    },
+    {
+      "id": "family_restoring_ties_52",
+      "type": "mainText",
+      "text": "(Surah Al-Baqarah, 2:286)"
+    },
+    {
+      "id": "family_restoring_ties_53",
+      "type": "mainText",
+      "text": "A person is responsible for:"
+    },
+    {
+      "id": "family_restoring_ties_54",
+      "type": "mainText",
+      "text": "correcting their own mistakes;"
+    },
+    {
+      "id": "family_restoring_ties_55",
+      "type": "mainText",
+      "text": "abandoning injustice;"
+    },
+    {
+      "id": "family_restoring_ties_56",
+      "type": "mainText",
+      "text": "making lawful efforts toward reconciliation;"
+    },
+    {
+      "id": "family_restoring_ties_57",
+      "type": "mainText",
+      "text": "fulfilling the rights of relatives;"
+    },
+    {
+      "id": "family_restoring_ties_58",
+      "type": "mainText",
+      "text": "maintaining good character."
+    },
+    {
+      "id": "family_restoring_ties_59",
+      "type": "mainText",
+      "text": "However, no one can force another person to forgive, to change, or to desire reconciliation."
+    },
+    {
+      "id": "family_restoring_ties_60",
+      "type": "mainText",
+      "text": "Sometimes a person has done everything within their power, yet the other party continues to reject every effort toward reconciliation."
+    },
+    {
+      "id": "family_restoring_ties_61",
+      "type": "mainText",
+      "text": "In such situations, the believer continues to observe lawful boundaries, does not respond to injustice with injustice, and entrusts people's hearts to Allah."
+    },
+    {
+      "id": "family_restoring_ties_62",
+      "type": "section",
+      "title": "Islam and Cultural Pressure"
+    },
+    {
+      "id": "family_restoring_ties_63",
+      "type": "mainText",
+      "text": "In many societies people hear statements such as:"
+    },
+    {
+      "id": "family_restoring_ties_64",
+      "type": "mainText",
+      "text": "\"This is your family—you should endure everything.\""
+    },
+    {
+      "id": "family_restoring_ties_65",
+      "type": "mainText",
+      "text": "\"You should never refuse your relatives.\""
+    },
+    {
+      "id": "family_restoring_ties_66",
+      "type": "mainText",
+      "text": "\"If they humiliate you, stay silent for the family's sake.\""
+    },
+    {
+      "id": "family_restoring_ties_67",
+      "type": "mainText",
+      "text": "\"If people constantly take advantage of you, you should tolerate that as well.\""
+    },
+    {
+      "id": "family_restoring_ties_68",
+      "type": "mainText",
+      "text": "Such statements do not always reflect the teachings of Islam."
+    },
+    {
+      "id": "family_restoring_ties_69",
+      "type": "mainText",
+      "text": "Islam certainly encourages patience, forgiveness, and maintaining family ties."
+    },
+    {
+      "id": "family_restoring_ties_70",
+      "type": "mainText",
+      "text": "However, it does not permit anyone to justify:"
+    },
+    {
+      "id": "family_restoring_ties_71",
+      "type": "mainText",
+      "text": "abuse;"
+    },
+    {
+      "id": "family_restoring_ties_72",
+      "type": "mainText",
+      "text": "cruelty;"
+    },
+    {
+      "id": "family_restoring_ties_73",
+      "type": "mainText",
+      "text": "continual humiliation;"
+    },
+    {
+      "id": "family_restoring_ties_74",
+      "type": "mainText",
+      "text": "forcing someone into sin;"
+    },
+    {
+      "id": "family_restoring_ties_75",
+      "type": "mainText",
+      "text": "injustice;"
+    },
+    {
+      "id": "family_restoring_ties_76",
+      "type": "mainText",
+      "text": "psychological manipulation or abuse;"
+    },
+    {
+      "id": "family_restoring_ties_77",
+      "type": "mainText",
+      "text": "dangerous behavior."
+    },
+    {
+      "id": "family_restoring_ties_78",
+      "type": "mainText",
+      "text": "Allah, the Exalted, says:"
+    },
+    {
+      "id": "family_restoring_ties_79",
+      "type": "mainText",
+      "text": "\"Cooperate with one another in righteousness and piety, and do not cooperate in sin and transgression.\""
+    },
+    {
+      "id": "family_restoring_ties_80",
+      "type": "mainText",
+      "text": "(Surah Al-Ma'idah, 5:2)"
+    },
+    {
+      "id": "family_restoring_ties_81",
+      "type": "mainText",
+      "text": "Therefore, striving for reconciliation never means agreeing to sin or accepting ongoing harm to oneself or others."
+    },
+    {
+      "id": "family_restoring_ties_82",
+      "type": "mainText",
+      "text": "If a conflict involves physical abuse, serious threats, severe psychological harm, legal issues, or other dangerous circumstances, a person should consult a trustworthy and knowledgeable Islamic scholar while also seeking help from appropriately qualified professionals—such as physicians, psychologists, or legal experts—whenever needed."
+    },
+    {
+      "id": "family_restoring_ties_83",
+      "type": "mainText",
+      "text": "This approach does not contradict reliance upon Allah (tawakkul). Rather, it is part of taking the lawful means that Allah has permitted."
+    },
+    {
+      "id": "family_restoring_ties_84",
+      "type": "section",
+      "title": "Why Is Restoring Relationships Important for a Believer?"
+    },
+    {
+      "id": "family_restoring_ties_85",
+      "type": "mainText",
+      "text": "Family relationships hold a special place in Islam."
+    },
+    {
+      "id": "family_restoring_ties_86",
+      "type": "mainText",
+      "text": "In many cases, a person's true character is revealed most clearly within the home."
+    },
+    {
+      "id": "family_restoring_ties_87",
+      "type": "mainText",
+      "text": "Someone may be polite to strangers while causing pain to those closest to them."
+    },
+    {
+      "id": "family_restoring_ties_88",
+      "type": "mainText",
+      "text": "For this reason, improving family relationships is part of purifying the soul."
+    },
+    {
+      "id": "family_restoring_ties_89",
+      "type": "mainText",
+      "text": "When a person learns to acknowledge their mistakes, control their anger, forgive, ask forgiveness, uphold justice, and preserve the dignity of others, their faith becomes stronger and their character improves."
+    },
+    {
+      "id": "family_restoring_ties_90",
+      "type": "mainText",
+      "text": "Allah, the Exalted, says:"
+    },
+    {
+      "id": "family_restoring_ties_91",
+      "type": "mainText",
+      "text": "\"Indeed, the believers are but brothers, so make peace between your brothers and fear Allah so that you may receive mercy.\""
+    },
+    {
+      "id": "family_restoring_ties_92",
+      "type": "mainText",
+      "text": "(Surah Al-Hujurat, 49:10)"
+    },
+    {
+      "id": "family_restoring_ties_93",
+      "type": "mainText",
+      "text": "Although this verse primarily speaks about believers in general, its meaning is especially important within family relationships, since the family is the first environment in which a person should strive for peace and justice."
+    },
+    {
+      "id": "family_restoring_ties_94",
+      "type": "mainText",
+      "text": "Allah also says:"
+    },
+    {
+      "id": "family_restoring_ties_95",
+      "type": "mainText",
+      "text": "\"There is no good in much of their private conversation except for those who encourage charity, what is right, or reconciliation between people.\""
+    },
+    {
+      "id": "family_restoring_ties_96",
+      "type": "mainText",
+      "text": "(Surah An-Nisa', 4:114)"
+    },
+    {
+      "id": "family_restoring_ties_97",
+      "type": "mainText",
+      "text": "This verse demonstrates the great virtue of striving to bring about reconciliation."
+    },
+    {
+      "id": "family_restoring_ties_98",
+      "type": "mainText",
+      "text": "However, reconciliation must be founded upon truth and justice—not upon concealing injustice or forcing one party into silence."
+    },
+    {
+      "id": "family_restoring_ties_99",
+      "type": "section",
+      "title": "What Did the Messenger of Allah ﷺ Teach?"
+    },
+    {
+      "id": "family_restoring_ties_100",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ said:\n\"Shall I not tell you of something that is better in rank than fasting, prayer, and charity?\" They said, \"Certainly.\" He said, \"Reconciling people with one another. For corrupting relationships between people is destructive.\"\n(Sunan Abu Dawud, no. 4919; Jami' at-Tirmidhi, no. 2509. The hadith is authentic.)",
+      "_closed": true
+    },
+    {
+      "id": "family_restoring_ties_101",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ also said:\n\"It is not permissible for a Muslim to shun his brother for more than three days.\"\n(Sahih al-Bukhari, no. 6077; Sahih Muslim, no. 2560)",
+      "_closed": true
+    },
+    {
+      "id": "family_restoring_ties_102",
+      "type": "mainText",
+      "text": "This hadith shows that a believer should not make estrangement their normal state without a valid reason."
+    },
+    {
+      "id": "family_restoring_ties_103",
+      "type": "mainText",
+      "text": "At the same time, resuming communication does not mean that a person is required to abandon reasonable caution when there are genuine reasons to fear repeated harm."
+    },
+    {
+      "id": "family_restoring_ties_104",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ also said:\n\"The strong person is not the one who defeats others in wrestling. Rather, the truly strong person is the one who controls himself when angry.\"\n(Sahih al-Bukhari, no. 6114; Sahih Muslim, no. 2609)",
+      "_closed": true
+    },
+    {
+      "id": "family_restoring_ties_105",
+      "type": "mainText",
+      "text": "Many family conflicts begin precisely at the moment a person loses control of their anger."
+    },
+    {
+      "id": "family_restoring_ties_106",
+      "type": "mainText",
+      "text": "For this reason, the path to restoring relationships often begins not with changing someone else, but with overcoming one's own lower self for the sake of Allah."
+    },
+    {
+      "id": "family_restoring_ties_107",
+      "type": "section",
+      "title": "The Approach of the Messenger of Allah ﷺ, His Family, and the Companions"
+    },
+    {
+      "id": "family_restoring_ties_108",
+      "type": "mainText",
+      "text": "The life of the Messenger of Allah ﷺ shows that he consistently sought to reconcile people, forgave personal offenses, and did not repay evil with evil when it concerned his own rights. However, he never excused injustice or crossed the limits established by Allah."
+    },
+    {
+      "id": "family_restoring_ties_109",
+      "type": "mainText",
+      "text": "Whenever disagreements arose between people, he sought to remove the causes of conflict and reminded them of taqwa, justice, and brotherhood, rather than fueling mutual accusations."
+    },
+    {
+      "id": "family_restoring_ties_110",
+      "type": "mainText",
+      "text": "Allah, the Exalted, says:"
+    },
+    {
+      "id": "family_restoring_ties_111",
+      "type": "mainText",
+      "text": "\"If two groups of the believers fight one another, then make peace between them. But if one of them transgresses against the other, then fight the one that transgresses until it returns to the command of Allah. Then, if it returns, reconcile them with justice and act fairly. Indeed, Allah loves those who act justly.\""
+    },
+    {
+      "id": "family_restoring_ties_112",
+      "type": "mainText",
+      "text": "(Surah Al-Hujurat, 49:9)"
+    },
+    {
+      "id": "family_restoring_ties_113",
+      "type": "mainText",
+      "text": "This verse establishes an important principle: Islam calls for reconciliation, but not at the cost of concealing injustice. Peace must be founded upon justice."
+    },
+    {
+      "id": "family_restoring_ties_114",
+      "type": "mainText",
+      "text": "The Messenger of Allah ﷺ also said:"
+    },
+    {
+      "id": "family_restoring_ties_115",
+      "type": "mainText",
+      "text": "\"It is not permissible for a Muslim to shun his brother for more than three days. The better of the two is the one who greets the other first.\""
+    },
+    {
+      "id": "family_restoring_ties_116",
+      "type": "mainText",
+      "text": "(Sahih al-Bukhari, no. 6077; Sahih Muslim, no. 2560)"
+    },
+    {
+      "id": "family_restoring_ties_117",
+      "type": "mainText",
+      "text": "This hadith highlights the virtue of the person who takes the first step toward ending hostility, even when doing so is emotionally difficult."
+    },
+    {
+      "id": "family_restoring_ties_118",
+      "type": "mainText",
+      "text": "The Companions likewise strove to preserve the unity of the Muslims, acknowledged their own mistakes, and never considered it humiliating to apologize or restore damaged relationships."
+    },
+    {
+      "id": "family_restoring_ties_119",
+      "type": "mainText",
+      "text": "When explaining these texts, scholars have pointed out that Islam encourages a person to begin repairing relationships themselves rather than waiting for others to change. At the same time, they explain that maintaining family ties does not mean accepting sin, enduring continual harm, or abandoning necessary safety measures. These conclusions are based upon the Qur'an and the authentic Sunnah."
+    },
+    {
+      "id": "family_restoring_ties_120",
+      "type": "section",
+      "title": "The Path Toward Restoring Relationships"
+    },
+    {
+      "id": "family_restoring_ties_121",
+      "type": "mainText",
+      "text": "People often try to resolve conflicts too quickly."
+    },
+    {
+      "id": "family_restoring_ties_122",
+      "type": "mainText",
+      "text": "They begin difficult conversations while still overwhelmed by anger, hurt, and the desire to prove themselves right. In such a state, even the right words rarely produce good results."
+    },
+    {
+      "id": "family_restoring_ties_123",
+      "type": "mainText",
+      "text": "For this reason, the first step is to regain calm."
+    },
+    {
+      "id": "family_restoring_ties_124",
+      "type": "mainText",
+      "text": "Sometimes it is better to wait for a while, perform wudu', pray, turn to Allah in supplication, and only then return to the conversation."
+    },
+    {
+      "id": "family_restoring_ties_125",
+      "type": "mainText",
+      "text": "After that, it is beneficial to examine oneself honestly."
+    },
+    {
+      "id": "family_restoring_ties_126",
+      "type": "mainText",
+      "text": "Even if most of the fault lies with the other person, it is worth asking:"
+    },
+    {
+      "id": "family_restoring_ties_127",
+      "type": "mainText",
+      "text": "\"What is my share of responsibility in this situation?\""
+    },
+    {
+      "id": "family_restoring_ties_128",
+      "type": "mainText",
+      "text": "Perhaps it was harsh words."
+    },
+    {
+      "id": "family_restoring_ties_129",
+      "type": "mainText",
+      "text": "Perhaps silence."
+    },
+    {
+      "id": "family_restoring_ties_130",
+      "type": "mainText",
+      "text": "Perhaps a broken promise."
+    },
+    {
+      "id": "family_restoring_ties_131",
+      "type": "mainText",
+      "text": "Perhaps arrogance."
+    },
+    {
+      "id": "family_restoring_ties_132",
+      "type": "mainText",
+      "text": "Perhaps a lack of consideration for the other person's feelings."
+    },
+    {
+      "id": "family_restoring_ties_133",
+      "type": "mainText",
+      "text": "Acknowledging one's own mistakes is not a sign of weakness."
+    },
+    {
+      "id": "family_restoring_ties_134",
+      "type": "mainText",
+      "text": "Rather, it is a sign of maturity and taqwa."
+    },
+    {
+      "id": "family_restoring_ties_135",
+      "type": "mainText",
+      "text": "If a mistake has truly been made, the next step is to offer a sincere apology."
+    },
+    {
+      "id": "family_restoring_ties_136",
+      "type": "mainText",
+      "text": "A genuine apology does not shift responsibility onto someone else."
+    },
+    {
+      "id": "family_restoring_ties_137",
+      "type": "mainText",
+      "text": "It is not enough to say:"
+    },
+    {
+      "id": "family_restoring_ties_138",
+      "type": "mainText",
+      "text": "\"I'm sorry that you were offended.\""
+    },
+    {
+      "id": "family_restoring_ties_139",
+      "type": "mainText",
+      "text": "It is better to say:"
+    },
+    {
+      "id": "family_restoring_ties_140",
+      "type": "mainText",
+      "text": "\"I acted wrongly. Please forgive me.\""
+    },
+    {
+      "id": "family_restoring_ties_141",
+      "type": "mainText",
+      "text": "If financial harm has been caused, someone's rights have been violated, or property has been damaged, every reasonable effort should be made to make restitution."
+    },
+    {
+      "id": "family_restoring_ties_142",
+      "type": "mainText",
+      "text": "If someone has been slandered, humiliated, or falsely accused, one should strive to correct the consequences as much as possible through lawful means."
+    },
+    {
+      "id": "family_restoring_ties_143",
+      "type": "mainText",
+      "text": "Only then is it time for a calm conversation."
+    },
+    {
+      "id": "family_restoring_ties_144",
+      "type": "mainText",
+      "text": "It is better to speak about one's own feelings and actions than to list the other person's faults."
+    },
+    {
+      "id": "family_restoring_ties_145",
+      "type": "mainText",
+      "text": "The goal of the conversation should be to find a solution, not a winner."
+    },
+    {
+      "id": "family_restoring_ties_146",
+      "type": "mainText",
+      "text": "If the two parties cannot reach an agreement themselves, Islam permits seeking the help of a just mediator whom both sides trust."
+    },
+    {
+      "id": "family_restoring_ties_147",
+      "type": "mainText",
+      "text": "Sometimes the calm perspective of a third party helps people truly hear one another without mutual accusations."
+    },
+    {
+      "id": "family_restoring_ties_148",
+      "type": "mainText",
+      "text": "If the relationship begins to improve gradually, one should not expect trust to be fully restored immediately."
+    },
+    {
+      "id": "family_restoring_ties_149",
+      "type": "mainText",
+      "text": "Trust is rebuilt gradually."
+    },
+    {
+      "id": "family_restoring_ties_150",
+      "type": "mainText",
+      "text": "It grows through repeated good actions, honesty, keeping promises, and consistent behavior."
+    },
+    {
+      "id": "family_restoring_ties_151",
+      "type": "mainText",
+      "text": "Therefore, someone who has seriously broken trust should not demand:"
+    },
+    {
+      "id": "family_restoring_ties_152",
+      "type": "mainText",
+      "text": "\"You have to trust me completely again right now.\""
+    },
+    {
+      "id": "family_restoring_ties_153",
+      "type": "mainText",
+      "text": "Likewise, the other party should not continually remind the person of past mistakes if they have sincerely repented and are genuinely changing."
+    },
+    {
+      "id": "family_restoring_ties_154",
+      "type": "mainText",
+      "text": "However, if harmful behavior continues to be repeated, a person has the right to maintain reasonable boundaries."
+    },
+    {
+      "id": "family_restoring_ties_155",
+      "type": "mainText",
+      "text": "Such boundaries may concern the frequency of contact, shared financial matters, entrusting property, visits, or any other situations where there is a genuine risk of further harm."
+    },
+    {
+      "id": "family_restoring_ties_156",
+      "type": "mainText",
+      "text": "These measures do not necessarily indicate hostility."
+    },
+    {
+      "id": "family_restoring_ties_157",
+      "type": "mainText",
+      "text": "Sometimes they are precisely what prevents new conflicts and allows at least a respectful relationship to continue."
+    },
+    {
+      "id": "family_restoring_ties_158",
+      "type": "section",
+      "title": "Practical Examples"
+    },
+    {
+      "id": "family_restoring_ties_159",
+      "type": "mainText",
+      "text": "Two brothers quarreled over an inheritance."
+    },
+    {
+      "id": "family_restoring_ties_160",
+      "type": "mainText",
+      "text": "Several months later, one of them realized that he had spoken unjustly. He apologized, admitted his mistake, and stopped insulting his brother."
+    },
+    {
+      "id": "family_restoring_ties_161",
+      "type": "mainText",
+      "text": "The other brother, however, was not yet able to forgive him completely."
+    },
+    {
+      "id": "family_restoring_ties_162",
+      "type": "mainText",
+      "text": "In this situation, the first brother continues fulfilling his duties toward his relative, does not respond to harshness with harshness, and leaves the outcome to Allah. He cannot force another person's heart to change."
+    },
+    {
+      "id": "family_restoring_ties_163",
+      "type": "mainText",
+      "text": "A woman endured continual humiliation from one of her relatives for many years."
+    },
+    {
+      "id": "family_restoring_ties_164",
+      "type": "mainText",
+      "text": "Eventually, that relative apologized."
+    },
+    {
+      "id": "family_restoring_ties_165",
+      "type": "mainText",
+      "text": "She forgave for the sake of Allah, let go of her resentment, but decided for the time being to limit contact and avoid being alone with that person because trust had not yet been restored."
+    },
+    {
+      "id": "family_restoring_ties_166",
+      "type": "mainText",
+      "text": "Such a decision may be wise when there is a well-founded risk of repeated harm."
+    },
+    {
+      "id": "family_restoring_ties_167",
+      "type": "mainText",
+      "text": "A husband repeatedly promised to change his behavior, yet continued returning to the same actions that destroyed trust within the family."
+    },
+    {
+      "id": "family_restoring_ties_168",
+      "type": "mainText",
+      "text": "In such a situation, words alone are not enough."
+    },
+    {
+      "id": "family_restoring_ties_169",
+      "type": "mainText",
+      "text": "Trust is restored only when lasting change is demonstrated consistently over time."
+    },
+    {
+      "id": "family_restoring_ties_170",
+      "type": "mainText",
+      "text": "If a family situation involves physical abuse, serious threats, dangerous stalking, severe psychological abuse, or other forms of unsafe behavior, protecting one's own safety and the safety of one's children is of great importance."
+    },
+    {
+      "id": "family_restoring_ties_171",
+      "type": "mainText",
+      "text": "In such circumstances, a person should consult a trustworthy and knowledgeable Islamic scholar while also seeking assistance from appropriately qualified professionals—such as physicians, psychologists, legal experts, or the relevant authorities—whenever the situation requires it."
+    },
+    {
+      "id": "family_restoring_ties_172",
+      "type": "mainText",
+      "text": "Striving for reconciliation never means remaining in danger."
+    },
+    {
+      "id": "family_restoring_ties_173",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "family_restoring_ties_174",
+      "type": "mainText",
+      "text": "Among the most common mistakes are:"
+    },
+    {
+      "id": "family_restoring_ties_175",
+      "type": "mainText",
+      "text": "expecting only the other person to change;"
+    },
+    {
+      "id": "family_restoring_ties_176",
+      "type": "mainText",
+      "text": "demanding complete trust immediately after a single apology;"
+    },
+    {
+      "id": "family_restoring_ties_177",
+      "type": "mainText",
+      "text": "continually reminding someone of past mistakes after they have sincerely repented;"
+    },
+    {
+      "id": "family_restoring_ties_178",
+      "type": "mainText",
+      "text": "trying to win an argument instead of seeking the truth;"
+    },
+    {
+      "id": "family_restoring_ties_179",
+      "type": "mainText",
+      "text": "manipulating another person's sense of guilt by saying, \"If you were a good Muslim, you would endure everything\";"
+    },
+    {
+      "id": "family_restoring_ties_180",
+      "type": "mainText",
+      "text": "justifying injustice in the name of preserving the family;"
+    },
+    {
+      "id": "family_restoring_ties_181",
+      "type": "mainText",
+      "text": "confusing forgiveness with the obligation to trust unconditionally again;"
+    },
+    {
+      "id": "family_restoring_ties_182",
+      "type": "mainText",
+      "text": "involving large numbers of relatives in a conflict unnecessarily;"
+    },
+    {
+      "id": "family_restoring_ties_183",
+      "type": "mainText",
+      "text": "exposing family secrets and humiliating another person in front of others."
+    },
+    {
+      "id": "family_restoring_ties_184",
+      "type": "section",
+      "title": "Questions for Self-Reflection"
+    },
+    {
+      "id": "family_restoring_ties_185",
+      "type": "questions",
+      "title": "Questions for Self-Reflection",
+      "items": [
+        "When conflict arises between us, do I think first about my responsibilities before Allah, or only about my own hurt feelings?",
+        "Am I able to acknowledge my own mistakes without making excuses?",
+        "Am I expecting from others what I am unwilling to do myself?",
+        "Am I confusing forgiveness with the obligation to trust someone unconditionally again?",
+        "Am I using \"principles\" to justify my own stubbornness?",
+        "Am I using religious texts to pressure another person instead of first correcting myself?",
+        "Am I violating reasonable and lawful boundaries because I fear people's criticism?"
+      ]
+    },
+    {
+      "id": "family_restoring_ties_186",
+      "type": "section",
+      "title": "One-Week Practice"
+    },
+    {
+      "id": "family_restoring_ties_187",
+      "type": "practice",
+      "title": "One-Week Practice",
+      "text": "During this week, try to practice the following:",
+      "items": [
+        "Before every difficult conversation, ask yourself: \"Am I trying to prove that I am right, or am I trying to draw closer to the pleasure of Allah?\"",
+        "If you recognize your own mistake, do not delay offering a sincere apology.",
+        "Every evening, reflect on one conversation you had with your family and ask yourself whether your words were just, calm, and respectful.",
+        "If your relationship with someone remains strained, take at least one lawful step toward goodness: greet them first, respond politely, make sincere du'a for them, or refrain from responding to harshness with harshness for the sake of Allah.",
+        "Every day ask Allah to purify your heart from arrogance, hatred, and the desire for revenge, and to grant you wisdom, justice, and the ability to act in ways that please Him."
+      ]
+    },
+    {
+      "id": "family_restoring_ties_188",
+      "type": "section",
+      "title": "Conclusion"
+    },
+    {
+      "id": "family_restoring_ties_189",
+      "type": "mainText",
+      "text": "Restoring relationships is neither an attempt to recover the past at any cost nor an obligation to endure injustice. It is a path to Allah through purifying one's heart, correcting one's own actions, fulfilling people's rights, and striving for peace as far as possible without violating the religion or exposing oneself or others to harm."
+    },
+    {
+      "id": "family_restoring_ties_190",
+      "type": "mainText",
+      "text": "Sometimes relationships are fully restored."
+    },
+    {
+      "id": "family_restoring_ties_191",
+      "type": "mainText",
+      "text": "Sometimes only respectful interaction and reasonable boundaries remain."
+    },
+    {
+      "id": "family_restoring_ties_192",
+      "type": "mainText",
+      "text": "Sometimes the other person refuses every attempt at reconciliation."
+    },
+    {
+      "id": "family_restoring_ties_193",
+      "type": "mainText",
+      "text": "In every one of these situations, the believer remains responsible for their own words, intentions, and actions, placing their hope not primarily in changing other people, but in the reward of Allah."
+    },
+    {
+      "id": "family_restoring_ties_194",
+      "type": "mainText",
+      "text": "If a person sincerely strives for justice, exercises patience, observes lawful boundaries, and does everything within their ability for the sake of Allah's pleasure, then even if the outcome is not what they hoped for, their efforts will never be lost before the Lord of all the worlds."
+    }
+  ]
+}

@@ -1,0 +1,610 @@
+{
+  "lessonId": "topic_character_respect_elders",
+  "title": "Respect for Elders",
+  "subtitle": "Respecting elders means treating them with honor, kindness, and patience; a believer values their life experience and shows them dignity for Allah's pleasure.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Isra 17:23-24; Luqman 31:14",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sunan at-Tirmidhi; Sunan Abu Dawud",
+      "reference": "At-Tirmidhi 1921; Abu Dawud 4843",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn Hajar",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "respect_elders_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "respect_elders_why_1",
+      "type": "introduction",
+      "text": "Imagine two young people."
+    },
+    {
+      "id": "respect_elders_why_2",
+      "type": "introduction",
+      "text": "The first believes that respecting elders is no longer very important."
+    },
+    {
+      "id": "respect_elders_why_3",
+      "type": "introduction",
+      "text": "He interrupts his parents and older people, speaks to them harshly, rarely values their opinions, and does not think they deserve special respect."
+    },
+    {
+      "id": "respect_elders_why_4",
+      "type": "introduction",
+      "text": "When an elder corrects him, he becomes irritated and responds rudely."
+    },
+    {
+      "id": "respect_elders_why_5",
+      "type": "introduction",
+      "text": "Over time, such a person loses the blessing in his relationships with others."
+    },
+    {
+      "id": "respect_elders_why_6",
+      "type": "introduction",
+      "text": "He finds it difficult to accept advice and learn from those who possess life experience."
+    },
+    {
+      "id": "respect_elders_why_7",
+      "type": "introduction",
+      "text": "The second young person may also disagree with older people from time to time."
+    },
+    {
+      "id": "respect_elders_why_8",
+      "type": "introduction",
+      "text": "However, he continues to treat them with respect."
+    },
+    {
+      "id": "respect_elders_why_9",
+      "type": "introduction",
+      "text": "He listens attentively, does not raise his voice, speaks politely, and shows honor even when he has a different opinion."
+    },
+    {
+      "id": "respect_elders_why_10",
+      "type": "introduction",
+      "text": "He understands that age brings experience and that respecting elders is part of good character and proper upbringing."
+    },
+    {
+      "id": "respect_elders_why_11",
+      "type": "introduction",
+      "text": "As time passes, such a person earns people's love, trust, and sincere prayers."
+    },
+    {
+      "id": "respect_elders_why_12",
+      "type": "introduction",
+      "text": "Which of these two people will receive greater respect from others?"
+    },
+    {
+      "id": "respect_elders_why_13",
+      "type": "introduction",
+      "text": "To whom will Allah grant more blessing in knowledge, relationships, and life?"
+    },
+    {
+      "id": "respect_elders_why_14",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "respect_elders_why_15",
+      "type": "introduction",
+      "text": "Respect for elders is one of the signs of noble character, humility, and proper Islamic upbringing."
+    },
+    {
+      "id": "respect_elders_why_16",
+      "type": "introduction",
+      "text": "Respect strengthens families, unites generations, and creates an atmosphere of mutual trust."
+    },
+    {
+      "id": "respect_elders_why_17",
+      "type": "introduction",
+      "text": "Disrespect, on the other hand, destroys relationships, breeds arrogance, and deprives a person of many blessings."
+    },
+    {
+      "id": "respect_elders_why_18",
+      "type": "introduction",
+      "text": "Very often, the real problem is not the difference in age but the lack of respect."
+    },
+    {
+      "id": "respect_elders_why_19",
+      "type": "introduction",
+      "text": "Even if an older person makes a mistake, this never gives anyone the right to behave rudely or humiliate them."
+    },
+    {
+      "id": "respect_elders_why_20",
+      "type": "introduction",
+      "text": "All of the Prophets honored their elders and taught their followers noble manners."
+    },
+    {
+      "id": "respect_elders_why_21",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "respect_elders_why_22",
+      "type": "introduction",
+      "text": "He honored elderly people, cared for them, and taught Muslims to treat them with respect and compassion."
+    },
+    {
+      "id": "respect_elders_why_23",
+      "type": "introduction",
+      "text": "That is why Islam nurtures believers who respect their elders not out of fear or personal benefit, but for the sake of Allah's pleasure and obedience to His commands."
+    },
+    {
+      "id": "respect_elders_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why respecting elders is a duty of every well-mannered Muslim;",
+        "how the Qur'an and the Sunnah teach us to treat elderly people;",
+        "the common mistakes that destroy respectful relationships between generations;",
+        "how to show respect without losing your own dignity;",
+        "how to treat elders in a way that earns the pleasure of Allah."
+      ]
+    },
+    {
+      "id": "respect_elders_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "respect_elders_main_1",
+      "type": "mainText",
+      "text": "Respecting elders means treating them with honor, kindness, patience, and good manners, valuing their life experience, observing their rights, and showing them dignity for the sake of Allah's pleasure."
+    },
+    {
+      "id": "respect_elders_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "respect_elders_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Your Lord has decreed that you worship none but Him and that you show kindness to your parents. If one or both of them reach old age with you, do not even say to them, 'Uff,' nor rebuke them, but speak to them with gracious words.\"\nSurah Al-Isra, 17:23."
+    },
+    {
+      "id": "respect_elders_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nEven the slightest expression of disrespect toward elderly parents is forbidden. A believer must always speak to elders with respect and gentleness."
+    },
+    {
+      "id": "respect_elders_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Lower to them the wing of humility out of mercy and say: 'My Lord, have mercy upon them as they raised me when I was small.'\"\nSurah Al-Isra, 17:24."
+    },
+    {
+      "id": "respect_elders_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nRespect for parents should be shown not only through words but also through humility, care, and sincere supplication for them."
+    },
+    {
+      "id": "respect_elders_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"We have commanded man to be good to his parents.\"\nSurah Luqman, 31:14."
+    },
+    {
+      "id": "respect_elders_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nKindness toward parents is one of the greatest duties of every Muslim."
+    },
+    {
+      "id": "respect_elders_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "respect_elders_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Amr رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"He is not one of us who does not show mercy to our young and respect to our elders.\"\nNarrated by:\nImam At-Tirmidhi, Sunan, Hadith No. 1921."
+    },
+    {
+      "id": "respect_elders_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nRespect for elders is an essential part of Islamic character."
+    },
+    {
+      "id": "respect_elders_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Musa Al-Ash'ari رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Indeed, part of honoring Allah is showing respect to an elderly Muslim...\"\nNarrated by:\nImam Abu Dawud, Sunan, Hadith No. 4843."
+    },
+    {
+      "id": "respect_elders_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nBy honoring elderly people, a believer is honoring what Allah Himself has honored."
+    },
+    {
+      "id": "respect_elders_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "respect_elders_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Umar رضي الله عنه said:\n\"Part of honoring Allah is showing respect to an elderly Muslim.\"\nSource:\nThis understanding is based on the teachings of the Messenger of Allah ﷺ and was transmitted by the Companions in matters of Islamic character and etiquette."
+    },
+    {
+      "id": "respect_elders_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions did not view respect for elderly people as merely good manners. They understood it as an act of worship that brings a believer closer to the pleasure of Allah."
+    },
+    {
+      "id": "respect_elders_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Abbas رضي الله عنه said:\n\"Blessing is found with your elders.\"\nSource:\nThis is a well-known saying of Ibn Abbas رضي الله عنه recorded in books on Islamic ethics."
+    },
+    {
+      "id": "respect_elders_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nElderly people possess life experience, wisdom, and are often a source of blessing for families and communities. Therefore, respecting them benefits not only them but also the one who shows them respect."
+    },
+    {
+      "id": "respect_elders_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "respect_elders_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "respect_elders_scholars_2",
+      "type": "quote",
+      "text": "\"It is from the Sunnah to show respect to those who are older in age, greater in knowledge, and higher in virtue.\""
+    },
+    {
+      "id": "respect_elders_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim.*"
+    },
+    {
+      "id": "respect_elders_scholars_4",
+      "type": "mainText",
+      "text": "These words show that respect is an essential part of Islamic etiquette and noble character."
+    },
+    {
+      "id": "respect_elders_scholars_5",
+      "type": "mainText",
+      "text": "Imam Ibn Hajar رحمه الله wrote:"
+    },
+    {
+      "id": "respect_elders_scholars_6",
+      "type": "quote",
+      "text": "\"Honoring elders strengthens love, mutual respect, and unity among Muslims.\""
+    },
+    {
+      "id": "respect_elders_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Fath Al-Bari.*"
+    },
+    {
+      "id": "respect_elders_scholars_8",
+      "type": "mainText",
+      "text": "These words remind us that respect connects generations and strengthens the Muslim community."
+    },
+    {
+      "id": "respect_elders_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "respect_elders_simple_1",
+      "type": "mainText",
+      "text": "In Islam, respecting elders is part of respecting the order established by Allah."
+    },
+    {
+      "id": "respect_elders_simple_2",
+      "type": "mainText",
+      "text": "A person's age deserves honor."
+    },
+    {
+      "id": "respect_elders_simple_3",
+      "type": "mainText",
+      "text": "Someone who has lived many years, endured many hardships, and gained valuable experience and wisdom deserves respectful treatment."
+    },
+    {
+      "id": "respect_elders_simple_4",
+      "type": "mainText",
+      "text": "Respect does not mean believing that an older person is always correct."
+    },
+    {
+      "id": "respect_elders_simple_5",
+      "type": "mainText",
+      "text": "Every human being can make mistakes."
+    },
+    {
+      "id": "respect_elders_simple_6",
+      "type": "mainText",
+      "text": "However, even when it is necessary to disagree, it should be done calmly, politely, and while preserving the other person's dignity."
+    },
+    {
+      "id": "respect_elders_simple_7",
+      "type": "mainText",
+      "text": "Parents hold a unique and honored position in Islam."
+    },
+    {
+      "id": "respect_elders_simple_8",
+      "type": "mainText",
+      "text": "After worshipping Allah alone, kindness toward one's parents is among the greatest obligations of a believer."
+    },
+    {
+      "id": "respect_elders_simple_9",
+      "type": "mainText",
+      "text": "However, respect is not limited to parents."
+    },
+    {
+      "id": "respect_elders_simple_10",
+      "type": "mainText",
+      "text": "It also extends to elderly people, teachers, relatives, and everyone who is older in age."
+    },
+    {
+      "id": "respect_elders_simple_11",
+      "type": "mainText",
+      "text": "Proper respect for elders includes:"
+    },
+    {
+      "id": "respect_elders_simple_12",
+      "type": "mainText",
+      "text": "honor;"
+    },
+    {
+      "id": "respect_elders_simple_13",
+      "type": "mainText",
+      "text": "politeness;"
+    },
+    {
+      "id": "respect_elders_simple_14",
+      "type": "mainText",
+      "text": "patience;"
+    },
+    {
+      "id": "respect_elders_simple_15",
+      "type": "mainText",
+      "text": "attentive listening;"
+    },
+    {
+      "id": "respect_elders_simple_16",
+      "type": "mainText",
+      "text": "gentle speech;"
+    },
+    {
+      "id": "respect_elders_simple_17",
+      "type": "mainText",
+      "text": "helping elderly people;"
+    },
+    {
+      "id": "respect_elders_simple_18",
+      "type": "mainText",
+      "text": "appreciating their experience and advice."
+    },
+    {
+      "id": "respect_elders_simple_19",
+      "type": "mainText",
+      "text": "Disrespect may appear in many forms:"
+    },
+    {
+      "id": "respect_elders_simple_20",
+      "type": "mainText",
+      "text": "rudeness;"
+    },
+    {
+      "id": "respect_elders_simple_21",
+      "type": "mainText",
+      "text": "raising one's voice;"
+    },
+    {
+      "id": "respect_elders_simple_22",
+      "type": "mainText",
+      "text": "interrupting others;"
+    },
+    {
+      "id": "respect_elders_simple_23",
+      "type": "mainText",
+      "text": "mocking;"
+    },
+    {
+      "id": "respect_elders_simple_24",
+      "type": "mainText",
+      "text": "arrogance;"
+    },
+    {
+      "id": "respect_elders_simple_25",
+      "type": "mainText",
+      "text": "ignoring advice;"
+    },
+    {
+      "id": "respect_elders_simple_26",
+      "type": "mainText",
+      "text": "humiliating elderly people."
+    },
+    {
+      "id": "respect_elders_simple_27",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "respect_elders_simple_28",
+      "type": "mainText",
+      "text": "speaks respectfully to elders;"
+    },
+    {
+      "id": "respect_elders_simple_29",
+      "type": "mainText",
+      "text": "listens to them attentively;"
+    },
+    {
+      "id": "respect_elders_simple_30",
+      "type": "mainText",
+      "text": "helps them whenever needed;"
+    },
+    {
+      "id": "respect_elders_simple_31",
+      "type": "mainText",
+      "text": "avoids rude behavior;"
+    },
+    {
+      "id": "respect_elders_simple_32",
+      "type": "mainText",
+      "text": "remains patient;"
+    },
+    {
+      "id": "respect_elders_simple_33",
+      "type": "mainText",
+      "text": "thanks Allah for the opportunity to learn from people with life experience."
+    },
+    {
+      "id": "respect_elders_simple_34",
+      "type": "mainText",
+      "text": "Respecting elders elevates the believer himself."
+    },
+    {
+      "id": "respect_elders_simple_35",
+      "type": "mainText",
+      "text": "Disrespect lowers, first and foremost, the person who displays it."
+    },
+    {
+      "id": "respect_elders_simple_36",
+      "type": "mainText",
+      "text": "Imagine a large tree."
+    },
+    {
+      "id": "respect_elders_simple_37",
+      "type": "mainText",
+      "text": "Its young branches grow because they are supported by strong roots."
+    },
+    {
+      "id": "respect_elders_simple_38",
+      "type": "mainText",
+      "text": "If the roots are neglected, the tree will gradually weaken and die."
+    },
+    {
+      "id": "respect_elders_simple_39",
+      "type": "mainText",
+      "text": "Society is much the same."
+    },
+    {
+      "id": "respect_elders_simple_40",
+      "type": "mainText",
+      "text": "Older people pass down knowledge, experience, traditions, and wisdom to the younger generation."
+    },
+    {
+      "id": "respect_elders_simple_41",
+      "type": "mainText",
+      "text": "When young people respect their elders, the whole community becomes stronger."
+    },
+    {
+      "id": "respect_elders_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "respect_elders_life_examples",
+      "type": "list",
+      "items": [
+        "Its young branches grow because they are supported by strong roots.",
+        "If the roots are neglected, the tree will gradually weaken and die.",
+        "Older people pass down knowledge, experience, traditions, and wisdom to the younger generation."
+      ]
+    },
+    {
+      "id": "respect_elders_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "respect_elders_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"Age by itself means nothing.\" Age does not make a person infallible. However, many years of life, experience, and trials deserve respect."
+    },
+    {
+      "id": "respect_elders_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"If an elder is wrong, I can speak to him harshly.\" Even when correcting an older person, a Muslim must preserve respect, courtesy, and good manners."
+    },
+    {
+      "id": "respect_elders_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"Respect means agreeing with everything an elder says.\" Islam does not require blind agreement with every opinion. However, even when disagreeing, a believer must maintain proper manners."
+    },
+    {
+      "id": "respect_elders_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"I only need to respect my own relatives.\" Islam teaches respect not only for parents and relatives but for all elderly Muslims and every person who deserves honor."
+    },
+    {
+      "id": "respect_elders_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "respect_elders_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I always speak respectfully to elders?",
+        "Do I interrupt them while they are speaking?",
+        "Am I grateful for their advice and life experience?",
+        "Do I help elderly people whenever I have the opportunity?",
+        "Do I avoid showing arrogance or rudeness toward older people?"
+      ]
+    },
+    {
+      "id": "respect_elders_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "respect_elders_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Show special respect to at least one elderly person by listening attentively, offering help, or speaking kind words.",
+        "If you disagree with an older person, express your opinion calmly, gently, and respectfully.",
+        "Every evening, record in the app one occasion when you showed respect to an elder or learned something valuable from that person's life experience."
+      ]
+    },
+    {
+      "id": "respect_elders_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "respect_elders_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Respecting elders means treating them with honor, kindness, patience, and good manners.",
+        "Islam teaches believers to respect elderly people not for personal benefit but for the sake of Allah's pleasure, because this is a sign of noble character and taqwa.",
+        "Respect for elders strengthens families, unites generations, and brings blessing into relationships.",
+        "A believer may disagree with an older person, but he never resorts to rudeness or humiliation.",
+        "The Messenger of Allah ﷺ taught that showing respect to elders and mercy to the young are distinguishing qualities of a true Muslim.",
+        "The more a person, for the sake of Allah, honors elders, values their life experience, helps them, and treats them with kindness and dignity, the more noble his character becomes, the more blessings fill his life, and the closer he comes to the mercy and pleasure of his Lord."
+      ]
+    }
+  ]
+}

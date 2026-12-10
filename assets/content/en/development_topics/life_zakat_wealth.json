@@ -1,0 +1,236 @@
+{
+  "lessonId": "topic_life_zakat_wealth",
+  "title": "Zakat on Wealth",
+  "subtitle": "Knowledge of zakat helps a person fulfil one of the most important acts of worship, purify their wealth, and support those for whom Allah has designated this assistance.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_zakat_wealth_1",
+      "type": "section",
+      "title": "Zakat on Wealth"
+    },
+    {
+      "id": "life_zakat_wealth_2",
+      "type": "mainText",
+      "text": "Zakat on wealth is one of the pillars of Islam and an obligatory act of worship for those upon whom it is due. It purifies wealth and the soul, supports those in need, and reminds a person that all wealth belongs to Allah. Zakat differs from voluntary charity: sadaqah is given by choice, whereas zakat becomes obligatory when the prescribed conditions are met. These general conditions include reaching the nisab, the passing of one lunar year for the types of wealth to which this condition applies, and the possession of wealth that is subject to zakat."
+    },
+    {
+      "id": "life_zakat_wealth_3",
+      "type": "mainText",
+      "text": "Problems arise when a person delays paying zakat, does not take its obligation seriously, confuses it with ordinary charity, or forgets about it altogether."
+    },
+    {
+      "id": "life_zakat_wealth_4",
+      "type": "mainText",
+      "text": "The solution is to learn the general rules of zakat, check in a timely manner whether the obligation has arisen, and pay it sincerely for the sake of Allah’s pleasure."
+    },
+    {
+      "id": "life_zakat_wealth_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_zakat_wealth_6",
+      "type": "introduction",
+      "text": "Knowledge of zakat helps a person fulfil one of the most important acts of worship, purify their wealth, and support those for whom Allah has designated this assistance."
+    },
+    {
+      "id": "life_zakat_wealth_7",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_zakat_wealth_8",
+      "type": "mainText",
+      "text": "A believer takes proper care of their wealth while remembering that, when the required conditions are met, zakat becomes an obligation before Allah."
+    },
+    {
+      "id": "life_zakat_wealth_9",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_zakat_wealth_10",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“Establish prayer and give zakat...”\nSurah Al-Baqarah, 2:43.",
+      "_closed": true
+    },
+    {
+      "id": "life_zakat_wealth_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“Take charity from their wealth by which you will purify them and cleanse them...”\nSurah At-Tawbah, 9:103.",
+      "_closed": true
+    },
+    {
+      "id": "life_zakat_wealth_12",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“Indeed, charity (zakat) is only for the poor, the needy...”\nSurah At-Tawbah, 9:60.",
+      "_closed": true
+    },
+    {
+      "id": "life_zakat_wealth_13",
+      "type": "mainText",
+      "text": "These verses indicate the obligation of zakat, its purifying purpose, and the categories of recipients established by Allah."
+    },
+    {
+      "id": "life_zakat_wealth_14",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_zakat_wealth_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Ibn Umar رضي الله عنهما that the Messenger of Allah ﷺ said:\n“Islam is built upon five... establishing prayer and giving zakat...”\nSahih al-Bukhari (8); Sahih Muslim (16).",
+      "_closed": true
+    },
+    {
+      "id": "life_zakat_wealth_16",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Ibn Abbas رضي الله عنهما that, when sending Muadh رضي الله عنه to Yemen, the Prophet ﷺ said:\n“...Inform them that Allah has made charity obligatory upon them, to be taken from their wealthy and returned to the poor among them.”\nSahih al-Bukhari (1395); Sahih Muslim (19).",
+      "_closed": true
+    },
+    {
+      "id": "life_zakat_wealth_17",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_zakat_wealth_18",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ regarded the payment of zakat as an obligatory right established by Allah. They fulfilled this duty and did not separate it from the other commands of Islam."
+    },
+    {
+      "id": "life_zakat_wealth_19",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_zakat_wealth_20",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained that zakat is an obligatory act of worship when its conditions are met. See: Sharh Sahih Muslim, commentary on Hadith no. 16."
+    },
+    {
+      "id": "life_zakat_wealth_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani emphasized the importance of fulfilling the obligation of zakat with due care. See: Fath al-Bari, commentary on Hadith no. 1395."
+    },
+    {
+      "id": "life_zakat_wealth_22",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_zakat_wealth_23",
+      "type": "mainText",
+      "text": "If wealth belongs to a category that is subject to zakat, reaches the nisab, and the remaining conditions are fulfilled, including the passing of one lunar year where this is required, then zakat becomes obligatory. At the same time, not all wealth is treated in the same way, and the rules may differ between categories. It is therefore important first to determine whether the wealth belongs to a zakatable category and then to study the applicable rules."
+    },
+    {
+      "id": "life_zakat_wealth_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_zakat_wealth_25",
+      "type": "commonMistake",
+      "text": "Confusing zakat with voluntary sadaqah."
+    },
+    {
+      "id": "life_zakat_wealth_26",
+      "type": "commonMistake",
+      "text": "Delaying payment without a valid excuse."
+    },
+    {
+      "id": "life_zakat_wealth_27",
+      "type": "commonMistake",
+      "text": "Failing to check whether the obligation has arisen."
+    },
+    {
+      "id": "life_zakat_wealth_28",
+      "type": "commonMistake",
+      "text": "Attempting complex calculations independently without the necessary knowledge."
+    },
+    {
+      "id": "life_zakat_wealth_29",
+      "type": "commonMistake",
+      "text": "Viewing zakat as a loss of wealth rather than an act of worship."
+    },
+    {
+      "id": "life_zakat_wealth_30",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_zakat_wealth_31",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I know the main conditions that make zakat obligatory?",
+        "Do I check in a timely manner whether the obligation has arisen?",
+        "Do I regard zakat as an act of worship, rather than merely a financial obligation?"
+      ]
+    },
+    {
+      "id": "life_zakat_wealth_32",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_zakat_wealth_33",
+      "type": "mainText",
+      "text": "✔ Study the main conditions that make zakat obligatory."
+    },
+    {
+      "id": "life_zakat_wealth_34",
+      "type": "mainText",
+      "text": "✔ Check which types of wealth may be subject to zakat."
+    },
+    {
+      "id": "life_zakat_wealth_35",
+      "type": "mainText",
+      "text": "✔ Record the starting date of your lunar year if the obligation has already arisen."
+    },
+    {
+      "id": "life_zakat_wealth_36",
+      "type": "mainText",
+      "text": "✔ Ask Allah to help you fulfil this duty sincerely."
+    },
+    {
+      "id": "life_zakat_wealth_37",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_zakat_wealth_38",
+      "type": "mainText",
+      "text": "Zakat on wealth is an obligatory act of worship that purifies wealth and supports those in need. A believer learns its general rules, fulfils this duty on time, and does so for the sake of Allah’s pleasure. Complex questions related to determining the nisab, calculating zakat, debts, differences between types of wealth, business activities, and other disputed cases require consultation with a trustworthy and knowledgeable scholar and an appropriately qualified specialist."
+    }
+  ]
+}

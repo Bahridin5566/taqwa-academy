@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_life_fair_competition",
+  "type": "topic",
+  "area": "life_responsibility",
+  "title": "Конкуренция без вреда",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 16,
+  "contentFile": "life_fair_competition",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

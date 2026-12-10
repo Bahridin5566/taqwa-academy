@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_dua_before_sleep",
+  "title": "Supplications Before Sleep",
+  "subtitle": "Bedtime du‘a and adhkar close the day with remembrance of Allah. Wudu, lying on the right side, and a transmitted supplication appear in the hadith of al-Bara ibn ‘Azib رضي الله عنه (Sahih al-Bukhari, no. 6311; Sahih Muslim, no. 2710).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_dua_before_sleep_1",
+      "type": "introduction",
+      "text": "Bedtime du‘a and adhkar close the day with remembrance of Allah. Wudu, lying on the right side, and a transmitted supplication appear in the hadith of al-Bara ibn ‘Azib رضي الله عنه (Sahih al-Bukhari, no. 6311; Sahih Muslim, no. 2710)."
+    },
+    {
+      "id": "worship_dua_before_sleep_2",
+      "type": "hadithEvidence",
+      "text": "Ayat al-Kursi (Sahih al-Bukhari, no. 2311), the last two verses of Al-Baqarah (Sahih al-Bukhari, no. 5009; Sahih Muslim, no. 808), and the final three surahs (Sahih al-Bukhari, no. 5017) have identifiable sources. Arabic text and translations require separate verification."
+    },
+    {
+      "id": "worship_dua_before_sleep_3",
+      "type": "mainText",
+      "text": "Adhkar do not replace sleep hygiene or insomnia treatment. A person unable to make wudu or lie on the right side should not despair."
+    }
+  ]
+}

@@ -1,0 +1,597 @@
+{
+  "lessonId": "topic_faith_intrusive_thoughts",
+  "title": "Imon masalalaridagi vasvasali fikrlar",
+  "subtitle": "Beixtiyor fikr qo'rqinchli, bema'ni yoki inson sevadigan va ishonadigan narsaga zid bo'lishi mumkin. Uning ko'rinishi ongli e'tiqod, niyat yoki og'zaki bayonot bilan bir xil emas. Cheksiz sinovlar orqali mutlaq ichki ishonchga erishishga urinish ko'pincha tashvishni oshiradi.",
+  "metadata": {
+    "authoringStatus": "machine_translated_draft",
+    "contentReviewStatus": "pending",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "pending_full_native_review",
+    "sourceVerificationStatus": "pending",
+    "version": "2.0.0-draft",
+    "lastUpdated": "2026-08-22",
+    "publicationStatus": "not_connected"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:286; Al-A'raf 7:200; An-Nahl 16:98; An-Nas 114:1-6",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari and Sahih Muslim",
+      "reference": "Sahih Muslim 132a, 127, 134a; Sahih al-Bukhari 5269 and 3276",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "An-Nawawi, Sharh Sahih Muslim",
+      "reference": "Commentary on Muslim 132 and 134; exact edition references required",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "fiqh",
+      "title": "Hanafi fiqh of doubt and waswasa",
+      "reference": "Qualified Hanafi review required for wudu, salah, intention, and chronic doubt passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "medical",
+      "title": "Evidence-based OCD guidance",
+      "reference": "NHS guidance on OCD; International OCD Foundation resources on scrupulosity; local clinical review required",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_intrusive_thoughts_001",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o'rganish muhim?"
+    },
+    {
+      "id": "faith_intrusive_thoughts_002",
+      "type": "introduction",
+      "text": "Obsesif fikrlar imon, poklik, ibodat, niyat, gunoh va Islomni yo'qotishdan qo'rqish bilan bog'liq bo'lishi mumkin. Ular insonning xohishisiz keladi, uning qadriyatlariga zid keladi va katta tashvish tug'diradi. Bunday fikrning paydo bo'lishi haqiqati e'tiqodga, tanlangan niyatga yoki tugallangan harakatga teng emas. Bu farq insonni o'zini nohaq ayblashdan va iymonning cheksiz sinovidan himoya qiladi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_003",
+      "type": "introduction",
+      "text": "Ba'zi odamlar bu fikrga shahodatni, tahoratni, namozni, tavbani takrorlash yoki qisqa yengillik paydo bo'lgunga qadar olimdan so'roq qilish bilan javob berishadi. Keyin shubha qaytadi va marosim takrorlanadi. Bu tsikl soatlab davom etishi va ish, uyqu va oilaviy hayotni buzishi mumkin. Diniy yordam beixtiyor doimiy tasdiqlar va mutlaq ishonch uchun yangi talablar bilan tsiklni kuchaytirmasligi kerak."
+    },
+    {
+      "id": "faith_intrusive_thoughts_004",
+      "type": "introduction",
+      "text": "Bir tavsifga asoslanib, tashxis qo'ymaslik muhimdir. Ko'p odamlar istalmagan fikrlarga ega bo'lib, obsesif-kompulsiv buzuqlik semptomlar, vaqt, azob-uqubatlar va hayotning buzilishi kombinatsiyasiga asoslangan mutaxassis tomonidan belgilanadi. Olim diniy mas’uliyat va shubha bilan muomala qilish qoidalarini tushuntiradi; shifokor yoki klinik psixolog sog'lig'ini baholaydi va davolanishni taklif qiladi. Bu rollar bir-birini to'ldiradi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_005",
+      "type": "introduction",
+      "text": "Mavzu yumshoqlikni talab qiladi. \"Faqat o'ylamang\", \"imoningiz zaif\" yoki \"ishonch hosil qilish uchun yana takrorlang\" kabi iboralar azobni kuchaytirishi mumkin. Xavfsiz tushuntirish shuni ko'rsatadiki, ixtiyoriy fikr inson tomonidan tanlanmagan, uning mazmunini cheksiz muhokama qilmaslik, normal ibodatni saqlab qolish va doimiy alomatlar uchun professional yordam so'rashni o'rgatadi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_006",
+      "type": "lessonObjective",
+      "title": "Mavzuni o'rganganingizdan so'ng, siz:",
+      "items": [
+        "beixtiyor fikrni e'tiqod, niyat, so'z va harakatdan ajrata olish;",
+        "tanlanmagan fikr uchun javobgarlik yo'qligining umumiy diniy tamoyilini tushunish;",
+        "obsessiya, tashvish, marosim va vaqtinchalik yengillik tsiklini tan olish;",
+        "cheksiz ishonch izlash orqali simptomlarni kuchaytirmang;",
+        "ishonchsiz shubha tufayli ibodatni takrorlamasdan davom ettirish;",
+        "Diniy va ruhiy salomatlik xizmatlari qachon kerakligini biling."
+      ]
+    },
+    {
+      "id": "faith_intrusive_thoughts_007",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_intrusive_thoughts_008",
+      "type": "mainText",
+      "text": "Keraksiz fikr iymon kasbi emas va qalbning sirli holatini oshkor etmaydi. Mas'uliyat insonning ongli ravishda qabul qilgani, aytgani yoki qilgani bilan bog'liq bo'lib, ongda paydo bo'ladigan har bir to'satdan tasvir yoki ibora bilan emas. Kontent tashvishi ko'pincha odam bu fikrni xohlamasligini yoki uni ma'qullamasligini aniq ko'rsatadi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_009",
+      "type": "mainText",
+      "text": "To'g'ri javob odatda har bir fikr bilan batafsil argumentdan iborat emas. Inson Alloh taolodan panoh so‘raydi, shak-shubhadan to‘xtaydi, qisqagina yengillik uchun keraksiz marosimlarni bajarmaydi, foydali ishni davom ettiradi. Agar alomatlar doimiy bo'lsa, bu tartib obsessiyaga reaktsiyani o'zgartirishga qaratilgan professional yordamga mos keladi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_010",
+      "type": "mainText",
+      "text": "Ibodatga bo'lgan ishonch mutlaq ichki kafolatni his qilish talabiga emas, balki aniq dalillarga asoslanadi. To'liq tahorat bir shak-shubhada, aksincha dalilsiz sahih bo'ladi. Namoz faqat tugatilgandan keyin \"ehtimol noto'g'ri bo'lgandir\" hissi paydo bo'lganligi sababli takrorlanmaydi. Fiqh tafsilotini malakali olimdan o'rganish kerak, ayniqsa takrorlash doimiy bo'lib qolgan bo'lsa."
+    },
+    {
+      "id": "faith_intrusive_thoughts_011",
+      "type": "section",
+      "title": "Asosiy farqlar"
+    },
+    {
+      "id": "faith_intrusive_thoughts_012",
+      "type": "mainText",
+      "title": "Fikr va e'tiqod",
+      "text": "Fikr avtomatik ravishda paydo bo'lishi va odam tomonidan rad etilishi mumkin. Ishonchlilik ma'noni yurak bilan qabul qilishni o'z ichiga oladi. E'tiqodni aqlning qo'rqinchli ibora yoki tasvirni tasavvur qilish qobiliyatiga qarab baholab bo'lmaydi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_013",
+      "type": "mainText",
+      "title": "Fikr va niyat",
+      "text": "Niyat harakat uchun tanlangan yo'nalishni o'z ichiga oladi. Biror kishi yuz o'girgan istalmagan impuls, harakat qilish qarori bilan bir xil emas. Agar zarar etkazish yoki nazoratni yo'qotish uchun haqiqiy niyat mavjud bo'lsa, darhol professional yordam va xavfsizlik kerak."
+    },
+    {
+      "id": "faith_intrusive_thoughts_014",
+      "type": "mainText",
+      "title": "Shubha va tasdiqlangan fakt",
+      "text": "Shubha imkoniyatni bildiradi va haqiqat ishonchli bilim bilan tasdiqlanadi. Ibodatda o'rnatilgan ishonchni cheksiz \"agar bo'lsa\" zanjiri bilan yo'q qilib bo'lmaydi. Shubhaning o'ziga xos qoidalari savolga bog'liq bo'lib, fiqh mutaxassisi tomonidan o'rganiladi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_015",
+      "type": "mainText",
+      "title": "Muntazam tekshirish va majburlash",
+      "text": "Bitta aqlli tekshiruv haqiqiy xatoni tuzatishi mumkin. Majburlash tashvishni kamaytirish uchun takrorlanadi, aniqlikni oshirishni talab qiladi va kamdan-kam hollarda doimiy tinchlikni ta'minlaydi. Chegara funktsiyasi, chastotasi va hayotga ta'siri bilan baholanadi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_016",
+      "type": "mainText",
+      "title": "Foydali savol va ishonch izlash",
+      "text": "Foydali savol qoidani oladi, shundan so'ng odam uni qo'llaydi. Ishonchni izlash to'liq xavfsizlik tuyg'usiga erishish uchun turli odamlarga yoki turli shakllarda bir xil savolni so'raydi. Javob qisqa vaqt ichida osonlashtiradi, lekin tsiklni saqlaydi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_017",
+      "type": "mainText",
+      "title": "Diniy tushuntirish va davolash",
+      "text": "Olim me’yorni tushuntirib, dinga keraksiz mas’uliyat yuklamaslikka yordam beradi. Klinik mutaxassis OKB, tashvish, depressiya va xavfni professional usullardan foydalangan holda baholaydi. Biri ikkinchisining malakasini tasvirlamasligi kerak."
+    },
+    {
+      "id": "faith_intrusive_thoughts_018",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "faith_intrusive_thoughts_019",
+      "type": "quranEvidence",
+      "title": "Himoya izlash",
+      "text": "Alloh taolo insonga shaytonning vasvasasi tegsa, eshituvchi va bilguvchi Allohdan panoh so‘rash kerakligini aytdi (A’rof, 7:200; semantik tarjima). Himoya izlash qisqa ibodatdir, tashvish yo'qolguncha formulani ko'p marta takrorlash shart emas. Shundan so'ng, odam to'g'ri harakatga qaytadi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_020",
+      "type": "quranEvidence",
+      "title": "Qur’on o'qish va shaytondan himoya qilish",
+      "text": "Alloh taolo Qur’onni o'qiyotganda la'nati shaytondan panoh so'rashni buyurgan (An-Naxl, 16:98; semantik tarjima). Oyat aniq bir amalni belgilab beradi. U so'zning samimiyligini o'nlab marta tekshirishni yoki bitta nomukammallik hissi tufayli o'qishni qayta boshlashni o'rgatmaydi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_021",
+      "type": "quranEvidence",
+      "title": "Vahiy qiluvchi haqida sura",
+      "text": "“Nos” surasida mo‘min insonlar Parvardigoridan odamlarning ko‘ksiga ilhom beruvchi murtad fitnachining yomonligidan panoh so‘raydi (An-Nos, 114: 1-6; ma’no tarjimasi). Sura hidoyatning haqiqatini tan oladi va Allohga yo'naltiradi, lekin har bir fikrni o'rganishni va uning aslini aniq aniqlashni talab qilmaydi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_022",
+      "type": "quranEvidence",
+      "title": "Amaliy javobgarlik",
+      "text": "Alloh taolo nafsga o‘z kuchidan tashqari yuklamaydi (Baqara, 286; semantik tarjima). Bu umumiy tamoyilni o'z-o'zidan majburiyatlarni bekor qilish uchun ishlatib bo'lmaydi, lekin u din har qanday ixtiyoriy fikrni nazorat qilishni talab qiladi, degan g'oyadan saqlaydi. Olim bilan relyef va maxsus standartlar aniqlangan."
+    },
+    {
+      "id": "faith_intrusive_thoughts_023",
+      "type": "section",
+      "title": "Sahih sunnat nima deydi"
+    },
+    {
+      "id": "faith_intrusive_thoughts_024",
+      "type": "hadithEvidence",
+      "title": "Fitnadan nafratlanish va aniq iymon",
+      "text": "Ba'zi sahobalar Rasululloh sollallohu alayhi vasallamga aytish qiyin bo'lgan fikrlarni aytishdi. Haqiqatan ham buni aniqladilarmi, deb so'radi va: \"Bu aniq e'tiqoddir\", dedi (Sahih Muslim, № 132a; semantik tarjima). Olimlar tushuntirishadi: biz fikrning yaxshi mazmuni haqida emas, balki mo'minning undan nafratlanishi va uni qabul qilishdan bosh tortishi haqida gapiramiz."
+    },
+    {
+      "id": "faith_intrusive_thoughts_025",
+      "type": "hadithEvidence",
+      "title": "Beixtiyor fikrlarni kechirish",
+      "text": "Rasululloh sollallohu alayhi vasallam aytdilarki, Alloh taolo uning ummatining ichida paydo bo'lgan narsalarni, to birov uni aytmagunicha yoki biror ish qilmaguncha kechiradi (Sahih al-Buxoriy, 5269; Sahih Muslim, № 127; semantik tarjima). Hadis ichki beixtiyor paydo bo'lishni tanlangan nutq va harakatdan ajratadi. Bu zarar etkazish uchun ongli ravishda ishlab chiqilgan niyat uchun javobgarlikni bekor qilmaydi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_026",
+      "type": "hadithEvidence",
+      "title": "Himoya qidiring va to'xtating",
+      "text": "Rasululloh sollallohu alayhi vasallam insonga birin-ketin tekshiruvchi savollar berish mumkinligini tushuntirdilar; ular nomaqbulga yetganda, Allohdan panoh so‘rash va davom etishni to‘xtatish kerak (Sahih al-Buxoriy, № 3276; Sahihi Muslim, № 134a; semantik tarjima). Amaliy nuqta - cheksiz bahsga kirishmaslikdir, bu har bir \"nima bo'lsa\" ga mutlaq javob berish talabidan kelib chiqadi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_027",
+      "type": "section",
+      "title": "Olimlar qanday tushuntirganlar"
+    },
+    {
+      "id": "faith_intrusive_thoughts_028",
+      "type": "mainText",
+      "text": "“Aniq iymon” haqidagi hadisni sharhlovchilar, iymon sahobalarning nomaqbul mazmundan qattiq nafratlanishida va uni qabul qilishni istamasliklarida namoyon bo'lganini tushuntiradilar. Nashr qilish uchun aniq lavha Imom an-Navaviyning Sharh Sahih Muslimda 132-hadisning sharhi bilan tekshirilishi kerak."
+    },
+    {
+      "id": "faith_intrusive_thoughts_029",
+      "type": "mainText",
+      "text": "Ishonchning shubha bilan bartaraf etilmasligi haqidagi qoida fiqhda muhim oʻrin tutadi. Uning amalda qo‘llanilishi sohaga bog‘liq: tahorat, rakatlar soni, taloq so‘zlari va boshqa masalalar. Surunkali vasvasa bilan og'rigan kishi uchun hanafiy mazhabidagi bir ulamodan izchil tushuntirish olishi va tashvish har safar istisno talab qilganda yangi javoblar to'plamasligi juda muhimdir."
+    },
+    {
+      "id": "faith_intrusive_thoughts_030",
+      "type": "mainText",
+      "text": "Zamonaviy klinik amaliyot obsessiyalarni intruziv istalmagan fikrlar, tasvirlar yoki impulslar, majburlashlar esa tashvishni kamaytirish uchun amalga oshiriladigan harakatlar yoki ruhiy marosimlar sifatida qaraydi. Tashxis malakali mutaxassis tomonidan amalga oshiriladi. OKB uchun dalillarga asoslangan davolash usullari ta'sir qilish va marosimlarning oldini olish bilan kognitiv xatti-harakatlar terapiyasini o'z ichiga oladi; dori bilan davolash shifokor bilan muhokama qilinadi. Ushbu matn individual davolanishni belgilamaydi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_031",
+      "type": "section",
+      "title": "Obsessiya va majburiy ritual sikli qanday ishlaydi"
+    },
+    {
+      "id": "faith_intrusive_thoughts_032",
+      "type": "mainText",
+      "title": "Trigger",
+      "text": "So'z, diniy matn, ibodat, xato, charchoq yoki tasodifiy tasvir fikrni uyg'otadi. Trigger har doim ham muvaffaqiyatli emas va har doim ham butunlay yo'q qilinishi kerak emas."
+    },
+    {
+      "id": "faith_intrusive_thoughts_033",
+      "type": "mainText",
+      "title": "Obsesif fikr",
+      "text": "Qo'rqinchli \"agar nima bo'lsa\" paydo bo'ladi: ishonchim yo'qoldimi, to'g'ri gapirdimmi, niyat bormi, tavba qildimmi. Fikr shoshilinch tahdid sifatida qabul qilinadi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_034",
+      "type": "mainText",
+      "title": "Xavotir va ma'no izlash",
+      "text": "Biror kishi bu fikr nima uchun kelganini va u haqida nima deyishini aniqlashga harakat qiladi. U qanchalik ko'p tahlil qilsa, fikr shunchalik muhim va xavfli ko'rinadi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_035",
+      "type": "mainText",
+      "title": "Ritual yoki kafolat",
+      "text": "U shahodat, tahorat, savol, duo, yozuvni ko'rib yoki ichki tahlilni takrorlaydi. Anksiyete vaqtincha kamayadi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_036",
+      "type": "mainText",
+      "title": "Qisqa yengillik",
+      "text": "Miya marosimni xavfsizlik bilan bog'laydi. Keyingi safar tashvish sizni tezroq va aniqroq takrorlashni talab qiladi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_037",
+      "type": "mainText",
+      "title": "Shubhaning qaytishi",
+      "text": "Yangi istisno paydo bo'ladi: \"agar javob menga tegishli bo'lmasa-chi\" yoki \"agar men buni nosamimiy qilsam-chi\". Tsikl yana boshlanadi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_038",
+      "type": "mainText",
+      "title": "O'zgaruvchan reaktsiya",
+      "text": "Yordam har bir fikrning yo'qligini ta'minlashga emas, balki keraksiz marosimdan voz kechishga, vaqtinchalik tashvishlarga dosh berishga va mazmunli harakatga qaytishga qaratilgan. Reja olim va klinik mutaxassis bilan kelishilgan."
+    },
+    {
+      "id": "faith_intrusive_thoughts_039",
+      "type": "section",
+      "title": "Kundalik munosabatning xavfsiz tamoyillari"
+    },
+    {
+      "id": "faith_intrusive_thoughts_040",
+      "type": "mainText",
+      "title": "Fikrni nomlang",
+      "text": "Qisqacha eslatib o'ting: \"Bu istalmagan intruziv fikr\" yoki \"Bu aniq emas, balki shubha.\" Tarkibning batafsil tahlilini qo'shmang."
+    },
+    {
+      "id": "faith_intrusive_thoughts_041",
+      "type": "mainText",
+      "title": "Bir marta himoyaga murojaat qiling",
+      "text": "O'zingizni ishonchli his qilishingizni talab qilmasdan himoya qilish uchun aniq murojaat qiling. Bitta shubha tufayli takrorlash marosimga aylanishi mumkin."
+    },
+    {
+      "id": "faith_intrusive_thoughts_042",
+      "type": "mainText",
+      "title": "Ichki sudni o'tkazmang",
+      "text": "Muayyan soniyada \"haqiqatan ham\" nimani his qilganingizni cheksiz tekshirmang. Yashirin niyat voqeadan keyin tashvish hissi bilan belgilanmaydi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_043",
+      "type": "mainText",
+      "title": "O'rganilgan qoidaga rioya qiling",
+      "text": "Agar sizda takrorlanadigan vaziyat uchun vakolatli qoida mavjud bo'lsa, uni qo'llang. Xuddi shu shubhaning yangi shakli tufayli har safar javobni o'zgartirmang."
+    },
+    {
+      "id": "faith_intrusive_thoughts_044",
+      "type": "mainText",
+      "title": "Harakatni davom ettiring",
+      "text": "Anksiyete butunlay yo'qolmagan bo'lsa ham, ibodat, ish, suhbat yoki dam olishga qayting. Maqsad - to'g'ri harakat, darhol ideal tuyg'u emas."
+    },
+    {
+      "id": "faith_intrusive_thoughts_045",
+      "type": "mainText",
+      "title": "Qidiruvni cheklash",
+      "text": "Mutlaq kafolat izlab o‘nlab fatvo va forumlarni ko‘zdan kechirmang. Ishonchli olim va mutaxassisni tanlang, protsedurani kelishib oling va unga rioya qiling."
+    },
+    {
+      "id": "faith_intrusive_thoughts_046",
+      "type": "mainText",
+      "title": "Tananing holatini ko'rib chiqing",
+      "text": "Uyquning etishmasligi, ochlik, kofein va ortiqcha yuk tashvishlanishni kuchaytirishi mumkin. Kundalik tartibni saqlash OKBni o'z-o'zidan davolamaydi, lekin u davolash rejasiga rioya qilish qobiliyatini qo'llab-quvvatlaydi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_047",
+      "type": "mainText",
+      "title": "Yordam so'rang",
+      "text": "Agar semptomlar uzoq vaqt talab qilsa, katta qayg'u keltirsa yoki ibodat yoki hayotga aralashsa, professional baholash kerak. O'z-o'zidan yoki boshqalarga zarar etkazish xavfi mavjud bo'lsa, shoshilinch yordam talab qilinadi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_048",
+      "type": "section",
+      "title": "Hayotiy vaziyatlar"
+    },
+    {
+      "id": "faith_intrusive_thoughts_049",
+      "type": "mainText",
+      "title": "1. E'tiqod haqida qo'rqinchli ibora",
+      "text": "Vaziyat. Namoz paytida odam yomon ko'radigan kufrli ibora ongda paydo bo'ladi.\n\nXavfli reaktsiya. U buni avtomatik ravishda qalb bilan aytishga qaror qiladi, namozni to'xtatadi va shahodatni ko'p marta takrorlaydi.\n\nXavfsiz yo'nalish. Ixtiyorsiz fikrni qabul qilingan e'tiqoddan ajratib oling, bir marta himoya so'rang, bir shubha tufayli marosimlarni takrorlamang va o'rganilgan qoidaga muvofiq namozni davom ettiring."
+    },
+    {
+      "id": "faith_intrusive_thoughts_050",
+      "type": "mainText",
+      "title": "2. Takroriy tahorat olish",
+      "text": "Vaziyat. Hammomdan chiqqandan so'ng odam: \"ehtimol, tahorati buzilgandir\" deb his qiladi, lekin haqiqatni bilmaydi.\n\nXavfli reaktsiya. Qaytib, terisi achchiqlanib, namozga kechikguncha tahorat oladi.\n\nXavfsiz yo'nalish. Olimdan olingan ishonch va shubha qoidasini qo'llang, aniq sababsiz takrorlamang va barqaror tsiklni mutaxassis bilan muhokama qiling."
+    },
+    {
+      "id": "faith_intrusive_thoughts_051",
+      "type": "mainText",
+      "title": "3. Namozdan oldin niyat qilish",
+      "text": "Vaziyat. Biror kishi ideal niyatni his qilishga harakat qiladi va agar tuyg'u etarli bo'lmasa, namozni qayta boshlaydi.\n\nXavfli reaktsiya. U niyatni alohida hissiy marosimga aylantiradi va tanlangan harakatning soddaligini yo'qotadi.\n\nXavfsiz yo'nalish. Qilayotgan namozni bilish niyatning asosi ekanligini tushunib yeting; olimning tushuntirishiga rioya qiling va u boshlanganidan keyin tuyg'uni tekshirmang."
+    },
+    {
+      "id": "faith_intrusive_thoughts_052",
+      "type": "mainText",
+      "title": "4. Rakaatlar soniga shubha qilish",
+      "text": "Vaziyat. Xuddi shu kishi deyarli har namozda necha rakat o'qiganiga shubha qiladi.\n\nXavfli reaktsiya. Har safar u yangi fatvo qidiradi va tashvishini bir daqiqaga kamaytiradigan variantni tanlaydi.\n\nXavfsiz yo'nalish. Hanafiy mazhabidagi mutaxassisdan surunkali shubhaning individual qoidasini oling va yana ishonch izlamasdan, uni doimiy ravishda qo'llang."
+    },
+    {
+      "id": "faith_intrusive_thoughts_053",
+      "type": "mainText",
+      "title": "5. Obsesif tavba qilish",
+      "text": "Vaziyat. Inson bir marta ham samimiy bo'lmaganidan qo'rqib, tavba so'zlarini yuzlab marta takrorlaydi.\n\nXavfli reaktsiya. Samimiyatni his-tuyg'u bilan isbotlashga urinish, shubhani saqlaydi va odamni charchatadi.\n\nXavfsiz yo'nalish. Aniq sharoitda bir marta tavba qiling, haqiqiy zararni to'g'irlang va bitta bezovta qiluvchi tuyg'u tufayli uni takrorlamang."
+    },
+    {
+      "id": "faith_intrusive_thoughts_054",
+      "type": "mainText",
+      "title": "6. Kechasi diniy forumlarni o'qish",
+      "text": "Vaziyat. Foydalanuvchi kufr va e'tiqod haqidagi javoblarni solishtirish uchun soatlab sarflaydi, tobora kam uchraydigan istisnolarni topadi.\n\nXavfli reaktsiya. Uyqusizlik tashvishni kuchaytiradi va har bir yangi javob boshqa savol tug'diradi.\n\nXavfsiz yo'nalish. Qidiruvingizni cheklang, bitta doimiy manbani saqlang, uyquni tiklang va mutaxassis bilan maslahatlashing."
+    },
+    {
+      "id": "faith_intrusive_thoughts_055",
+      "type": "mainText",
+      "title": "7. Qarindoshi doimo ishontiradi",
+      "text": "Vaziyat. Oila a'zosi har kuni bir xil savolga javob beradi: \"Men musulmon ekanligimga ishonchim komilmi?\"\n\nXavfli reaktsiya. Qisqa yengillik tashvishga yangi ishonch talab qilishni o'rgatadi va oilani quritadi.\n\nXavfsiz yo'nalish. Davolovchi mutaxassisning roziligi bilan belgilangan rejaga muvofiq javob bering: qoidani eslatib turing, marosimda qatnashmang va yordam so'rovini qo'llab-quvvatlang."
+    },
+    {
+      "id": "faith_intrusive_thoughts_056",
+      "type": "mainText",
+      "title": "8. Zararning intruziv tasvirlari",
+      "text": "Vaziyat. Ota-ona o'zi istamagan bolaga to'satdan zarar etkazish tasviridan qo'rqadi.\n\nXavfli reaktsiya. U boladan qochadi va tasvirning o'zini yashirin kun tartibiga ega deb hisoblaydi.\n\nXavfsiz yo'nalish. O'zingiz tashxis qo'ymang; haqiqiy niyat, nazorat va xavfni mutaxassis bilan baholang. Tanlangan niyat bo'lmasa, intruziv tasvir harakatga teng kelmaydi; Agar xavfsizlikka tahdid mavjud bo'lsa, shoshilinch yordam kerak."
+    },
+    {
+      "id": "faith_intrusive_thoughts_057",
+      "type": "mainText",
+      "title": "9. Talaffuz xatosi",
+      "text": "Vaziyat. Urg'u tufayli odam har bir noaniqlikni dindan chiqish yo'li deb biladi.\n\nXavfli reaktsiya. Ovozini yozib oladi, yuzlab marta qiyoslaydi va ibodatdan qochadi.\n\nXavfsiz yo'nalish. O'qituvchidan aql bilan talaffuz qilishni o'rganing, tashvishli tuyg'udan e'tiqod haqida qaror qabul qilmang va majburiy test uchun klinik yordam oling."
+    },
+    {
+      "id": "faith_intrusive_thoughts_058",
+      "type": "mainText",
+      "title": "10. Qo'rqinchli mazmun bilan orzu qiling",
+      "text": "Vaziyat. Uyqudan so'ng, odam o'zi tanlamagan so'zlar va tasvirlar uchun o'zini aybdor his qiladi.\n\nXavfli reaktsiya. U gunohni o'ziga bog'laydi va har bir tafsilotning yashirin talqinini qidiradi.\n\nXavfsiz yo'nalish. Esda tutingki, tush tanlangan harakat emas, unga ishongan qarorlarni asoslamang va bilimsiz qo'rqinchli talqinlarni tarqatmang."
+    },
+    {
+      "id": "faith_intrusive_thoughts_059",
+      "type": "mainText",
+      "title": "11. Hissiy befarqlik",
+      "text": "Vaziyat. Depressiya paytida odam Qur’on o'qiyotganda odatdagidek iliqlikni his qilmaydi.\n\nXavfli reaktsiya. U tuyg'u etishmasligi ishonchsizlikni isbotlaydi, deb qaror qiladi.\n\nXavfsiz yo'nalish. Mumkin bo'lgan mas'uliyatni saqlang, e'tiqodni faqat hissiyot bilan o'lchamang, ruhiy tushkunlik uchun yordam oling va diniy masalalarni samotakfirsiz muhokama qiling."
+    },
+    {
+      "id": "faith_intrusive_thoughts_060",
+      "type": "mainText",
+      "title": "12. Tasodifiy harakat bilan ziyoratgohni xafa qilishdan qo'rqish",
+      "text": "Vaziyat. Inson hurmatsiz harakat qilishdan qo'rqib, kitob va masjidlardan qochadi.\n\nXavfli reaktsiya. Qochish uni kengaytiradi va ilm olish va jamiyatdan mahrum qiladi.\n\nXavfsiz yo'nalish. Adabning haqiqiy qoidalarini bir marta aniqlang, so'ngra yangi taqiqlarni yaratmasdan, terapiya rejasiga muvofiq asta-sekin normal harakatlarga qayting."
+    },
+    {
+      "id": "faith_intrusive_thoughts_061",
+      "type": "mainText",
+      "title": "13. Nashrlarni bir necha marta tekshirish",
+      "text": "Vaziyat. Muharrir har qanday xatolikdan qo'rqib, diniy matnni o'nlab marta qayta o'qiydi.\n\nXavfli reaktsiya. Mas'uliyatli ko'rib chiqish ishni yakunlay olmaslikka aylanadi.\n\nXavfsiz yo'nalish. Yakuniy nazorat ro'yxati va ikkinchi muharrirdan foydalaning, tekshirishlar sonini belgilang, so'ngra mutlaq xatolik izlash o'rniga materialni kutilayotgan deb to'ldiring."
+    },
+    {
+      "id": "faith_intrusive_thoughts_062",
+      "type": "mainText",
+      "title": "14. Charchaganida o'ylash",
+      "text": "Vaziyat. Uyqusiz tundan keyin shubhalar kuchayadi va odam imonda keskin pasayish bor degan xulosaga keladi.\n\nXavfli reaktsiya. Jismoniy holat oxirgi ruhiy hukm sifatida noto'g'ri talqin qilinadi.\n\nXavfsiz yo'nalish. Uyquni tiklang, keraksiz mashqlarni kamaytiring, ibodatning asosiy qismini saqlang va shifokoringiz bilan doimiy simptomlarni baholang."
+    },
+    {
+      "id": "faith_intrusive_thoughts_063",
+      "type": "section",
+      "title": "Yaqinlaringizga qanday yordam berish kerak"
+    },
+    {
+      "id": "faith_intrusive_thoughts_064",
+      "type": "mainText",
+      "title": "Signalni emas, balki odamni qo'llab-quvvatlang",
+      "text": "Sevimli odam uchun fikrning mazmunini masxara qilmasdan yoki suhbatni teologik so'roqqa aylantirmasdan, birinchi navbatda azob-uqubatlarni tinglash muhimdir. Foydali ibora qiyinchilikni tan oladi: \"Men siz juda xavotirda ekanligingizni ko'raman\", lekin xavfli xulosani tasdiqlamaydi: \"keyin bu fikr haqiqatan ham sizning imoningiz haqida gapiradi.\" Xavotirni talqin qilish bilan hamdardlik va rozilik ikki xil narsadir."
+    },
+    {
+      "id": "faith_intrusive_thoughts_065",
+      "type": "mainText",
+      "title": "Majburlashni qo'llab-quvvatlamang",
+      "text": "Oila ko'pincha marosimning ishtirokchisiga aylanadi: bir savolga o'nlab marta javob berish, tahoratni tekshirish, takroriy shahodatni tinglash yoki gunohning aniq kechirilishiga ishonch hosil qilish. Rejasiz yordamni to'satdan to'xtatish ham qiyin bo'lishi mumkin. Mutaxassis bilan birgalikda qaysi javoblar davolanishni qo'llab-quvvatlashini aniqlash yaxshiroqdir: allaqachon ma'lum bo'lgan qoidani eslang, yaqin atrofdagi tashvishlarga bardosh bering va odatdagi harakatga o'ting."
+    },
+    {
+      "id": "faith_intrusive_thoughts_066",
+      "type": "mainText",
+      "title": "O'z-o'zidan tayinlangan terapevtga aylanmang",
+      "text": "Biror kishini ta'sir qilish mashqlarini bajarishga, provokatsiyalarni yaratishga yoki diniy narsalarni kelishilgan holda olib ketishga majburlamaslik kerak. Ta'sir qilish va oldini olish marosimlari xavflarni, qadriyatlarni va insonning yukga bardosh berish qobiliyatini hisobga olgan holda asta-sekin quriladi. Sevimli odamning roli - mutaxassisning rejasiga rioya qilish va terapiyani mustaqil ravishda amalga oshirish emas."
+    },
+    {
+      "id": "faith_intrusive_thoughts_067",
+      "type": "mainText",
+      "title": "Muvofiqlashtirilgan yordam",
+      "text": "Ruhiy direktor OKB mexanikasini tushunsa va odamning roziligi bilan davolash bo'yicha mutaxassis bilan hamkorlik qilsa, eng foydali bo'ladi. Bitta aniq qoidani bera oladi, cheksiz istisnolarni ochmaydi, takrorlashni talab qilmaydi va davolash tavakkulning zarari emasligini tushuntiradi. Maxfiylik qonun va xavfsizlik talablari doirasida saqlanadi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_068",
+      "type": "mainText",
+      "title": "Taraqqiyotning real belgilari",
+      "text": "Taraqqiyot barcha fikrlar g'oyib bo'lgan-bo'lmagani bilan emas, balki odamning qancha vaqt tiklangani, marosimlar kamayganligi va tashvish mavjud bo'lganda qadriyatlarga muvofiq harakat qila olishi bilan o'lchanadi. Odatiy reaktsiya o'zgarganda noqulaylikning vaqtincha kuchayishi mumkin; mutaxassis bilan muhokama qilinadi. Agar vaziyat tez yomonlashsa, o'z-o'ziga zarar etkazish, psixotik alomatlar yoki ishlamaslik uchun shoshilinch tibbiy ko'rik talab qilinadi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_069",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "faith_intrusive_thoughts_070",
+      "type": "commonMistake",
+      "text": "Keraksiz fikrning paydo bo'lishini qabul qilingan e'tiqod sifatida ko'rib chiqing."
+    },
+    {
+      "id": "faith_intrusive_thoughts_071",
+      "type": "commonMistake",
+      "text": "O'zingizni to'liq ishonchingiz komil bo'lguningizcha shahodat, tahorat yoki namozni takrorlang."
+    },
+    {
+      "id": "faith_intrusive_thoughts_072",
+      "type": "commonMistake",
+      "text": "Eng ishonchli javob izlash uchun ko'plab olimlarga bitta savol berish."
+    },
+    {
+      "id": "faith_intrusive_thoughts_073",
+      "type": "commonMistake",
+      "text": "obsessiyaga munosabatni o'zgartirish o'rniga, uning mazmunini soatlab muhokama qiling."
+    },
+    {
+      "id": "faith_intrusive_thoughts_074",
+      "type": "commonMistake",
+      "text": "Zaif iymon haqida so'zlar bilan odamni sharmanda qiling."
+    },
+    {
+      "id": "faith_intrusive_thoughts_075",
+      "type": "commonMistake",
+      "text": "Professional baholashsiz har qanday shubhali OKBni chaqiring."
+    },
+    {
+      "id": "faith_intrusive_thoughts_076",
+      "type": "commonMistake",
+      "text": "Uzoq vaqt talab qiladigan va hayotingizni buzadigan alomatlarga e'tibor bermang."
+    },
+    {
+      "id": "faith_intrusive_thoughts_077",
+      "type": "commonMistake",
+      "text": "Faqat diniy maslahatlar asosida davolanishni to'xtating."
+    },
+    {
+      "id": "faith_intrusive_thoughts_078",
+      "type": "commonMistake",
+      "text": "Qarindoshlardan doimiy ishonchni talab qiling."
+    },
+    {
+      "id": "faith_intrusive_thoughts_079",
+      "type": "commonMistake",
+      "text": "Kelishilgan bosqichma-bosqich qaytish o'rniga barcha diniy matnlardan saqlaning."
+    },
+    {
+      "id": "faith_intrusive_thoughts_080",
+      "type": "commonMistake",
+      "text": "Xavfni baholamasdan, haqiqiy zarar tahdidini nomaqbul tasvir bilan chalkashtirib yuborish."
+    },
+    {
+      "id": "faith_intrusive_thoughts_081",
+      "type": "commonMistake",
+      "text": "Har bir tush, impuls va hissiy o'zgarishlarning yashirin ma'nosini qidiring."
+    },
+    {
+      "id": "faith_intrusive_thoughts_082",
+      "type": "commonMistake",
+      "text": "Anksiyete oldini olish uchun o'zingizning taqiqlaringizni yarating."
+    },
+    {
+      "id": "faith_intrusive_thoughts_083",
+      "type": "commonMistake",
+      "text": "Noto'g'ri davolanishning dalili sifatida tashvishning vaqtincha o'sishini ko'rib chiqing."
+    },
+    {
+      "id": "faith_intrusive_thoughts_084",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "faith_intrusive_thoughts_085",
+      "type": "questions",
+      "title": "O'z-o'zini tekshirish uchun savollar",
+      "items": [
+        "To'satdan kelgan fikrni qabul qilingan e'tiqoddan ajrata olamanmi?",
+        "Tashvishni yo'qotish uchun ibodatni takrorlaymanmi?",
+        "Men bir xil savolni turli odamlarga berdimmi?",
+        "Tekshiruvlar va marosimlar har kuni qancha davom etadi?",
+        "Alomatlar uyqu, ish, maktab, oila yoki ibodatga xalaqit beradimi?",
+        "Menda takrorlanadigan vaziyat uchun bitta aniq diniy qoida bormi?",
+        "Xavotir butunlay yo'qolishini kutmasdan harakatni davom ettira olamanmi?",
+        "Qarindoshlarim ishonchim komilmi?",
+        "Agar semptomlar davom etsa, men professional baho oldimmi?",
+        "O'ziga zarar etkazish, boshqalarga zarar etkazish yoki o'ziga g'amxo'rlik qila olmaslik xavfi bormi?",
+        "Mutaxassis bilan muhokama qiladigan qo'shimcha marosim nima?",
+        "Muvofiqlashtirilgan diniy va klinik yordam uchun kimga murojaat qilaman?"
+      ]
+    },
+    {
+      "id": "faith_intrusive_thoughts_086",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_intrusive_thoughts_087",
+      "type": "practice",
+      "title": "Xavfsiz 7 kunlik monitoring rejasi",
+      "items": [
+        "1-kun: Tarkibni batafsil tahlil qilmasdan, tetik, fikr, tashvish, marosim va davomiylikni yozing.",
+        "2-kun: eng keng tarqalgan diniy shubhalar uchun olim bilan bitta qoidani tanlang.",
+        "3-kun: Ishonch uchun bitta qidiruvga e'tibor bering va yangi savol o'rniga, allaqachon olingan qoidani qo'llang.",
+        "4-kun: Davolashni qo'llab-quvvatlaydigan uyqu, ovqatlanish yoki tartibning bir elementini tiklang.",
+        "5-kun: Shifokor yoki psixolog bilan gaplashish uchun alomatlar va ularning ta'siri ro'yxatini tuzing.",
+        "6-kun: Yaqiningiz bilan qayta-qayta ishontirmasdan qanday qilib qo'llab-quvvatlashni muhokama qiling.",
+        "7-kun: fikrlarning yo'qligini emas, balki keraksiz marosimni bajarmaslik va biznesga qaytishga muvaffaq bo'lgan holatlar sonini baholang."
+      ]
+    },
+    {
+      "id": "faith_intrusive_thoughts_088",
+      "type": "section",
+      "title": "Qachon shoshilinch yordam kerak"
+    },
+    {
+      "id": "faith_intrusive_thoughts_089",
+      "type": "mainText",
+      "text": "Agar biror kishi o'ziga yoki boshqalarga zarar etkazish niyatida bo'lsa, reja va resurslarga ega bo'lsa, o'z harakatlarini nazorat qilish qobiliyatini yo'qotsa, asosiy ehtiyojlarni qondira olmasa yoki ruhiy salomatlik og'ir ahvolga tushib qolsa, mavzu o'qish yoki muntazam maslahat bilan cheklanmasligi kerak. Siz zudlik bilan mahalliy shoshilinch xizmatlarga, inqiroz xizmatlariga yoki eng yaqin tibbiy muassasaga murojaat qilishingiz kerak va agar darhol tahdid mavjud bo'lsa, odamni yolg'iz qoldirmang. Intruziv kiruvchi tasvir o'z-o'zidan niyatga teng emas, lekin haqiqiy xavfni baholash malakali mutaxassis tomonidan amalga oshiriladi."
+    },
+    {
+      "id": "faith_intrusive_thoughts_090",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_intrusive_thoughts_091",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Ixtiyorsiz obsesif fikr e'tiqod, niyat, so'z yoki harakat bilan bir xil emas. Islomiy matnlar Allohdan panoh so'rashni, shubhalarning cheksiz davom etishini to'xtatishni va tanlanmagan va gavdalanmagan narsalar uchun javobgar bo'lmaslikni o'rgatadi. Takroriy tashvish va marosimlar bilan izchil diniy amaliyot va professional yordam kerak. Maqsad har bir fikrning yo'qligini ta'minlash emas, balki to'g'ri javob berish, ibodatni davom ettirish, keraksiz marosimlardan voz kechish va to'liq hayotga qaytishdir."
+    },
+    {
+      "id": "faith_intrusive_thoughts_092",
+      "type": "list",
+      "title": "Eslab qoling",
+      "items": [
+        "Fikrlash ishonch bilan bir xil emas.",
+        "Nomaqbul tasvir harakat qilish niyatiga teng kelmaydi.",
+        "Ishonch faqat shubha bilan yo'q qilinmaydi.",
+        "Doimiy ishonch tsiklni saqlab qolishi mumkin.",
+        "Diniy va klinik yordam bir-birini to'ldiradi.",
+        "Davolash zaif imon belgisi emas.",
+        "Agar xavfsizlikka tahdid mavjud bo'lsa, darhol yordam talab qilinadi."
+      ]
+    }
+  ]
+}

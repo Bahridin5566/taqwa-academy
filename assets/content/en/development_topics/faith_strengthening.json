@@ -1,0 +1,585 @@
+{
+  "lessonId": "topic_faith_strengthening",
+  "title": "How to Strengthen Iman",
+  "subtitle": "Strengthening iman is daily care for the heart through worship, knowledge, dhikr, and leaving sins — for faith both grows and weakens.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Anfal 8:2; Ar-Ra'd 13:28",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Sunan at-Tirmidhi; Al-Tabarani",
+      "reference": "Al-Bukhari 9, 6308; Muslim 35; At-Tirmidhi 2140",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_strengthening_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "faith_strengthening_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "faith_strengthening_why_2",
+      "type": "introduction",
+      "text": "The first person believes in Allah, performs the prayers, and considers himself a Muslim."
+    },
+    {
+      "id": "faith_strengthening_why_3",
+      "type": "introduction",
+      "text": "However, he assumes that his Iman will always remain the same."
+    },
+    {
+      "id": "faith_strengthening_why_4",
+      "type": "introduction",
+      "text": "He rarely reads the Qur'an, seldom remembers Allah, does not seek Islamic knowledge, and pays little attention to the condition of his heart."
+    },
+    {
+      "id": "faith_strengthening_why_5",
+      "type": "introduction",
+      "text": "Gradually, his worship becomes nothing more than a habit."
+    },
+    {
+      "id": "faith_strengthening_why_6",
+      "type": "introduction",
+      "text": "When trials come, he quickly loses patience."
+    },
+    {
+      "id": "faith_strengthening_why_7",
+      "type": "introduction",
+      "text": "When temptations appear, he finds it difficult to resist them."
+    },
+    {
+      "id": "faith_strengthening_why_8",
+      "type": "introduction",
+      "text": "Over time, he realizes that the sweetness of worship has disappeared and that his heart has become hard."
+    },
+    {
+      "id": "faith_strengthening_why_9",
+      "type": "introduction",
+      "text": "The second person also worships Allah."
+    },
+    {
+      "id": "faith_strengthening_why_10",
+      "type": "introduction",
+      "text": "But he knows that Iman can both increase and decrease."
+    },
+    {
+      "id": "faith_strengthening_why_11",
+      "type": "introduction",
+      "text": "Therefore, he constantly takes care of his heart."
+    },
+    {
+      "id": "faith_strengthening_why_12",
+      "type": "introduction",
+      "text": "He regularly reads the Qur'an, reflects upon its meanings, remembers Allah frequently, makes dua, attends gatherings of beneficial knowledge, and strives to increase his righteous deeds."
+    },
+    {
+      "id": "faith_strengthening_why_13",
+      "type": "introduction",
+      "text": "Whenever he feels his faith weakening, he does not ignore it."
+    },
+    {
+      "id": "faith_strengthening_why_14",
+      "type": "introduction",
+      "text": "Instead, he searches for ways to draw closer to Allah."
+    },
+    {
+      "id": "faith_strengthening_why_15",
+      "type": "introduction",
+      "text": "During hardships, his heart remains calmer."
+    },
+    {
+      "id": "faith_strengthening_why_16",
+      "type": "introduction",
+      "text": "During worship, he experiences greater sincerity."
+    },
+    {
+      "id": "faith_strengthening_why_17",
+      "type": "introduction",
+      "text": "As time passes, his love for Allah grows stronger, and so does his faith."
+    },
+    {
+      "id": "faith_strengthening_why_18",
+      "type": "introduction",
+      "text": "Which of these two people is more likely to preserve their faith until the end of life?"
+    },
+    {
+      "id": "faith_strengthening_why_19",
+      "type": "introduction",
+      "text": "Whose Iman will become stronger?"
+    },
+    {
+      "id": "faith_strengthening_why_20",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "faith_strengthening_why_21",
+      "type": "introduction",
+      "text": "Iman does not remain constant. It increases through obedience to Allah and decreases because of sins and negligence. Therefore, every Muslim should constantly strive to strengthen their faith."
+    },
+    {
+      "id": "faith_strengthening_why_22",
+      "type": "introduction",
+      "text": "Allah created human hearts to be changeable."
+    },
+    {
+      "id": "faith_strengthening_why_23",
+      "type": "introduction",
+      "text": "For this reason, believers should never assume that today's level of faith will remain sufficient forever."
+    },
+    {
+      "id": "faith_strengthening_why_24",
+      "type": "introduction",
+      "text": "They continually ask Allah to keep their hearts firm."
+    },
+    {
+      "id": "faith_strengthening_why_25",
+      "type": "introduction",
+      "text": "They know that even the best of people constantly asked Allah for steadfastness."
+    },
+    {
+      "id": "faith_strengthening_why_26",
+      "type": "introduction",
+      "text": "Every Prophet gave great attention to strengthening faith."
+    },
+    {
+      "id": "faith_strengthening_why_27",
+      "type": "introduction",
+      "text": "They constantly remembered Allah, supplicated to Him, remained patient during trials, and never abandoned worship."
+    },
+    {
+      "id": "faith_strengthening_why_28",
+      "type": "introduction",
+      "text": "This was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "faith_strengthening_why_29",
+      "type": "introduction",
+      "text": "Although he was the best of mankind, he worshipped Allah abundantly, frequently asked Allah to keep his heart firm, and encouraged his Companions to continually renew their faith."
+    },
+    {
+      "id": "faith_strengthening_why_30",
+      "type": "introduction",
+      "text": "Therefore, Islam nurtures believers who care for their hearts every day and continually strive to strengthen their Iman."
+    },
+    {
+      "id": "faith_strengthening_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why Iman can increase and decrease;",
+        "which deeds strengthen faith the most;",
+        "what the Qur'an and the Sunnah teach about increasing Iman;",
+        "what causes the heart to weaken;",
+        "how to strengthen your relationship with Allah every day."
+      ]
+    },
+    {
+      "id": "faith_strengthening_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "faith_strengthening_main_1",
+      "type": "mainText",
+      "text": "Strengthening Iman means continually caring for one's heart through worshipping Allah, learning His religion, performing both obligatory and voluntary acts of worship, abandoning sins, and striving every day to draw closer to Allah."
+    },
+    {
+      "id": "faith_strengthening_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "faith_strengthening_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"When His verses are recited to them, it increases them in faith...\"\nSurah Al-Anfal, 8:2."
+    },
+    {
+      "id": "faith_strengthening_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nReading and reflecting upon the Qur'an increases a believer's Iman."
+    },
+    {
+      "id": "faith_strengthening_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"The true believers are only those whose hearts tremble when Allah is mentioned...\"\nSurah Al-Anfal, 8:2."
+    },
+    {
+      "id": "faith_strengthening_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nRemembering Allah brings life to the heart and strengthens faith."
+    },
+    {
+      "id": "faith_strengthening_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, it is through the remembrance of Allah that hearts find peace.\"\nSurah Ar-Ra'd, 13:28."
+    },
+    {
+      "id": "faith_strengthening_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nTrue peace of heart comes through constant remembrance of Allah and closeness to Him."
+    },
+    {
+      "id": "faith_strengthening_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "faith_strengthening_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Iman has more than seventy (or more than sixty) branches. The highest of them is saying: 'There is no deity worthy of worship except Allah,' and the lowest of them is removing something harmful from the road. And modesty is one of the branches of Iman.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 9.\nImam Muslim, Sahih, Hadith No. 35."
+    },
+    {
+      "id": "faith_strengthening_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nIman is expressed through many words, actions, and qualities. Every righteous deed contributes to strengthening one's faith."
+    },
+    {
+      "id": "faith_strengthening_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Anas ibn Malik رضي الله عنه\nThe Messenger of Allah ﷺ frequently supplicated:\n\"O Turner of the hearts, keep my heart firm upon Your religion.\"\nNarrated by:\nImam At-Tirmidhi, Sunan, Hadith No. 2140.\nThis hadith has been authenticated by a number of scholars."
+    },
+    {
+      "id": "faith_strengthening_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nEven the Messenger of Allah ﷺ constantly asked Allah to keep his heart firm. This demonstrates how important it is for every Muslim to continually care for and strengthen their Iman."
+    },
+    {
+      "id": "faith_strengthening_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "faith_strengthening_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nHe said:\n\"Indeed, a believer sees his sins as though he were sitting beneath a mountain, fearing that it might collapse upon him.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6308."
+    },
+    {
+      "id": "faith_strengthening_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this narration?\n\nThe Companions constantly monitored the condition of their hearts. The stronger their Iman became, the more they feared disobeying Allah and the quicker they were to repent."
+    },
+    {
+      "id": "faith_strengthening_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Indeed, Iman wears out within the heart just as clothes wear out. Therefore, ask Allah to renew the Iman in your hearts.\"\nNarrated by:\nAt-Tabarani in *Al-Mu'jam Al-Awsat.*\nThis hadith has been graded Hasan (good) by a number of contemporary scholars."
+    },
+    {
+      "id": "faith_strengthening_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe Companions understood that Iman requires continual renewal. Therefore, they consistently worshipped Allah, recited the Qur'an, remembered Him frequently, and asked Him to strengthen their faith."
+    },
+    {
+      "id": "faith_strengthening_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "faith_strengthening_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Taymiyyah رحمه الله wrote:"
+    },
+    {
+      "id": "faith_strengthening_scholars_2",
+      "type": "quote",
+      "text": "\"Iman increases through obedience to Allah and decreases through disobedience.\""
+    },
+    {
+      "id": "faith_strengthening_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Majmu' Al-Fatawa.*"
+    },
+    {
+      "id": "faith_strengthening_scholars_4",
+      "type": "mainText",
+      "text": "These words summarize the belief of Ahl As-Sunnah wal-Jama'ah that Iman is not fixed but can increase and decrease."
+    },
+    {
+      "id": "faith_strengthening_scholars_5",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "faith_strengthening_scholars_6",
+      "type": "quote",
+      "text": "\"The most beneficial things for the heart are constant recitation of the Qur'an with reflection, remembrance of Allah, sincere repentance, and keeping away from sins.\""
+    },
+    {
+      "id": "faith_strengthening_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Al-Fawa'id.*"
+    },
+    {
+      "id": "faith_strengthening_scholars_8",
+      "type": "mainText",
+      "text": "These words show that strengthening Iman requires continuous spiritual effort and self-discipline."
+    },
+    {
+      "id": "faith_strengthening_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "faith_strengthening_simple_1",
+      "type": "mainText",
+      "text": "Iman does not remain at one fixed level."
+    },
+    {
+      "id": "faith_strengthening_simple_2",
+      "type": "mainText",
+      "text": "It increases through obedience to Allah and decreases through disobedience."
+    },
+    {
+      "id": "faith_strengthening_simple_3",
+      "type": "mainText",
+      "text": "The more a person remembers Allah, reads the Qur'an, performs righteous deeds, and avoids sins, the stronger their faith becomes."
+    },
+    {
+      "id": "faith_strengthening_simple_4",
+      "type": "mainText",
+      "text": "The greatest means of strengthening Iman include:"
+    },
+    {
+      "id": "faith_strengthening_simple_5",
+      "type": "mainText",
+      "text": "reading the Qur'an and reflecting upon its meanings;"
+    },
+    {
+      "id": "faith_strengthening_simple_6",
+      "type": "mainText",
+      "text": "performing the obligatory prayers on time;"
+    },
+    {
+      "id": "faith_strengthening_simple_7",
+      "type": "mainText",
+      "text": "engaging in voluntary acts of worship;"
+    },
+    {
+      "id": "faith_strengthening_simple_8",
+      "type": "mainText",
+      "text": "making frequent Dhikr and Dua;"
+    },
+    {
+      "id": "faith_strengthening_simple_9",
+      "type": "mainText",
+      "text": "seeking beneficial Islamic knowledge;"
+    },
+    {
+      "id": "faith_strengthening_simple_10",
+      "type": "mainText",
+      "text": "keeping the company of righteous people;"
+    },
+    {
+      "id": "faith_strengthening_simple_11",
+      "type": "mainText",
+      "text": "reflecting upon Allah's creation;"
+    },
+    {
+      "id": "faith_strengthening_simple_12",
+      "type": "mainText",
+      "text": "sincerely repenting after every sin."
+    },
+    {
+      "id": "faith_strengthening_simple_13",
+      "type": "mainText",
+      "text": "At the same time, there are factors that weaken Iman:"
+    },
+    {
+      "id": "faith_strengthening_simple_14",
+      "type": "mainText",
+      "text": "continuously committing sins;"
+    },
+    {
+      "id": "faith_strengthening_simple_15",
+      "type": "mainText",
+      "text": "neglecting the prayers;"
+    },
+    {
+      "id": "faith_strengthening_simple_16",
+      "type": "mainText",
+      "text": "excessive attachment to worldly life;"
+    },
+    {
+      "id": "faith_strengthening_simple_17",
+      "type": "mainText",
+      "text": "pointless entertainment;"
+    },
+    {
+      "id": "faith_strengthening_simple_18",
+      "type": "mainText",
+      "text": "bad company;"
+    },
+    {
+      "id": "faith_strengthening_simple_19",
+      "type": "mainText",
+      "text": "neglecting the remembrance of Allah."
+    },
+    {
+      "id": "faith_strengthening_simple_20",
+      "type": "mainText",
+      "text": "A believer constantly monitors the condition of their heart."
+    },
+    {
+      "id": "faith_strengthening_simple_21",
+      "type": "mainText",
+      "text": "Whenever they notice their faith becoming weaker, they do not delay correcting it."
+    },
+    {
+      "id": "faith_strengthening_simple_22",
+      "type": "mainText",
+      "text": "Instead, they return to the Qur'an, worship, and sincere repentance."
+    },
+    {
+      "id": "faith_strengthening_simple_23",
+      "type": "mainText",
+      "text": "Imagine a fire."
+    },
+    {
+      "id": "faith_strengthening_simple_24",
+      "type": "mainText",
+      "text": "If you continually add firewood, it burns brightly and remains strong."
+    },
+    {
+      "id": "faith_strengthening_simple_25",
+      "type": "mainText",
+      "text": "But if you stop caring for it, the flames gradually weaken until the fire eventually goes out."
+    },
+    {
+      "id": "faith_strengthening_simple_26",
+      "type": "mainText",
+      "text": "Iman is very similar."
+    },
+    {
+      "id": "faith_strengthening_simple_27",
+      "type": "mainText",
+      "text": "Righteous deeds, reciting the Qur'an, remembering Allah, seeking knowledge, and worship continuously nourish the heart."
+    },
+    {
+      "id": "faith_strengthening_simple_28",
+      "type": "mainText",
+      "text": "Sins, heedlessness, and excessive attachment to worldly life gradually weaken faith."
+    },
+    {
+      "id": "faith_strengthening_simple_29",
+      "type": "mainText",
+      "text": "That is why Iman requires daily care."
+    },
+    {
+      "id": "faith_strengthening_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "faith_strengthening_life_examples",
+      "type": "list",
+      "items": [
+        "If you continually add firewood, it burns brightly and remains strong.",
+        "But if you stop caring for it, the flames gradually weaken until the fire eventually goes out.",
+        "Righteous deeds, reciting the Qur'an, remembering Allah, seeking knowledge, and worship continuously nourish the heart."
+      ]
+    },
+    {
+      "id": "faith_strengthening_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "faith_strengthening_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"Since I already have faith, my Iman will always remain strong.\" Iman increases and decreases. Therefore, it must be strengthened continuously."
+    },
+    {
+      "id": "faith_strengthening_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"Knowledge alone is enough to strengthen Iman.\" Knowledge is extremely important. However, true Iman grows only when knowledge is accompanied by worship, righteous deeds, and sincerity."
+    },
+    {
+      "id": "faith_strengthening_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"A few small sins will not affect my faith.\" Every sin leaves a mark upon the heart. If a person does not repent, the heart gradually becomes less receptive to the truth."
+    },
+    {
+      "id": "faith_strengthening_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"I will worship more when I feel inspired.\" Strengthening Iman requires consistency. The deeds most beloved to Allah are those that are performed regularly, even if they are small."
+    },
+    {
+      "id": "faith_strengthening_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "faith_strengthening_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I care for my Iman every day?",
+        "Do I read the Qur'an with reflection?",
+        "Do I remember Allah daily?",
+        "Which sins weaken my heart the most?",
+        "What can I change today to become closer to Allah?"
+      ]
+    },
+    {
+      "id": "faith_strengthening_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "faith_strengthening_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Read at least a few verses of the Qur'an together with their translation, and reflect upon their meanings.",
+        "Set aside time every day for Dhikr and sincere Dua, asking Allah to strengthen your Iman.",
+        "Every evening, record in the app one deed that strengthened your faith today and one habit that you decided to abandon for the sake of Allah's pleasure."
+      ]
+    },
+    {
+      "id": "faith_strengthening_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "faith_strengthening_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Iman increases through obedience to Allah and decreases because of sins.",
+        "Reading the Qur'an, Dhikr, prayer, Islamic knowledge, repentance, and righteous deeds are the greatest means of strengthening faith.",
+        "Sins, heedlessness, excessive attachment to worldly life, and bad company weaken the heart.",
+        "Even the Messenger of Allah ﷺ continually asked Allah to keep his heart firm.",
+        "Caring for one's Iman should be a daily responsibility for every Muslim.",
+        "The more a believer turns to Allah, recites the Qur'an, increases righteous deeds, purifies the heart from sins, and consistently strives for self-improvement, the stronger their Iman becomes, the more sincere their worship becomes, the purer their heart becomes, and the closer they come to the mercy and pleasure of Almighty Allah."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_worship_following_sunnah",
+  "type": "topic",
+  "area": "worship",
+  "title": "Ibodatda Sunnatga ergashish",
+  "sourceLocale": "ru",
+  "locale": "uz",
+  "language": "uz",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 3,
+  "contentFile": "worship_following_sunnah",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

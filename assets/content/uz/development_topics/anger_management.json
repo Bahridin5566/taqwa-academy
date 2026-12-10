@@ -1,0 +1,500 @@
+{
+  "lessonId": "topic_character_anger_management",
+  "title": "G‘azabni boshqarish",
+  "subtitle": "G‘azabni boshqarish — Allohning roziligi uchun his-tuyg‘ularni jilovlash va g‘azabning adolatsizlik yoki gunohga olib kelishiga yo‘l qo‘ymaslikdir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al Imran 3:134; Fussilat 41:34; Al-Furqan 25:63",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6116, 6114; Muslim 2609",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "anger_management_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "anger_management_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "anger_management_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri o‘z g‘azabini boshqara olmaydi."
+    },
+    {
+      "id": "anger_management_why_3",
+      "type": "introduction",
+      "text": "Kimdir unga yoqmaydigan gap aytsa yoki uning xohishiga zid ish qilsa, u darhol baqiradi, haqorat qiladi, boshqalarni ranjitadi yoki shoshqaloqlik bilan qarorlar qabul qiladi."
+    },
+    {
+      "id": "anger_management_why_4",
+      "type": "introduction",
+      "text": "Bir necha daqiqadan keyin g‘azabi bosiladi."
+    },
+    {
+      "id": "anger_management_why_5",
+      "type": "introduction",
+      "text": "Ammo buzilgan munosabatlar, aytilgan og‘ir so‘zlar va yetkazilgan og‘riq yillar davomida qolishi mumkin."
+    },
+    {
+      "id": "anger_management_why_6",
+      "type": "introduction",
+      "text": "Ikkinchi inson ham g‘azablanadi."
+    },
+    {
+      "id": "anger_management_why_7",
+      "type": "introduction",
+      "text": "Lekin u o‘zini to‘xtata oladi."
+    },
+    {
+      "id": "anger_management_why_8",
+      "type": "introduction",
+      "text": "U Allohni eslaydi, tilini tiyadi, tinchlanadi va shundan keyingina qaror qabul qiladi."
+    },
+    {
+      "id": "anger_management_why_9",
+      "type": "introduction",
+      "text": "Shu sababli u o‘z obro‘sini, odamlarning hurmatini va Allohning roziligini saqlab qoladi."
+    },
+    {
+      "id": "anger_management_why_10",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "anger_management_why_11",
+      "type": "introduction",
+      "text": "Alloh qaysi birini yaxshi ko‘radi?"
+    },
+    {
+      "id": "anger_management_why_12",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "anger_management_why_13",
+      "type": "introduction",
+      "text": "Aynan g‘azabni boshqara bilish kuchli mo‘minning eng muhim fazilatlaridan biridir."
+    },
+    {
+      "id": "anger_management_why_14",
+      "type": "introduction",
+      "text": "Bu oilani himoya qiladi, do‘stlikni saqlaydi, mojarolarning oldini oladi va insonga oqilona qarorlar qabul qilishga yordam beradi."
+    },
+    {
+      "id": "anger_management_why_15",
+      "type": "introduction",
+      "text": "G‘azabning o‘zi gunoh emas."
+    },
+    {
+      "id": "anger_management_why_16",
+      "type": "introduction",
+      "text": "Bu Alloh inson tabiatiga joylashtirgan tabiiy tuyg‘udir."
+    },
+    {
+      "id": "anger_management_why_17",
+      "type": "introduction",
+      "text": "Gunoh esa inson bu tuyg‘udan qanday foydalanishida namoyon bo‘ladi."
+    },
+    {
+      "id": "anger_management_why_18",
+      "type": "introduction",
+      "text": "Agar g‘azab zulmga, qo‘pollikka, zo‘ravonlikka yoki gunohga olib borsa, u xavfli bo‘ladi."
+    },
+    {
+      "id": "anger_management_why_19",
+      "type": "introduction",
+      "text": "Ammo inson o‘zini boshqara olsa va g‘azabini faqat haqiqat hamda adolatni himoya qilish yo‘lida ishlatsa, bu fazilatga aylanadi."
+    },
+    {
+      "id": "anger_management_why_20",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar o‘zlarini boshqara oladigan zotlar bo‘lganlar."
+    },
+    {
+      "id": "anger_management_why_21",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "anger_management_why_22",
+      "type": "introduction",
+      "text": "U zot Allohning chegaralari buzilganda g‘azablanganlar, ammo hech qachon g‘azablarini zulm yoki shaxsiy qasosga aylantirmaganlar."
+    },
+    {
+      "id": "anger_management_why_23",
+      "type": "introduction",
+      "text": "Shuning uchun Islom g‘azabni yo‘q qilishni emas, balki uni boshqarishni o‘rgatadi."
+    },
+    {
+      "id": "anger_management_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda g‘azab nimani anglatishini;",
+        "nima uchun g‘azabni boshqarish kuch belgisi ekanini;",
+        "g‘azabning eng ko‘p uchraydigan sabablarini;",
+        "Rasululloh ﷺ qanday qilib tinchlanishni o‘rgatganlarini;",
+        "o‘zida sabr va o‘zini boshqarish fazilatini qanday rivojlantirishni."
+      ]
+    },
+    {
+      "id": "anger_management_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "anger_management_main_1",
+      "type": "mainText",
+      "text": "G‘azabni boshqarish — bu insonning Allohning roziligi uchun o‘z his-tuyg‘ularini nazorat qilishi, g‘azabning uni zulmga, gunohga yoki boshqalarga zarar yetkazishga olib borishiga yo‘l qo‘ymasligi hamda qarorlarni hissiyot bilan emas, balki aql bilan qabul qilishidir. G‘azabni nazorat qilish kuchli iymon va yetuk axloqning belgilaridan biridir."
+    },
+    {
+      "id": "anger_management_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "anger_management_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ular g‘azablarini yutadigan va odamlarni kechiradigan zotlardir. Alloh yaxshilik qiluvchilarni sevadi.\"\n\"Oli Imron\" surasi, 3:134."
+    },
+    {
+      "id": "anger_management_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh g‘azabini jilovlay oladigan va kechirimli bo‘lgan insonlarni alohida maqtaydi. Bunday insonlar Alloh sevgan bandalardandir."
+    },
+    {
+      "id": "anger_management_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Yaxshilik bilan yomonlik teng bo‘lmaydi. Sen yomonlikni eng yaxshi yo‘l bilan qaytar. Shunda sen bilan o‘rtasida adovat bo‘lgan kishi go‘yo yaqin do‘st bo‘lib qoladi.\"\n\"Fussilat\" surasi, 41:34."
+    },
+    {
+      "id": "anger_management_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nG‘azab ko‘pincha yomonlikka yomonlik bilan javob berishga undaydi. Ammo Alloh bizni yaxshiroq yo‘lni tanlashga — yaxshilik, hikmat va oliyjanoblik bilan javob berishga o‘rgatadi."
+    },
+    {
+      "id": "anger_management_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Johillar ularga murojaat qilganlarida: 'Salom!' deydilar.\"\n\"Al-Furqon\" surasi, 25:63."
+    },
+    {
+      "id": "anger_management_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nSolih bandalar boshqalarning qo‘polligi o‘z xulq-atvorlarini boshqarishiga yo‘l qo‘ymaydilar. Ular xotirjamlikni saqlaydilar va yomonlikka yomonlik bilan javob bermaydilar."
+    },
+    {
+      "id": "anger_management_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "anger_management_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nBir kishi Rasululloh ﷺdan:\n\"Menga nasihat qiling.\"\n— dedi.\nU zot:\n\"G‘azablanma.\"\n— dedilar.\nU kishi bu iltimosini bir necha bor takrorladi va Rasululloh ﷺ har safar:\n\"G‘azablanma.\"\n— deb javob berdilar.\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №6116."
+    },
+    {
+      "id": "anger_management_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nRasululloh ﷺ tabiiy g‘azab hissini man etmaganlar. U zot insonni g‘azab o‘zini boshqarib, gunoh va adolatsizlikka olib borishidan ogohlantirganlar."
+    },
+    {
+      "id": "anger_management_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kuchli odam kurashda boshqalarni yiqitadigan kishi emas. Haqiqiy kuchli kishi — g‘azab paytida o‘zini boshqara oladigan kishidir.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №6114.\nImom Muslim, \"Sahih\", Hadis №2609."
+    },
+    {
+      "id": "anger_management_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHaqiqiy kuch jismoniy qudrat bilan o‘lchanmaydi. Eng buyuk g‘alaba — bu insonning o‘z g‘azabi va nafsini yenga olishidir."
+    },
+    {
+      "id": "anger_management_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "anger_management_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Mo‘min g‘azabining uni adolatsizlikka olib borishiga yo‘l qo‘ymaydi.\"\nManba:\nBu ma'no sahobalarning nasihatlariga asoslangan Islom axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "anger_management_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar g‘azabning o‘zi muammo emasligini yaxshi tushunganlar. Haqiqiy muammo inson o‘z g‘azabiga so‘zlari, amallari va qarorlarini boshqarishga imkon berganida boshlanadi."
+    },
+    {
+      "id": "anger_management_companion_2",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Molik رضي الله عنه aytganlar:\n\"Men Rasululloh ﷺning shaxsiy g‘azablari sababli o‘zlari uchun qasos olganlarini hech qachon ko‘rmaganman.\"\nBu ma'no Rasululloh ﷺning hayotlari haqidagi ko‘plab sahih rivoyatlar bilan tasdiqlangan."
+    },
+    {
+      "id": "anger_management_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nRasululloh ﷺ g‘azablangan paytlarida ham doimo adolatni saqlaganlar. U zotning hissiyotlari hech qachon ularni zulm qilishga yoki shaxsiy qasos olishga olib bormagan."
+    },
+    {
+      "id": "anger_management_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "anger_management_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "anger_management_scholars_2",
+      "type": "quote",
+      "text": "\"'G‘azablanma' degan hadisning ma'nosi shuki: g‘azabing ortidan ergashma va u seni undayotgan ishlarga qo‘l urma.\""
+    },
+    {
+      "id": "anger_management_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih al-Buxoriy\"* va \"G‘azablanma\" hadisi sharhlari."
+    },
+    {
+      "id": "anger_management_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar Islom insondan g‘azab tuyg‘usini butunlay yo‘q qilishni talab qilmasligini ko‘rsatadi."
+    },
+    {
+      "id": "anger_management_scholars_5",
+      "type": "mainText",
+      "text": "Aksincha, uni boshqarishni va xulq-atvorini g‘azab emas, aql boshqarishini o‘rgatadi."
+    },
+    {
+      "id": "anger_management_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "anger_management_scholars_7",
+      "type": "quote",
+      "text": "\"G‘azab olovga o‘xshaydi. Agar inson uni boshidayoq o‘chirmasa, u uning aqlini, tilini va amallarini kuydirishi mumkin.\""
+    },
+    {
+      "id": "anger_management_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb kasalliklari va nafs tarbiyasi haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "anger_management_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar insonning eng ko‘p xatolari aynan nazorat qilinmagan g‘azab paytida sodir bo‘lishini eslatadi."
+    },
+    {
+      "id": "anger_management_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "anger_management_simple_1",
+      "type": "mainText",
+      "text": "G‘azabni boshqarish — bu jahldorlik, xafagarchilik yoki kuchli hissiy bosim paytida o‘zini nazorat qila olish qobiliyatidir."
+    },
+    {
+      "id": "anger_management_simple_2",
+      "type": "mainText",
+      "text": "G‘azabini boshqara oladigan inson:"
+    },
+    {
+      "id": "anger_management_simple_3",
+      "type": "mainText",
+      "text": "his-tuyg‘ularining so‘zlarini boshqarishiga yo‘l qo‘ymaydi;"
+    },
+    {
+      "id": "anger_management_simple_4",
+      "type": "mainText",
+      "text": "kuchli g‘azab holatida muhim qarorlar qabul qilmaydi;"
+    },
+    {
+      "id": "anger_management_simple_5",
+      "type": "mainText",
+      "text": "boshqalarga zarar yetkazishdan oldin o‘zini to‘xtata oladi;"
+    },
+    {
+      "id": "anger_management_simple_6",
+      "type": "mainText",
+      "text": "tilini va xatti-harakatlarini nazorat qiladi;"
+    },
+    {
+      "id": "anger_management_simple_7",
+      "type": "mainText",
+      "text": "qasosni emas, adolatni izlaydi;"
+    },
+    {
+      "id": "anger_management_simple_8",
+      "type": "mainText",
+      "text": "eng qiyin hissiy lahzalarda ham Alloh uni ko‘rib turganini unutmaydi."
+    },
+    {
+      "id": "anger_management_simple_9",
+      "type": "mainText",
+      "text": "G‘azabni nazorat qilish befarqlik degani emas."
+    },
+    {
+      "id": "anger_management_simple_10",
+      "type": "mainText",
+      "text": "Bu birinchi hissiy portlash o‘rniga to‘g‘ri javobni tanlay olishdir."
+    },
+    {
+      "id": "anger_management_simple_11",
+      "type": "mainText",
+      "text": "Haqiqiy kuch inson o‘z nafsini yenga olgan paytda namoyon bo‘ladi."
+    },
+    {
+      "id": "anger_management_simple_12",
+      "type": "mainText",
+      "text": "Avtomobilni tasavvur qiling."
+    },
+    {
+      "id": "anger_management_simple_13",
+      "type": "mainText",
+      "text": "Uning dvigateli juda kuchli."
+    },
+    {
+      "id": "anger_management_simple_14",
+      "type": "mainText",
+      "text": "Agar haydovchi uni boshqara olsa, shu kuch uni manziliga tez yetkazadi."
+    },
+    {
+      "id": "anger_management_simple_15",
+      "type": "mainText",
+      "text": "Ammo rulni qo‘yib yuborsa, o‘sha kuchning o‘zi halokatga sabab bo‘ladi."
+    },
+    {
+      "id": "anger_management_simple_16",
+      "type": "mainText",
+      "text": "G‘azab ham xuddi kuchli dvigatelga o‘xshaydi."
+    },
+    {
+      "id": "anger_management_simple_17",
+      "type": "mainText",
+      "text": "Uning o‘zi yomon emas."
+    },
+    {
+      "id": "anger_management_simple_18",
+      "type": "mainText",
+      "text": "Xavf inson uni boshqara olmay qolganida boshlanadi."
+    },
+    {
+      "id": "anger_management_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "anger_management_life_examples",
+      "type": "list",
+      "items": [
+        "Agar haydovchi uni boshqara olsa, shu kuch uni manziliga tez yetkazadi.",
+        "Ammo rulni qo‘yib yuborsa, o‘sha kuchning o‘zi halokatga sabab bo‘ladi.",
+        "Xavf inson uni boshqara olmay qolganida boshlanadi."
+      ]
+    },
+    {
+      "id": "anger_management_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "anger_management_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Agar g‘azablansam, demak gunoh qilibman.\" Yo‘q. G‘azab hissining o‘zi gunoh emas. Gunoh inson g‘azab ta'sirida zulm qilganida, harom so‘zlarni aytganida yoki boshqalarga zarar yetkazganida boshlanadi."
+    },
+    {
+      "id": "anger_management_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Haqiqiy erkak har doim kuch bilan javob berishi kerak.\" Yo‘q. Rasululloh ﷺ kuchli inson deb boshqalarni yengadigan kishini emas, balki g‘azab paytida o‘zini yenga oladigan kishini aytganlar."
+    },
+    {
+      "id": "anger_management_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Agar jim tursam, odamlar meni zaif deb o‘ylaydilar.\" Yo‘q. Ko‘p hollarda jim qolish, tinchlanish va keyin javob berish bir lahzalik g‘azab portlashidan ko‘ra ancha katta kuch talab qiladi."
+    },
+    {
+      "id": "anger_management_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Bu mening fe'l-atvorim, uni o‘zgartirib bo‘lmaydi.\" Yo‘q. Islom go‘zal axloqni tarbiyalash mumkinligini o‘rgatadi. Inson o‘z ustida ishlash, mashq qilish va Allohdan yordam so‘rash orqali his-tuyg‘ularini boshqarishni o‘rganishi mumkin."
+    },
+    {
+      "id": "anger_management_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "anger_management_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Keyinchalik afsuslanadigan so‘zlarni tez-tez aytamanmi?",
+        "G‘azablana boshlaganimda o‘zimni to‘xtata olamanmi?",
+        "Kuchli g‘azab holatida muhim qarorlar qabul qilamanmi?",
+        "Jahlim chiqqan paytda Allohni eslaymanmi?",
+        "Yillar o‘tgani sari xotirjamroq bo‘lib boryapmanmi yoki g‘azabim kuchayib boryaptimi?"
+      ]
+    },
+    {
+      "id": "anger_management_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "anger_management_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "G‘azabni his qilishingiz bilanoq darhol ayting: «A'uzu billahi minash-shaytonir-rojim.» (*«Quvilgan shaytondan Allohdan panoh so‘rayman.»*)",
+        "Agar g‘azab kuchaysa, suhbatni to‘xtating, holatingizni o‘zgartiring (agar tik turgan bo‘lsangiz — o‘tiring, agar o‘tirgan bo‘lsangiz — yoting) va imkon bo‘lsa, Rasululloh ﷺ o‘rgatganlaridek tahorat oling.",
+        "Har kuni kechqurun ilovaga bitta holatni yozing: qachon g‘azabingizni jilovlay oldingiz yoki qaysi vaziyatda yanada donoroq yo‘l tutishingiz mumkinligini anglab yetdingiz."
+      ]
+    },
+    {
+      "id": "anger_management_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "anger_management_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "G‘azab tabiiy tuyg‘udir, ammo uni boshqarish har bir mo‘minning burchidir.",
+        "Haqiqiy kuch boshqalarni yengishda emas, balki o‘z nafsini yengishda namoyon bo‘ladi.",
+        "Islom his-tuyg‘ularni bostirishni emas, balki ularni halol va adolatli yo‘nalishga boshqarishni o‘rgatadi.",
+        "Insonning eng ko‘p xatolari aynan nazorat qilinmagan g‘azab paytida sodir bo‘ladi.",
+        "Rasululloh ﷺ mukammal o‘zini boshqarish namunasi edilar: u zot hech qachon shaxsiy g‘azablarining zulmga olib kelishiga yo‘l qo‘ymaganlar.",
+        "Inson Allohning roziligi uchun g‘azabini boshqarishni qanchalik yaxshi o‘rgansa, uning qalbi shunchalik xotirjam, qarorlari shunchalik dono, odamlar bilan munosabatlari shunchalik mustahkam va Parvardigorining roziligiga shunchalik yaqin bo‘ladi."
+      ]
+    }
+  ]
+}

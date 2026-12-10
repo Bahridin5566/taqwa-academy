@@ -1,0 +1,19 @@
+{
+  "id": "begin_with_allah_duas",
+  "type": "collection",
+  "status": "available",
+  "notes": "A collection for beginning the day: words after waking, remembrance upon waking at night, and essential morning du‘as and adhkar. Open each card to see the Arabic text, transliteration, meaning, source, and repetition count.",
+  "item_ids": [
+    "after_sleep_dua",
+    "waking_at_night_dua",
+    "morning_three_surahs",
+    "sayyidul_istighfar",
+    "morning_by_allah",
+    "morning_dominion_full",
+    "seeking_refuge_from_self",
+    "morning_evening_afiyah",
+    "bismillah_protection",
+    "subhanallah_wa_bihamdihi_100",
+    "morning_blessings_acknowledgment"
+  ]
+}

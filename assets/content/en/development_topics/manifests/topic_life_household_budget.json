@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_life_household_budget",
+  "type": "topic",
+  "area": "life_responsibility",
+  "title": "Family Budget",
+  "sourceLocale": "ru",
+  "locale": "en",
+  "language": "en",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "notStarted",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 24,
+  "contentFile": "life_household_budget",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

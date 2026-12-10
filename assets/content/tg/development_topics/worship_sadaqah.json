@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_sadaqah",
+  "title": "Садақа ва хайроти пинҳонӣ",
+  "subtitle": "Садақа аз закот васеътар буда, кӯмаки ихтиёрӣ ва намудҳои зиёди некӣ мебошад. Аллоҳ садақаи ошкорро хуб ва садақаи пинҳонӣ ба камбизоатро беҳтар номид (Ал-Бақара, 2:271).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_sadaqah_1",
+      "type": "introduction",
+      "text": "Садақа аз закот васеътар буда, кӯмаки ихтиёрӣ ва намудҳои зиёди некӣ мебошад. Аллоҳ садақаи ошкорро хуб ва садақаи пинҳонӣ ба камбизоатро беҳтар номид (Ал-Бақара, 2:271)."
+    },
+    {
+      "id": "worship_sadaqah_2",
+      "type": "hadithEvidence",
+      "text": "Расули Худо ﷺ шахси садақаи хеле пинҳонӣ диҳандаро аз аҳли сояи рӯзи Қиёмат номиданд (Саҳеҳ Бухорӣ, №1423; Саҳеҳ Муслим, №1031). Кӯмак набояд обрӯи гирандаро паст ё зарарро маблағгузорӣ кунад."
+    }
+  ]
+}

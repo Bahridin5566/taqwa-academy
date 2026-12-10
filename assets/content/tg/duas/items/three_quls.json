@@ -1,0 +1,9 @@
+{
+  "id": "three_quls",
+  "type": "collection",
+  "status": "available",
+  "item_ids": [
+    "morning_three_surahs"
+  ],
+  "context": "morning_evening"
+}

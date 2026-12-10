@@ -1,0 +1,620 @@
+{
+  "lessonId": "topic_character_giving_advice",
+  "title": "Qanday nasihat qilish kerak",
+  "subtitle": "Nasihat berish — insonga chin dildan yaxshilikni istash va uni haqiqatga yaqinlashtirishga yordam berishdir; mo‘min donolik, muloyimlik va hurmat bilan nasihat qiladi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Nahl 16:125; Al Imran 3:159; Ta-Ha 20:44",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Muslim 55; Al-Bukhari 6927; Muslim 2165",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "ash-Shafii; Ibn Rajab",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "giving_advice_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "giving_advice_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "giving_advice_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam nasihat berishni yaxshi ko‘radi."
+    },
+    {
+      "id": "giving_advice_why_3",
+      "type": "introduction",
+      "text": "Lekin u buni hammaning oldida qiladi."
+    },
+    {
+      "id": "giving_advice_why_4",
+      "type": "introduction",
+      "text": "U qo‘pol gapiradi, boshqalarning xatolarini ta'kidlaydi va o‘zini hammasini yaxshiroq biladigan qilib ko‘rsatishga harakat qiladi."
+    },
+    {
+      "id": "giving_advice_why_5",
+      "type": "introduction",
+      "text": "Ba'zan uning aytayotgan gaplari to‘g‘ri bo‘ladi."
+    },
+    {
+      "id": "giving_advice_why_6",
+      "type": "introduction",
+      "text": "Ammo ularni aytish usuli sababli inson o‘zini kamsitilgandek his qiladi."
+    },
+    {
+      "id": "giving_advice_why_7",
+      "type": "introduction",
+      "text": "Natijada minnatdorchilik o‘rniga ranjish va qarshilik paydo bo‘ladi."
+    },
+    {
+      "id": "giving_advice_why_8",
+      "type": "introduction",
+      "text": "Odamlar uning nasihatlari foydali bo‘lsa ham, ulardan qochishga harakat qiladilar."
+    },
+    {
+      "id": "giving_advice_why_9",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham boshqalarning xatolarini ko‘radi."
+    },
+    {
+      "id": "giving_advice_why_10",
+      "type": "introduction",
+      "text": "Ammo u qulay vaqtni tanlaydi."
+    },
+    {
+      "id": "giving_advice_why_11",
+      "type": "introduction",
+      "text": "U inson bilan yolg‘iz gaplashadi, xotirjam va hurmat bilan so‘zlaydi."
+    },
+    {
+      "id": "giving_advice_why_12",
+      "type": "introduction",
+      "text": "U ayblashdan emas, balki chin dildan yordam berish istagidan boshlaydi."
+    },
+    {
+      "id": "giving_advice_why_13",
+      "type": "introduction",
+      "text": "Uning maqsadi o‘zining ustunligini ko‘rsatish emas, balki insonning yaxshilanishidir."
+    },
+    {
+      "id": "giving_advice_why_14",
+      "type": "introduction",
+      "text": "Bunday suhbatdan keyin odamlar tahqirni emas, balki qo‘llab-quvvatlashni his qiladilar."
+    },
+    {
+      "id": "giving_advice_why_15",
+      "type": "introduction",
+      "text": "Odamlar qaysi birining nasihatini ko‘proq tinglaydilar?"
+    },
+    {
+      "id": "giving_advice_why_16",
+      "type": "introduction",
+      "text": "Qaysi birining nasihati ko‘proq foyda keltiradi?"
+    },
+    {
+      "id": "giving_advice_why_17",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "giving_advice_why_18",
+      "type": "introduction",
+      "text": "Aynan to‘g‘ri nasihat bera olish samimiyat, donolik va go‘zal Islomiy axloqning muhim belgilaridan biridir."
+    },
+    {
+      "id": "giving_advice_why_19",
+      "type": "introduction",
+      "text": "Yaxshi nasihat insonning o‘zini tuzatishiga yordam beradi, birodarlikni mustahkamlaydi va Allohning roziligiga sabab bo‘ladi."
+    },
+    {
+      "id": "giving_advice_why_20",
+      "type": "introduction",
+      "text": "Noto‘g‘ri nasihat esa buning aksini keltirib chiqarishi mumkin."
+    },
+    {
+      "id": "giving_advice_why_21",
+      "type": "introduction",
+      "text": "U kibrni, ranjishni, janjallarni keltirib chiqaradi va ba'zan insonni hatto haqiqatdan ham uzoqlashtiradi."
+    },
+    {
+      "id": "giving_advice_why_22",
+      "type": "introduction",
+      "text": "Ko‘pincha muammo nasihatning o‘zida emas, balki uni yetkazish usulidadir."
+    },
+    {
+      "id": "giving_advice_why_23",
+      "type": "introduction",
+      "text": "Hatto eng to‘g‘ri so‘zlar ham qo‘pol tarzda, odamlar oldida yoki kibrlanib aytilsa, rad etilishi mumkin."
+    },
+    {
+      "id": "giving_advice_why_24",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar odamlarni haqiqatga donolik va go‘zal muomala bilan da'vat qilganlar."
+    },
+    {
+      "id": "giving_advice_why_25",
+      "type": "introduction",
+      "text": "Ular odamlarni tahqirlashni emas, ularga yaxshilikni xohlaganlar."
+    },
+    {
+      "id": "giving_advice_why_26",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "giving_advice_why_27",
+      "type": "introduction",
+      "text": "U zot nasihatni muloyimlik bilan berar, insonning holatini hisobga olar, qulay vaqtni tanlar va doimo odamlarning to‘g‘ri yo‘lga qaytishini osonlashtirishga harakat qilardilar."
+    },
+    {
+      "id": "giving_advice_why_28",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni nafaqat nasihatni qabul qilishga, balki uni to‘g‘ri berishga ham o‘rgatadi."
+    },
+    {
+      "id": "giving_advice_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomdagi samimiy nasihat (nasihah) nima ekanini;",
+        "nima uchun to‘g‘ri niyat tanqid qilish istagidan muhimroq ekanini;",
+        "Rasululloh ﷺ nasihat berganlarida qanday qoidalarga amal qilganlarini;",
+        "qaysi xatolar nasihatni foydasiz yoki zararli qilib qo‘yishini;",
+        "qanday qilib Allohning roziligiga olib boradigan va odamlarga foyda keltiradigan tarzda nasihat berishni."
+      ]
+    },
+    {
+      "id": "giving_advice_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "giving_advice_main_1",
+      "type": "mainText",
+      "text": "Nasihat berish — bu inson uchun chin dildan yaxshilikni istash, uning xatolarini muloyimlik bilan ko‘rsatish va uni Allohning roziligi uchun haqiqatga yaqinlashtirishga yordam berishdir. Bu o‘zini ulug‘lash, qoralash yoki ustunligini ko‘rsatish uchun emas."
+    },
+    {
+      "id": "giving_advice_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "giving_advice_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Parvardigoringning yo‘liga hikmat va go‘zal nasihat bilan da'vat qil hamda ular bilan eng chiroyli usulda munozara qil.\"\n\"An-Nahl\" surasi, 16:125."
+    },
+    {
+      "id": "giving_advice_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh odamlarni haqiqatga qo‘pollik bilan emas, balki hikmat, go‘zal nasihat va yaxshi so‘zlar bilan chaqirishni buyuradi."
+    },
+    {
+      "id": "giving_advice_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Allohning rahmati sababli sen ularga muloyim bo‘lding. Agar qo‘pol va bag‘ritosh bo‘lganingda, ular albatta atrofingdan tarqalib ketgan bo‘lardilar.\"\n\"Oli Imron\" surasi, 3:159."
+    },
+    {
+      "id": "giving_advice_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMuloyimlik odamlarning nasihatni qabul qilishiga yordam beradi. Qo‘pollik esa ko‘pincha odamlarning hatto haqiqatdan ham yuz o‘girishiga sabab bo‘ladi."
+    },
+    {
+      "id": "giving_advice_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Unga yumshoq so‘z aytinglar. Balki u eslatma olar yoki qo‘rqar.\"\n\"Toha\" surasi, 20:44."
+    },
+    {
+      "id": "giving_advice_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHatto Fir'avnga ham Alloh yumshoq so‘z bilan murojaat qilishni buyurgan. Bu odamlarga nasihat berishda yaxshi so‘zning naqadar muhim ekanini ko‘rsatadi."
+    },
+    {
+      "id": "giving_advice_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "giving_advice_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Tamim ad-Doriy رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Din — nasihatdir.\"\nBiz:\n\"Kim uchun?\" — deb so‘radik.\nU zot dedilar:\n\"Alloh uchun, Uning Kitobi uchun, Uning Rasuli uchun, musulmonlar rahbarlari uchun va barcha musulmonlar uchun.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №55."
+    },
+    {
+      "id": "giving_advice_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nSamimiy nasihat Islomning asoslaridan biridir. Haqiqiy nasihat — bu boshqalarning xatosini izlash emas, balki ular uchun chin dildan yaxshilikni istashdir."
+    },
+    {
+      "id": "giving_advice_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Oisha رضي الله عنها rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Albatta, Alloh barcha ishlarda muloyimlikni sevadi.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", hadis №6927.\nImom Muslim, \"Sahih\", hadis №2165."
+    },
+    {
+      "id": "giving_advice_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nMuloyimlik nasihat berishda ham bo‘lishi kerak. Mehribonlik va hurmat bilan berilgan nasihat qo‘pol tanqidga qaraganda ancha ko‘proq foyda keltiradi."
+    },
+    {
+      "id": "giving_advice_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "giving_advice_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Mo‘min birodarining aybini yashiradi va unga nasihat qiladi, munofiq esa uning aybini oshkor qilib, uni sharmanda qiladi.\"\nManba:\nBu ma'no solih salaflardan Islom axloqi haqidagi kitoblarda rivoyat qilingan."
+    },
+    {
+      "id": "giving_advice_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar nasihatning maqsadi insonni tuzatish ekanini, uni boshqalar oldida tahqirlash emasligini yaxshi tushunganlar. Shuning uchun ular nasihatni ko‘proq yolg‘iz holda va samimiyat bilan berishni afzal ko‘rganlar."
+    },
+    {
+      "id": "giving_advice_companion_2",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abu Tolib رضي الله عنه aytganlar:\n\"Kim birodariga yashirincha nasihat qilsa, uni ziynatlagan bo‘ladi. Kim uni odamlar oldida nasihat qilsa, uni sharmanda qilgan bo‘ladi.\"\nManba:\nBu Ali رضي الله عنهning mashhur hikmatli so‘zlaridan bo‘lib, Islom hikmati va axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "giving_advice_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nEng yaxshi nasihat insonning sha'ni va qadr-qimmatini saqlaydigan nasihatdir. Ochiq tanbeh ko‘pincha tuzatish emas, balki qarshilikni keltirib chiqaradi."
+    },
+    {
+      "id": "giving_advice_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "giving_advice_scholars_1",
+      "type": "mainText",
+      "text": "Imom ash-Shofi'iy رحمه الله aytganlar:"
+    },
+    {
+      "id": "giving_advice_scholars_2",
+      "type": "quote",
+      "text": "\"Kim birodariga yashirincha nasihat qilsa, unga chin dildan yaxshilikni istagan va uni ziynatlagan bo‘ladi. Kim uni oshkora nasihat qilsa, uni sharmanda qilgan va tahqirlagan bo‘ladi.\""
+    },
+    {
+      "id": "giving_advice_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Hilyat al-Awliya\".*"
+    },
+    {
+      "id": "giving_advice_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar samimiy nasihat bilan omma oldidagi tanqid o‘rtasidagi farqni eslatadi."
+    },
+    {
+      "id": "giving_advice_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn Rajab رحمه الله yozganlar:"
+    },
+    {
+      "id": "giving_advice_scholars_6",
+      "type": "quote",
+      "text": "\"Mo‘minga nasihat qilish — unga yaxshilikni istashdir, hatto buning uchun uning xatosini ko‘rsatishga to‘g‘ri kelsa ham. Qoralash esa insonni tahqirlash va ayblashni maqsad qiladi.\""
+    },
+    {
+      "id": "giving_advice_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Al-Farq bayna an-Nasihah wa at-Ta'yir\".*"
+    },
+    {
+      "id": "giving_advice_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar haqiqiy nasihat bilan oddiy qoralash o‘rtasidagi farqni aniq ko‘rsatadi."
+    },
+    {
+      "id": "giving_advice_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "giving_advice_simple_1",
+      "type": "mainText",
+      "text": "Islomda nasihat — bu insonning Alloh sevgan narsalarga yaqinlashishiga va bu dunyo hamda oxiratda unga zarar keltiradigan narsalardan uzoqlashishiga chin dildan yordam berishga intilishdir."
+    },
+    {
+      "id": "giving_advice_simple_2",
+      "type": "mainText",
+      "text": "Haqiqiy nasihat rahm-shafqatdan tug‘iladi."
+    },
+    {
+      "id": "giving_advice_simple_3",
+      "type": "mainText",
+      "text": "U insonni tahqirlash, uni noqulay ahvolga solish yoki o‘zining ustunligini ko‘rsatish vositasi emas."
+    },
+    {
+      "id": "giving_advice_simple_4",
+      "type": "mainText",
+      "text": "Nasihatning maqsadi ayblash emas, balki tuzatishdir."
+    },
+    {
+      "id": "giving_advice_simple_5",
+      "type": "mainText",
+      "text": "Shuning uchun Islomda nasihatning mazmunigina emas, balki uni aytish usuli, vaqti va niyati ham katta ahamiyatga ega."
+    },
+    {
+      "id": "giving_advice_simple_6",
+      "type": "mainText",
+      "text": "Ba'zan inson nasihatni qabul qila oladigan qulay vaqtni kutish, to‘g‘ri gapni noto‘g‘ri vaqtda aytishdan afzalroq bo‘ladi."
+    },
+    {
+      "id": "giving_advice_simple_7",
+      "type": "mainText",
+      "text": "Yaxshi nasihat quyidagilarni o‘z ichiga oladi:"
+    },
+    {
+      "id": "giving_advice_simple_8",
+      "type": "mainText",
+      "text": "samimiy niyat;"
+    },
+    {
+      "id": "giving_advice_simple_9",
+      "type": "mainText",
+      "text": "muloyimlik;"
+    },
+    {
+      "id": "giving_advice_simple_10",
+      "type": "mainText",
+      "text": "insonning qadr-qimmatini hurmat qilish;"
+    },
+    {
+      "id": "giving_advice_simple_11",
+      "type": "mainText",
+      "text": "qulay vaqtni tanlash;"
+    },
+    {
+      "id": "giving_advice_simple_12",
+      "type": "mainText",
+      "text": "donolik bilan tushuntirish;"
+    },
+    {
+      "id": "giving_advice_simple_13",
+      "type": "mainText",
+      "text": "yordam berish istagi, ayblash emas;"
+    },
+    {
+      "id": "giving_advice_simple_14",
+      "type": "mainText",
+      "text": "sabr."
+    },
+    {
+      "id": "giving_advice_simple_15",
+      "type": "mainText",
+      "text": "Noto‘g‘ri nasihat turli ko‘rinishlarda namoyon bo‘ladi:"
+    },
+    {
+      "id": "giving_advice_simple_16",
+      "type": "mainText",
+      "text": "odamni boshqalar oldida tahqirlash;"
+    },
+    {
+      "id": "giving_advice_simple_17",
+      "type": "mainText",
+      "text": "qo‘pol ohang;"
+    },
+    {
+      "id": "giving_advice_simple_18",
+      "type": "mainText",
+      "text": "o‘zining ustunligini ko‘rsatishga urinish;"
+    },
+    {
+      "id": "giving_advice_simple_19",
+      "type": "mainText",
+      "text": "doimiy qoralash;"
+    },
+    {
+      "id": "giving_advice_simple_20",
+      "type": "mainText",
+      "text": "masxara qilish;"
+    },
+    {
+      "id": "giving_advice_simple_21",
+      "type": "mainText",
+      "text": "jahldorlik;"
+    },
+    {
+      "id": "giving_advice_simple_22",
+      "type": "mainText",
+      "text": "ilmsiz nasihat berish;"
+    },
+    {
+      "id": "giving_advice_simple_23",
+      "type": "mainText",
+      "text": "yechim ko‘rsatmasdan tanqid qilish."
+    },
+    {
+      "id": "giving_advice_simple_24",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "giving_advice_simple_25",
+      "type": "mainText",
+      "text": "samimiy nasihat qiladi;"
+    },
+    {
+      "id": "giving_advice_simple_26",
+      "type": "mainText",
+      "text": "muloyim gapiradi;"
+    },
+    {
+      "id": "giving_advice_simple_27",
+      "type": "mainText",
+      "text": "boshqalarning sha'ni va qadr-qimmatini hurmat qiladi;"
+    },
+    {
+      "id": "giving_advice_simple_28",
+      "type": "mainText",
+      "text": "qulay vaqtni tanlaydi;"
+    },
+    {
+      "id": "giving_advice_simple_29",
+      "type": "mainText",
+      "text": "insonning to‘g‘ri yo‘lga qaytganidan xursand bo‘ladi, o‘zining haq bo‘lib chiqqanidan emas;"
+    },
+    {
+      "id": "giving_advice_simple_30",
+      "type": "mainText",
+      "text": "Allohdan so‘zlarini foydali qilishini so‘raydi."
+    },
+    {
+      "id": "giving_advice_simple_31",
+      "type": "mainText",
+      "text": "To‘g‘ri berilgan nasihat qalblarni ochadi."
+    },
+    {
+      "id": "giving_advice_simple_32",
+      "type": "mainText",
+      "text": "Noto‘g‘ri berilgan nasihat esa qalblarni yopadi."
+    },
+    {
+      "id": "giving_advice_simple_33",
+      "type": "mainText",
+      "text": "Shifokorni tasavvur qiling."
+    },
+    {
+      "id": "giving_advice_simple_34",
+      "type": "mainText",
+      "text": "Agar u bemorni davolamoqchi bo‘lsa, uning kasalligi ustidan kulmaydi va bu haqda hammaga aytmaydi."
+    },
+    {
+      "id": "giving_advice_simple_35",
+      "type": "mainText",
+      "text": "U xotirjam tarzda muammoni tushuntiradi, davolash yo‘lini ko‘rsatadi va bemorni sog‘ayish yo‘lida qo‘llab-quvvatlaydi."
+    },
+    {
+      "id": "giving_advice_simple_36",
+      "type": "mainText",
+      "text": "Nasihat ham xuddi shunday."
+    },
+    {
+      "id": "giving_advice_simple_37",
+      "type": "mainText",
+      "text": "Uning maqsadi insonning qanchalik yomonligini ko‘rsatish emas, balki uning yaxshiroq bo‘lishiga yordam berishdir."
+    },
+    {
+      "id": "giving_advice_simple_38",
+      "type": "mainText",
+      "text": "Agar nasihatdan keyin inson Allohga yaqinroq bo‘lsa, demak nasihat to‘g‘ri berilgan."
+    },
+    {
+      "id": "giving_advice_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "giving_advice_life_examples",
+      "type": "list",
+      "items": [
+        "Agar u bemorni davolamoqchi bo‘lsa, uning kasalligi ustidan kulmaydi va bu haqda hammaga aytmaydi.",
+        "U xotirjam tarzda muammoni tushuntiradi, davolash yo‘lini ko‘rsatadi va bemorni sog‘ayish yo‘lida qo‘llab-quvvatlaydi.",
+        "Uning maqsadi insonning qanchalik yomonligini ko‘rsatish emas, balki uning yaxshiroq bo‘lishiga yordam berishdir."
+      ]
+    },
+    {
+      "id": "giving_advice_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "giving_advice_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Men qo‘pol gapiraman, chunki unga yaxshilikni istayman.\" Yaxshi niyat qo‘pollikni oqlamaydi. Muloyimlik qalblarni nasihatni qabul qilish uchun ancha ko‘proq ochadi."
+    },
+    {
+      "id": "giving_advice_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Hamma oldida tanbeh berish yaxshiroq — sharmanda bo‘lsa, tuzaladi.\" Ko‘pincha omma oldidagi tanbeh tuzatishga emas, balki kibr, ranjish va qarshilikka olib keladi. Imkon qadar nasihatni yolg‘iz holda berish afzal."
+    },
+    {
+      "id": "giving_advice_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Asosiysi — uning xatosini ko‘rsatish.\" Faqat xatoni ko‘rsatishning o‘zi yetarli emas. Foydali nasihat insonning xatosini qanday tuzatishni ham ko‘rsatadi."
+    },
+    {
+      "id": "giving_advice_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Agar meni tinglamasa, demak nasihat foydasiz bo‘ldi.\" Mo‘minning vazifasi — samimiyat bilan yaxshi nasihat berishdir. Uni qabul qilish esa Allohning irodasidadir."
+    },
+    {
+      "id": "giving_advice_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "giving_advice_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men Allohning roziligi uchun nasihat qilamanmi yoki o‘zimning haq ekanimni ko‘rsatish uchunmi?",
+        "Nasihat uchun qulay vaqt va joyni tanlaymanmi?",
+        "So‘zlarim bilan insonni tahqirlamaymanmi?",
+        "Muloyim va hurmat bilan gapiramanmi?",
+        "Mening nasihatimdan keyin insonga o‘zini tuzatish osonlashadimi yoki qiyinlashadimi?"
+      ]
+    },
+    {
+      "id": "giving_advice_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "giving_advice_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Agar biror kishiga nasihat berishga to‘g‘ri kelsa, avval o‘zingizdan so‘rang: \"Men bu insonga haqiqatan yordam bermoqchimanmi yoki shunchaki uning xatosini ko‘rsatmoqchimanmi?\"",
+        "Hech bo‘lmaganda bitta nasihatni yolg‘iz holda, xotirjam va hurmat bilan, insonning qadr-qimmatiga putur yetkazmasdan bering.",
+        "Har kuni kechqurun ilovaga samimiyat, donolik va muloyimlik bilan nasihat bera olganingiz yoki keraksiz tanqiddan tiyilganingiz haqidagi bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "giving_advice_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "giving_advice_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Nasihat berish — bu insonga chin dildan yaxshilikni istash va uni haqiqatga yaqinlashtirishga yordam berishdir.",
+        "Islom qo‘pollik va kibr bilan emas, balki donolik, muloyimlik va hurmat bilan nasihat berishni o‘rgatadi.",
+        "Yaxshi nasihat insonning sha'ni va qadr-qimmatini saqlaydi, yomon nasihat esa uning qalbini hatto haqiqatdan ham uzoqlashtirishi mumkin.",
+        "Mo‘min nasihat eng ko‘p foyda berishi uchun to‘g‘ri vaqtni, joyni va so‘zlarni tanlaydi.",
+        "Rasululloh ﷺ rahm-shafqat, sabr va samimiyat bilan qanday nasihat berishning eng go‘zal namunasini ko‘rsatganlar.",
+        "Inson Allohning roziligi uchun niyatini qanchalik poklasa, muloyimlikni saqlasa, odamlarning sha'ni va qadr-qimmatini hurmat qilsa hamda ularning isloh bo‘lishini chin dildan istasa, uning so‘zlari shunchalik foydali bo‘ladi, birodarlik rishtalari mustahkamlanadi va u Parvardigorining rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

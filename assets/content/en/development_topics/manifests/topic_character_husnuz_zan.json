@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_character_husnuz_zan",
+  "type": "topic",
+  "area": "character",
+  "title": "Thinking Well of Others",
+  "sourceLocale": "ru",
+  "locale": "en",
+  "language": "en",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 38,
+  "contentFile": "husnuz_zan",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

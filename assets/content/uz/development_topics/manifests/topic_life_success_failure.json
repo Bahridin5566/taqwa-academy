@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_life_success_failure",
+  "type": "topic",
+  "area": "life_responsibility",
+  "title": "Muvaffaqiyat va muvaffaqiyatsizlikka munosabat",
+  "sourceLocale": "ru",
+  "locale": "uz",
+  "language": "uz",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 55,
+  "contentFile": "life_success_failure",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

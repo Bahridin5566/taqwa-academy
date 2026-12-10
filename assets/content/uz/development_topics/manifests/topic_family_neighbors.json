@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_family_neighbors",
+  "type": "topic",
+  "area": "family",
+  "title": "Qo‘shnilarga munosabat",
+  "sourceLocale": "ru",
+  "locale": "uz",
+  "language": "uz",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 41,
+  "contentFile": "family_neighbors",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

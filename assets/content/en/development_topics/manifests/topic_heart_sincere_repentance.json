@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_heart_sincere_repentance",
+  "type": "topic",
+  "area": "heart",
+  "title": "Signs of Sincere Repentance",
+  "sourceLocale": "ru",
+  "locale": "en",
+  "language": "en",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 32,
+  "contentFile": "heart_sincere_repentance",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

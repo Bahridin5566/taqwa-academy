@@ -1,0 +1,13 @@
+{
+  "id": "entering_home",
+  "status": "available",
+  "source": "Hadith, Muslim, No. 2018",
+  "notes": "When entering the home, mention Allah by saying Bismillah, then greet those inside with salam.",
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ",
+      "transliteration": "Bismillah.",
+      "translation": "In the Name of Allah."
+    }
+  ]
+}

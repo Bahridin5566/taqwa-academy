@@ -1,0 +1,485 @@
+{
+  "lessonId": "topic_character_forgiveness",
+  "title": "Forgiveness",
+  "subtitle": "Forgiveness means voluntarily letting go of personal revenge for Allah's pleasure and cleansing the heart from hatred.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Nur 24:22; Ash-Shura 42:40; Al-A'raf 7:199",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Muslim 2588; Al-Bukhari 3560, 6038; Muslim 2327, 2309",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "forgiveness_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "forgiveness_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "forgiveness_why_2",
+      "type": "introduction",
+      "text": "One holds onto resentment for many years."
+    },
+    {
+      "id": "forgiveness_why_3",
+      "type": "introduction",
+      "text": "He constantly remembers the wrongs done to him, cannot forgive others, and dreams of taking revenge."
+    },
+    {
+      "id": "forgiveness_why_4",
+      "type": "introduction",
+      "text": "As a result, his heart becomes filled with anger, sorrow, and hatred."
+    },
+    {
+      "id": "forgiveness_why_5",
+      "type": "introduction",
+      "text": "The other person also experiences injustice and pain."
+    },
+    {
+      "id": "forgiveness_why_6",
+      "type": "introduction",
+      "text": "But for the sake of Allah, he strives to forgive."
+    },
+    {
+      "id": "forgiveness_why_7",
+      "type": "introduction",
+      "text": "He does not justify evil, but he frees his heart from hatred and entrusts the final judgment to Allah."
+    },
+    {
+      "id": "forgiveness_why_8",
+      "type": "introduction",
+      "text": "Which of these two people will people respect?"
+    },
+    {
+      "id": "forgiveness_why_9",
+      "type": "introduction",
+      "text": "Which one is beloved to Allah?"
+    },
+    {
+      "id": "forgiveness_why_10",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "forgiveness_why_11",
+      "type": "introduction",
+      "text": "Forgiveness is one of the most beautiful qualities of a believer."
+    },
+    {
+      "id": "forgiveness_why_12",
+      "type": "introduction",
+      "text": "It purifies the heart, strengthens relationships between people, and brings inner peace."
+    },
+    {
+      "id": "forgiveness_why_13",
+      "type": "introduction",
+      "text": "Forgiveness does not mean weakness or accepting injustice."
+    },
+    {
+      "id": "forgiveness_why_14",
+      "type": "introduction",
+      "text": "True forgiveness is the voluntary decision to give up personal revenge for the sake of Allah whenever doing so brings about goodness and does not lead to further injustice."
+    },
+    {
+      "id": "forgiveness_why_15",
+      "type": "introduction",
+      "text": "All of the Prophets were known for their generosity of heart and willingness to forgive."
+    },
+    {
+      "id": "forgiveness_why_16",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "forgiveness_why_17",
+      "type": "introduction",
+      "text": "Despite countless insults, persecution, and harm, he repeatedly forgave his enemies, hoping they would reform and wishing good for them."
+    },
+    {
+      "id": "forgiveness_why_18",
+      "type": "introduction",
+      "text": "That is why Islam teaches that the heart of a believer should never be filled with hatred or the desire for revenge."
+    },
+    {
+      "id": "forgiveness_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what forgiveness means in Islam;",
+        "why Allah loves those who forgive;",
+        "how forgiveness differs from weakness;",
+        "when forgiveness is better than punishment;",
+        "how to develop the ability to forgive sincerely."
+      ]
+    },
+    {
+      "id": "forgiveness_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "forgiveness_main_1",
+      "type": "mainText",
+      "text": "Forgiveness (Al-'Afw) is the quality by which a person, for the sake of Allah, voluntarily gives up personal resentment and the desire for revenge, purifies his heart from hatred, and shows mercy whenever doing so brings about goodness. Forgiveness is a sign of strong faith, noble character, and trust in Allah's perfect justice."
+    },
+    {
+      "id": "forgiveness_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "forgiveness_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Let them pardon and overlook. Do you not love that Allah should forgive you? Allah is All-Forgiving, Most Merciful.\"\nSurah An-Nur, 24:22."
+    },
+    {
+      "id": "forgiveness_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nOur desire to receive Allah's forgiveness should motivate us to forgive other people. Whoever forgives for the sake of Allah hopes for His forgiveness."
+    },
+    {
+      "id": "forgiveness_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"The recompense of an evil deed is an equivalent one. But whoever pardons and makes reconciliation, his reward is with Allah.\"\nSurah Ash-Shura, 42:40."
+    },
+    {
+      "id": "forgiveness_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nIslam recognizes a person's right to seek justice. However, forgiveness and reconciliation—when they truly bring about good—are more virtuous and earn a special reward from Allah."
+    },
+    {
+      "id": "forgiveness_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Show forgiveness, encourage what is good, and turn away from the ignorant.\"\nSurah Al-A'raf, 7:199."
+    },
+    {
+      "id": "forgiveness_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA believer should not respond to every act of rudeness with another act of rudeness. Tolerance, kindness, and the ability to avoid pointless arguments are signs of noble character."
+    },
+    {
+      "id": "forgiveness_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "forgiveness_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Charity does not decrease wealth. Allah increases His servant in nothing but honor when he forgives. And no one humbles himself for the sake of Allah except that Allah raises him in status.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2588."
+    },
+    {
+      "id": "forgiveness_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nMany people think that forgiving lowers a person's dignity. In reality, Allah promises to increase the honor of those who sincerely forgive for His sake."
+    },
+    {
+      "id": "forgiveness_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Aishah رضي الله عنها\nShe said:\n\"The Messenger of Allah ﷺ never took revenge for a personal wrong done to himself. He only acted when the limits set by Allah were violated.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 3560.\nImam Muslim, Sahih, Hadith No. 2327."
+    },
+    {
+      "id": "forgiveness_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe Messenger of Allah ﷺ was never driven by personal resentment. He forgave offenses committed against him personally, while remaining firm in defending the religion and the limits established by Allah. This teaches us to distinguish between personal grievances and matters involving the defense of truth and justice."
+    },
+    {
+      "id": "forgiveness_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "forgiveness_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Umar رضي الله عنهما said:\n\"The best of people is the one who forgives most readily when he has the power to punish.\"\nSource:\nThis meaning is found in works on Islamic ethics and spiritual development based on the teachings of the Companions."
+    },
+    {
+      "id": "forgiveness_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that true forgiveness is shown when a person has the ability to retaliate but voluntarily gives up revenge for the sake of Allah. Such forgiveness is a sign of strength, not weakness."
+    },
+    {
+      "id": "forgiveness_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Anas ibn Malik رضي الله عنه\nHe said:\n\"I served the Messenger of Allah ﷺ for ten years. He never once said to me, 'Why did you do this?' or, 'Why did you not do that?'\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6038.\nImam Muslim, Sahih, Hadith No. 2309."
+    },
+    {
+      "id": "forgiveness_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe Messenger of Allah ﷺ treated people with generosity, patience, and forgiveness. His noble character educated people far more effectively than harshness or constant criticism."
+    },
+    {
+      "id": "forgiveness_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "forgiveness_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "forgiveness_scholars_2",
+      "type": "quote",
+      "text": "\"Forgiveness is praiseworthy when it leads to reconciliation and does not become a cause of further injustice.\""
+    },
+    {
+      "id": "forgiveness_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim* (his commentary on the hadiths concerning forgiveness and good character)."
+    },
+    {
+      "id": "forgiveness_scholars_4",
+      "type": "mainText",
+      "text": "These words show that Islam calls for wise and thoughtful forgiveness."
+    },
+    {
+      "id": "forgiveness_scholars_5",
+      "type": "mainText",
+      "text": "Forgiveness should never encourage wrongdoing or deprive others of their rightful claims."
+    },
+    {
+      "id": "forgiveness_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "forgiveness_scholars_7",
+      "type": "quote",
+      "text": "\"Whoever forgives for the sake of Allah frees his own heart before he frees the one who wronged him.\""
+    },
+    {
+      "id": "forgiveness_scholars_8",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about purification of the heart and the diseases of the soul."
+    },
+    {
+      "id": "forgiveness_scholars_9",
+      "type": "mainText",
+      "text": "These words remind us that hatred harms the one who carries it before it harms anyone else."
+    },
+    {
+      "id": "forgiveness_scholars_10",
+      "type": "mainText",
+      "text": "Forgiveness purifies the heart and fills it with peace."
+    },
+    {
+      "id": "forgiveness_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "forgiveness_simple_1",
+      "type": "mainText",
+      "text": "Forgiveness (Al-'Afw, العفو) is the voluntary abandonment of personal revenge and the removal of resentment from one's heart for the sake of Allah."
+    },
+    {
+      "id": "forgiveness_simple_2",
+      "type": "mainText",
+      "text": "A forgiving person:"
+    },
+    {
+      "id": "forgiveness_simple_3",
+      "type": "mainText",
+      "text": "does not seek revenge for every offense;"
+    },
+    {
+      "id": "forgiveness_simple_4",
+      "type": "mainText",
+      "text": "does not keep hatred in his heart;"
+    },
+    {
+      "id": "forgiveness_simple_5",
+      "type": "mainText",
+      "text": "hopes for the reform of others;"
+    },
+    {
+      "id": "forgiveness_simple_6",
+      "type": "mainText",
+      "text": "controls his anger;"
+    },
+    {
+      "id": "forgiveness_simple_7",
+      "type": "mainText",
+      "text": "leaves the final judgment to Allah;"
+    },
+    {
+      "id": "forgiveness_simple_8",
+      "type": "mainText",
+      "text": "strives to preserve peace and good relationships whenever this does not lead to injustice."
+    },
+    {
+      "id": "forgiveness_simple_9",
+      "type": "mainText",
+      "text": "Forgiveness does not mean abandoning justice."
+    },
+    {
+      "id": "forgiveness_simple_10",
+      "type": "mainText",
+      "text": "Sometimes restoring justice is necessary."
+    },
+    {
+      "id": "forgiveness_simple_11",
+      "type": "mainText",
+      "text": "Even then, Islam commands believers to avoid oppression, excess, and malice."
+    },
+    {
+      "id": "forgiveness_simple_12",
+      "type": "mainText",
+      "text": "True forgiveness grows from the realization that every person himself is in need of Allah's forgiveness."
+    },
+    {
+      "id": "forgiveness_simple_13",
+      "type": "mainText",
+      "text": "Imagine a person carrying a heavy sack full of stones."
+    },
+    {
+      "id": "forgiveness_simple_14",
+      "type": "mainText",
+      "text": "With every step, the burden becomes heavier."
+    },
+    {
+      "id": "forgiveness_simple_15",
+      "type": "mainText",
+      "text": "The moment he puts the sack down, he immediately feels relief."
+    },
+    {
+      "id": "forgiveness_simple_16",
+      "type": "mainText",
+      "text": "Resentment is like that heavy sack."
+    },
+    {
+      "id": "forgiveness_simple_17",
+      "type": "mainText",
+      "text": "The longer a person carries it in his heart, the heavier his life becomes."
+    },
+    {
+      "id": "forgiveness_simple_18",
+      "type": "mainText",
+      "text": "Forgiveness does not change the past."
+    },
+    {
+      "id": "forgiveness_simple_19",
+      "type": "mainText",
+      "text": "But it frees the heart from the burden it has been carrying."
+    },
+    {
+      "id": "forgiveness_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "forgiveness_life_examples",
+      "type": "list",
+      "items": [
+        "The moment he puts the sack down, he immediately feels relief.",
+        "The longer a person carries it in his heart, the heavier his life becomes.",
+        "But it frees the heart from the burden it has been carrying."
+      ]
+    },
+    {
+      "id": "forgiveness_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "forgiveness_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"Forgiveness is a sign of weakness.\" No. It takes far more strength to forgive than to seek revenge. That is why Allah promises honor and elevation to those who forgive for His sake."
+    },
+    {
+      "id": "forgiveness_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"We should always forgive, even if injustice continues.\" No. Islam allows a person to seek justice and defend his rights. Forgiveness is praiseworthy when it brings about good and does not encourage further wrongdoing."
+    },
+    {
+      "id": "forgiveness_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"If I forgive someone, I must forget everything and trust that person again.\" No. Forgiveness and trust are not the same. A person may forgive for the sake of Allah while still exercising wise caution if the offender has not changed."
+    },
+    {
+      "id": "forgiveness_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"I cannot forgive because the hurt is too great.\" This feeling is natural. However, a believer works to purify his heart, asks Allah for help, and remembers that he himself is always in need of Allah's forgiveness."
+    },
+    {
+      "id": "forgiveness_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "forgiveness_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I easily forgive people for personal offenses?",
+        "Do I keep old resentments in my heart?",
+        "Do I hope for people's reform, or do I only want to see them punished?",
+        "Can I give up revenge for the sake of Allah?",
+        "Do I remember that I constantly need Allah's forgiveness myself?"
+      ]
+    },
+    {
+      "id": "forgiveness_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "forgiveness_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Think of someone who has hurt you, and sincerely ask Allah to cleanse your heart from resentment and help you choose what pleases Him.",
+        "If someone wrongs you, first control your anger. Then ask yourself what would bring more good: forgiving, or seeking justice fairly without oppression or hatred.",
+        "Every evening, write in the app one occasion when you gave up revenge, forgave someone, or at least protected your heart from hatred for the sake of Allah."
+      ]
+    },
+    {
+      "id": "forgiveness_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "forgiveness_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Forgiveness is the voluntary abandonment of personal revenge for the sake of Allah.",
+        "It is not a sign of weakness but of strong faith and noble character.",
+        "Islam encourages forgiveness whenever it brings about good and does not lead to further injustice.",
+        "Forgiveness purifies, first and foremost, the heart of the one who forgives.",
+        "The Messenger of Allah ﷺ was the most generous and forgiving of people. He forgave personal offenses while remaining firm in defending the religion and justice.",
+        "The more a person forgives for the sake of Allah, the purer his heart becomes, the more peaceful his soul grows, and the greater his hope for the forgiveness and mercy of his Lord."
+      ]
+    }
+  ]
+}

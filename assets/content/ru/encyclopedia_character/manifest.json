@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "encyclopedia_character",
+  "type": "book",
+  "section": "character",
+  "status": "available",
+  "title": "Энциклопедия исламского характера",
+  "subtitle": "21 глава об исламской нравственности",
+  "language": "ru",
+  "cover": {
+    "assetPath": null,
+    "fallbackIcon": "menu_book"
+  },
+  "relatedResourceIds": [],
+  "content": {
+    "indexFile": "lessons.json",
+    "itemsDirectory": "lessons",
+    "fallbackItemsDirectory": "assets/book/chapters"
+  },
+  "groups": [
+    {
+      "id": 0,
+      "title": "Введение и заключение",
+      "subtitle": ""
+    },
+    {
+      "id": 1,
+      "title": "Часть I",
+      "subtitle": "Тазкиятун-нафс"
+    },
+    {
+      "id": 2,
+      "title": "Часть II",
+      "subtitle": "Управление жизнью"
+    },
+    {
+      "id": 3,
+      "title": "Часть III",
+      "subtitle": "Благородный характер в отношениях"
+    },
+    {
+      "id": 4,
+      "title": "Часть IV",
+      "subtitle": "Высшие ступени веры"
+    }
+  ]
+}

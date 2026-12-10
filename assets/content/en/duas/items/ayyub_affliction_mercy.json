@@ -1,0 +1,14 @@
+{
+  "id": "ayyub_affliction_mercy",
+  "status": "available",
+  "source": "Qur’an, Surah al-Anbiya, 21:83",
+  "notes": "The Qur’anic words of Prophet Ayyub عليه السلام during severe affliction. He states his condition before Allah and praises His mercy without objecting to divine decree.",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "أَنِّي مَسَّنِيَ الضُّرُّ، وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ",
+      "transliteration": "Anni massaniyad-durru, wa Anta arhamur-rahimin.",
+      "translation": "Truly, affliction has touched me, and You are the Most Merciful of those who show mercy."
+    }
+  ]
+}

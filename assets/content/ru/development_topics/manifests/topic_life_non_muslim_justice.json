@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_life_non_muslim_justice",
+  "type": "topic",
+  "area": "life_responsibility",
+  "title": "Справедливость к немусульманам",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 51,
+  "contentFile": "life_non_muslim_justice",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_udhiyah",
+  "title": "Қурбонӣ ва маънои он",
+  "subtitle": "Қурбонӣ забҳи ҳайвон дар рӯзҳои муайян барои Аллоҳ буда, бо итоат, шукр ва кӯмак пайваст аст. Аллоҳ ба намоз ва қурбонӣ фармуд (Ал-Кавсар, 108:2) ва гуфт, ки гӯшту хун не, балки такво мерасад (Ал-Ҳаҷ, 22:36–37).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_udhiyah_1",
+      "type": "introduction",
+      "text": "Қурбонӣ забҳи ҳайвон дар рӯзҳои муайян барои Аллоҳ буда, бо итоат, шукр ва кӯмак пайваст аст. Аллоҳ ба намоз ва қурбонӣ фармуд (Ал-Кавсар, 108:2) ва гуфт, ки гӯшту хун не, балки такво мерасад (Ал-Ҳаҷ, 22:36–37)."
+    },
+    {
+      "id": "worship_udhiyah_2",
+      "type": "mainText",
+      "text": "Дар мазҳаби ҳанафӣ қурбонӣ барои шахси дорои шартҳо воҷиб аст. Нисоб, сафар, саҳмҳо, ҳайвон, вақт ва тақсимот аз ҷониби олим санҷида мешаванд. Ҳайвонро азоб додан ва меъёрҳои амнияту байториро нодида гирифтан мумкин нест."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "healing_sick",
+  "status": "available",
+  "source": "Hadis, al-Buxoriy, № 5675",
+  "notes": "Bemorni ziyorat qilganda yoki uning shifosi uchun duo qilganda aytiladi.",
+  "entries": [
+    {
+      "arabic": "أَذْهِبِ الْبَاسَ رَبَّ النَّاسِ، اشْفِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
+      "transliteration": "Adhhibil-ba’sa Rabban-nas. Ishfi wa Antash-Shafi. La shifa’a illa shifa’uka, shifa’an la yughadiru saqaman.",
+      "translation": "Ey insonlarning Parvardigori, kasallikni ketkazgin. Shifo bergin, chunki Sen Shifo Beruvchisan. Sening shifoingdan boshqa shifo yo‘q. Hech qanday kasallik qoldirmaydigan shifo bergin."
+    }
+  ]
+}

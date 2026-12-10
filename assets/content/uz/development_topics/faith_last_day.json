@@ -1,0 +1,615 @@
+{
+  "lessonId": "topic_faith_last_day",
+  "title": "Oxirat kuniga iymon",
+  "subtitle": "Oxirat kuniga iymon — iymonning olti ruknidan biri: qayta tirilish, adolatli hisob-kitob va o‘limdan keyingi abadiy hayotga ishonch.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Az-Zalzalah 99:7-8; Al-Ankabut 29:57; Al-Hajj 22:7",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Sunan at-Tirmidhi; Sunan an-Nasa'i",
+      "reference": "Muslim 8; Al-Bukhari 6018; Muslim 47; Al-Bukhari 6416; At-Tirmidhi 2307; An-Nasa'i 1824",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; al-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_last_day_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "faith_last_day_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "faith_last_day_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam Allohga imon keltirgan, namoz o‘qiydi va o‘zini musulmon deb biladi."
+    },
+    {
+      "id": "faith_last_day_why_3",
+      "type": "introduction",
+      "text": "Ammo u Oxirat kunini kam eslaydi."
+    },
+    {
+      "id": "faith_last_day_why_4",
+      "type": "introduction",
+      "text": "U haqiqiy hayot faqat shu dunyo hayoti deb o‘ylaydi."
+    },
+    {
+      "id": "faith_last_day_why_5",
+      "type": "introduction",
+      "text": "Shuning uchun boylik, martaba, odamlarning fikri va dunyoviy muvaffaqiyatlar haqida haddan tashqari tashvishlanadi."
+    },
+    {
+      "id": "faith_last_day_why_6",
+      "type": "introduction",
+      "text": "Agar foyda olish uchun gunoh qilish imkoniyati tug‘ilsa, bunga osonlik bilan rozi bo‘ladi."
+    },
+    {
+      "id": "faith_last_day_why_7",
+      "type": "introduction",
+      "text": "Agar unga zulm qilinsa, endi adolat bo‘lmaydi, deb o‘ylaydi."
+    },
+    {
+      "id": "faith_last_day_why_8",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan dunyoga muhabbat uning qalbini egallay boshlaydi."
+    },
+    {
+      "id": "faith_last_day_why_9",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham Allohga ibodat qiladi."
+    },
+    {
+      "id": "faith_last_day_why_10",
+      "type": "introduction",
+      "text": "Ammo u Oxirat kuniga qat'iy imon keltirgan."
+    },
+    {
+      "id": "faith_last_day_why_11",
+      "type": "introduction",
+      "text": "U o‘limdan keyin abadiy hayot boshlanishini biladi."
+    },
+    {
+      "id": "faith_last_day_why_12",
+      "type": "introduction",
+      "text": "U har bir inson qayta tiriltirilishini unutmaydi."
+    },
+    {
+      "id": "faith_last_day_why_13",
+      "type": "introduction",
+      "text": "Har bir so‘z, har bir amal va har bir niyat Alloh huzurida namoyon qilinadi."
+    },
+    {
+      "id": "faith_last_day_why_14",
+      "type": "introduction",
+      "text": "U hech kim Allohning adolatli hukmidan qochib qutula olmasligini biladi."
+    },
+    {
+      "id": "faith_last_day_why_15",
+      "type": "introduction",
+      "text": "Harom narsani qo‘lga kiritish imkoniyati tug‘ilganda, Alloh bilan uchrashuvni eslaydi."
+    },
+    {
+      "id": "faith_last_day_why_16",
+      "type": "introduction",
+      "text": "Musibatlarga duch kelganda, Oxiratdagi mukofotdan umid qiladi."
+    },
+    {
+      "id": "faith_last_day_why_17",
+      "type": "introduction",
+      "text": "Yaxshi amal qilganda esa, uni odamlarning maqtovi uchun emas, faqat Allohning roziligi uchun qiladi."
+    },
+    {
+      "id": "faith_last_day_why_18",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning qalbi xotirjam bo‘ladi, sabri kuchayadi va yaxshi amallarga bo‘lgan ishtiyoqi ortadi."
+    },
+    {
+      "id": "faith_last_day_why_19",
+      "type": "introduction",
+      "text": "Bu ikki kishidan qaysi biri to‘g‘riroq qarorlar qabul qiladi?"
+    },
+    {
+      "id": "faith_last_day_why_20",
+      "type": "introduction",
+      "text": "Qaysi birining imoni mustahkamroq bo‘ladi?"
+    },
+    {
+      "id": "faith_last_day_why_21",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "faith_last_day_why_22",
+      "type": "introduction",
+      "text": "Oxirat kuniga imon imonning olti ruknidan biri bo‘lib, insonga butun hayotini vaqtinchalik dunyo nuqtai nazaridan emas, balki abadiyat nuqtai nazaridan ko‘rishni o‘rgatadi."
+    },
+    {
+      "id": "faith_last_day_why_23",
+      "type": "introduction",
+      "text": "Alloh bu dunyoni insonlarning abadiy maskani sifatida yaratmagan."
+    },
+    {
+      "id": "faith_last_day_why_24",
+      "type": "introduction",
+      "text": "Dunyo hayoti sinovdir."
+    },
+    {
+      "id": "faith_last_day_why_25",
+      "type": "introduction",
+      "text": "Undan keyin o‘lim, qayta tirilish, hisob-kitob, Qiyomat hukmi, Jannat yoki Jahannam keladi."
+    },
+    {
+      "id": "faith_last_day_why_26",
+      "type": "introduction",
+      "text": "Har bir inson o‘z amallarining natijasini ko‘radi."
+    },
+    {
+      "id": "faith_last_day_why_27",
+      "type": "introduction",
+      "text": "Hech bir yaxshi amal unutilmaydi."
+    },
+    {
+      "id": "faith_last_day_why_28",
+      "type": "introduction",
+      "text": "Hech bir zulm javobsiz qolmaydi."
+    },
+    {
+      "id": "faith_last_day_why_29",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar o‘z qavmlarini Oxirat kuni haqida ogohlantirganlar."
+    },
+    {
+      "id": "faith_last_day_why_30",
+      "type": "introduction",
+      "text": "Ular odamlarga haqiqiy hayot o‘limdan keyin boshlanishini va har bir inson albatta Parvardigori bilan uchrashishini eslatganlar."
+    },
+    {
+      "id": "faith_last_day_why_31",
+      "type": "introduction",
+      "text": "Bu haqda ayniqsa Rasululloh ﷺ ko‘p gapirganlar."
+    },
+    {
+      "id": "faith_last_day_why_32",
+      "type": "introduction",
+      "text": "U zot Qiyomat kunining voqealarini bayon qilganlar, unga tayyorgarlik ko‘rishga undaganlar va Oxiratga bo‘lgan imon insonni ixlosli, sabrli va taqvodor qilishini tushuntirganlar."
+    },
+    {
+      "id": "faith_last_day_why_33",
+      "type": "introduction",
+      "text": "Shuning uchun Islom Alloh bilan uchrashuvni doimo yodda tutadigan va yaxshi amallari bilan o‘sha kunga tayyorlanadigan insonni tarbiyalaydi."
+    },
+    {
+      "id": "faith_last_day_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun Oxirat kuniga imon imonning ajralmas qismi ekanini;",
+        "o‘limdan keyin insonni qanday voqealar kutishini;",
+        "Qur'on va Sunnat Qiyomat kuni haqida nima deyishini;",
+        "nima uchun Oxiratni eslash insonning xulq-atvorini o‘zgartirishini;",
+        "Alloh bilan uchrashuvga qanday tayyorlanishni."
+      ]
+    },
+    {
+      "id": "faith_last_day_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_last_day_main_1",
+      "type": "mainText",
+      "text": "Oxirat kuniga imon — bu o‘limdan keyin Alloh barcha insonlarni qayta tiriltirishiga, ularni adolat bilan hisob-kitob qilishiga, solih bandalarni Jannat bilan mukofotlashiga, kofirlarni va O‘zi xohlagan gunohkorlarni Jahannam bilan jazolashiga hamda bu dunyo hayoti faqat abadiy hayotga tayyorgarlik ekaniga qat'iy ishonishdir."
+    },
+    {
+      "id": "faith_last_day_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "faith_last_day_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Kim zarracha miqdoricha yaxshilik qilgan bo‘lsa, uni ko‘radi. Kim zarracha miqdoricha yomonlik qilgan bo‘lsa, uni ham ko‘radi.\"\n\"Az-Zalzala\" surasi, 99:7–8."
+    },
+    {
+      "id": "faith_last_day_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHech bir amal yo‘qolib ketmaydi. Alloh har bir insonga mutlaq adolat bilan mukofot yoki jazo beradi."
+    },
+    {
+      "id": "faith_last_day_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Har bir jon o‘limni totadi. So‘ngra Bizning huzurimizga qaytarilasizlar.\"\n\"Al-Ankabut\" surasi, 29:57."
+    },
+    {
+      "id": "faith_last_day_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nO‘lim har bir inson uchun muqarrardir, undan keyin esa barcha Alloh huzuriga qaytadilar."
+    },
+    {
+      "id": "faith_last_day_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, Qiyomat keluvchidir. Bunda hech qanday shubha yo‘q. Albatta, Alloh qabrlardagi barcha insonlarni tiriltiradi.\"\n\"Al-Hajj\" surasi, 22:7."
+    },
+    {
+      "id": "faith_last_day_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nQiyomat kunining kelishi va barcha insonlarning qayta tirilishi shubhasiz haqiqatdir."
+    },
+    {
+      "id": "faith_last_day_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "faith_last_day_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Xattob رضي الله عنه rivoyat qiladilar:\nJibril haqidagi mashhur hadisda Rasululloh ﷺ dedilar:\n\"Imon — bu Allohga, Uning farishtalariga, Kitoblariga, payg‘ambarlariga, Oxirat kuniga va taqdirning yaxshisi ham, yomoni ham Allohdan ekaniga imon keltirishdir.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №8."
+    },
+    {
+      "id": "faith_last_day_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nOxirat kuniga imon imonning olti asosiy ruknidan biridir."
+    },
+    {
+      "id": "faith_last_day_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kim Allohga va Oxirat kuniga imon keltirgan bo‘lsa, yaxshi gapirsin yoki sukut saqlasin...\"\nRivoyat qilganlar:\nImom Al-Buxoriy, \"Sahih\", hadis №6018.\nImom Muslim, \"Sahih\", hadis №47."
+    },
+    {
+      "id": "faith_last_day_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nOxirat kuniga bo‘lgan haqiqiy imon albatta insonning amallarida, so‘zlarida va boshqalarga bo‘lgan munosabatida namoyon bo‘ladi."
+    },
+    {
+      "id": "faith_last_day_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "faith_last_day_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Umar رضي الله عنه aytganlar:\n\"Kech kirsa, tongni kutma. Tong otsa, kechni kutma. Sog‘lig‘ingdan kasalliging kelishidan oldin va hayotingdan o‘liming kelishidan oldin foydalan.\"\nRivoyat qilgan:\nImom Al-Buxoriy, \"Sahih\", hadis №6416."
+    },
+    {
+      "id": "faith_last_day_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu rivoyatdan nimani tushunamiz?\n\nSahobalar doimo o‘limni va Oxirat hayotini yodda tutganlar. Ular tavba qilishni va yaxshi amallarni keyinga qoldirmaganlar, chunki Alloh bilan uchrashuv har qanday lahzada bo‘lishi mumkinligini bilganlar."
+    },
+    {
+      "id": "faith_last_day_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Lazzatlarni yo‘q qiluvchi narsa — o‘limni ko‘p eslang.\"\nRivoyat qilganlar:\nImom At-Termiziy, \"Sunan\", hadis №2307.\nImom An-Nasoiy, \"Sunan\", hadis №1824.\nUshbu hadisni bir qator ulamolar sahih deb baholaganlar."
+    },
+    {
+      "id": "faith_last_day_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nSahobalar o‘lim haqida tez-tez tafakkur qilganlar. Bu ularni tushkunlikka solmagan. Aksincha, o‘limni eslash ularni vaqtni qadrlashga, yaxshi amallarga shoshilishga va gunohlardan uzoq bo‘lishga undagan."
+    },
+    {
+      "id": "faith_last_day_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "faith_last_day_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "faith_last_day_scholars_2",
+      "type": "quote",
+      "text": "\"Qalb Oxiratni doimo eslash bilan tiriladi, dunyoga haddan tashqari bog‘lanish bilan esa o‘ladi.\""
+    },
+    {
+      "id": "faith_last_day_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Al-Favoid\".*"
+    },
+    {
+      "id": "faith_last_day_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar Oxiratni eslash qalbni poklashini va insonning hayotdagi ustuvor maqsadlarini to‘g‘ri belgilashiga yordam berishini eslatadi."
+    },
+    {
+      "id": "faith_last_day_scholars_5",
+      "type": "mainText",
+      "text": "Imom An-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "faith_last_day_scholars_6",
+      "type": "quote",
+      "text": "\"O‘lim va undan keyingi voqealar haqida tafakkur qilish qalbni isloh qiladigan eng buyuk sabablar qatoridandir.\""
+    },
+    {
+      "id": "faith_last_day_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\".*"
+    },
+    {
+      "id": "faith_last_day_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar Oxirat kuniga imon insonni qo‘rqitish uchun emas, balki uni yaxshiroq inson qilish uchun ekanini ko‘rsatadi."
+    },
+    {
+      "id": "faith_last_day_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "faith_last_day_simple_1",
+      "type": "mainText",
+      "text": "Oxirat kuni — bu dunyo hayoti nihoyasiga yetadigan kundir."
+    },
+    {
+      "id": "faith_last_day_simple_2",
+      "type": "mainText",
+      "text": "Allohning amri bilan barcha insonlar o‘limdan keyin qayta tiriltiriladi."
+    },
+    {
+      "id": "faith_last_day_simple_3",
+      "type": "mainText",
+      "text": "Ular buyuk hisob-kitob uchun Parvardigorlari huzurida jam qilinadilar."
+    },
+    {
+      "id": "faith_last_day_simple_4",
+      "type": "mainText",
+      "text": "Har bir inson o‘z amallar kitobini oladi."
+    },
+    {
+      "id": "faith_last_day_simple_5",
+      "type": "mainText",
+      "text": "Barcha amallar taroziga tortiladi."
+    },
+    {
+      "id": "faith_last_day_simple_6",
+      "type": "mainText",
+      "text": "Hech kimga zarracha ham zulm qilinmaydi."
+    },
+    {
+      "id": "faith_last_day_simple_7",
+      "type": "mainText",
+      "text": "Hisob tugagach, odamlar Allohning adolati va rahmati bilan Jannat yoki Jahannamga yo‘naltiriladilar."
+    },
+    {
+      "id": "faith_last_day_simple_8",
+      "type": "mainText",
+      "text": "Musulmon Oxirat kuni haqida Qur'on va sahih Sunnatda kelgan barcha narsalarga imon keltiradi."
+    },
+    {
+      "id": "faith_last_day_simple_9",
+      "type": "mainText",
+      "text": "U quyidagilarga imon keltiradi:"
+    },
+    {
+      "id": "faith_last_day_simple_10",
+      "type": "mainText",
+      "text": "o‘limga;"
+    },
+    {
+      "id": "faith_last_day_simple_11",
+      "type": "mainText",
+      "text": "barzax hayotiga;"
+    },
+    {
+      "id": "faith_last_day_simple_12",
+      "type": "mainText",
+      "text": "qayta tirilishga;"
+    },
+    {
+      "id": "faith_last_day_simple_13",
+      "type": "mainText",
+      "text": "mahsharda to‘planishga;"
+    },
+    {
+      "id": "faith_last_day_simple_14",
+      "type": "mainText",
+      "text": "hisob-kitobga;"
+    },
+    {
+      "id": "faith_last_day_simple_15",
+      "type": "mainText",
+      "text": "Mizon (amallar tarozisi)ga;"
+    },
+    {
+      "id": "faith_last_day_simple_16",
+      "type": "mainText",
+      "text": "Sirot ko‘prigiga;"
+    },
+    {
+      "id": "faith_last_day_simple_17",
+      "type": "mainText",
+      "text": "Jannatga;"
+    },
+    {
+      "id": "faith_last_day_simple_18",
+      "type": "mainText",
+      "text": "Jahannamga."
+    },
+    {
+      "id": "faith_last_day_simple_19",
+      "type": "mainText",
+      "text": "Bularni anglash mo‘minni:"
+    },
+    {
+      "id": "faith_last_day_simple_20",
+      "type": "mainText",
+      "text": "ko‘proq tavba qilishga;"
+    },
+    {
+      "id": "faith_last_day_simple_21",
+      "type": "mainText",
+      "text": "yaxshi amallarni ko‘paytirishga;"
+    },
+    {
+      "id": "faith_last_day_simple_22",
+      "type": "mainText",
+      "text": "sinovlarda sabrli bo‘lishga;"
+    },
+    {
+      "id": "faith_last_day_simple_23",
+      "type": "mainText",
+      "text": "gunohlardan uzoq yurishga;"
+    },
+    {
+      "id": "faith_last_day_simple_24",
+      "type": "mainText",
+      "text": "haqiqiy hayot o‘limdan keyingi abadiy hayot ekanini doimo yodda tutishga undaydi."
+    },
+    {
+      "id": "faith_last_day_simple_25",
+      "type": "mainText",
+      "text": "Bitiruv imtihonining aniq sanasini biladigan talabani tasavvur qiling."
+    },
+    {
+      "id": "faith_last_day_simple_26",
+      "type": "mainText",
+      "text": "U bir kun kelib o‘rgangan barcha narsalari uchun javob berishini biladi."
+    },
+    {
+      "id": "faith_last_day_simple_27",
+      "type": "mainText",
+      "text": "Shuning uchun oldindan tayyorgarlik ko‘radi va vaqtini behuda sarflamaydi."
+    },
+    {
+      "id": "faith_last_day_simple_28",
+      "type": "mainText",
+      "text": "Ammo boshqa bir talaba faqat o‘yin-kulguni o‘ylab, imtihonni unutsa, imtihon kuni tayyor bo‘lmay qoladi."
+    },
+    {
+      "id": "faith_last_day_simple_29",
+      "type": "mainText",
+      "text": "Insonning dunyo hayoti ham xuddi shunday."
+    },
+    {
+      "id": "faith_last_day_simple_30",
+      "type": "mainText",
+      "text": "Qiyomat kuni albatta keladi."
+    },
+    {
+      "id": "faith_last_day_simple_31",
+      "type": "mainText",
+      "text": "Har bir inson Alloh huzurida turadi va har bir so‘zi, amali va niyati uchun javob beradi."
+    },
+    {
+      "id": "faith_last_day_simple_32",
+      "type": "mainText",
+      "text": "Shuning uchun aqlli inson bugunoq o‘sha uchrashuvga tayyorgarlik ko‘radi."
+    },
+    {
+      "id": "faith_last_day_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "faith_last_day_life_examples",
+      "type": "list",
+      "items": [
+        "Bitiruv imtihonining aniq sanasini biladigan talabani tasavvur qiling.",
+        "U bir kun kelib o‘rgangan barcha narsalari uchun javob berishini biladi.",
+        "Shuning uchun oldindan tayyorgarlik ko‘radi va vaqtini behuda sarflamaydi."
+      ]
+    },
+    {
+      "id": "faith_last_day_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "faith_last_day_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Qiyomat kuni haqida o‘ylamaslik kerak, shunda qo‘rqmaymiz.\" Oxirat kuniga imon insonni umidsizlikka tushirish uchun emas. U insonni ongli yashashga, gunohlardan tiyilishga va Allohning roziligini izlashga undaydi."
+    },
+    {
+      "id": "faith_last_day_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Asosiysi, shu dunyoda rohatlanish, Oxirat haqida keyinroq o‘ylasa ham bo‘ladi.\" Dunyo hayoti vaqtinchalikdir. Abadiy hayotga tayyorgarlik bugundan boshlanishi kerak."
+    },
+    {
+      "id": "faith_last_day_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Mening kichik gunohlarimning ahamiyati yo‘q.\" Alloh inson zarracha miqdoridagi yaxshilikni ham, yomonlikni ham albatta ko‘rishini xabar bergan. Shuning uchun na yaxshi amallarni, na gunohlarni arzimas deb hisoblash mumkin."
+    },
+    {
+      "id": "faith_last_day_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Agar inson bu dunyoda boy yoki muvaffaqiyatli bo‘lsa, demak Alloh undan albatta rozi.\" Dunyoviy muvaffaqiyat Allohning roziligiga dalil emas. Haqiqiy muvaffaqiyat insonning imoni va Oxiratdagi natijasi bilan belgilanadi."
+    },
+    {
+      "id": "faith_last_day_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "faith_last_day_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men Alloh bilan uchrashuvni tez-tez eslaymanmi?",
+        "Oxirat kuniga bo‘lgan imon meni gunohlardan qaytaradimi?",
+        "Vaqtimni yaxshi amallar uchun sarflayapmanmi?",
+        "Agar bugun Parvardigorim huzuriga borishim kerak bo‘lsa, bunga tayyormanmi?",
+        "Agar men Qiyomat kunini doimo yodda tutsam, hayotimda nimalar o‘zgarardi?"
+      ]
+    },
+    {
+      "id": "faith_last_day_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_last_day_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Uxlashdan oldin bugun qilgan yaxshi amallaringizni va Allohdan tavba qilishingiz kerak bo‘lgan xatolaringizni eslang.",
+        "Hech kim bilmaydigan, faqat Alloh biladigan kamida bitta yaxshi amal qiling.",
+        "Har kuni kechqurun ilovaga sizni Oxiratga yaqinlashtirgan bitta amalni va Alloh bilan uchrashuvni eslaganingiz sababli tark etgan bitta gunohni yozib boring."
+      ]
+    },
+    {
+      "id": "faith_last_day_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_last_day_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Oxirat kuniga imon imonning olti ruknidan biridir.",
+        "O‘limdan keyin har bir insonni barzax, qayta tirilish, hisob-kitob, Qiyomat hukmi, Jannat yoki Jahannam kutadi.",
+        "Hech bir yaxshi yoki yomon amal javobsiz qolmaydi.",
+        "Barcha payg‘ambarlar o‘z qavmlarini Oxirat kunidan ogohlantirgan va unga tayyorgarlik ko‘rishga da'vat qilganlar.",
+        "Oxiratga bo‘lgan haqiqiy imon insonning so‘zlari, amallari va tanlovlarida namoyon bo‘ladi.",
+        "Inson Alloh bilan uchrashuvni qanchalik ko‘p eslasa, Qiyomat kuniga tayyorlansa, yaxshi amallarni ko‘paytirsa, gunohlardan uzoq bo‘lsa va abadiy hayot uchun yashasa, uning imoni shunchalik mustahkam, qalbi shunchalik pok bo‘ladi va u Alloh taoloning rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "lessonId": "topic_life_discipline",
+  "title": "Discipline",
+  "subtitle": "Discipline helps a person remain consistent in worship, work, studies, and family responsibilities. It makes a person more dependable and reduces chaos in everyday life.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_discipline_1",
+      "type": "section",
+      "title": "Discipline"
+    },
+    {
+      "id": "life_discipline_2",
+      "type": "mainText",
+      "text": "Many people understand discipline as constant pressure on themselves or a life without rest. Others, on the contrary, excuse disorder by claiming they lack motivation or the right mood. Islam teaches a different kind of discipline—consistency in fulfilling what is obligatory and beneficial without being harsh toward oneself. At the same time, one should take health, real capabilities, and the gradual development of good habits into account."
+    },
+    {
+      "id": "life_discipline_3",
+      "type": "mainText",
+      "text": "Problems begin when a person lives only according to their mood: postponing obligatory duties, easily abandoning beneficial efforts, or taking on more than they can manage, only to become exhausted and give everything up."
+    },
+    {
+      "id": "life_discipline_4",
+      "type": "mainText",
+      "text": "The solution is to fulfill obligatory duties consistently, gradually increase beneficial deeds, observe moderation, and seek Allah's help."
+    },
+    {
+      "id": "life_discipline_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_discipline_6",
+      "type": "introduction",
+      "text": "Discipline helps a person remain consistent in worship, work, studies, and family responsibilities. It makes a person more dependable and reduces chaos in everyday life."
+    },
+    {
+      "id": "life_discipline_7",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_discipline_8",
+      "type": "mainText",
+      "text": "A believer strives to remain consistent in doing good without demanding the impossible from themselves or excusing negligence. They perform what they are able to do on a regular basis, relying on Allah's help."
+    },
+    {
+      "id": "life_discipline_9",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_discipline_10",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"And worship your Lord until certainty (death) comes to you.\"\nSurah Al-Hijr, 15:99.",
+      "_closed": true
+    },
+    {
+      "id": "life_discipline_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Indeed, Allah loves those who do good.\"\nSurah Al-Baqarah, 2:195.",
+      "_closed": true
+    },
+    {
+      "id": "life_discipline_12",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"So fear Allah as much as you are able...\"\nSurah At-Taghabun, 64:16.",
+      "_closed": true
+    },
+    {
+      "id": "life_discipline_13",
+      "type": "mainText",
+      "text": "These verses encourage consistency in worship, good deeds, and fulfilling responsibilities according to one's ability."
+    },
+    {
+      "id": "life_discipline_14",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_discipline_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Aishah رضي الله عنها that the Messenger of Allah ﷺ said:\n\"The most beloved deeds to Allah are those that are done consistently, even if they are small.\"\nSahih al-Bukhari (6464); Sahih Muslim (783).",
+      "_closed": true
+    },
+    {
+      "id": "life_discipline_16",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"Strive for what benefits you, seek Allah's help, and do not give up.\"\nSahih Muslim (2664).",
+      "_closed": true
+    },
+    {
+      "id": "life_discipline_17",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_discipline_18",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ valued consistency in worship and good deeds. They strove not to neglect what was obligatory and did not rely solely on temporary spiritual enthusiasm."
+    },
+    {
+      "id": "life_discipline_19",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_discipline_20",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith, \"Strive for what benefits you...,\" explained the importance of combining beneficial means with reliance upon Allah. Ibn Hajar al-Asqalani, commenting on the hadith about the most beloved deeds, noted that consistent deeds bring greater benefit than rare bursts of great effort. See: Sharh Sahih Muslim, commentary on Hadith no. 2664; Fath al-Bari, commentary on Hadith no. 6464."
+    },
+    {
+      "id": "life_discipline_21",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_discipline_22",
+      "type": "mainText",
+      "text": "Discipline does not mean living without rest. Sleep, medical treatment, recovery, and reasonable rest help a person maintain consistency over the long term. It is better to do a little regularly than to begin with too much and stop soon afterward."
+    },
+    {
+      "id": "life_discipline_23",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_discipline_24",
+      "type": "mainText",
+      "text": "A person reads a few pages of the Qur'an every day instead of reading for long periods only occasionally. An employee arrives on time and carries out their duties conscientiously. A student studies a little every day. Parents regularly spend time with their children, even if only for a short while."
+    },
+    {
+      "id": "life_discipline_25",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_discipline_26",
+      "type": "commonMistake",
+      "text": "Demanding the impossible from yourself."
+    },
+    {
+      "id": "life_discipline_27",
+      "type": "commonMistake",
+      "text": "Relying only on inspiration."
+    },
+    {
+      "id": "life_discipline_28",
+      "type": "commonMistake",
+      "text": "Neglecting your health and necessary rest."
+    },
+    {
+      "id": "life_discipline_29",
+      "type": "commonMistake",
+      "text": "Giving up beneficial deeds after the first difficulties."
+    },
+    {
+      "id": "life_discipline_30",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_discipline_31",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Am I consistent in fulfilling my obligatory duties?"
+      ]
+    },
+    {
+      "id": "life_discipline_32",
+      "type": "section",
+      "title": "Which beneficial habits can I practice every day?"
+    },
+    {
+      "id": "life_discipline_33",
+      "type": "mainText",
+      "text": "Am I taking proper care of my health and getting the rest I need?"
+    },
+    {
+      "id": "life_discipline_34",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_discipline_35",
+      "type": "mainText",
+      "text": "✔ Choose one small beneficial deed and do it every day."
+    },
+    {
+      "id": "life_discipline_36",
+      "type": "mainText",
+      "text": "✔ Begin with your obligatory duties."
+    },
+    {
+      "id": "life_discipline_37",
+      "type": "mainText",
+      "text": "✔ Maintain a healthy routine of sleep and reasonable rest."
+    },
+    {
+      "id": "life_discipline_38",
+      "type": "mainText",
+      "text": "✔ If you are temporarily unable to maintain your previous level of activity, reduce the workload, but do not abandon beneficial deeds altogether."
+    },
+    {
+      "id": "life_discipline_39",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_discipline_40",
+      "type": "mainText",
+      "text": "In Islam, discipline means consistency in fulfilling what is obligatory and beneficial, founded upon sincerity, moderation, and reliance upon Allah. A believer does not exhaust themselves, nor do they excuse laziness. They gradually strengthen good habits, take care of their health, and strive to remain faithful to their responsibilities throughout their life."
+    }
+  ]
+}

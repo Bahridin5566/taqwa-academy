@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_faith_dua",
+  "type": "topic",
+  "area": "faith",
+  "title": "Duo iymonning namoyoni sifatida",
+  "sourceLocale": "ru",
+  "locale": "uz",
+  "language": "uz",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 17,
+  "contentFile": "faith_dua",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "lessonId": "topic_life_societal_benefit",
+  "title": "Being Beneficial to Society",
+  "subtitle": "Being beneficial to society strengthens trust between people, encourages mutual support, reduces harm, and improves the lives of those around us.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_societal_benefit_1",
+      "type": "section",
+      "title": "Being Beneficial to Society"
+    },
+    {
+      "id": "life_societal_benefit_2",
+      "type": "mainText",
+      "text": "Every person influences those around them through their words, actions, and work. Some believe that people can benefit society only by accomplishing great deeds, while others seek recognition and praise. Islam teaches believers to serve people sincerely for the sake of Allah's pleasure, beginning with small acts and remaining consistent."
+    },
+    {
+      "id": "life_societal_benefit_3",
+      "type": "mainText",
+      "text": "The solution is to benefit others through one's profession, caring for one's family, treating neighbors kindly, sharing beneficial knowledge, participating in permissible community service, and preventing harm according to one's ability, without seeking fame or praise."
+    },
+    {
+      "id": "life_societal_benefit_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_societal_benefit_5",
+      "type": "introduction",
+      "text": "Being beneficial to society strengthens trust between people, encourages mutual support, reduces harm, and improves the lives of those around us."
+    },
+    {
+      "id": "life_societal_benefit_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_societal_benefit_7",
+      "type": "mainText",
+      "text": "A believer strives to benefit others sincerely, consistently, and within the limits of their ability, seeking reward only from Allah."
+    },
+    {
+      "id": "life_societal_benefit_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_societal_benefit_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"...Help one another in righteousness and piety, but do not help one another in sin and transgression...\"\nSurah Al-Ma'idah, 5:2.",
+      "_closed": true
+    },
+    {
+      "id": "life_societal_benefit_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Indeed, Allah commands justice, doing good, and giving to relatives...\"\nSurah An-Nahl, 16:90.",
+      "_closed": true
+    },
+    {
+      "id": "life_societal_benefit_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...And do good. Indeed, Allah loves those who do good.\"\nSurah Al-Baqarah, 2:195.",
+      "_closed": true
+    },
+    {
+      "id": "life_societal_benefit_12",
+      "type": "mainText",
+      "text": "These verses encourage believers to benefit others, perform acts of kindness, and support one another in righteous deeds."
+    },
+    {
+      "id": "life_societal_benefit_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_societal_benefit_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"Every joint of a person must give charity every day... Removing something harmful from the road is also charity.\"\nSahih al-Bukhari (2989); Sahih Muslim (1009).",
+      "_closed": true
+    },
+    {
+      "id": "life_societal_benefit_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Aisha رضي الله عنها that the Messenger of Allah ﷺ said:\n\"The deeds most beloved to Allah are those that are done consistently, even if they are small.\"\nSahih al-Bukhari (6464); Sahih Muslim (783).",
+      "_closed": true
+    },
+    {
+      "id": "life_societal_benefit_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_societal_benefit_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ strove to benefit people through their work, knowledge, wealth, and good character. They helped those in need, supported the Muslim community, and did not consider small good deeds insignificant when they were done sincerely for the sake of Allah."
+    },
+    {
+      "id": "life_societal_benefit_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_societal_benefit_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained that the many forms of goodness mentioned in the hadiths give every person the opportunity to perform righteous deeds every day. Ibn Hajar al-Asqalani emphasized the virtue of consistent deeds, even when they are small. See: Sharh Sahih Muslim, commentary on Hadith no. 1009; Fath al-Bari, commentary on Hadith no. 6464."
+    },
+    {
+      "id": "life_societal_benefit_20",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_societal_benefit_21",
+      "type": "mainText",
+      "text": "Being beneficial to society begins with everyday life. Performing one's work honestly, raising children, respecting neighbors, sharing beneficial knowledge, participating in permissible volunteer work, maintaining cleanliness, preventing harm, and supporting good initiatives can all become acts of worship when done with sincere intention. Not everyone is required to do the same things; each person benefits others according to the abilities that Allah has granted them."
+    },
+    {
+      "id": "life_societal_benefit_22",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_societal_benefit_23",
+      "type": "mainText",
+      "text": "A doctor conscientiously treats patients. A teacher patiently educates children. A neighbor helps clean up litter near the home. A young person takes part in a charitable clean-up or assists those in need. A professional freely shares beneficial experience with those who need it."
+    },
+    {
+      "id": "life_societal_benefit_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_societal_benefit_25",
+      "type": "commonMistake",
+      "text": "Doing good for the sake of fame or praise."
+    },
+    {
+      "id": "life_societal_benefit_26",
+      "type": "commonMistake",
+      "text": "Looking down on small beneficial deeds."
+    },
+    {
+      "id": "life_societal_benefit_27",
+      "type": "commonMistake",
+      "text": "Causing harm to others through one's behavior or negligence."
+    },
+    {
+      "id": "life_societal_benefit_28",
+      "type": "commonMistake",
+      "text": "Waiting until there is an opportunity to perform only a great deed."
+    },
+    {
+      "id": "life_societal_benefit_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_societal_benefit_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Am I benefiting those around me through my work and behavior?"
+      ]
+    },
+    {
+      "id": "life_societal_benefit_31",
+      "type": "section",
+      "title": "Is my intention sincere?"
+    },
+    {
+      "id": "life_societal_benefit_32",
+      "type": "mainText",
+      "text": "Do I have consistent good deeds, even if they are small?"
+    },
+    {
+      "id": "life_societal_benefit_33",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_societal_benefit_34",
+      "type": "mainText",
+      "text": "✔ Perform at least one small beneficial deed every day."
+    },
+    {
+      "id": "life_societal_benefit_35",
+      "type": "mainText",
+      "text": "✔ Help your family, a neighbor, a colleague, or someone in need."
+    },
+    {
+      "id": "life_societal_benefit_36",
+      "type": "mainText",
+      "text": "✔ Share one beneficial piece of knowledge or one useful skill."
+    },
+    {
+      "id": "life_societal_benefit_37",
+      "type": "mainText",
+      "text": "✔ Remove or prevent at least one source of harm."
+    },
+    {
+      "id": "life_societal_benefit_38",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_societal_benefit_39",
+      "type": "mainText",
+      "text": "Islam teaches believers to benefit society through honest work, caring for their families, treating neighbors kindly, sharing beneficial knowledge, participating in permissible volunteer work, and preventing harm. A believer acts sincerely for the sake of Allah, does not seek fame, and understands that small but consistent good deeds can bring great benefit to people and become a means of attaining a great reward from Allah."
+    }
+  ]
+}

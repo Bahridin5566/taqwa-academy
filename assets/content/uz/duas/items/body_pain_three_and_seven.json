@@ -1,0 +1,22 @@
+{
+  "id": "body_pain_three_and_seven",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ",
+      "transliteration": "Bismillah.",
+      "translation": "Allohning nomi bilan.",
+      "source": "‘Usmon ibn Abu al-‘Asa رضي الله عنه hadisi, Muslim",
+      "notes": "Tegish xavfsiz bo‘lsa va qo‘shimcha zarar yetkazmasa, qo‘lni og‘riq joyiga qo‘yib uch marta aytiladi.",
+      "repeat": 3
+    },
+    {
+      "arabic": "أَعُوذُ بِعِزَّةِ اللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+      "transliteration": "A‘udhu bi‘izzatillahi wa qudratihi min sharri ma ajidu wa uhadhir.",
+      "translation": "His qilayotganim va xavfsirayotganimning yomonligidan Allohning izzati va qudratiga panoh so‘rayman.",
+      "source": "‘Usmon ibn Abu al-‘Asa رضي الله عنه hadisi, Muslim",
+      "notes": "Uch marta `بِسْمِ اللَّهِ` aytilganidan keyin yetti marta o‘qiladi. Shoshilinch tibbiy yordamga murojaatni kechiktirmaslik kerak.",
+      "repeat": 7
+    }
+  ]
+}

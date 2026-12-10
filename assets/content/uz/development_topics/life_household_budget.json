@@ -1,0 +1,243 @@
+{
+  "lessonId": "topic_life_household_budget",
+  "title": "Oila byudjeti",
+  "subtitle": "Oilaviy mablag‘larni to‘g‘ri boshqarish oilada tinchlikni saqlashga, ortiqcha qarzlardan qochishga, qiyinchiliklarni xotirjamroq yengib o‘tishga va Alloh bergan rizqdan mas’uliyat bilan foydalanishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_household_budget_1",
+      "type": "section",
+      "title": "Oila byudjeti"
+    },
+    {
+      "id": "life_household_budget_2",
+      "type": "mainText",
+      "text": "Islom er-xotinni oilaviy mablag‘larni oqilona boshqarishga, adolat, ishonch va o‘zaro hurmatni saqlashga chaqiradi. Oila byudjeti faqat daromad va xarajatlarni hisoblash emas, balki birgalikda rejalashtirish, o‘z majburiyatlarini bajarish va oilaning kelajagi haqida g‘amxo‘rlik qilishdir. Shu bilan birga, agar ixtiyoriy ravishda boshqacha kelishuv qilinmagan bo‘lsa, har bir turmush o‘rtog‘ining shaxsiy mol-mulki o‘ziga tegishli bo‘lib qoladi. Moliyaviy masalalarni muhokama qilish o‘zaro hurmat va kelishuv asosida bo‘lishi kerak, to‘liq nazorat, kamsitish yoki zo‘ravonlik asosida emas."
+    },
+    {
+      "id": "life_household_budget_3",
+      "type": "mainText",
+      "text": "Muammolar er-xotin daromadlari va qarzlarini yashirganda, muhim xaridlarni muhokama qilmaganda, rejasiz yashaganda, majburiy xarajatlarni e’tiborsiz qoldirganda yoki yechim izlash o‘rniga bir-birini ayblaganda yuzaga keladi. Bu esa nizolar, qarzlar va ishonchning yo‘qolishiga olib keladi."
+    },
+    {
+      "id": "life_household_budget_4",
+      "type": "mainText",
+      "text": "Yechim byudjetni birgalikda rejalashtirish, daromad va majburiyatlarni halol muhokama qilish, eng muhim xarajatlarni belgilash, qarzlarni o‘z vaqtida to‘lash va kutilmagan holatlar uchun oqilona moliyaviy zaxira yaratishdan iborat."
+    },
+    {
+      "id": "life_household_budget_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_household_budget_6",
+      "type": "introduction",
+      "text": "Oilaviy mablag‘larni to‘g‘ri boshqarish oilada tinchlikni saqlashga, ortiqcha qarzlardan qochishga, qiyinchiliklarni xotirjamroq yengib o‘tishga va Alloh bergan rizqdan mas’uliyat bilan foydalanishga yordam beradi."
+    },
+    {
+      "id": "life_household_budget_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_household_budget_8",
+      "type": "mainText",
+      "text": "Mo‘min er-xotin oilaviy xarajatlarni birgalikda rejalashtiradi, o‘z majburiyatlarini bajaradi, bir-birining mulkiy huquqlarini hurmat qiladi va moliyaviy qarorlarni o‘zaro yaxshi kelishuv asosida qabul qiladi."
+    },
+    {
+      "id": "life_household_budget_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_household_budget_10",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«...Ular bilan yaxshilik ila muomala qiling.»\n«An-Niso» surasi, 4:19.",
+      "_closed": true
+    },
+    {
+      "id": "life_household_budget_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Boy kishi o‘z boyligiga qarab sarflasin. Kimning rizqi tor qilingan bo‘lsa, Alloh unga bergan narsadan sarflasin...»\n«At-Taloq» surasi, 65:7.",
+      "_closed": true
+    },
+    {
+      "id": "life_household_budget_12",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...O‘zaro yaxshilikni unutmang.»\n«Al-Baqara» surasi, 2:237.",
+      "_closed": true
+    },
+    {
+      "id": "life_household_budget_13",
+      "type": "mainText",
+      "text": "Bu oyatlar oilaviy xarajatlarda adolatni, o‘zaro hurmatni va oqilona yondashuvni o‘rgatadi."
+    },
+    {
+      "id": "life_household_budget_14",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_household_budget_15",
+      "type": "hadithEvidence",
+      "text": "Sa’d ibn Abu Vaqqos رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Allohning roziligini istab qilgan har qanday xarajating uchun savob olasan, hatto xotiningning og‘ziga qo‘ygan bir luqma ovqat uchun ham.»\nSahih al-Buxoriy (56); Sahih Muslim (1628).",
+      "_closed": true
+    },
+    {
+      "id": "life_household_budget_16",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Eng afzal dinor — inson o‘z oilasiga sarflaydigan dinordir...»\nSahih Muslim (994).",
+      "_closed": true
+    },
+    {
+      "id": "life_household_budget_17",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_household_budget_18",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari oilani ta’minlash mas’uliyat ham, ibodat ham ekanini yaxshi bilganlar. Ular moliyaviy majburiyatlarini halollik bilan bajarishga, bir-birining huquqlarini poymol qilmaslikka va mol-mulkni nizolar sababiga aylantirmaslikka intilganlar."
+    },
+    {
+      "id": "life_household_budget_19",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_household_budget_20",
+      "type": "mainText",
+      "text": "Imom an-Navaviy oilaga to‘g‘ri niyat bilan qilingan xarajat ibodat bo‘lib, buning uchun savob berilishini tushuntirgan. Qarang: «Sharh Sahih Muslim», 994-hadis sharhi."
+    },
+    {
+      "id": "life_household_budget_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy oilani ta’minlash eng fazilatli xarajat turlaridan biri ekanini ta’kidlagan. Qarang: «Fath al-Bari», 56-hadis sharhi."
+    },
+    {
+      "id": "life_household_budget_22",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_household_budget_23",
+      "type": "mainText",
+      "text": "Er-xotin birgalikda daromadlarini, majburiy xarajatlarini, qarzlarini, jamg‘armalarini va kutilmagan holatlar uchun zaxirani muhokama qiladi. Har biri oilaning umumiy maqsadlarini biladi, shu bilan birga har bir turmush o‘rtog‘ining shaxsiy mablag‘lari hurmat qilinadi. Boshqa holatda esa biri qarzlarini yashiradi, ikkinchisi har bir xaridni qattiq nazorat qiladi, natijada shubhalar va doimiy janjallar paydo bo‘ladi. Birinchi yo‘l ishonchni mustahkamlaydi, ikkinchisi esa uni yemiradi."
+    },
+    {
+      "id": "life_household_budget_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_household_budget_25",
+      "type": "commonMistake",
+      "text": "Daromadlar, qarzlar yoki yirik xaridlarni yashirish."
+    },
+    {
+      "id": "life_household_budget_26",
+      "type": "commonMistake",
+      "text": "Majburiy xarajatlarni ixtiyoriy istaklar uchun e’tiborsiz qoldirish."
+    },
+    {
+      "id": "life_household_budget_27",
+      "type": "commonMistake",
+      "text": "Turmush o‘rtog‘ini o‘z shaxsiy mol-mulkini boshqarish huquqidan butunlay mahrum qilish."
+    },
+    {
+      "id": "life_household_budget_28",
+      "type": "commonMistake",
+      "text": "Puldan bosim o‘tkazish, nazorat qilish yoki kamsitish vositasi sifatida foydalanish."
+    },
+    {
+      "id": "life_household_budget_29",
+      "type": "commonMistake",
+      "text": "Kutilmagan xarajatlar uchun zaxira yaratmaslik."
+    },
+    {
+      "id": "life_household_budget_30",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_household_budget_31",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_household_budget_32",
+      "type": "section",
+      "title": "Biz oila byudjetini xotirjam va hurmat bilan muhokama qilamizmi?"
+    },
+    {
+      "id": "life_household_budget_33",
+      "type": "section",
+      "title": "Majburiy xarajatlarimiz va qarzlarimizni bilamizmi?"
+    },
+    {
+      "id": "life_household_budget_34",
+      "type": "section",
+      "title": "Oilamizda oqilona moliyaviy zaxira bormi?"
+    },
+    {
+      "id": "life_household_budget_35",
+      "type": "section",
+      "title": "Bir-birimizning mulkiy huquqlarimizni hurmat qilamizmi?"
+    },
+    {
+      "id": "life_household_budget_36",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_household_budget_37",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Daromadlar va majburiy xarajatlarning umumiy ro‘yxatini tuzing.",
+        "Qarzlarni to‘lash tartibini belgilang.",
+        "Kutilmagan holatlar uchun kichik moliyaviy zaxira yaratishni boshlang.",
+        "Oilaning moliyaviy maqsadlarini bir-biringizni ayblamasdan muhokama qiling."
+      ]
+    },
+    {
+      "id": "life_household_budget_38",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_household_budget_39",
+      "type": "mainText",
+      "text": "Islom oila byudjetini ishonch, adolat va o‘zaro hurmat asosida boshqarishni o‘rgatadi. Birgalikda rejalashtirish, majburiyatlarni o‘z vaqtida bajarish, er-xotinning shaxsiy mol-mulkini hurmat qilish va moliyaviy masalalarni xotirjam muhokama qilish oilani mustahkamlaydi. Er-xotinning mulkiy huquqlari, yirik qarzlar, tijorat shartnomalari, meros hamda moliyaviy-huquqiy masalalarga oid murakkab savollarda ishonchli, ilmli olim va tegishli malakali moliyaviy-huquqiy mutaxassisga murojaat qilish lozim."
+    }
+  ]
+}

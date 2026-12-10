@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_intention",
+  "title": "Niyat va uning ahamiyati",
+  "subtitle": "Niyat qalbning yo‘nalishidir: inson amalni kim uchun va nima maqsadda qiladi. U ibodatni odatdan va bir ibodatni boshqasidan ajratadi. Asos qalb qaroridir; og‘zaki formula uning o‘rnini bosmaydi va vasvasali takrorga aylanmasligi kerak.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_intention_1",
+      "type": "introduction",
+      "text": "Niyat qalbning yo‘nalishidir: inson amalni kim uchun va nima maqsadda qiladi. U ibodatni odatdan va bir ibodatni boshqasidan ajratadi. Asos qalb qaroridir; og‘zaki formula uning o‘rnini bosmaydi va vasvasali takrorga aylanmasligi kerak."
+    },
+    {
+      "id": "worship_intention_2",
+      "type": "hadithEvidence",
+      "text": "Alloh xolis ibodatni buyurdi (Bayyina, 98:5). Rasululloh ﷺ: «Amallar niyatlarga bog‘liq», deganlar (Sahih al-Buxoriy, №1; Sahih Muslim, №1907; ma’no tarjimasi)."
+    },
+    {
+      "id": "worship_intention_3",
+      "type": "mainText",
+      "text": "Yaxshi niyat harom yo‘lni halol qilmaydi. Ammo mehnat, uyqu, oilaga g‘amxo‘rlik va o‘qish kabi joiz odatlar to‘g‘ri maqsad bilan savobli bo‘lishi mumkin. Namoz, ro‘za, zakot va haj niyatining tafsilotlari hanafiy fiqh bo‘yicha tekshiriladi."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_heart_return_after_fall",
+  "type": "topic",
+  "area": "heart",
+  "title": "Xatodan keyin Allohga qanday qaytish mumkin",
+  "sourceLocale": "ru",
+  "locale": "uz",
+  "language": "uz",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 31,
+  "contentFile": "heart_return_after_fall",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

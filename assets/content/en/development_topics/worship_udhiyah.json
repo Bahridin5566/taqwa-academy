@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_udhiyah",
+  "title": "Qurbani and the Meaning of Sacrifice",
+  "subtitle": "Qurbani is sacrifice in appointed days for Allah, joined to submission, gratitude, and care for people. Allah commands prayer and sacrifice (Al-Kawthar 108:2) and explains that neither meat nor blood reaches Him, but taqwa does (Al-Hajj 22:36–37).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_udhiyah_1",
+      "type": "introduction",
+      "text": "Qurbani is sacrifice in appointed days for Allah, joined to submission, gratitude, and care for people. Allah commands prayer and sacrifice (Al-Kawthar 108:2) and explains that neither meat nor blood reaches Him, but taqwa does (Al-Hajj 22:36–37)."
+    },
+    {
+      "id": "worship_udhiyah_2",
+      "type": "mainText",
+      "text": "The Hanafi school classifies qurbani as Wajib for a person meeting its conditions. Financial threshold, travel, shares, animal requirements, timing, and distribution require scholar review. Animal welfare, law, veterinary standards, safety, and cleanliness are mandatory practical concerns."
+    }
+  ]
+}

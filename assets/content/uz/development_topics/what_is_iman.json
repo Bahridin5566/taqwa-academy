@@ -1,0 +1,786 @@
+{
+  "lessonId": "topic_faith_what_is_iman",
+  "title": "Iymon nima?",
+  "subtitle": "Iymon dinning asosidir: u qalbda yashaydi, so‘z va amalda namoyon bo‘ladi.",
+  "metadata": {
+    "authoringStatus": "machine_translated_draft",
+    "contentReviewStatus": "pending",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "pending_full_native_review",
+    "sourceVerificationStatus": "pending",
+    "version": "2.0.0-draft",
+    "lastUpdated": "2026-08-22",
+    "publicationStatus": "not_connected"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:285; Al-Anfal 8:2; At-Tawbah 9:124; Al-Hujurat 49:14-15",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari and Sahih Muslim",
+      "reference": "Hadith of Jibril: Sahih Muslim 8a; branches of faith: Sahih Muslim 35b; deeds and faith: Sahih al-Bukhari 8, 9",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Abu Hanifa and At-Tahawi; classical Sunni commentary",
+      "reference": "Exact Arabic wording, attribution, Hanafi framing, and edition references require qualified review before publication",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "mentalHealth",
+      "title": "Professional review",
+      "reference": "Clinical review required for passages on intrusive thoughts, anxiety, and depression",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "iman_section_why",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o'rganish muhim?"
+    },
+    {
+      "id": "iman_why_1",
+      "type": "introduction",
+      "text": "Tasavvur qiling, namoz o‘qiydigan, ro‘za tutadigan, zakot tutadigan va haj qiladigan odamni. Agar iymoni bo'lmasa, bu amallarning hech biri Alloh huzurida unga foyda bermaydi."
+    },
+    {
+      "id": "iman_why_2",
+      "type": "introduction",
+      "text": "Aksincha, insonning iymoni kuchli bo'lsa, kichik yaxshiliklar ham Alloh taoloning roziligi uchun qilingani uchun unga aziz bo'ladi."
+    },
+    {
+      "id": "iman_why_3",
+      "type": "introduction",
+      "text": "Demak, barcha payg‘ambarlar da’vat qilgan birinchi narsa namoz, ro‘za yoki zakot emas, balki Allohga iymon edi."
+    },
+    {
+      "id": "iman_why_4",
+      "type": "introduction",
+      "text": "Shuning uchun ham iymon o‘rganish har bir musulmonning yo‘lining boshlanishidir."
+    },
+    {
+      "id": "iman_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o'rganganingizdan so'ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "\"iymon\" so'zi nimani anglatadi?",
+        "iymon nimadan iborat?",
+        "oshadimi yoki kamayadimi;",
+        "nima uchun imon kuchli va zaif bo'lishi mumkin;",
+        "har kuni iymoningizni qanday kuchaytirish kerak."
+      ]
+    },
+    {
+      "id": "iman_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "iman_main_1",
+      "type": "mainText",
+      "text": "Iymon qalb iymoni, til bilan tan olish va amal bilan tasdiqlashdir. Allohga bo'ysunish tufayli ko'payadi va gunohlar tufayli kamayadi."
+    },
+    {
+      "id": "iman_main_2",
+      "type": "mainText",
+      "text": "Bu haqiqat Qur’on, ishonchli sunnat va musulmonlarning birinchi avlodlarining tushunchalari bilan tasdiqlangan."
+    },
+    {
+      "id": "iman_section_quran",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "iman_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo aytdi:\n\"Payg'ambar o'ziga Robbisi tomonidan nozil qilingan narsaga iymon keltirdi, mo'minlar ham Allohga, farishtalariga, kitoblariga va payg'ambarlariga iymon keltirdilar...\"\nBaqara surasi, 285-oyat"
+    },
+    {
+      "id": "iman_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh taolo barcha mo'minlar ega bo'lishi kerak bo'lgan iymon asoslarini sanab o'tgan. Faqat Allohning borligini tan olishning o'zi kifoya emas - siz U buyurgan hamma narsaga ishonishingiz kerak. Bu oyat iymonning maʼlum asoslari borligini, ularsiz toʻliq boʻlmasligini koʻrsatadi."
+    },
+    {
+      "id": "iman_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo aytdi:\n“Albatta, mo‘minlar Allohning zikridan qalblarida qo‘rquv paydo bo‘ladigan, Uning oyatlari tilovat qilinsa, iymonlarini ziyoda qiladigan va Robbilariga tavakkal qiladigan kishilargina mo‘minlardir”.\n“Anfol” surasi, 8:2"
+    },
+    {
+      "id": "iman_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nBu oyat iymonning ortishiga aniq dalolat beradi. Inson Qur’onni tinglab, tafakkur qilib, Allohga taslim bo'lsa, iymoni mustahkamlanadi. Demak, iymon o'zgarmas qolmaydi."
+    },
+    {
+      "id": "iman_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo aytdi:\n“Qachonki bir sura nozil bo‘lsa, ularning orasida: “Bu qaysi biringizning iymonga qo‘shildi?” derlar. Iymon keltirganlarga esa, u iymonlarini ziyoda qiladi va ular shodlanishadi”.\nTavba surasi, 9:124"
+    },
+    {
+      "id": "iman_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nQur’on shunchaki ilm bermaydi. Bu odamning qalbini o'zgartiradi. Ba'zi odamlar har bir oyatdan keyin Allohga yaqinlashadilar, boshqalari esa o'zgarmaydi. Farqi yurakning holatida."
+    },
+    {
+      "id": "iman_section_hadith",
+      "type": "section",
+      "title": "Rasululloh sollallohu alayhi vasallam aytganlari"
+    },
+    {
+      "id": "iman_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra rẶy ạllh ʿnh rivoyat qilgan\nRasululloh sollallohu alayhi vasallam aytdilar:\n\"Iymon yetmishdan ortiq (boshqa variantda - oltmishdan ortiq) shoxlarni o'z ichiga oladi. Ularning eng oliysi \"Allohdan o'zga iloh yo'q\" kalimasi, eng kichigi esa yo'ldagi to'siqni olib tashlashdir. Hayo esa iymonning shoxlaridan biridir\".\nYuborilgan:\nImom al-Buxoriy, Sahih, №. 9.\nImom Muslim, “Sahih”, 35-son."
+    },
+    {
+      "id": "iman_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Hadisdan nimani tushunamiz?\n\nBu hadis iymon faqat bir sifat emasligini ko'rsatadi. Unga insonning qalb e’tiqodi, tildagi so‘zi, amali kiradi. Hatto odamlar uchun yo‘ldan tosh olib tashlash ham iymonning ko‘rinishi bo‘lishi mumkin."
+    },
+    {
+      "id": "iman_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Umar rivoyat qilgan\nRasululloh sollallohu alayhi vasallam aytdilar:\n“Islom besh asosga qurilgan...”\nYuborilgan:\nImom al-Buxoriy, 8-son.\nImom Muslim, 16-son."
+    },
+    {
+      "id": "iman_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Hadisdan nimani tushunamiz?\n\nIslom insonning tashqi ishlarida namoyon bo'ladi. Lekin bu ishlarning o'zi iymonga asoslanadi. Agar poydevor bo'lmasa, unda struktura turolmaydi."
+    },
+    {
+      "id": "iman_section_companions",
+      "type": "section",
+      "title": "Buni sahobalar qanday tushunishgan?"
+    },
+    {
+      "id": "iman_companion_1",
+      "type": "quote",
+      "text": "Abdulloh ibn Mas'ud rẶy ạllh ʿnh rivoyat qiladilar:\n“Iymonning butunligi (yaqin)dir”."
+    },
+    {
+      "id": "iman_companion_1_source",
+      "type": "importantNote",
+      "text": "Manba: asarlarning dastlabki to'plamlarida keltirilgan Ibn Mas'ud xabarlari; Ulamolar e’tiqodning e’tiqoddagi o‘rnini tushuntirishda ma’nosini keng ko‘rsatadilar."
+    },
+    {
+      "id": "iman_companion_1_explanation",
+      "type": "mainText",
+      "text": "Demak, Allohning va'dalariga chuqur ishonchsiz mustahkam iymon bo'lmaydi."
+    },
+    {
+      "id": "iman_companion_2",
+      "type": "quote",
+      "text": "Abdulloh ibn Mas'ud rẶy ạllh ʿnh rivoyat qiladilar:\n\"Qur’onni o'rganishdan oldin iymonni o'rgandik, keyin esa Qur’onni o'rgandik va shu tufayli iymonimiz ortdi\".\nIbn Moja \"Sunan\"da rivoyat qilgan (turli xil yo'llar bilan); Bu xabarning ma’nosi iymon tarbiyasida ulamolar tomonidan ko‘p keltiriladi. Mutaxassislar orasida alohida isnodlarning ishonchlilik darajasi muhokama qilinadi."
+    },
+    {
+      "id": "iman_companion_2_explanation",
+      "type": "mainText",
+      "text": "Biz nimani tushunamiz\n\nSahobalar avvalo qalbni tarbiyalaganlar. Shundagina ular bilim miqdorini oshirdilar. Demak, iymonsiz ilm iymon bilan ilm keltirgan foyda keltirmaydi."
+    },
+    {
+      "id": "iman_section_scholars",
+      "type": "section",
+      "title": "Olimlar qanday tushuntirganlar"
+    },
+    {
+      "id": "iman_scholars_1",
+      "type": "mainText",
+      "text": "Imom Abu Hanifa (rḥmh ạllh) aqidaga oid asarlarida iymonning asoslarini bayon qilib, haqiqiy iymon va Rasululloh sollallohu alayhi vasallam kelgan narsalarni qabul qilish zarurligini takidlaganlar."
+    },
+    {
+      "id": "iman_scholars_2",
+      "type": "mainText",
+      "text": "Imom at-Tahoviy (rḭmh ạllh) shunday yozganlar:"
+    },
+    {
+      "id": "iman_scholars_3",
+      "type": "quote",
+      "text": "“Allohga, farishtalariga, kitoblariga, payg‘ambarlariga, oxirat kuniga va taqdirga – yaxshi va yomonga iymon keltirdik”."
+    },
+    {
+      "id": "iman_scholars_4",
+      "type": "importantNote",
+      "text": "Manba: “Aqida at-Tahoviyya”."
+    },
+    {
+      "id": "iman_scholars_5",
+      "type": "mainText",
+      "text": "Bu so'zlar ahli sunna ulamolari orasida islom aqidasining eng mashhur xulosalaridan biriga aylandi."
+    },
+    {
+      "id": "iman_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "iman_simple_1",
+      "type": "mainText",
+      "text": "“Iymon” (ạlḥymạn) so‘zi arabcha ạ̉ m n (amn) o‘zagidan kelib chiqqan bo‘lib, xavfsizlik, xotirjamlik, ishonch va ishonchni bildiradi."
+    },
+    {
+      "id": "iman_simple_2",
+      "type": "mainText",
+      "text": "Demak, iymon shunchaki ilm emas."
+    },
+    {
+      "id": "iman_simple_3",
+      "type": "mainText",
+      "text": "Faqat kelishuv emas."
+    },
+    {
+      "id": "iman_simple_4",
+      "type": "mainText",
+      "text": "Faqat shahodat aytish emas."
+    },
+    {
+      "id": "iman_simple_5",
+      "type": "mainText",
+      "text": "Iymon - bu insonning so'zi va xatti-harakatlarida namoyon bo'ladigan qalbning chuqur ishonchidir."
+    },
+    {
+      "id": "iman_simple_6",
+      "type": "mainText",
+      "text": "Agar inson chinakam ishonsa, uning iymoni butun hayotiga ta'sir qila boshlaydi: qarorlari, harakatlari, odamlar bilan munosabatlari va Allohga bo'lgan munosabati."
+    },
+    {
+      "id": "iman_simple_7",
+      "type": "mainText",
+      "text": "Daraxtni tasavvur qiling."
+    },
+    {
+      "id": "iman_simple_8",
+      "type": "mainText",
+      "text": "Daraxtning ildizlari yer ostida yashiringan."
+    },
+    {
+      "id": "iman_simple_9",
+      "type": "mainText",
+      "text": "Ular ko'rinmaydi."
+    },
+    {
+      "id": "iman_simple_10",
+      "type": "mainText",
+      "text": "Ammo ular butun daraxtni boqadigan odamlardir."
+    },
+    {
+      "id": "iman_simple_11",
+      "type": "mainText",
+      "text": "Agar ildizlar sog'lom bo'lsa, daraxt o'sadi."
+    },
+    {
+      "id": "iman_simple_12",
+      "type": "mainText",
+      "text": "Agar ildizlar qurib qolsa, daraxt o'ladi, hatto tashqaridan yashil ko'rinsa ham."
+    },
+    {
+      "id": "iman_simple_13",
+      "type": "mainText",
+      "text": "Iymon bu ildizlarga o'xshaydi."
+    },
+    {
+      "id": "iman_simple_14",
+      "type": "mainText",
+      "text": "Namoz, ro‘za, zakot, sadaqa, odamlarga mehr-muruvvat daraxtning shoxlari, mevalari."
+    },
+    {
+      "id": "iman_simple_15",
+      "type": "mainText",
+      "text": "Qalbdagi iymon mustahkam bo'lsa, ezgu amallar tabiiy ravishda paydo bo'ladi."
+    },
+    {
+      "id": "iman_simple_16",
+      "type": "mainText",
+      "text": "Qalb bo'sh bo'lsa, odamga ibodat qilish qiyin bo'ladi. Namoz og'ir bo'lib ko'rinadi, Qur’on qalbga tegmaydi, gunoh esa oddiy ko'rina boshlaydi."
+    },
+    {
+      "id": "iman_simple_17",
+      "type": "mainText",
+      "text": "Binobarin, Alloh taolo insonning avvalo qalbini tarbiyalaydi, shundan keyingina uning amallarini tarbiyalaydi."
+    },
+    {
+      "id": "iman_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "iman_life_examples",
+      "type": "list",
+      "items": [
+        "Inson muntazam ravishda ibodat qiladi. Qachonki buni kuchli iymon bilan va Alloh rizosi uchun qilsa, uning uchun kichik bir yaxshilik ham katta qadriyatga aylanadi.",
+        "Biror kishi yo'lda to'siqni payqaydi va odamlarga zarar bermasligi uchun uni olib tashlaydi. Bunday oddiy masala iymonning bir ko'rinishi bo'lishi mumkin.",
+        "Inson Qur’onni o'ylab o'qiydi va o'qilgan oyatlar uning qarorlari va xatti-harakatlarini o'zgartiradi. Shunday qilib, ilm iymonni mustahkamlashga sabab bo'ladi."
+      ]
+    },
+    {
+      "id": "iman_v2_001",
+      "type": "section",
+      "title": "Iymonning bir-biriga bog'langan uchta jihati"
+    },
+    {
+      "id": "iman_v2_002",
+      "type": "mainText",
+      "title": "Yurakning ishonchi",
+      "text": "Qalb haqiqatni tan oladi, Allohga va U yetkazgan narsaga ishonadi, Uni sevadi, mas'uliyatdan qo'rqadi va rahmatdan umid qiladi. E'tiqod o'tkinchi tuyg'u bilan chegaralanib qolmaydi: inson qabul qilingan e'tiqod asosini saqlab qolgan holda charchoq yoki xavotirni boshdan kechirishi mumkin. Yashirin holat faqat Allohgagina ma'lumdir."
+    },
+    {
+      "id": "iman_v2_003",
+      "type": "mainText",
+      "title": "Til bo'yicha tan olish",
+      "text": "Shahada e'tiqodni qabul qilishni bildiradi va insonni musulmon jamiyatining ko'rinadigan me'yorlari bilan tanishtiradi. To'g'ri so'z, zikr, duo va guvohlik bilan ham til iymonni tasdiqlaydi. Beixtiyor fikr, tilning sirpanishi yoki orzu ongli ravishda tanlangan inkor bilan bir xil emas; Muayyan xavfli vaziyatlarni hushyorlik bilan hal qilib bo'lmaydi."
+    },
+    {
+      "id": "iman_v2_004",
+      "type": "mainText",
+      "title": "Amallar bilan tasdiqlash",
+      "text": "Iymon namozda, farzlarni ado etishda, haromni tark etishda, adolat va rahm-shafqatda namoyon bo'ladi. Holatlar darajasi va ahamiyati jihatidan farq qiladi. Har qanday gunoh o‘z-o‘zidan insonni Islomdan chiqaradi, degan xulosaga kelish mumkin emas va amallar iymonga umuman aloqasi yo‘q, deb bahslashtirib bo‘lmaydi."
+    },
+    {
+      "id": "iman_v2_005",
+      "type": "mainText",
+      "title": "Tomonlarning birligi",
+      "text": "Qalb, til va amal uchta mustaqil din emas. Ichki ishonch nutq va harakatni boshqaradi; harakat yurakning holatini kuchaytiradi yoki zaiflashtiradi; til haqiqatni qo'llab-quvvatlash yoki zarar etkazish kuchiga ega. Shu bois ma’naviy-ma’rifiy tarbiya barcha tomonlar bilan birgalikda ishlaydi."
+    },
+    {
+      "id": "iman_v2_006",
+      "type": "section",
+      "title": "Musulmon nimaga ishonadi?"
+    },
+    {
+      "id": "iman_v2_007",
+      "type": "mainText",
+      "text": "Iymonning asoslari Jabroil alayhissalomning mashhur hadislarida sanab o‘tilgan: Allohga, Uning farishtalariga, Kitoblariga, Payg‘ambarlariga, oxirat kuniga, yaxshilik va yomonlik taqdiriga ishonish. Har bir ustunning mazmuni va amaliy mevalari bor. Shunchaki ro'yxatni aytish o'rganishning boshlanishi, tushunish o'rnini bosa olmaydi. Oltita ustunlar haqida alohida mavzu ularni batafsilroq ochib beradi."
+    },
+    {
+      "id": "iman_v2_008",
+      "type": "mainText",
+      "text": "Ustunlar bitta rasmni tashkil qiladi. Allohga iymon keltirish vahiy manbasini belgilaydi; farishtalar ko'rinmas dunyo va buyruqlarni uzatish bilan bog'liq; Muqaddas Bitiklar va xabarchilar yo'l-yo'riq beradi; Oxirgi kun mas'uliyatni ochib beradi; Taqdir insonning mas'uliyatini Allohning mukammal bilimi va irodasi bilan bog'laydi. Siz ba'zi ustunlarni tanlay olmaysiz va boshqalarni ataylab rad eta olmaysiz."
+    },
+    {
+      "id": "iman_v2_009",
+      "type": "mainText",
+      "text": "Ustunlarni o'rganish Qur’on va sahih sunnatga asoslanishi kerak. Ko'rinmas narsalarni afsonalar, orzular va badiiy tasvirlar bilan to'ldira olmaysiz. Vahiyda tafsilot keltirilmagan joyda, farzni farz iymonning bir qismi qilishdan ko'ra, to'xtash xavfsizroqdir."
+    },
+    {
+      "id": "iman_v2_010",
+      "type": "section",
+      "title": "Iymon ko'payadi va kamayadi"
+    },
+    {
+      "id": "iman_v2_011",
+      "type": "mainText",
+      "title": "Itoatkorlik orqali oshirish",
+      "text": "Qur’onda Allohga tavakkalni tasdiqlovchi oyat va voqealarni o'qish orqali iymonning ortishi tasvirlangan. Ilm, tafakkur, farz ibodat, tavba va yaxshi xulq qalbni mustahkamlaydi. Kengayish har doim ham hissiy ko'tarilish kabi emas."
+    },
+    {
+      "id": "iman_v2_012",
+      "type": "mainText",
+      "title": "Gunoh tufayli kamayish",
+      "text": "Gunoh qalbni qoraytiradi, irodani zaiflashtiradi va keyingi jinoyatni osonlashtiradi. Ammo zaiflik haqiqati umidsizlikka yo'l qo'ymaydi. Inson gunohni to'xtatadi, tavba qiladi, huquqlarini tiklaydi va takrorlash uchun amaliy to'siqlar yaratadi."
+    },
+    {
+      "id": "iman_v2_013",
+      "type": "mainText",
+      "title": "Sinovlar va tebranishlar",
+      "text": "Kasallik, qayg'u va ortiqcha yuk paytida odam o'zini kamroq his qilishi mumkin. Bu e'tiqodni yo'qotishning bir lahzali hukmi emas, balki ehtiyotkorlik va mumkin bo'lgan doimiylikni talab qiladi. Hissiy intensivlik va diniy e'tiqod mexanik jihatdan bog'liq emas."
+    },
+    {
+      "id": "iman_v2_014",
+      "type": "mainText",
+      "title": "Muvofiqlik taassurotdan ko'ra muhimroqdir",
+      "text": "Qisqa va kuchli ko'tarilish, agar u barqaror majburiyatga olib keladigan bo'lsa, foydali bo'ladi. Haddan tashqari yukni o'z zimmasiga olish xavfli, keyin taslim bo'lib, o'zingizni qobiliyatsiz deb hisoblang. Kichik doimiy harakat iymonning o'sishi uchun ishonchli muhit yaratadi."
+    },
+    {
+      "id": "iman_v2_015",
+      "type": "mainText",
+      "title": "Aloqa va atrof-muhit",
+      "text": "Odamlar, kontent, daromad va rejim yurakka ta'sir qiladi. Sog'lom muhit Allohni eslatadi va mas'uliyatni qo'llab-quvvatlaydi; zararli gunoh yoki cheksiz polemikani normallashtiradi. Muhit tanlash sababdir, lekin qalbning hidoyatini Alloh beradi."
+    },
+    {
+      "id": "iman_v2_016",
+      "type": "section",
+      "title": "\"Islom\" va \"iymon\" so'zlari o'rtasidagi munosabat"
+    },
+    {
+      "id": "iman_v2_017",
+      "type": "mainText",
+      "text": "Ba'zi matnlarda \"islom\" va \"iymon\" so'zlari birga qo'llaniladi: u holda Islom tashqi bo'ysunish va ko'rinadigan amallarni, iymon esa - ichki imonni ko'rsatishi mumkin. Boshqa kontekstlarda bir so'z butun dinni o'z ichiga oladi. Ma'no matn va olimlarning tushuntirishlari bilan belgilanadi, shuning uchun tarjimada turli xil so'zlar ishlatilganiga qarama-qarshilikni asos qilib bo'lmaydi."
+    },
+    {
+      "id": "iman_v2_018",
+      "type": "mainText",
+      "text": "Jabroil hadislarida din darajalarini o'rgatish uchun islom, iymon va ehson haqidagi savollar ajratilgan. Bu tafovut zohiriy ishlarni bo'sh qilib qo'ymaydi va insonga burchlarni ongli ravishda e'tibordan chetda qoldirib, qalb komilligini e'tirof etishiga yo'l qo'ymaydi. Ko'rinadigan va ichki bir-biriga bog'langan, ammo insonning hukmi ko'rinadigan dalillar bilan cheklangan."
+    },
+    {
+      "id": "iman_v2_019",
+      "type": "section",
+      "title": "Iymonning shoxlari va mevalari"
+    },
+    {
+      "id": "iman_v2_020",
+      "type": "mainText",
+      "title": "Ibodat qilish",
+      "text": "Namoz, ro'za, zakot, duo, Qur’on o'qish va boshqa amallar Allohga bo'ysunishni bildiradi. Ularning shartlari va tartibi alohida o'rganiladi; samimiylik to'g'rilikni almashtirmaydi, tashqi to'g'rilik esa samimiylikni talab qiladi."
+    },
+    {
+      "id": "iman_v2_021",
+      "type": "mainText",
+      "title": "Temperament",
+      "text": "Rostlik, sabr-toqat, hayo, rahm-shafqat, vadaga vafo qilish iymon mevalaridandir. Marosimlar ko'proq ko'rinib turgani uchun qo'pollikni ahamiyatsiz deb hisoblash mumkin emas. Inson huquqlari diniy mas'uliyatning bir qismidir."
+    },
+    {
+      "id": "iman_v2_022",
+      "type": "mainText",
+      "title": "Zarar berishdan bosh tortish",
+      "text": "Iymon shoxlari haqidagi hadislarda yo‘ldan zararli narsalarni olib tashlash haqida so‘z boradi. Oddiy ijtimoiy foydali harakat to'g'ri bajarilganda imon bilan bog'liq. Xavfsizlik va umumiy tozalik haqida qayg'urish \"dindan tashqari dunyoviy mavzu\" emas."
+    },
+    {
+      "id": "iman_v2_023",
+      "type": "mainText",
+      "title": "Uyatchanlik",
+      "text": "Haya odobsizlikdan tiyilar va qadr-qimmatni saqlashga da'vat etiladi. Bu o'rganishdan, shifokorga to'g'ri savol berishdan yoki suiiste'mollik haqida xabar berishdan uyalishni anglatmaydi. To'g'ri kamtarlik huquqbuzarni himoya qilmaydi va insonni yordam berish huquqidan mahrum qilmaydi."
+    },
+    {
+      "id": "iman_v2_024",
+      "type": "mainText",
+      "title": "Niyat",
+      "text": "Xuddi shu tashqi harakat maqsadiga ko'ra har xil qiymatga ega bo'lishi mumkin. Biroq, taqiqlangan vosita uchun yaxshi niyat etarli emas. Mo'min ham niyatni, ham ishning rahbariyatga muvofiqligini tekshiradi."
+    },
+    {
+      "id": "iman_v2_025",
+      "type": "section",
+      "title": "Gunoh, zaiflik va shoshilinch takfir xavfi"
+    },
+    {
+      "id": "iman_v2_026",
+      "type": "mainText",
+      "text": "Ahl-i sunnat ta’limotida gunoh qilish bir oddiy formula bilan hisoblanmaydi, go‘yo har qanday gunoh o‘z-o‘zidan odamni kofir qilib qo‘yadi. Har xil darajadagi harakatlar va e'tiqodlar, javobgarlik shartlari, to'siqlar, bilim, niyat va faktlarni aniqlash mavjud. Shu sababli, ilovaning oddiy foydalanuvchisi bitta video yoki mish-mishlar asosida ma'lum bir shaxsning e'tiqodi haqida qaror qabul qilmaydi."
+    },
+    {
+      "id": "iman_v2_027",
+      "type": "mainText",
+      "text": "Shu bilan birga, shoshqaloqlik bilan takfir qilishning ta'qiqlanishini iymonning chegarasi yo'qligi va asoslarni har qanday ongli ravishda inkor etish befarq degan bayonot sifatida ishlatib bo'lmaydi. Umumiy qoidalar malakali olimlar tomonidan tushuntiriladi, ammo ma'lum bir shaxsga murojaat qilish vakolat, dalillar va to'siqlarni olib tashlashni talab qiladi. O'quvchining xavfsiz vazifasi o'zini tuzatish va aybni tarqatmaslikdir."
+    },
+    {
+      "id": "iman_v2_028",
+      "type": "mainText",
+      "text": "Gunoh qilgan kishi tavba qilish majburiyatini saqlab qoladi. U bu harakatni “asosiysi qalbdagi iymon” degan so‘zlar bilan oqlamaydi va “bundan keyin men musulmon emasman” degan so‘zlar bilan umidsizlikka tushmaydi. U normani tan oladi, buzilishni to'xtatadi, kechirim so'raydi va huquqlarni qaytaradi. Ishonchsizlikdan obsesif qo'rquv bilan, doimiy ishonchsiz alohida yondashuv kerak."
+    },
+    {
+      "id": "iman_v2_029",
+      "type": "section",
+      "title": "Iymonni qanday qilib tizimli ravishda mustahkamlash mumkin"
+    },
+    {
+      "id": "iman_v2_030",
+      "type": "mainText",
+      "title": "Asosiy ma'lumotlarni o'rganing",
+      "text": "Ishonchli o'qituvchidan izchil aqida dasturini tanlang. Ta'riflar va dalillarni yozing va qisqa videolardan murakkab savollarni xaotik tarzda yig'mang."
+    },
+    {
+      "id": "iman_v2_031",
+      "type": "mainText",
+      "title": "Majburiy saqlang",
+      "text": "Besh vaqt namoz va boshqa shaxsiy vazifalar bilan boshlang. Qo'shimcha vazifalar majburiyatlar atrofida qurilgan va uyquni, oilani qo'llab-quvvatlashni va odamlarning huquqlarini o'zgartirmaydi."
+    },
+    {
+      "id": "iman_v2_032",
+      "type": "mainText",
+      "title": "Qur’onni tushunib o'qing",
+      "text": "Muntazam ravishda iloji boricha ko'proq o'qing, ma'nosini o'rganing va bitta amaliy o'zgarishni tanlang. Tezlik va miqdor fikrlashning o'rnini bosa olmaydi, lekin mukammal tushunishga intilish butunlay o'qishni to'xtatmasligi kerak."
+    },
+    {
+      "id": "iman_v2_033",
+      "type": "mainText",
+      "title": "Tavba qil",
+      "text": "Kundalik muhasaba aniq xato va keyingi qadamni nomlaydi. Agar biror kishi ta'sirlansa, tavba qilish uning huquqini qaytarishni o'z ichiga oladi. Sababini o'zgartirmasdan umumiy iborani takrorlash zararni qoldirishi mumkin."
+    },
+    {
+      "id": "iman_v2_034",
+      "type": "mainText",
+      "title": "Duo qiling",
+      "text": "Allohdan qalbingizga quvvat berishini, foydali ilm va matonat berishini so'rang. Duo ulardan qochishning bir yo'li emas, balki o'rganish va harakat bilan bog'lanadi."
+    },
+    {
+      "id": "iman_v2_035",
+      "type": "mainText",
+      "title": "Atrof-muhitni tanlang",
+      "text": "Bilim, muloyimlik va mas'uliyatni birlashtirgan odamlar bilan aloqada bo'ling. E'tiqod doimiy ravishda boshqalarni hukm qilish yoki hissiyot izlash bilan o'lchanadigan muhitlardan qoching."
+    },
+    {
+      "id": "iman_v2_036",
+      "type": "mainText",
+      "title": "Sog'ligingizga g'amxo'rlik qiling",
+      "text": "Uyqu, ovqatlanish va shifo topinish qobiliyatini qo'llab-quvvatlaydi. Depressiya, tashvish va boshqa kasalliklar zaif iymon bilan chegaralanib qolmaydi va mutaxassis yordamini talab qiladi."
+    },
+    {
+      "id": "iman_v2_037",
+      "type": "section",
+      "title": "Hayotiy vaziyatlar"
+    },
+    {
+      "id": "iman_v2_038",
+      "type": "mainText",
+      "title": "1. Ramazondan keyin hissiy pasayish",
+      "text": "Vaziyat. Inson endi bir xil ko'tarilishni his qilmaydi va o'tmishdagi barcha ishlarni ikkiyuzlamachilik deb biladi.\n\nTahlil qilish. Tuyg'u o'zgaradi; Yaxshi odatlarning majburiy va oqilona qismini saqlab qolish muhimroqdir.\n\nAmaliy qadam. Poydevorni tark etmasdan, kichik, izchil hajmdagi Qur’onni va qo'shimcha ibodatni tanlang."
+    },
+    {
+      "id": "iman_v2_039",
+      "type": "mainText",
+      "title": "2. Qalb haqidagi so‘zlar yashiringan gunoh",
+      "text": "Vaziyat. Ish beruvchi haq-huquqlarini poymol qiladi va Alloh uning yaxshi iymonini biladi, deydi.\n\nTahlil qilish. Qalbdagi ishonch adolatning ko'rinadigan burchini bekor qilmaydi.\n\nAmaliy qadam. Buzilishni to'xtating, huquqlarni to'lang, tavba qiling va jarayonni o'zgartiring."
+    },
+    {
+      "id": "iman_v2_040",
+      "type": "mainText",
+      "title": "3. Imonni yo'qotishdan obsesif qo'rquv",
+      "text": "Vaziyat. Biror kishi istalmagan fikrdan keyin shahodatni qayta-qayta o'qiydi.\n\nTahlil qilish. Beixtiyor fikr e’tiqod bilan bir xil emas; marosim tsiklni kuchaytirishi mumkin.\n\nAmaliy qadam. Bitta diniy qoidani qabul qiling, ishonchni takrorlamang va doimiy alomatlar uchun klinik yordam so'rang."
+    },
+    {
+      "id": "iman_v2_041",
+      "type": "mainText",
+      "title": "4. O‘smirning savoli",
+      "text": "Vaziyat. O'smir ustunlar haqida so'raydi va kattalar uni bilmagani uchun sharmanda qiladi.\n\nTahlil qilish. Uyat ilm yo‘lini berkitadi, iymonni mustahkamlamaydi.\n\nAmaliy qadam. Asoslarni xotirjamlik bilan tushuntiring, noma'lum narsani tan oling va birgalikda ishonchli saboq toping."
+    },
+    {
+      "id": "iman_v2_042",
+      "type": "mainText",
+      "title": "5. Hamd uchun qilingan yaxshilik",
+      "text": "Vaziyat. Inson aralash niyatlarni sezadi va odamlarga yordam berishdan butunlay voz kechishni xohlaydi.\n\nTahlil qilish. Aralash niyat tuzatishni talab qiladi, lekin har doim ham foydali vazifadan voz kechish emas.\n\nAmaliy qadam. Mumkin bo'lgan qismni yashiring, niyatni yangilang va yordamga muhtoj odamni mahrum qilmang."
+    },
+    {
+      "id": "iman_v2_043",
+      "type": "mainText",
+      "title": "6. Jiddiy kasallik",
+      "text": "Vaziyat. Bemor odatdagi qo'shimcha hajmni bajara olmaydi va o'zini hammadan ko'ra yomonroq deb hisoblaydi.\n\nTahlil qilish. Imkoniyatlar o'zgaradi; din yengillikni o'z ichiga oladi va kasallik imon uchun o'lim hukmi emas.\n\nAmaliy qadam. Bemor uchun normalarni bilib oling, mumkin bo'lgan narsani qiling va davolang."
+    },
+    {
+      "id": "iman_v2_044",
+      "type": "mainText",
+      "title": "7. Boshqa birovning ochiq gunohi",
+      "text": "Vaziyat. Videoni tomosha qilgan odamni kofir deb e'lon qiladi.\n\nTahlil qilish. Fakt, kontekst va shartlar aniqlanmagan; takfir tinglovchilarning vazifasi emas.\n\nAmaliy qadam. Ayblovni tarqatmang, bilim doirasidagi aniq harakatni qoralamang va kerak bo'lsa, olimga murojaat qiling."
+    },
+    {
+      "id": "iman_v2_045",
+      "type": "mainText",
+      "title": "8. Kuchli marosimlar va yomon axloq",
+      "text": "Vaziyat. Inson qo'shimcha ravishda ko'p ibodat qiladi, lekin o'z oilasini kamsitadi.\n\nTahlil qilish. Iymon odamlarning haqlarida ham namoyon bo'ladi; ortiqcha zararni oqlamaydi.\n\nAmaliy qadam. To'g'ri nutq, kechirim so'rash, huquqlarni tiklash va ustuvorliklarni ko'rib chiqish."
+    },
+    {
+      "id": "iman_v2_046",
+      "type": "mainText",
+      "title": "9. Turli atamalar tufayli shubha",
+      "text": "Vaziyat. Bir darsda islom va iymon farqlansa, boshqa darsda umumiy nom sifatida ishlatiladi.\n\nTahlil qilish. So'zlarning qo'llanilgan konteksti har xil; bu qarama-qarshilik bo'lishi shart emas.\n\nAmaliy qadam. Jabroil alayhissalom hadislarini va ulamolarning birgalikda va alohida foydalanish haqidagi tushuntirishlarini o'rganing."
+    },
+    {
+      "id": "iman_v2_047",
+      "type": "mainText",
+      "title": "10. Muvaffaqiyat iymon mezoni sifatida",
+      "text": "Vaziyat. Boylar daromadni kuchli e'tiqodning isboti deb bilishadi.\n\nTahlil qilish. Dunyoviy natija sinovdir va yashirin pozitsiyani o'lchamaydi.\n\nAmaliy qadam. Daromadning joizligini tekshiring, minnatdorchilik bildiring va huquqlarni bajaring."
+    },
+    {
+      "id": "iman_v2_048",
+      "type": "mainText",
+      "title": "11. Qashshoqlik zaiflik mezoni sifatida",
+      "text": "Vaziyat. Bir kishi ishsizlik tufayli zaif imonda ayblanadi.\n\nTahlil qilish. Taqdir va sinov qalbni o'qishga imkon bermaydi.\n\nAmaliy qadam. Yordam bering, sabablarni izlashni qo'llab-quvvatlang va ruhiy sharmandalikni qo'shmang."
+    },
+    {
+      "id": "iman_v2_049",
+      "type": "mainText",
+      "title": "12. Axborotning haddan tashqari yuklanishi",
+      "text": "Vaziyat. Foydalanuvchi o'nlab polemik kanallarni tomosha qiladi va asoslarning ravshanligini yo'qotadi.\n\nTahlil qilish. Fragmentlar tizimni tashkil etmaydi va xavotirni kuchaytiradi.\n\nAmaliy qadam. Tarkibni cheklang, asosiy kursni oling va o'qituvchi bilan savollarni muhokama qiling."
+    },
+    {
+      "id": "iman_v2_050",
+      "type": "section",
+      "title": "Qo‘shimcha ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "iman_v2_051",
+      "type": "commonMistake",
+      "text": "Iymonni faqat aqldagi ilmga kamaytiring."
+    },
+    {
+      "id": "iman_v2_052",
+      "type": "commonMistake",
+      "text": "Iymonni faqat kuchli tuyg'uga kamaytiring."
+    },
+    {
+      "id": "iman_v2_053",
+      "type": "commonMistake",
+      "text": "Ishlarning imonga aloqasi yo'qligini da'vo qiling."
+    },
+    {
+      "id": "iman_v2_054",
+      "type": "commonMistake",
+      "text": "Har qanday gunohni Islomdan avtomatik ravishda chiqish deb hisoblang."
+    },
+    {
+      "id": "iman_v2_055",
+      "type": "commonMistake",
+      "text": "Insonning yashirin iymonini boyligi yoki faqirligi bilan baholang."
+    },
+    {
+      "id": "iman_v2_056",
+      "type": "commonMistake",
+      "text": "Ruhiy kasallikni davolashni zaif imon belgisi deb bilish."
+    },
+    {
+      "id": "iman_v2_057",
+      "type": "commonMistake",
+      "text": "G'ayb savollarini tasdiqlanmagan hikoyalar bilan to'ldirish."
+    },
+    {
+      "id": "iman_v2_058",
+      "type": "commonMistake",
+      "text": "Ortiqcha yuk olib, keyin farzni tark etish."
+    },
+    {
+      "id": "iman_v2_059",
+      "type": "commonMistake",
+      "text": "Aqida asoslarisiz faqat bahslarni o'rganing."
+    },
+    {
+      "id": "iman_v2_060",
+      "type": "commonMistake",
+      "text": "Kesilgan video yoki eshitishga ko'ra takfir qiling."
+    },
+    {
+      "id": "iman_v2_061",
+      "type": "section",
+      "title": "Batafsil o‘zini tekshirish"
+    },
+    {
+      "id": "iman_v2_062",
+      "type": "questions",
+      "title": "Iymonning holati va zohiri haqida savollar",
+      "items": [
+        "Iymonning qaysi asoslarini o'z so'zlarim bilan tushuntira olaman?",
+        "Mening ishonchim bugungi harakatimda qanday namoyon bo'ldi?",
+        "“Yurak muhim” deb, qoidabuzarlikni oqlayapmanmi?",
+        "Qaysi gunoh aniq tavba qilishni va qonunni tuzatishni talab qiladi?",
+        "Qaysi majburiy vazifa izchillikni talab qiladi?",
+        "Men imonni faqat hissiyot bilan o'lchaymanmi?",
+        "Qaysi muhit meni kuchaytiradi yoki zaiflashtiradi?",
+        "Men boshqasining yashirin holatini hukm qilyapmanmi?",
+        "O'qituvchingizga qanday asosiy savolni berishingiz kerak?",
+        "Menga tibbiy yoki psixologik yordam kerakmi?"
+      ]
+    },
+    {
+      "id": "iman_v2_063",
+      "type": "section",
+      "title": "Batafsil haftalik amaliyot"
+    },
+    {
+      "id": "iman_v2_064",
+      "type": "practice",
+      "title": "Poydevoringizni mustahkamlash uchun yetti qadam",
+      "items": [
+        "Iymonning olti ustunini har birining qisqacha mazmuni bilan o'qing.",
+        "Tafsir bilan iymonni oshirish haqida bir oyat o'qing.",
+        "Bitta bajarilishi kerak bo'lgan vazifani o'z vaqtida saqlang.",
+        "Bir inson huquqini tuzating.",
+        "Zararli kontentning doimiy manbasini qoldiring.",
+        "Bitta yashirin yaxshilikni bajaring.",
+        "Yurak, nutq va harakatlardagi o'zgarishlarni boshqalar bilan solishtirmasdan yozib oling."
+      ]
+    },
+    {
+      "id": "iman_v2_065",
+      "type": "section",
+      "title": "Iymon va o'ziga to'g'ri baho berish"
+    },
+    {
+      "id": "iman_v2_066",
+      "type": "mainText",
+      "text": "Muhasaba o'zini komil iymon sohibi deb e'lon qilishni yoki aksincha, barcha yaxshiliklardan mahrum bo'lishni talab qilmaydi. Inson Allohga hidoyat uchun shukr qiladi, aniq zaif tomonlarini tan oladi va keyingi qadamni tanlaydi. U yashirin yurakni boshqa odamlarning ko'rinadigan tomoni bilan solishtirmaydi. Har bir xatoni yakuniy hukmga aylantirish xavfli va o'zingiz haqingizda yaxshi fikr bildirganingiz uchun har qanday tanqidni keraksiz deb hisoblash ham birdek xavflidir."
+    },
+    {
+      "id": "iman_v2_067",
+      "type": "mainText",
+      "text": "“Iymonim kuchayishi kerak” iborasi amaldan keyin kelganda foydali bo'ladi: masalani o'rganish, o'tkazib yuborilgan vazifani bajarish, gunoh manbasini qoldirish, mag'firat so'rash yoki yordam olish. Bir qadam bo'lmasa, umumiy o'z-o'zini tanqid qilish odatiy o'zini o'zi kamsitishga aylanishi mumkin. Din kishini Allohning rahmatidan umidvor bo'lgan holda tavbaga va rivojlanishga hidoyat qiladi."
+    },
+    {
+      "id": "iman_section_mistakes",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "iman_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. “Iymon faqat qalbdagi iymondir”. Yo'q. E'tiqod so'z va amalda ham namoyon bo'ladi."
+    },
+    {
+      "id": "iman_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. “Iymon doim bir xil”. Yo'q. Qur’on to'g'ridan-to'g'ri iymonni oshiradi, deydi."
+    },
+    {
+      "id": "iman_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. “Agar biror kishi gunoh qilgan boʻlsa, demak u darhol iymonini yoʻqotgan”. Yo'q. Gunoh iymonni zaiflashtiradi, lekin musulmonni haqiqatan ham iymonni buzadigan biror ish qilmasa, Islomdan chiqarmaydi."
+    },
+    {
+      "id": "iman_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. “Ilm qancha ko'p bo'lsa, iymon shunchalik kuchli bo'ladi”. Har doim emas. Bilim inson unga qarab yashasagina foydali bo'ladi."
+    },
+    {
+      "id": "iman_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "iman_reflection",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "text": "Halol o'ylab ko'ring:",
+      "items": [
+        "Mening iymonimni nima mustahkamlaydi?",
+        "Uni nima zaiflashtiradi?",
+        "Qachon oxirgi marta Qur’on o'qish qalbimni o'zgartirdi?",
+        "Menga nima osonroq: din haqida o'qish yoki unga ko'ra yashash?",
+        "Hayotimdagi qaysi amallarim iymonning haqiqiy namoyonidir?"
+      ]
+    },
+    {
+      "id": "iman_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "iman_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Qur’onning kamida 10 oyatini o'qing va ularning ma'nosi haqida fikr yuriting.",
+        "Har bir farz namozdan so‘ng: “Allohim, iymonimni mustahkam qil va qalbimni o‘z diningda mustahkam qilgin”, deb samimiy duo qiling.",
+        "Kechqurun ilovaga o'sha kuni imoningizni mustahkamlashga yordam bergan bir harakatni yozib qo'ying."
+      ]
+    },
+    {
+      "id": "iman_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "iman_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Asosiy narsani eslang:",
+      "items": [
+        "Iymon barcha dinlarning asosidir.",
+        "U qalb ishonchidan boshlanib, so‘z va amalda namoyon bo‘ladi.",
+        "Allohga bo'ysunish orqali iymon kuchayadi.",
+        "Gunohlar iymonni zaiflashtiradi.",
+        "Qur’on iymonni mustahkamlashning eng kuchli vositalaridan biridir.",
+        "Kuchli iymon nafaqat insonning fikrini, balki butun hayotini o'zgartiradi."
+      ]
+    }
+  ]
+}

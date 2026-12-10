@@ -1,0 +1,485 @@
+{
+  "lessonId": "topic_character_courage",
+  "title": "Courage",
+  "subtitle": "Courage means doing what is right for Allah's pleasure, overcoming fear and staying true to the truth.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Aal 'Imran 3:139, 3:173; Al-Ahqaf 46:13",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Musnad Ahmad",
+      "reference": "Al-Bukhari 6114; Muslim 2609; Ahmad 1347",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "courage_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "courage_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "courage_why_2",
+      "type": "introduction",
+      "text": "One is constantly afraid of difficulties."
+    },
+    {
+      "id": "courage_why_3",
+      "type": "introduction",
+      "text": "He remains silent when he should speak the truth."
+    },
+    {
+      "id": "courage_why_4",
+      "type": "introduction",
+      "text": "He steps back when he should defend the oppressed."
+    },
+    {
+      "id": "courage_why_5",
+      "type": "introduction",
+      "text": "Out of fear of people, he abandons what Allah loves."
+    },
+    {
+      "id": "courage_why_6",
+      "type": "introduction",
+      "text": "The other person also feels fear."
+    },
+    {
+      "id": "courage_why_7",
+      "type": "introduction",
+      "text": "But he does not allow fear to control him."
+    },
+    {
+      "id": "courage_why_8",
+      "type": "introduction",
+      "text": "He speaks the truth, stands for justice, patiently endures hardships, and fulfills his duty while relying upon Allah."
+    },
+    {
+      "id": "courage_why_9",
+      "type": "introduction",
+      "text": "Which of these two people will people respect?"
+    },
+    {
+      "id": "courage_why_10",
+      "type": "introduction",
+      "text": "Which one is beloved to Allah?"
+    },
+    {
+      "id": "courage_why_11",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "courage_why_12",
+      "type": "introduction",
+      "text": "Courage is one of the greatest qualities of a believer."
+    },
+    {
+      "id": "courage_why_13",
+      "type": "introduction",
+      "text": "Courage does not mean being free from fear."
+    },
+    {
+      "id": "courage_why_14",
+      "type": "introduction",
+      "text": "True courage is the ability to do what is right despite being afraid."
+    },
+    {
+      "id": "courage_why_15",
+      "type": "introduction",
+      "text": "All of the Prophets demonstrated courage."
+    },
+    {
+      "id": "courage_why_16",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "courage_why_17",
+      "type": "introduction",
+      "text": "He never retreated from the truth, even when entire tribes stood against him."
+    },
+    {
+      "id": "courage_why_18",
+      "type": "introduction",
+      "text": "He displayed courage in defending the religion, on the battlefield, in calling people to Islam, and in every aspect of daily life."
+    },
+    {
+      "id": "courage_why_19",
+      "type": "introduction",
+      "text": "That is why Islam teaches that a true Muslim should possess a strong heart, remain steadfast upon the truth, and endure trials with perseverance."
+    },
+    {
+      "id": "courage_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what courage means in Islam;",
+        "how courage differs from recklessness;",
+        "why Allah loves strong and steadfast believers;",
+        "how to overcome fear for the sake of the truth;",
+        "how to develop true courage."
+      ]
+    },
+    {
+      "id": "courage_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "courage_main_1",
+      "type": "mainText",
+      "text": "Courage is the quality by which a person overcomes fear for the sake of Allah, remains steadfast upon the truth, defends justice, and endures trials with patience and determination. Courage grows from strong faith, reliance upon Allah, and certainty in His help."
+    },
+    {
+      "id": "courage_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "courage_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Do not lose heart nor fall into despair, for you will be superior if you are true believers.\"\nSurah Aal 'Imran, 3:139."
+    },
+    {
+      "id": "courage_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah strengthens the hearts of the believers. True faith gives a person steadfastness and prevents him from surrendering in the face of hardship."
+    },
+    {
+      "id": "courage_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Those to whom people said, 'Indeed, the people have gathered against you, so fear them,' but it only increased them in faith, and they said, 'Allah is sufficient for us, and He is the Best Disposer of affairs.'\"\nSurah Aal 'Imran, 3:173."
+    },
+    {
+      "id": "courage_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA believer draws strength not merely from his own abilities but from his reliance upon Allah. It is trust in Allah that makes a person truly courageous."
+    },
+    {
+      "id": "courage_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, those who say, 'Our Lord is Allah,' and then remain steadfast—there will be no fear concerning them, nor will they grieve.\"\nSurah Al-Ahqaf, 46:13."
+    },
+    {
+      "id": "courage_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nCourage is demonstrated by remaining firm upon the straight path. Allah promises security and reward to those who remain steadfast in their faith."
+    },
+    {
+      "id": "courage_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "courage_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"The strong man is not the one who overcomes others in wrestling. Rather, the truly strong man is the one who controls himself when he is angry.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6114.\nImam Muslim, Sahih, Hadith No. 2609."
+    },
+    {
+      "id": "courage_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nCourage is not merely physical strength. The greatest courage is mastering oneself, one's desires, and one's anger."
+    },
+    {
+      "id": "courage_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Ali ibn Abi Talib رضي الله عنه\nHe said:\n\"Whenever the battle became most intense and the two armies came close to one another, we sought protection beside the Messenger of Allah ﷺ. No one was closer to the enemy than he was.\"\nNarrated by:\nImam Ahmad, Musnad, Hadith No. 1347."
+    },
+    {
+      "id": "courage_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe Messenger of Allah ﷺ was the bravest of all people. He never sent others where he himself was unwilling to go. His personal example teaches us that a true leader is the first to demonstrate courage, steadfastness, and responsibility."
+    },
+    {
+      "id": "courage_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "courage_companion_1",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abi Talib رضي الله عنه said:\n\"Whenever the battle became most intense and eyes turned red from the severity of combat, we would seek protection beside the Messenger of Allah ﷺ. He was the closest of us to the enemy.\"\nSource:\nImam Ahmad, Musnad, Hadith No. 1347."
+    },
+    {
+      "id": "courage_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions witnessed with their own eyes that the Messenger of Allah ﷺ never hid behind others. He was always the first to demonstrate courage, steadfastness, and readiness to sacrifice himself for the truth."
+    },
+    {
+      "id": "courage_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"The bravest person is the one who conquers his own soul and restrains it from disobeying Allah.\"\nSource:\nThis meaning is found in works on Islamic ethics and spiritual discipline based on the teachings of the Companions."
+    },
+    {
+      "id": "courage_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that true courage is not limited to the battlefield. Overcoming one's desires, fears, and weaknesses often requires even greater strength than physical bravery."
+    },
+    {
+      "id": "courage_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "courage_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "courage_scholars_2",
+      "type": "quote",
+      "text": "\"Courage is a noble quality of the soul through which a person endures hardships with firmness and remains steadfast wherever reason and religion require it.\""
+    },
+    {
+      "id": "courage_scholars_3",
+      "type": "importantNote",
+      "text": "Source: Imam An-Nawawi's works on Islamic ethics and his commentaries on hadiths concerning strength of character."
+    },
+    {
+      "id": "courage_scholars_4",
+      "type": "mainText",
+      "text": "These words show that Islamic courage is always accompanied by wisdom."
+    },
+    {
+      "id": "courage_scholars_5",
+      "type": "mainText",
+      "text": "It leaves no room for recklessness or unnecessary risk."
+    },
+    {
+      "id": "courage_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "courage_scholars_7",
+      "type": "quote",
+      "text": "\"The strength of the heart comes from the strength of faith. The greater a person's reliance upon Allah, the less he fears His creation.\""
+    },
+    {
+      "id": "courage_scholars_8",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about tawakkul (reliance upon Allah), purification of the heart, and spiritual development."
+    },
+    {
+      "id": "courage_scholars_9",
+      "type": "mainText",
+      "text": "These words remind us that true courage begins with certainty that everything happens only by the will of Allah."
+    },
+    {
+      "id": "courage_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "courage_simple_1",
+      "type": "mainText",
+      "text": "Courage (shaja'ah, الشجاعة) is the strength of the heart that enables a person to do what is right even when it is difficult or dangerous."
+    },
+    {
+      "id": "courage_simple_2",
+      "type": "mainText",
+      "text": "Courage does not mean seeking danger without reason."
+    },
+    {
+      "id": "courage_simple_3",
+      "type": "mainText",
+      "text": "A courageous person:"
+    },
+    {
+      "id": "courage_simple_4",
+      "type": "mainText",
+      "text": "speaks the truth even when it may bring him harm;"
+    },
+    {
+      "id": "courage_simple_5",
+      "type": "mainText",
+      "text": "defends the weak and the oppressed;"
+    },
+    {
+      "id": "courage_simple_6",
+      "type": "mainText",
+      "text": "is not afraid to obey Allah's commands;"
+    },
+    {
+      "id": "courage_simple_7",
+      "type": "mainText",
+      "text": "shows patience and perseverance during trials;"
+    },
+    {
+      "id": "courage_simple_8",
+      "type": "mainText",
+      "text": "does not abandon good deeds because of fear of people;"
+    },
+    {
+      "id": "courage_simple_9",
+      "type": "mainText",
+      "text": "remains calm during difficult situations."
+    },
+    {
+      "id": "courage_simple_10",
+      "type": "mainText",
+      "text": "True courage is always accompanied by wisdom."
+    },
+    {
+      "id": "courage_simple_11",
+      "type": "mainText",
+      "text": "A reckless person rushes into danger for fame or emotion."
+    },
+    {
+      "id": "courage_simple_12",
+      "type": "mainText",
+      "text": "A courageous person acts only for the sake of Allah and only when it is truly necessary."
+    },
+    {
+      "id": "courage_simple_13",
+      "type": "mainText",
+      "text": "Imagine the captain of a ship."
+    },
+    {
+      "id": "courage_simple_14",
+      "type": "mainText",
+      "text": "During a violent storm, the entire crew watches him."
+    },
+    {
+      "id": "courage_simple_15",
+      "type": "mainText",
+      "text": "If the captain panics, fear quickly spreads throughout the ship."
+    },
+    {
+      "id": "courage_simple_16",
+      "type": "mainText",
+      "text": "But if he remains calm, makes confident decisions, and continues to guide the ship, the crew also regains confidence."
+    },
+    {
+      "id": "courage_simple_17",
+      "type": "mainText",
+      "text": "The same is true of a courageous person."
+    },
+    {
+      "id": "courage_simple_18",
+      "type": "mainText",
+      "text": "He may feel fear."
+    },
+    {
+      "id": "courage_simple_19",
+      "type": "mainText",
+      "text": "But he does not allow fear to control his decisions or his actions."
+    },
+    {
+      "id": "courage_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "courage_life_examples",
+      "type": "list",
+      "items": [
+        "During a violent storm, the entire crew watches him.",
+        "If the captain panics, fear quickly spreads throughout the ship.",
+        "But if he remains calm, makes confident decisions, and continues to guide the ship, the crew also regains confidence."
+      ]
+    },
+    {
+      "id": "courage_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "courage_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"Courage means never feeling afraid.\" No. Even the Prophets experienced natural human fear. Courage means not allowing fear to prevent you from fulfilling your duty to Allah."
+    },
+    {
+      "id": "courage_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"A courageous person should always take risks.\" No. Islam forbids exposing oneself to unnecessary danger. True courage is always guided by wisdom and sound judgment."
+    },
+    {
+      "id": "courage_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"Courage is only demonstrated in war.\" No. Courage is often needed in everyday life: admitting one's mistakes; speaking the truth; abandoning sin; defending the oppressed; remaining patient during trials."
+    },
+    {
+      "id": "courage_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"If I feel afraid, then I am not courageous.\" No. Fear is a natural human emotion. Courage begins when a person chooses to do what is right despite being afraid."
+    },
+    {
+      "id": "courage_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "courage_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Am I afraid to speak the truth when it needs to be spoken?",
+        "Do I abandon good deeds because I fear people's opinions?",
+        "Can I control my anger?",
+        "Do I rely upon Allah during times of hardship?",
+        "Do I remain steadfast when facing difficulties?"
+      ]
+    },
+    {
+      "id": "courage_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "courage_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Do one righteous action that you have been postponing because of fear or hesitation.",
+        "Whenever you feel afraid, say: \"Hasbunallahu wa ni'mal-Wakeel.\" — \"Allah is sufficient for us, and He is the Best Disposer of affairs.\"",
+        "Every evening, write in the app one occasion when you overcame fear, remained steadfast, or defended the truth for the sake of Allah."
+      ]
+    },
+    {
+      "id": "courage_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "courage_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Courage is the ability to do what is right despite fear.",
+        "It grows from strong faith and reliance upon Allah.",
+        "True courage is always accompanied by wisdom, never by recklessness.",
+        "Conquering one's desires and fears is one of the highest forms of courage.",
+        "The Messenger of Allah ﷺ was the bravest of all people and remains the perfect example for every believer.",
+        "The more a person trusts Allah and remains steadfast upon the truth, the stronger his heart becomes and the higher his rank with Allah will be."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "lessonId": "topic_life_procrastination",
+  "title": "Ishlarni ortga surishga qarshi kurash",
+  "subtitle": "Mas’uliyatlarni o‘z vaqtida bajarish odati intizomni mustahkamlaydi, odamlarning ishonchini saqlashga yordam beradi, hayotdagi tartibsizlikni kamaytiradi va vaqtni yanada unumli ishlatishga xizmat qiladi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_procrastination_1",
+      "type": "section",
+      "title": "Ishlarni ortga surishga qarshi kurash"
+    },
+    {
+      "id": "life_procrastination_2",
+      "type": "mainText",
+      "text": "Muhim ishlarni uzrli sababsiz ortga surish insonni asta-sekin foydadan mahrum qiladi, mas’uliyatlarni buzadi va ichki bezovtalikni kuchaytiradi. Islom vaqtni oqilona ishlatishga, yaxshilik qilish imkoniyati bo‘lsa uni kechiktirmaslikka chaqiradi. Shu bilan birga, dangasalik va asossiz kechiktirishni zarur dam olish, kasallik, charchoq yoki hayotdagi haqiqiy cheklovlardan farqlash lozim."
+    },
+    {
+      "id": "life_procrastination_3",
+      "type": "mainText",
+      "text": "Muammolar inson o‘ziga doimo: «Keyin qilaman», deb ayta boshlaganda, ibodatni, ishni, o‘qishni yoki oilaga g‘amxo‘rlikni ortga surganda, keyin esa aybdorlik hissini tuyib, yana kechiktirishni davom ettirganda boshlanadi."
+    },
+    {
+      "id": "life_procrastination_4",
+      "type": "mainText",
+      "text": "Yechim imkon darajasidagi kichik qadamlar bilan boshlash, avvalo farz vazifalarni bajarish, mukammal sharoitni kutmaslik va Allohdan yordam so‘rashdan iborat."
+    },
+    {
+      "id": "life_procrastination_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_procrastination_6",
+      "type": "introduction",
+      "text": "Mas’uliyatlarni o‘z vaqtida bajarish odati intizomni mustahkamlaydi, odamlarning ishonchini saqlashga yordam beradi, hayotdagi tartibsizlikni kamaytiradi va vaqtni yanada unumli ishlatishga xizmat qiladi."
+    },
+    {
+      "id": "life_procrastination_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_procrastination_8",
+      "type": "mainText",
+      "text": "Mo‘min yaxshilikni uzrsiz ortga surmaydi, shu bilan birga o‘zidan imkonidan tashqari narsani ham talab qilmaydi. U bugun qo‘lidan keladigan ishni bajarishga harakat qiladi va Allohning yordamiga tavakkul qiladi."
+    },
+    {
+      "id": "life_procrastination_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_procrastination_10",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Bir ishingni tugatganingdan so‘ng, boshqa ishga astoydil kirish. Va faqat Parvardigoringga yuzlan.»\n«Ash-Sharh» surasi, 94:7–8.",
+      "_closed": true
+    },
+    {
+      "id": "life_procrastination_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Parvardigoringizning mag‘firati sari shoshiling...»\n«Al-Hadid» surasi, 57:21.",
+      "_closed": true
+    },
+    {
+      "id": "life_procrastination_12",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Yaxshi ishlarda bir-biringizdan o‘zishga intiling.»\n«Al-Baqara» surasi, 2:148.",
+      "_closed": true
+    },
+    {
+      "id": "life_procrastination_13",
+      "type": "mainText",
+      "text": "Bu oyatlar yaxshilikni kechiktirmaslikka, mavjud imkoniyatlardan foydalanishga va foydali ishlarni uzrsiz ortga surmaslikka undaydi."
+    },
+    {
+      "id": "life_procrastination_14",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_procrastination_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Senga foyda keltiradigan narsaga intil, Allohdan yordam so‘ra va ojizlik qilma.»\nSahih Muslim (2664).",
+      "_closed": true
+    },
+    {
+      "id": "life_procrastination_16",
+      "type": "hadithEvidence",
+      "text": "Ibn Abbos رضي الله عنهما rivoyat qilganlar, Nabiy ﷺ dedilar:\n«Ko‘p odamlar qadriga yetmaydigan ikki ne’mat bor: sog‘liq va bo‘sh vaqt.»\nSahih al-Buxoriy (6412).",
+      "_closed": true
+    },
+    {
+      "id": "life_procrastination_17",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_procrastination_18",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari imkon topilishi bilan ibodat va yaxshi amallarni darhol bajarishga intilganlar. Ular umr ham, vaqt ham cheklanganini yaxshi anglaganlar."
+    },
+    {
+      "id": "life_procrastination_19",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_procrastination_20",
+      "type": "mainText",
+      "text": "Imom an-Navaviy «Senga foyda keltiradigan narsaga intil...» hadisini sharhlar ekan, foydali sabablarni qo‘llash, astoydil harakat qilish va Allohga tavakkul qilish zarurligini tushuntirgan. Qarang: «Sharh Sahih Muslim», 2664-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_procrastination_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy sog‘liq va bo‘sh vaqt haqidagi hadisni sharhlar ekan, ko‘pchilik bu ne’matlarning qadriga ularni yo‘qotganidan keyingina yetishini ta’kidlagan. Qarang: «Fath al-Bari», 6412-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_procrastination_22",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_procrastination_23",
+      "type": "mainText",
+      "text": "Har bir ortga surilgan ish dangasalik belgisi emas. Ba’zan insonga dam olish, davolanish, kuchini tiklash yoki boshqalarning yordami kerak bo‘ladi. Ammo ishlarni uzrli sababsiz kechiktirish doimiy odatga aylansa, kichik va bajarish mumkin bo‘lgan bir amaldan boshlash, keyin esa asta-sekin davom etish foydalidir."
+    },
+    {
+      "id": "life_procrastination_24",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_procrastination_25",
+      "type": "mainText",
+      "text": "Talaba imtihonga tayyorgarlikni «ertadan boshlayman» degan cheksiz va’dalar o‘rniga yigirma daqiqadan boshlaydi. Xodim muhim xatga darhol javob beradi va uni bir necha kunga qoldirmaydi. Ota-ona farzandiga vaqtni bugun ajratadi, «bo‘shaganimda» deb kutmaydi. Kasallikdan keyin inson o‘z vazifalariga asta-sekin qaytadi va o‘zidan imkonidan tashqari narsani talab qilmaydi."
+    },
+    {
+      "id": "life_procrastination_26",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_procrastination_27",
+      "type": "commonMistake",
+      "text": "Muhim ishlarni doimo ortga surish."
+    },
+    {
+      "id": "life_procrastination_28",
+      "type": "commonMistake",
+      "text": "Mukammal sharoitni kutish."
+    },
+    {
+      "id": "life_procrastination_29",
+      "type": "commonMistake",
+      "text": "Zarur dam olishni dangasalik bilan adashtirish."
+    },
+    {
+      "id": "life_procrastination_30",
+      "type": "commonMistake",
+      "text": "O‘zingizni xotirjam tuzatish o‘rniga o‘zingizni kamsitish."
+    },
+    {
+      "id": "life_procrastination_31",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_procrastination_32",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_procrastination_33",
+      "type": "section",
+      "title": "Qaysi muhim ishlarni men uzrsiz ortga suryapman?"
+    },
+    {
+      "id": "life_procrastination_34",
+      "type": "section",
+      "title": "Bugunning o‘zida nimani bajara olaman?"
+    },
+    {
+      "id": "life_procrastination_35",
+      "type": "section",
+      "title": "Dangasalikni, kasallikni va haqiqiy cheklovlarni bir-biridan ajrata olamanmi?"
+    },
+    {
+      "id": "life_procrastination_36",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_procrastination_37",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Har kuni bitta kichik foydali ish bilan boshlang.",
+        "Avvalo farz vazifalarni, keyin ikkinchi darajali ishlarni bajaring.",
+        "Agar charchagan yoki kasal bo‘lsangiz, shariatda joiz yo‘l bilan kuchingizni tiklang, so‘ng asta-sekin ishlaringizga qayting.",
+        "Har oqshom bajarilgan ishlar uchun Allohga shukr qiling va xotirjam ertangi kunni rejalashtiring."
+      ]
+    },
+    {
+      "id": "life_procrastination_38",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_procrastination_39",
+      "type": "mainText",
+      "text": "Ishlarni ortga surishga qarshi kurash mukammallikka erishish emas, balki vaqtni yanada mas’uliyat bilan ishlatish yo‘lidir. Mo‘min dangasalikni oqlamaydi, shu bilan birga o‘zini ham kamsitmaydi. U imkoni yetadigan qadamlarni tashlaydi, Allohdan yordam so‘raydi, o‘z imkoniyatlariga oqilona baho beradi va mas’uliyatlari hamda yaxshi amallarini o‘z vaqtida bajarishga intiladi."
+    }
+  ]
+}

@@ -1,0 +1,655 @@
+{
+  "lessonId": "topic_faith_signs_contemplation",
+  "title": "Тафаккур дар нишонаҳои Аллоҳ",
+  "subtitle": "Андеша кардан дар бораи нишонаҳои Аллоҳ — бо диққат мушоҳида намудани офаридаҳо ва корҳои Ӯст, ки инсонро ба шинохти бузургии Аллоҳ, мустаҳкам шудани имон ва шукргузорӣ мерасонад.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Ali 'Imran 3:190; Adh-Dhariyat 51:20-21",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 183, 1042; Muslim 763",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; Ibn Kathir",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_signs_contemplation_section_why",
+      "type": "section",
+      "title": "Чаро омӯхтани ин мавзӯъ муҳим аст?"
+    },
+    {
+      "id": "faith_signs_contemplation_why_1",
+      "type": "introduction",
+      "text": "Ду нафарро тасаввур кунед."
+    },
+    {
+      "id": "faith_signs_contemplation_why_2",
+      "type": "introduction",
+      "text": "Ҳар ду осмон, офтоб, борон, кӯҳҳо ва иваз шудани фаслҳои солро мебинанд."
+    },
+    {
+      "id": "faith_signs_contemplation_why_3",
+      "type": "introduction",
+      "text": "Ҳар ду сохтори бадани худ ва рӯйдодҳои зиндагиро мушоҳида мекунанд."
+    },
+    {
+      "id": "faith_signs_contemplation_why_4",
+      "type": "introduction",
+      "text": "Аммо шахси аввал ҳамаи инро як чизи одӣ мешуморад."
+    },
+    {
+      "id": "faith_signs_contemplation_why_5",
+      "type": "introduction",
+      "text": "Ӯ махлуқотро мебинад, вале Офаридгорро кам ба ёд меорад."
+    },
+    {
+      "id": "faith_signs_contemplation_why_6",
+      "type": "introduction",
+      "text": "Аз неъматҳо истифода мекунад, аммо фикр намекунад, ки онҳоро кӣ ато кардааст."
+    },
+    {
+      "id": "faith_signs_contemplation_why_7",
+      "type": "introduction",
+      "text": "Аз ҳамин сабаб он чизҳое, ки мебинад, ба дилаш таъсири кам мерасонанд."
+    },
+    {
+      "id": "faith_signs_contemplation_why_8",
+      "type": "introduction",
+      "text": "Шахси дуюм бошад, ба ҷаҳон бо диққат менигарад."
+    },
+    {
+      "id": "faith_signs_contemplation_why_9",
+      "type": "introduction",
+      "text": "Тартиби осмонҳо ӯро ба қудрати Аллоҳ ёдрас мекунад."
+    },
+    {
+      "id": "faith_signs_contemplation_why_10",
+      "type": "introduction",
+      "text": "Борон раҳмати Аллоҳро ба ёдаш меорад."
+    },
+    {
+      "id": "faith_signs_contemplation_why_11",
+      "type": "introduction",
+      "text": "Нотавонии худаш ӯро водор месозад, ки ниёзмандии худро ба Парвардигор дарк кунад."
+    },
+    {
+      "id": "faith_signs_contemplation_why_12",
+      "type": "introduction",
+      "text": "Ҳар як нишона шукргузорӣ, фурӯтанӣ ва имони ӯро бештар мекунад."
+    },
+    {
+      "id": "faith_signs_contemplation_why_13",
+      "type": "introduction",
+      "text": "Кадоме аз ин ду нафар Парвардигори худро беҳтар мешиносад?"
+    },
+    {
+      "id": "faith_signs_contemplation_why_14",
+      "type": "introduction",
+      "text": "Кадоме бештар Аллоҳро шукр мекунад?"
+    },
+    {
+      "id": "faith_signs_contemplation_why_15",
+      "type": "introduction",
+      "text": "Кадоме дар ҷаҳони атроф барои дили худ роҳнамоӣ меёбад?"
+    },
+    {
+      "id": "faith_signs_contemplation_why_16",
+      "type": "introduction",
+      "text": "Ҷавоб равшан аст."
+    },
+    {
+      "id": "faith_signs_contemplation_why_17",
+      "type": "introduction",
+      "text": "Андеша кардан дар бораи нишонаҳои Аллоҳ — бо диққат мушоҳида намудани офаридаҳо ва корҳои Ӯст, ки инсонро ба шинохти бузургии Аллоҳ, мустаҳкам шудани имон ва шукргузорӣ мерасонад."
+    },
+    {
+      "id": "faith_signs_contemplation_why_18",
+      "type": "introduction",
+      "text": "Аллоҳ ҷаҳонро беҳуда наофаридааст."
+    },
+    {
+      "id": "faith_signs_contemplation_why_19",
+      "type": "introduction",
+      "text": "Осмонҳо ва замин пур аз нишонаҳои Ӯ мебошанд."
+    },
+    {
+      "id": "faith_signs_contemplation_why_20",
+      "type": "introduction",
+      "text": "Онҳо ба ҳикмат, қудрат, дониш ва раҳмати Офаридгор далолат мекунанд."
+    },
+    {
+      "id": "faith_signs_contemplation_why_21",
+      "type": "introduction",
+      "text": "Аммо танҳо бо чашм дидани нишона кофӣ нест."
+    },
+    {
+      "id": "faith_signs_contemplation_why_22",
+      "type": "introduction",
+      "text": "Инсон бояд бифаҳмад, ки он нишона ба чӣ далолат мекунад."
+    },
+    {
+      "id": "faith_signs_contemplation_why_23",
+      "type": "introduction",
+      "text": "Мӯъмин барои кунҷковии беҳуда андеша намекунад."
+    },
+    {
+      "id": "faith_signs_contemplation_why_24",
+      "type": "introduction",
+      "text": "Ӯ андеша мекунад, то Аллоҳро беҳтар бишиносад."
+    },
+    {
+      "id": "faith_signs_contemplation_why_25",
+      "type": "introduction",
+      "text": "То раҳмати Ӯро дарк кунад."
+    },
+    {
+      "id": "faith_signs_contemplation_why_26",
+      "type": "introduction",
+      "text": "То яқинаш мустаҳкам гардад."
+    },
+    {
+      "id": "faith_signs_contemplation_why_27",
+      "type": "introduction",
+      "text": "То зиндагии худро ислоҳ намояд."
+    },
+    {
+      "id": "faith_signs_contemplation_why_28",
+      "type": "introduction",
+      "text": "Паёмбари Аллоҳ ﷺ мардумро таълим медоданд, ки дар ҳодисаҳои табиат нишонаҳои Аллоҳро бубинанд ва онҳоро бо хурофот вобаста насозанд."
+    },
+    {
+      "id": "faith_signs_contemplation_why_29",
+      "type": "introduction",
+      "text": "Паёмбарон عليهم السلام диққати мардумро ба осмонҳо, замин, инсон ва таърихи қавмҳои гузашта ҷалб мекарданд."
+    },
+    {
+      "id": "faith_signs_contemplation_objectives",
+      "type": "lessonObjective",
+      "title": "Пас аз омӯзиши ин мавзӯъ шумо мефаҳмед:",
+      "items": [
+        "андеша кардан дар бораи нишонаҳои Аллоҳ чӣ маъно дорад;",
+        "кадом нишонаҳо ҳар рӯз инсонро иҳота мекунанд;",
+        "андеша чӣ гуна имонро мустаҳкам месозад;",
+        "андешаи судманд аз мушоҳидаи беҳуда чӣ фарқ дорад;",
+        "чӣ гуна рӯйдодҳои одиро ба ёдоварии Аллоҳ табдил додан мумкин аст."
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_main",
+      "type": "section",
+      "title": "Андешаи асосӣ"
+    },
+    {
+      "id": "faith_signs_contemplation_main_1",
+      "type": "mainText",
+      "text": "Андеша кардан дар бораи нишонаҳои Аллоҳ роҳест, ки инсонро аз мушоҳидаи офаридаҳо ба шинохти Офаридгор мерасонад. Он бовариро ба ҳикмат, қудрат ва раҳмати Аллоҳ мустаҳкам карда, инсонро ба ибодати огоҳона водор месозад."
+    },
+    {
+      "id": "faith_signs_contemplation_section_quran",
+      "type": "section",
+      "title": "Қуръон чӣ мегӯяд?"
+    },
+    {
+      "id": "faith_signs_contemplation_quran_1",
+      "type": "quranEvidence",
+      "text": "Аллоҳ мефармояд:\n«Ҳамоно дар офариниши осмонҳо ва замин ва дар иваз шудани шабу рӯз барои соҳибони хирад нишонаҳоест.»\nСураи «Оли Имрон», 3:190."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_1_explanation",
+      "type": "mainText",
+      "text": "Аз ин оят чӣ мефаҳмем?\n\nАллоҳ инсони соҳибхирадро даъват мекунад, ки танҳо ба ҷаҳони атроф нигоҳ накунад, балки дар бораи сохтор ва тартиби он андеша намояд. Низоми офариниш ба бузургӣ, ҳикмат ва қудрати Офаридгор далолат мекунад."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_2",
+      "type": "quranEvidence",
+      "text": "Аллоҳ мефармояд:\n«Ва дар замин барои аҳли яқин нишонаҳоест.»\nСураи «Аз-Зориёт», 51:20."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_2_explanation",
+      "type": "mainText",
+      "text": "Аз ин оят чӣ мефаҳмем?\n\nНишонаҳои Аллоҳ танҳо дар осмонҳои дур нестанд. Замине, ки инсон ҳар рӯз бар рӯи он роҳ меравад, аз далелҳои ҳикмат ва раҳмати Аллоҳ пур аст."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_3",
+      "type": "quranEvidence",
+      "text": "Аллоҳ мефармояд:\n«Ва дар вуҷуди худи шумо низ. Оё намебинед?»\nСураи «Аз-Зориёт», 51:21."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_3_explanation",
+      "type": "mainText",
+      "text": "Аз ин оят чӣ мефаҳмем?\n\nХуди инсон яке аз нишонаҳои бузурги Аллоҳ мебошад. Сохтори бадан, ақл, эҳсосот ва зиндагӣ бояд ӯро ба эътирофи қудрати Офаридгор ва шукргузорӣ водор созанд."
+    },
+    {
+      "id": "faith_signs_contemplation_section_hadith",
+      "type": "section",
+      "title": "Паёмбари Аллоҳ ﷺ чӣ фармудааст?"
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Аз Абдуллоҳ ибни Аббос رضي الله عنهма ривоят шудааст\nӮ нақл мекунад, ки Паёмбари Аллоҳ ﷺ шабона аз хоб бедор шуданд, ба осмон нигаристанд ва оятҳои охири сураи «Оли Имрон»-ро хонданд, ки бо ин суханон оғоз мешаванд:\n«Ҳамоно дар офариниши осмонҳо ва замин ва дар иваз шудани шабу рӯз барои соҳибони хирад нишонаҳоест.»\nСипас таҳорат карданд ва барои намози шаб бархостанд.\nРивоят кардаанд:\nИмом Бухорӣ, «Саҳеҳ», ҳадиси №183;\nИмом Муслим, «Саҳеҳ», ҳадиси №763."
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Аз ин ҳадис чӣ мефаҳмем?\n\nПаёмбари Аллоҳ ﷺ андеша дар бораи офаринишро бо қироати Қуръон ва ибодат пайваст мекарданд. Андешаи ҳақиқӣ танҳо бо фикр анҷом намеёбад. Он инсонро ба Аллоҳ наздик намуда, ба ибодат водор месозад."
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Аз Абдуллоҳ ибни Умар رضي الله عنهما ривоят шудааст\nПаёмбари Аллоҳ ﷺ фармуданд:\n«Офтоб ва моҳ ду нишона аз нишонаҳои Аллоҳ мебошанд. Онҳо ба сабаби марг ё таваллуди касе намегиранд. Вақте ин ҳодисаро дидед, намоз бихонед.»\nРивоят кардааст:\nИмом Бухорӣ, «Саҳеҳ», ҳадиси №1042."
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Аз ин ҳадис чӣ мефаҳмем?\n\nПаёмбари Аллоҳ ﷺ шарҳҳои хурофотии ҳодисаҳои табиатро рад карданд. Он ҳазрат ﷺ ба мусулмонон таълим доданд, ки дар чунин ҳодисаҳо нишонаи Аллоҳро бубинанд, Парвардигори худро ба ёд оранд ва бо ибодат ба Ӯ рӯ оваранд."
+    },
+    {
+      "id": "faith_signs_contemplation_section_companions",
+      "type": "section",
+      "title": "Саҳобагон инро чӣ гуна мефаҳмиданд?"
+    },
+    {
+      "id": "faith_signs_contemplation_companion_1",
+      "type": "hadithEvidence",
+      "text": "Аз Абдуллоҳ ибни Аббос رضي الله عنهما ривоят шудааст\nӮ гуфтааст:\n«Касе ки дар бораи офаридаҳои Аллоҳ андеша кунад, ба шинохти бузургии Ӯ мерасад.»\nИн сухан дар китобҳои тафсир ва осори саҳоба оварда шудааст."
+    },
+    {
+      "id": "faith_signs_contemplation_companion_1_explanation",
+      "type": "mainText",
+      "text": "Аз ин сухан чӣ мефаҳмем?\n\nСаҳобагони Паёмбар ﷺ ба ҷаҳони атроф ҳамчун ҳодисаи тасодуфӣ нигоҳ намекарданд. Ҳар як махлуқ онҳоро ба шинохти бештари Аллоҳ ва мустаҳкам шудани имонашон мерасонд."
+    },
+    {
+      "id": "faith_signs_contemplation_companion_2",
+      "type": "hadithEvidence",
+      "text": "Аз Абдуллоҳ ибни Масъуд رضي الله عنه ривоят шудааст\nӮ гуфтааст:\n«Қироати Қуръон бе тадаббур фоидаи комил надорад, ҳамчунон ки ибодат бе фаҳмиш фоидаи комил надорад.»\nИн сухан аз ӯ дар китобҳои уламои гузашта нақл шудааст."
+    },
+    {
+      "id": "faith_signs_contemplation_companion_2_explanation",
+      "type": "mainText",
+      "text": "Аз ин сухан чӣ мефаҳмем?\n\nАндеша кардан дар зиндагии мусулмон ҷойгоҳи бузург дорад. Инсон бояд ҳам дар оятҳои Қуръон ва ҳам дар нишонаҳои Аллоҳ дар офариниш тадаббур намояд. Маҳз ҳамин тадаббур донишро ба имони зинда табдил медиҳад."
+    },
+    {
+      "id": "faith_signs_contemplation_section_scholars",
+      "type": "section",
+      "title": "Уламо чӣ гуна шарҳ додаанд?"
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_1",
+      "type": "mainText",
+      "text": "Имом Ибн ал-Қаййим رحمه الله гуфтааст:"
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_2",
+      "type": "quote",
+      "text": "«Тафаккур калиди зинда шудани дил аст. Он барои инсон ҳикмати Аллоҳро дар офариниш ошкор намуда, муҳаббат ба Ӯро зиёд мекунад.»"
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_3",
+      "type": "importantNote",
+      "text": "Манбаъ: «Мифтаҳ Дор ас-Саода»."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_4",
+      "type": "mainText",
+      "text": "Ин сухан нишон медиҳад, ки тафаккур танҳо кори ақл нест."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_5",
+      "type": "mainText",
+      "text": "Он ибодати дил мебошад, ки имонро қавӣ мегардонад."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_6",
+      "type": "mainText",
+      "text": "Имом Ибни Касир رحمه الله ҳангоми тафсири ояти офариниши осмонҳо ва замин навиштааст:"
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_7",
+      "type": "quote",
+      "text": "«Ин оятҳо мардумро ба андеша кардан дар бораи офариниши Аллоҳ ташвиқ мекунанд, зеро дар онҳо далелҳои равшани қудрат, ҳикмат ва ягонагии Ӯ вуҷуд доранд.»"
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_8",
+      "type": "importantNote",
+      "text": "Манбаъ: «Тафсири Ибни Касир», сураи «Оли Имрон», ояти 190."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_9",
+      "type": "mainText",
+      "text": "Андешаи ҳақиқӣ ҳамеша инсонро ба эътирофи бузургии Аллоҳ мерасонад."
+    },
+    {
+      "id": "faith_signs_contemplation_section_simple",
+      "type": "section",
+      "title": "Шарҳи сода"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_1",
+      "type": "mainText",
+      "text": "Калимаи «нишона» ба чизе ишора мекунад, ки инсонро ба фаҳмидани ҳақиқати бузургтар роҳнамоӣ менамояд."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_2",
+      "type": "mainText",
+      "text": "Нишонаҳои Аллоҳ ду навъ мебошанд."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_3",
+      "type": "mainText",
+      "text": "Навъи аввал — оятҳои Қуръон."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_4",
+      "type": "mainText",
+      "text": "Инҳо суханони Аллоҳ мебошанд, ки инсонро роҳнамоӣ мекунанд ва ҳақиқатро баён менамоянд."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_5",
+      "type": "mainText",
+      "text": "Навъи дуюм — нишонаҳо дар офариниш."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_6",
+      "type": "mainText",
+      "text": "Ба онҳо дохил мешаванд:"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_7",
+      "type": "mainText",
+      "text": "осмонҳо ва замин;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_8",
+      "type": "mainText",
+      "text": "офтоб, моҳ ва ситораҳо;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_9",
+      "type": "mainText",
+      "text": "иваз шудани шабу рӯз;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_10",
+      "type": "mainText",
+      "text": "борон ва зинда шудани замин;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_11",
+      "type": "mainText",
+      "text": "кӯҳҳо, баҳрҳо, наботот ва ҳайвонот;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_12",
+      "type": "mainText",
+      "text": "сохтори бадани инсон;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_13",
+      "type": "mainText",
+      "text": "таваллуд, зиндагӣ, пирӣ ва марг;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_14",
+      "type": "mainText",
+      "text": "рӯйдодҳои таърих;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_15",
+      "type": "mainText",
+      "text": "неъматҳо ва озмоишҳои зиндагии инсон."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_16",
+      "type": "mainText",
+      "text": "Андешаи судманд танҳо бо ҳайрон шудан маҳдуд намешавад."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_17",
+      "type": "mainText",
+      "text": "Инсон аз худ мепурсад:"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_18",
+      "type": "mainText",
+      "text": "Инро кӣ офаридааст?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_19",
+      "type": "mainText",
+      "text": "Ин ба кадом ҳикмат далолат мекунад?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_20",
+      "type": "mainText",
+      "text": "Дар ин ҷо кадом раҳмати Аллоҳро мебинам?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_21",
+      "type": "mainText",
+      "text": "Ин бояд ба ман чӣ дарс диҳад?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_22",
+      "type": "mainText",
+      "text": "Масалан, тартиби коинот ба дониши комили Аллоҳ далолат мекунад."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_23",
+      "type": "mainText",
+      "text": "Зинда шудани замини хушк инсонро ба зинда шудан пас аз марг ёдрас менамояд."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_24",
+      "type": "mainText",
+      "text": "Нотавонии бадани инсон нишон медиҳад, ки ӯ ба Парвардигори худ ниёз дорад."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_25",
+      "type": "mainText",
+      "text": "Гуногунии офаридаҳо ба ҳикмати бепоёни Аллоҳ далолат мекунад."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_26",
+      "type": "mainText",
+      "text": "Чунин андеша:"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_27",
+      "type": "mainText",
+      "text": "яқинро мустаҳкам мекунад;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_28",
+      "type": "mainText",
+      "text": "шукргузориро бештар месозад;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_29",
+      "type": "mainText",
+      "text": "фурӯтаниро инкишоф медиҳад;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_30",
+      "type": "mainText",
+      "text": "дар таҳаммули озмоишҳо ёрӣ мерасонад;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_31",
+      "type": "mainText",
+      "text": "инсонро аз ғафлат нигоҳ медорад;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_32",
+      "type": "mainText",
+      "text": "ба ибодат ташвиқ мекунад."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_33",
+      "type": "mainText",
+      "text": "Тасаввур кунед, ки шумо як соатро мебинед."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_34",
+      "type": "mainText",
+      "text": "Ҳамин ки механизми мураккаби онро мебинед, дарҳол мефаҳмед, ки онро устое сохтааст."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_35",
+      "type": "mainText",
+      "text": "Ҳеҷ кас намегӯяд, ки соат худ аз худ пайдо шудааст."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_36",
+      "type": "mainText",
+      "text": "Акнун ба чашми инсон нигаред."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_37",
+      "type": "mainText",
+      "text": "Он аз ҳар гуна соат мураккабтар аст."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_38",
+      "type": "mainText",
+      "text": "Ба дил нигаред."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_39",
+      "type": "mainText",
+      "text": "Ба мағзи сар нигаред."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_40",
+      "type": "mainText",
+      "text": "Ба иваз шудани шабу рӯз нигаред."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_41",
+      "type": "mainText",
+      "text": "Ба миллионҳо ситораҳо нигаред."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_42",
+      "type": "mainText",
+      "text": "Оё ҳамаи ин метавонад бе Офаридгор пайдо шуда бошад?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_43",
+      "type": "mainText",
+      "text": "Аз ҳамин сабаб, ҳар қадар инсон бештар дар бораи офаридаҳои Аллоҳ андеша кунад, ҳамон қадар имонаш ба қудрат ва ҳикмати Ӯ мустаҳкамтар мегардад."
+    },
+    {
+      "id": "faith_signs_contemplation_section_examples",
+      "type": "section",
+      "title": "Мисолҳои зиндагӣ"
+    },
+    {
+      "id": "faith_signs_contemplation_life_examples",
+      "type": "list",
+      "items": [
+        "Ҳамин ки механизми мураккаби онро мебинед, дарҳол мефаҳмед, ки онро устое сохтааст.",
+        "Ҳеҷ кас намегӯяд, ки соат худ аз худ пайдо шудааст.",
+        "Аз ҳамин сабаб, ҳар қадар инсон бештар дар бораи офаридаҳои Аллоҳ андеша кунад, ҳамон қадар имонаш ба қудрат ва ҳикмати Ӯ мустаҳкамтар мегардад."
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_mistakes",
+      "type": "section",
+      "title": "Хатоҳои маъмул"
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_1",
+      "type": "commonMistake",
+      "text": "Хатои 1. «Андеша кардан танҳо вазифаи олимон аст.» Не. Аллоҳ ҳамаи мардумро ба андеша даъват мекунад. Ҳар мусулмон метавонад дар бораи осмон, борон, кӯҳҳо, бадани худ ва дигар неъматҳои Аллоҳ тафаккур намояд."
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_2",
+      "type": "commonMistake",
+      "text": "Хатои 2. «Танҳо аз табиат лаззат бурдан кофист.» Не. Тамошои табиат танҳо вақте ибодат мегардад, ки инсон тавассути он Аллоҳро ба ёд оварад ва Ӯро шукр гӯяд."
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_3",
+      "type": "commonMistake",
+      "text": "Хатои 3. «Ҳама чиз тасодуфан рӯй медиҳад.» Не. Мӯъмин бовар дорад, ки ҳар чиз бо ҳикмат ва тақдири Аллоҳ ба вуҷуд меояд. Ҳатто озмоишҳо низ дар худ дарс ва манфиат доранд."
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_4",
+      "type": "commonMistake",
+      "text": "Хатои 4. «Андеша кардан ба ибодат иртибот надорад.» Не. Тафаккури ҳақиқӣ инсонро бештар ба намоз, дуо, зикр, шукргузорӣ ва дурӣ аз гуноҳ водор мекунад."
+    },
+    {
+      "id": "faith_signs_contemplation_section_reflect",
+      "type": "section",
+      "title": "Худро бисанҷ"
+    },
+    {
+      "id": "faith_signs_contemplation_reflection",
+      "type": "questions",
+      "title": "Худро бисанҷ",
+      "text": "Бо худ ростқавлона ҷавоб диҳед:",
+      "items": [
+        "Оё ман нишонаҳои Аллоҳро дар атрофи худ мебинам?",
+        "Оё ман ҳар рӯз дар бораи онҳо андеша мекунам?",
+        "Оё рӯйдодҳои зиндагӣ маро ба Аллоҳ наздиктар месозанд?",
+        "Оё бо дидани неъматҳои Аллоҳ бештар шукр мегӯям?",
+        "Оё тафаккури ман боиси мустаҳкам шудани имонам гардидааст?"
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_practice",
+      "type": "section",
+      "title": "Машқи ҳафта"
+    },
+    {
+      "id": "faith_signs_contemplation_practice",
+      "type": "practice",
+      "title": "Машқи ҳафта",
+      "text": "Ҳар рӯз ин се амалро иҷро кунед:",
+      "items": [
+        "Як нишонаи Аллоҳро интихоб кунед (осмон, дарахт, борон, бадани худ, тулӯи офтоб) ва чанд дақиқа дар бораи он андеша намоед, ки он ба кадом сифати Аллоҳ далолат мекунад.",
+        "Як ояти Қуръонро, ки дар бораи офариниши Аллоҳ аст, бихонед ва фикр кунед, ки он бо мушоҳидаҳои имрӯзаи шумо чӣ иртибот дорад.",
+        "Шомгоҳон дар барнома як нишонаи Аллоҳро, ки имрӯз мушоҳида кардед, нависед ва қайд кунед, ки аз он чӣ дарс гирифтед."
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_summary",
+      "type": "section",
+      "title": "Хулосаи кӯтоҳ"
+    },
+    {
+      "id": "faith_signs_contemplation_summary",
+      "type": "summary",
+      "title": "Хулосаи кӯтоҳ",
+      "text": "Нуктаҳои асосиро дар хотир нигоҳ доред:",
+      "items": [
+        "Тамоми ҷаҳон пур аз нишонаҳои Аллоҳ мебошад.",
+        "Андеша кардан дар бораи онҳо имонро мустаҳкам намуда, инсонро ба Парвардигораш наздик месозад.",
+        "Тафаккури ҳақиқӣ ба шукргузорӣ, фурӯтанӣ ва ибодат мерасонад.",
+        "Паёмбарон عليهم السلام, саҳобагони Паёмбар ﷺ ва уламо мардумро ҳамеша ба андеша кардан дар бораи офариниши Аллоҳ даъват мекарданд.",
+        "Мӯъмин нишонаҳои Аллоҳро ҳам дар табиат ва ҳам дар зиндагии худ мебинад.",
+        "Ҳар қадар инсон бо ихлос дар бораи нишонаҳои Аллоҳ бештар андеша кунад, ҳамон қадар имонаш қавитар, муҳаббаташ ба Аллоҳ бештар ва ибодаташ огоҳонатар мегардад."
+      ]
+    }
+  ]
+}

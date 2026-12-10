@@ -1,0 +1,13 @@
+{
+  "id": "protect_property",
+  "type": "collection",
+  "status": "available",
+  "item_ids": [
+    "entering_home",
+    "leaving_home",
+    "stopping_place",
+    "new_home",
+    "from_harm"
+  ],
+  "notes": "Duo mol-mulkni qulflash, yong‘in xavfsizligiga rioya qilish, saqlash shartlarini bajarish va qonuniy himoya vositalaridan foydalanish zaruratini bekor qilmaydi."
+}

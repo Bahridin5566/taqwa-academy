@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_quran_reading",
+  "title": "Qur’on o‘qish ibodat sifatida",
+  "subtitle": "Qur’on tilovati til, quloq, aql va qalb ibodatidir. Alloh Kitobni tilovat qiluvchilarni maqtadi (Fotir, 35:29) va Qur’onni tartil bilan o‘qishni buyurdi (Muzzammil, 73:4).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_quran_reading_1",
+      "type": "introduction",
+      "text": "Qur’on tilovati til, quloq, aql va qalb ibodatidir. Alloh Kitobni tilovat qiluvchilarni maqtadi (Fotir, 35:29) va Qur’onni tartil bilan o‘qishni buyurdi (Muzzammil, 73:4)."
+    },
+    {
+      "id": "worship_quran_reading_2",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ har bir harf uchun savob haqida xabar berganlar (Jome’ at-Termiziy, №2910) va eng yaxshilar Qur’onni o‘rganib, o‘rgatuvchilar ekanini aytganlar (Sahih al-Buxoriy, №5027). Tarjima tushunishga yordam beradi, ammo Qur’onning arabiy matni emas. Fiqhiy qoidalar hanafiy tekshiruvda qoladi."
+    }
+  ]
+}

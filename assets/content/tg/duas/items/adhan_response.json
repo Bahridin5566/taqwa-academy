@@ -1,0 +1,9 @@
+{
+  "id": "adhan_response",
+  "type": "collection",
+  "status": "available",
+  "item_ids": [
+    "during_adhan"
+  ],
+  "notes": "Маҷмӯаи посухҳои собитшуда ҳангоми азон. Ҳар ибора манбаи худро дар карточкаи дохилӣ нигоҳ медорад."
+}

@@ -1,0 +1,231 @@
+{
+  "lessonId": "topic_life_early_morning",
+  "title": "The Benefits of Starting the Day Early",
+  "subtitle": "Starting the day early helps a person fulfill obligatory duties more calmly, manage time more effectively, and avoid postponing important matters without a valid reason.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_early_morning_1",
+      "type": "section",
+      "title": "The Benefits of Starting the Day Early"
+    },
+    {
+      "id": "life_early_morning_2",
+      "type": "mainText",
+      "text": "Some people begin their day early and calmly accomplish important tasks. Others, without any real need, delay getting up, rush from the very beginning of the morning, and constantly feel as though they are trying to catch up with time. At the same time, not everyone has the same circumstances. Shift work, illness, caring for children, and other legitimate reasons may require a different daily schedule. Therefore, waking up early is not, by itself, a measure of one's piety."
+    },
+    {
+      "id": "life_early_morning_3",
+      "type": "mainText",
+      "text": "The solution is to make use of the first available hours of the day for worship and beneficial responsibilities as much as one's circumstances allow, while maintaining moderation and gratitude to Allah."
+    },
+    {
+      "id": "life_early_morning_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_early_morning_5",
+      "type": "introduction",
+      "text": "Starting the day early helps a person fulfill obligatory duties more calmly, manage time more effectively, and avoid postponing important matters without a valid reason."
+    },
+    {
+      "id": "life_early_morning_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_early_morning_7",
+      "type": "mainText",
+      "text": "A believer strives to make good use of blessed time but does not judge those whose circumstances require a different routine. The goal is not early rising in itself, but sincere and responsible worship of Allah."
+    },
+    {
+      "id": "life_early_morning_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_early_morning_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Establish the prayer... and especially the recitation of the Qur'an at dawn. Indeed, the recitation at dawn is witnessed.\"\nSurah Al-Isra', 17:78.",
+      "_closed": true
+    },
+    {
+      "id": "life_early_morning_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Glorify your Lord with His praise before the rising of the sun and before its setting...\"\nSurah Ta Ha, 20:130.",
+      "_closed": true
+    },
+    {
+      "id": "life_early_morning_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"He made the night for you as a covering, sleep as rest, and the day as a time for activity.\"\nSurah Al-Furqan, 25:47.",
+      "_closed": true
+    },
+    {
+      "id": "life_early_morning_12",
+      "type": "mainText",
+      "text": "These verses remind us of the value of morning worship, gratitude to Allah, and the wise use of time."
+    },
+    {
+      "id": "life_early_morning_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_early_morning_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Sakhr al-Ghamidi رضي الله عنه that the Messenger of Allah ﷺ said:\n\"O Allah, bless my nation in its early morning hours.\"\nSunan Abu Dawud (2606). Authentic hadith.",
+      "_closed": true
+    },
+    {
+      "id": "life_early_morning_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"When one of you sleeps, Satan ties three knots at the back of his head... If he wakes up, remembers Allah, performs ablution, and prays, he will become energetic and cheerful...\"\nSahih al-Bukhari (1142); Sahih Muslim (776).",
+      "_closed": true
+    },
+    {
+      "id": "life_early_morning_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_early_morning_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ valued the morning hours, strove to perform the prayers on time, and began their day with the worship of Allah. At the same time, Islam did not impose one identical daily routine upon everyone regardless of their abilities and circumstances."
+    },
+    {
+      "id": "life_early_morning_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_early_morning_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith about waking up, explained that remembering Allah, performing ablution, and praying help a person begin the day with worship and diligence. Ibn Hajar al-Asqalani, commenting on this hadith, pointed out the spiritual benefit of beginning the day in this manner. See: Sharh Sahih Muslim, commentary on Hadith no. 776; Fath al-Bari, commentary on Hadith no. 1142."
+    },
+    {
+      "id": "life_early_morning_20",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_early_morning_21",
+      "type": "mainText",
+      "text": "Beginning the day early often brings both spiritual and practical benefits. However, not everyone is able to wake up equally early. Shift work, illness, caring for young children, and other legitimate circumstances require a balanced approach. The most important thing is not to neglect obligatory duties and to make good use of whatever time is available."
+    },
+    {
+      "id": "life_early_morning_22",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_early_morning_23",
+      "type": "mainText",
+      "text": "After the Fajr prayer, a person calmly reads a few pages of the Qur'an before going to work. A student reviews lessons before classes begin. A parent who spent the night caring for a child gets the necessary rest but still strives not to neglect obligatory duties. A night-shift worker organizes worship and rest according to their work schedule."
+    },
+    {
+      "id": "life_early_morning_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_early_morning_25",
+      "type": "commonMistake",
+      "text": "Considering early rising to be the main sign of righteousness."
+    },
+    {
+      "id": "life_early_morning_26",
+      "type": "commonMistake",
+      "text": "Judging people without knowing their circumstances."
+    },
+    {
+      "id": "life_early_morning_27",
+      "type": "commonMistake",
+      "text": "Going to bed late without necessity."
+    },
+    {
+      "id": "life_early_morning_28",
+      "type": "commonMistake",
+      "text": "Wasting the morning hours on useless activities."
+    },
+    {
+      "id": "life_early_morning_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_early_morning_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I use the first available hours of my day for worship and beneficial deeds?",
+        "Do I avoid comparing my circumstances with those of other people?",
+        "Does my daily routine help me fulfill my responsibilities toward Allah and toward people more effectively?"
+      ]
+    },
+    {
+      "id": "life_early_morning_31",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_early_morning_32",
+      "type": "mainText",
+      "text": "✔ Begin each day with the obligatory prayer and the remembrance of Allah."
+    },
+    {
+      "id": "life_early_morning_33",
+      "type": "mainText",
+      "text": "✔ Plan one important beneficial task for the first part of your day."
+    },
+    {
+      "id": "life_early_morning_34",
+      "type": "mainText",
+      "text": "✔ Go to bed on time whenever possible."
+    },
+    {
+      "id": "life_early_morning_35",
+      "type": "mainText",
+      "text": "✔ If your routine differs because of legitimate circumstances, organize your worship and rest as wisely as your situation allows."
+    },
+    {
+      "id": "life_early_morning_36",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_early_morning_37",
+      "type": "mainText",
+      "text": "In Islam, the benefit of starting the day early is found not only in making good use of time, but above all in beginning the day with the worship of Allah and the responsible fulfillment of one's duties. A believer strives to make good use of the blessed hours, practices moderation, takes personal circumstances into account, and does not treat early rising as a measure of piety."
+    }
+  ]
+}

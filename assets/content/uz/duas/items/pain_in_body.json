@@ -1,0 +1,22 @@
+{
+  "id": "pain_in_body",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ",
+      "transliteration": "Bismillah.",
+      "translation": "Allohning nomi bilan.",
+      "source": "Hadis, Muslim, № 2202",
+      "notes": "Qo‘lni og‘riq joyiga qo‘yib, bu so‘zlarni uch marta ayting.",
+      "repeat": 3
+    },
+    {
+      "arabic": "أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+      "transliteration": "A‘udhu billahi wa qudratihi min sharri ma ajidu wa uhadhir.",
+      "translation": "His qilayotganim va xavfsirayotganimning yomonligidan Alloh va Uning qudrati bilan panoh so‘rayman.",
+      "source": "Hadis, Muslim, № 2202",
+      "notes": "Uch marta «Bismillah» aytilgach, bu duoni yetti marta o‘qing.",
+      "repeat": 7
+    }
+  ]
+}

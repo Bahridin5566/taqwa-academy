@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_heart_ridha",
+  "type": "topic",
+  "area": "heart",
+  "title": "Ризоят ба тақдир",
+  "sourceLocale": "ru",
+  "locale": "tg",
+  "language": "tg",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 9,
+  "contentFile": "heart_ridha",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

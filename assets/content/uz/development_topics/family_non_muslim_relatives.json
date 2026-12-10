@@ -1,0 +1,980 @@
+{
+  "lessonId": "topic_family_non_muslim_relatives",
+  "title": "Musulmon bo‘lmagan qarindoshlarga munosabat",
+  "subtitle": "Ko‘plab oilalarda boshqa dinga e’tiqod qiladigan yoki umuman o‘zini dindor deb hisoblamaydigan qarindoshlar bo‘ladi. Islomiy istilohda “musulmon bo‘lmagan qarindoshlar” degan ifodani ishlatish to‘g‘ridir. Bu ibora faqat diniy e’tiqoddagi farqni bildiradi va haqorat yoki adovat uchun sabab emas.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-20"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "family_non_muslim_relatives_1",
+      "type": "section",
+      "title": "Musulmon bo‘lmagan qarindoshlarga munosabat"
+    },
+    {
+      "id": "family_non_muslim_relatives_2",
+      "type": "section",
+      "title": "Nima uchun bu mavzu muhim?"
+    },
+    {
+      "id": "family_non_muslim_relatives_3",
+      "type": "introduction",
+      "text": "Ko‘plab oilalarda boshqa dinga e’tiqod qiladigan yoki umuman o‘zini dindor deb hisoblamaydigan qarindoshlar bo‘ladi. Islomiy istilohda “musulmon bo‘lmagan qarindoshlar” degan ifodani ishlatish to‘g‘ridir. Bu ibora faqat diniy e’tiqoddagi farqni bildiradi va haqorat yoki adovat uchun sabab emas."
+    },
+    {
+      "id": "family_non_muslim_relatives_4",
+      "type": "introduction",
+      "text": "Ba’zan inson ikki chekka yo‘l orasida qoladi. Ba’zilar qarindoshi musulmon bo‘lmasa, u bilan barcha aloqalarni uzish kerak, deb o‘ylaydi. Boshqalar esa oiladagi tinchlikni saqlash maqsadida diniga zid bo‘lgan ishlarga rozi bo‘lib ketadi, harom ishlarda qatnashadi yoki o‘z dinini yashiradi."
+    },
+    {
+      "id": "family_non_muslim_relatives_5",
+      "type": "introduction",
+      "text": "Islom na zulmga, na o‘z dinidan voz kechishga chaqiradi. Aksincha, u insonni Allohga sodiq bo‘lishga, shu bilan birga odamlarga nisbatan adolatli, mehribon, hurmatli va go‘zal xulqli bo‘lishga o‘rgatadi."
+    },
+    {
+      "id": "family_non_muslim_relatives_6",
+      "type": "introduction",
+      "text": "Musulmon bo‘lmagan qarindoshlarga to‘g‘ri munosabat qilish iymonni mustahkamlaydi, niyatni poklaydi, qarindoshlik rishtalarini saqlaydi, insonni adolatsizlikdan asraydi va musulmonni islomiy odobning go‘zal namunasi qiladi."
+    },
+    {
+      "id": "family_non_muslim_relatives_7",
+      "type": "section",
+      "title": "Islom qarindoshlik rishtalarini saqlaydi"
+    },
+    {
+      "id": "family_non_muslim_relatives_8",
+      "type": "mainText",
+      "text": "Shariatning ulug‘ maqsadlaridan biri oila va qarindoshlik aloqalarini saqlashdir."
+    },
+    {
+      "id": "family_non_muslim_relatives_9",
+      "type": "mainText",
+      "text": "Alloh taolo marhamat qiladi:"
+    },
+    {
+      "id": "family_non_muslim_relatives_10",
+      "type": "mainText",
+      "text": "«Allohga ibodat qilinglar va Unga hech narsani sherik qilmanglar. Ota-onaga, qarindoshlarga yaxshilik qilinglar...»"
+    },
+    {
+      "id": "family_non_muslim_relatives_11",
+      "type": "mainText",
+      "text": "(Niso surasi, 4:36)"
+    },
+    {
+      "id": "family_non_muslim_relatives_12",
+      "type": "mainText",
+      "text": "E’tibor bering, bu oyat qarindoshlarga yaxshilik qilishni buyuradi va uni faqat musulmon qarindoshlar bilan cheklamaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_13",
+      "type": "mainText",
+      "text": "Yana Alloh taolo marhamat qiladi:"
+    },
+    {
+      "id": "family_non_muslim_relatives_14",
+      "type": "mainText",
+      "text": "«Din sababli sizlar bilan urushmagan va sizlarni yurtlaringizdan quvib chiqarmagan kishilarga yaxshilik qilishingizni va ularga nisbatan adolatli bo‘lishingizni Alloh taqiqlamaydi. Albatta, Alloh adolat qiluvchilarni sevadi.»"
+    },
+    {
+      "id": "family_non_muslim_relatives_15",
+      "type": "mainText",
+      "text": "(Mumtahana surasi, 60:8)"
+    },
+    {
+      "id": "family_non_muslim_relatives_16",
+      "type": "mainText",
+      "text": "Bu oyat muhim bir qoidani belgilaydi: faqat dinning boshqacha bo‘lishi o‘z-o‘zidan adolatsizlik, qo‘pollik yoki aloqalarni uzish uchun sabab bo‘lmaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_17",
+      "type": "mainText",
+      "text": "Shu bilan birga, keyingi oyat musulmon kishi diniga qarshi urush olib borayotgan yoki zulm qilayotganlarni qo‘llab-quvvatlamasligi kerakligini eslatadi."
+    },
+    {
+      "id": "family_non_muslim_relatives_18",
+      "type": "mainText",
+      "text": "«Alloh sizlarni faqat din sababli sizlarga qarshi urushgan, sizlarni yurtlaringizdan quvib chiqargan yoki quvib chiqarishda yordam bergan kishilar bilan do‘stlashishdan qaytaradi...»"
+    },
+    {
+      "id": "family_non_muslim_relatives_19",
+      "type": "mainText",
+      "text": "(Mumtahana surasi, 60:9)"
+    },
+    {
+      "id": "family_non_muslim_relatives_20",
+      "type": "mainText",
+      "text": "Demak, Islom odamlarga yaxshilik qilish bilan zulm va dushmanlikni qo‘llab-quvvatlash o‘rtasini aniq ajratadi."
+    },
+    {
+      "id": "family_non_muslim_relatives_21",
+      "type": "section",
+      "title": "Dinda majburlash yo‘q"
+    },
+    {
+      "id": "family_non_muslim_relatives_22",
+      "type": "mainText",
+      "text": "Iymon masalasi zo‘rlik, tahdid yoki bosim bilan hal qilinmaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_23",
+      "type": "mainText",
+      "text": "Alloh taolo aytadi:"
+    },
+    {
+      "id": "family_non_muslim_relatives_24",
+      "type": "mainText",
+      "text": "«Dinda majburlash yo‘q.»"
+    },
+    {
+      "id": "family_non_muslim_relatives_25",
+      "type": "mainText",
+      "text": "(Baqara surasi, 2:256)"
+    },
+    {
+      "id": "family_non_muslim_relatives_26",
+      "type": "mainText",
+      "text": "Shuning uchun musulmon o‘z qarindoshlarini zo‘rlik, tahqirlash yoki majburlash orqali Islomga kiritishga urinmaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_27",
+      "type": "mainText",
+      "text": "Da’vat avvalo go‘zal xulq, rostgo‘ylik, sabr, hurmat va hikmatli so‘z bilan boshlanadi."
+    },
+    {
+      "id": "family_non_muslim_relatives_28",
+      "type": "mainText",
+      "text": "Alloh taolo marhamat qiladi:"
+    },
+    {
+      "id": "family_non_muslim_relatives_29",
+      "type": "mainText",
+      "text": "«Parvardigoringning yo‘liga hikmat va chiroyli nasihat bilan da’vat qil hamda ular bilan eng go‘zal usulda munozara qil.»"
+    },
+    {
+      "id": "family_non_muslim_relatives_30",
+      "type": "mainText",
+      "text": "(Nahl surasi, 16:125)"
+    },
+    {
+      "id": "family_non_muslim_relatives_31",
+      "type": "mainText",
+      "text": "Hatto qarindoshi Islomni qabul qilmasa ham, musulmon Allohga itoatsizlikka olib bormaydigan darajada unga nisbatan go‘zal muomalani davom ettiradi."
+    },
+    {
+      "id": "family_non_muslim_relatives_32",
+      "type": "section",
+      "title": "Yaxshi munosabat e’tiqodni ma’qullash degani emas"
+    },
+    {
+      "id": "family_non_muslim_relatives_33",
+      "type": "mainText",
+      "text": "Bu eng muhim qoidalardan biridir."
+    },
+    {
+      "id": "family_non_muslim_relatives_34",
+      "type": "mainText",
+      "text": "Islom insonni odamning o‘ziga yaxshilik qilishga o‘rgatadi, ammo uning e’tiqodini to‘g‘ri deb hisoblashni talab qilmaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_35",
+      "type": "mainText",
+      "text": "Inson qarindoshini hurmat qilishi, unga g‘amxo‘rlik qilishi, yordam berishi, kasal bo‘lsa holidan xabar olishi, qilgan yaxshiligi uchun minnatdor bo‘lishi va qarindoshlik aloqalarini saqlashi mumkin. Shu bilan birga, Islomga zid bo‘lgan e’tiqodlarini ma’qullamasligi ham mumkin."
+    },
+    {
+      "id": "family_non_muslim_relatives_36",
+      "type": "mainText",
+      "text": "Qarindoshni yaxshi ko‘rish bilan uning e’tiqodini yaxshi ko‘rish bir xil narsa emas."
+    },
+    {
+      "id": "family_non_muslim_relatives_37",
+      "type": "mainText",
+      "text": "Shuning uchun musulmon odamlarni masxara qilmaydi, kibr qilmaydi, lekin tinchlikni saqlash uchun botilni haq deb ham aytmaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_38",
+      "type": "mainText",
+      "text": "Allohga sadoqat odamlarga nisbatan hurmat bilan birga bo‘ladi."
+    },
+    {
+      "id": "family_non_muslim_relatives_39",
+      "type": "section",
+      "title": "Ota-onaga munosabat namunasi"
+    },
+    {
+      "id": "family_non_muslim_relatives_40",
+      "type": "mainText",
+      "text": "Ota-onaga bo‘lgan munosabat alohida o‘rin tutadi."
+    },
+    {
+      "id": "family_non_muslim_relatives_41",
+      "type": "mainText",
+      "text": "Hatto ota-ona musulmon bo‘lmasa ham, Alloh ularga hurmat bilan muomala qilishni buyurgan."
+    },
+    {
+      "id": "family_non_muslim_relatives_42",
+      "type": "mainText",
+      "text": "U marhamat qiladi:"
+    },
+    {
+      "id": "family_non_muslim_relatives_43",
+      "type": "mainText",
+      "text": "«Agar ular seni o‘zingda ilm bo‘lmagan narsani Menga sherik qilishga majbur qilsalar, ularga itoat etma. Ammo bu dunyoda ular bilan chiroyli muomalada bo‘l...»"
+    },
+    {
+      "id": "family_non_muslim_relatives_44",
+      "type": "mainText",
+      "text": "(Luqmon surasi, 31:15)"
+    },
+    {
+      "id": "family_non_muslim_relatives_45",
+      "type": "mainText",
+      "text": "Bu oyat ikki ulug‘ qoidani birlashtiradi."
+    },
+    {
+      "id": "family_non_muslim_relatives_46",
+      "type": "mainText",
+      "text": "Gunoh ishda hech kimga itoat qilish joiz emas."
+    },
+    {
+      "id": "family_non_muslim_relatives_47",
+      "type": "mainText",
+      "text": "Lekin inson yaxshi farzand bo‘lishdan ham voz kechmasligi kerak."
+    },
+    {
+      "id": "family_non_muslim_relatives_48",
+      "type": "mainText",
+      "text": "Hatto din masalasidagi eng katta kelishmovchilikda ham Alloh ota-onaga nisbatan chiroyli muomalani saqlashni buyuradi."
+    },
+    {
+      "id": "family_non_muslim_relatives_49",
+      "type": "section",
+      "title": "Sunnatdan namuna"
+    },
+    {
+      "id": "family_non_muslim_relatives_50",
+      "type": "mainText",
+      "text": "Asmo binti Abu Bakr (Alloh ulardan rozi bo‘lsin) rivoyat qiladilar: onalari o‘sha paytda mushrika bo‘lgan holda ularning huzurlariga keldi. Asmo roziyallohu anho Rasululloh ﷺ dan onalari bilan aloqani davom ettirishlari kerakmi, deb so‘radilar."
+    },
+    {
+      "id": "family_non_muslim_relatives_51",
+      "type": "mainText",
+      "text": "U zot ﷺ dedilar:"
+    },
+    {
+      "id": "family_non_muslim_relatives_52",
+      "type": "mainText",
+      "text": "«Ha, onang bilan qarindoshlik aloqasini davom ettir.»"
+    },
+    {
+      "id": "family_non_muslim_relatives_53",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (2620), Sahih Muslim (1003)."
+    },
+    {
+      "id": "family_non_muslim_relatives_54",
+      "type": "mainText",
+      "text": "Bu hadis Islom faqat dinning boshqacha bo‘lishi sababli qarindoshlik aloqalarini uzishni talab qilmasligining eng muhim dalillaridan biridir."
+    },
+    {
+      "id": "family_non_muslim_relatives_55",
+      "type": "mainText",
+      "text": "Aksincha, ota-onaga yaxshilik qilish ular gunohga buyurmagunlaricha o‘z kuchida qoladi."
+    },
+    {
+      "id": "family_non_muslim_relatives_56",
+      "type": "section",
+      "title": "Itoatning chegaralari"
+    },
+    {
+      "id": "family_non_muslim_relatives_57",
+      "type": "mainText",
+      "text": "Muhabbat va hurmat cheksiz itoat degani emas."
+    },
+    {
+      "id": "family_non_muslim_relatives_58",
+      "type": "mainText",
+      "text": "Rasululloh ﷺ aytdilar:"
+    },
+    {
+      "id": "family_non_muslim_relatives_59",
+      "type": "mainText",
+      "text": "«Yaratuvchiga osiylik qilinadigan ishda maxluqqa itoat yo‘q.»"
+    },
+    {
+      "id": "family_non_muslim_relatives_60",
+      "type": "mainText",
+      "text": "Musnad Ahmad (1098); hadis sahih."
+    },
+    {
+      "id": "family_non_muslim_relatives_61",
+      "type": "mainText",
+      "text": "Agar qarindosh namozni tark etishga, harom ish qilishga, dinini yashirishga yoki gunohda qatnashishga undasa, musulmon muloyimlik, hurmat va qat’iyat bilan rad etadi."
+    },
+    {
+      "id": "family_non_muslim_relatives_62",
+      "type": "mainText",
+      "text": "Gunohdan bosh tortish qo‘pollik, tahqirlash yoki aloqalarni uzish bilan birga bo‘lmasligi kerak, faqat haqiqiy zarar xavfidan himoyalanish zarur bo‘lgan holatlar bundan mustasno."
+    },
+    {
+      "id": "family_non_muslim_relatives_63",
+      "type": "section",
+      "title": "Muomala va oilaviy hayot"
+    },
+    {
+      "id": "family_non_muslim_relatives_64",
+      "type": "mainText",
+      "text": "Umumiy qoida shuki, Islom musulmon bo‘lmagan qarindoshlar bilan odatiy insoniy munosabatlarni saqlashni rag‘batlantiradi."
+    },
+    {
+      "id": "family_non_muslim_relatives_65",
+      "type": "mainText",
+      "text": "Ularga yaxshi so‘z aytish, hurmat bilan muomala qilish, keksalarga g‘amxo‘rlik qilish, kasal bo‘lganda yordam berish, ziyorat qilish, halol sovg‘alarni qabul qilish va ularga sovg‘a berish joizdir. Bular gunoh bilan bog‘liq bo‘lmasligi va Islomga zid bo‘lgan e’tiqod yoki amallarni ma’qullash ma’nosini anglatmasligi shart."
+    },
+    {
+      "id": "family_non_muslim_relatives_66",
+      "type": "mainText",
+      "text": "Go‘zal xulq ko‘pincha uzoq bahslardan ko‘ra da’vatning ta’sirliroq shakliga aylanadi."
+    },
+    {
+      "id": "family_non_muslim_relatives_67",
+      "type": "mainText",
+      "text": "Shu bilan birga, musulmon o‘z diniy shaxsiyatini saqlaydi, harom ishlarda qatnashmaydi va odamlarga yoqish uchun dinini yashirmaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_68",
+      "type": "section",
+      "title": "Chegara qayerda?"
+    },
+    {
+      "id": "family_non_muslim_relatives_69",
+      "type": "mainText",
+      "text": "Ba’zi odamlar, agar ma’lum bir harom ishda qatnashish mumkin bo‘lmasa, demak qarindoshlar bilan har qanday aloqani ham uzish kerak, deb o‘ylaydilar."
+    },
+    {
+      "id": "family_non_muslim_relatives_70",
+      "type": "mainText",
+      "text": "Bu noto‘g‘ri xulosadir."
+    },
+    {
+      "id": "family_non_muslim_relatives_71",
+      "type": "mainText",
+      "text": "Harom ishdan voz kechib, shu bilan birga hurmatli munosabatni saqlash mumkin."
+    },
+    {
+      "id": "family_non_muslim_relatives_72",
+      "type": "mainText",
+      "text": "Islom taqiqlagan ishlarda qatnashmasdan turib ham qarindoshlarga g‘amxo‘rlik qilish, holidan xabar olish, halol ishlarda yordam berish va qarindoshlik rishtalarini saqlash mumkin."
+    },
+    {
+      "id": "family_non_muslim_relatives_73",
+      "type": "mainText",
+      "text": "Hayotdagi ko‘plab vaziyatlarda qarindoshlik aloqasining o‘zi bilan Islom taqiqlagan ishlarda ishtirok etish o‘rtasidagi farqni aniq ajratish muhimdir."
+    },
+    {
+      "id": "family_non_muslim_relatives_74",
+      "type": "mainText",
+      "text": "Agar diniy marosimlar, bayramlar, nikoh, meros, vasiylik, birga yashash yoki shunga o‘xshash murakkab masalalar yuzaga kelsa va ularning hukmi aniq sharoitga bog‘liq bo‘lsa, Qur’on, sahih Sunnat va e’tirof etilgan fiqh an’analarini yaxshi biladigan ishonchli olimga murojaat qilish lozim. Huquqiy, tibbiy va psixologik masalalar esa tegishli mutaxassislar bilan hal qilinishi kerak."
+    },
+    {
+      "id": "family_non_muslim_relatives_75",
+      "type": "section",
+      "title": "Madaniy adovat Islom emas"
+    },
+    {
+      "id": "family_non_muslim_relatives_76",
+      "type": "mainText",
+      "text": "Ba’zan inson atrof-muhit ta’sirida musulmon bo‘lmagan qarindoshlarga qo‘pol munosabatda bo‘lishni kuchli iymon belgisi deb o‘ylab qoladi."
+    },
+    {
+      "id": "family_non_muslim_relatives_77",
+      "type": "mainText",
+      "text": "Lekin Qur’on va Sunnat adolatsizlikka o‘rgatmaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_78",
+      "type": "mainText",
+      "text": "Qo‘pollik, kibrlanish, qarindoshlarni masxara qilish, ularni tahqirlash, faqat dinidagi farq sababli muhtoj qarindoshga yordam bermaslik yoki shariatda asos bo‘lmagan holda qarindoshlik aloqalarini uzish — bular Islom odobidan ko‘ra ko‘proq insoniy haddan oshish yoki madaniy odatlardan kelib chiqadi."
+    },
+    {
+      "id": "family_non_muslim_relatives_79",
+      "type": "mainText",
+      "text": "Musulmon o‘zidan boshqacha e’tiqoddagi odamlarga nisbatan ham adolatli bo‘lishga intiladi."
+    },
+    {
+      "id": "family_non_muslim_relatives_80",
+      "type": "mainText",
+      "text": "Shuning uchun Islom Allohga ixlosli sadoqatni mehr-shafqat, hurmat, adolat va qarindoshlik aloqalarini saqlash bilan uyg‘unlashtiradi. Bu esa Allohga itoatsizlikka olib bormaydigan darajada amalga oshiriladi."
+    },
+    {
+      "id": "family_non_muslim_relatives_81",
+      "type": "section",
+      "title": "Rasululloh ﷺ ning yo‘li"
+    },
+    {
+      "id": "family_non_muslim_relatives_82",
+      "type": "mainText",
+      "text": "Rasululloh ﷺ ning hayotlari dinda sobit turish bilan odamlarga nisbatan go‘zal muomala qilishning eng oliy namunasi edi."
+    },
+    {
+      "id": "family_non_muslim_relatives_83",
+      "type": "mainText",
+      "text": "U zot hech qachon odamlarning roziligini olish uchun haqiqatni yashirmadilar. Shu bilan birga, mehr-shafqat, adolat va hurmat bilan muomala qildilar."
+    },
+    {
+      "id": "family_non_muslim_relatives_84",
+      "type": "mainText",
+      "text": "Oldilariga boshqa din vakillari kelganida, ular bilan odob bilan suhbatlashar, hikmat bilan Islomga da’vat qilar va hech kimni dinni qabul qilishga majburlamas edilar."
+    },
+    {
+      "id": "family_non_muslim_relatives_85",
+      "type": "mainText",
+      "text": "Alloh taolo marhamat qiladi:"
+    },
+    {
+      "id": "family_non_muslim_relatives_86",
+      "type": "mainText",
+      "text": "«Agar Parvardigoring xohlaganida, yer yuzidagi barcha insonlar to‘liq iymon keltirgan bo‘lar edilar. Endi sen odamlarni mo‘min bo‘lishga majburlamoqchimisan?»"
+    },
+    {
+      "id": "family_non_muslim_relatives_87",
+      "type": "mainText",
+      "text": "(Yunus surasi, 10:99)"
+    },
+    {
+      "id": "family_non_muslim_relatives_88",
+      "type": "mainText",
+      "text": "Hayotlarining eng og‘ir damlarida ham Rasululloh ﷺ adovat u zotni adolatsizlikka boshlashiga yo‘l qo‘ymadilar."
+    },
+    {
+      "id": "family_non_muslim_relatives_89",
+      "type": "mainText",
+      "text": "Toif ahli u zotni rad etib, ozor berganidan keyin tog‘lar farishtasi ularni halok qilishni taklif qilganida, Rasululloh ﷺ dedilar:"
+    },
+    {
+      "id": "family_non_muslim_relatives_90",
+      "type": "mainText",
+      "text": "«Yo‘q. Men umid qilamanki, Alloh ularning naslidan faqat Allohning O‘ziga ibodat qiladigan va Unga hech narsani sherik qilmaydigan kishilarni chiqaradi.»"
+    },
+    {
+      "id": "family_non_muslim_relatives_91",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (3231), Sahih Muslim (1795)."
+    },
+    {
+      "id": "family_non_muslim_relatives_92",
+      "type": "mainText",
+      "text": "Bu musulmon har qanday zulmni o‘z qonuniy huquqlarini himoya qilmasdan sabr bilan qabul qilishi kerak, degani emas. Lekin bu hadis shuni ko‘rsatadiki, eng og‘ir vaziyatlarda ham Islom inson qalbini adolatsizlik va qasosdan pok bo‘lishga tarbiyalaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_93",
+      "type": "section",
+      "title": "Rasululloh ﷺ ning oilalari va sahobalaridan namunalar"
+    },
+    {
+      "id": "family_non_muslim_relatives_94",
+      "type": "mainText",
+      "text": "Eng mashhur misollardan biri Asmo binti Abu Bakr (Alloh ulardan rozi bo‘lsin) haqidagi rivoyatdir."
+    },
+    {
+      "id": "family_non_muslim_relatives_95",
+      "type": "mainText",
+      "text": "Onalari hali mushrika bo‘lgan paytda ularning huzurlariga kelib, aloqani davom ettirishni istaganida, Asmo roziyallohu anho Rasululloh ﷺ dan qanday yo‘l tutishlari kerakligini so‘radilar."
+    },
+    {
+      "id": "family_non_muslim_relatives_96",
+      "type": "mainText",
+      "text": "Rasululloh ﷺ dedilar:"
+    },
+    {
+      "id": "family_non_muslim_relatives_97",
+      "type": "mainText",
+      "text": "«Ha, onang bilan qarindoshlik aloqasini davom ettir.»"
+    },
+    {
+      "id": "family_non_muslim_relatives_98",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (2620), Sahih Muslim (1003)."
+    },
+    {
+      "id": "family_non_muslim_relatives_99",
+      "type": "mainText",
+      "text": "Bu hadis dinning boshqacha bo‘lishi o‘z-o‘zidan qarindoshlik aloqalarini uzishga sabab bo‘lmasligini tushunishdagi eng muhim dalillardan biridir."
+    },
+    {
+      "id": "family_non_muslim_relatives_100",
+      "type": "mainText",
+      "text": "Shu bilan birga, sahobalar hech qachon Islomga zid bo‘lgan narsaga rozi bo‘lmaganlar. Ular qarindoshlariga hurmat bilan muomala qilganlar, ammo dinlaridan voz kechmaganlar."
+    },
+    {
+      "id": "family_non_muslim_relatives_101",
+      "type": "section",
+      "title": "Islom ulamolari bayon qilgan umumiy qoidalar"
+    },
+    {
+      "id": "family_non_muslim_relatives_102",
+      "type": "mainText",
+      "text": "Qur’on va sahih Sunnat asosida Islom ulamolari bir necha umumiy tamoyillarni bayon qilganlar."
+    },
+    {
+      "id": "family_non_muslim_relatives_103",
+      "type": "mainText",
+      "text": "Allohga sadoqat har qanday insoniy munosabatdan ustundir."
+    },
+    {
+      "id": "family_non_muslim_relatives_104",
+      "type": "mainText",
+      "text": "Qarindoshlik aloqalari insonni Allohga itoatsizlikka olib bormaydigan darajada saqlanishi kerak."
+    },
+    {
+      "id": "family_non_muslim_relatives_105",
+      "type": "mainText",
+      "text": "Insonga yaxshilik qilish uning e’tiqodini ma’qullash degani emas."
+    },
+    {
+      "id": "family_non_muslim_relatives_106",
+      "type": "mainText",
+      "text": "Dinning boshqacha bo‘lishi qarindoshga nisbatan adolatsizlik qilish yoki uning haq-huquqlarini buzishni oqlamaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_107",
+      "type": "mainText",
+      "text": "Gunoh va adovatda yordam berish joiz emas."
+    },
+    {
+      "id": "family_non_muslim_relatives_108",
+      "type": "mainText",
+      "text": "Alloh taolo marhamat qiladi:"
+    },
+    {
+      "id": "family_non_muslim_relatives_109",
+      "type": "mainText",
+      "text": "«Yaxshilik va taqvo yo‘lida bir-biringizga yordam beringlar. Gunoh va tajovuz yo‘lida esa bir-biringizga yordam bermanglar.»"
+    },
+    {
+      "id": "family_non_muslim_relatives_110",
+      "type": "mainText",
+      "text": "(Moida surasi, 5:2)"
+    },
+    {
+      "id": "family_non_muslim_relatives_111",
+      "type": "mainText",
+      "text": "Bu tamoyillar musulmonga o‘z diniga sodiq qolish bilan odamlarga nisbatan go‘zal muomalani uyg‘unlashtirishga yordam beradi."
+    },
+    {
+      "id": "family_non_muslim_relatives_112",
+      "type": "section",
+      "title": "Kundalik hayotdagi amaliy yondashuv"
+    },
+    {
+      "id": "family_non_muslim_relatives_113",
+      "type": "mainText",
+      "text": "Hayotning ko‘pchilik odatiy holatlarida musulmon musulmon bo‘lmagan qarindoshlar bilan yaxshi munosabatni davom ettirishi mumkin."
+    },
+    {
+      "id": "family_non_muslim_relatives_114",
+      "type": "mainText",
+      "text": "Ularning holidan xabar olish, uy ishlarida yordam berish, kasal bo‘lsa ziyorat qilish, yoshi ulug‘larga g‘amxo‘rlik qilish, halol sovg‘alar berish va qabul qilish, diniy marosim hisoblanmaydigan oilaviy voqealar bilan tabriklash, bolalarga mehr ko‘rsatish, yaxshilik uchun minnatdorlik bildirish va yaxshi aloqalarni saqlash mumkin."
+    },
+    {
+      "id": "family_non_muslim_relatives_115",
+      "type": "mainText",
+      "text": "Shu bilan birga, musulmon Islom taqiqlagan ishlarda qatnashmaydi va diniga zid bo‘lgan narsalarni ma’qullamaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_116",
+      "type": "mainText",
+      "text": "Agar taklif harom ishlarga yoki Islomga mos kelmaydigan diniy marosimlarga bog‘liq bo‘lsa, imkon qadar yaxshi munosabatni saqlagan holda, muloyimlik va hurmat bilan rad etish lozim."
+    },
+    {
+      "id": "family_non_muslim_relatives_117",
+      "type": "mainText",
+      "text": "Muayyan bayramlar, diniy marosimlar va shunga o‘xshash murakkab masalalarda hukm vaziyatga qarab farq qilishi mumkin. Shuning uchun Qur’on, sahih Sunnat va e’tirof etilgan fiqh an’analarini yaxshi biladigan ishonchli olimga murojaat qilish zarur."
+    },
+    {
+      "id": "family_non_muslim_relatives_118",
+      "type": "section",
+      "title": "Taom masalalari"
+    },
+    {
+      "id": "family_non_muslim_relatives_119",
+      "type": "mainText",
+      "text": "Agar musulmon bo‘lmagan qarindoshlar mehmonga taklif qilsalar, musulmon halol taomni tanlashga va haromdan saqlanishga harakat qiladi."
+    },
+    {
+      "id": "family_non_muslim_relatives_120",
+      "type": "mainText",
+      "text": "Agar ayrim taomlarning halolligi yoki tayyorlanish usuli haqida asosli shubha bo‘lsa, oldindan odob bilan aniqlashtirib olish yoki shubhali narsani iste’mol qilmaslik yaxshiroqdir."
+    },
+    {
+      "id": "family_non_muslim_relatives_121",
+      "type": "mainText",
+      "text": "Buni kibr bilan yoki mezbonni ranjitish orqali emas, balki muloyimlik bilan qilish kerak."
+    },
+    {
+      "id": "family_non_muslim_relatives_122",
+      "type": "mainText",
+      "text": "Halol taom hukmlariga oid murakkab masalalar yuzaga kelsa, ishonchli olimga murojaat qilish lozim."
+    },
+    {
+      "id": "family_non_muslim_relatives_123",
+      "type": "section",
+      "title": "Agar qarindoshlar dinni masxara qilsalar"
+    },
+    {
+      "id": "family_non_muslim_relatives_124",
+      "type": "mainText",
+      "text": "Ba’zan inson namoz, hijob, soqol, ro‘za yoki Islomning boshqa ko‘rinishlari ustidan kulish holatlariga duch keladi."
+    },
+    {
+      "id": "family_non_muslim_relatives_125",
+      "type": "mainText",
+      "text": "Bunday vaziyatda masxaraga masxara bilan javob bermaslik kerak."
+    },
+    {
+      "id": "family_non_muslim_relatives_126",
+      "type": "mainText",
+      "text": "Yaxshisi, ovozni ko‘tarmasdan va hech kimni tahqirlamasdan, o‘z pozitsiyasini xotirjamlik bilan tushuntirish lozim."
+    },
+    {
+      "id": "family_non_muslim_relatives_127",
+      "type": "mainText",
+      "text": "Agar suhbat ochiqchasiga dinni masxara qilish va haqoratlashga aylansa, bahsni to‘xtatish va mavzuni o‘zgartirish yoki uchrashuvni janjalsiz yakunlash oqilona yo‘ldir."
+    },
+    {
+      "id": "family_non_muslim_relatives_128",
+      "type": "mainText",
+      "text": "Alloh taolo marhamat qiladi:"
+    },
+    {
+      "id": "family_non_muslim_relatives_129",
+      "type": "mainText",
+      "text": "«Oyatlarimizni masxara qilayotganlarni ko‘rsang, ular boshqa mavzuga o‘tgunlaricha ulardan yuz o‘gir.»"
+    },
+    {
+      "id": "family_non_muslim_relatives_130",
+      "type": "mainText",
+      "text": "(An’om surasi, 6:68)"
+    },
+    {
+      "id": "family_non_muslim_relatives_131",
+      "type": "section",
+      "title": "Agar diniy amallarni tark etishga majbur qilsalar"
+    },
+    {
+      "id": "family_non_muslim_relatives_132",
+      "type": "mainText",
+      "text": "Ba’zan qarindoshlar namozni tark etishni, hijobni yechishni, ro‘za tutmaslikni yoki dinini yashirishni talab qiladilar."
+    },
+    {
+      "id": "family_non_muslim_relatives_133",
+      "type": "mainText",
+      "text": "Bunday holatda musulmon hurmatni saqlagan holda, qat’iyat bilan Allohga sodiq qoladi."
+    },
+    {
+      "id": "family_non_muslim_relatives_134",
+      "type": "mainText",
+      "text": "Allohning quyidagi so‘zlarini yodda tutish kerak:"
+    },
+    {
+      "id": "family_non_muslim_relatives_135",
+      "type": "mainText",
+      "text": "«Agar ular seni o‘zingda ilm bo‘lmagan narsani Menga sherik qilishga majbur qilsalar, ularga itoat etma. Ammo bu dunyoda ular bilan chiroyli muomalada bo‘l.»"
+    },
+    {
+      "id": "family_non_muslim_relatives_136",
+      "type": "mainText",
+      "text": "(Luqmon surasi, 31:15)"
+    },
+    {
+      "id": "family_non_muslim_relatives_137",
+      "type": "mainText",
+      "text": "Bu qoida faqat ota-onaga emas, balki gunohdan bosh tortish bilan hurmatli muomalani birga olib borishning namunasi sifatida ham xizmat qiladi."
+    },
+    {
+      "id": "family_non_muslim_relatives_138",
+      "type": "section",
+      "title": "Keksaygan qarindoshga g‘amxo‘rlik qilish"
+    },
+    {
+      "id": "family_non_muslim_relatives_139",
+      "type": "mainText",
+      "text": "Agar yoshi ulug‘ musulmon bo‘lmagan qarindosh yordamga muhtoj bo‘lsa, Islom unga g‘amxo‘rlik qilishni rag‘batlantiradi."
+    },
+    {
+      "id": "family_non_muslim_relatives_140",
+      "type": "mainText",
+      "text": "Davolanishida, oziq-ovqat xarid qilishda, uy yumushlarida, shifokorga olib borishda va boshqa halol ishlarda yordam berish mumkin."
+    },
+    {
+      "id": "family_non_muslim_relatives_141",
+      "type": "mainText",
+      "text": "Bunday g‘amxo‘rlik go‘zal xulq va qarindoshlik haqqini ado etishning bir ko‘rinishidir."
+    },
+    {
+      "id": "family_non_muslim_relatives_142",
+      "type": "mainText",
+      "text": "Shu bilan birga, musulmon Islomga zid bo‘lgan diniy marosimlarda qatnashmaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_143",
+      "type": "section",
+      "title": "Turli bayramlar"
+    },
+    {
+      "id": "family_non_muslim_relatives_144",
+      "type": "mainText",
+      "text": "Ko‘plab oilalarda turli dinlarga oid bayramlar masalasi yuzaga keladi."
+    },
+    {
+      "id": "family_non_muslim_relatives_145",
+      "type": "mainText",
+      "text": "Bu yerda qarindoshlik aloqalarini saqlash bilan diniy marosimda ishtirok etish o‘rtasidagi farqni aniq tushunish muhimdir."
+    },
+    {
+      "id": "family_non_muslim_relatives_146",
+      "type": "mainText",
+      "text": "Bunday masalalarda hukm vaziyatga qarab o‘zgarishi mumkinligi sababli, oldindan ishonchli olimga murojaat qilib, aynan o‘z holatingizga mos hukmni bilib olish maqsadga muvofiqdir."
+    },
+    {
+      "id": "family_non_muslim_relatives_147",
+      "type": "mainText",
+      "text": "Har qanday holatda ham hurmatni saqlash, qo‘pollikka qo‘pollik bilan javob bermaslik lozim."
+    },
+    {
+      "id": "family_non_muslim_relatives_148",
+      "type": "section",
+      "title": "Oilada bolalar ulg‘ayayotgan bo‘lsa"
+    },
+    {
+      "id": "family_non_muslim_relatives_149",
+      "type": "mainText",
+      "text": "Ba’zan bolalar qarindoshlarining bir qismi boshqa dinga e’tiqod qiladigan oilada ulg‘ayadilar."
+    },
+    {
+      "id": "family_non_muslim_relatives_150",
+      "type": "mainText",
+      "text": "Bunday vaziyatda bola Islomni faqat so‘zlarda emas, balki musulmon ota-onasining amallarida ham ko‘rishi juda muhim."
+    },
+    {
+      "id": "family_non_muslim_relatives_151",
+      "type": "mainText",
+      "text": "U hurmat, rostgo‘ylik, sabr, kattalarga g‘amxo‘rlik, adolat va go‘zal xulqni ko‘rsa, Islomning go‘zalligini yaxshiroq tushunadi."
+    },
+    {
+      "id": "family_non_muslim_relatives_152",
+      "type": "mainText",
+      "text": "Shu bilan birga, unga Islom aqidasi xotirjam va tushunarli tarzda o‘rgatilishi, boshqa din vakillariga nisbatan nafrat tarbiyalanmasligi kerak."
+    },
+    {
+      "id": "family_non_muslim_relatives_153",
+      "type": "mainText",
+      "text": "Nikoh, vasiylik, farzand tarbiyasi yoki ota-onalik mas’uliyatlariga oid murakkab masalalar yuzaga kelsa, ishonchli olimga murojaat qilish lozim. Huquqiy va psixologik masalalar esa tegishli mutaxassislar bilan hal qilinishi kerak."
+    },
+    {
+      "id": "family_non_muslim_relatives_154",
+      "type": "section",
+      "title": "Agar qarindosh Islomni qabul qilmasa"
+    },
+    {
+      "id": "family_non_muslim_relatives_155",
+      "type": "mainText",
+      "text": "Ba’zan inson yillar davomida go‘zal xulq bilan yashaydi, Islom asoslarini tushuntiradi, savollarga javob beradi, ammo qarindoshi baribir Islomni qabul qilmaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_156",
+      "type": "mainText",
+      "text": "Bunday holatda o‘zini muvaffaqiyatsiz deb hisoblamasligi kerak."
+    },
+    {
+      "id": "family_non_muslim_relatives_157",
+      "type": "mainText",
+      "text": "Musulmonning vazifasi haqiqatni chiroyli usulda yetkazish, ixlosli bo‘lish va go‘zal xulqni saqlashdir."
+    },
+    {
+      "id": "family_non_muslim_relatives_158",
+      "type": "mainText",
+      "text": "Hidoyat esa faqat Allohning qo‘lidadir."
+    },
+    {
+      "id": "family_non_muslim_relatives_159",
+      "type": "mainText",
+      "text": "Alloh taolo Rasululloh ﷺ ga marhamat qiladi:"
+    },
+    {
+      "id": "family_non_muslim_relatives_160",
+      "type": "mainText",
+      "text": "«Albatta, sen o‘zing yaxshi ko‘rgan kishini hidoyat qila olmaysan. Lekin Alloh O‘zi xohlagan kishini hidoyat qiladi.»"
+    },
+    {
+      "id": "family_non_muslim_relatives_161",
+      "type": "mainText",
+      "text": "(Qasas surasi, 28:56)"
+    },
+    {
+      "id": "family_non_muslim_relatives_162",
+      "type": "mainText",
+      "text": "Shuning uchun har bir uchrashuvni diniy bahsga aylantirish kerak emas. Ba’zan go‘zal xulq va samimiy duo uzoq munozaralardan ko‘ra hikmatliroq bo‘ladi. Ammo hech kim muayyan natijani va’da qila olmaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_163",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "family_non_muslim_relatives_164",
+      "type": "mainText",
+      "text": "Ba’zi odamlar hech qanday shar’iy asos bo‘lmasdan musulmon bo‘lmagan qarindoshlar bilan aloqalarni butunlay uzadilar va buni kuchli iymon belgisi deb hisoblaydilar."
+    },
+    {
+      "id": "family_non_muslim_relatives_165",
+      "type": "mainText",
+      "text": "Boshqalar esa munosabatlar buzilib ketishidan qo‘rqib, Islomga zid ishlarga rozi bo‘ladilar yoki ularda qatnashadilar."
+    },
+    {
+      "id": "family_non_muslim_relatives_166",
+      "type": "mainText",
+      "text": "Ba’zilar qo‘pollikka qo‘pollik bilan javob beradilar va musulmon har doim adolatli hamda go‘zal xulqli bo‘lishi kerakligini unutadilar."
+    },
+    {
+      "id": "family_non_muslim_relatives_167",
+      "type": "mainText",
+      "text": "Yana boshqalar har bir uchrashuvni diniy bahsga aylantirib yuboradilar, natijada qarindoshlari ularning so‘zlarini tinglashni ham istamay qo‘yadilar."
+    },
+    {
+      "id": "family_non_muslim_relatives_168",
+      "type": "mainText",
+      "text": "Ba’zan inson faqat qarindoshi albatta Islomni qabul qiladi degan umidda yaxshilik qiladi. Agar bu sodir bo‘lmasa, hafsalasi pir bo‘lib, yaxshilik qilishni to‘xtatadi. Holbuki, hidoyat faqat Allohning qo‘lidadir, musulmonning vazifasi esa Allohning amrini ixlos bilan bajarishdir."
+    },
+    {
+      "id": "family_non_muslim_relatives_169",
+      "type": "mainText",
+      "text": "Yana bir xato — murakkab oilaviy masalalarda yetarli ilmga ega bo‘lmay turib qat’iy hukm chiqarishdir. Agar diniy marosimlar, bayramlar, nikoh, meros, vasiylik, birga yashash va shunga o‘xshash masalalar yuzaga kelsa, ishonchli olimga murojaat qilish kerak. Huquqiy, tibbiy va psixologik masalalar esa tegishli mutaxassislar bilan muhokama qilinishi lozim."
+    },
+    {
+      "id": "family_non_muslim_relatives_170",
+      "type": "section",
+      "title": "O‘zini tekshirish uchun savollar"
+    },
+    {
+      "id": "family_non_muslim_relatives_171",
+      "type": "questions",
+      "title": "O‘zini tekshirish uchun savollar",
+      "items": []
+    },
+    {
+      "id": "family_non_muslim_relatives_172",
+      "type": "section",
+      "title": "Men qarindoshlik aloqalarini Islom ruxsat bergan darajada saqlayapmanmi?"
+    },
+    {
+      "id": "family_non_muslim_relatives_173",
+      "type": "section",
+      "title": "Yaxshi muomalani Islomga zid e’tiqod yoki amallarni ma’qullash bilan adashtirmayapmanmi?"
+    },
+    {
+      "id": "family_non_muslim_relatives_174",
+      "type": "mainText",
+      "text": "Musulmon bo‘lmagan qarindoshlarim mening dinimni qabul qilmasalar ham, xotirjamligimni saqlayapmanmi?"
+    },
+    {
+      "id": "family_non_muslim_relatives_175",
+      "type": "section",
+      "title": "Xafagarchilik, g‘azab yoki kibr oilaviy munosabatlarimni buzishiga yo‘l qo‘ymayapmanmi?"
+    },
+    {
+      "id": "family_non_muslim_relatives_176",
+      "type": "mainText",
+      "text": "Harom ishlarda qatnashishni hurmat bilan rad eta olyapmanmi, qarindoshlarimni tahqirlamasdan?"
+    },
+    {
+      "id": "family_non_muslim_relatives_177",
+      "type": "mainText",
+      "text": "Go‘zal xulqni odamlardan albatta natija kutmasdan, Allohning roziligi uchun namoyon qilyapmanmi?"
+    },
+    {
+      "id": "family_non_muslim_relatives_178",
+      "type": "section",
+      "title": "Bir haftalik amaliy mashg‘ulot"
+    },
+    {
+      "id": "family_non_muslim_relatives_179",
+      "type": "practice",
+      "title": "Bir haftalik amaliy mashg‘ulot",
+      "text": "Shu hafta davomida quyidagi mashqlarni bajarishga harakat qiling.",
+      "items": [
+        "Musulmon bo‘lmagan qarindoshlar bilan har bir uchrashuvdan oldin niyatingizni yangilang va o‘zingizga shunday deng: «Men Allohning roziligi uchun adolatli, go‘zal xulqli va chiroyli muomalali bo‘lishni istayman.»",
+        "Har kuni kamida bitta qarindoshingiz uchun yaxshilik qiling: qo‘ng‘iroq qiling, holidan xabar oling, yordam bering, ziyorat qiling yoki qilgan yaxshiligi uchun samimiy minnatdorlik bildiring, agar bu o‘rinli bo‘lsa.",
+        "Agar suhbat din mavzusiga o‘tib qolsa, avval diqqat bilan tinglang, keyin xotirjamlik, hurmat va masxarasiz javob bering.",
+        "Agar sizni Islomga zid ishda qatnashishga taklif qilsalar, oldindan muloyim va hurmatli tarzda rad etish yo‘lini o‘ylab qo‘ying, munosabatlarni zarurat bo‘lmasa buzmaslikka harakat qiling.",
+        "Har oqshom bir necha daqiqa o‘ylab ko‘ring: bugun men Allohga sodiq qolishni, qarindoshlarimga hurmat ko‘rsatishni va odamlarga nisbatan adolatli bo‘lishni birlashtira oldimmi?"
+      ]
+    },
+    {
+      "id": "family_non_muslim_relatives_180",
+      "type": "section",
+      "title": "Xulosa"
+    },
+    {
+      "id": "family_non_muslim_relatives_181",
+      "type": "mainText",
+      "text": "Dinning boshqacha bo‘lishi insonning adolatli, minnatdor, g‘amxo‘r bo‘lishi va qarindoshlik aloqalarini shariat ruxsat bergan darajada saqlash majburiyatini bekor qilmaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_182",
+      "type": "mainText",
+      "text": "Islom ikki chekka yo‘lga chaqirmaydi: na din masalasida murosaga, na ma’nosiz adovatga. Aksincha, u iymonni go‘zal xulq, hikmat va inson qadr-qimmatiga hurmat bilan uyg‘unlashtiradigan o‘rta yo‘lni o‘rgatadi."
+    },
+    {
+      "id": "family_non_muslim_relatives_183",
+      "type": "mainText",
+      "text": "Allohga sadoqat gunohdan voz kechishni talab qiladi, ammo hech qachon adolatsizlikka ruxsat bermaydi. Oilaga g‘amxo‘rlik qilish dinni tark etishni talab qilmaydi. Shuningdek, dinga sadoqat ham qarindoshlarga nisbatan qo‘pollik qilish uchun bahona bo‘la olmaydi."
+    },
+    {
+      "id": "family_non_muslim_relatives_184",
+      "type": "mainText",
+      "text": "Har bir suhbat, har bir uchrashuv va har bir qaror bizga Allohning quyidagi so‘zlarini eslatib tursin:"
+    },
+    {
+      "id": "family_non_muslim_relatives_185",
+      "type": "mainText",
+      "text": "«Albatta, Alloh adolatni, yaxshilik qilishni va qarindoshlarga haqqini berishni buyuradi...»"
+    },
+    {
+      "id": "family_non_muslim_relatives_186",
+      "type": "mainText",
+      "text": "(Nahl surasi, 16:90)"
+    },
+    {
+      "id": "family_non_muslim_relatives_187",
+      "type": "mainText",
+      "text": "Agar musulmon shu yo‘lda ixlos bilan harakat qilsa, atrofidagilar uning e’tiqodini qabul qiladimi yoki yo‘qmi, bundan qat’i nazar, sabri, adolati va go‘zal xulqi uchun Allohning ajridan umid qiladi."
+    }
+  ]
+}

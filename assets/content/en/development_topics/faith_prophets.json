@@ -1,0 +1,600 @@
+{
+  "lessonId": "topic_faith_prophets",
+  "title": "Belief in the Prophets and Messengers",
+  "subtitle": "Belief in the Prophets and Messengers is one of the six pillars of iman: conviction that Allah chose the finest people to convey revelation, with Muhammad ﷺ as the final Prophet.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:285; Al-Ahzab 33:40",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Muslim 8; Al-Bukhari 3443; Muslim 2365",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_prophets_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "faith_prophets_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "faith_prophets_why_2",
+      "type": "introduction",
+      "text": "The first person believes in Allah, performs the prayers, and considers himself a Muslim."
+    },
+    {
+      "id": "faith_prophets_why_3",
+      "type": "introduction",
+      "text": "However, he knows very little about Allah's Prophets and Messengers."
+    },
+    {
+      "id": "faith_prophets_why_4",
+      "type": "introduction",
+      "text": "He rarely thinks about why Allah chose them to convey His revelation."
+    },
+    {
+      "id": "faith_prophets_why_5",
+      "type": "introduction",
+      "text": "As a result, he struggles to understand what a true believer should be like."
+    },
+    {
+      "id": "faith_prophets_why_6",
+      "type": "introduction",
+      "text": "When he faces trials, he does not know whose example to follow."
+    },
+    {
+      "id": "faith_prophets_why_7",
+      "type": "introduction",
+      "text": "Over time, his understanding of Islam becomes shallow."
+    },
+    {
+      "id": "faith_prophets_why_8",
+      "type": "introduction",
+      "text": "The second person also worships Allah."
+    },
+    {
+      "id": "faith_prophets_why_9",
+      "type": "introduction",
+      "text": "But he knows that, out of His mercy, Allah has never left humanity without guidance."
+    },
+    {
+      "id": "faith_prophets_why_10",
+      "type": "introduction",
+      "text": "He studies the lives of the Prophets and Messengers."
+    },
+    {
+      "id": "faith_prophets_why_11",
+      "type": "introduction",
+      "text": "He learns about the patience of Nuh (Noah) عليه السلام, the sincerity of Ibrahim (Abraham) عليه السلام, the steadfastness of Musa (Moses) عليه السلام, the compassion of Isa (Jesus) عليه السلام, and the perfect character of Muhammad ﷺ."
+    },
+    {
+      "id": "faith_prophets_why_12",
+      "type": "introduction",
+      "text": "Every story of the Prophets becomes a lesson for him."
+    },
+    {
+      "id": "faith_prophets_why_13",
+      "type": "introduction",
+      "text": "During hardships, he remembers their patience."
+    },
+    {
+      "id": "faith_prophets_why_14",
+      "type": "introduction",
+      "text": "During worship, he remembers their sincerity."
+    },
+    {
+      "id": "faith_prophets_why_15",
+      "type": "introduction",
+      "text": "When calling others to goodness, he follows their wisdom."
+    },
+    {
+      "id": "faith_prophets_why_16",
+      "type": "introduction",
+      "text": "As time passes, his faith grows deeper, his character becomes better, and his relationship with Allah becomes stronger."
+    },
+    {
+      "id": "faith_prophets_why_17",
+      "type": "introduction",
+      "text": "Which of these two people will better understand the path that leads to the pleasure of Allah?"
+    },
+    {
+      "id": "faith_prophets_why_18",
+      "type": "introduction",
+      "text": "Whose faith will become stronger?"
+    },
+    {
+      "id": "faith_prophets_why_19",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "faith_prophets_why_20",
+      "type": "introduction",
+      "text": "Belief in the Prophets and Messengers is one of the six pillars of Iman. It reminds every believer that Allah guided humanity through the best people He chose from among mankind."
+    },
+    {
+      "id": "faith_prophets_why_21",
+      "type": "introduction",
+      "text": "Allah did not choose His Prophets because people selected them."
+    },
+    {
+      "id": "faith_prophets_why_22",
+      "type": "introduction",
+      "text": "Rather, He Himself chose the finest individuals to deliver His revelation to humanity."
+    },
+    {
+      "id": "faith_prophets_why_23",
+      "type": "introduction",
+      "text": "All of the Prophets called people to the same fundamental message:"
+    },
+    {
+      "id": "faith_prophets_why_24",
+      "type": "introduction",
+      "text": "worship Allah alone;"
+    },
+    {
+      "id": "faith_prophets_why_25",
+      "type": "introduction",
+      "text": "abandon every form of shirk (associating partners with Allah);"
+    },
+    {
+      "id": "faith_prophets_why_26",
+      "type": "introduction",
+      "text": "live according to Allah's guidance;"
+    },
+    {
+      "id": "faith_prophets_why_27",
+      "type": "introduction",
+      "text": "prepare for the Hereafter."
+    },
+    {
+      "id": "faith_prophets_why_28",
+      "type": "introduction",
+      "text": "Although they lived in different times and some legal rulings differed, the foundation of their message always remained the same."
+    },
+    {
+      "id": "faith_prophets_why_29",
+      "type": "introduction",
+      "text": "The final Prophet and Messenger is Muhammad ﷺ."
+    },
+    {
+      "id": "faith_prophets_why_30",
+      "type": "introduction",
+      "text": "After him, there will be no new Prophet and no new revelation."
+    },
+    {
+      "id": "faith_prophets_why_31",
+      "type": "introduction",
+      "text": "Therefore, every Muslim must believe in all of Allah's Prophets without exception."
+    },
+    {
+      "id": "faith_prophets_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why belief in the Prophets is an essential part of Iman;",
+        "what distinguishes the Prophets from ordinary people;",
+        "the difference between a Prophet and a Messenger;",
+        "what the Qur'an and the Sunnah teach about the Prophets;",
+        "how the lives of the Prophets help Muslims in everyday life."
+      ]
+    },
+    {
+      "id": "faith_prophets_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "faith_prophets_main_1",
+      "type": "mainText",
+      "text": "Belief in the Prophets and Messengers is the firm conviction that Allah chose the best people from among humanity, granted them revelation to guide mankind, that all of them were truthful, trustworthy, and faithfully conveyed Allah's message in full, and that Muhammad ﷺ is the final Prophet and Messenger."
+    },
+    {
+      "id": "faith_prophets_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "faith_prophets_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"The Messenger has believed in what was revealed to him from his Lord, and so have the believers. All of them have believed in Allah, His angels, His Books, and His Messengers...\"\nSurah Al-Baqarah, 2:285."
+    },
+    {
+      "id": "faith_prophets_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nBelief in all of Allah's Messengers is an essential part of Iman."
+    },
+    {
+      "id": "faith_prophets_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"We make no distinction between any of His Messengers.\"\nSurah Al-Baqarah, 2:285."
+    },
+    {
+      "id": "faith_prophets_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA Muslim must believe in every Prophet and Messenger of Allah and reject none of them."
+    },
+    {
+      "id": "faith_prophets_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Muhammad is not the father of any of your men, but he is the Messenger of Allah and the Seal of the Prophets.\"\nSurah Al-Ahzab, 33:40."
+    },
+    {
+      "id": "faith_prophets_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThere will be no Prophet after Muhammad ﷺ. His Prophethood brought the line of Prophets to its completion."
+    },
+    {
+      "id": "faith_prophets_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "faith_prophets_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Umar ibn Al-Khattab رضي الله عنه\nIn the famous Hadith of Jibril, the Messenger of Allah ﷺ said:\n\"Iman is to believe in Allah, His angels, His Books, His Messengers, the Last Day, and divine decree, both its good and its difficult aspects.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 8."
+    },
+    {
+      "id": "faith_prophets_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nBelief in the Prophets and Messengers is one of the six essential pillars of Iman."
+    },
+    {
+      "id": "faith_prophets_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"I am the closest of all people to Isa, the son of Maryam, in this world and in the Hereafter. The Prophets are paternal brothers: their mothers are different, but their religion is one.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 3443.\nImam Muslim, Sahih, Hadith No. 2365."
+    },
+    {
+      "id": "faith_prophets_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nAll of the Prophets were united upon the same fundamental message: they called people to worship Allah alone, even though some rulings of their divinely revealed laws differed."
+    },
+    {
+      "id": "faith_prophets_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "faith_prophets_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nHe said:\n\"We made no distinction between the Prophets of Allah and believed in everything they brought from their Lord.\"\nSource:\nThis understanding of the Companions is based on the Qur'anic verses and is recorded in the classical books of Tafsir and Islamic creed."
+    },
+    {
+      "id": "faith_prophets_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions respected every Prophet equally. They rejected none of them and understood that all of them were sent by Allah for one purpose: to call humanity to worship Allah alone."
+    },
+    {
+      "id": "faith_prophets_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Abdur-Rahman As-Sulami رحمه الله\nHe said:\n\"The Companions of the Messenger of Allah ﷺ did not only seek knowledge, but they also followed the example of the Prophet ﷺ in every aspect of their lives.\"\nSource:\nThis understanding is reflected in the narrations describing the education of the Companions and their devotion to the Sunnah of the Prophet ﷺ."
+    },
+    {
+      "id": "faith_prophets_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nFor the Companions, the Prophets were not merely historical figures. They were the greatest role models in faith, worship, character, patience, and calling people to the truth."
+    },
+    {
+      "id": "faith_prophets_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "faith_prophets_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Taymiyyah رحمه الله wrote:"
+    },
+    {
+      "id": "faith_prophets_scholars_2",
+      "type": "quote",
+      "text": "\"The Prophets are the best of Allah's creation among mankind. Through them Allah conveyed His guidance to humanity.\""
+    },
+    {
+      "id": "faith_prophets_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Majmu' Al-Fatawa.*"
+    },
+    {
+      "id": "faith_prophets_scholars_4",
+      "type": "mainText",
+      "text": "These words show that humanity came to know the truth and the path to salvation through the Prophets."
+    },
+    {
+      "id": "faith_prophets_scholars_5",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "faith_prophets_scholars_6",
+      "type": "quote",
+      "text": "\"There is no path to happiness in this world or the Hereafter except by following what the Messengers of Allah brought.\""
+    },
+    {
+      "id": "faith_prophets_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Miftah Dar As-Sa'adah.*"
+    },
+    {
+      "id": "faith_prophets_scholars_8",
+      "type": "mainText",
+      "text": "These words remind us that true success can only be achieved by following the guidance brought by Allah's Messengers."
+    },
+    {
+      "id": "faith_prophets_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "faith_prophets_simple_1",
+      "type": "mainText",
+      "text": "The Prophets and Messengers are Allah's chosen servants."
+    },
+    {
+      "id": "faith_prophets_simple_2",
+      "type": "mainText",
+      "text": "Allah entrusted them with conveying His guidance to humanity."
+    },
+    {
+      "id": "faith_prophets_simple_3",
+      "type": "mainText",
+      "text": "They were human beings, not angels."
+    },
+    {
+      "id": "faith_prophets_simple_4",
+      "type": "mainText",
+      "text": "They ate, slept, worked, married, and experienced the challenges of human life."
+    },
+    {
+      "id": "faith_prophets_simple_5",
+      "type": "mainText",
+      "text": "However, Allah honored them with revelation and protected them in conveying His message."
+    },
+    {
+      "id": "faith_prophets_simple_6",
+      "type": "mainText",
+      "text": "All of the Prophets possessed the highest moral character."
+    },
+    {
+      "id": "faith_prophets_simple_7",
+      "type": "mainText",
+      "text": "They were:"
+    },
+    {
+      "id": "faith_prophets_simple_8",
+      "type": "mainText",
+      "text": "truthful;"
+    },
+    {
+      "id": "faith_prophets_simple_9",
+      "type": "mainText",
+      "text": "trustworthy;"
+    },
+    {
+      "id": "faith_prophets_simple_10",
+      "type": "mainText",
+      "text": "patient;"
+    },
+    {
+      "id": "faith_prophets_simple_11",
+      "type": "mainText",
+      "text": "wise;"
+    },
+    {
+      "id": "faith_prophets_simple_12",
+      "type": "mainText",
+      "text": "God-conscious;"
+    },
+    {
+      "id": "faith_prophets_simple_13",
+      "type": "mainText",
+      "text": "completely devoted to Allah."
+    },
+    {
+      "id": "faith_prophets_simple_14",
+      "type": "mainText",
+      "text": "A Muslim loves and respects all of the Prophets."
+    },
+    {
+      "id": "faith_prophets_simple_15",
+      "type": "mainText",
+      "text": "A Muslim rejects none of them."
+    },
+    {
+      "id": "faith_prophets_simple_16",
+      "type": "mainText",
+      "text": "A believer is convinced that every one of them spoke the truth and fulfilled the mission entrusted to them."
+    },
+    {
+      "id": "faith_prophets_simple_17",
+      "type": "mainText",
+      "text": "Among the best-known Prophets are:"
+    },
+    {
+      "id": "faith_prophets_simple_18",
+      "type": "mainText",
+      "text": "Adam عليه السلام — the first human being and the first Prophet;"
+    },
+    {
+      "id": "faith_prophets_simple_19",
+      "type": "mainText",
+      "text": "Nuh (Noah) عليه السلام — the first Messenger sent to his people;"
+    },
+    {
+      "id": "faith_prophets_simple_20",
+      "type": "mainText",
+      "text": "Ibrahim (Abraham) عليه السلام — the Close Friend of Allah (Khalilullah);"
+    },
+    {
+      "id": "faith_prophets_simple_21",
+      "type": "mainText",
+      "text": "Musa (Moses) عليه السلام — to whom the Tawrah was revealed;"
+    },
+    {
+      "id": "faith_prophets_simple_22",
+      "type": "mainText",
+      "text": "Isa (Jesus) عليه السلام — to whom the Injil was revealed;"
+    },
+    {
+      "id": "faith_prophets_simple_23",
+      "type": "mainText",
+      "text": "Muhammad ﷺ — the final Prophet and Messenger sent to all humanity."
+    },
+    {
+      "id": "faith_prophets_simple_24",
+      "type": "mainText",
+      "text": "Every one of them called people to worship Allah alone."
+    },
+    {
+      "id": "faith_prophets_simple_25",
+      "type": "mainText",
+      "text": "Imagine a large company."
+    },
+    {
+      "id": "faith_prophets_simple_26",
+      "type": "mainText",
+      "text": "The owner wants every employee to work correctly."
+    },
+    {
+      "id": "faith_prophets_simple_27",
+      "type": "mainText",
+      "text": "To achieve this, he appoints experienced managers who know his instructions and teach the other employees."
+    },
+    {
+      "id": "faith_prophets_simple_28",
+      "type": "mainText",
+      "text": "Without those managers, everyone would act according to personal opinions, resulting in confusion and many mistakes."
+    },
+    {
+      "id": "faith_prophets_simple_29",
+      "type": "mainText",
+      "text": "Likewise, Allah guided humanity through His Prophets."
+    },
+    {
+      "id": "faith_prophets_simple_30",
+      "type": "mainText",
+      "text": "They did not invent the religion themselves."
+    },
+    {
+      "id": "faith_prophets_simple_31",
+      "type": "mainText",
+      "text": "They simply conveyed what Allah revealed to them and demonstrated through their own lives how people should live."
+    },
+    {
+      "id": "faith_prophets_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "faith_prophets_life_examples",
+      "type": "list",
+      "items": [
+        "To achieve this, he appoints experienced managers who know his instructions and teach the other employees.",
+        "Without those managers, everyone would act according to personal opinions, resulting in confusion and many mistakes.",
+        "Likewise, Allah guided humanity through His Prophets."
+      ]
+    },
+    {
+      "id": "faith_prophets_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "faith_prophets_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"It is enough to believe in only some of the Prophets.\" A Muslim must believe in every Prophet and Messenger of Allah. Rejecting even one of them contradicts true faith."
+    },
+    {
+      "id": "faith_prophets_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"The Prophets possessed a divine nature.\" The Prophets were human beings. They did not possess divine attributes and are not worthy of worship. Worship belongs to Allah alone."
+    },
+    {
+      "id": "faith_prophets_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"New Prophets may appear after Muhammad ﷺ.\" Allah clearly informed us that Muhammad ﷺ is the final Prophet. Prophethood ended with him."
+    },
+    {
+      "id": "faith_prophets_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"The stories of the Prophets are only for learning history.\" The stories of the Prophets were revealed to teach lessons, strengthen faith, and develop righteous character. Every Muslim should learn from them and apply those lessons in daily life."
+    },
+    {
+      "id": "faith_prophets_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "faith_prophets_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I love and respect all of Allah's Prophets?",
+        "Do I study their lives and strive to follow their example?",
+        "Do I remember that every Prophet called people to worship Allah alone?",
+        "Do I follow the example of the final Messenger of Allah, Muhammad ﷺ?",
+        "Do I thank Allah for guiding humanity through His Prophets?"
+      ]
+    },
+    {
+      "id": "faith_prophets_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "faith_prophets_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Read about one of the Prophets and identify one noble quality that you would like to imitate.",
+        "Think about how you can apply that quality in your own life today.",
+        "Every evening, record in the app one lesson you learned from the life of a Prophet and one change you decided to make in your own character based on that lesson."
+      ]
+    },
+    {
+      "id": "faith_prophets_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "faith_prophets_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Belief in the Prophets and Messengers is one of the six pillars of Iman.",
+        "Every Prophet was chosen by Allah to convey His revelation and guidance to humanity.",
+        "All of them called people to worship Allah alone and faithfully delivered His message.",
+        "A Muslim must believe in every Prophet and reject none of them.",
+        "Muhammad ﷺ is the final Prophet and Messenger, after whom there will be no new Prophet.",
+        "The more a believer studies the lives of the Prophets, follows their example, develops their sincerity, patience, truthfulness, and trust in Allah, the stronger that believer's Iman becomes, the nobler the character becomes, and the closer that believer comes to the pleasure of Almighty Allah."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+﻿[тИЪ] Flutter (Channel stable, 3.29.3, on Microsoft Windows [Version 10.0.26200.8037], locale ru-RU) [380ms]
+    тАв Flutter version 3.29.3 on channel stable at C:\Soft\flutter_windows_3.29.3-stable\flutter
+    тАв Upstream repository https://github.com/flutter/flutter.git
+    тАв Framework revision ea121f8859 (1 year, 3 months ago), 2025-04-11 19:10:07 +0000
+    тАв Engine revision cf56914b32
+    тАв Dart version 3.7.2
+    тАв DevTools version 2.42.3
+
+[тИЪ] Windows Version (╨К┬а┬й╨Д╨░┬о╨▒┬о╨┤╨▓ Windows 11 Pro ┬д┬л╨┐ ┬о╨О╨░┬а┬з┬о╤Ю┬а╨▓╥Р┬л╨╝┬н╨╗╨╡ ╨│╨╖╨░╥Р┬ж┬д╥Р┬н╨Б┬й 64-╨░┬а┬з╨░╨┐┬д┬н┬а╨┐, 25H2, 2009) [1┬а594ms]
+
+[!] Android toolchain - develop for Android devices (Android SDK version 35.0.1) [356ms]
+    тАв Android SDK at C:\Users\user\AppData\Local\Android\sdk
+    X cmdline-tools component is missing
+      Run `path/to/sdkmanager --install "cmdline-tools;latest"`
+      See https://developer.android.com/studio/command-line for more details.
+    X Android license status unknown.
+      Run `flutter doctor --android-licenses` to accept the SDK licenses.
+      See https://flutter.dev/to/windows-android-setup for more details.
+
+[тИЪ] Chrome - develop for the web [229ms]
+    тАв Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[X] Visual Studio - develop Windows apps [228ms]
+    X Visual Studio not installed; this is necessary to develop Windows apps.
+      Download at https://visualstudio.microsoft.com/downloads/.
+      Please install the "Desktop development with C++" workload, including all of its default components
+
+[тИЪ] Android Studio (version 2024.3) [11ms]
+    тАв Android Studio at C:\Program Files\Android\Android Studio
+    тАв Flutter plugin can be installed from:
+       https://plugins.jetbrains.com/plugin/9212-flutter
+    тАв Dart plugin can be installed from:
+       https://plugins.jetbrains.com/plugin/6351-dart
+    тАв Java version OpenJDK Runtime Environment (build 21.0.6+-13355223-b631.42)
+
+[тИЪ] VS Code (version 1.99.3) [10ms]
+    тАв VS Code at C:\Users\user\AppData\Local\Programs\Microsoft VS Code
+    тАв Flutter extension can be installed from:
+       https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter
+
+[тИЪ] Connected device (3 available) [134ms]
+    тАв Windows (desktop) тАв windows тАв windows-x64    тАв Microsoft Windows [Version 10.0.26200.8037]
+    тАв Chrome (web)      тАв chrome  тАв web-javascript тАв Google Chrome 150.0.7871.115
+    тАв Edge (web)        тАв edge    тАв web-javascript тАв Microsoft Edge 149.0.4022.80
+
+[тИЪ] Network resources [1┬а074ms]
+    тАв All expected network resources are available.
+
+! Doctor found issues in 2 categories.

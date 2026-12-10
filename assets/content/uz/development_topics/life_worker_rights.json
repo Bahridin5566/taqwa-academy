@@ -1,0 +1,432 @@
+{
+  "lessonId": "topic_life_worker_rights",
+  "title": "Xodimning huquqlari",
+  "subtitle": "Ba’zan mehnat shartnomasi tuzilgandan keyin xodim faqat topshiriqlarni bajarishga majbur, uning o‘z huquqlari esa ikkinchi darajali ahamiyatga ega, deb hisoblanadi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_worker_rights_1",
+      "type": "section",
+      "title": "Xodimning huquqlari"
+    },
+    {
+      "id": "life_worker_rights_2",
+      "type": "mainText",
+      "text": "Islomda xodim hurmat qilinishi va rioya etilishi lozim bo‘lgan huquqlarga egadir. Bu huquqlar ish beruvchining sovg‘asi yoki uning yaxshi niyatining ifodasi emas, balki adolat bilan belgilangan va Qur’on hamda ishonchli Sunnat bilan tasdiqlangan majburiyatdir. Xodimning huquqlari buzilganda, nafaqat alohida bir inson, balki odamlar o‘rtasidagi ishonch, mehnat sifati va jamiyat farovonligi ham zarar ko‘radi."
+    },
+    {
+      "id": "life_worker_rights_3",
+      "type": "mainText",
+      "text": "Muammo xodimga faqat foyda manbai sifatida qaralganda yuzaga keladi. Bu shartnoma shartlarini buzish, qonuniy to‘lovni kechiktirish, hurmatsiz munosabatda bo‘lish, xavfli mehnat sharoitlarini yaratish, zarur dam olishdan yoki boshqa qonuniy huquqlardan mahrum qilishda namoyon bo‘lishi mumkin. Ba’zan bunday buzilishlar yomon niyat tufayli emas, balki ishning noto‘g‘ri tashkil etilishi, e’tiborsizlik yoki bilmaslik sababli sodir bo‘ladi. Ammo bu insonlarning huquqlariga rioya qilish mas’uliyatini bekor qilmaydi."
+    },
+    {
+      "id": "life_worker_rights_4",
+      "type": "mainText",
+      "text": "Yechim shundan iboratki, xodimning huquqlari oldindan aniq belgilanishi va butun mehnat davri davomida ularga rioya qilinishi kerak. Shartnoma tushunarli bo‘lishi, to‘lov o‘z vaqtida amalga oshirilishi, mehnat sharoitlari imkon qadar xavfsiz bo‘lishi va insonga hurmat bilan munosabat qilinishi lozim. Qiyinchiliklar yuzaga kelganda, tomonlar halol muloqot qilishga, shartnomaga rioya etishga va adolatli yechim topishga intilishlari kerak."
+    },
+    {
+      "id": "life_worker_rights_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_worker_rights_6",
+      "type": "introduction",
+      "text": "Ba’zan mehnat shartnomasi tuzilgandan keyin xodim faqat topshiriqlarni bajarishga majbur, uning o‘z huquqlari esa ikkinchi darajali ahamiyatga ega, deb hisoblanadi."
+    },
+    {
+      "id": "life_worker_rights_7",
+      "type": "introduction",
+      "text": "Ammo Islom mehnat munosabatlarini o‘zaro ishonch deb biladi. Xodim o‘z ishining shartlarini bilishga, kelishilgan haqni olishga, oqilona va xavfsiz sharoitlarda ishlashga, insoniy qadr-qimmatini saqlashga hamda shartnomada nazarda tutilgan va Shariatga zid bo‘lmagan qonuniy huquqlardan foydalanishga haqlidir."
+    },
+    {
+      "id": "life_worker_rights_8",
+      "type": "introduction",
+      "text": "Bu huquqlarni himoya qilish ishonchni saqlashga yordam beradi, nizolar sonini kamaytiradi va har bir insonga adolat shaxsiy yaxshilik emas, balki majburiyat ekanini eslatadi."
+    },
+    {
+      "id": "life_worker_rights_9",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_worker_rights_10",
+      "type": "mainText",
+      "text": "Xodimning huquqlari Allohning roziligi uchun rioya qilinishi lozim bo‘lgan omonatdir."
+    },
+    {
+      "id": "life_worker_rights_11",
+      "type": "mainText",
+      "text": "Xodim qonuniy shartnomaning bajarilishiga, mehnat haqining o‘z vaqtida to‘lanishiga, hurmat bilan munosabatda bo‘linishiga, oqilona xavfsiz mehnat sharoitlariga va kelishuvdan kelib chiqadigan hamda Shariatga zid bo‘lmagan boshqa qonuniy huquqlarga ega."
+    },
+    {
+      "id": "life_worker_rights_12",
+      "type": "mainText",
+      "text": "Bu huquqlarga rioya qilish odamlar o‘rtasidagi ishonchni mustahkamlaydi va adolatli mehnat munosabatlarini rivojlantiradi."
+    },
+    {
+      "id": "life_worker_rights_13",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_worker_rights_14",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n«Ey iymon keltirganlar! Shartnomalarga vafo qiling».\n«Al-Moida» surasi, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_worker_rights_15",
+      "type": "mainText",
+      "text": "Bu oyat shartnomalarni bajarish majburiy ekanining umumiy qoidasini belgilaydi. Shuning uchun kelishilgan mehnat sharoitlari, ish haqi miqdori va shartnomaning boshqa qonuniy shartlariga har ikki tomon ham rioya qilishi lozim."
+    },
+    {
+      "id": "life_worker_rights_16",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo marhamat qiladi:\n«Albatta, Alloh sizlarga omonatlarni o‘z egalariga topshirishingizni va odamlar orasida hukm qilganingizda adolat bilan hukm qilishingizni buyuradi».\n«An-Niso» surasi, 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_worker_rights_17",
+      "type": "mainText",
+      "text": "Xodimlarning huquqlari Alloh rioya qilishni buyurgan omonatning bir qismidir. Adolat insonni o‘zining qonuniy haqidan mahrum qilmaslikni talab qiladi."
+    },
+    {
+      "id": "life_worker_rights_18",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo marhamat qiladi:\n«Alloh hech bir jonga toqatidan tashqari yuk yuklamaydi».\n«Al-Baqara» surasi, 2:286.",
+      "_closed": true
+    },
+    {
+      "id": "life_worker_rights_19",
+      "type": "mainText",
+      "text": "Bu oyat mehnatga oid talablar insonning haqiqiy imkoniyatlarini hisobga olishi kerakligini eslatadi. Xodimga avvaldan bajarilishi imkonsiz bo‘lgan vazifalar yuklanmasligi kerak."
+    },
+    {
+      "id": "life_worker_rights_20",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_worker_rights_21",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Umar رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Har biringiz cho‘ponsiz va har biringiz o‘z qo‘l ostingizdagilar uchun mas’ulsiz. Rahbar cho‘pondir va o‘z qo‘l ostidagilar uchun mas’uldir…»\nSahih al-Buxoriy (7138); Sahih Muslim (1829).",
+      "_closed": true
+    },
+    {
+      "id": "life_worker_rights_22",
+      "type": "mainText",
+      "text": "Bu hadis rahbarning o‘z boshqaruvi ostidagi insonlar oldidagi umumiy mas’uliyati tamoyilini belgilaydi. Ish beruvchi Alloh oldida xodimlarga adolatli munosabatda bo‘lish va ularning qonuniy huquqlariga rioya qilish uchun javobgardir."
+    },
+    {
+      "id": "life_worker_rights_23",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Abu Hurayra رضي الله عنه rivoyat qilganlar, Payg‘ambar ﷺ dedilar:\n«Boy odamning qarz to‘lovini kechiktirishi zulmdir».\nSahih al-Buxoriy (2400); Sahih Muslim (1564).",
+      "_closed": true
+    },
+    {
+      "id": "life_worker_rights_24",
+      "type": "mainText",
+      "text": "Agar qonuniy to‘lov muddati kelgan bo‘lsa va ish beruvchi uni to‘lashga qodir bo‘lsa, asossiz kechiktirish adolatsizlik hisoblanadi. Shuning uchun ish haqini o‘z vaqtida to‘lash xodimning huquqlariga rioya qilishning bir qismidir."
+    },
+    {
+      "id": "life_worker_rights_25",
+      "type": "mainText",
+      "text": "Ish vaqti davomiyligi, dam olish vaqti, ta’til, mehnat haqi, mehnatni muhofaza qilish, kompensatsiyalar, mehnat munosabatlarini tugatish va mehnat qonunchiligi talablariga oid aniq masalalar shartnoma shartlari hamda ishning holatlariga bog‘liq. Murakkab holatlarda ishonchli, ilmli olimga hamda mehnat huquqi bo‘yicha tegishli malakali mutaxassisga murojaat qilish lozim."
+    },
+    {
+      "id": "life_worker_rights_26",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_worker_rights_27",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari odamlarning huquqlariga rioya qilish Alloh oldidagi omonatni ado etishning bir qismi ekanini yaxshi tushunganlar. Agar bir insonga boshqalarga rahbarlik qilish topshirilgan bo‘lsa, u nafaqat ish natijasi, balki o‘z mas’uliyati ostidagi insonlarga adolatli munosabatda bo‘lish uchun ham javobgardir."
+    },
+    {
+      "id": "life_worker_rights_28",
+      "type": "mainText",
+      "text": "Abdulloh ibn Umar رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:"
+    },
+    {
+      "id": "life_worker_rights_29",
+      "type": "mainText",
+      "text": "«Har biringiz cho‘ponsiz va har biringiz o‘z qo‘l ostingizdagilar uchun mas’ulsiz. Rahbar cho‘pondir va o‘z qo‘l ostidagilar uchun mas’uldir…»"
+    },
+    {
+      "id": "life_worker_rights_30",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (7138); Sahih Muslim (1829)."
+    },
+    {
+      "id": "life_worker_rights_31",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari bu qoida o‘ziga ishonib topshirilgan mas’uliyat doirasidagi har bir rahbarga tegishli ekanini tushunganlar. Shuning uchun xodimlarning huquqlarini ikkinchi darajali yoki majburiy bo‘lmagan narsa deb hisoblash mumkin emas."
+    },
+    {
+      "id": "life_worker_rights_32",
+      "type": "mainText",
+      "text": "Shuningdek, Abu Hurayra رضي الله عنه rivoyat qilganlar, Payg‘ambar ﷺ dedilar:"
+    },
+    {
+      "id": "life_worker_rights_33",
+      "type": "mainText",
+      "text": "«Boy odamning qarz to‘lovini kechiktirishi zulmdir»."
+    },
+    {
+      "id": "life_worker_rights_34",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (2400); Sahih Muslim (1564)."
+    },
+    {
+      "id": "life_worker_rights_35",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari agar inson o‘z majburiyatini bajarishga qodir bo‘lsa, boshqaning qonuniy haqqini asossiz ravishda kechiktirmasligi kerakligini tushunganlar."
+    },
+    {
+      "id": "life_worker_rights_36",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_worker_rights_37",
+      "type": "mainText",
+      "text": "Imom an-Navaviy rahbarlik va mas’uliyat haqidagi hadisni sharhlar ekan, har bir inson o‘z mavqeiga muvofiq zimmasiga yuklangan vazifalarni qanday bajargani haqida so‘ralishini bayon qilgan. Qarang: «Sharh Sahih Muslim», 1829-hadis sharhi."
+    },
+    {
+      "id": "life_worker_rights_38",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy «Har biringiz cho‘ponsiz...» hadisini sharhlar ekan, mas’uliyat insonga ishonib topshirilgan barcha narsalarni, jumladan uning boshqaruvi ostidagi kishilarning manfaatlarini ko‘zlashni ham o‘z ichiga olishini ta’kidlagan. Qarang: «Fath al-Bari», 7138-hadis sharhi."
+    },
+    {
+      "id": "life_worker_rights_39",
+      "type": "mainText",
+      "text": "Bundan ma’lum bo‘ladiki, xodimlarning huquqlarini hurmat qilish omonatni ado etish, adolat va shartnomalarga rioya qilishning bir qismidir."
+    },
+    {
+      "id": "life_worker_rights_40",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_worker_rights_41",
+      "type": "mainText",
+      "text": "Ikki ish beruvchini tasavvur qiling."
+    },
+    {
+      "id": "life_worker_rights_42",
+      "type": "mainText",
+      "text": "Birinchisi mehnat shartlarini oldindan tushuntiradi, ish haqini o‘z vaqtida to‘laydi, ishni imkon qadar xavfsiz tashkil qiladi, odamlarga hurmat bilan munosabatda bo‘ladi va shartnomada belgilangan qonuniy huquqlarni ta’minlaydi."
+    },
+    {
+      "id": "life_worker_rights_43",
+      "type": "mainText",
+      "text": "Ikkinchisi esa ish haqi to‘layotgani uchun shartlarni o‘z xohishiga ko‘ra o‘zgartirishga, to‘lovlarni kechiktirishga, qonuniy dam olishni bermaslikka yoki xodimlarga mensimay munosabatda bo‘lishga haqli deb hisoblaydi."
+    },
+    {
+      "id": "life_worker_rights_44",
+      "type": "mainText",
+      "text": "Odamlar nazarida ularning ikkalasi ham muvaffaqiyatli rahbar bo‘lib ko‘rinishi mumkin."
+    },
+    {
+      "id": "life_worker_rights_45",
+      "type": "mainText",
+      "text": "Ammo Alloh huzurida ular o‘rtasida juda katta farq bor."
+    },
+    {
+      "id": "life_worker_rights_46",
+      "type": "mainText",
+      "text": "Birinchisi omonatga rioya qiladi."
+    },
+    {
+      "id": "life_worker_rights_47",
+      "type": "mainText",
+      "text": "Ikkinchisi esa odamlarning huquqlarini buzadi."
+    },
+    {
+      "id": "life_worker_rights_48",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_worker_rights_49",
+      "type": "mainText",
+      "text": "Xodim o‘z vazifalari, ish haqi miqdori va mehnat shartlarini oldindan biladi."
+    },
+    {
+      "id": "life_worker_rights_50",
+      "type": "mainText",
+      "text": "Ish beruvchi ish haqini asossiz kechiktirmasdan o‘z vaqtida to‘laydi."
+    },
+    {
+      "id": "life_worker_rights_51",
+      "type": "mainText",
+      "text": "Ish davomida imkon qadar oqilona xavfsizlik choralari ko‘riladi."
+    },
+    {
+      "id": "life_worker_rights_52",
+      "type": "mainText",
+      "text": "Xodimga shartnoma va qonunda nazarda tutilgan dam olish vaqti beriladi."
+    },
+    {
+      "id": "life_worker_rights_53",
+      "type": "mainText",
+      "text": "Rahbar tanbehni hurmat bilan bildiradi va insonning qadr-qimmatini kamsitmaydi."
+    },
+    {
+      "id": "life_worker_rights_54",
+      "type": "mainText",
+      "text": "Agar nizo yuzaga kelsa, tomonlar avvalo shartnomaga murojaat qiladilar, keyin vaziyatni xotirjam muhokama qilib, adolatli yechim topishga harakat qiladilar."
+    },
+    {
+      "id": "life_worker_rights_55",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_worker_rights_56",
+      "type": "commonMistake",
+      "text": "Ish haqini to‘lash xodimning boshqa huquqlarini e’tiborsiz qoldirishga ham haq beradi, deb o‘ylash."
+    },
+    {
+      "id": "life_worker_rights_57",
+      "type": "commonMistake",
+      "text": "Agar shartnoma yoki qonun rozilikni talab qilsa, mehnat shartlarini roziliksiz o‘zgartirish."
+    },
+    {
+      "id": "life_worker_rights_58",
+      "type": "commonMistake",
+      "text": "O‘z vaqtida to‘lash imkoniyati bo‘la turib, ish haqini asossiz ravishda kechiktirish."
+    },
+    {
+      "id": "life_worker_rights_59",
+      "type": "commonMistake",
+      "text": "Oqilona xavfsizlik choralarini ko‘rish mumkin bo‘lgan holda xavfli mehnat sharoitlarini yaratish."
+    },
+    {
+      "id": "life_worker_rights_60",
+      "type": "commonMistake",
+      "text": "Xodimlarni qo‘pollik, tahdid yoki adolatsiz ayblovlar bilan kamsitish."
+    },
+    {
+      "id": "life_worker_rights_61",
+      "type": "commonMistake",
+      "text": "Xodim tomonidan — shartnoma yoki qonunda nazarda tutilmagan narsani talab qilish."
+    },
+    {
+      "id": "life_worker_rights_62",
+      "type": "commonMistake",
+      "text": "Xodim tomonidan — huquqlar haqidagi gapni o‘z majburiyatlarini bajarmaslikka bahona qilish."
+    },
+    {
+      "id": "life_worker_rights_63",
+      "type": "commonMistake",
+      "text": "Murakkab mehnat masalalari bo‘yicha mustaqil ravishda qat’iy diniy yoki huquqiy hukmlar chiqarish."
+    },
+    {
+      "id": "life_worker_rights_64",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_worker_rights_65",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "text": "Quyidagi savollar ustida o‘ylab ko‘ring.",
+      "items": [
+        "Men boshqalarning huquqlarini o‘zimning huquqlarim hurmat qilinishini istaganim kabi hurmat qilamanmi?"
+      ]
+    },
+    {
+      "id": "life_worker_rights_66",
+      "type": "section",
+      "title": "Tuzilgan shartnomaga halol rioya qilamanmi?"
+    },
+    {
+      "id": "life_worker_rights_67",
+      "type": "section",
+      "title": "So‘zim yoki amalim bilan boshqa insonning qadr-qimmatini poymol qilmayapmanmi?"
+    },
+    {
+      "id": "life_worker_rights_68",
+      "type": "section",
+      "title": "Nizolarni xotirjam va adolat bilan hal qilishga intilamanmi?"
+    },
+    {
+      "id": "life_worker_rights_69",
+      "type": "section",
+      "title": "O‘z xatolarimni tan ola bilamanmi?"
+    },
+    {
+      "id": "life_worker_rights_70",
+      "type": "section",
+      "title": "Murakkab mehnat masalalari yuzaga kelganda ilm ahliga murojaat qilamanmi?"
+    },
+    {
+      "id": "life_worker_rights_71",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_worker_rights_72",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Shu hafta davomida quyidagi ishlarni bajarishga harakat qiling.",
+      "items": [
+        "Mehnat shartnomangizni yana bir bor diqqat bilan o‘qib chiqing.",
+        "Kelishilgan mehnat shartlari va to‘lovlarga rioya qilinayotganini tekshiring.",
+        "Agar hal etilmagan masala bo‘lsa, uni xotirjam va hurmat bilan muhokama qiling.",
+        "Huquqlaringizga halol rioya qilayotgan insonga minnatdorchilik bildiring.",
+        "Agar o‘zingiz kimningdir mehnat huquqlarini buzgan bo‘lsangiz, imkon qadar tezroq vaziyatni tuzatishga harakat qiling.",
+        "Allohdan sizga adolat, halollik, hikmat va ishingizga barakah ato etishini so‘rang."
+      ]
+    },
+    {
+      "id": "life_worker_rights_73",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_worker_rights_74",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Yodingizda tuting:",
+      "items": [
+        "Xodimning huquqlari Alloh oldidagi omonatning bir qismidir.",
+        "Shartnomaga rioya qilish, ish haqini o‘z vaqtida to‘lash, insonning qadr-qimmatini hurmat qilish, oqilona xavfsiz mehnat sharoitlari, dam olish vaqti va boshqa qonuniy huquqlar adolat talablariga kiradi.",
+        "Xodimlarning huquqlarini himoya qilish vijdonan mehnat qilishga zid emas, aksincha odamlar o‘rtasidagi ishonchni mustahkamlaydi.",
+        "Ham ish beruvchi, ham xodim halollik, hurmat va shartnomaga rioya qilishga intilishi shart.",
+        "Ish vaqti, mehnat haqi, dam olish vaqti, xavfsizlik, kompensatsiyalar, ishdan bo‘shatish, moddiy javobgarlik va mehnat qonunchiligiga oid murakkab masalalarda ishonchli, ilmli olimga hamda mehnat huquqi bo‘yicha tegishli malakali mutaxassisga murojaat qilish lozim."
+      ]
+    }
+  ]
+}

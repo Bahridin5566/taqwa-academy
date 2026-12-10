@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_worship_reduced_reward",
+  "type": "topic",
+  "area": "worship",
+  "title": "Чӣ чиз савоби ибодатро кам мекунад",
+  "sourceLocale": "ru",
+  "locale": "tg",
+  "language": "tg",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 9,
+  "contentFile": "worship_reduced_reward",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

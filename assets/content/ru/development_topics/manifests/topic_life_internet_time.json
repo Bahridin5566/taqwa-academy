@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_life_internet_time",
+  "type": "topic",
+  "area": "life_responsibility",
+  "title": "Интернет и потеря времени",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 39,
+  "contentFile": "life_internet_time",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "lessonId": "topic_life_hard_decisions",
+  "title": "Making Difficult Decisions",
+  "subtitle": "A proper approach helps avoid haste, reduces regret, strengthens personal responsibility, and develops the habit of making thoughtful decisions.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_hard_decisions_1",
+      "type": "section",
+      "title": "Making Difficult Decisions"
+    },
+    {
+      "id": "life_hard_decisions_2",
+      "type": "mainText",
+      "text": "Every person faces difficult choices: changing jobs, entering into a contract, relocating, getting married, starting a new venture, or deciding to abandon one. Some people make decisions based only on emotions, while others postpone their choice indefinitely out of fear of making a mistake. Islam teaches believers to combine sincere intention, careful reflection, consultation, prayer, and trust in Allah."
+    },
+    {
+      "id": "life_hard_decisions_3",
+      "type": "mainText",
+      "text": "The proper approach is first to ensure that the available options are permissible according to the Shariah, then gather reliable information, consult competent people, perform Istikharah, consider the possible consequences, and after making a decision, place one's trust in Allah."
+    },
+    {
+      "id": "life_hard_decisions_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_hard_decisions_5",
+      "type": "introduction",
+      "text": "A proper approach helps avoid haste, reduces regret, strengthens personal responsibility, and develops the habit of making thoughtful decisions."
+    },
+    {
+      "id": "life_hard_decisions_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_hard_decisions_7",
+      "type": "mainText",
+      "text": "A believer makes decisions not only with the heart but also with the mind, while observing the principles of the Shariah, using permissible means, and placing trust in Allah."
+    },
+    {
+      "id": "life_hard_decisions_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_hard_decisions_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"...Consult with them in matters. Then, when you have made a decision, put your trust in Allah. Indeed, Allah loves those who trust in Him.\"\nSurah Al 'Imran, 3:159.",
+      "_closed": true
+    },
+    {
+      "id": "life_hard_decisions_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...Fear Allah, and Allah will teach you.\"\nSurah Al-Baqarah, 2:282.",
+      "_closed": true
+    },
+    {
+      "id": "life_hard_decisions_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...And whoever puts their trust in Allah, then He is sufficient for them.\"\nSurah At-Talaq, 65:3.",
+      "_closed": true
+    },
+    {
+      "id": "life_hard_decisions_12",
+      "type": "mainText",
+      "text": "These verses teach believers to seek consultation, make decisions after careful reflection, and sincerely place their trust in Allah."
+    },
+    {
+      "id": "life_hard_decisions_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_hard_decisions_14",
+      "type": "mainText",
+      "text": "It is narrated from Jabir ibn Abdullah رضي الله عنه that the Messenger of Allah ﷺ taught his Companions the prayer of Istikharah with the same care that he taught them a surah from the Qur'an."
+    },
+    {
+      "id": "life_hard_decisions_15",
+      "type": "hadithEvidence",
+      "text": "Sahih al-Bukhari (1166).",
+      "_closed": true
+    },
+    {
+      "id": "life_hard_decisions_16",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"The strong believer is better and more beloved to Allah than the weak believer, although there is good in both... Strive for what benefits you, seek Allah's help, and do not give in to helplessness.\"\nSahih Muslim (2664).",
+      "_closed": true
+    },
+    {
+      "id": "life_hard_decisions_17",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_hard_decisions_18",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ sought to establish the truth before making important decisions. They consulted one another, turned to the Messenger of Allah ﷺ for guidance, and after making a decision, showed patience and placed their trust in Allah."
+    },
+    {
+      "id": "life_hard_decisions_19",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_hard_decisions_20",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained that this hadith encourages believers to use permissible means, seek what is beneficial, and continue making effort while placing their trust in Allah. Ibn Hajar al-Asqalani noted that Istikharah is performed after reflecting upon the permissible options, not instead of careful consideration and necessary action. See: Sharh Sahih Muslim, commentary on Hadith no. 2664; Fath al-Bari, commentary on Hadith no. 1166."
+    },
+    {
+      "id": "life_hard_decisions_21",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_hard_decisions_22",
+      "type": "mainText",
+      "text": "When a person faces a difficult choice, they should first make sure that all of the available options are permissible. They should then gather the facts, verify the information, purify their intention, seek advice from experienced and trustworthy people, perform the prayer of Istikharah, calmly evaluate the possible consequences, and make a decision. After that, they should move forward without endless doubts, placing their trust in Allah. If the decision involves medical, legal, or financial matters, they should also consult an appropriately qualified specialist."
+    },
+    {
+      "id": "life_hard_decisions_23",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_hard_decisions_24",
+      "type": "mainText",
+      "text": "A person chooses between two job offers by comparing the conditions and consulting experienced people. A family decides whether to relocate after carefully studying the circumstances and performing Istikharah. An entrepreneur evaluates the risks of a permissible business project and consults qualified specialists. A patient seeks the opinion of a qualified physician before beginning treatment."
+    },
+    {
+      "id": "life_hard_decisions_25",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_hard_decisions_26",
+      "type": "commonMistake",
+      "text": "Making decisions based only on emotions."
+    },
+    {
+      "id": "life_hard_decisions_27",
+      "type": "commonMistake",
+      "text": "Ignoring reliable information and sound advice."
+    },
+    {
+      "id": "life_hard_decisions_28",
+      "type": "commonMistake",
+      "text": "Performing Istikharah without first examining the circumstances."
+    },
+    {
+      "id": "life_hard_decisions_29",
+      "type": "commonMistake",
+      "text": "Returning repeatedly to distressing doubts after making a decision without any new evidence or reason."
+    },
+    {
+      "id": "life_hard_decisions_30",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_hard_decisions_31",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I verify that the path I have chosen is permissible?",
+        "Do I gather enough reliable information?",
+        "Do I seek advice and perform Istikharah before making important decisions?"
+      ]
+    },
+    {
+      "id": "life_hard_decisions_32",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_hard_decisions_33",
+      "type": "mainText",
+      "text": "✔ Before making one important decision, prepare a list of reliable facts."
+    },
+    {
+      "id": "life_hard_decisions_34",
+      "type": "mainText",
+      "text": "✔ Consult one competent and trustworthy person."
+    },
+    {
+      "id": "life_hard_decisions_35",
+      "type": "mainText",
+      "text": "✔ Perform the prayer of Istikharah before making a permissible choice."
+    },
+    {
+      "id": "life_hard_decisions_36",
+      "type": "mainText",
+      "text": "✔ After making your decision, act responsibly and with tawakkul."
+    },
+    {
+      "id": "life_hard_decisions_37",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_hard_decisions_38",
+      "type": "mainText",
+      "text": "Islam teaches believers to make difficult decisions through sincere intention, choosing only permissible options, gathering reliable information, seeking advice, performing the prayer of Istikharah, making a thoughtful assessment of the consequences, and practicing tawakkul. A believer makes use of permissible means, consults appropriately qualified specialists in medical, legal, and financial matters, and after making a decision, confidently places their trust in Allah."
+    }
+  ]
+}

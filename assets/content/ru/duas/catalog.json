@@ -1,0 +1,1598 @@
+{
+  "version": 1,
+  "duaOfDayPriority": [
+    {
+      "slot": "after_prayer",
+      "itemId": "istighfar_3"
+    },
+    {
+      "slot": "evening",
+      "itemId": "evening_adhkar"
+    },
+    {
+      "slot": "night",
+      "itemId": "before_sleep_dua"
+    },
+    {
+      "slot": "morning",
+      "itemId": "morning_adhkar"
+    },
+    {
+      "slot": "after_waking",
+      "itemId": "after_sleep_dua"
+    },
+    {
+      "slot": "travel",
+      "itemId": "traveler_dua"
+    },
+    {
+      "slot": "mosque",
+      "itemId": "entering_mosque"
+    }
+  ],
+  "sections": [
+    {
+      "id": "favorites",
+      "emoji": "⭐",
+      "title": "Избранные",
+      "kind": "favorites",
+      "items": []
+    },
+    {
+      "id": "morning_evening",
+      "emoji": "🌅",
+      "title": "Утренние и вечерние азкары",
+      "items": [
+        {
+          "id": "morning_by_allah",
+          "title": "Утром: «По Твоей воле мы встретили утро»",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_by_allah",
+          "title": "Вечером: «По Твоей воле мы встретили вечер»",
+          "timeSlots": []
+        },
+        {
+          "id": "sayyidul_istighfar",
+          "title": "Лучшие слова покаяния",
+          "timeSlots": []
+        },
+        {
+          "id": "raditu_billahi",
+          "title": "Довольство Аллахом, исламом и Пророком ﷺ",
+          "timeSlots": []
+        },
+        {
+          "id": "bismillah_protection",
+          "title": "Защита именем Аллаха",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_evening_afiyah",
+          "title": "Просьба о прощении и благополучии",
+          "timeSlots": []
+        },
+        {
+          "id": "seeking_refuge_from_self",
+          "title": "Защита от зла души и шайтана",
+          "timeSlots": []
+        },
+        {
+          "id": "subhanallah_wa_bihamdihi_100",
+          "title": "«Слава Аллаху и хвала Ему» — 100 раз",
+          "timeSlots": []
+        },
+        {
+          "id": "tahlil_100",
+          "title": "Единобожие — 100 раз",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_beneficial_knowledge",
+          "title": "Утром после намаза: полезное знание и благой удел",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_by_your_power",
+          "title": "Утро наступило по воле Аллаха",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_dominion_full",
+          "title": "Утреннее признание власти Аллаха",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_blessings_acknowledgment",
+          "title": "Утреннее признание милостей Аллаха",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_three_surahs",
+          "title": "Три защитные суры утром",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_creation_praise",
+          "title": "Утреннее прославление по числу творений",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_adhkar",
+          "title": "Утренние азкары",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_by_your_power",
+          "title": "Вечер наступил по воле Аллаха",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_dominion_full",
+          "title": "Вечернее признание власти Аллаха",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_blessings_acknowledgment",
+          "title": "Вечернее признание милостей Аллаха",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_three_surahs",
+          "title": "Три защитные суры вечером",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_creation_protection",
+          "title": "Вечерняя защита совершенными словами Аллаха",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_adhkar",
+          "title": "Вечерние азкары",
+          "timeSlots": []
+        },
+        {
+          "id": "ayat_al_kursi",
+          "title": "Аят аль-Курси",
+          "timeSlots": []
+        },
+        {
+          "id": "three_quls",
+          "title": "Три последние суры Корана",
+          "timeSlots": []
+        },
+        {
+          "id": "last_two_ayahs_baqarah",
+          "title": "Последние два аята суры «Аль-Бакара»",
+          "timeSlots": []
+        },
+        {
+          "id": "daily_essential_duas",
+          "title": "Основные ежедневные дуа",
+          "timeSlots": []
+        },
+        {
+          "id": "general_world_hereafter_good",
+          "title": "Блага этого мира и Последней жизни",
+          "timeSlots": []
+        },
+        {
+          "id": "ask_for_paradise",
+          "title": "Просьба о Рае и защите от Огня",
+          "timeSlots": []
+        },
+        {
+          "id": "religion_world_hereafter",
+          "title": "Исправление религии, жизни и последнего исхода",
+          "timeSlots": []
+        },
+        {
+          "id": "good_ending",
+          "title": "Просьба о благом завершении",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "after_prayer",
+      "emoji": "🤲",
+      "title": "После намаза",
+      "items": [
+        {
+          "id": "after_prayer_istighfar",
+          "title": "Трижды попросить прощения после намаза",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tahlil_no_preventer",
+          "title": "Единобожие и признание власти Аллаха после намаза",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tahlil_full_praise",
+          "title": "Полное поминание единобожия после намаза",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tasbih_33_33_34",
+          "title": "Тасбих после намаза: 33, 33 и 34",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tasbih_complete_100",
+          "title": "Тасбих после намаза с завершением до ста",
+          "timeSlots": []
+        },
+        {
+          "id": "ayat_al_kursi_after_prayer",
+          "title": "Аят аль-Курси после обязательного намаза",
+          "timeSlots": []
+        },
+        {
+          "id": "protective_surahs_after_prayer",
+          "title": "Защитные суры после обязательного намаза",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_refuge_disbelief_poverty_grave",
+          "title": "Защита от неверия, бедности и мучений могилы",
+          "timeSlots": []
+        },
+        {
+          "id": "fajr_tahlil_ten",
+          "title": "Десятикратный тахлиль после фаджра",
+          "timeSlots": []
+        },
+        {
+          "id": "maghrib_tahlil_ten",
+          "title": "Десятикратный тахлиль после магриба",
+          "timeSlots": []
+        },
+        {
+          "id": "fajr_beneficial_knowledge_provision_deeds",
+          "title": "Полезное знание, благой удел и принятые дела",
+          "timeSlots": []
+        },
+        {
+          "id": "istighfar_3",
+          "title": "Истигфар (3 раза)",
+          "timeSlots": []
+        },
+        {
+          "id": "allahumma_antas_salam",
+          "title": "Аллахумма антас-Салям",
+          "timeSlots": []
+        },
+        {
+          "id": "subhanallah_33",
+          "title": "Субханаллах (33)",
+          "timeSlots": []
+        },
+        {
+          "id": "alhamdulillah_33",
+          "title": "Альхамдулиллях (33)",
+          "timeSlots": []
+        },
+        {
+          "id": "allahu_akbar_34",
+          "title": "Аллаху Акбар (34)",
+          "timeSlots": []
+        },
+        {
+          "id": "la_ilaha_illallah_wahdahu",
+          "title": "Ля иляха илля-Ллаху вахдаху",
+          "timeSlots": []
+        },
+        {
+          "id": "help_in_worship",
+          "title": "Помощь в поминании и поклонении",
+          "timeSlots": []
+        },
+        {
+          "id": "forgiveness_in_prayer",
+          "title": "Признание греха и просьба о прощении",
+          "timeSlots": []
+        },
+        {
+          "id": "other_after_prayer_adhkar",
+          "title": "Другие азкары после намаза",
+          "timeSlots": []
+        },
+        {
+          "id": "accept_our_deeds",
+          "title": "Просьба о принятии поклонения",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "faith_steadfastness",
+      "emoji": "🕋",
+      "title": "Вера и стойкость",
+      "items": [
+        {
+          "id": "fear_of_shirk",
+          "title": "Защита от осознанного и скрытого ширка",
+          "timeSlots": []
+        },
+        {
+          "id": "guidance_piety_chastity",
+          "title": "Наставление, богобоязненность и довольство",
+          "timeSlots": []
+        },
+        {
+          "id": "purification_of_soul",
+          "title": "Очищение души",
+          "timeSlots": []
+        },
+        {
+          "id": "steadfast_heart",
+          "title": "Стойкость сердца в религии",
+          "timeSlots": []
+        },
+        {
+          "id": "ask_for_allahs_love",
+          "title": "Просьба о любви Аллаха",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "character_heart",
+      "emoji": "💚",
+      "title": "Нравственность и сердце",
+      "items": [
+        {
+          "id": "evil_character_actions_desires",
+          "title": "Защита от дурного нрава, поступков и желаний",
+          "timeSlots": []
+        },
+        {
+          "id": "evil_senses_heart_desire",
+          "title": "Защита от вреда слуха, зрения, языка и сердца",
+          "timeSlots": []
+        },
+        {
+          "id": "hunger_and_treachery",
+          "title": "Защита от голода и предательства",
+          "timeSlots": []
+        },
+        {
+          "id": "evil_of_deeds",
+          "title": "Защита от зла совершённых и будущих поступков",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "before_sleep",
+      "emoji": "🌙",
+      "title": "Перед сном",
+      "items": [
+        {
+          "id": "before_sleep_dua",
+          "title": "Дуа перед сном",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "sleep_ayat_al_kursi",
+          "title": "Аят аль-Курси перед сном",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "sleep_three_quls",
+          "title": "Три последние суры перед сном",
+          "timeSlots": []
+        },
+        {
+          "id": "sleep_last_ayahs_baqarah",
+          "title": "Последние аяты «Аль-Бакара» перед сном",
+          "timeSlots": []
+        },
+        {
+          "id": "waking_at_night_dua",
+          "title": "Дуа при пробуждении ночью",
+          "timeSlots": []
+        },
+        {
+          "id": "before_sleep",
+          "title": "Перед сном",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "sleep_surrender",
+          "title": "Вверение себя Аллаху перед сном",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "after_bad_dream",
+          "title": "После дурного сна",
+          "timeSlots": [
+            "night"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after_waking",
+      "emoji": "☀",
+      "title": "После пробуждения",
+      "items": [
+        {
+          "id": "after_sleep_dua",
+          "title": "Дуа после пробуждения",
+          "timeSlots": [
+            "after_waking"
+          ]
+        },
+        {
+          "id": "gratitude_new_life",
+          "title": "Благодарность за новую жизнь",
+          "timeSlots": []
+        },
+        {
+          "id": "after_waking_adhkar",
+          "title": "Азкары после пробуждения",
+          "timeSlots": []
+        },
+        {
+          "id": "waking_up",
+          "title": "После пробуждения",
+          "timeSlots": [
+            "after_waking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prayer_mosque",
+      "emoji": "🕌",
+      "title": "Намаз и мечеть",
+      "items": [
+        {
+          "id": "after_wudu",
+          "title": "После омовения",
+          "timeSlots": []
+        },
+        {
+          "id": "entering_mosque",
+          "title": "При входе в мечеть",
+          "timeSlots": []
+        },
+        {
+          "id": "leaving_mosque",
+          "title": "При выходе из мечети",
+          "timeSlots": []
+        },
+        {
+          "id": "adhan_response",
+          "title": "Ответ муаззину",
+          "timeSlots": []
+        },
+        {
+          "id": "after_adhan",
+          "title": "После азана",
+          "timeSlots": []
+        },
+        {
+          "id": "between_adhan_iqamah",
+          "title": "Между азаном и икаматом",
+          "timeSlots": []
+        },
+        {
+          "id": "iqamah_started",
+          "title": "Начало икамата",
+          "timeSlots": []
+        },
+        {
+          "id": "straighten_rows",
+          "title": "Выравнивание рядов",
+          "timeSlots": []
+        },
+        {
+          "id": "opening_takbir",
+          "title": "Вступительный такбир",
+          "timeSlots": []
+        },
+        {
+          "id": "opening_supplication",
+          "title": "Вступительная дуа намаза",
+          "timeSlots": []
+        },
+        {
+          "id": "before_wudu",
+          "title": "Перед омовением",
+          "timeSlots": []
+        },
+        {
+          "id": "going_to_prayer",
+          "title": "При выходе на намаз",
+          "timeSlots": []
+        },
+        {
+          "id": "during_adhan",
+          "title": "Во время азана",
+          "timeSlots": []
+        },
+        {
+          "id": "prayer_opening_praise",
+          "title": "Вступительная дуа намаза",
+          "timeSlots": []
+        },
+        {
+          "id": "prayer_opening_purification",
+          "title": "Вступительная дуа об очищении от грехов",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_basic_glorification",
+          "title": "Основной зикр в руку‘",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_forgiveness",
+          "title": "Прославление и просьба о прощении в руку‘ и суджуде",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_holy_lord",
+          "title": "Пресвятой Господь ангелов и Духа",
+          "timeSlots": []
+        },
+        {
+          "id": "rising_from_ruku",
+          "title": "При подъёме из руку‘",
+          "timeSlots": []
+        },
+        {
+          "id": "standing_abundant_praise",
+          "title": "Обильная хвала после руку‘",
+          "timeSlots": []
+        },
+        {
+          "id": "sujud_basic_glorification",
+          "title": "Основной зикр в суджуде",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_forgiveness",
+          "title": "Прославление и просьба о прощении в руку‘ и суджуде",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_holy_lord",
+          "title": "Пресвятой Господь ангелов и Духа",
+          "timeSlots": []
+        },
+        {
+          "id": "sujud_complete_forgiveness",
+          "title": "Полная просьба о прощении в суджуде",
+          "timeSlots": []
+        },
+        {
+          "id": "between_prostrations_full",
+          "title": "Дуа между двумя земными поклонами",
+          "timeSlots": []
+        },
+        {
+          "id": "tashahhud_ibn_masud",
+          "title": "Ташаххуд Ибн Мас‘уда",
+          "timeSlots": []
+        },
+        {
+          "id": "salawat_ibrahimiyya",
+          "title": "Салават Ибрахимийя",
+          "timeSlots": []
+        },
+        {
+          "id": "salawat_abu_humayd",
+          "title": "Салават в передаче Абу Хумайда",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_sin_and_debt",
+          "title": "Защита от греха и тяжести долга",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_tawhid_forgiveness",
+          "title": "Прощение через свидетельство единобожия",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_greatest_name",
+          "title": "Обращение к Аллаху Его величайшим именем",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_mannan_paradise",
+          "title": "Просьба о Рае именами Аллаха",
+          "timeSlots": []
+        },
+        {
+          "id": "witr_qunut_hasan",
+          "title": "Кунут витра в передаче аль-Хасана",
+          "timeSlots": []
+        },
+        {
+          "id": "witr_qunut_hanafi",
+          "title": "Кунут витра, принятый в ханафитском мазхабе",
+          "timeSlots": []
+        },
+        {
+          "id": "after_witr_subhanal_malikil_quddus",
+          "title": "После завершения витра",
+          "timeSlots": []
+        },
+        {
+          "id": "four_trials_after_tashahhud",
+          "title": "Защита от четырёх великих испытаний",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "food_drink",
+      "emoji": "🍽",
+      "title": "Еда и питьё",
+      "items": [
+        {
+          "id": "before_eating",
+          "title": "Перед едой",
+          "timeSlots": []
+        },
+        {
+          "id": "after_eating_provision",
+          "title": "После еды: благодарность за дарованный удел",
+          "timeSlots": []
+        },
+        {
+          "id": "after_eating_abundant_praise",
+          "title": "После еды: обильная благословенная хвала",
+          "timeSlots": []
+        },
+        {
+          "id": "after_drinking",
+          "title": "После питья",
+          "timeSlots": []
+        },
+        {
+          "id": "after_eating",
+          "title": "После еды",
+          "timeSlots": []
+        },
+        {
+          "id": "forgot_bismillah",
+          "title": "Если забыл произнести «Бисмиллях»",
+          "timeSlots": []
+        },
+        {
+          "id": "breaking_fast",
+          "title": "При разговении",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_guests",
+          "title": "Дуа гостя за хозяев",
+          "timeSlots": []
+        },
+        {
+          "id": "after_meal_treat",
+          "title": "За того, кто накормил и напоил",
+          "timeSlots": []
+        },
+        {
+          "id": "iftar_at_host",
+          "title": "Дуа за хозяев после угощения",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "daily_purity",
+      "emoji": "🚿",
+      "title": "Повседневная жизнь и чистота",
+      "items": [
+        {
+          "id": "entering_toilet",
+          "title": "Перед входом в туалет",
+          "timeSlots": []
+        },
+        {
+          "id": "leaving_toilet",
+          "title": "После выхода из туалета",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "daily_etiquette",
+      "emoji": "🤝",
+      "title": "Повседневный этикет",
+      "items": [
+        {
+          "id": "sneezing_etiquette",
+          "title": "Что говорить при чихании",
+          "timeSlots": []
+        },
+        {
+          "id": "anger_refuge",
+          "title": "При гневе",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "communication_gatherings",
+      "emoji": "💬",
+      "title": "Общение и собрания",
+      "items": [
+        {
+          "id": "gathering_expiation",
+          "title": "Искупление ошибок собрания",
+          "timeSlots": []
+        },
+        {
+          "id": "love_for_allah_response",
+          "title": "Ответ тому, кто любит ради Аллаха",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "daily_states",
+      "emoji": "🌿",
+      "title": "Повседневные состояния",
+      "items": [
+        {
+          "id": "hearing_rooster",
+          "title": "Услышав крик петуха",
+          "timeSlots": []
+        },
+        {
+          "id": "hearing_donkey",
+          "title": "Услышав крик осла",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "emoji": "👕",
+      "title": "Одежда",
+      "items": [
+        {
+          "id": "new_clothes",
+          "title": "При надевании новой одежды",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_for_new_clothes",
+          "title": "Пожелание человеку в новой одежде",
+          "timeSlots": []
+        },
+        {
+          "id": "wearing_clothes",
+          "title": "При надевании одежды",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "home_travel",
+      "emoji": "🚶",
+      "title": "Дом и дорога",
+      "items": [
+        {
+          "id": "leaving_home",
+          "title": "Перед выходом из дома",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "entering_home",
+          "title": "При входе домой",
+          "timeSlots": []
+        },
+        {
+          "id": "before_travel",
+          "title": "Перед поездкой",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "travel_dua",
+          "title": "Дуа путешествия",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "return_from_travel",
+          "title": "При возвращении из путешествия",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "stopping_place",
+          "title": "При остановке в новом месте",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "entering_town",
+          "title": "При въезде в город или селение",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "travel_uphill_downhill",
+          "title": "При подъёме и спуске в пути",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "traveler_dua",
+          "title": "Дуа путешественника",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "returning_home",
+          "title": "При возвращении домой",
+          "timeSlots": []
+        },
+        {
+          "id": "new_home",
+          "title": "При заселении в новое место",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "emoji": "👨‍👩‍👧",
+      "title": "Семья",
+      "items": [
+        {
+          "id": "newlywed_blessing",
+          "title": "Поздравление молодожёнов",
+          "timeSlots": []
+        },
+        {
+          "id": "spouse_goodness_and_protection",
+          "title": "Просьба о благе супруга",
+          "timeSlots": []
+        },
+        {
+          "id": "before_intimacy",
+          "title": "Перед супружеской близостью",
+          "timeSlots": []
+        },
+        {
+          "id": "family_comfort_and_leadership",
+          "title": "Праведная семья и пример для богобоязненных",
+          "timeSlots": []
+        },
+        {
+          "id": "prayer_for_self_and_offspring",
+          "title": "Постоянство в намазе для себя и потомства",
+          "timeSlots": []
+        },
+        {
+          "id": "gratitude_and_offspring_righteousness",
+          "title": "Благодарность Аллаху и исправление потомства",
+          "timeSlots": []
+        },
+        {
+          "id": "submission_and_righteous_descendants",
+          "title": "Покорность Аллаху и праведное потомство",
+          "timeSlots": []
+        },
+        {
+          "id": "righteous_offspring_zakariyya",
+          "title": "Просьба Закарии о благом потомстве",
+          "timeSlots": []
+        },
+        {
+          "id": "not_left_childless",
+          "title": "Просьба не оставить без потомства",
+          "timeSlots": []
+        },
+        {
+          "id": "righteous_child_ibrahim",
+          "title": "Просьба Ибрахима о праведном ребёнке",
+          "timeSlots": []
+        },
+        {
+          "id": "children_protection_ibrahim",
+          "title": "Защита детей совершенными словами Аллаха",
+          "timeSlots": []
+        },
+        {
+          "id": "for_parents",
+          "title": "За родителей",
+          "timeSlots": []
+        },
+        {
+          "id": "for_children",
+          "title": "За детей",
+          "timeSlots": []
+        },
+        {
+          "id": "for_spouse",
+          "title": "За супругов",
+          "timeSlots": []
+        },
+        {
+          "id": "newborn",
+          "title": "При рождении ребёнка",
+          "timeSlots": []
+        },
+        {
+          "id": "for_family",
+          "title": "За семью",
+          "timeSlots": []
+        },
+        {
+          "id": "for_relatives",
+          "title": "За родственников",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "work_study",
+      "emoji": "💼",
+      "title": "Работа и учёба",
+      "items": [
+        {
+          "id": "increase_in_knowledge",
+          "title": "Просьба об увеличении знания",
+          "timeSlots": []
+        },
+        {
+          "id": "fajr_beneficial_knowledge_provision_deeds",
+          "title": "Полезное знание, благой удел и принятые дела",
+          "timeSlots": []
+        },
+        {
+          "id": "refuge_from_useless_knowledge_four",
+          "title": "Защита от четырёх духовных бед",
+          "timeSlots": []
+        },
+        {
+          "id": "wisdom_and_righteous_company",
+          "title": "Мудрость и присоединение к праведным",
+          "timeSlots": []
+        },
+        {
+          "id": "musa_ease_and_eloquence",
+          "title": "Облегчение задачи и ясность речи",
+          "timeSlots": []
+        },
+        {
+          "id": "truthful_entrance_and_exit",
+          "title": "Благой вход, благой выход и поддержка",
+          "timeSlots": []
+        },
+        {
+          "id": "make_difficulty_easy",
+          "title": "Облегчение трудного",
+          "timeSlots": []
+        },
+        {
+          "id": "before_work",
+          "title": "Перед работой",
+          "timeSlots": []
+        },
+        {
+          "id": "before_exam",
+          "title": "Перед экзаменом",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbi_zidni_ilma",
+          "title": "Просьба о знаниях",
+          "timeSlots": []
+        },
+        {
+          "id": "useful_knowledge",
+          "title": "Просьба о полезном знании",
+          "timeSlots": []
+        },
+        {
+          "id": "refuge_from_useless_knowledge",
+          "title": "Защита от бесполезного знания",
+          "timeSlots": []
+        },
+        {
+          "id": "halal_rizq_work",
+          "title": "Просьба о халяльном уделе",
+          "timeSlots": []
+        },
+        {
+          "id": "ease_in_affairs",
+          "title": "Просьба об облегчении дел",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "illness_healing",
+      "emoji": "🩺",
+      "title": "Болезнь и исцеление",
+      "items": [
+        {
+          "id": "ayyub_affliction_mercy",
+          "title": "Дуа Айюба во время испытания болезнью",
+          "timeSlots": []
+        },
+        {
+          "id": "calamity_dua",
+          "title": "При бедствии или утрате",
+          "timeSlots": []
+        },
+        {
+          "id": "healing_lord_of_mankind",
+          "title": "Исцеление от Господа людей",
+          "timeSlots": []
+        },
+        {
+          "id": "ruqyah_in_name_of_allah",
+          "title": "Рукъя именем Аллаха",
+          "timeSlots": []
+        },
+        {
+          "id": "body_pain_three_and_seven",
+          "title": "Дуа при боли в теле",
+          "timeSlots": []
+        },
+        {
+          "id": "visit_sick_healing_seven",
+          "title": "Семикратная дуа при посещении больного",
+          "timeSlots": []
+        },
+        {
+          "id": "visit_sick_no_harm_purification",
+          "title": "Утешение больного и надежда на очищение",
+          "timeSlots": []
+        },
+        {
+          "id": "healing_with_soil_and_saliva",
+          "title": "Переданная рукъя с землёй",
+          "timeSlots": []
+        },
+        {
+          "id": "refuge_from_severe_diseases",
+          "title": "Защита от тяжёлых болезней",
+          "timeSlots": []
+        },
+        {
+          "id": "fever_cooling_supplication",
+          "title": "Обращение к Аллаху при лихорадке",
+          "timeSlots": []
+        },
+        {
+          "id": "pain_in_body",
+          "title": "При боли в теле",
+          "timeSlots": []
+        },
+        {
+          "id": "healing_sick",
+          "title": "Дуа об исцелении больного",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_sick_seven_times",
+          "title": "Семикратная дуа за больного",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_sick_encouragement",
+          "title": "Слова утешения больному",
+          "timeSlots": []
+        },
+        {
+          "id": "ruqyah_for_illness",
+          "title": "Рукъя от болезни и дурного глаза",
+          "timeSlots": []
+        }
+      ],
+      "disclaimer": "Дуа и дозволенная рукъя являются формами поклонения и обращения к Аллаху. Они не заменяют медицинское обследование, не отменяют назначенное лечение и не являются основанием откладывать срочную помощь."
+    },
+    {
+      "id": "funeral_janaza",
+      "emoji": "🕯",
+      "title": "Похороны и джаназа",
+      "items": [
+        {
+          "id": "dying_person_shahada",
+          "title": "Напоминание шахады умирающему",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_living_and_dead",
+          "title": "Общая дуа джаназа-намаза",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_deceased_full",
+          "title": "Полная дуа за умершего в джаназа-намазе",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_deceased_protection",
+          "title": "Дуа о защите умершего",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_child_supplication",
+          "title": "Дуа джаназа-намаза за ребёнка",
+          "timeSlots": []
+        },
+        {
+          "id": "placing_deceased_in_grave",
+          "title": "При помещении умершего в могилу",
+          "timeSlots": []
+        },
+        {
+          "id": "after_burial_steadfastness",
+          "title": "Просьба о прощении и стойкости после погребения",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_graves",
+          "title": "Дуа при посещении кладбища",
+          "timeSlots": []
+        },
+        {
+          "id": "prophetic_condolence",
+          "title": "Пророческие слова соболезнования",
+          "timeSlots": []
+        },
+        {
+          "id": "general_condolence_prayer",
+          "title": "Краткая дуа соболезнования",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "trials",
+      "emoji": "❤️",
+      "title": "Испытания",
+      "items": [
+        {
+          "id": "distress_dua",
+          "title": "При сильной тревоге и беде",
+          "timeSlots": []
+        },
+        {
+          "id": "anxiety_and_debt",
+          "title": "От тревоги, слабости и долгов",
+          "timeSlots": []
+        },
+        {
+          "id": "calamity_dua",
+          "title": "Награда при испытании и лучшее возмещение",
+          "timeSlots": []
+        },
+        {
+          "id": "condolence_words",
+          "title": "Слова соболезнования",
+          "timeSlots": []
+        },
+        {
+          "id": "anxiety",
+          "title": "При тревоге",
+          "timeSlots": []
+        },
+        {
+          "id": "grief",
+          "title": "При печали",
+          "timeSlots": []
+        },
+        {
+          "id": "fear",
+          "title": "При страхе",
+          "timeSlots": []
+        },
+        {
+          "id": "illness",
+          "title": "При болезни",
+          "timeSlots": []
+        },
+        {
+          "id": "distress",
+          "title": "При сильном переживании",
+          "timeSlots": []
+        },
+        {
+          "id": "poverty",
+          "title": "При бедности и нужде",
+          "timeSlots": []
+        },
+        {
+          "id": "debts",
+          "title": "При долгах",
+          "timeSlots": []
+        },
+        {
+          "id": "misfortune",
+          "title": "При несчастье",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "emoji": "🌧",
+      "title": "Природные явления",
+      "items": [
+        {
+          "id": "during_rain",
+          "title": "Во время дождя",
+          "timeSlots": []
+        },
+        {
+          "id": "when_raining",
+          "title": "Когда начинается дождь",
+          "timeSlots": []
+        },
+        {
+          "id": "after_rain",
+          "title": "После дождя",
+          "timeSlots": []
+        },
+        {
+          "id": "strong_wind",
+          "title": "При сильном ветре",
+          "timeSlots": []
+        },
+        {
+          "id": "thunder_lightning",
+          "title": "При громе и молнии",
+          "timeSlots": []
+        },
+        {
+          "id": "new_moon",
+          "title": "При появлении нового месяца",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "protection",
+      "emoji": "🛡",
+      "title": "Защита",
+      "items": [
+        {
+          "id": "from_shaytan",
+          "title": "Защита от шайтана",
+          "timeSlots": []
+        },
+        {
+          "id": "from_evil_eye",
+          "title": "Защита от сглаза",
+          "timeSlots": []
+        },
+        {
+          "id": "from_sorcery",
+          "title": "Защита от колдовства",
+          "timeSlots": []
+        },
+        {
+          "id": "from_harm",
+          "title": "Защита от вреда",
+          "timeSlots": []
+        },
+        {
+          "id": "protect_children",
+          "title": "Защита детей",
+          "timeSlots": []
+        },
+        {
+          "id": "protect_property",
+          "title": "Защита имущества",
+          "timeSlots": []
+        },
+        {
+          "id": "loss_of_blessings",
+          "title": "Защита от утраты милостей и благополучия",
+          "timeSlots": []
+        },
+        {
+          "id": "severe_trials_bad_fate",
+          "title": "Защита от тяжёлого испытания и плохого исхода",
+          "timeSlots": []
+        },
+        {
+          "id": "laziness_old_age_dajjal_grave",
+          "title": "От лени, дряхлости и великих испытаний",
+          "timeSlots": []
+        },
+        {
+          "id": "debt_enemy_rejoicing",
+          "title": "От тяжести долга и злорадства врагов",
+          "timeSlots": []
+        },
+        {
+          "id": "four_trials_after_tashahhud",
+          "title": "Защита от четырёх великих испытаний",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "repentance",
+      "emoji": "🤲",
+      "title": "Покаяние",
+      "items": [
+        {
+          "id": "istighfar",
+          "title": "Истигфар",
+          "timeSlots": []
+        },
+        {
+          "id": "yunus_dua",
+          "title": "Дуа пророка Юнуса",
+          "timeSlots": []
+        },
+        {
+          "id": "forgiveness_sins",
+          "title": "Просьба о прощении грехов",
+          "timeSlots": []
+        },
+        {
+          "id": "repentance_after_mistake",
+          "title": "Покаяние после ошибки",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "rizq",
+      "emoji": "💰",
+      "title": "Ризк и благодать",
+      "items": [
+        {
+          "id": "need_for_allah_goodness",
+          "title": "Признание нужды в благе Аллаха",
+          "timeSlots": []
+        },
+        {
+          "id": "lawful_sufficiency_and_grace",
+          "title": "Достаточность дозволенным и независимость от запретного",
+          "timeSlots": []
+        },
+        {
+          "id": "halal_rizq",
+          "title": "Просьба о халяльном уделе",
+          "timeSlots": []
+        },
+        {
+          "id": "barakah",
+          "title": "Просьба о баракате",
+          "timeSlots": []
+        },
+        {
+          "id": "ease_debts",
+          "title": "Просьба об облегчении долгов",
+          "timeSlots": []
+        },
+        {
+          "id": "success_trade",
+          "title": "Просьба об успехе в торговле",
+          "timeSlots": []
+        },
+        {
+          "id": "blessing_work",
+          "title": "Просьба о благословении в работе",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "quranic_duas",
+      "emoji": "📖",
+      "title": "Дуа из Корана",
+      "items": [
+        {
+          "id": "parents_mercy",
+          "title": "Милость к родителям",
+          "timeSlots": []
+        },
+        {
+          "id": "parents_and_believers_forgiveness",
+          "title": "Прощение для себя, родителей и верующих",
+          "timeSlots": []
+        },
+        {
+          "id": "noah_parents_home_believers",
+          "title": "Дуа Нуха за родителей и верующих",
+          "timeSlots": []
+        },
+        {
+          "id": "noah_help_against_denial",
+          "title": "Дуа Нуха о помощи против отвержения",
+          "timeSlots": []
+        },
+        {
+          "id": "noah_blessed_landing",
+          "title": "Дуа Нуха о благословенном месте",
+          "timeSlots": []
+        },
+        {
+          "id": "solomon_gratitude_parents",
+          "title": "Благодарность за милости себе и родителям",
+          "timeSlots": []
+        },
+        {
+          "id": "believers_no_rancor",
+          "title": "Прощение верующих и очищение сердца",
+          "timeSlots": []
+        },
+        {
+          "id": "hearts_not_deviate",
+          "title": "Сохранение сердца после наставления",
+          "timeSlots": []
+        },
+        {
+          "id": "believers_forgiveness_mercy",
+          "title": "Вера, прощение и милость",
+          "timeSlots": []
+        },
+        {
+          "id": "steadfastness_and_victory",
+          "title": "Прощение, стойкость и помощь",
+          "timeSlots": []
+        },
+        {
+          "id": "reconcile_hearts_and_peace",
+          "title": "Примирение сердец и пути мира",
+          "timeSlots": []
+        },
+        {
+          "id": "guidance_piety_chastity_contentment",
+          "title": "Наставление, богобоязненность, целомудрие и достаточность",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_atina",
+          "title": "«Господь наш, даруй нам благо»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_ghfir_lana",
+          "title": "«Господь наш, прости нас»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbi_zidni_ilma_quran",
+          "title": "Кораническая дуа об увеличении знания",
+          "timeSlots": []
+        },
+        {
+          "id": "prophet_refuge_from_devils",
+          "title": "Прибежище от наущений шайтанов",
+          "timeSlots": []
+        },
+        {
+          "id": "prophet_judge_with_truth",
+          "title": "Суд по истине",
+          "timeSlots": []
+        },
+        {
+          "id": "isa_table_spread",
+          "title": "Просьба о трапезе с неба",
+          "timeSlots": []
+        },
+        {
+          "id": "isa_servants_forgiveness",
+          "title": "Прощение для рабов Аллаха",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbighfir_li",
+          "title": "«Господь мой, прости и помилуй»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbishrahli_sadri",
+          "title": "«Господь мой, раскрой мою грудь»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbi_inni_lima_anzalta",
+          "title": "«Господь мой, я нуждаюсь в ниспосланном Тобой благе»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_la_tuzigh",
+          "title": "«Господь наш, не уклоняй наши сердца»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_hablana",
+          "title": "«Господь наш, даруй нам отраду глаз»",
+          "timeSlots": []
+        },
+        {
+          "id": "other_quranic_duas",
+          "title": "Другие дуа из Корана",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "prophets_duas",
+      "emoji": "👤",
+      "title": "Дуа пророков",
+      "items": [
+        {
+          "id": "dua_adam",
+          "title": "Дуа Адама عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_nuh",
+          "title": "Дуа Нуха عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_ibrahim",
+          "title": "Дуа Ибрахима عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_musa",
+          "title": "Дуа Мусы عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_yunus",
+          "title": "Дуа Юнуса عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_ayyub",
+          "title": "Дуа Айюба عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_zakariya",
+          "title": "Дуа Закарии عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_isa",
+          "title": "Дуа Исы عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_muhammad",
+          "title": "Дуа Пророка Мухаммада ﷺ",
+          "timeSlots": []
+        }
+      ]
+    }
+  ]
+}

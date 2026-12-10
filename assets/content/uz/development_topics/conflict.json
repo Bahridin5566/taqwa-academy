@@ -1,0 +1,640 @@
+{
+  "lessonId": "topic_character_conflict",
+  "title": "Nizo paytidagi xulq",
+  "subtitle": "Mojaro vaqtida to‘g‘ri muomala qilish — xotirjamlikni, adolatni va so‘zlarni nazorat qilishni anglatadi; mo‘min yarashishga intiladi va g‘azabning gunohga olib kelishiga yo‘l qo‘ymaydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Ma'idah 5:8; Al-Hujurat 49:10; Fussilat 41:34",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Sunan Abu Dawud",
+      "reference": "Al-Bukhari 6114; Muslim 2609; Abu Dawud 4800",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "conflict_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "conflict_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "conflict_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam mojaroga juda tez kirishadi."
+    },
+    {
+      "id": "conflict_why_3",
+      "type": "introduction",
+      "text": "Kimdir unga yoqimsiz gap aytishi bilan u ham darhol xuddi shunday javob qaytaradi."
+    },
+    {
+      "id": "conflict_why_4",
+      "type": "introduction",
+      "text": "Bahs paytida ovozini balandlatadi, suhbatdoshining gapini bo‘ladi, har qanday yo‘l bilan g‘alaba qozonishga harakat qiladi va aytgan so‘zlarining oqibatlari haqida o‘ylamaydi."
+    },
+    {
+      "id": "conflict_why_5",
+      "type": "introduction",
+      "text": "Bahs tugaganidan keyin ham odamlarning qalbida ranj, adovat va buzilgan munosabatlar qoladi."
+    },
+    {
+      "id": "conflict_why_6",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan bunday inson do‘stlarini, odamlarning ishonchini va hurmatini yo‘qotadi."
+    },
+    {
+      "id": "conflict_why_7",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham mojarolarga duch keladi."
+    },
+    {
+      "id": "conflict_why_8",
+      "type": "introduction",
+      "text": "Ammo u o‘zini boshqara oladi."
+    },
+    {
+      "id": "conflict_why_9",
+      "type": "introduction",
+      "text": "U qo‘pollikka qo‘pollik bilan javob berishga shoshilmaydi."
+    },
+    {
+      "id": "conflict_why_10",
+      "type": "introduction",
+      "text": "Avval tinchlanadi, vaziyatni tushunishga harakat qiladi va shundan keyingina gapiradi."
+    },
+    {
+      "id": "conflict_why_11",
+      "type": "introduction",
+      "text": "Hatto o‘z haqqini himoya qilayotganida ham Shariat belgilagan chegaradan chiqmaydi."
+    },
+    {
+      "id": "conflict_why_12",
+      "type": "introduction",
+      "text": "Uning maqsadi odamni mag‘lub etish emas, balki muammoni hal qilishdir."
+    },
+    {
+      "id": "conflict_why_13",
+      "type": "introduction",
+      "text": "Agar yarashish imkoniyati bo‘lsa, u birinchi bo‘lib tinchlik sari qadam tashlaydi."
+    },
+    {
+      "id": "conflict_why_14",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan bunday inson yarashtiruvchi insonga aylanadi."
+    },
+    {
+      "id": "conflict_why_15",
+      "type": "introduction",
+      "text": "Odamlar unga ishonadilar, chunki ular uning eng qiyin vaziyatlarda ham adolat va xotirjamlikni saqlay olishini biladilar."
+    },
+    {
+      "id": "conflict_why_16",
+      "type": "introduction",
+      "text": "Qaysi biri oilasi, jamiyati va o‘zi uchun ko‘proq foyda keltiradi?"
+    },
+    {
+      "id": "conflict_why_17",
+      "type": "introduction",
+      "text": "Qaysi birining xulqi Islom ta'limotiga ko‘proq mos keladi?"
+    },
+    {
+      "id": "conflict_why_18",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "conflict_why_19",
+      "type": "introduction",
+      "text": "Aynan mojaro vaqtida to‘g‘ri muomala qila olish yetuklik, donolik va go‘zal Islomiy axloqning muhim belgilaridan biridir."
+    },
+    {
+      "id": "conflict_why_20",
+      "type": "introduction",
+      "text": "Xotirjamlikni saqlash dushmanlikning tarqalishini to‘xtatishga, birodarlikni asrashga va qalbni gunohlardan himoya qilishga yordam beradi."
+    },
+    {
+      "id": "conflict_why_21",
+      "type": "introduction",
+      "text": "Mojaro paytidagi noto‘g‘ri xulq esa g‘azab, adolatsizlik, munosabatlarning uzilishi va pushaymonlikka olib keladi."
+    },
+    {
+      "id": "conflict_why_22",
+      "type": "introduction",
+      "text": "Ko‘pincha muammo mojaroning o‘zida emas, balki insonning mojaro vaqtida o‘zini qanday tutishidadir."
+    },
+    {
+      "id": "conflict_why_23",
+      "type": "introduction",
+      "text": "Hatto jiddiy mojaro ham, agar ikki tomon ham taqvo va adolatni saqlasa, yarashuv bilan yakunlanishi mumkin."
+    },
+    {
+      "id": "conflict_why_24",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar odamlarni yarashtirishga intilganlar va ularni adolatsizlikdan qaytarganlar."
+    },
+    {
+      "id": "conflict_why_25",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "conflict_why_26",
+      "type": "introduction",
+      "text": "U zot hech qachon g‘azabning o‘zlarini adolatsizlikka boshlashiga yo‘l qo‘ymaganlar."
+    },
+    {
+      "id": "conflict_why_27",
+      "type": "introduction",
+      "text": "Eng og‘ir vaziyatlarda ham sha'nlarini, sabrlarini va adolatlarini saqlab qolganlar."
+    },
+    {
+      "id": "conflict_why_28",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni his-tuyg‘ularini boshqara oladigan, boshqalarning huquqlarini hurmat qiladigan va haqiqatdan voz kechmagan holda tinchlikka intiladigan qilib tarbiyalaydi."
+    },
+    {
+      "id": "conflict_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun mojaro vaqtida o‘zini to‘g‘ri tuta olish kuchli xarakterning belgisi ekanini;",
+        "Qur'on va Sunnat nizolarni qanday hal qilishni o‘rgatishini;",
+        "qaysi xatolar mojarolarni eng ko‘p kuchaytirishini;",
+        "qanday qilib o‘z huquqlarini Shariat chegaralaridan chiqmagan holda himoya qilishni;",
+        "qanday qilib mojaro vaqtida Allohning roziligiga olib boradigan tarzda muomala qilishni."
+      ]
+    },
+    {
+      "id": "conflict_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "conflict_main_1",
+      "type": "mainText",
+      "text": "Mojaro vaqtida to‘g‘ri muomala qilish — bu xotirjamlikni saqlash, adolatga amal qilish, so‘z va xatti-harakatlarini nazorat qilish, yarashishga intilish va g‘azabning insonni gunoh yoki adolatsizlikka olib borishiga yo‘l qo‘ymaslikdir."
+    },
+    {
+      "id": "conflict_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "conflict_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Bir qavmga bo‘lgan nafratingiz sizni adolatsizlik qilishga undamasin. Adolatli bo‘linglar. Bu taqvoga yaqinroqdir.\"\n\"Al-Moida\" surasi, 5:8."
+    },
+    {
+      "id": "conflict_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHatto mojaro vaqtida ham mo‘min adolatni saqlashi shart. Dushmanlik adolatsizlik qilishga haqq bermaydi."
+    },
+    {
+      "id": "conflict_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, mo‘minlar birodardir. Bas, birodarlaringizning orasini isloh qiling va Allohdan qo‘rqinglar, shoyad sizlarga rahm qilinsa.\"\n\"Al-Hujurot\" surasi, 49:10."
+    },
+    {
+      "id": "conflict_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nIslom mojarolarni kuchaytirishga emas, balki yarashish yo‘llarini izlashga undaydi."
+    },
+    {
+      "id": "conflict_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Yaxshilik bilan yomonlik teng bo‘lmaydi. Yomonlikni eng yaxshi yo‘l bilan qaytaring. Shunda siz bilan o‘rtasida adovat bo‘lgan kishi go‘yo yaqin do‘st bo‘lib qoladi.\"\n\"Fussilat\" surasi, 41:34."
+    },
+    {
+      "id": "conflict_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nYaxshi muomala va go‘zal axloq dushmanlikni do‘stlikka aylantirishi mumkin."
+    },
+    {
+      "id": "conflict_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "conflict_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kuchli odam boshqalarni kurashda yengadigan kishi emas. Haqiqiy kuchli odam g‘azab paytida o‘zini boshqara oladigan kishidir.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", hadis №6114.\nImom Muslim, \"Sahih\", hadis №2609."
+    },
+    {
+      "id": "conflict_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHaqiqiy kuch jismoniy ustunlikda emas, balki mojaro paytida o‘zini boshqara olishdadir."
+    },
+    {
+      "id": "conflict_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Amr رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Men jannatning chekkasidagi uyni, hatto o‘zi haq bo‘lsa ham, bahsni tark etgan kishiga kafolatlayman.\"\nRivoyat qilgan:\nImom Abu Dovud, \"Sunan\", hadis №4800."
+    },
+    {
+      "id": "conflict_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHar bir bahsni davom ettirish kerak emas. Ba'zan Allohning roziligi uchun foydasiz tortishuvni tark etish kuch, donolik va yuksak axloq belgisidir."
+    },
+    {
+      "id": "conflict_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "conflict_companion_1",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abu Tolib رضي الله عنه aytganlar:\n\"Agar sen bilan birodaring o‘rtasida kelishmovchilik yuz bersa, keyinchalik afsuslanadigan biror so‘zni aytma, hatto o‘zingni haq deb bilsang ham.\"\nManba:\nBu ma'no Ali رضي الله عنهning nasihatlariga asoslangan holda Islom axloqi va hikmati haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "conflict_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar g‘azab bilan aytilgan so‘zlar yillar davomida munosabatlarni buzishi mumkinligini yaxshi tushunganlar. Shuning uchun ular bahs vaqtida ham o‘zlarini boshqarishga harakat qilganlar."
+    },
+    {
+      "id": "conflict_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Mo‘min haqorat qiluvchi, la'natlovchi, fahsh so‘zlovchi va qo‘pol bo‘lmaydi.\"\nManba:\nBu ma'no sahobalarning Rasululloh ﷺ Sunnatlariga mos keladigan nasihatlariga asoslangan."
+    },
+    {
+      "id": "conflict_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nHatto mojaro vaqtida ham go‘zal axloq yo‘qolmasligi kerak. Musulmon o‘zini haqorat va qo‘pollik darajasiga tushirmaydi."
+    },
+    {
+      "id": "conflict_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "conflict_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn Taymiyya رحمه الله yozganlar:"
+    },
+    {
+      "id": "conflict_scholars_2",
+      "type": "quote",
+      "text": "\"Kamdan-kam hollarda ikki kishi Alloh uchun bahslashib, keyin ulardan biri ikkinchisiga ataylab zulm qiladi. Odatda zulm inson o‘z havoyi nafsiga ergashganida paydo bo‘ladi.\""
+    },
+    {
+      "id": "conflict_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Majmu' al-Fatovo\".*"
+    },
+    {
+      "id": "conflict_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar mojarolarning aksariyati haqiqatni izlashdan emas, balki hissiyot va kibrga ergashishdan kelib chiqishini eslatadi."
+    },
+    {
+      "id": "conflict_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "conflict_scholars_6",
+      "type": "quote",
+      "text": "\"Go‘zal axloq eng ko‘p inson g‘azab vaqtida o‘zini boshqara olganida namoyon bo‘ladi.\""
+    },
+    {
+      "id": "conflict_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Madarij as-Salikin\".*"
+    },
+    {
+      "id": "conflict_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar insonning haqiqiy fe'l-atvori aynan og‘ir vaziyatlarda namoyon bo‘lishini ko‘rsatadi."
+    },
+    {
+      "id": "conflict_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "conflict_simple_1",
+      "type": "mainText",
+      "text": "Islomda mojaroning o‘zi maqsad emas."
+    },
+    {
+      "id": "conflict_simple_2",
+      "type": "mainText",
+      "text": "Mo‘minning maqsadi har qanday yo‘l bilan g‘alaba qozonish emas, balki adolatli va tinch yechim topishdir."
+    },
+    {
+      "id": "conflict_simple_3",
+      "type": "mainText",
+      "text": "Shuning uchun duo, sabr, adolat va o‘zini boshqarish o‘z ustunligini isbotlash istagidan muhimroqdir."
+    },
+    {
+      "id": "conflict_simple_4",
+      "type": "mainText",
+      "text": "Mojaro vaqtida inson ayniqsa sinovdan o‘tadi."
+    },
+    {
+      "id": "conflict_simple_5",
+      "type": "mainText",
+      "text": "Aynan shunday paytda uning haqiqiy fe'l-atvori namoyon bo‘ladi."
+    },
+    {
+      "id": "conflict_simple_6",
+      "type": "mainText",
+      "text": "Hamma narsa yaxshi bo‘lganida xotirjam bo‘lish oson."
+    },
+    {
+      "id": "conflict_simple_7",
+      "type": "mainText",
+      "text": "Ammo inson ranjitilganda, nohaq ayblanganda yoki g‘azablantirilganda olijanob xulqni saqlash ancha qiyin."
+    },
+    {
+      "id": "conflict_simple_8",
+      "type": "mainText",
+      "text": "Islom o‘rgatadiki, inson o‘z haqqini himoya qilayotganida ham ruxsat etilgan chegaralardan chiqmasligi kerak."
+    },
+    {
+      "id": "conflict_simple_9",
+      "type": "mainText",
+      "text": "Yolg‘onga yolg‘on bilan, haqoratga haqorat bilan yoki adolatsizlikka adolatsizlik bilan javob berish mumkin emas."
+    },
+    {
+      "id": "conflict_simple_10",
+      "type": "mainText",
+      "text": "Mojaro vaqtidagi to‘g‘ri muomala quyidagilarni o‘z ichiga oladi:"
+    },
+    {
+      "id": "conflict_simple_11",
+      "type": "mainText",
+      "text": "xotirjamlik;"
+    },
+    {
+      "id": "conflict_simple_12",
+      "type": "mainText",
+      "text": "sabr;"
+    },
+    {
+      "id": "conflict_simple_13",
+      "type": "mainText",
+      "text": "adolat;"
+    },
+    {
+      "id": "conflict_simple_14",
+      "type": "mainText",
+      "text": "suhbatdoshga hurmat;"
+    },
+    {
+      "id": "conflict_simple_15",
+      "type": "mainText",
+      "text": "so‘zlarni nazorat qilish;"
+    },
+    {
+      "id": "conflict_simple_16",
+      "type": "mainText",
+      "text": "yarashishga intilish;"
+    },
+    {
+      "id": "conflict_simple_17",
+      "type": "mainText",
+      "text": "agar haqiqatan ham xato qilgan bo‘lsa, uni tan olishga tayyorlik."
+    },
+    {
+      "id": "conflict_simple_18",
+      "type": "mainText",
+      "text": "Noto‘g‘ri muomala turli ko‘rinishlarda namoyon bo‘ladi:"
+    },
+    {
+      "id": "conflict_simple_19",
+      "type": "mainText",
+      "text": "tez jahli chiqish;"
+    },
+    {
+      "id": "conflict_simple_20",
+      "type": "mainText",
+      "text": "ovozni balandlatish;"
+    },
+    {
+      "id": "conflict_simple_21",
+      "type": "mainText",
+      "text": "o‘zaro haqoratlash;"
+    },
+    {
+      "id": "conflict_simple_22",
+      "type": "mainText",
+      "text": "yolg‘on ayblovlar;"
+    },
+    {
+      "id": "conflict_simple_23",
+      "type": "mainText",
+      "text": "qarshi tomonni kamsitishga urinish;"
+    },
+    {
+      "id": "conflict_simple_24",
+      "type": "mainText",
+      "text": "qasos olish;"
+    },
+    {
+      "id": "conflict_simple_25",
+      "type": "mainText",
+      "text": "o‘jarlik;"
+    },
+    {
+      "id": "conflict_simple_26",
+      "type": "mainText",
+      "text": "tinch yechim izlashdan bosh tortish."
+    },
+    {
+      "id": "conflict_simple_27",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "conflict_simple_28",
+      "type": "mainText",
+      "text": "g‘azabini jilovlaydi;"
+    },
+    {
+      "id": "conflict_simple_29",
+      "type": "mainText",
+      "text": "faqat haqiqatni gapiradi;"
+    },
+    {
+      "id": "conflict_simple_30",
+      "type": "mainText",
+      "text": "boshqalarning huquqlarini buzmaydi;"
+    },
+    {
+      "id": "conflict_simple_31",
+      "type": "mainText",
+      "text": "adolatga intiladi;"
+    },
+    {
+      "id": "conflict_simple_32",
+      "type": "mainText",
+      "text": "imkon bo‘lsa, yarashishni tanlaydi;"
+    },
+    {
+      "id": "conflict_simple_33",
+      "type": "mainText",
+      "text": "go‘zal axloqni saqlash uchun Allohdan yordam so‘raydi."
+    },
+    {
+      "id": "conflict_simple_34",
+      "type": "mainText",
+      "text": "Mojaro vaqtidagi haqiqiy g‘alaba boshqa insonni mag‘lub etish emas."
+    },
+    {
+      "id": "conflict_simple_35",
+      "type": "mainText",
+      "text": "Haqiqiy g‘alaba — o‘z nafsini yengishdir."
+    },
+    {
+      "id": "conflict_simple_36",
+      "type": "mainText",
+      "text": "Olovni tasavvur qiling."
+    },
+    {
+      "id": "conflict_simple_37",
+      "type": "mainText",
+      "text": "Agar unga yog‘ quysa, alangasi yanada kuchayadi."
+    },
+    {
+      "id": "conflict_simple_38",
+      "type": "mainText",
+      "text": "Ammo yog‘ quyishni to‘xtatsangiz, olov asta-sekin o‘chadi."
+    },
+    {
+      "id": "conflict_simple_39",
+      "type": "mainText",
+      "text": "Mojaro ham xuddi shunday."
+    },
+    {
+      "id": "conflict_simple_40",
+      "type": "mainText",
+      "text": "Har bir qo‘pol so‘z, baqiriq yoki haqorat uni yanada kuchaytiradi."
+    },
+    {
+      "id": "conflict_simple_41",
+      "type": "mainText",
+      "text": "Xotirjamlik, sabr va hurmat esa uning so‘nishiga yordam beradi."
+    },
+    {
+      "id": "conflict_simple_42",
+      "type": "mainText",
+      "text": "Ko‘pincha munosabatlarni mojaroning o‘zi emas, balki odamlarning mojaro vaqtidagi xulqi buzadi."
+    },
+    {
+      "id": "conflict_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "conflict_life_examples",
+      "type": "list",
+      "items": [
+        "Ammo yog‘ quyishni to‘xtatsangiz, olov asta-sekin o‘chadi.",
+        "Xotirjamlik, sabr va hurmat esa uning so‘nishiga yordam beradi.",
+        "Ko‘pincha munosabatlarni mojaroning o‘zi emas, balki odamlarning mojaro vaqtidagi xulqi buzadi."
+      ]
+    },
+    {
+      "id": "conflict_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "conflict_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Agar meni haqorat qilishsa, men ham shunday javob berishim kerak.\" Bunday javob mojaroni yanada kuchaytiradi. Mo‘min o‘z sha'nini saqlaydi va gunohga gunoh bilan javob bermaydi."
+    },
+    {
+      "id": "conflict_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Eng muhimi — bahsda g‘alaba qozonish.\" Musulmonning maqsadi insonni yengish emas. Maqsad adolatga erishish va birodarlikni saqlashdir."
+    },
+    {
+      "id": "conflict_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"G‘azablanganda xohlagan gapimni aytishim mumkin.\" G‘azab bilan aytilgan so‘zlar ko‘pincha pushaymonlikka sabab bo‘ladi. Gapirishdan oldin avval tinchlanish yaxshiroq."
+    },
+    {
+      "id": "conflict_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Agar yarashish uchun birinchi bo‘lib men qadam qo‘ysam, bu zaiflik belgisi bo‘ladi.\" Aksincha, tinchlik sari birinchi qadamni kuchli inson tashlaydi. Buning uchun adovatni davom ettirishdan ko‘ra ko‘proq jasorat kerak."
+    },
+    {
+      "id": "conflict_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "conflict_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Mojaro vaqtida o‘zimni boshqara olamanmi?",
+        "Bahs paytida ovozimni balandlatmaymanmi?",
+        "Keyin afsuslanadigan so‘zlarni aytmaymanmi?",
+        "Muammoni hal qilishni xohlaymanmi yoki faqat g‘alaba qozonishni?",
+        "Allohning roziligi uchun yarashishga birinchi bo‘lib qadam tashlashga tayyormanmi?"
+      ]
+    },
+    {
+      "id": "conflict_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "conflict_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Agar mojaro yuzaga kelsa, javob berishdan oldin bir oz to‘xtang va o‘zingizdan so‘rang: \"Mening so‘zlarim muammoni hal qiladimi yoki uni yanada kuchaytiradimi?\"",
+        "Hech bo‘lmaganda bir marta, suhbatdoshingiz noto‘g‘ri muomala qilayotgan bo‘lsa ham, qo‘pol javob berishdan ongli ravishda tiyiling.",
+        "Har kuni kechqurun ilovaga xotirjamlikni saqlaganingiz, keraksiz bahsdan qochganingiz yoki yarashish yo‘lida qadam qo‘yganingiz haqidagi bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "conflict_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "conflict_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Mojaro vaqtida to‘g‘ri muomala qilish — bu eng qiyin vaziyatlarda ham xotirjamlikni, adolatni va go‘zal axloqni saqlashdir.",
+        "Islom g‘azabning insonni adolatsizlikka, haqoratga yoki boshqalarning huquqlarini buzishga olib borishiga yo‘l qo‘ymaydi.",
+        "Haqiqiy kuch boshqani baqirib yengishda yoki kamsitishda emas, balki o‘z nafsini boshqara olishdadir.",
+        "Mo‘min har qanday narxda g‘alaba qozonishga emas, balki adolatli yechim topishga va birodarlikni saqlashga intiladi.",
+        "Rasululloh ﷺ o‘zlariga ozor bergan insonlar bilan ham sabr, o‘zini boshqarish va yarashishga intilishning eng go‘zal namunasini ko‘rsatganlar.",
+        "Inson Allohning roziligi uchun g‘azabini boshqarishni, adolatni saqlashni, yaxshi so‘zlarni tanlashni va tinchlikka intilishni qanchalik o‘rgansa, uning axloqi shunchalik mustahkam bo‘ladi, odamlarning ishonchi ortadi va u Allohning rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

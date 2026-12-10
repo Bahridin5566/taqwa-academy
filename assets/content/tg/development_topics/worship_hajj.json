@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_hajj",
+  "title": "Ҳаҷ ва маъноҳои асосии он",
+  "subtitle": "Ҳаҷ зиёрати фарзии Хонаи Аллоҳ барои шахси дорои шартҳои тавоноӣ аст. Аллоҳ фарзияти онро барои тавоно баён кард (Оли Имрон, 3:97) ва дар ҳаҷ аз гуноҳу ҷанҷол манъ намуд (Ал-Бақара, 2:197).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_hajj_1",
+      "type": "introduction",
+      "text": "Ҳаҷ зиёрати фарзии Хонаи Аллоҳ барои шахси дорои шартҳои тавоноӣ аст. Аллоҳ фарзияти онро барои тавоно баён кард (Оли Имрон, 3:97) ва дар ҳаҷ аз гуноҳу ҷанҷол манъ намуд (Ал-Бақара, 2:197)."
+    },
+    {
+      "id": "worship_hajj_2",
+      "type": "mainText",
+      "text": "Иҳром фурӯтанӣ, талбия ҷавоб ба даъват, тавоф марказияти ибодат ва Арафот дуову ёди охиратро меомӯзонад. Ин маъноҳо ҷойи қоидаҳои дақиқро намегиранд. Саломатӣ, амният, қарз, оила ва сафари қонунӣ бо олими ҳанафӣ ва мутахассис санҷида мешаванд."
+    }
+  ]
+}

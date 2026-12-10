@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_salah_mistakes",
+  "title": "Common Mistakes Concerning Salah",
+  "subtitle": "Mistakes occur before, during, and after prayer: incorrect timing, neglected purification, rushing, lack of stillness, obsessive repetition, or judging others. The Prophet ﷺ taught the person who prayed badly to attain stillness in each posture (Sahih al-Bukhari, no. 757; Sahih Muslim, no. 397).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_salah_mistakes_1",
+      "type": "section",
+      "title": "Common Mistakes Concerning Salah"
+    },
+    {
+      "id": "worship_salah_mistakes_2",
+      "type": "introduction",
+      "text": "Mistakes occur before, during, and after prayer: incorrect timing, neglected purification, rushing, lack of stillness, obsessive repetition, or judging others. The Prophet ﷺ taught the person who prayed badly to attain stillness in each posture (Sahih al-Bukhari, no. 757; Sahih Muslim, no. 397)."
+    },
+    {
+      "id": "worship_salah_mistakes_3",
+      "type": "mainText",
+      "text": "Not every error has one consequence. Sujud al-sahw, repetition, and make-up rules require Hanafi review. Learn with a teacher and correct one verified error at a time."
+    }
+  ]
+}

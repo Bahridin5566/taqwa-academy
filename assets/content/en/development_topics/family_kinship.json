@@ -1,0 +1,758 @@
+{
+  "lessonId": "topic_family_kinship",
+  "title": "Maintaining Family Ties",
+  "subtitle": "Almost everyone enjoys talking about family, but not everyone knows how to build proper relationships with their relatives. Some people completely neglect their relatives and remember them only during holidays or when problems arise. Others, on the contrary, believe that for the sake of their relatives they must tolerate every form of injustice, remain silent in the face of abuse, agree to sinful acts, or completely give up their own legitimate rights. Some also confuse Islam with local customs and begin to regard as obligatory what Allah has never made obligatory.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-20"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "family_kinship_1",
+      "type": "section",
+      "title": "Maintaining Family Ties"
+    },
+    {
+      "id": "family_kinship_2",
+      "type": "section",
+      "title": "Why Is This Topic Important?"
+    },
+    {
+      "id": "family_kinship_3",
+      "type": "introduction",
+      "text": "Almost everyone enjoys talking about family, but not everyone knows how to build proper relationships with their relatives. Some people completely neglect their relatives and remember them only during holidays or when problems arise. Others, on the contrary, believe that for the sake of their relatives they must tolerate every form of injustice, remain silent in the face of abuse, agree to sinful acts, or completely give up their own legitimate rights. Some also confuse Islam with local customs and begin to regard as obligatory what Allah has never made obligatory."
+    },
+    {
+      "id": "family_kinship_4",
+      "type": "introduction",
+      "text": "Islam teaches a different path—the path of justice, mercy, and taqwa (God-consciousness)."
+    },
+    {
+      "id": "family_kinship_5",
+      "type": "introduction",
+      "text": "Maintaining family ties (silat ar-rahim) is one of the greatest acts of worship. It purifies the heart from arrogance, selfishness, and indifference, strengthens families and societies, and helps a person attain the pleasure of their Lord."
+    },
+    {
+      "id": "family_kinship_6",
+      "type": "introduction",
+      "text": "However, this duty must be fulfilled correctly, according to the Qur'an and the Sunnah—not merely according to cultural traditions."
+    },
+    {
+      "id": "family_kinship_7",
+      "type": "section",
+      "title": "What Does Maintaining Family Ties Mean?"
+    },
+    {
+      "id": "family_kinship_8",
+      "type": "mainText",
+      "text": "Maintaining family ties means striving to preserve lawful relationships with one's relatives for the sake of Allah by showing them kindness, respect, assistance, care, justice, and mercy to the extent that one's circumstances and abilities allow."
+    },
+    {
+      "id": "family_kinship_9",
+      "type": "mainText",
+      "text": "It is not limited to financial support."
+    },
+    {
+      "id": "family_kinship_10",
+      "type": "mainText",
+      "text": "Sometimes maintaining family ties is expressed through a kind word."
+    },
+    {
+      "id": "family_kinship_11",
+      "type": "mainText",
+      "text": "Sometimes through a phone call."
+    },
+    {
+      "id": "family_kinship_12",
+      "type": "mainText",
+      "text": "Sometimes through a visit."
+    },
+    {
+      "id": "family_kinship_13",
+      "type": "mainText",
+      "text": "Sometimes by helping during illness or hardship."
+    },
+    {
+      "id": "family_kinship_14",
+      "type": "mainText",
+      "text": "Sometimes through sincere du'a."
+    },
+    {
+      "id": "family_kinship_15",
+      "type": "mainText",
+      "text": "Sometimes by forgiving old grievances."
+    },
+    {
+      "id": "family_kinship_16",
+      "type": "mainText",
+      "text": "The important thing is that a person does not sever family ties without a valid reason and does not respond to wrongdoing with injustice."
+    },
+    {
+      "id": "family_kinship_17",
+      "type": "section",
+      "title": "Who Is Included Among One's Relatives?"
+    },
+    {
+      "id": "family_kinship_18",
+      "type": "mainText",
+      "text": "First and foremost are parents, children, brothers, sisters, grandparents, grandchildren, uncles, aunts, nephews, nieces, and other blood relatives."
+    },
+    {
+      "id": "family_kinship_19",
+      "type": "mainText",
+      "text": "The rights and responsibilities owed to them are not all the same. After the rights of Allah, the greatest rights belong to one's parents. After them, maintaining good relations with other close relatives carries great importance."
+    },
+    {
+      "id": "family_kinship_20",
+      "type": "mainText",
+      "text": "Islam also encourages maintaining good relations with one's in-laws, although their rights differ from those of blood relatives."
+    },
+    {
+      "id": "family_kinship_21",
+      "type": "mainText",
+      "text": "The closer the family relationship, the greater the responsibility to show care and kindness."
+    },
+    {
+      "id": "family_kinship_22",
+      "type": "section",
+      "title": "Maintaining Family Ties Does Not Mean Having No Boundaries"
+    },
+    {
+      "id": "family_kinship_23",
+      "type": "mainText",
+      "text": "Some people think:"
+    },
+    {
+      "id": "family_kinship_24",
+      "type": "mainText",
+      "text": "\"If my relative treats me unjustly, I must endure everything.\""
+    },
+    {
+      "id": "family_kinship_25",
+      "type": "mainText",
+      "text": "Or:"
+    },
+    {
+      "id": "family_kinship_26",
+      "type": "mainText",
+      "text": "\"If my relative asks me to commit a sin, I must obey.\""
+    },
+    {
+      "id": "family_kinship_27",
+      "type": "mainText",
+      "text": "Or:"
+    },
+    {
+      "id": "family_kinship_28",
+      "type": "mainText",
+      "text": "\"If my relative constantly humiliates me or harms my family, I am obligated to continue having close contact with them.\""
+    },
+    {
+      "id": "family_kinship_29",
+      "type": "mainText",
+      "text": "This is an incorrect understanding."
+    },
+    {
+      "id": "family_kinship_30",
+      "type": "mainText",
+      "text": "Islam forbids obeying any created being when such obedience involves disobedience to the Creator."
+    },
+    {
+      "id": "family_kinship_31",
+      "type": "mainText",
+      "text": "Likewise, Islam does not require a person to place themselves in danger willingly or to enable the continuation of injustice."
+    },
+    {
+      "id": "family_kinship_32",
+      "type": "mainText",
+      "text": "Maintaining family ties does not always mean constant visits, living together, revealing personal information, or remaining in a dangerous environment."
+    },
+    {
+      "id": "family_kinship_33",
+      "type": "mainText",
+      "text": "Sometimes family ties can be maintained through less frequent communication, written messages, sending assistance through others, offering greetings on special occasions, making du'a, or using other safe forms of communication."
+    },
+    {
+      "id": "family_kinship_34",
+      "type": "mainText",
+      "text": "If there is abuse, serious threats, severe family conflict, or legal, medical, or psychological problems, one should consult a trustworthy Islamic scholar as well as an appropriately qualified professional. Protecting one's own safety and the safety of one's family does not contradict maintaining family ties."
+    },
+    {
+      "id": "family_kinship_35",
+      "type": "section",
+      "title": "Where Does Religion End and Custom Begin?"
+    },
+    {
+      "id": "family_kinship_36",
+      "type": "mainText",
+      "text": "Many societies have family traditions. Some of them are good and consistent with Islam, while others contradict it."
+    },
+    {
+      "id": "family_kinship_37",
+      "type": "mainText",
+      "text": "For example, respecting elders, helping one another, and showing hospitality are noble qualities."
+    },
+    {
+      "id": "family_kinship_38",
+      "type": "mainText",
+      "text": "However, people sometimes begin to treat as religious obligations things that Allah has never made obligatory."
+    },
+    {
+      "id": "family_kinship_39",
+      "type": "mainText",
+      "text": "For example, they may insist that a person must attend every family gathering regardless of circumstances, borrow money to buy expensive gifts, participate in prohibited mixed gatherings, support the injustice of relatives simply because they are family, or conceal obvious wrongdoing to preserve the family's reputation."
+    },
+    {
+      "id": "family_kinship_40",
+      "type": "mainText",
+      "text": "Islam does not require such things."
+    },
+    {
+      "id": "family_kinship_41",
+      "type": "mainText",
+      "text": "Every custom should be evaluated according to the Qur'an and the Sunnah."
+    },
+    {
+      "id": "family_kinship_42",
+      "type": "mainText",
+      "text": "If a custom promotes good and does not contradict Islam, it may be maintained."
+    },
+    {
+      "id": "family_kinship_43",
+      "type": "mainText",
+      "text": "But if it contradicts the commands of Allah, a Muslim leaves it with wisdom, respect, and good character."
+    },
+    {
+      "id": "family_kinship_44",
+      "type": "section",
+      "title": "Why Does Maintaining Family Ties Strengthen Faith?"
+    },
+    {
+      "id": "family_kinship_45",
+      "type": "mainText",
+      "text": "It is easy for a person to be kind to those who treat them kindly."
+    },
+    {
+      "id": "family_kinship_46",
+      "type": "mainText",
+      "text": "The real test begins when relatives forget them, hurt them, show no gratitude, or even cause them pain."
+    },
+    {
+      "id": "family_kinship_47",
+      "type": "mainText",
+      "text": "It is precisely in such situations that sincerity of intention, patience, humility, and hope for Allah's reward become evident."
+    },
+    {
+      "id": "family_kinship_48",
+      "type": "mainText",
+      "text": "When a person maintains family ties seeking Allah's pleasure rather than people's praise or personal benefit, their heart becomes softer, arrogance diminishes, the desire to keep score disappears, and taqwa increases."
+    },
+    {
+      "id": "family_kinship_49",
+      "type": "mainText",
+      "text": "For this reason, maintaining family ties is not only about caring for one's family—it is also a continual effort to refine one's own heart."
+    },
+    {
+      "id": "family_kinship_50",
+      "type": "section",
+      "title": "What Does the Qur'an Say?"
+    },
+    {
+      "id": "family_kinship_51",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"...And fear Allah, in whose name you ask one another, and do not sever the ties of kinship. Indeed, Allah is ever Watchful over you.\"\n(Surah An-Nisa, 4:1)",
+      "_closed": true
+    },
+    {
+      "id": "family_kinship_52",
+      "type": "mainText",
+      "text": "This verse reminds us that fulfilling the rights of relatives is closely connected to taqwa. Violating those rights is not merely a family issue—it is also a matter of one's relationship with their Lord."
+    },
+    {
+      "id": "family_kinship_53",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Those who join together what Allah has commanded to be joined, fear their Lord, and dread the terrible reckoning.\"\n(Surah Ar-Ra'd, 13:21)",
+      "_closed": true
+    },
+    {
+      "id": "family_kinship_54",
+      "type": "mainText",
+      "text": "The scholars explained that one of the greatest examples of what this verse refers to is maintaining family ties alongside fulfilling one's other obligations to Allah."
+    },
+    {
+      "id": "family_kinship_55",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Would you then, if you were given authority, spread corruption throughout the land and sever your ties of kinship? Those are the ones whom Allah has cursed, making them deaf and blinding their sight.\"\n(Surah Muhammad, 47:22–23)",
+      "_closed": true
+    },
+    {
+      "id": "family_kinship_56",
+      "type": "mainText",
+      "text": "These verses demonstrate how serious the deliberate severing of family ties is in the sight of Allah."
+    },
+    {
+      "id": "family_kinship_57",
+      "type": "section",
+      "title": "What Did the Messenger of Allah ﷺ Say?"
+    },
+    {
+      "id": "family_kinship_58",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ said:\n\"Whoever would like his provision to be increased and his lifespan to be extended, let him maintain family ties.\"\nSahih al-Bukhari (5986); Sahih Muslim (2557).",
+      "_closed": true
+    },
+    {
+      "id": "family_kinship_59",
+      "type": "mainText",
+      "text": "The scholars explained that this blessing may appear as an increase in provision or as barakah in one's life, time, and righteous deeds, by the will of Allah."
+    },
+    {
+      "id": "family_kinship_60",
+      "type": "hadithEvidence",
+      "text": "The Prophet ﷺ also said:\n\"The one who severs family ties will not enter Paradise.\"\nSahih al-Bukhari (5984); Sahih Muslim (2556).",
+      "_closed": true
+    },
+    {
+      "id": "family_kinship_61",
+      "type": "mainText",
+      "text": "This severe warning highlights the danger of deliberately and persistently severing family ties without a valid excuse."
+    },
+    {
+      "id": "family_kinship_62",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ also said:\n\"The one who truly maintains family ties is not the one who merely reciprocates kindness. Rather, the one who truly maintains family ties is the one who restores them when they have been severed.\"\nSahih al-Bukhari (5991).",
+      "_closed": true
+    },
+    {
+      "id": "family_kinship_63",
+      "type": "mainText",
+      "text": "This hadith teaches a very important principle: good character is not shown only when people treat us well, but when we continue to do what is right for the sake of Allah even after being wronged, as far as possible without committing sin or treating ourselves or others unjustly."
+    },
+    {
+      "id": "family_kinship_64",
+      "type": "mainText",
+      "text": "Maintaining family ties is a path of mercy, wisdom, and justice. Islam neither requires unlimited tolerance of wrongdoing nor allows sin to be justified in the name of family rights. Rather, it calls people to bring hearts together wherever possible, uphold the rights of every individual, and seek the pleasure of Allah while maintaining wise boundaries, good character, and sincere intentions."
+    },
+    {
+      "id": "family_kinship_65",
+      "type": "section",
+      "title": "How Did the Messenger of Allah ﷺ Approach This?"
+    },
+    {
+      "id": "family_kinship_66",
+      "type": "mainText",
+      "text": "The life of the Messenger of Allah ﷺ demonstrates that maintaining family ties is founded upon mercy, patience, justice, and sincerity toward Allah."
+    },
+    {
+      "id": "family_kinship_67",
+      "type": "mainText",
+      "text": "Even when many of his relatives rejected his message, mocked him, or caused him harm, he never called for treating them unjustly, nor did he turn family disagreements into a reason for revenge."
+    },
+    {
+      "id": "family_kinship_68",
+      "type": "mainText",
+      "text": "One of the best-known examples is his relationship with his uncle Abu Talib. Although Abu Talib did not accept Islam, the Prophet ﷺ continued to treat him with respect and gratitude for the protection he had given him during his lifetime. This shows that good treatment of relatives does not depend solely on whether relationships are easy."
+    },
+    {
+      "id": "family_kinship_69",
+      "type": "mainText",
+      "text": "At the same time, the Prophet ﷺ never agreed to commit a sin for the sake of preserving family peace. When his relatives and tribesmen offered to end the conflict if he abandoned his call to tawhid, he refused to compromise in matters of religion."
+    },
+    {
+      "id": "family_kinship_70",
+      "type": "mainText",
+      "text": "Thus, Islam teaches us to maintain good relations with our relatives while remaining firm regarding what is lawful and unlawful."
+    },
+    {
+      "id": "family_kinship_71",
+      "type": "section",
+      "title": "How Did His Family and the Companions Act?"
+    },
+    {
+      "id": "family_kinship_72",
+      "type": "mainText",
+      "text": "The Companions understood that maintaining family ties is an act of worship devoted to Allah, not merely a response to being treated well."
+    },
+    {
+      "id": "family_kinship_73",
+      "type": "mainText",
+      "text": "One of the most well-known examples is the case of Abu Bakr as-Siddiq رضي الله عنه."
+    },
+    {
+      "id": "family_kinship_74",
+      "type": "mainText",
+      "text": "After the incident involving the false accusation against the Mother of the Believers, Aishah رضي الله عنها, Abu Bakr swore that he would no longer provide financial support to his relative Mistah ibn Uthathah, who had participated in spreading those accusations."
+    },
+    {
+      "id": "family_kinship_75",
+      "type": "mainText",
+      "text": "Then Allah revealed:"
+    },
+    {
+      "id": "family_kinship_76",
+      "type": "mainText",
+      "text": "\"Let not those of virtue and wealth among you swear not to give to their relatives, the needy, and those who emigrated in the cause of Allah. Let them pardon and overlook. Do you not love that Allah should forgive you? And Allah is All-Forgiving, Most Merciful.\""
+    },
+    {
+      "id": "family_kinship_77",
+      "type": "mainText",
+      "text": "(Surah An-Nur, 24:22)"
+    },
+    {
+      "id": "family_kinship_78",
+      "type": "mainText",
+      "text": "After this verse was revealed, Abu Bakr رضي الله عنه said that he desired Allah's forgiveness and resumed supporting his relative."
+    },
+    {
+      "id": "family_kinship_79",
+      "type": "mainText",
+      "text": "This incident demonstrates that even after experiencing deep hurt, a Muslim should strive to forgive and preserve lawful forms of family connection, provided that doing so does not support sin or injustice."
+    },
+    {
+      "id": "family_kinship_80",
+      "type": "section",
+      "title": "How Did the Scholars Explain This?"
+    },
+    {
+      "id": "family_kinship_81",
+      "type": "mainText",
+      "text": "Scholars throughout the generations have explained that maintaining family ties does not take one single obligatory form for every person."
+    },
+    {
+      "id": "family_kinship_82",
+      "type": "mainText",
+      "text": "Its expression varies according to the degree of kinship, a person's abilities, local circumstances, and the specific situation."
+    },
+    {
+      "id": "family_kinship_83",
+      "type": "mainText",
+      "text": "For some relatives, frequent personal visits are appropriate."
+    },
+    {
+      "id": "family_kinship_84",
+      "type": "mainText",
+      "text": "For others, a telephone call."
+    },
+    {
+      "id": "family_kinship_85",
+      "type": "mainText",
+      "text": "For others, regular financial support."
+    },
+    {
+      "id": "family_kinship_86",
+      "type": "mainText",
+      "text": "For still others, congratulations on special occasions, visiting during illness, helping in times of hardship, or offering sincere du'a."
+    },
+    {
+      "id": "family_kinship_87",
+      "type": "mainText",
+      "text": "The essential point is that a person should not deliberately neglect or sever family ties out of arrogance, indifference, or injustice."
+    },
+    {
+      "id": "family_kinship_88",
+      "type": "mainText",
+      "text": "The scholars also explained that if communication causes serious harm to one's religion, life, health, or safety, it is permissible to limit the form of communication to the extent necessary while still preserving lawful family ties and without treating anyone unjustly."
+    },
+    {
+      "id": "family_kinship_89",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "family_kinship_90",
+      "type": "mainText",
+      "text": "Imagine a tree."
+    },
+    {
+      "id": "family_kinship_91",
+      "type": "mainText",
+      "text": "Its roots are hidden beneath the ground, yet they nourish the entire tree."
+    },
+    {
+      "id": "family_kinship_92",
+      "type": "mainText",
+      "text": "If someone begins cutting off their own roots without reason, the tree will gradually weaken."
+    },
+    {
+      "id": "family_kinship_93",
+      "type": "mainText",
+      "text": "The same is true of a family."
+    },
+    {
+      "id": "family_kinship_94",
+      "type": "mainText",
+      "text": "Relationships with relatives are not always easy."
+    },
+    {
+      "id": "family_kinship_95",
+      "type": "mainText",
+      "text": "Sometimes people have very different personalities."
+    },
+    {
+      "id": "family_kinship_96",
+      "type": "mainText",
+      "text": "Sometimes they live far away."
+    },
+    {
+      "id": "family_kinship_97",
+      "type": "mainText",
+      "text": "Sometimes they make mistakes."
+    },
+    {
+      "id": "family_kinship_98",
+      "type": "mainText",
+      "text": "But Islam does not teach us to seek perfect relationships. Rather, it teaches us to maintain the right attitude before Allah."
+    },
+    {
+      "id": "family_kinship_99",
+      "type": "mainText",
+      "text": "Maintaining family ties does not mean always being physically close."
+    },
+    {
+      "id": "family_kinship_100",
+      "type": "mainText",
+      "text": "It means not closing one's heart without a valid reason."
+    },
+    {
+      "id": "family_kinship_101",
+      "type": "section",
+      "title": "Real-Life Examples"
+    },
+    {
+      "id": "family_kinship_102",
+      "type": "mainText",
+      "text": "A person moves to another country and can no longer visit relatives regularly."
+    },
+    {
+      "id": "family_kinship_103",
+      "type": "mainText",
+      "text": "He calls his parents consistently, asks about his grandmother's health, helps his brother when needed, congratulates relatives on special occasions, and makes du'a for them."
+    },
+    {
+      "id": "family_kinship_104",
+      "type": "mainText",
+      "text": "Although they are separated by great distance, the family bond remains intact."
+    },
+    {
+      "id": "family_kinship_105",
+      "type": "mainText",
+      "text": "Two brothers have not spoken for many years after a dispute over inheritance."
+    },
+    {
+      "id": "family_kinship_106",
+      "type": "mainText",
+      "text": "One of them decides to make the first phone call, greet his brother calmly, congratulate him on a holiday, and wish him well without reopening the argument."
+    },
+    {
+      "id": "family_kinship_107",
+      "type": "mainText",
+      "text": "Even if reconciliation does not happen immediately, taking that first step for the sake of Allah is already a righteous deed."
+    },
+    {
+      "id": "family_kinship_108",
+      "type": "mainText",
+      "text": "One sister consistently cares for her elderly parents while the other siblings contribute very little."
+    },
+    {
+      "id": "family_kinship_109",
+      "type": "mainText",
+      "text": "Over time, she begins to feel that the situation is unfair."
+    },
+    {
+      "id": "family_kinship_110",
+      "type": "mainText",
+      "text": "Islam does not forbid her from calmly asking the other relatives to share the responsibilities more fairly."
+    },
+    {
+      "id": "family_kinship_111",
+      "type": "mainText",
+      "text": "At the same time, the good she has done for the sake of Allah is not diminished simply because others have done less."
+    },
+    {
+      "id": "family_kinship_112",
+      "type": "mainText",
+      "text": "A relative repeatedly asks for money, even though it is known that he spends it on prohibited things."
+    },
+    {
+      "id": "family_kinship_113",
+      "type": "mainText",
+      "text": "Maintaining family ties does not mean financing sin."
+    },
+    {
+      "id": "family_kinship_114",
+      "type": "mainText",
+      "text": "One may decline to give cash while instead providing food, medicine, paying for necessary services, or offering other forms of lawful assistance."
+    },
+    {
+      "id": "family_kinship_115",
+      "type": "mainText",
+      "text": "Some relatives insist on knowing every detail about the family's income, expenses, children's upbringing, or the private life of a married couple."
+    },
+    {
+      "id": "family_kinship_116",
+      "type": "mainText",
+      "text": "Islam encourages trust and respect, but it does not require a person to disclose personal information to every relative."
+    },
+    {
+      "id": "family_kinship_117",
+      "type": "mainText",
+      "text": "It is perfectly acceptable to decline politely to discuss matters that belong to the family's private life."
+    },
+    {
+      "id": "family_kinship_118",
+      "type": "mainText",
+      "text": "Sometimes a relative behaves aggressively, makes threats, commits acts of abuse, or otherwise creates danger."
+    },
+    {
+      "id": "family_kinship_119",
+      "type": "mainText",
+      "text": "In such cases, Islam does not require a person to place themselves or their family in harm's way."
+    },
+    {
+      "id": "family_kinship_120",
+      "type": "mainText",
+      "text": "It is permissible to limit communication to safe forms. When necessary, one should consult a trustworthy Islamic scholar together with appropriately qualified professionals, such as a lawyer, physician, psychologist, or the relevant authorities if the situation requires it."
+    },
+    {
+      "id": "family_kinship_121",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "family_kinship_122",
+      "type": "mainText",
+      "text": "Some people completely neglect their relatives until they themselves need help."
+    },
+    {
+      "id": "family_kinship_123",
+      "type": "mainText",
+      "text": "Others help only those relatives from whom they expect some benefit."
+    },
+    {
+      "id": "family_kinship_124",
+      "type": "mainText",
+      "text": "Some think, \"If my relative does not call first, then I have no obligation to do anything.\""
+    },
+    {
+      "id": "family_kinship_125",
+      "type": "mainText",
+      "text": "Others justify participation in prohibited activities by appealing to family traditions."
+    },
+    {
+      "id": "family_kinship_126",
+      "type": "mainText",
+      "text": "Some hold onto resentment for years, completely cutting off communication without a valid reason."
+    },
+    {
+      "id": "family_kinship_127",
+      "type": "mainText",
+      "text": "Others, on the contrary, allow relatives to violate the rights of their own family continually, justifying it by saying, \"This is what Islam requires.\""
+    },
+    {
+      "id": "family_kinship_128",
+      "type": "mainText",
+      "text": "Some believe they must obey every request made by elders, even when it involves sin or injustice."
+    },
+    {
+      "id": "family_kinship_129",
+      "type": "mainText",
+      "text": "All of these are extremes that are far removed from the guidance of the Qur'an and the Sunnah."
+    },
+    {
+      "id": "family_kinship_130",
+      "type": "section",
+      "title": "Questions for Self-Reflection"
+    },
+    {
+      "id": "family_kinship_131",
+      "type": "questions",
+      "title": "Questions for Self-Reflection",
+      "items": [
+        "Do I maintain family ties for the sake of Allah, or only when I receive something in return?",
+        "Have I cut off contact with any relative because of pride, resentment, or worldly disputes?",
+        "Do I use family traditions to justify practices that contradict Islam?",
+        "Do I pressure members of my own family to endure injustice under the pretext of respecting relatives?",
+        "Am I able to maintain respect while also establishing lawful and safe boundaries?",
+        "Have I become neglectful of my relatives simply because they live far away?"
+      ]
+    },
+    {
+      "id": "family_kinship_132",
+      "type": "section",
+      "title": "Is my so-called \"principled stance\" actually concealing personal pride?"
+    },
+    {
+      "id": "family_kinship_133",
+      "type": "section",
+      "title": "One-Week Practice"
+    },
+    {
+      "id": "family_kinship_134",
+      "type": "practice",
+      "title": "One-Week Practice",
+      "text": "During this week, try to carry out the following exercises.",
+      "items": [
+        "Contact one relative with whom you have not spoken for a long time, offering kind words for the sake of Allah.",
+        "Every day, make sincere du'a for at least several of your living and deceased relatives.",
+        "If there is an old grievance between you and one of your relatives, consider whether you can take the first safe step toward reconciliation without violating proper boundaries or supporting sin.",
+        "If you help your relatives, examine your intention. Are you doing it for the pleasure of Allah, or are you expecting gratitude and praise?",
+        "If one of your relatives crosses your boundaries, try to respond calmly, respectfully, and justly while maintaining a lawful form of communication as much as reasonably possible."
+      ]
+    },
+    {
+      "id": "family_kinship_135",
+      "type": "section",
+      "title": "Conclusion"
+    },
+    {
+      "id": "family_kinship_136",
+      "type": "mainText",
+      "text": "Maintaining family ties is not merely a sign of good manners. It is one of the great acts of worship through which a person draws closer to Allah, purifies their heart, and strengthens society."
+    },
+    {
+      "id": "family_kinship_137",
+      "type": "mainText",
+      "text": "Islam calls us to show love, care, generosity, patience, and forgiveness toward our relatives. At the same time, it does not allow anyone to justify sin, injustice, humiliation, abuse, manipulation, coercion, or the violation of other people's rights in the name of family ties."
+    },
+    {
+      "id": "family_kinship_138",
+      "type": "mainText",
+      "text": "Not every family is easy. Not every conflict is resolved quickly. Not every relative responds to kindness with kindness. Yet every Muslim is accountable before Allah for their own intentions, words, and actions."
+    },
+    {
+      "id": "family_kinship_139",
+      "type": "mainText",
+      "text": "If a person sincerely strives to maintain lawful family ties, upholds justice, respects the rights of others, maintains wise and safe boundaries, and seeks the pleasure of Allah, then they are following the path taught by the Qur'an and the Sunnah."
+    },
+    {
+      "id": "family_kinship_140",
+      "type": "mainText",
+      "text": "May Allah unite our hearts upon the truth, grant us success in fulfilling the rights of our relatives with wisdom and justice, forgive our shortcomings, and make our families a source of faith, mercy, and blessing. Amin."
+    }
+  ]
+}

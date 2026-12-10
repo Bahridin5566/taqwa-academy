@@ -1,0 +1,14 @@
+{
+  "id": "before_work",
+  "status": "available",
+  "source": "General Islamic guidance; no specific authentic formula is established",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ",
+      "transliteration": "Bismillah.",
+      "translation": "Before beginning work, say “Bismillah,” correct your intention, seek lawful earnings, honour agreements and avoid harming people.",
+      "kind": "instruction"
+    }
+  ]
+}

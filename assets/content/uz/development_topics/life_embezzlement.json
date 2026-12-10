@@ -1,0 +1,543 @@
+{
+  "lessonId": "topic_life_embezzlement",
+  "title": "O‘zganing molini o‘zlashtirish",
+  "subtitle": "Ba’zi odamlar keyinroq qaytarish niyatida bo‘lsalar, ozgina pulni olish, birovning buyumidan vaqtincha foydalanish yoki ishonib topshirilgan mablag‘larni sarflash mumkin, deb hisoblaydilar. Boshqalar esa o‘zlarini: «Hech kim sezmaydi», «Baribir mendan qarzdorlar», «Bu umumiy mulk» yoki «Men shuncha ishladim, demak, bunga haqqim bor», degan so‘zlar bilan oqlaydilar.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_embezzlement_1",
+      "type": "section",
+      "title": "O‘zganing molini o‘zlashtirish"
+    },
+    {
+      "id": "life_embezzlement_2",
+      "type": "mainText",
+      "text": "Islomda insonning mol-mulki himoya ostidadir. Boshqalarning puli, buyumlari, tovarlari va boshqa boyliklarini qonuniy asos hamda egasining roziligisiz olish, ushlab turish, sarflash yoki ulardan foydalanish mumkin emas. Bu tamoyilning buzilishi ishonchni yo‘q qiladi, adovatni keltirib chiqaradi hamda alohida bir inson, oila, tashkilot yoki butun jamiyatga jiddiy zarar yetkazishi mumkin."
+    },
+    {
+      "id": "life_embezzlement_3",
+      "type": "mainText",
+      "text": "Muammo inson o‘ziga tegishli bo‘lmagan birovning molini qasddan o‘z foydasiga ishlatganda yuzaga keladi. Bu o‘g‘rilik, aldov, ishonchni suiiste’mol qilish, omonatga berilgan pulni ushlab qolish, tovarni o‘zlashtirish, tushumni yashirish, tashkilot mulkidan shaxsiy maqsadlarda foydalanish yoki mablag‘larni belgilangan maqsaddan tashqari sarflash orqali sodir bo‘lishi mumkin."
+    },
+    {
+      "id": "life_embezzlement_4",
+      "type": "mainText",
+      "text": "Biroq molning har qanday yo‘qolishi va odamlar o‘rtasidagi har qanday kelishmovchilik qasddan o‘zlashtirish hisoblanmaydi. O‘zganing molini qasddan egallash, ishonib topshirilgan mablag‘larni rastrata qilish, hisob-kitob yoki buxgalteriyadagi xato, qaytarilmagan qarz, topib olingan buyum va har bir tomon o‘zini haq deb hisoblaydigan haqiqiy mulkiy nizoni bir-biridan farqlash lozim."
+    },
+    {
+      "id": "life_embezzlement_5",
+      "type": "mainText",
+      "text": "Shuning uchun aniq dalillarsiz insonni shoshilinch ravishda o‘g‘rilikda, o‘zlashtirishda yoki xiyonatda ayblash mumkin emas. Xato tuzatilishi mumkin, qarzning belgilangan muddati bo‘lishi mumkin, topib olingan buyumga oid alohida qoidalar mavjud, mulk haqidagi nizo esa hujjatlar, guvohlar, ekspertiza va vakolatli kishilarning qarorini talab qilishi mumkin."
+    },
+    {
+      "id": "life_embezzlement_6",
+      "type": "mainText",
+      "text": "Yechim o‘zgalarning mulkini hurmat qilish, qarzlar va mol-mulk topshirilishini aniq rasmiylashtirish, hisobni to‘g‘ri yuritish, omonatni egasiga qaytarish, xatolar aniqlangach darhol ularni tuzatish hamda nizolarni tahdid, o‘zboshimchalik bilan hukm chiqarish va asossiz ayblovlarsiz adolat bilan ko‘rib chiqishdan iborat."
+    },
+    {
+      "id": "life_embezzlement_7",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_embezzlement_8",
+      "type": "introduction",
+      "text": "Ba’zi odamlar keyinroq qaytarish niyatida bo‘lsalar, ozgina pulni olish, birovning buyumidan vaqtincha foydalanish yoki ishonib topshirilgan mablag‘larni sarflash mumkin, deb hisoblaydilar. Boshqalar esa o‘zlarini: «Hech kim sezmaydi», «Baribir mendan qarzdorlar», «Bu umumiy mulk» yoki «Men shuncha ishladim, demak, bunga haqqim bor», degan so‘zlar bilan oqlaydilar."
+    },
+    {
+      "id": "life_embezzlement_9",
+      "type": "introduction",
+      "text": "Biroq o‘zganing moli ehtiyoj, ranjish, shaxsiy xizmatlar yoki insonning o‘zini haq deb bilishi sababli halol bo‘lib qolmaydi. Molga bo‘lgan huquq aniq va qonuniy asosga ega bo‘lishi kerak."
+    },
+    {
+      "id": "life_embezzlement_10",
+      "type": "introduction",
+      "text": "Molni qasddan o‘zlashtirish insonni tirikchilik vositalaridan mahrum qilishi, merosxo‘rlar, ishchilar, biznes hamkorlari yoki mulk egalarining huquqlarini buzishi mumkin. Bu ishonchni yemiradi va shu yo‘l bilan qo‘lga kiritilgan molni harom qiladi."
+    },
+    {
+      "id": "life_embezzlement_11",
+      "type": "introduction",
+      "text": "Shu bilan birga, begunoh kishini shoshilib ayblash ham adolatsizlikdir. Agar aniq dalillar bo‘lmasa, avvalo holatni aniqlash kerak: mol qarz, hadya, omonat, umumiy mulk yoki umumiy ishga qo‘shilgan hissa sifatida berilganmi; xato yuz berganmi; egasining ruxsati bo‘lganmi; mulk huquqi yuzasidan haqiqiy nizo mavjudmi."
+    },
+    {
+      "id": "life_embezzlement_12",
+      "type": "introduction",
+      "text": "To‘g‘ri yo‘l — o‘zganing molini haqsiz olmaslik, mol va hujjatlarni yashirmaslik, ishonib topshirilgan mablag‘larni o‘z xohishicha sarflamaslik hamda kelishmovchilik yuzaga kelganda dalillar, adolatli vositachilik va vakolatli ko‘rib chiqishga murojaat qilishdir."
+    },
+    {
+      "id": "life_embezzlement_13",
+      "type": "section",
+      "title": "Asosiy fikr"
+    },
+    {
+      "id": "life_embezzlement_14",
+      "type": "mainText",
+      "text": "O‘zganing molini o‘zlashtirish — boshqa insonning molini uning roziligisiz va qonuniy huquqsiz qasddan egallash, ushlab turish yoki undan foydalanishdir."
+    },
+    {
+      "id": "life_embezzlement_15",
+      "type": "mainText",
+      "text": "Rastrata shunisi bilan farq qiladiki, insonga mol ishonib topshirilgan yoki undan foydalanish imkoniyati berilgan bo‘ladi, lekin u bu molni belgilangan maqsaddan tashqari yoki shaxsiy manfaatlari yo‘lida sarflaydi."
+    },
+    {
+      "id": "life_embezzlement_16",
+      "type": "mainText",
+      "text": "Xatoning o‘zi qasddan o‘zlashtirishga teng emas. Agar inson hisob-kitobda xato qilsa, ortiqcha pul olsa yoki tasodifan o‘zganing molidan foydalansa, bundan xabar topgach xatoni tuzatishi va egasining haqqini qaytarishi shart."
+    },
+    {
+      "id": "life_embezzlement_17",
+      "type": "mainText",
+      "text": "Agar mol egasining roziligi bilan berilgan va qarz oluvchi majburiyatini bajarishni niyat qilgan bo‘lsa, qarz ham o‘zlashtirish hisoblanmaydi. Ammo qaytarish imkoniyati bo‘la turib qasddan bo‘yin tovlash yoki o‘zganing mablag‘ini qaytarmaslik niyatida olish og‘ir huquqbuzarlikdir."
+    },
+    {
+      "id": "life_embezzlement_18",
+      "type": "mainText",
+      "text": "Topib olingan buyum egasi noma’lum bo‘lgani uchungina uni topgan kishining mulkiga aylanib qolmaydi. Topilma bilan Shariat qoidalariga muvofiq muomala qilish, uni asrash va egasiga qaytarishga intilish lozim."
+    },
+    {
+      "id": "life_embezzlement_19",
+      "type": "mainText",
+      "text": "Haqiqiy mulkiy nizo bir tomonga ikkinchi tomonni avtomatik ravishda o‘g‘rilikda yoki o‘zlashtirishda ayblash huquqini bermaydi. Nizo noaniq shartnoma, umumiy mulk, meros, qarz, hadya, mehnat haqi yoki bitim shartlarini turlicha tushunish sababli kelib chiqishi mumkin."
+    },
+    {
+      "id": "life_embezzlement_20",
+      "type": "mainText",
+      "text": "Shuning uchun musulmon o‘zgalarning molini asrashi, omonatga rioya qilishi, haqlarni egalariga qaytarishi hamda noqonuniy o‘zlashtirishdan ham, asossiz ayblovlardan ham saqlanishi shart."
+    },
+    {
+      "id": "life_embezzlement_21",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_embezzlement_22",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Bir-biringizning molingizni nohaq yemang va bilib turib, odamlarning molidan bir qismini gunoh yo‘li bilan o‘zlashtirish uchun uni hukm chiqaruvchilarga pora qilib bermang.»\n«Al-Baqara» surasi, 2:188.",
+      "_closed": true
+    },
+    {
+      "id": "life_embezzlement_23",
+      "type": "mainText",
+      "text": "Qur’on"
+    },
+    {
+      "id": "life_embezzlement_24",
+      "type": "mainText",
+      "text": "+1"
+    },
+    {
+      "id": "life_embezzlement_25",
+      "type": "mainText",
+      "text": "Bu oyat o‘zganing molini noqonuniy yo‘l bilan olishni umumiy tarzda taqiqlaydi. Bunga o‘zlashtirish, aldov, birovning haqqini yashirish va insonga tegishli bo‘lmagan narsani egallash uchun yolg‘on dalillardan foydalanish kiradi."
+    },
+    {
+      "id": "life_embezzlement_26",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Ey iymon keltirganlar! Bir-biringizning molingizni nohaq yemang. Faqat o‘zaro rozilik asosidagi tijorat bundan mustasno.»\n«An-Niso» surasi, 4:29.",
+      "_closed": true
+    },
+    {
+      "id": "life_embezzlement_27",
+      "type": "mainText",
+      "text": "Qur’on"
+    },
+    {
+      "id": "life_embezzlement_28",
+      "type": "mainText",
+      "text": "+1"
+    },
+    {
+      "id": "life_embezzlement_29",
+      "type": "mainText",
+      "text": "Bu oyat boshqa insonning moli faqat qonuniy asosda, masalan, ixtiyoriy bitim, hadya, to‘lov yoki tan olingan boshqa huquq orqali halol bo‘lishini ko‘rsatadi. Rozilik va qonuniy asosning yo‘qligi molni egallashni joiz bo‘lmagan holga keltiradi."
+    },
+    {
+      "id": "life_embezzlement_30",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Albatta, Alloh sizlarga omonatlarni o‘z egalariga topshirishni va odamlar o‘rtasida hukm qilganingizda adolat bilan hukm qilishni buyuradi.»\n«An-Niso» surasi, 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_embezzlement_31",
+      "type": "mainText",
+      "text": "Bu oyat ishonib topshirilgan molni egasiga qaytarishni va nizolarni adolat bilan hal qilishni talab qiladi. U ikki muhim tamoyilni birlashtiradi: omonatni asrash majburiyati va mulkiy kelishmovchiliklarda adolatsiz qaror chiqarishning taqiqlanishi."
+    },
+    {
+      "id": "life_embezzlement_32",
+      "type": "section",
+      "title": "Sahih Sunnat nima deydi"
+    },
+    {
+      "id": "life_embezzlement_33",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Payg‘ambar ﷺ aytdilar:\n«Kim odamlarning molini qaytarish niyatida olsa, Alloh unga uni qaytarishda yordam beradi. Kim uni nobud qilish niyatida olsa, Alloh uni nobud qiladi.»\nSahih al-Buxoriy (2387).",
+      "_closed": true
+    },
+    {
+      "id": "life_embezzlement_34",
+      "type": "mainText",
+      "text": "Sunnat"
+    },
+    {
+      "id": "life_embezzlement_35",
+      "type": "mainText",
+      "text": "Bu hadis halol qarz bilan o‘zganing molini qaytarmaslik niyatida olish o‘rtasidagi farqni ko‘rsatadi. Tashqi ko‘rinishda har ikki kishi pul olishi mumkin, ammo ularning niyatlari va keyingi xatti-harakatlari farq qiladi."
+    },
+    {
+      "id": "life_embezzlement_36",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Rasululloh ﷺ aytdilar:\n«Kim bir qarich yerni ham nohaq egallasa, Qiyomat kuni uning bo‘yniga yetti qavat yerdan o‘rab qo‘yiladi.»\nSahih al-Buxoriy (2452); Sahih Muslim (1610).",
+      "_closed": true
+    },
+    {
+      "id": "life_embezzlement_37",
+      "type": "mainText",
+      "text": "Bu hadis o‘zganing molini oz miqdorda bo‘lsa ham qasddan egallashning og‘irligini ko‘rsatadi. O‘zlashtirilgan molning ozligi bu ishni halol qilib qo‘ymaydi."
+    },
+    {
+      "id": "life_embezzlement_38",
+      "type": "mainText",
+      "text": "Zayd ibn Xolid al-Juhaniy رضي الله عنه rivoyat qilganlar, Rasululloh ﷺdan topib olingan buyum haqida so‘rashdi. U zot uning belgilarini eslab qolishni va egasi topilsa qaytarish uchun bir yil davomida e’lon qilishni buyurdilar."
+    },
+    {
+      "id": "life_embezzlement_39",
+      "type": "hadithEvidence",
+      "text": "Sahih al-Buxoriy (2426); Sahih Muslim (1722).",
+      "_closed": true
+    },
+    {
+      "id": "life_embezzlement_40",
+      "type": "mainText",
+      "text": "Bu hadis topilma uni topgan kishining mulkiga avtomatik ravishda aylanib qolmasligini ko‘rsatadi. Uning belgilarini saqlash va egasini topish uchun belgilangan choralarni ko‘rish zarur."
+    },
+    {
+      "id": "life_embezzlement_41",
+      "type": "mainText",
+      "text": "Agar umumiy mulk, meros, qarzlar, ishonib topshirilgan mol, topib olingan buyum, buxgalteriya xatosi, xizmat mavqeidan foydalanib molni rastrata qilish, tijorat bitimi yoki muayyan molga bo‘lgan huquq haqida murakkab masala yuzaga kelsa, shoshilinch ayblovlar qilish yoki aybdorni mustaqil ravishda belgilash mumkin emas. Hujjatlar va dalillarni yig‘ish, nizoli molni o‘zboshimchalik bilan tasarruf etishni to‘xtatish hamda ishonchli, bilimli olim va tegishli malakali huquqshunosga murojaat qilish lozim."
+    },
+    {
+      "id": "life_embezzlement_42",
+      "type": "section",
+      "title": "Rasululloh ﷺning sahobalari buni qanday tushunganlar"
+    },
+    {
+      "id": "life_embezzlement_43",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari odamlarning mol-mulki daxlsiz ekanini, faqat mol egasi uni o‘z ixtiyori bilan va qonuniy asosda topshirgan taqdirdagina boshqaga o‘tishini yaxshi tushunganlar. Ular omonatni sinchkovlik bilan ado etar, haqlarni egalariga qaytarar va o‘zganing molini noqonuniy egallashdan saqlanardilar."
+    },
+    {
+      "id": "life_embezzlement_44",
+      "type": "mainText",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Payg‘ambar ﷺ aytdilar:"
+    },
+    {
+      "id": "life_embezzlement_45",
+      "type": "mainText",
+      "text": "«Kim odamlarning molini qaytarish niyatida olsa, Alloh unga uni qaytarishda yordam beradi. Kim uni nobud qilish niyatida olsa, Alloh uni nobud qiladi.»"
+    },
+    {
+      "id": "life_embezzlement_46",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (2387)."
+    },
+    {
+      "id": "life_embezzlement_47",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari insonning nafaqat tashqi amallari, balki uning niyati va keyinchalik ishonib topshirilgan majburiyatlarni qanday ado etishi ham hal qiluvchi ahamiyatga ega ekanini tushunganlar."
+    },
+    {
+      "id": "life_embezzlement_48",
+      "type": "mainText",
+      "text": "Shuningdek, Zayd ibn Xolid al-Juhaniy رضي الله عنه rivoyat qilganlar, Rasululloh ﷺdan topib olingan buyum haqida so‘rashdi. U zot uning belgilarini eslab qolishni, bir yil davomida e’lon qilishni va egasi topilsa unga qaytarishni buyurdilar."
+    },
+    {
+      "id": "life_embezzlement_49",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (2426); Sahih Muslim (1722)."
+    },
+    {
+      "id": "life_embezzlement_50",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari topib olingan buyum egasi noma’lum bo‘lgani uchungina uni topgan kishining mulkiga aylanib qolmasligini tushunganlar. O‘zganing moli egasining haqqini saqlab qoladi."
+    },
+    {
+      "id": "life_embezzlement_51",
+      "type": "mainText",
+      "text": "Shuningdek, Payg‘ambar ﷺ aytdilar:"
+    },
+    {
+      "id": "life_embezzlement_52",
+      "type": "mainText",
+      "text": "«Kim bir qarich yerni ham nohaq egallasa, Qiyomat kuni uning bo‘yniga yetti qavat yerdan o‘rab qo‘yiladi.»"
+    },
+    {
+      "id": "life_embezzlement_53",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (2452); Sahih Muslim (1610)."
+    },
+    {
+      "id": "life_embezzlement_54",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari hatto oz miqdordagi noqonuniy o‘zlashtirish ham adolatsizlik bo‘lib qolishini va uning ozligi sababli halol bo‘lib qolmasligini tushunganlar."
+    },
+    {
+      "id": "life_embezzlement_55",
+      "type": "section",
+      "title": "Olimlar qanday tushuntirganlar"
+    },
+    {
+      "id": "life_embezzlement_56",
+      "type": "mainText",
+      "text": "Imom an-Navaviy o‘zganing molini nohaq o‘zlashtirish haqidagi hadislarni sharhlar ekan, taqiq molning miqdoridan qat’i nazar, boshqalarning haqlarini noqonuniy egallashning barcha shakllariga taalluqli ekanini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 1610-hadis sharhi."
+    },
+    {
+      "id": "life_embezzlement_57",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy «Kim odamlarning molini olsa…» hadisini sharhlar ekan, qarzni qaytarish niyati bilan olish qasddan o‘zganing molini o‘zlashtirishdan farq qilishini, majburiyatni sidqidildan bajarishga intilish esa Allohning yordamiga sazovor bo‘lishini qayd etgan. Qarang: «Fath al-Bari», 2387-hadis sharhi."
+    },
+    {
+      "id": "life_embezzlement_58",
+      "type": "mainText",
+      "text": "Bundan ma’lum bo‘ladiki, musulmon o‘zgalarning moliga ehtiyotkorlik bilan munosabatda bo‘lishi, ishonib topshirilgan majburiyatlarni ado etishi, haqlarni egalariga qaytarishi va aniq dalillarsiz odamlarni ayblamasligi lozim."
+    },
+    {
+      "id": "life_embezzlement_59",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_embezzlement_60",
+      "type": "mainText",
+      "text": "Uch kishini tasavvur qiling."
+    },
+    {
+      "id": "life_embezzlement_61",
+      "type": "mainText",
+      "text": "Birinchi kishi o‘ziga tegishli emasligini bilgan holda boshqaning pulini ataylab ushlab turadi."
+    },
+    {
+      "id": "life_embezzlement_62",
+      "type": "mainText",
+      "text": "Ikkinchi kishi xato tufayli ortiqcha pul o‘tkazmasini yoki noto‘g‘ri qaytimni oladi va xatoni bilgach, pulni egasiga qaytaradi."
+    },
+    {
+      "id": "life_embezzlement_63",
+      "type": "mainText",
+      "text": "Uchinchi kishi esa boshqa bir inson bilan mol kimga tegishli ekanligi haqida bahslashadi, chunki tomonlar hujjatlar yoki shartnoma shartlarini turlicha tushunadilar."
+    },
+    {
+      "id": "life_embezzlement_64",
+      "type": "mainText",
+      "text": "Tashqi ko‘rinishda barcha holatlarda gap bir xil mol haqida ketmoqda."
+    },
+    {
+      "id": "life_embezzlement_65",
+      "type": "mainText",
+      "text": "Ammo Alloh huzurida bu vaziyatlar o‘rtasida katta farq bor."
+    },
+    {
+      "id": "life_embezzlement_66",
+      "type": "mainText",
+      "text": "Birinchi holatda inson o‘zganing molini qasddan o‘zlashtiradi."
+    },
+    {
+      "id": "life_embezzlement_67",
+      "type": "mainText",
+      "text": "Ikkinchi holatda esa xato yuz bergan bo‘lib, u haqni egasiga qaytarish orqali tuzatiladi."
+    },
+    {
+      "id": "life_embezzlement_68",
+      "type": "mainText",
+      "text": "Uchinchi holatda esa mulkiy nizo mavjud bo‘lib, u shoshilinch ayblovlarni emas, balki holatni aniqlash va adolatli ko‘rib chiqishni talab qiladi."
+    },
+    {
+      "id": "life_embezzlement_69",
+      "type": "mainText",
+      "text": "Shuning uchun Islom nafaqat molga egalik qilishning o‘zini, balki uni qanday asosda qo‘lga kiritilganini, egasining roziligi bor-yo‘qligini, omonatga rioya etilganini va dalillarning mavjudligini ham hisobga oladi."
+    },
+    {
+      "id": "life_embezzlement_70",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_embezzlement_71",
+      "type": "mainText",
+      "text": "Inson unga xato tufayli ortiqcha pul o‘tkazilganini aniqlaydi va uni egasiga qaytarish uchun bu haqda xabar beradi."
+    },
+    {
+      "id": "life_embezzlement_72",
+      "type": "mainText",
+      "text": "Xodim tashkilot mulkidan ruxsatsiz shaxsiy maqsadlarda foydalanmaydi."
+    },
+    {
+      "id": "life_embezzlement_73",
+      "type": "mainText",
+      "text": "Yo‘qolgan buyumni topgan kishi uni o‘zining mulki deb hisoblamaydi va Shariat talablariga muvofiq ish tutishga harakat qiladi."
+    },
+    {
+      "id": "life_embezzlement_74",
+      "type": "mainText",
+      "text": "Qarz olgan kishi imkoniyati bo‘lsa, qarzini o‘z vaqtida qaytaradi."
+    },
+    {
+      "id": "life_embezzlement_75",
+      "type": "mainText",
+      "text": "Mulkiy nizo yuzaga kelganda tomonlar hujjatlarni saqlaydilar, bir-birlarini ayblashdan tiyiladilar va masalani qonuniy yo‘l bilan hal qilishga intiladilar."
+    },
+    {
+      "id": "life_embezzlement_76",
+      "type": "mainText",
+      "text": "Agar vaziyat murakkab bo‘lsa, inson boshqa tomonni mustaqil ravishda aybdor deb e’lon qilmay, balki ishonchli, bilimli olim va malakali huquqshunosga murojaat qiladi."
+    },
+    {
+      "id": "life_embezzlement_77",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_embezzlement_78",
+      "type": "commonMistake",
+      "text": "Noqonuniy ushlab turilgan ozgina molning ahamiyati yo‘q, deb hisoblash."
+    },
+    {
+      "id": "life_embezzlement_79",
+      "type": "commonMistake",
+      "text": "Egasining ruxsatisiz ishonib topshirilgan molni o‘z mulkidek ishlatish."
+    },
+    {
+      "id": "life_embezzlement_80",
+      "type": "commonMistake",
+      "text": "Topib olingan buyumni Shariat talablariga rioya qilmasdan o‘zlashtirish."
+    },
+    {
+      "id": "life_embezzlement_81",
+      "type": "commonMistake",
+      "text": "Xatoni qasddan o‘zlashtirish bilan aralashtirib yuborish."
+    },
+    {
+      "id": "life_embezzlement_82",
+      "type": "commonMistake",
+      "text": "Aniq dalillarsiz insonni o‘g‘rilikda yoki o‘zlashtirishda ayblash."
+    },
+    {
+      "id": "life_embezzlement_83",
+      "type": "commonMistake",
+      "text": "Har qanday mulkiy nizoni tomonlardan birining aybdorligiga dalil deb hisoblash."
+    },
+    {
+      "id": "life_embezzlement_84",
+      "type": "commonMistake",
+      "text": "Murakkab mulkiy masalalarda mustaqil ravishda qat’iy diniy yoki huquqiy hukmlar chiqarish."
+    },
+    {
+      "id": "life_embezzlement_85",
+      "type": "section",
+      "title": "O‘zingizni tekshiring"
+    },
+    {
+      "id": "life_embezzlement_86",
+      "type": "questions",
+      "title": "O‘zingizni tekshiring",
+      "text": "Quyidagi savollar ustida o‘ylab ko‘ring.",
+      "items": []
+    },
+    {
+      "id": "life_embezzlement_87",
+      "type": "section",
+      "title": "Men har doim o‘zgalarning moliga ehtiyotkorlik bilan munosabatda bo‘lamanmi?"
+    },
+    {
+      "id": "life_embezzlement_88",
+      "type": "section",
+      "title": "Egasiga qaytarishim kerak bo‘lgan narsani ushlab turmayapmanmi?"
+    },
+    {
+      "id": "life_embezzlement_89",
+      "type": "section",
+      "title": "Tasodifan o‘zganing molini olgan bo‘lsam, xatoyimni tuzatamanmi?"
+    },
+    {
+      "id": "life_embezzlement_90",
+      "type": "section",
+      "title": "Odamlarni yetarli dalillarsiz ayblamayapmanmi?"
+    },
+    {
+      "id": "life_embezzlement_91",
+      "type": "mainText",
+      "text": "Qasddan o‘zlashtirish, rastrata, xato, qarz, topilma va mulkiy nizo o‘rtasidagi farqni bilamanmi?"
+    },
+    {
+      "id": "life_embezzlement_92",
+      "type": "section",
+      "title": "Murakkab mulkiy masalalarga duch kelsam, bilimli insonlarga murojaat qilamanmi?"
+    },
+    {
+      "id": "life_embezzlement_93",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_embezzlement_94",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Bu hafta davomida quyidagi ishlarni bajarishga harakat qiling.",
+      "items": [
+        "Sizda egalariga qaytarilishi kerak bo‘lgan begona mol-mulk, hujjatlar yoki pul mablag‘lari yo‘qligini tekshiring.",
+        "Qarzlar va ishonib topshirilgan mol haqidagi kelishuvlaringizni qayta ko‘rib chiqing, ularning barcha tomonlar uchun tushunarli ekaniga ishonch hosil qiling.",
+        "Agar hisob-kitob yoki buxgalteriyada o‘zingizning xatoyingizni aniqlasangiz, uni imkon qadar tezroq tuzatishga harakat qiling.",
+        "Holatlar ishonchli tarzda aniqlanmaguncha, shoshilinch ayblovlardan tiyiling.",
+        "Har kun oxirida o‘zingizdan so‘rang: «Bugun boshqa bir insonning mulkiy huquqlarini buzmadimmi?»",
+        "Allohdan sizga halollik, ishonchlilik, o‘zgalarning huquqlariga hurmat ato etishini va sizni adolatsizlikdan asrashini so‘rang."
+      ]
+    },
+    {
+      "id": "life_embezzlement_95",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_embezzlement_96",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Yodda tuting:",
+      "items": [
+        "O‘zganing molini qasddan o‘zlashtirish odamlar huquqlarini og‘ir darajada buzish hisoblanadi.",
+        "Qasddan o‘zlashtirish, rastrata, xato, qarz, topib olingan buyum va haqiqiy mulkiy nizoni bir-biridan farqlash lozim.",
+        "Har qanday mulkiy kelishmovchilik tomonlardan biri albatta o‘zlashtirishda aybdor degani emas.",
+        "Musulmon omonatga rioya qilishi, haqlarni egalariga qaytarishi va o‘zgalarning moliga ehtiyotkorlik bilan munosabatda bo‘lishi shart.",
+        "Halollik, mas’uliyat va mulkiy huquqlarga hurmat odamlar o‘rtasidagi ishonchni mustahkamlaydi hamda molning pokligiga sabab bo‘ladi.",
+        "Umumiy tamoyillar — omonatni asrash, mulkni hurmat qilish, majburiyatlarni bajarish va adolatdir.",
+        "Umumiy mulk, meros, qarzlar, topib olingan mol, tijorat munosabatlari, buxgalteriya xatolari, qonunchilik va mulkiy nizolar bilan bog‘liq murakkab masalalarda ishonchli, bilimli olim va tegishli malakali huquqshunosga murojaat qilish zarur."
+      ]
+    }
+  ]
+}

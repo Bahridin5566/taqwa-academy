@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_spiritual_laziness",
+  "title": "Overcoming Spiritual Laziness",
+  "subtitle": "Low energy may arise from disorder, sin, overload, illness, depression, or lack of routine. A tired individual must not automatically be labelled a hypocrite. The Messenger of Allah ﷺ sought Allah’s protection from incapacity and laziness (Sahih al-Bukhari, no. 6369).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_spiritual_laziness_1",
+      "type": "introduction",
+      "text": "Low energy may arise from disorder, sin, overload, illness, depression, or lack of routine. A tired individual must not automatically be labelled a hypocrite. The Messenger of Allah ﷺ sought Allah’s protection from incapacity and laziness (Sahih al-Bukhari, no. 6369)."
+    },
+    {
+      "id": "worship_spiritual_laziness_2",
+      "type": "mainText",
+      "text": "Begin with obligations, sleep, and health; remove one repeated distraction; attach worship to a stable time; return immediately after a lapse. Persistent mental-health symptoms deserve professional care alongside du‘a."
+    }
+  ]
+}

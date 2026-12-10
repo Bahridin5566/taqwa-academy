@@ -1,0 +1,13 @@
+{
+  "id": "after_meal_treat",
+  "status": "available",
+  "source": "Hadith, Muslim; Hisnul Muslim, No. 183",
+  "notes": "Say this as a supplication for someone who has provided you with food or drink.",
+  "entries": [
+    {
+      "arabic": "اللَّهُمَّ أَطْعِمْ مَنْ أَطْعَمَنِي، وَاسْقِ مَنْ سَقَانِي",
+      "transliteration": "Allahumma at‘im man at‘amani, wasqi man saqani.",
+      "translation": "O Allah, feed the one who fed me and give drink to the one who gave me drink."
+    }
+  ]
+}

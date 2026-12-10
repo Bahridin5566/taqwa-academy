@@ -1,0 +1,470 @@
+{
+  "lessonId": "topic_character_haya",
+  "title": "Kamtarlik",
+  "subtitle": "Kamtarlik — o‘zini boshqalardan ustun deb bilmaslik va ne'matlarni Allohning atosi deb tan olish.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Furqan 25:63; Luqman 31:18; Al-Qasas 28:83",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim",
+      "reference": "Muslim 2588, 91",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "haya_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "haya_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "haya_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri doimo o‘z fazilatlari haqida gapiradi, maqtovni yaxshi ko‘radi va o‘zini boshqalardan ustun deb biladi."
+    },
+    {
+      "id": "haya_why_3",
+      "type": "introduction",
+      "text": "Ikkinchisi esa ilmga, obro‘ga va muvaffaqiyatga ega bo‘lsa ham, sodda, kamtar va odamlarga nisbatan o‘zini ustun qo‘ymaydi."
+    },
+    {
+      "id": "haya_why_4",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini ko‘proq yaxshi ko‘radilar?"
+    },
+    {
+      "id": "haya_why_5",
+      "type": "introduction",
+      "text": "Qaysi biriga ko‘proq ishonadilar?"
+    },
+    {
+      "id": "haya_why_6",
+      "type": "introduction",
+      "text": "Alloh qaysi birini O‘ziga yaqinlashtiradi?"
+    },
+    {
+      "id": "haya_why_7",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "haya_why_8",
+      "type": "introduction",
+      "text": "Aynan kamtarlik insonni boylik, go‘zallik yoki yuqori martabadan ham ko‘proq bezaydi."
+    },
+    {
+      "id": "haya_why_9",
+      "type": "introduction",
+      "text": "Kamtarlik o‘zini kamsitish degani emas."
+    },
+    {
+      "id": "haya_why_10",
+      "type": "introduction",
+      "text": "Bu o‘z qadrini bilmaslik ham emas."
+    },
+    {
+      "id": "haya_why_11",
+      "type": "introduction",
+      "text": "Kamtarlik — insonning Alloh huzuridagi haqiqiy o‘rnini anglab, o‘zini boshqalardan ustun qo‘ymasligi va barcha ne'matlar Allohning in'omi ekanini tan olishidir."
+    },
+    {
+      "id": "haya_why_12",
+      "type": "introduction",
+      "text": "Aynan shunday fazilat barcha payg‘ambarlarning go‘zal axloqlaridan edi."
+    },
+    {
+      "id": "haya_why_13",
+      "type": "introduction",
+      "text": "Ular Alloh huzurida eng ulug‘ martabaga ega bo‘lishlariga qaramay, insonlarning eng kamtarlaridan edilar."
+    },
+    {
+      "id": "haya_why_14",
+      "type": "introduction",
+      "text": "Bu sifat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "haya_why_15",
+      "type": "introduction",
+      "text": "U zot insonlarning eng afzali edilar, ammo kambag‘allar bilan birga o‘tirar, oilalariga yordam berar, oddiy odamlarning takliflarini qabul qilar va hech qachon o‘zlarini hech kimdan ustun qo‘ymas edilar."
+    },
+    {
+      "id": "haya_why_16",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonning ulug‘ligi uning o‘zini qanchalik yuqori ko‘tarishida emas, balki Alloh oldida qanchalik kamtar bo‘lishida ekanini o‘rgatadi."
+    },
+    {
+      "id": "haya_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda kamtarlik nimani anglatishini;",
+        "nima uchun Alloh kamtar insonlarni sevishini;",
+        "kamtarlik zaiflik va xo‘rlanishdan nimasi bilan farq qilishini;",
+        "kibrlanish qalbni qanday buzishini;",
+        "o‘zingizda haqiqiy kamtarlikni qanday tarbiyalashni."
+      ]
+    },
+    {
+      "id": "haya_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "haya_main_1",
+      "type": "mainText",
+      "text": "Kamtarlik — bu insonning o‘zini boshqalardan ustun qo‘ymasligi, barcha ne'matlarni Allohning in'omi deb bilishi va odamlarga hurmat bilan munosabatda bo‘lishidir. Kamtarlik insonni Alloh huzurida yuksaltiradi, qalbni kibrdan poklaydi va uning axloqini go‘zallashtiradi."
+    },
+    {
+      "id": "haya_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "haya_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Rahmonning bandalari shunday kishilarki, ular yer yuzida kamtarlik bilan yuradilar. Johillar ularga murojaat qilganlarida esa: \"Tinchlik\", deydilar.\"\n\"Al-Furqon\" surasi, 25:63."
+    },
+    {
+      "id": "haya_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh O‘zining eng yaxshi bandalarining sifatlarini bayon qilmoqda. Ularning eng birinchi sifatlaridan biri — kamtarlikdir. Bu sifat nafaqat tashqi xulq-atvorda, balki qo‘pollik va nodonlikka xotirjam munosabat bildirishda ham namoyon bo‘ladi."
+    },
+    {
+      "id": "haya_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Kibr bilan odamlardan yuz o‘girma va yer yuzida manmanlik bilan yurma. Albatta, Alloh hech bir kibrli va maqtanchoq kishini sevmaydi.\"\n\"Luqmon\" surasi, 31:18."
+    },
+    {
+      "id": "haya_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nKibr faqat so‘zlarda namoyon bo‘lmaydi. U insonning qarashida, yurishida, odamlarga munosabatida va xulq-atvorida ham ko‘rinishi mumkin. Alloh kibrning barcha ko‘rinishlarini man qiladi va insonni kamtarlikka chaqiradi."
+    },
+    {
+      "id": "haya_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Oxirat diyorini Biz yer yuzida kibrlanishni va buzg‘unchilik qilishni istamaydigan kishilar uchun tayyorlaganmiz. Yaxshi oqibat taqvodorlar uchundir.\"\n\"Al-Qasas\" surasi, 28:83."
+    },
+    {
+      "id": "haya_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nO‘zini odamlardan ustun qo‘yishga intilish insonning ma'naviy halokatiga sabab bo‘ladi. Oxiratdagi haqiqiy muvaffaqiyat qalbini kibrdan poklagan va faqat Allohning roziligini izlagan kishilarga nasib etadi."
+    },
+    {
+      "id": "haya_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "haya_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kim Alloh uchun kamtarlik qilsa, Alloh uni yuksaltiradi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №2588."
+    },
+    {
+      "id": "haya_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nKo‘p odamlar kamtarlik ularning obro‘sini pasaytiradi deb o‘ylaydilar. Ammo Rasululloh ﷺ buning aksini aytganlar. Kim Alloh uchun kamtarlik qilsa, Alloh uni O‘z huzurida ham, insonlar oldida ham ulug‘ qiladi."
+    },
+    {
+      "id": "haya_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Qalbida zarracha kibr bo‘lgan kishi Jannatga kirmaydi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №91."
+    },
+    {
+      "id": "haya_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nKibr qalbning eng xavfli kasalliklaridan biridir. U insonning haqiqatni qabul qilishiga, o‘z xatosini tan olishiga va Allohga ixlos bilan ibodat qilishiga to‘sqinlik qiladi. Shuning uchun har bir musulmon o‘zida kamtarlikni tarbiyalashi va kibrga qarshi doimo kurashishi kerak."
+    },
+    {
+      "id": "haya_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "haya_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه aytganlar:\n\"Kim Alloh uchun kamtarlik qilsa, Alloh uni yuksaltiradi.\"\nBu nasihat Rasululloh ﷺning so‘zlari ma'nosiga mos keladi va sahobalar uni go‘zal axloqni tarbiyalashda ko‘p eslatganlar."
+    },
+    {
+      "id": "haya_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar haqiqiy ulug‘lik kibr bilan emas, balki kamtarlik bilan qo‘lga kiritilishini yaxshi tushunganlar. Inson o‘zini odamlardan qanchalik ustun qo‘ymasa, Alloh huzurida uning darajasi shunchalik yuksak bo‘ladi."
+    },
+    {
+      "id": "haya_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"O‘zidan mamnun bo‘lgan kishi halok bo‘ladi.\"\nManba:\nBu Ibn Mas'ud رضي الله عنهning mashhur hikmatli so‘zi bo‘lib, ilk asarlar to‘plamlarida va Islom axloqiga oid kitoblarda keltirilgan."
+    },
+    {
+      "id": "haya_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nO‘ziga mahliyo bo‘lish va o‘zidan faxrlanish insonning qalbini asta-sekin ko‘r qiladi. U o‘z kamchiliklarini ko‘rmay qo‘yadi, nasihatni qabul qilmaydi va ixlosdan uzoqlashadi. Kamtarlik esa insonga doimo o‘zini isloh qilib borishga yordam beradi."
+    },
+    {
+      "id": "haya_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "haya_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "haya_scholars_2",
+      "type": "quote",
+      "text": "\"Kamtarlik — bu haqiqatni qabul qilish va odamlarga nisbatan kibrni tark etishdir.\""
+    },
+    {
+      "id": "haya_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* (kibr va kamtarlik haqidagi hadislarga sharhlari)."
+    },
+    {
+      "id": "haya_scholars_4",
+      "type": "mainText",
+      "text": "Bu shuni anglatadiki, haqiqatan kamtar inson haqiqatni uni kim aytganidan qat'i nazar qabul qiladi — katta yoki kichik, boy yoki kambag‘al bo‘lishidan qat'i nazar."
+    },
+    {
+      "id": "haya_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "haya_scholars_6",
+      "type": "quote",
+      "text": "\"Inson Parvardigorini qanchalik yaxshi tanisa, uning kamtarligi shunchalik ortadi. Va o‘zini qanchalik yaxshi tanisa, o‘zida faxrlanish uchun shunchalik kam sabab topadi.\""
+    },
+    {
+      "id": "haya_scholars_7",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb tarbiyasi va nafsni poklash haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "haya_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar haqiqiy kamtarlik Allohni va insonning o‘zini to‘g‘ri tanishidan tug‘ilishini ko‘rsatadi."
+    },
+    {
+      "id": "haya_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "haya_simple_1",
+      "type": "mainText",
+      "text": "Kamtarlik (tavozu', التواضع) — bu insonning ilmiga, boyligiga, martabasiga yoki muvaffaqiyatiga qaramay, o‘zini boshqalardan ustun deb bilmasligidir."
+    },
+    {
+      "id": "haya_simple_2",
+      "type": "mainText",
+      "text": "Kamtar inson o‘z qadrini biladi."
+    },
+    {
+      "id": "haya_simple_3",
+      "type": "mainText",
+      "text": "Ammo u ega bo‘lgan barcha yaxshiliklar Allohning fazli va marhamati ekanini ham yaxshi tushunadi."
+    },
+    {
+      "id": "haya_simple_4",
+      "type": "mainText",
+      "text": "Shuning uchun u odamlar ustidan ustunlik izlamaydi."
+    },
+    {
+      "id": "haya_simple_5",
+      "type": "mainText",
+      "text": "Kamtar inson:"
+    },
+    {
+      "id": "haya_simple_6",
+      "type": "mainText",
+      "text": "yutuqlari bilan maqtanmaydi;"
+    },
+    {
+      "id": "haya_simple_7",
+      "type": "mainText",
+      "text": "barcha odamlarga hurmat bilan munosabatda bo‘ladi;"
+    },
+    {
+      "id": "haya_simple_8",
+      "type": "mainText",
+      "text": "haqiqatni uni kim aytganidan qat'i nazar qabul qiladi;"
+    },
+    {
+      "id": "haya_simple_9",
+      "type": "mainText",
+      "text": "o‘zini boshqalardan yaxshiroq deb hisoblamaydi;"
+    },
+    {
+      "id": "haya_simple_10",
+      "type": "mainText",
+      "text": "barcha ne'matlar uchun Allohga shukr qiladi;"
+    },
+    {
+      "id": "haya_simple_11",
+      "type": "mainText",
+      "text": "o‘zi uchun alohida muomala talab qilmaydi."
+    },
+    {
+      "id": "haya_simple_12",
+      "type": "mainText",
+      "text": "Haqiqiy kamtarlik kuchli iymondan tug‘iladi."
+    },
+    {
+      "id": "haya_simple_13",
+      "type": "mainText",
+      "text": "Inson Allohning ulug‘ligini qanchalik chuqur anglab borsa, o‘zini Uning maxluqlari ustidan shunchalik kam ustun qo‘yadi."
+    },
+    {
+      "id": "haya_simple_14",
+      "type": "mainText",
+      "text": "Mevali daraxtni tasavvur qiling."
+    },
+    {
+      "id": "haya_simple_15",
+      "type": "mainText",
+      "text": "Undagi mevalar qancha ko‘p bo‘lsa, shoxlari shuncha pastga egiladi."
+    },
+    {
+      "id": "haya_simple_16",
+      "type": "mainText",
+      "text": "Mevasiz shoxlar esa, aksincha, yuqoriga cho‘ziladi."
+    },
+    {
+      "id": "haya_simple_17",
+      "type": "mainText",
+      "text": "Inson ham xuddi shunday."
+    },
+    {
+      "id": "haya_simple_18",
+      "type": "mainText",
+      "text": "Ilmi, yaxshi amallari va hikmati ortgani sari u yanada kamtar bo‘lib boradi."
+    },
+    {
+      "id": "haya_simple_19",
+      "type": "mainText",
+      "text": "Kibr esa ko‘pincha inson o‘zini mukammal deb o‘ylay boshlagan joyda paydo bo‘ladi."
+    },
+    {
+      "id": "haya_simple_20",
+      "type": "mainText",
+      "text": "Haqiqiy ulug‘lik har doim kamtarlik bilan birga bo‘ladi."
+    },
+    {
+      "id": "haya_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "haya_life_examples",
+      "type": "list",
+      "items": [
+        "Undagi mevalar qancha ko‘p bo‘lsa, shoxlari shuncha pastga egiladi.",
+        "Mevasiz shoxlar esa, aksincha, yuqoriga cho‘ziladi.",
+        "Ilmi, yaxshi amallari va hikmati ortgani sari u yanada kamtar bo‘lib boradi."
+      ]
+    },
+    {
+      "id": "haya_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "haya_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Kamtarlik — bu o‘zingni hammadan yomon deb hisoblash.\" Yo‘q. Islom insonni o‘zini xo‘rlashga chaqirmaydi. Kamtarlik — bu o‘zingni boshqalardan ustun qo‘ymaslikdir."
+    },
+    {
+      "id": "haya_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Agar men muvaffaqiyatga erishgan bo‘lsam, o‘zim bilan biroz faxrlansam bo‘ladi.\" Yo‘q. Barcha qobiliyatlar, ilm, boylik va muvaffaqiyatlar Allohning in'omidir. Shuning uchun inson o‘z nafsi bilan emas, balki Allohga shukr qilish bilan mashg‘ul bo‘lishi kerak."
+    },
+    {
+      "id": "haya_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Kibr faqat boshqalarni ochiqchasiga kamsitishda namoyon bo‘ladi.\" Yo‘q. Kibr nasihatni rad etishda, odamlarga mensimasdan qarashda yoki doimo o‘zini haq deb bilishda ham namoyon bo‘lishi mumkin."
+    },
+    {
+      "id": "haya_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Kamtar inson o‘ziga ishonmasligi kerak.\" Yo‘q. Musulmon o‘ziga ishongan, qat'iyatli va kuchli bo‘lishi mumkin. Ammo shu bilan birga u Alloh oldida kamtar va odamlarga nisbatan hurmatli bo‘lib qoladi."
+    },
+    {
+      "id": "haya_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "haya_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Meni maqtashganda bundan ortiqcha xursand bo‘lamanmi?",
+        "O‘z xatolarimni tan olish men uchun osonmi?",
+        "Mendan yoshroq yoki tajribasi kamroq odamning nasihatini qabul qila olamanmi?",
+        "Ilmim, boyligim yoki mavqeim sababli o‘zimni boshqalardan ustun deb hisoblaymanmi?",
+        "Muvaffaqiyatlarim uchun Allohga shukr qilamanmi yoki ularni faqat o‘zimning xizmatim deb bilamanmi?"
+      ]
+    },
+    {
+      "id": "haya_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "haya_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Kimdir sizga foydali nasihat bersa, uni o‘zingizni oqlamasdan minnatdorlik bilan qabul qiling.",
+        "Hech bo‘lmaganda bitta yaxshi amalni shunday bajaringki, uni Allohdan boshqa hech kim bilmasin.",
+        "Har kuni kechqurun ilovaga nafsingizni yengib, kamtarlik ko‘rsatgan bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "haya_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "haya_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Kamtarlik musulmonning eng go‘zal fazilatlaridan biridir.",
+        "U insonni kamsitmaydi, aksincha, Alloh huzurida yuksaltiradi.",
+        "Haqiqiy kamtarlik barcha ne'matlar faqat Allohdan ekanini tan olishdan boshlanadi.",
+        "Kibr qalbni ko‘r qiladi va haqiqatni qabul qilishga to‘sqinlik qiladi.",
+        "Rasululloh ﷺ kamtarlik va tavozuning eng go‘zal namunasi edilar.",
+        "Inson Allohga qanchalik yaqinlashsa, o‘zini odamlardan shunchalik ustun qo‘ymaydi va uning axloqi shunchalik go‘zal bo‘ladi."
+      ]
+    }
+  ]
+}

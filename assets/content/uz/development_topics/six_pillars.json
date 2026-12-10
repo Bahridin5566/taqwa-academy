@@ -1,0 +1,863 @@
+{
+  "lessonId": "topic_faith_six_pillars",
+  "title": "Iymonning olti rukni",
+  "subtitle": "Iymon olti ustunga qurilgan - islom dinining yagona va bo'linmas poydevori.",
+  "metadata": {
+    "authoringStatus": "machine_translated_draft",
+    "contentReviewStatus": "pending",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "pending_full_native_review",
+    "sourceVerificationStatus": "pending",
+    "version": "2.0.0-draft",
+    "lastUpdated": "2026-08-22",
+    "publicationStatus": "not_connected"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:285; An-Nisa 4:136; Al-Hujurat 49:15",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Hadith of Jibril",
+      "reference": "Sahih Muslim 8a; numbering varies by edition",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Classical Sunni and Hanafi creed commentary",
+      "reference": "Exact Arabic wording, attributions, theological framing, and edition references require qualified review",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "mentalHealth",
+      "title": "Professional review",
+      "reference": "Clinical review required for passages on panic, intrusive thoughts, and compulsive repentance",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "six_pillars_section_why",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o'rganish muhim?"
+    },
+    {
+      "id": "six_pillars_why_1",
+      "type": "introduction",
+      "text": "Uyni tasavvur qiling."
+    },
+    {
+      "id": "six_pillars_why_2",
+      "type": "introduction",
+      "text": "Uning kuchli bo'lishi uchun kuchli poydevor kerak."
+    },
+    {
+      "id": "six_pillars_why_3",
+      "type": "introduction",
+      "text": "Agar poydevor shikastlangan bo'lsa, hech qanday chiroyli devorlar yoki qimmatbaho uyingizda uyni vayronagarchilikdan qutqara olmaydi."
+    },
+    {
+      "id": "six_pillars_why_4",
+      "type": "introduction",
+      "text": "Musulmonning iymoni ham shunday."
+    },
+    {
+      "id": "six_pillars_why_5",
+      "type": "introduction",
+      "text": "Iymon olti buyuk ustundan iborat mustahkam poydevorga ega."
+    },
+    {
+      "id": "six_pillars_why_6",
+      "type": "introduction",
+      "text": "Agar biror kishi ulardan kamida bittasiga ishonmasa yoki ongli ravishda rad etsa, iymoni to'liq bo'lmaydi."
+    },
+    {
+      "id": "six_pillars_why_7",
+      "type": "introduction",
+      "text": "Shuning uchun ham Rasululloh sollallohu alayhi vasallam har bir musulmon nimaga ishonishlari lozimligini batafsil bayon qilganlar."
+    },
+    {
+      "id": "six_pillars_why_8",
+      "type": "introduction",
+      "text": "Ushbu asoslarni bilmasdan turib, to'g'ri e'tiqodni shakllantirish mumkin emas."
+    },
+    {
+      "id": "six_pillars_why_9",
+      "type": "introduction",
+      "text": "Shunday ekan, iymonning olti ruknini o‘rganish har bir musulmonning burchidir."
+    },
+    {
+      "id": "six_pillars_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o'rganganingizdan so'ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "iymonning olti ustuni nimadan iborat;",
+        "nima uchun ularning har biri talab qilinadi;",
+        "bu asoslarning bir-biri bilan qanday bog'liqligi;",
+        "agar kishi ustunlardan birini rad etsa nima bo'ladi;",
+        "olti ustunga ishonish musulmonning kundalik hayotiga qanday ta'sir qiladi."
+      ]
+    },
+    {
+      "id": "six_pillars_section_main",
+      "type": "section",
+      "title": "Asosiy fikr; asosiy g'oya"
+    },
+    {
+      "id": "six_pillars_main_1",
+      "type": "mainText",
+      "text": "Iymon olti asosga qurilgan: Allohga, Uning farishtalariga, Kitoblariga, Payg'ambarlariga, oxirat kuniga va taqdirga - yaxshi va qiyin iymon. Bu ustunlarning barchasi bir butunlikni tashkil qiladi va ularning barchasiga iymon keltirmasa, to'liq iymon bo'lmaydi."
+    },
+    {
+      "id": "six_pillars_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi"
+    },
+    {
+      "id": "six_pillars_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo aytdi:\n\"Payg'ambar o'ziga Robbisi tomonidan nozil qilingan narsaga iymon keltirdi, mo'minlar ham Allohga, farishtalariga, kitoblariga va payg'ambarlariga iymon keltirdilar...\"\nBaqara surasi, 285-oyat."
+    },
+    {
+      "id": "six_pillars_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh taolo har bir mo'minning asosiy e'tiqodlarini sanab o'tadi. Haqiqiy musulmon Alloh nozil qilgan hamma narsani, dinning bir qismini bo‘lib, boshqa qismini inkor etmagan holda qabul qiladi. Bu oyat iymonning har bir musulmon uchun farz bo‘lgan ba’zi asoslari borligiga ishora qiladi."
+    },
+    {
+      "id": "six_pillars_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo aytdi:\n\"Yuzlaringizni sharqqa yoki g'arbga burishingiz taqvo emas. Allohga, oxirat kuniga, farishtalarga, kitobga va payg'ambarlarga iymon keltirgan kishi taqvodordir...\"\n“Baqara” surasi, 177-oyat."
+    },
+    {
+      "id": "six_pillars_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHaqiqiy xudojo'ylik tashqi harakatlardan boshlanmaydi. Bu to'g'ri imondan boshlanadi. Shundagina iymon yaxshi amallarda, ibodatda va go‘zal xulqda namoyon bo‘ladi."
+    },
+    {
+      "id": "six_pillars_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo aytdi:\n\"Ey iymon keltirganlar! Allohga, Uning payg'ambariga, Uning payg'ambariga nozil qilgan kitobiga va avval nozil qilgan kitobiga iymon keltiring. Kim Allohga, farishtalariga, kitobiga, payg'ambarlariga va oxirat kuniga iymon keltirmasa, chuqur zalolatga tushib qolgandir\".\n“Niso” surasi, 136-oyat."
+    },
+    {
+      "id": "six_pillars_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh taolo iymon asoslarini yana sanab o‘tadi va ulardan birortasini ham inkor etish jiddiy xato ekanligini ogohlantiradi. Demak, musulmon kishi iymonning barcha ustunlarini to‘liq qabul qilishi shart."
+    },
+    {
+      "id": "six_pillars_section_hadith",
+      "type": "section",
+      "title": "Rasululloh sollallohu alayhi vasallam aytganlari"
+    },
+    {
+      "id": "six_pillars_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob rivoyat qilgan\nU aytdiki, bir kuni Jabroil ʿlyh ạlslạm Rasululloh sollallohu alayhi vasallamning huzurlariga erkak qiyofasida kelib, so‘radi:\n— Menga iymon haqida gapirib bering.\nRasululloh sollallohu alayhi vasallam javob berdilar:\n“Iymon – Allohga, Uning farishtalariga, kitoblariga, payg‘ambarlariga, oxirat kuniga iymon keltirish va taqdirga – yaxshi va yomonga iymondir”.\nYuborilgan:\nImom al-Buxoriy, “Sahih”, 50-hadis.\nImom Muslim, “Sahih”, 8-hadis."
+    },
+    {
+      "id": "six_pillars_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Hadisdan nimani tushunamiz?\n\nBu iymon asoslarini tushuntiruvchi eng toʻliq va eng mashhur hadisdir. Aynan shu yerdan musulmonlar imonning olti ustuni haqida bilib oladilar. Binobarin, Jabroil alayhissalomning hadisi islom aqidasining eng muhim manbalaridan biridir."
+    },
+    {
+      "id": "six_pillars_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra rẶy ạllh ʿnh rivoyat qilgan\nRasululloh sollallohu alayhi vasallam aytdilar:\n\"Mo'min zaif mo'mindan kuchliroq va Alloh taolo huzurida sevimliroqdir, garchi hammada yaxshilik bor bo'lsa ham...\"\nYuborilgan:\nImom Muslim, “Sahih”, 2664-hadis."
+    },
+    {
+      "id": "six_pillars_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Hadisdan nimani tushunamiz?\n\nMo‘minning quvvati iymonining kuchliligidan boshlanadi. Inson o‘z dinining asoslariga qanchalik kuchli iymon keltirsa, sinovlar, shubhalar va hayot qiyinchiliklariga shunchalik chidamli bo‘ladi."
+    },
+    {
+      "id": "six_pillars_section_companions",
+      "type": "section",
+      "title": "Buni sahobalar qanday tushunishgan?"
+    },
+    {
+      "id": "six_pillars_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Umar rivoyat qilgan\nU aytdi:\n\"Biz bir qancha vaqt yashadik, har birimizga avvaliga iymon keltirildi, keyin Qur'on nozil bo'ldi. Nima halol va nima man etilgan, nima amr va taqiqlarni o'rgandik va ularga qanday munosabatda bo'lishni o'rgandik. Va keyin shunday payt keldiki, odamga Qur'on birinchi bo'lib beriladi, u na amrlarini, na taqiqlarini tushunmay, qayerda to'xtash kerakligini bilmay boshidan oxirigacha o'qiydi\".\nYuborilgan:\nImom al-Hakim, *Al-Mustadrak*, 101-son.\nAl-Bayhaqiy ham keltirgan. Xabarning ma'nosi bir qator olimlar tomonidan ishonchli deb tan olingan."
+    },
+    {
+      "id": "six_pillars_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu xabardan nimani tushunamiz?\n\nSahobalar avvalo iymon asoslarini mustahkamladilar. Shundan keyingina ular katta hajmdagi bilimlarni o'rganishga o'tdilar. Ular kuchli iymonsiz ilm kutilgan foyda keltirmasligini tushundilar."
+    },
+    {
+      "id": "six_pillars_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud rẶy ạllh ʿnh rivoyat qilgan\nU aytdi:\n\"Qur'onni o'rganishdan oldin iymonni o'rgandik, keyin esa Qur'onni o'rgandik va shu tufayli iymonimiz ortdi\".\nYuborilgan:\nIbn Moja, *\"Sunan\"* (turli xil yo'llar bilan).\nBu xabarning ma'nosi olimlar tomonidan iymonni tarbiyalash usullarini tushuntirishda keng tilga olinadi."
+    },
+    {
+      "id": "six_pillars_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu xabardan nimani tushunamiz?\n\nMusulmonlarning birinchi avlodlari uchun iymon shunchaki bilim emas edi. Har bir yangi bilim iymonini mustahkamlab, hayotlarida o‘z aksini topishiga intildilar."
+    },
+    {
+      "id": "six_pillars_section_scholars",
+      "type": "section",
+      "title": "Olimlar tushuntirganidek"
+    },
+    {
+      "id": "six_pillars_scholars_1",
+      "type": "mainText",
+      "text": "Imom at-Tahoviy rḥmh ạllh yozganlar:"
+    },
+    {
+      "id": "six_pillars_scholars_2",
+      "type": "quote",
+      "text": "\"Allohga, farishtalariga, kitoblariga, payg'ambarlariga, oxirat kuniga va taqdirga - yaxshi-yomonga - Alloh taolodan iymon keltirdik\"."
+    },
+    {
+      "id": "six_pillars_scholars_3",
+      "type": "importantNote",
+      "text": "Manba: *“Aqida at-Tahaviya”*."
+    },
+    {
+      "id": "six_pillars_scholars_4",
+      "type": "mainText",
+      "text": "Bu so'zlar ahli sunna ulamolari orasida islom aqidasining eng mashhur xulosalaridan biriga aylandi."
+    },
+    {
+      "id": "six_pillars_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn Taymiya rḥmh ạllh yozganlar:"
+    },
+    {
+      "id": "six_pillars_scholars_6",
+      "type": "quote",
+      "text": "“Dinning asosi Rasululloh sollallohu alayhi vasallam keltirgan har bir narsaga, insonga maʼlum boʻlgan narsaga umumiy va batafsil eʼtiqod qilishdir”."
+    },
+    {
+      "id": "six_pillars_scholars_7",
+      "type": "importantNote",
+      "text": "Manba: *\"Majmu' al-Fatava\".*"
+    },
+    {
+      "id": "six_pillars_scholars_8",
+      "type": "mainText",
+      "text": "Demak, musulmon kishi Alloh va Rasuli sollallohu alayhi vasallamdan kelgan hamma narsani, aqidaning hech bir qismini inkor etmagan holda qabul qiladi."
+    },
+    {
+      "id": "six_pillars_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "six_pillars_simple_1",
+      "type": "mainText",
+      "text": "Iymonning olti ustuni har bir musulmon qabul qilishi kerak bo'lgan asosiy e'tiqoddir."
+    },
+    {
+      "id": "six_pillars_simple_2",
+      "type": "mainText",
+      "text": "Ular islom dinining asosidir."
+    },
+    {
+      "id": "six_pillars_simple_3",
+      "type": "mainText",
+      "text": "Har bir ustun boshqalarni to'ldiradi."
+    },
+    {
+      "id": "six_pillars_simple_4",
+      "type": "mainText",
+      "text": "Siz ulardan faqat ba'zilarini tanlay olmaysiz va boshqalarni rad eta olmaysiz."
+    },
+    {
+      "id": "six_pillars_simple_5",
+      "type": "mainText",
+      "text": "Haqiqiy imon oltita ustunni to'liq qabul qilishni talab qiladi."
+    },
+    {
+      "id": "six_pillars_simple_6",
+      "type": "mainText",
+      "text": "Bu ustunlar:"
+    },
+    {
+      "id": "six_pillars_simple_7",
+      "type": "mainText",
+      "text": "1. Allohga iymon."
+    },
+    {
+      "id": "six_pillars_simple_8",
+      "type": "mainText",
+      "text": "2. Farishtalarga ishonish."
+    },
+    {
+      "id": "six_pillars_simple_9",
+      "type": "mainText",
+      "text": "3. Allohning kitoblariga iymon keltirish."
+    },
+    {
+      "id": "six_pillars_simple_10",
+      "type": "mainText",
+      "text": "4. Payg‘ambar va elchilarga e’tiqod."
+    },
+    {
+      "id": "six_pillars_simple_11",
+      "type": "mainText",
+      "text": "5. Qiyomat kuniga iymon keltirish."
+    },
+    {
+      "id": "six_pillars_simple_12",
+      "type": "mainText",
+      "text": "6. Taqdirga (al-Qadar) iymon keltirish, ham yaxshi, ham qiyin."
+    },
+    {
+      "id": "six_pillars_simple_13",
+      "type": "mainText",
+      "text": "Rasululloh sollallohu alayhi vasallam Jabroil alayhissalomning mashhur hadislarida mana shu olti asosni bayon qilganlar, ulamolar buni Islomning eng buyuk hadislaridan biri deb atashadi."
+    },
+    {
+      "id": "six_pillars_simple_14",
+      "type": "mainText",
+      "text": "Oltita kuchli oyoq ustida turgan stolni tasavvur qiling."
+    },
+    {
+      "id": "six_pillars_simple_15",
+      "type": "mainText",
+      "text": "Barcha oyoqlar buzilmas ekan, stol mustahkam va barqaror turadi."
+    },
+    {
+      "id": "six_pillars_simple_16",
+      "type": "mainText",
+      "text": "Ammo ulardan kamida bittasini olib tashlasangiz, barqarorlik buziladi."
+    },
+    {
+      "id": "six_pillars_simple_17",
+      "type": "mainText",
+      "text": "Xuddi shu narsa iymonga ham tegishli."
+    },
+    {
+      "id": "six_pillars_simple_18",
+      "type": "mainText",
+      "text": "Olti ustunning har biri insonning iymonini qo'llab-quvvatlaydi."
+    },
+    {
+      "id": "six_pillars_simple_19",
+      "type": "mainText",
+      "text": "Allohga iymon hayotga mazmun beradi."
+    },
+    {
+      "id": "six_pillars_simple_20",
+      "type": "mainText",
+      "text": "Farishtalarga ishonish, biz qilayotgan har bir narsa yozib olinganligini eslatadi."
+    },
+    {
+      "id": "six_pillars_simple_21",
+      "type": "mainText",
+      "text": "Muqaddas Bitiklarga ishonish haqiqatga yo'lni ko'rsatadi."
+    },
+    {
+      "id": "six_pillars_simple_22",
+      "type": "mainText",
+      "text": "Payg'ambarlarga bo'lgan e'tiqod bizni bu yo'ldan to'g'ri yurishga o'rgatadi."
+    },
+    {
+      "id": "six_pillars_simple_23",
+      "type": "mainText",
+      "text": "Oxirat kuniga ishonish Alloh oldidagi mas'uliyatimizni eslab qolishimizga yordam beradi."
+    },
+    {
+      "id": "six_pillars_simple_24",
+      "type": "mainText",
+      "text": "Taqdirga ishonish sinovlar paytida tinchlik keltiradi."
+    },
+    {
+      "id": "six_pillars_simple_25",
+      "type": "mainText",
+      "text": "Bu asoslar jamlanganda iymon mustahkam va mustahkam bo'ladi."
+    },
+    {
+      "id": "six_pillars_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "six_pillars_life_examples",
+      "type": "list",
+      "items": [
+        "Barcha oyoqlar buzilmas ekan, stol mustahkam va barqaror turadi.",
+        "Ammo ulardan kamida bittasini olib tashlasangiz, barqarorlik buziladi.",
+        "Olti ustunning har biri insonning iymonini qo'llab-quvvatlaydi."
+      ]
+    },
+    {
+      "id": "six_pillars_v2_001",
+      "type": "section",
+      "title": "Nima uchun ustunlar bitta poydevorni tashkil qiladi?"
+    },
+    {
+      "id": "six_pillars_v2_002",
+      "type": "mainText",
+      "text": "Oltita ustun oltita turli mavzular emas. Allohga iymon haqiqat va ibodatning manbasini belgilaydi. Farishtalar yaratilgan yashirin dunyo va buyruqlarni uzatish bilan bog'liq. Muqaddas Yozuvlar vahiyni o'z ichiga oladi, xabarchilar tushuntiradi va yo'l-yo'riqni o'zida mujassam etgan. Oxirat kuni yakuniy mas'uliyatni ochib beradi, taqdir esa insonning mas'uliyatini bekor qilmasdan, Allohning mukammal ilmi, irodasi va hikmatini o'rnatadi."
+    },
+    {
+      "id": "six_pillars_v2_003",
+      "type": "mainText",
+      "text": "Siz faqat shaxsiy tajribaga yaqin ko'rinadigan va qolganlarini ataylab rad etadigan ustunlarni qabul qila olmaysiz. Yashirin narsa haqidagi bilimning manbai fantaziya, tush, kino yoki mashhur afsona emas, balki vahiydir. Qur'on va sahih sunnatda batafsil ma'lumot berilmagan bo'lsa, talaba to'xtaydi va farazni majburiy e'tiqodga aylantirmaydi."
+    },
+    {
+      "id": "six_pillars_v2_004",
+      "type": "mainText",
+      "text": "Ustunlarni o'rganish amaliy maqsadga ega. Ular duoni, qarorlarni, gunohga, sinovga, o'limga va odamlarga munosabatni o'zgartiradilar. Agar dars faqat atamalar ro'yxati bo'lib qolsa, inson iymonning to'liq tarbiyaviy kuchini ko'rmagan. Bunday holda, amaliy xulosa isbotdan kelib chiqishi kerak va yashirincha yangi tafsilotlarni qo'shmasligi kerak."
+    },
+    {
+      "id": "six_pillars_v2_005",
+      "type": "section",
+      "title": "Birinchi ustun: Allohga iymon"
+    },
+    {
+      "id": "six_pillars_v2_006",
+      "type": "mainText",
+      "title": "Ibodatning o'ziga xosligi",
+      "text": "Faqat Allohgina ibodatga loyiqdir. Duo, ibodatdan qo'rqish, umid, qurbonlik va oliy umid Unga qaratilgan. Tabiiy sevgi va mavjud yordam uchun odamlarga murojaat qilish, agar belgilangan chegaralar saqlanib qolsa, ibodat bilan teng kelmaydi."
+    },
+    {
+      "id": "six_pillars_v2_007",
+      "type": "mainText",
+      "title": "Ismlar va sifatlar",
+      "text": "Mo'min Alloh taolo O'zini nima bilan vasf qilganini va Rasululloh sollallohu alayhi vasallam vasf qilgan narsalarni inkor etmasdan, maxluqotga o'xshatmay va noma'lum narsani o'ylab topmasdan tasdiqlaydi. To'g'ri teologik formulalar malakali o'qituvchidan tayyorgarlikni talab qiladi."
+    },
+    {
+      "id": "six_pillars_v2_008",
+      "type": "mainText",
+      "title": "Dominantlik va sabablar",
+      "text": "Alloh yaratuvchi va boshqaruvchidir. Sabablar faqat Uning irodasi bilan ishlaydi, lekin inson ruxsat etilgan vositalar va vazifalar uchun javobgardir. E'tiqod davolanish, ish va xavfsizlikni rad etishni oqlamaydi."
+    },
+    {
+      "id": "six_pillars_v2_009",
+      "type": "mainText",
+      "title": "Amaliy meva",
+      "text": "Allohni bilish sevgini, qo'rquvni, umidni, minnatdorchilikni va samimiyatni kuchaytiradi. Mo'min odamlarning maqtoviga kamroq bog'liq, lekin ularning qonuniy huquqlarini e'tiborsiz qoldirish uchun samimiyatdan foydalanmaydi."
+    },
+    {
+      "id": "six_pillars_v2_010",
+      "type": "section",
+      "title": "Ikkinchi ustun: farishtalarga ishonish"
+    },
+    {
+      "id": "six_pillars_v2_011",
+      "type": "mainText",
+      "title": "Allohning bandalarini yaratgan",
+      "text": "Farishtalar Allohning yaratganlaridir, ular U bilan raqobat qilmaydilar va Uning amrlarini bajaradilar. Ularga sig'inish yoki ibodat bilan bog'liq bo'lgan hech qanday tarzda murojaat qilinmaydi."
+    },
+    {
+      "id": "six_pillars_v2_012",
+      "type": "mainText",
+      "title": "Ilm faqat vahiydan",
+      "text": "Farishtalarning ismlari, vazifalari va sifatlari Qur'on va sahih sunnat asosida qabul qilingan. Badiiy obraz, xalq hikoyasi yoki shaxsiy qarash diniy haqiqatni tasdiqlamaydi."
+    },
+    {
+      "id": "six_pillars_v2_013",
+      "type": "mainText",
+      "title": "Ishni qayd etishdan xabardorlik",
+      "text": "Amallarni yozuvchi farishtalarga ishonish, yashirin va oshkora nutq uchun mas'uliyatni kuchaytiradi. Bu dahshatli vahima ichida yashash yoki har bir beixtiyor fikrni sanashga urinish degani emas."
+    },
+    {
+      "id": "six_pillars_v2_014",
+      "type": "mainText",
+      "title": "Ruhlar va odamlardan farqi",
+      "text": "Farishtalar jinlar, o'liklarning ruhlari yoki yaxshilik ramzlari bilan aralashmasliklari kerak. Har bir toifaning manbalarda o'ziga xos tavsifi mavjud. Tafsilotlarni bilmaslik ezoterik sxemalar bilan to'ldirilmaydi."
+    },
+    {
+      "id": "six_pillars_v2_015",
+      "type": "section",
+      "title": "Uchinchi ustun: Muqaddas Bitiklarga ishonish"
+    },
+    {
+      "id": "six_pillars_v2_016",
+      "type": "mainText",
+      "title": "Yo'l-yo'riq sifatida vahiy",
+      "text": "Alloh taolo o'z payg'ambarlariga kitob nozil qildi. Musulmon kishi aytilgan vahiylarga asl holida va Qur'onga yakuniy hidoyat va mezon sifatida ishonadi. Oldingi matnlarning saqlanishi va tarixi tafsilotlari alohida va soddalashtirilgan shiorlarsiz o'rganiladi."
+    },
+    {
+      "id": "six_pillars_v2_017",
+      "type": "mainText",
+      "title": "Qur'on o'qiladi va tushuniladi",
+      "text": "Qur'onga e'tiqod hurmat, o'qish, tafakkur va ergashishni o'z ichiga oladi. Tarjima ma'noni bildiradi, lekin barcha huquqiy jihatlarda arabcha Qur'onga aylanmaydi. Murakkab misralar til va tan olingan tafsir orqali o‘rganiladi."
+    },
+    {
+      "id": "six_pillars_v2_018",
+      "type": "mainText",
+      "title": "Siz shunchaki qulay bo'lgan narsani tanlay olmaysiz",
+      "text": "Inson o'z xohish-istagini vahiy o'lchovi qilib qo'ymaydi. Agar me'yor qiyin bo'lsa, u aniqlik va tushunishni aniqlaydi, yordam so'raydi va o'zini tuzatadi. Tushunishdagi qiyinchilik matnni buzishga yo'l qo'ymaydi."
+    },
+    {
+      "id": "six_pillars_v2_019",
+      "type": "mainText",
+      "title": "Aniqlik bilan uzatish",
+      "text": "Muqaddas Bitikdan iqtibos keltirayotganda siz sura va oyatni ko'rsatishingiz kerak, kontekstni kesib tashlamasligingiz va semantik tarjima va sharhni farqlashingiz kerak. Havolasiz chiroyli karta ishonchli manba emas."
+    },
+    {
+      "id": "six_pillars_v2_020",
+      "type": "section",
+      "title": "To'rtinchi ustun: Payg'ambarlarga iymon"
+    },
+    {
+      "id": "six_pillars_v2_021",
+      "type": "mainText",
+      "title": "Birlashtirilgan qo'ng'iroq",
+      "text": "Barcha payg'ambarlar yolg'iz Allohga ibodat qilishga chaqirdilar. Musulmon vahiy deb ataluvchi barcha payg‘ambarlarga iymon keltiradi va birini boshqasiga rad etmaydi."
+    },
+    {
+      "id": "six_pillars_v2_022",
+      "type": "mainText",
+      "title": "Inson tabiati va saylov",
+      "text": "Payg'ambarlar vahiy uchun tanlangan kishilar edi. Ularga ilohiy xislatlar yuklanmaydi va oddiy jamoat arboblariga kamaytirilmaydi. Sevgi hurmat va ishonchli yo'l-yo'riqlarga rioya qilish orqali namoyon bo'ladi."
+    },
+    {
+      "id": "six_pillars_v2_023",
+      "type": "mainText",
+      "title": "Bashorat muhri",
+      "text": "Muhammad sollallohu alayhi vasallam oxirgi payg'ambardir. Undan keyin yangi bashoratli vahiy haqidagi da'volar bu asosga ziddir. Orzular va ilhom yangi majburiy me'yorni yaratmaydi."
+    },
+    {
+      "id": "six_pillars_v2_024",
+      "type": "mainText",
+      "title": "Haqiqiy sunnat",
+      "text": "Rasululloh sollallohu alayhi vasallamga ergashish ishonchli hadisni zaif yoki uydirma xabardan farqlashni, mazmunni tushunishni va ulamolarning tushuntirishlarini talab qiladi. Ta'kidlangan sevgi unga manbasiz chiroyli so'zlarni aytishni oqlamaydi."
+    },
+    {
+      "id": "six_pillars_v2_025",
+      "type": "section",
+      "title": "Beshinchi ustun: oxirat kuniga iymon keltirish"
+    },
+    {
+      "id": "six_pillars_v2_026",
+      "type": "mainText",
+      "title": "Tirilish va hisob-kitob",
+      "text": "Alloh maxluqotni tiriltiradi va adolat bilan hukm qiladi. Dunyoviy jazodan mahrum bo'lish yakuniy muvaffaqiyat emas va bu hayotda huquqlarning yo'qolishi adolat yo'qligini anglatmaydi."
+    },
+    {
+      "id": "six_pillars_v2_027",
+      "type": "mainText",
+      "title": "Ishlar bo'yicha tayyorgarlik",
+      "text": "Hisob-kitobga ishonish tavba qilishga, ibodat qilishga, qarzlarni qaytarishga va zararni tuzatishga undaydi. Bu doimiy ravishda jannat yoki do'zaxni boshqalarga tayinlash uchun sabab bo'lmasligi kerak."
+    },
+    {
+      "id": "six_pillars_v2_028",
+      "type": "mainText",
+      "title": "Umid va qo'rquv",
+      "text": "Mo'min mas'uliyatdan qo'rqadi va rahmatga umid qiladi. Ba'zi tahdidlar umidsizlikka, ba'zi va'dalar esa beparvolikka olib kelishi mumkin. Qur'on va Sunnat ikkala yo'nalishni bog'laydi."
+    },
+    {
+      "id": "six_pillars_v2_029",
+      "type": "mainText",
+      "title": "Intim tafsilotlar",
+      "text": "Qabr, tirilish, jannat va do'zax voqealari faqat ishonchli matnlar doirasida tasvirlangan. O'limdan keyin qaytish haqidagi shov-shuvli hikoyalar va badiiy tasvirlar dalil bo'la olmaydi."
+    },
+    {
+      "id": "six_pillars_v2_030",
+      "type": "section",
+      "title": "Oltinchi ustun: Taqdirga ishonish"
+    },
+    {
+      "id": "six_pillars_v2_031",
+      "type": "mainText",
+      "title": "Allohning ilmi mukammaldir",
+      "text": "Alloh hamma narsani paydo bo'lishidan oldin biladi va yangi ilm o'zlashtirmaydi. Insonning kelajakni bilmasligi Uning bilimiga zid emas. Batafsil ilohiyot masalalari mutaxassis tomonidan, Ollohni yaratilishga o'xshatgan uy qurilishi analoglarisiz o'rganiladi."
+    },
+    {
+      "id": "six_pillars_v2_032",
+      "type": "mainText",
+      "title": "Iroda va ijod",
+      "text": "Hech narsa Allohning kuchi va irodasidan tashqariga chiqmaydi. Shu bilan birga, insonga o'zi yaratgan qobiliyati doirasida tanlash va mas'uliyat beriladi. Taqdir gunoh uchun uzr emas, ustozning bilimi shogirdini noto'g'ri javob berishga majbur qilganidek. Har qanday o'xshatish cheklangan bo'lib, Allohni to'liq tasvirlamaydi."
+    },
+    {
+      "id": "six_pillars_v2_033",
+      "type": "mainText",
+      "title": "Sabablardan foydalanish",
+      "text": "Inson davolanadi, ishlaydi, o'qiydi va xavfsizlik choralarini ko'radi. U belgilangan kelajakni bilmaydi va mavjud bilimlarga muvofiq harakat qiladi. Natijadan keyin u xatolarni tuzatadi va taqdirni ayblamaydi."
+    },
+    {
+      "id": "six_pillars_v2_034",
+      "type": "mainText",
+      "title": "Sinovga munosabat",
+      "text": "Qadrga ishonish, boshqa natijani kafolatlashiga ishonmasdan, sodir bo'lgan narsalarni qabul qilishga yordam beradi. Xafagarchilik va yordam so'rashga ruxsat beriladi; qabul qilish og'riq yoki adolatsizlikni inkor qilishni talab qilmaydi."
+    },
+    {
+      "id": "six_pillars_v2_035",
+      "type": "section",
+      "title": "Ustunlar bir-biriga qanday ta'sir qiladi"
+    },
+    {
+      "id": "six_pillars_v2_036",
+      "type": "mainText",
+      "title": "Vahiy va uzatish",
+      "text": "Alloh taolo Jabroil farishta orqali elchilarga hidoyat yuboradi va Muqaddas Kitob odamlar uchun risolatni saqlaydi. Bu bog'liqlik nima uchun bir elementga bo'lgan e'tiqod boshqalardan ajratilmaganligini ko'rsatadi."
+    },
+    {
+      "id": "six_pillars_v2_037",
+      "type": "mainText",
+      "title": "Etakchilik va mas'uliyat",
+      "text": "Payg'ambarlar yo'lni aniqlaydilar va oxirat kuni hidoyatga javob berish uchun hisob-kitobni qo'yadilar. Mas'uliyat adolatli va Allohning har bir inson haqidagi bilimiga asoslanadi."
+    },
+    {
+      "id": "six_pillars_v2_038",
+      "type": "mainText",
+      "title": "Taqdir va harakat",
+      "text": "Alloh biladi va oldindan belgilab qo'ydi, lekin inson vahiy oladi, farzni tushunadi va amal qiladi. Biror kishi bilmagan yashirin buyruqni o'zi biladigan aniq buyruqqa qarshi ishlata olmaysiz."
+    },
+    {
+      "id": "six_pillars_v2_039",
+      "type": "mainText",
+      "title": "Yurak va moyillik",
+      "text": "Allohning kuzatuviga, amallarni yozib borishiga va hisobiga ishonish inson nazorati bo'lmagan joyda insofni mustahkamlaydi. Bu atamalarni bilish bilan faxrlanishga emas, balki huquqlarni himoya qilishga olib kelishi kerak."
+    },
+    {
+      "id": "six_pillars_v2_040",
+      "type": "section",
+      "title": "Hayotiy vaziyatlar"
+    },
+    {
+      "id": "six_pillars_v2_041",
+      "type": "mainText",
+      "title": "1. Farishta haqidagi anonim hikoya",
+      "text": "Vaziyat. Chatda farishtaning yangi nomi va maxsus funksiyasi haqidagi manbasiz hikoya tarqalmoqda.\n\nTahlil qilish. Yashirin narsa vahiy bilan o'rnatiladi, ammo mashhurlik manba tomonidan tasdiqlanmaydi.\n\nTo'g'ri qadam. Diniy haqiqat sifatida ilgari surmang; oyat yoki ishonchli hadis toping yoki hikoyani tasdiqlanmagan deb belgilang."
+    },
+    {
+      "id": "six_pillars_v2_042",
+      "type": "mainText",
+      "title": "2. Baytning tarjimasi yagona ma’no deyiladi",
+      "text": "Vaziyat. Foydalanuvchi bahsni bitta ruscha so'zga asoslaydi.\n\nTahlil qilish. Tarjima cheklangan va arabcha kontekst va tafsirga muhtoj.\n\nTo'g'ri qadam. Tarjimalar, grammatika va tan olingan sharhlarni solishtiring."
+    },
+    {
+      "id": "six_pillars_v2_043",
+      "type": "mainText",
+      "title": "3. Yangi buyruq sifatida uxlash",
+      "text": "Vaziyat. Bir kishi o'z oilasidan tushida unga buyurilgan ishni bajarishni talab qiladi.\n\nTahlil qilish. Tush umumiy majburiy norma yaratmaydi va shariatni bekor qilmaydi.\n\nTo'g'ri qadam. Qur'on va Sunnatga muvofiq harakatni tekshiring; boshqalarga uyquni yuklamang."
+    },
+    {
+      "id": "six_pillars_v2_044",
+      "type": "mainText",
+      "title": "4. Qadar bilan gunoh oqlanadi",
+      "text": "Vaziyat. Qoidabuzarning aytishicha, uni oldindan belgilab qo'ygan.\n\nTahlil qilish. Shaxs aktdan oldin retseptni bilmagan va tanlov qilgan.\n\nTo'g'ri qadam. Mas'uliyatni tan oling, tavba qiling va huquqlaringizni tiklang."
+    },
+    {
+      "id": "six_pillars_v2_045",
+      "type": "mainText",
+      "title": "5. Tayyorgarlikdan keyin muvaffaqiyatsizlik",
+      "text": "Vaziyat. O‘quvchi yomon bahoni Allohning g‘azabiga dalil deb biladi.\n\nTahlil qilish. Dunyoviy oqibat barcha yashirin ma'nolarni ochib bermaydi.\n\nTo'g'ri qadam. Tayyorgarlikni tahlil qiling, jarayonni to'g'rilang va umidni saqlang."
+    },
+    {
+      "id": "six_pillars_v2_046",
+      "type": "mainText",
+      "title": "6. Ohirat kunidan qo'rqish vahimaga aylanadi",
+      "text": "Vaziyat. Inson uxlamaydi va tavbani cheksiz takrorlaydi.\n\nTahlil qilish. Foydali qo'rquv harakatga olib keladi; obsesif marosim boshqa yondashuvni talab qiladi.\n\nTo'g'ri qadam. Diniy qoidani oling va ruhiy salomatlik bo'yicha mutaxassisdan yordam oling."
+    },
+    {
+      "id": "six_pillars_v2_047",
+      "type": "mainText",
+      "title": "7. Aniq bir kishi uchun jannat kafolati",
+      "text": "Vaziyat. Yaxshi ish qilgandan so'ng, do'stga ma'lum bir yakuniy natija va'da qilinadi.\n\nTahlil qilish. Oxirgi hukm Allohga tegishlidir, faqat dalil bilan aytilganlar bundan mustasno.\n\nTo'g'ri qadam. Yaxshilikka umid qilish va g'aybga kafolat bermasdan duo qilish."
+    },
+    {
+      "id": "six_pillars_v2_048",
+      "type": "mainText",
+      "title": "8. Videodan keyin kafolatlangan jahannam",
+      "text": "Vaziyat. Biror kishi bir vaqtning o'zida bir parcha o'lik deb e'lon qilinadi.\n\nTahlil qilish. Haqiqat, mazmun, tavba va qalbning holati aniqlanmagan.\n\nTo'g'ri qadam. Qarorni tarqatmang va shaxsiy sud jarayonini vakolatli organlarga va Allohga qoldiring."
+    },
+    {
+      "id": "six_pillars_v2_049",
+      "type": "mainText",
+      "title": "9. Payg‘ambarning badiiy obrazi",
+      "text": "Vaziyat. Film biografiyaning asosiy manbasiga aylanadi.\n\nTahlil qilish. Dramatizatsiya voqealarni o'zgartiradi va dalil emas.\n\nTo'g'ri qadam. Sirani tasdiqlangan kitoblardan va alohida fantastikadan o'rganing."
+    },
+    {
+      "id": "six_pillars_v2_050",
+      "type": "mainText",
+      "title": "10. Kameradan tashqarida bo'lgani uchun shifokordan bosh tortish",
+      "text": "Vaziyat. Bemor davolanishni taqdirni qabul qilmaslik deb hisoblaydi.\n\nTahlil qilish. Sabablardan foydalanishning o'zi yaratilgan tartibga kiradi.\n\nTo'g'ri qadam. Shoshilinch yordamni kechiktirmasdan, muayyan masala bo'yicha shifokor va olim bilan bog'laning."
+    },
+    {
+      "id": "six_pillars_v2_051",
+      "type": "mainText",
+      "title": "11. Adolatsizlik tuzatilmay qoladi",
+      "text": "Vaziyat. Erkak hamma narsa qiyomatda hal bo'lishini aytadi va qarzni qaytarmaydi.\n\nTahlil qilish. Hisob-kitobga ishonish hozirgi paytda tuzatish majburiyatini kuchaytiradi.\n\nTo'g'ri qadam. Qarzni to'lang, kechirim so'rang va zararni tuzating."
+    },
+    {
+      "id": "six_pillars_v2_052",
+      "type": "mainText",
+      "title": "12. Muqaddasning tafsilotlari haqida tortishuv",
+      "text": "Vaziyat. Odamlar ishonchli matn bo'lmagan tafsilot ustida janjallashishadi.\n\nTahlil qilish. Faraz sadoqat va dushmanlik asosiga aylantiriladi.\n\nTo'g'ri qadam. Ma'lum bo'lgan narsalarni to'xtating va dalilsiz ayblamang."
+    },
+    {
+      "id": "six_pillars_v2_053",
+      "type": "section",
+      "title": "Qo'shimcha keng tarqalgan xatolar"
+    },
+    {
+      "id": "six_pillars_v2_054",
+      "type": "commonMistake",
+      "text": "Ustunlarni faqat eslash kerak bo'lgan ro'yxat sifatida tasavvur qiling."
+    },
+    {
+      "id": "six_pillars_v2_055",
+      "type": "commonMistake",
+      "text": "Matnsiz yashirin tafsilotlarni ixtiro qilish."
+    },
+    {
+      "id": "six_pillars_v2_056",
+      "type": "commonMistake",
+      "text": "Farishtalar, jinlar va o'liklarning ruhlarini aralashtirish."
+    },
+    {
+      "id": "six_pillars_v2_057",
+      "type": "commonMistake",
+      "text": "Uyquga yangi vahiyning kuchi atributi."
+    },
+    {
+      "id": "six_pillars_v2_058",
+      "type": "commonMistake",
+      "text": "Taqdirni gunoh uchun bahona sifatida ishlating."
+    },
+    {
+      "id": "six_pillars_v2_059",
+      "type": "commonMistake",
+      "text": "Qadrni qabul qilish niqobi ostida sabablarni rad qilish."
+    },
+    {
+      "id": "six_pillars_v2_060",
+      "type": "commonMistake",
+      "text": "Muayyan shaxsga jannat yoki do'zaxni kafolatlang."
+    },
+    {
+      "id": "six_pillars_v2_061",
+      "type": "commonMistake",
+      "text": "Badiiy filmni Syrahning ishonchli manbasi sifatida ko'rib chiqing."
+    },
+    {
+      "id": "six_pillars_v2_062",
+      "type": "commonMistake",
+      "text": "Vahiydan faqat qulay qismlarni tanlang."
+    },
+    {
+      "id": "six_pillars_v2_063",
+      "type": "commonMistake",
+      "text": "Ezoterizm va xurofot orqali yashirin narsalarni o'rganing."
+    },
+    {
+      "id": "six_pillars_v2_064",
+      "type": "section",
+      "title": "Kengaytirilgan o'z-o'zini tekshirish"
+    },
+    {
+      "id": "six_pillars_v2_065",
+      "type": "questions",
+      "title": "Olti ustunga oid savollar",
+      "items": [
+        "Har bir ustunni bitta aniq jumla bilan tushuntira olamanmi?",
+        "Allohga bo'lgan iymon mening ibodatimga qanday ta'sir qiladi?",
+        "Men farishtalar haqidagi tasdiqlanmagan hikoyalarni uzatyapmanmi?",
+        "Men Qur'onni semantik tarjima va tafsirdan farqlay olamanmi?",
+        "Hadisni Payg'ambar sollallohu alayhi vasallamga nisbat berishdan oldin tekshirib ko'ramanmi?",
+        "Hisob-kitobga ishonish boshqa odamlarning huquqlariga bo'lgan munosabatni qanday o'zgartirdi?",
+        "Men xatoni oldindan belgilab qo'yish bilan oqlayapmanmi?",
+        "Qanday ruxsat etilgan sababdan foydalanishim kerak?",
+        "Men manbasiz intim tafsilot haqida bahslashyapmanmi?",
+        "Qaysi ustun tizimli o'rganishga muhtoj?"
+      ]
+    },
+    {
+      "id": "six_pillars_v2_066",
+      "type": "section",
+      "title": "Haftaning kengaytirilgan amaliyoti"
+    },
+    {
+      "id": "six_pillars_v2_067",
+      "type": "practice",
+      "title": "Olti kun - oltita ustun, ettinchi kun - ulanish",
+      "items": [
+        "1-kun: Tavhid haqidagi bir oyatni o'rganing va amaliy samarasini yozing.",
+        "2-kun: Farishtalar haqidagi ma'lum ma'lumotni tekshiring.",
+        "3-kun: Qur'ondan bir parchani tafsir bilan o'qing.",
+        "4-kun: Sirahning bitta haqiqiy epizodini o'rganing.",
+        "5-kun: hisobni eslab, bitta huquqni qaytarish yoki himoya qilish.",
+        "6-kun: Mavjud sababni va nazorat qilib bo'lmaydigan natijani ajrating.",
+        "7-kun: Barcha oltita ustunning ulanishlarini xaritada tuzing."
+      ]
+    },
+    {
+      "id": "six_pillars_section_mistakes",
+      "type": "section",
+      "title": "Umumiy xatolar"
+    },
+    {
+      "id": "six_pillars_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. “Faqat Allohga ishonish kifoya”. Yo'q. Alloh taolo farishtalarga, kitoblarga, payg'ambarlarga, oxirat kuniga va taqdirga ishonishni ham farz qildi."
+    },
+    {
+      "id": "six_pillars_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. “Iymonning baʼzi ruknlari ahamiyatsizdir”. Yo'q. Barcha oltita ustunlar majburiydir. Siz ba'zilarini qabul qila olmaysiz va boshqalarni rad eta olmaysiz."
+    },
+    {
+      "id": "six_pillars_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. “Taqdir inson o‘z qilmishlari uchun javobgar emasligini bildiradi”. Yo'q, Alloh hamma narsani oldindan biladi, lekin insonning tanlovi bor va uning qarori va harakatlari uchun javobgardir."
+    },
+    {
+      "id": "six_pillars_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. “Olti ustunning nomini bilish kifoya.” Yo'q. Haqiqiy iymon faqat ularning ismlarini bilishda emas, balki ularga chin dildan ishonishda va shu e'tiqodga muvofiq yashashdadir."
+    },
+    {
+      "id": "six_pillars_section_reflect",
+      "type": "section",
+      "title": "O'zingizni sinab ko'ring"
+    },
+    {
+      "id": "six_pillars_reflection",
+      "type": "questions",
+      "title": "O'zingizni sinab ko'ring",
+      "text": "Halol o'ylab ko'ring:",
+      "items": [
+        "Iymonning olti ruknining hammasini istamasdan aytib bera olamanmi?",
+        "Har birining ma'nosini tushunamanmi?",
+        "Qaysi ustunni eng yomon bilaman?",
+        "Qiyomat kuniga ishonish kundalik harakatlarimga qanday ta'sir qiladi?",
+        "Taqdirga ishonish hayotdagi qiyinchiliklarni engishga qanday yordam beradi?"
+      ]
+    },
+    {
+      "id": "six_pillars_section_practice",
+      "type": "section",
+      "title": "Haftaning amaliyoti"
+    },
+    {
+      "id": "six_pillars_practice",
+      "type": "practice",
+      "title": "Haftaning amaliyoti",
+      "text": "Har kuni:",
+      "items": [
+        "Iymonning barcha olti ustunini yodingizdan osongina o'qiguncha takrorlang.",
+        "Har bir namozdan so'ng Allohdan iymonning barcha asoslariga bo'lgan iymoningizni mustahkamlashini so'rang.",
+        "Har kuni kechqurun, oltita ustundan biriga ishonish to'g'ri qaror qabul qilishga yoki sinovdan xotirjamroq dosh berishga yordam berganida, ilovaga bir marta yozib qo'ying."
+      ]
+    },
+    {
+      "id": "six_pillars_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "six_pillars_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Asosiy narsani eslang:",
+      "items": [
+        "Iymon olti ustun ustiga qurilgan.",
+        "Olti ustunning hammasi har bir musulmon uchun birdek farzdir.",
+        "Ular islom dinining yagona va ajralmas asosini tashkil qiladi.",
+        "Ulardan hech bo'lmaganda bittasini inkor etish e'tiqodning foydaliligini yo'q qiladi.",
+        "Inson bu asoslarni qanchalik yaxshi tushunsa, iymoni shunchalik mustahkam bo'ladi.",
+        "Iymonning olti ruknini o‘rganish islomni to‘g‘ri tushunish va Allohga ongli ravishda ibodat qilish yo‘lidagi birinchi qadamdir."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_heart_riya",
+  "type": "topic",
+  "area": "heart",
+  "title": "Рия",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 13,
+  "contentFile": "heart_riya",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

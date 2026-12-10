@@ -1,0 +1,598 @@
+{
+  "lessonId": "topic_faith_superstitions",
+  "title": "Xurofot va botil irimlar",
+  "subtitle": "Har bir inson balodan saqlanishni va yaxshilikka erishishni istaydi. Shu sababli ayrim odamlar turli alomatlarni izlay boshlaydilar: ma'lum raqamlar, hayvonlar, kunlar, tasodifiy voqealar yoki eshitilgan so‘zlardan qo‘rqadilar, muvaffaqiyat yoki omadsizlikni ayrim buyumlar, joylar yoki odamlarga bog‘laydilar. Bora-bora qalb faqat Allohga tavakkul qilish o‘rniga, hech qanday mustaqil qudratga ega bo‘lmagan narsalarga suyana boshlaydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-19"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Yunus 10:107; Al-Araf 7:131; Ya-Sin 36:18-19",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Musnad Ahmad; Sunan Abi Dawud",
+      "reference": "Al-Bukhari 5757, 5776; Muslim 2220, 2224; Ahmad 7045; Abu Dawud 3910",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "An-Nawawi; Ibn Taymiyyah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_superstitions_1",
+      "type": "section",
+      "title": "Nima uchun bu mavzu muhim?"
+    },
+    {
+      "id": "faith_superstitions_2",
+      "type": "introduction",
+      "text": "Har bir inson balodan saqlanishni va yaxshilikka erishishni istaydi. Shu sababli ayrim odamlar turli alomatlarni izlay boshlaydilar: ma'lum raqamlar, hayvonlar, kunlar, tasodifiy voqealar yoki eshitilgan so‘zlardan qo‘rqadilar, muvaffaqiyat yoki omadsizlikni ayrim buyumlar, joylar yoki odamlarga bog‘laydilar. Bora-bora qalb faqat Allohga tavakkul qilish o‘rniga, hech qanday mustaqil qudratga ega bo‘lmagan narsalarga suyana boshlaydi."
+    },
+    {
+      "id": "faith_superstitions_3",
+      "type": "introduction",
+      "text": "Islom insonni ana shunday qo‘rquv va xurofotlardan ozod qilish uchun kelgan. Mo‘min biladiki, foyda ham, zarar ham faqat Allohning qo‘lidadir. Barcha voqealar Uning taqdiri bilan sodir bo‘ladi. Bandaga esa joiz sabablarni qo‘llash, Parvardigoriga tavakkul qilish va o‘z taqdirini xurofot hamda yolg‘on alomatlarga bog‘lamaslik buyurilgan."
+    },
+    {
+      "id": "faith_superstitions_4",
+      "type": "introduction",
+      "text": "Shuning uchun har bir musulmon oqilona ehtiyotkorlik bilan xurofot, haqiqiy sabab bilan yolg‘on irim o‘rtasidagi farqni yaxshi bilishi muhimdir. Bu tavhidni pok saqlaydi, qalbga xotirjamlik beradi va hayotdagi voqealarga to‘g‘ri munosabatni shakllantiradi."
+    },
+    {
+      "id": "faith_superstitions_5",
+      "type": "section",
+      "title": "Xurofot va yolg‘on irimlar nima?"
+    },
+    {
+      "id": "faith_superstitions_6",
+      "type": "mainText",
+      "text": "Xurofot — bu biror buyum, raqam, hayvon, joy, inson, vaqt yoki hodisa o‘z-o‘zidan, Alloh belgilagan shar'iy yoki tabiiy asos bo‘lmagan holda, baxt, baxtsizlik, foyda yoki zarar keltiradi, degan e'tiqoddir."
+    },
+    {
+      "id": "faith_superstitions_7",
+      "type": "mainText",
+      "text": "Yolg‘on irim esa — hech qanday dalilsiz, tasodifiy hodisa yoki alomatga qarab yaxshilik yoki yomonlik kutishdir."
+    },
+    {
+      "id": "faith_superstitions_8",
+      "type": "mainText",
+      "text": "Islomdan oldin arablar ko‘pincha qushlarning uchishiga qarab safarlarini bekor qilar, turli alomatlarga qarab qaror chiqarar va hayotlarini shunday e'tiqodlar asosida qurardilar. Islom bu tasavvurlarni rad etdi va odamlarga faqat Allohga ishonishni o‘rgatdi."
+    },
+    {
+      "id": "faith_superstitions_9",
+      "type": "mainText",
+      "text": "Shu bilan birga, bir-biridan farq qiladigan bir necha narsani ajratib olish zarur."
+    },
+    {
+      "id": "faith_superstitions_10",
+      "type": "mainText",
+      "text": "Xurofot — mavjud bo‘lmagan bog‘liqlikka ishonishdir, ya'ni qandaydir hodisa bilan kelajakdagi voqealar orasida aslida yo‘q aloqani tasavvur qilish."
+    },
+    {
+      "id": "faith_superstitions_11",
+      "type": "mainText",
+      "text": "Oddiy sababiyat — bu Alloh O‘z yaratgan olamida belgilagan bog‘liqlikdir. Masalan, olov kuydiradi, suv chanqoqni qondiradi, davolanish esa Allohning irodasi bilan shifo topishga sabab bo‘lishi mumkin."
+    },
+    {
+      "id": "faith_superstitions_12",
+      "type": "mainText",
+      "text": "Ilmiy jihatdan tasdiqlangan bog‘liqlik — ishonchli kuzatuv va ilmiy tadqiqotlar orqali isbotlangan sababiyatdir. Bunday bilimlardan foydalanish nafaqat joiz, balki ko‘p hollarda zarurdir."
+    },
+    {
+      "id": "faith_superstitions_13",
+      "type": "mainText",
+      "text": "Shaxsiy tajriba ham har doim dalil bo‘la olmaydi. Biror hodisadan keyin bir necha marta bir xil natija kuzatilgan bo‘lsa ham, bu ular o‘rtasida haqiqiy qonuniyat borligini anglatmaydi. Inson ko‘pincha mos kelgan holatlarni eslab qoladi, ammo hech narsa sodir bo‘lmagan ko‘plab vaziyatlarni unutadi."
+    },
+    {
+      "id": "faith_superstitions_14",
+      "type": "mainText",
+      "text": "Joiz ehtiyotkorlik esa xurofotdan farq qiladi. Masalan, xavfsizlik qoidalariga rioya qilish, kasallik vaqtida ehtiyot choralarini ko‘rish, xavfli yo‘lda ehtiyot bo‘lish yoki safardan oldin avtomobilning sozligini tekshirish haqiqiy sabablarga asoslanadi, xayoliy alomatlarga emas."
+    },
+    {
+      "id": "faith_superstitions_15",
+      "type": "mainText",
+      "text": "Demak, Islom sabablarni qo‘llashni taqiqlamaydi. U faqat Alloh hech qanday ta'sir bermagan narsaga ta'sir kuchini nisbat berishni man etadi."
+    },
+    {
+      "id": "faith_superstitions_16",
+      "type": "section",
+      "title": "Nima uchun xurofot iymon, qalb va amallar uchun xavfli?"
+    },
+    {
+      "id": "faith_superstitions_17",
+      "type": "mainText",
+      "text": "Birinchi qarashda ko‘plab xurofotlar oddiy va zararsiz odatdek ko‘rinadi. Ammo vaqt o‘tishi bilan ular asta-sekin insonning hayotini boshqara boshlaydi."
+    },
+    {
+      "id": "faith_superstitions_18",
+      "type": "mainText",
+      "text": "Inson endi qarorlarini aql, shariat va Allohga tavakkul asosida emas, balki turli \"alomatlar\" asosida qabul qiladi. Tasodiflardan qo‘rqadi va aslida hech qanday ma'no bo‘lmagan joydan yashirin ma'no izlaydi."
+    },
+    {
+      "id": "faith_superstitions_19",
+      "type": "mainText",
+      "text": "Natijada bezovtalik, shubha va ikkilanish paydo bo‘ladi. Ba'zan inson faqat biror narsani yomon alomat deb bilgani uchun foydali ishni tark etadi. Ba'zan esa, aksincha, \"yaxshi alomat\"ga ishonib xato qaror qabul qiladi."
+    },
+    {
+      "id": "faith_superstitions_20",
+      "type": "mainText",
+      "text": "Eng katta xavf shundaki, qalb asta-sekin umid va qo‘rquvni mustaqil qudratga ega bo‘lmagan narsalarga bog‘lay boshlaydi."
+    },
+    {
+      "id": "faith_superstitions_21",
+      "type": "mainText",
+      "text": "Agar inson biror narsa Allohning irodasidan mustaqil ravishda foyda yoki zarar yetkazadi, deb e'tiqod qilsa, bunday aqida to‘g‘ri tavhidga zid bo‘ladi."
+    },
+    {
+      "id": "faith_superstitions_22",
+      "type": "mainText",
+      "text": "Ammo agar bunday fikrlar faqat xayoliga kelib, u ularni qabul qilmasa, qarorlarini ularga asoslamasa va tavakkulni faqat Allohga qilsa, bunday beixtiyor o‘ylar sababli gunohkor bo‘lmaydi. Xavf inson ana shunday botil e'tiqodlarni ongli ravishda qabul qilganida yoki ularga amal qila boshlaganida yuzaga keladi."
+    },
+    {
+      "id": "faith_superstitions_23",
+      "type": "mainText",
+      "text": "Shu bilan birga, muayyan bir inson haqida shoshilib hukm chiqarish ham joiz emas. Agar kimdir xurofotga o‘xshash gap aytsa yoki shubhali ish qilsa, bu uni darhol katta gunohda yoki hatto iymoniga oid masalada ayblash mumkin degani emas. Aqida masalalari ilmni, vaziyatni to‘g‘ri tushunishni, hujjat yetib borgan bo‘lishini va Ahli sunna val jamoa ulamolari bayon qilgan barcha shartlarning bajarilishini talab qiladi. Shuning uchun musulmon avvalo o‘z qalbini isloh qiladi va boshqalarga nisbatan adolat bilan muomala qiladi."
+    },
+    {
+      "id": "faith_superstitions_24",
+      "type": "section",
+      "title": "Qur'onda bu haqda nima deyilgan?"
+    },
+    {
+      "id": "faith_superstitions_25",
+      "type": "mainText",
+      "text": "Qur'oni Karim doimo barcha qudrat faqat Allohga tegishli ekanini va hech qanday yolg‘on irim yoki alomat Uning taqdirini o‘zgartira olmasligini eslatadi."
+    },
+    {
+      "id": "faith_superstitions_26",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n«Agar Alloh senga biror zarar yetkazsa, Uni O‘zidan boshqa hech kim ketkaza olmaydi. Agar U senga yaxshilikni iroda qilsa, Uning fazlini hech kim qaytara olmaydi.»\n(\"Yunus\" surasi, 10:107)"
+    },
+    {
+      "id": "faith_superstitions_27",
+      "type": "mainText",
+      "text": "Bu oyat shuni o‘rgatadiki, na buyumlar, na odamlar va na tasodifiy voqealar bizning taqdirimizni boshqaradi. Foyda beruvchi ham, zararni daf qiluvchi ham faqat Allohdir."
+    },
+    {
+      "id": "faith_superstitions_28",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo Fir'avn qavmi haqida xabar berib, ular boshlariga kelgan musibatlarni Muso alayhissalomni yomon alomat deb bilish bilan izohlaganlarini bayon qiladi. Alloh bunday fikrni rad etadi va ularning taqdiri Uning qo‘lida ekanini bildiradi.\n(\"A'rof\" surasi, 7:131)"
+    },
+    {
+      "id": "faith_superstitions_29",
+      "type": "quranEvidence",
+      "text": "Xuddi shuningdek, bir shaharning aholisi Allohning elchilarini o‘zlariga baxtsizlik keltirgan deb hisoblaganlar. Payg‘ambarlar ularga haqiqiy sabab o‘zlarining holati va haqiqatga bo‘lgan munosabatlarida ekanini aytganlar.\n(\"Yosin\" surasi, 36:18–19)"
+    },
+    {
+      "id": "faith_superstitions_30",
+      "type": "mainText",
+      "text": "Bu oyatlar shuni ko‘rsatadiki, odamlar qadim zamonlardan beri voqealarni yolg‘on irimlar bilan izohlashga uringanlar. Ammo Qur'on insonni to‘g‘ri tushunchaga qaytaradi: barcha voqealar Allohning taqdiri bilan sodir bo‘ladi, inson esa o‘z iymoni, amallari va tanlovi uchun javobgardir."
+    },
+    {
+      "id": "faith_superstitions_31",
+      "type": "section",
+      "title": "Sahih Sunnatda bu haqda nima deyilgan?"
+    },
+    {
+      "id": "faith_superstitions_32",
+      "type": "mainText",
+      "text": "Rasululloh ﷺ musulmonlarning e'tiqodini har qanday xurofotdan poklashga katta e'tibor berganlar."
+    },
+    {
+      "id": "faith_superstitions_33",
+      "type": "hadithEvidence",
+      "text": "U zot yomon irimlar o‘z-o‘zidan hech qanday ta'sir kuchiga ega emasligini va mo‘minning qarorlarini belgilamasligi kerakligini bayon qilganlar.\n(Sahih al-Buxoriy, № 5757; Sahih Muslim, № 2220)"
+    },
+    {
+      "id": "faith_superstitions_34",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Rasululloh ﷺ agar inson qalbiga shunday o‘ylar kelib qolsa, ularga ergashmasligi kerakligini tushuntirganlar. Mo‘min joiz ishini davom ettirishi va faqat Allohga tavakkul qilishi lozim, xayoliy alomatlarga emas.\n(Musnad Ahmad, № 7045; Sunan Abu Dovud, № 3910)"
+    },
+    {
+      "id": "faith_superstitions_35",
+      "type": "hadithEvidence",
+      "text": "Yana bir sahih rivoyatda Rasululloh ﷺ yaxshi so‘zni va yaxshi umidni yoqtirishlari zikr qilingan. Bu xurofot yoki irimga ishonish emas. Aksincha, bu Allohning rahmatidan umidni kuchaytiradigan yaxshi kayfiyatdir. Bunda kelajak xayoliy alomatlarga emas, faqat Allohga bog‘lanadi.\n(Sahih al-Buxoriy, № 5776; Sahih Muslim, № 2224)"
+    },
+    {
+      "id": "faith_superstitions_36",
+      "type": "mainText",
+      "text": "Demak, Sunnat musulmonga ikki asos bilan yashashni o‘rgatadi: joiz sabablarni qo‘llash va ayni paytda faqat Allohga tavakkul qilish. Shunda xurofot va yolg‘on irimlar uning qalbi hamda qarorlarini boshqara olmaydi."
+    },
+    {
+      "id": "faith_superstitions_37",
+      "type": "section",
+      "title": "Rasululloh ﷺning sahobalari qanday yo‘l tutganlar?"
+    },
+    {
+      "id": "faith_superstitions_38",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari pok tavhid ruhida tarbiya topgan edilar. Ular foyda ham, zarar ham faqat Allohning izni bilan bo‘lishini yaxshi bilardilar. Shuning uchun ular yomon irimlar sababli joiz ishlarni tark etmas, taqdirlarini turli alomatlarga bog‘lamas edilar."
+    },
+    {
+      "id": "faith_superstitions_39",
+      "type": "mainText",
+      "text": "Agar qalblarida xavotir paydo bo‘lsa, unga bo‘ysunmas edilar. Aksincha, Allohga bo‘lgan tavakkullarini mustahkamlar, Unga duo qilar, baraka so‘rar va joiz ishlarini davom ettirar edilar."
+    },
+    {
+      "id": "faith_superstitions_40",
+      "type": "mainText",
+      "text": "Ular haqiqiy sabablarni qo‘llardilar: safarga puxta tayyorgarlik ko‘rar, kerakli narsalarni o‘zlari bilan olar, kasal bo‘lsalar davolanishar, tajribali insonlar bilan maslahatlashar edilar. Ammo bu sabablarning o‘zini hech qachon Allohning irodasidan mustaqil kuch deb bilmas edilar."
+    },
+    {
+      "id": "faith_superstitions_41",
+      "type": "mainText",
+      "text": "Bunday munosabat ikki muhim asosni o‘zida jamlagan edi: inson joiz sabablarning barchasini qo‘llaydi, natijani esa to‘liq Parvardigoriga topshiradi."
+    },
+    {
+      "id": "faith_superstitions_42",
+      "type": "section",
+      "title": "Ulamolar bu masalani qanday tushuntirganlar?"
+    },
+    {
+      "id": "faith_superstitions_43",
+      "type": "mainText",
+      "text": "Ahli sunna val jamoa ulamolari xurofot qalb kasalliklaridan biri ekanini bayon qilganlar. Chunki u insonni umid va qo‘rquvini Alloh hech qanday qudrat bermagan narsalarga bog‘lashga undaydi."
+    },
+    {
+      "id": "faith_superstitions_44",
+      "type": "mainText",
+      "text": "Imom an-Navaviy yomon irimlar haqidagi hadislarga sharh berar ekan, musulmon bunday o‘ylar sababli joiz ishni tark etmasligi kerakligini tushuntiradi. Agar inson ishini davom ettirib, faqat Allohga tavakkul qilsa, u bu vasvasalarga bo‘ysunmagan bo‘ladi."
+    },
+    {
+      "id": "faith_superstitions_45",
+      "type": "mainText",
+      "text": "Shayxulislom Ibn Taymiyya ham ko‘plab yolg‘on irimlar faqat odamlarning tasavvurida mavjudligini tushuntirgan. Qalb ayrim tasodifiy mos kelgan holatlarni eslab qoladi, ammo hech narsa sodir bo‘lmagan ko‘plab vaziyatlarni unutadi. Shu sababli bunday e'tiqodlar dalillarga emas, balki insonning qo‘rquvi va gumonlariga asoslanadi."
+    },
+    {
+      "id": "faith_superstitions_46",
+      "type": "mainText",
+      "text": "Ulamolar yana muhim bir farqqa ham e'tibor qaratganlar."
+    },
+    {
+      "id": "faith_superstitions_47",
+      "type": "mainText",
+      "text": "Agar shifokor ilm va tajribasiga asoslanib og‘ir asoratlar xavfi haqida ogohlantirsa, bu xurofot emas."
+    },
+    {
+      "id": "faith_superstitions_48",
+      "type": "mainText",
+      "text": "Agar muhandis avariya holatidagi ko‘prikdan foydalanishni taqiqlasa, bu xurofot emas."
+    },
+    {
+      "id": "faith_superstitions_49",
+      "type": "mainText",
+      "text": "Agar ob-havo mutaxassislari kuchli bo‘ron haqida ogohlantirib, inson safarini keyinga qoldirsa, bu irimga ishonish emas, balki mavjud ma'lumotdan oqilona foydalanishdir."
+    },
+    {
+      "id": "faith_superstitions_50",
+      "type": "mainText",
+      "text": "Ammo agar qaror faqat «bugun omadsiz kun», «mushuk yo‘lni kesib o‘tdi», «uyga birinchi bo‘lib falonchi kirdi» yoki «yomon tush ko‘rdim» degan o‘ylar asosida qabul qilinsa, bu butunlay boshqa holatdir."
+    },
+    {
+      "id": "faith_superstitions_51",
+      "type": "mainText",
+      "text": "Islom insonni bilimga, dalilga va joiz sabablarga tayanishga chaqiradi, xayoliy bog‘liqliklarga emas."
+    },
+    {
+      "id": "faith_superstitions_52",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "faith_superstitions_53",
+      "type": "mainText",
+      "text": "Tasavvur qiling, oldingizda tarozi turibdi."
+    },
+    {
+      "id": "faith_superstitions_54",
+      "type": "mainText",
+      "text": "Bir pallasida ilm, tajriba, mutaxassislarning tavsiyalari, shariat va haqiqiy sabablar bor."
+    },
+    {
+      "id": "faith_superstitions_55",
+      "type": "mainText",
+      "text": "Ikkinchi pallasida esa qo‘rquvlar, tasodiflar, mish-mishlar, gumonlar va xurofotlar turibdi."
+    },
+    {
+      "id": "faith_superstitions_56",
+      "type": "mainText",
+      "text": "Mo‘min qarorlarini birinchi palla asosida qabul qiladi, ikkinchisi asosida emas."
+    },
+    {
+      "id": "faith_superstitions_57",
+      "type": "mainText",
+      "text": "Shu bilan birga, eng ishonchli sabablarning o‘zi ham natijani mustaqil ravishda kafolatlay olmaydi. Ular faqat Alloh O‘z yaratgan olamda belgilab qo‘ygan vositalardir."
+    },
+    {
+      "id": "faith_superstitions_58",
+      "type": "mainText",
+      "text": "Shuning uchun to‘g‘ri yo‘l quyidagicha bo‘ladi:"
+    },
+    {
+      "id": "faith_superstitions_59",
+      "type": "mainText",
+      "text": "joiz sabablarni qo‘llash + Allohdan yordam so‘rash + Unga tavakkul qilish + Uning hukmiga rozi bo‘lish."
+    },
+    {
+      "id": "faith_superstitions_60",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "faith_superstitions_61",
+      "type": "subtitle",
+      "text": "Oilada"
+    },
+    {
+      "id": "faith_superstitions_62",
+      "type": "mainText",
+      "text": "Ba'zi odamlar to‘yni ma'lum bir oyda yoki kunda o‘tkazish mumkin emas, aks holda oila albatta baxtsiz bo‘ladi, deb hisoblaydilar."
+    },
+    {
+      "id": "faith_superstitions_63",
+      "type": "mainText",
+      "text": "Agar bunday e'tiqod faqat xalq orasidagi irimlarga asoslansa, uning Islomda hech qanday asosi yo‘q."
+    },
+    {
+      "id": "faith_superstitions_64",
+      "type": "mainText",
+      "text": "Ammo oila mehmonlar yo‘qligi, moliyaviy qiyinchilik yoki boshqa haqiqiy sabablar tufayli to‘yni boshqa vaqtga ko‘chirsa, bu oddiy rejalashtirish bo‘lib, xurofot emas."
+    },
+    {
+      "id": "faith_superstitions_65",
+      "type": "subtitle",
+      "text": "Kasallik vaqtida"
+    },
+    {
+      "id": "faith_superstitions_66",
+      "type": "mainText",
+      "text": "Bir kishi internetda qandaydir narsa «albatta shifo beradi», degan gapni o‘qiydi. Holbuki, buni na shariat, na tibbiyot tasdiqlaydi."
+    },
+    {
+      "id": "faith_superstitions_67",
+      "type": "mainText",
+      "text": "Bunday ishonch xavfli bo‘lishi mumkin."
+    },
+    {
+      "id": "faith_superstitions_68",
+      "type": "mainText",
+      "text": "Ammo shifokorga murojaat qilish, tekshiruvdan o‘tish, tavsiya etilgan davolanishni olish va mutaxassislarning ko‘rsatmalariga amal qilish musulmon foydalanishi lozim bo‘lgan joiz sabablardandir."
+    },
+    {
+      "id": "faith_superstitions_69",
+      "type": "subtitle",
+      "text": "Ishda"
+    },
+    {
+      "id": "faith_superstitions_70",
+      "type": "mainText",
+      "text": "Muhim ish suhbatidan oldin inson noxush xabar eshitib, buni yomon alomat deb hisoblaydi va suhbatga bormaydi."
+    },
+    {
+      "id": "faith_superstitions_71",
+      "type": "mainText",
+      "text": "Bu yolg‘on irimga misoldir."
+    },
+    {
+      "id": "faith_superstitions_72",
+      "type": "mainText",
+      "text": "Ammo u kasal bo‘lib qolgan bo‘lsa, tayyorlanmagan bo‘lsa yoki suhbat rasman boshqa vaqtga ko‘chirilgan bo‘lsa, unda qaror haqiqiy vaziyatga asoslangan bo‘ladi."
+    },
+    {
+      "id": "faith_superstitions_73",
+      "type": "subtitle",
+      "text": "Savdo-sotiqda"
+    },
+    {
+      "id": "faith_superstitions_74",
+      "type": "mainText",
+      "text": "Tadbirkor foydali shartnomani faqat sana yoki xona raqami o‘ziga yoqmagani uchun imzolamaydi."
+    },
+    {
+      "id": "faith_superstitions_75",
+      "type": "mainText",
+      "text": "Buning Islomga hech qanday aloqasi yo‘q."
+    },
+    {
+      "id": "faith_superstitions_76",
+      "type": "mainText",
+      "text": "Ammo hujjatlar tekshirilgandan keyin jiddiy huquqiy xavflar yoki firibgarlik alomatlari aniqlansa, bunday shartnomadan voz kechish oqilona ehtiyotkorlik bo‘ladi."
+    },
+    {
+      "id": "faith_superstitions_77",
+      "type": "subtitle",
+      "text": "Safar vaqtida"
+    },
+    {
+      "id": "faith_superstitions_78",
+      "type": "mainText",
+      "text": "Safarga chiqishdan oldin bir kishi yo‘lda avariyani ko‘rib, endi safarga chiqmaslikka qaror qiladi."
+    },
+    {
+      "id": "faith_superstitions_79",
+      "type": "mainText",
+      "text": "Agar safardan voz kechishning yagona sababi uni yomon alomat deb hisoblash bo‘lsa, bu to‘g‘ri emas."
+    },
+    {
+      "id": "faith_superstitions_80",
+      "type": "mainText",
+      "text": "Ammo yo‘l haqiqatan yopilgan bo‘lsa, ob-havo yomonlashgan bo‘lsa, mashina nosoz bo‘lsa yoki rasmiy ogohlantirish berilgan bo‘lsa, safarni kechiktirish oqilona qaror bo‘ladi."
+    },
+    {
+      "id": "faith_superstitions_81",
+      "type": "subtitle",
+      "text": "Homiladorlik va farzandlar"
+    },
+    {
+      "id": "faith_superstitions_82",
+      "type": "mainText",
+      "text": "Ba'zan homilador ayol ayrim narsalarga qaramasligi, ma'lum kunlarda uydan chiqmasligi yoki bola tug‘ilishidan oldin unga kiyim-kechak sotib olmasligi kerak, aks holda baxtsizlik yuz beradi, degan gaplar aytiladi."
+    },
+    {
+      "id": "faith_superstitions_83",
+      "type": "mainText",
+      "text": "Bunday gaplar ko‘pincha xalq orasidagi xurofotlardan bo‘lib, shariatda ularga hech qanday asos yo‘q."
+    },
+    {
+      "id": "faith_superstitions_84",
+      "type": "mainText",
+      "text": "Ammo shifokor ona yoki bolaning sog‘lig‘i sababli ayrim cheklovlarni tavsiya qilsa, ularga amal qilish zarur. Chunki bu kasbiy bilim va tajribaga asoslanadi."
+    },
+    {
+      "id": "faith_superstitions_85",
+      "type": "subtitle",
+      "text": "Internetdagi xabarlar"
+    },
+    {
+      "id": "faith_superstitions_86",
+      "type": "mainText",
+      "text": "Ba'zan quyidagiga o‘xshash xabarlar tarqaladi:"
+    },
+    {
+      "id": "faith_superstitions_87",
+      "type": "mainText",
+      "text": "«Bu xabarni o‘n kishiga yuborsang, xushxabar olasan.»"
+    },
+    {
+      "id": "faith_superstitions_88",
+      "type": "mainText",
+      "text": "«Yubormasang, boshingga kulfat tushadi.»"
+    },
+    {
+      "id": "faith_superstitions_89",
+      "type": "mainText",
+      "text": "«Bugun alohida kun, albatta yomon hodisa yuz beradi.»"
+    },
+    {
+      "id": "faith_superstitions_90",
+      "type": "mainText",
+      "text": "Bunday xabarlarning hech qanday qudrati yo‘q."
+    },
+    {
+      "id": "faith_superstitions_91",
+      "type": "mainText",
+      "text": "Musulmon qarorlarini bunday xabarlarga asoslamaydi va qo‘rquv hamda xurofotga asoslangan narsalarni boshqalarga tarqatmaydi."
+    },
+    {
+      "id": "faith_superstitions_92",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "faith_superstitions_93",
+      "type": "commonMistake",
+      "text": "Har bir tasodifiy hodisadan yashirin alomat izlash."
+    },
+    {
+      "id": "faith_superstitions_94",
+      "type": "commonMistake",
+      "text": "Qarorlarni aql va shariat asosida emas, qo‘rquv asosida qabul qilish."
+    },
+    {
+      "id": "faith_superstitions_95",
+      "type": "commonMistake",
+      "text": "Yomon irim sababli joiz ishlarni tark etish."
+    },
+    {
+      "id": "faith_superstitions_96",
+      "type": "commonMistake",
+      "text": "Haqiqiy sabablarni xurofot bilan aralashtirib yuborish."
+    },
+    {
+      "id": "faith_superstitions_97",
+      "type": "commonMistake",
+      "text": "Haqiqiy xavflarni butunlay e'tiborsiz qoldirib: «Men faqat Allohga tavakkul qilaman», deyish."
+    },
+    {
+      "id": "faith_superstitions_98",
+      "type": "commonMistake",
+      "text": "Yaxshi kayfiyat yoki yaxshi umidni ham xurofot deb o‘ylash.\nAksincha, Rasululloh ﷺ yaxshi so‘zni va yaxshi umidni yoqtirganlar. Agar inson yaxshi so‘zni eshitib xursand bo‘lsa va ayni paytda barcha narsa faqat Allohning irodasiga bog‘liq ekanini bilsa, bu xurofot hisoblanmaydi. Bunday yaxshi alomat voqealarning mustaqil sababi bo‘lib qolmaydi va Allohga tavakkulning o‘rnini bosa olmaydi."
+    },
+    {
+      "id": "faith_superstitions_99",
+      "type": "commonMistake",
+      "text": "Muayyan insonlar haqida shoshilib hukm chiqarish, ayrim so‘zlari yoki ishlari sababli ularni katta gunohda yoki kufrda ayblash.\nKo‘plab odamlar xalq orasidagi ayrim iboralarni bilmasdan yoki odat tufayli takrorlaydilar. Shuning uchun avvalo ilm, tushuntirish va adolat zarur. Aqida masalalarida Islom ulamolari bayon qilgan shartlarga rioya qilmasdan turib hukm chiqarish joiz emas."
+    },
+    {
+      "id": "faith_superstitions_100",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "faith_superstitions_101",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": [
+        "Biror irim yoki alomat meni rejalarimni o‘zgartirishga majbur qiladimi?",
+        "Men ayrim raqamlar, kunlar, hayvonlar yoki tasodifiy hodisalardan qo‘rqamanmi?",
+        "Haqiqiy sabablar bilan asossiz qo‘rquvlar o‘rtasidagi farqni bilamanmi?",
+        "Muhim qarorlardan oldin Allohga murojaat qilamanmi yoki ko‘proq «alomatlar» izlaymanmi?",
+        "Xurofotga asoslangan qo‘rquvni tarqatadigan xabarlarni boshqalarga yuboramanmi?",
+        "Joiz sabablarni qo‘llash bilan birga faqat Allohga tavakkul qila olamanmi?",
+        "Boshqalarning e'tiqodi va holatini bilmasdan turib ular haqida shoshilib hukm chiqarmayapmanmi?"
+      ]
+    },
+    {
+      "id": "faith_superstitions_102",
+      "type": "section",
+      "title": "Bir haftalik amal"
+    },
+    {
+      "id": "faith_superstitions_103",
+      "type": "practice",
+      "title": "Bir haftalik amal",
+      "text": "Kelgusi bir hafta davomida quyidagi amallarni bajarishga harakat qiling.",
+      "items": [
+        "Har bir muhim qarordan oldin o‘zingizdan so‘rang: «Mening qarorim ilmga, haqiqiy sabablarga va joiz vositalarga asoslanganmi yoki faqat irimdan qo‘rqish asosidami?»",
+        "Agar yomon irim haqidagi o‘y paydo bo‘lsa, uning qaroringizni o‘zgartirishiga yo‘l qo‘ymang. Allohga duo qiling, tavakkulingizni mustahkamlang va joiz ishingizni davom ettiring.",
+        "Har kuni hech bo‘lmaganda bir marta Alloh sizga qo‘rquvlaringizga qaramay yordam bergan bir voqeani eslang. Bu tavakkulni kuchaytiradi va asossiz qo‘rquvlarning ta'sirini kamaytiradi.",
+        "Agar qo‘rqitish yoki xurofotga asoslangan va'dalar yozilgan xabar kelsa, uni tarqatmang. Buning o‘rniga o‘zingizga ham, boshqalarga ham foyda va zarar faqat Allohning qo‘lida ekanini eslating.",
+        "Uxlashdan oldin kun davomida bo‘lgan voqealarni tahlil qilib, o‘zingizdan so‘rang: «Bugun qarorlarimni ilm va Allohga tavakkul boshqardimi yoki tasodifiy qo‘rquvlar?»"
+      ]
+    },
+    {
+      "id": "faith_superstitions_104",
+      "type": "section",
+      "title": "Xulosa"
+    },
+    {
+      "id": "faith_superstitions_105",
+      "type": "mainText",
+      "text": "Xurofot inson uning fikrlari, qarorlari va his-tuyg‘ularini qanday boshqara boshlaganini sezmaguncha arzimasdek tuyuladi. Islom mo‘minni ana shunday qaramlikdan ozod qiladi va uning qalbini faqat Yagona Allohga bog‘laydi."
+    },
+    {
+      "id": "faith_superstitions_106",
+      "type": "mainText",
+      "text": "Musulmon tasodifiy alomatlar dunyosida yashamaydi. U Alloh boshqarayotgan olamda yashaydi."
+    },
+    {
+      "id": "faith_superstitions_107",
+      "type": "mainText",
+      "text": "Shuning uchun u haqiqiy sabablarni inobatga oladi, mutaxassislarning ilmiga va maslahatiga quloq tutadi, oqilona ehtiyotkorlik qiladi, ammo bu sabablarni mustaqil qudrat egasi deb bilmaydi. U muvaffaqiyat faqat Allohning irodasi bilan kelishini, sinovlar esa faqat Uning izni bilan sodir bo‘lishini yaxshi biladi."
+    },
+    {
+      "id": "faith_superstitions_108",
+      "type": "mainText",
+      "text": "Qalb to‘g‘ri tavakkul bilan to‘lganda, xurofot, yolg‘on irimlar va asossiz qo‘rquvlarga qaramlik yo‘qoladi. Ularning o‘rnini xotirjamlik, ishonch, ixlos va Allohning hukmiga rozi bo‘lish egallaydi."
+    },
+    {
+      "id": "faith_superstitions_109",
+      "type": "mainText",
+      "text": "Aynan shunday qalb sinovlarni yengilroq boshdan kechiradi, qarorlarni donolik bilan qabul qiladi va haqiqiy tavhidni mahkamroq ushlab turadi."
+    }
+  ]
+}

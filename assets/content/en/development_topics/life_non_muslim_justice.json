@@ -1,0 +1,236 @@
+{
+  "lessonId": "topic_life_non_muslim_justice",
+  "title": "Justice Toward Non-Muslims",
+  "subtitle": "Treating people justly strengthens trust, reduces hostility, protects people's rights, and helps represent Islam with dignity through one's conduct.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_non_muslim_justice_1",
+      "type": "section",
+      "title": "Justice Toward Non-Muslims"
+    },
+    {
+      "id": "life_non_muslim_justice_2",
+      "type": "mainText",
+      "text": "A Muslim may study, work, trade, or live alongside people of other faiths. Some believe that Islam forbids any kind treatment of non-Muslims, while others are willing to compromise their religion for the sake of maintaining good relationships. Islam rejects both extremes. It commands believers to uphold justice, fulfill agreements, respect people's rights, and remain faithful to their religion."
+    },
+    {
+      "id": "life_non_muslim_justice_3",
+      "type": "mainText",
+      "text": "The solution is to treat every person justly, fulfill promises and agreements, avoid committing injustice, show kindness where it is permissible, and at the same time not violate the boundaries established by Allah."
+    },
+    {
+      "id": "life_non_muslim_justice_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_non_muslim_justice_5",
+      "type": "introduction",
+      "text": "Treating people justly strengthens trust, reduces hostility, protects people's rights, and helps represent Islam with dignity through one's conduct."
+    },
+    {
+      "id": "life_non_muslim_justice_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_non_muslim_justice_7",
+      "type": "mainText",
+      "text": "A believer remains steadfast in the Islamic faith while showing justice, honesty, and respect toward non-Muslims."
+    },
+    {
+      "id": "life_non_muslim_justice_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_non_muslim_justice_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Allah does not forbid you from showing kindness and acting justly toward those who did not fight you because of your religion nor drive you out of your homes. Indeed, Allah loves those who are just.\"\nSurah Al-Mumtahanah, 60:8.",
+      "_closed": true
+    },
+    {
+      "id": "life_non_muslim_justice_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...Do not let hatred for a people lead you to act unjustly. Be just; that is closer to righteousness.\"\nSurah Al-Ma'idah, 5:8.",
+      "_closed": true
+    },
+    {
+      "id": "life_non_muslim_justice_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"O you who believe! Fulfill your agreements.\"\nSurah Al-Ma'idah, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_non_muslim_justice_12",
+      "type": "mainText",
+      "text": "These verses call upon believers to uphold justice, fulfill their obligations, and avoid oppression."
+    },
+    {
+      "id": "life_non_muslim_justice_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_non_muslim_justice_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abdullah ibn Amr رضي الله عنهما that the Messenger of Allah ﷺ said:\n\"Whoever kills a person protected by a covenant will not even smell the fragrance of Paradise.\"\nSahih al-Bukhari (3166).",
+      "_closed": true
+    },
+    {
+      "id": "life_non_muslim_justice_15",
+      "type": "mainText",
+      "text": "It is narrated from Aisha رضي الله عنها that the Messenger of Allah ﷺ loved gentleness in all matters."
+    },
+    {
+      "id": "life_non_muslim_justice_16",
+      "type": "hadithEvidence",
+      "text": "Sahih al-Bukhari (6927); Sahih Muslim (2165).",
+      "_closed": true
+    },
+    {
+      "id": "life_non_muslim_justice_17",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_non_muslim_justice_18",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ honored agreements, respected people's rights, and did not commit injustice against those who were not fighting the Muslims. They remained faithful to Islam while upholding justice and noble character."
+    },
+    {
+      "id": "life_non_muslim_justice_19",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_non_muslim_justice_20",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained that justice and kind treatment do not mean approving false beliefs; rather, they are part of fulfilling the commands of the Shariah. Ibn Hajar al-Asqalani emphasized the gravity of violating agreements and oppressing those whose rights are under protection. See: Sharh Sahih Muslim, commentaries on the hadiths concerning gentleness; Fath al-Bari, commentary on Hadith no. 3166."
+    },
+    {
+      "id": "life_non_muslim_justice_21",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_non_muslim_justice_22",
+      "type": "mainText",
+      "text": "A Muslim is required to be honest with every person: not to deceive, not to break agreements, not to take another person's property unlawfully, and not to cause harm. Kind treatment, courtesy, helping in what is permissible, and protecting people's rights are fully compatible with firm commitment to Islam. If complex questions arise concerning religious obligations, agreements, or legal consequences, they should be referred to a trustworthy and knowledgeable scholar and an appropriately qualified professional."
+    },
+    {
+      "id": "life_non_muslim_justice_23",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_non_muslim_justice_24",
+      "type": "mainText",
+      "text": "An employee fulfills their responsibilities honestly while working for a non-Muslim employer. A customer pays a seller of another faith on time. A neighbor helps an elderly person with a permissible task. A person communicates respectfully without participating in anything that contradicts Islam."
+    },
+    {
+      "id": "life_non_muslim_justice_25",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_non_muslim_justice_26",
+      "type": "commonMistake",
+      "text": "Justifying injustice because of differences in religion."
+    },
+    {
+      "id": "life_non_muslim_justice_27",
+      "type": "commonMistake",
+      "text": "Breaking agreements and promises."
+    },
+    {
+      "id": "life_non_muslim_justice_28",
+      "type": "commonMistake",
+      "text": "Being rude to or insulting people."
+    },
+    {
+      "id": "life_non_muslim_justice_29",
+      "type": "commonMistake",
+      "text": "Crossing the boundaries established by Islam in order to gain people's approval."
+    },
+    {
+      "id": "life_non_muslim_justice_30",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_non_muslim_justice_31",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Am I just toward all people?",
+        "Do I fulfill my agreements and promises?",
+        "Do I maintain respect without compromising my religion?"
+      ]
+    },
+    {
+      "id": "life_non_muslim_justice_32",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_non_muslim_justice_33",
+      "type": "mainText",
+      "text": "✔ Fulfill a promise accurately and on time."
+    },
+    {
+      "id": "life_non_muslim_justice_34",
+      "type": "mainText",
+      "text": "✔ Show kindness and courtesy to a person regardless of their religion."
+    },
+    {
+      "id": "life_non_muslim_justice_35",
+      "type": "mainText",
+      "text": "✔ Check whether you have any unfulfilled obligations toward others."
+    },
+    {
+      "id": "life_non_muslim_justice_36",
+      "type": "mainText",
+      "text": "✔ Avoid unjust words and actions."
+    },
+    {
+      "id": "life_non_muslim_justice_37",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_non_muslim_justice_38",
+      "type": "mainText",
+      "text": "Islam teaches believers to show justice, kindness, and honesty toward non-Muslims, to honor agreements, protect people's rights, and avoid oppression. A believer remains faithful to their religion, observes the limits of what is permissible, and seeks the pleasure of Allah through just and honorable conduct toward others."
+    }
+  ]
+}

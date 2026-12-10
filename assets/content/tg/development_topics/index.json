@@ -1,0 +1,1668 @@
+{
+  "schemaVersion": 1,
+  "language": "tg",
+  "sourceLocale": "ru",
+  "topicCount": 236,
+  "areas": [
+    "faith",
+    "worship",
+    "heart",
+    "character",
+    "family",
+    "life_responsibility"
+  ],
+  "topics": [
+    {
+      "id": "topic_faith_what_is_iman",
+      "area": "faith",
+      "title": "Имон чист?",
+      "sortOrder": 1,
+      "globalSortOrder": 1
+    },
+    {
+      "id": "topic_faith_six_pillars",
+      "area": "faith",
+      "title": "Шаш рукни имон",
+      "sortOrder": 2,
+      "globalSortOrder": 2
+    },
+    {
+      "id": "topic_faith_belief_in_allah",
+      "area": "faith",
+      "title": "Имон ба Аллоҳ",
+      "sortOrder": 3,
+      "globalSortOrder": 3
+    },
+    {
+      "id": "topic_faith_tawhid_meaning",
+      "area": "faith",
+      "title": "Тавҳид ва аҳамияти он",
+      "sortOrder": 4,
+      "globalSortOrder": 4
+    },
+    {
+      "id": "topic_faith_beautiful_names",
+      "area": "faith",
+      "title": "Номҳо ва сифатҳои зебои Аллоҳ",
+      "sortOrder": 5,
+      "globalSortOrder": 5
+    },
+    {
+      "id": "topic_faith_angels",
+      "area": "faith",
+      "title": "Имон ба фариштагон",
+      "sortOrder": 6,
+      "globalSortOrder": 6
+    },
+    {
+      "id": "topic_faith_books",
+      "area": "faith",
+      "title": "Имон ба китобҳои Аллоҳ",
+      "sortOrder": 7,
+      "globalSortOrder": 7
+    },
+    {
+      "id": "topic_faith_prophets",
+      "area": "faith",
+      "title": "Имон ба паёмбарон ва расулон",
+      "sortOrder": 8,
+      "globalSortOrder": 8
+    },
+    {
+      "id": "topic_faith_last_day",
+      "area": "faith",
+      "title": "Имон ба рӯзи қиёмат",
+      "sortOrder": 9,
+      "globalSortOrder": 9
+    },
+    {
+      "id": "topic_faith_qadar",
+      "area": "faith",
+      "title": "Имон ба тақдир",
+      "sortOrder": 10,
+      "globalSortOrder": 10
+    },
+    {
+      "id": "topic_faith_strengthening",
+      "area": "faith",
+      "title": "Чӣ гуна имонро мустаҳкам кунем",
+      "sortOrder": 11,
+      "globalSortOrder": 11
+    },
+    {
+      "id": "topic_faith_strength_weakness",
+      "area": "faith",
+      "title": "Чаро имон зиёд ва кам мешавад",
+      "sortOrder": 12,
+      "globalSortOrder": 12
+    },
+    {
+      "id": "topic_faith_live_heart_signs",
+      "area": "faith",
+      "title": "Нишонаҳои дили зинда ва имони устувор",
+      "sortOrder": 13,
+      "globalSortOrder": 13
+    },
+    {
+      "id": "topic_faith_quran_strengthens",
+      "area": "faith",
+      "title": "Қуръон чӣ гуна имонро мустаҳкам мекунад",
+      "sortOrder": 14,
+      "globalSortOrder": 14
+    },
+    {
+      "id": "topic_faith_signs_contemplation",
+      "area": "faith",
+      "title": "Тафаккур дар нишонаҳои Аллоҳ",
+      "sortOrder": 15,
+      "globalSortOrder": 15
+    },
+    {
+      "id": "topic_faith_in_trials",
+      "area": "faith",
+      "title": "Имон дар вақти озмоишҳо",
+      "sortOrder": 16,
+      "globalSortOrder": 16
+    },
+    {
+      "id": "topic_faith_dua",
+      "area": "faith",
+      "title": "Дуо ҳамчун зуҳури имон",
+      "sortOrder": 17,
+      "globalSortOrder": 17
+    },
+    {
+      "id": "topic_faith_tawakkul_causes",
+      "area": "faith",
+      "title": "Таваккул ва истифодаи сабабҳо",
+      "sortOrder": 18,
+      "globalSortOrder": 18
+    },
+    {
+      "id": "topic_faith_shirk",
+      "area": "faith",
+      "title": "Ширк чист ва чаро хатарнок аст",
+      "sortOrder": 19,
+      "globalSortOrder": 19
+    },
+    {
+      "id": "topic_faith_superstitions",
+      "area": "faith",
+      "title": "Хурофот ва фолҳои ботил",
+      "sortOrder": 20,
+      "globalSortOrder": 20
+    },
+    {
+      "id": "topic_faith_fortune_telling",
+      "area": "faith",
+      "title": "Фолбинӣ, сеҳру ҷоду ва муроҷиат ба фолбинон",
+      "sortOrder": 21,
+      "globalSortOrder": 21
+    },
+    {
+      "id": "topic_faith_religious_doubts",
+      "area": "faith",
+      "title": "Бо шубҳаҳои динӣ чӣ гуна муносибат кунем",
+      "sortOrder": 22,
+      "globalSortOrder": 22
+    },
+    {
+      "id": "topic_faith_intrusive_thoughts",
+      "area": "faith",
+      "title": "Фикрҳои васвасавӣ дар масъалаҳои имон",
+      "sortOrder": 23,
+      "globalSortOrder": 23
+    },
+    {
+      "id": "topic_faith_speaking_without_knowledge",
+      "area": "faith",
+      "title": "Хатари сухан гуфтан дар бораи дин бе дониш",
+      "sortOrder": 24,
+      "globalSortOrder": 24
+    },
+    {
+      "id": "topic_faith_love_fear_hope",
+      "area": "faith",
+      "title": "Муҳаббат ба Аллоҳ, тарс ва умед",
+      "sortOrder": 25,
+      "globalSortOrder": 25
+    },
+    {
+      "id": "topic_worship_what_is_ibadah",
+      "area": "worship",
+      "title": "Ибодат чист?",
+      "sortOrder": 1,
+      "globalSortOrder": 26
+    },
+    {
+      "id": "topic_worship_sincerity",
+      "area": "worship",
+      "title": "Ихлос дар ибодат",
+      "sortOrder": 2,
+      "globalSortOrder": 27
+    },
+    {
+      "id": "topic_worship_following_sunnah",
+      "area": "worship",
+      "title": "Пайравӣ аз Суннат дар ибодат",
+      "sortOrder": 3,
+      "globalSortOrder": 28
+    },
+    {
+      "id": "topic_worship_intention",
+      "area": "worship",
+      "title": "Ният ва аҳамияти он",
+      "sortOrder": 4,
+      "globalSortOrder": 29
+    },
+    {
+      "id": "topic_worship_small_deeds",
+      "area": "worship",
+      "title": "Пойдорӣ дар амалҳои неки хурд",
+      "sortOrder": 5,
+      "globalSortOrder": 30
+    },
+    {
+      "id": "topic_worship_obligatory_optional",
+      "area": "worship",
+      "title": "Мувозинати фарз ва ибодати иловагӣ",
+      "sortOrder": 6,
+      "globalSortOrder": 31
+    },
+    {
+      "id": "topic_worship_transforms",
+      "area": "worship",
+      "title": "Чаро ибодат инсонро тағйир медиҳад",
+      "sortOrder": 7,
+      "globalSortOrder": 32
+    },
+    {
+      "id": "topic_worship_acceptance_reasons",
+      "area": "worship",
+      "title": "Сабабҳои қабули амалҳои нек",
+      "sortOrder": 8,
+      "globalSortOrder": 33
+    },
+    {
+      "id": "topic_worship_reduced_reward",
+      "area": "worship",
+      "title": "Чӣ чиз савоби ибодатро кам мекунад",
+      "sortOrder": 9,
+      "globalSortOrder": 34
+    },
+    {
+      "id": "topic_worship_spiritual_laziness",
+      "area": "worship",
+      "title": "Бо сустӣ дар ибодат чӣ гуна мубориза барем",
+      "sortOrder": 10,
+      "globalSortOrder": 35
+    },
+    {
+      "id": "topic_worship_salah_importance",
+      "area": "worship",
+      "title": "Аҳамияти намоз дар зиндагии мусулмон",
+      "sortOrder": 11,
+      "globalSortOrder": 36
+    },
+    {
+      "id": "topic_worship_salah_preparation",
+      "area": "worship",
+      "title": "Омодагӣ ба намоз",
+      "sortOrder": 12,
+      "globalSortOrder": 37
+    },
+    {
+      "id": "topic_worship_five_daily",
+      "area": "worship",
+      "title": "Нигоҳ доштани панҷ намози ҳаррӯза",
+      "sortOrder": 13,
+      "globalSortOrder": 38
+    },
+    {
+      "id": "topic_worship_salah_on_time",
+      "area": "worship",
+      "title": "Намоз дар вақташ",
+      "sortOrder": 14,
+      "globalSortOrder": 39
+    },
+    {
+      "id": "topic_worship_khushu",
+      "area": "worship",
+      "title": "Хушӯъ дар намоз",
+      "sortOrder": 15,
+      "globalSortOrder": 40
+    },
+    {
+      "id": "topic_worship_mosque",
+      "area": "worship",
+      "title": "Намоз дар масҷид",
+      "sortOrder": 16,
+      "globalSortOrder": 41
+    },
+    {
+      "id": "topic_worship_jumuah",
+      "area": "worship",
+      "title": "Намози ҷумъа",
+      "sortOrder": 17,
+      "globalSortOrder": 42
+    },
+    {
+      "id": "topic_worship_witr_night",
+      "area": "worship",
+      "title": "Витр ва намозҳои шаб",
+      "sortOrder": 18,
+      "globalSortOrder": 43
+    },
+    {
+      "id": "topic_worship_missed_prayers",
+      "area": "worship",
+      "title": "Намозҳои қазошударо чӣ гуна адо кунем",
+      "sortOrder": 19,
+      "globalSortOrder": 44
+    },
+    {
+      "id": "topic_worship_salah_mistakes",
+      "area": "worship",
+      "title": "Хатоҳои маъмул нисбат ба намоз",
+      "sortOrder": 20,
+      "globalSortOrder": 45
+    },
+    {
+      "id": "topic_worship_fasting",
+      "area": "worship",
+      "title": "Рӯза ва маънои рӯҳонии он",
+      "sortOrder": 21,
+      "globalSortOrder": 46
+    },
+    {
+      "id": "topic_worship_zakat",
+      "area": "worship",
+      "title": "Закот ва поксозии мол",
+      "sortOrder": 22,
+      "globalSortOrder": 47
+    },
+    {
+      "id": "topic_worship_sadaqah",
+      "area": "worship",
+      "title": "Садақа ва хайроти пинҳонӣ",
+      "sortOrder": 23,
+      "globalSortOrder": 48
+    },
+    {
+      "id": "topic_worship_quran_reading",
+      "area": "worship",
+      "title": "Қироати Қуръон ҳамчун ибодат",
+      "sortOrder": 24,
+      "globalSortOrder": 49
+    },
+    {
+      "id": "topic_worship_dhikr",
+      "area": "worship",
+      "title": "Зикри Аллоҳ дар давоми рӯз",
+      "sortOrder": 25,
+      "globalSortOrder": 50
+    },
+    {
+      "id": "topic_worship_dua",
+      "area": "worship",
+      "title": "Дуо: маъно, шартҳо ва сабабҳои қабул",
+      "sortOrder": 26,
+      "globalSortOrder": 51
+    },
+    {
+      "id": "topic_worship_tawbah",
+      "area": "worship",
+      "title": "Тавба ҳамчун ибодат",
+      "sortOrder": 27,
+      "globalSortOrder": 52
+    },
+    {
+      "id": "topic_worship_hajj",
+      "area": "worship",
+      "title": "Ҳаҷ ва маъноҳои асосии он",
+      "sortOrder": 28,
+      "globalSortOrder": 53
+    },
+    {
+      "id": "topic_worship_udhiyah",
+      "area": "worship",
+      "title": "Қурбонӣ ва маънои он",
+      "sortOrder": 29,
+      "globalSortOrder": 54
+    },
+    {
+      "id": "topic_worship_istikhara",
+      "area": "worship",
+      "title": "Истихора: кай ва чӣ гуна анҷом диҳем",
+      "sortOrder": 30,
+      "globalSortOrder": 55
+    },
+    {
+      "id": "topic_heart_purification_need",
+      "area": "heart",
+      "title": "Чаро поксозии дил зарур аст",
+      "sortOrder": 1,
+      "globalSortOrder": 56
+    },
+    {
+      "id": "topic_heart_tawbah",
+      "area": "heart",
+      "title": "Тавба: бозгашт ба сӯи Аллоҳ",
+      "sortOrder": 2,
+      "globalSortOrder": 57
+    },
+    {
+      "id": "topic_heart_ikhlas",
+      "area": "heart",
+      "title": "Ихлос: самимият дар назди Аллоҳ",
+      "sortOrder": 3,
+      "globalSortOrder": 58
+    },
+    {
+      "id": "topic_heart_muhasaba",
+      "area": "heart",
+      "title": "Муҳосаба: ҳисобрасии нафс",
+      "sortOrder": 4,
+      "globalSortOrder": 59
+    },
+    {
+      "id": "topic_heart_muraqaba",
+      "area": "heart",
+      "title": "Муроқаба: эҳсоси назорати Аллоҳ",
+      "sortOrder": 5,
+      "globalSortOrder": 60
+    },
+    {
+      "id": "topic_heart_love_allah",
+      "area": "heart",
+      "title": "Муҳаббат ба Аллоҳ",
+      "sortOrder": 6,
+      "globalSortOrder": 61
+    },
+    {
+      "id": "topic_heart_fear_hope",
+      "area": "heart",
+      "title": "Тарс аз Аллоҳ ва умед ба Ӯ",
+      "sortOrder": 7,
+      "globalSortOrder": 62
+    },
+    {
+      "id": "topic_heart_haya",
+      "area": "heart",
+      "title": "Ҳаё дар назди Аллоҳ",
+      "sortOrder": 8,
+      "globalSortOrder": 63
+    },
+    {
+      "id": "topic_heart_ridha",
+      "area": "heart",
+      "title": "Ризоят ба тақдир",
+      "sortOrder": 9,
+      "globalSortOrder": 64
+    },
+    {
+      "id": "topic_heart_tawakkul",
+      "area": "heart",
+      "title": "Таваккул",
+      "sortOrder": 10,
+      "globalSortOrder": 65
+    },
+    {
+      "id": "topic_heart_shukr",
+      "area": "heart",
+      "title": "Шукр",
+      "sortOrder": 11,
+      "globalSortOrder": 66
+    },
+    {
+      "id": "topic_heart_zuhd",
+      "area": "heart",
+      "title": "Зуҳд",
+      "sortOrder": 12,
+      "globalSortOrder": 67
+    },
+    {
+      "id": "topic_heart_riya",
+      "area": "heart",
+      "title": "Риё",
+      "sortOrder": 13,
+      "globalSortOrder": 68
+    },
+    {
+      "id": "topic_heart_self_admiration",
+      "area": "heart",
+      "title": "Худписандӣ",
+      "sortOrder": 14,
+      "globalSortOrder": 69
+    },
+    {
+      "id": "topic_heart_arrogance",
+      "area": "heart",
+      "title": "Такаббур",
+      "sortOrder": 15,
+      "globalSortOrder": 70
+    },
+    {
+      "id": "topic_heart_envy",
+      "area": "heart",
+      "title": "Ҳасад",
+      "sortOrder": 16,
+      "globalSortOrder": 71
+    },
+    {
+      "id": "topic_heart_malice",
+      "area": "heart",
+      "title": "Кина ва хоҳиши интиқом",
+      "sortOrder": 17,
+      "globalSortOrder": 72
+    },
+    {
+      "id": "topic_heart_worldly_love",
+      "area": "heart",
+      "title": "Дилбастагӣ ба дунё",
+      "sortOrder": 18,
+      "globalSortOrder": 73
+    },
+    {
+      "id": "topic_heart_greed",
+      "area": "heart",
+      "title": "Бахилӣ",
+      "sortOrder": 19,
+      "globalSortOrder": 74
+    },
+    {
+      "id": "topic_heart_praise_love",
+      "area": "heart",
+      "title": "Дӯст доштани ситоиш",
+      "sortOrder": 20,
+      "globalSortOrder": 75
+    },
+    {
+      "id": "topic_heart_bad_opinion_allah",
+      "area": "heart",
+      "title": "Гумони бад ба Аллоҳ",
+      "sortOrder": 21,
+      "globalSortOrder": 76
+    },
+    {
+      "id": "topic_heart_despair",
+      "area": "heart",
+      "title": "Ноумедӣ",
+      "sortOrder": 22,
+      "globalSortOrder": 77
+    },
+    {
+      "id": "topic_heart_heedlessness",
+      "area": "heart",
+      "title": "Ғафлати дил",
+      "sortOrder": 23,
+      "globalSortOrder": 78
+    },
+    {
+      "id": "topic_heart_hardness",
+      "area": "heart",
+      "title": "Сахтии дил",
+      "sortOrder": 24,
+      "globalSortOrder": 79
+    },
+    {
+      "id": "topic_heart_emptiness",
+      "area": "heart",
+      "title": "Холигии рӯҳонӣ",
+      "sortOrder": 25,
+      "globalSortOrder": 80
+    },
+    {
+      "id": "topic_heart_revival",
+      "area": "heart",
+      "title": "Чӣ гуна дилро зинда кунем",
+      "sortOrder": 26,
+      "globalSortOrder": 81
+    },
+    {
+      "id": "topic_heart_sin_impact",
+      "area": "heart",
+      "title": "Таъсири гуноҳҳо ба дил",
+      "sortOrder": 27,
+      "globalSortOrder": 82
+    },
+    {
+      "id": "topic_heart_quran_impact",
+      "area": "heart",
+      "title": "Таъсири Қуръон ба дил",
+      "sortOrder": 28,
+      "globalSortOrder": 83
+    },
+    {
+      "id": "topic_heart_contemplation",
+      "area": "heart",
+      "title": "Фоидаи тафаккур",
+      "sortOrder": 29,
+      "globalSortOrder": 84
+    },
+    {
+      "id": "topic_heart_anxiety_faith",
+      "area": "heart",
+      "title": "Чӣ гуна изтиробро бо имон паси сар кунем",
+      "sortOrder": 30,
+      "globalSortOrder": 85
+    },
+    {
+      "id": "topic_heart_return_after_fall",
+      "area": "heart",
+      "title": "Чӣ гуна пас аз лағзиш ба сӯи Аллоҳ баргардем",
+      "sortOrder": 31,
+      "globalSortOrder": 86
+    },
+    {
+      "id": "topic_heart_sincere_repentance",
+      "area": "heart",
+      "title": "Нишонаҳои тавбаи самимӣ",
+      "sortOrder": 32,
+      "globalSortOrder": 87
+    },
+    {
+      "id": "develop_patience",
+      "area": "character",
+      "title": "Сабр",
+      "sortOrder": 1,
+      "globalSortOrder": 88
+    },
+    {
+      "id": "topic_character_sidq",
+      "area": "character",
+      "title": "Ростгӯӣ",
+      "sortOrder": 2,
+      "globalSortOrder": 89
+    },
+    {
+      "id": "topic_character_hilm",
+      "area": "character",
+      "title": "Нармӣ",
+      "sortOrder": 3,
+      "globalSortOrder": 90
+    },
+    {
+      "id": "topic_character_haya",
+      "area": "character",
+      "title": "Хоксорӣ",
+      "sortOrder": 4,
+      "globalSortOrder": 91
+    },
+    {
+      "id": "topic_character_tawadu",
+      "area": "character",
+      "title": "Фурӯтанӣ",
+      "sortOrder": 5,
+      "globalSortOrder": 92
+    },
+    {
+      "id": "topic_character_rahma",
+      "area": "character",
+      "title": "Раҳмдилӣ",
+      "sortOrder": 6,
+      "globalSortOrder": 93
+    },
+    {
+      "id": "topic_character_adl",
+      "area": "character",
+      "title": "Адолат",
+      "sortOrder": 7,
+      "globalSortOrder": 94
+    },
+    {
+      "id": "topic_character_keeping_promise",
+      "area": "character",
+      "title": "Вафо ба ваъда",
+      "sortOrder": 8,
+      "globalSortOrder": 95
+    },
+    {
+      "id": "topic_character_reliability",
+      "area": "character",
+      "title": "Амонатдорӣ",
+      "sortOrder": 9,
+      "globalSortOrder": 96
+    },
+    {
+      "id": "topic_character_generosity",
+      "area": "character",
+      "title": "Саховатмандӣ",
+      "sortOrder": 10,
+      "globalSortOrder": 97
+    },
+    {
+      "id": "topic_character_courage",
+      "area": "character",
+      "title": "Шуҷоат",
+      "sortOrder": 11,
+      "globalSortOrder": 98
+    },
+    {
+      "id": "topic_character_chastity",
+      "area": "character",
+      "title": "Покдоманӣ",
+      "sortOrder": 12,
+      "globalSortOrder": 99
+    },
+    {
+      "id": "topic_character_modesty",
+      "area": "character",
+      "title": "Ҳаё",
+      "sortOrder": 13,
+      "globalSortOrder": 100
+    },
+    {
+      "id": "topic_character_forgiveness",
+      "area": "character",
+      "title": "Бахшиш",
+      "sortOrder": 14,
+      "globalSortOrder": 101
+    },
+    {
+      "id": "topic_character_gratitude_people",
+      "area": "character",
+      "title": "Сипосгузорӣ ба одамон",
+      "sortOrder": 15,
+      "globalSortOrder": 102
+    },
+    {
+      "id": "topic_character_anger_management",
+      "area": "character",
+      "title": "Идора кардани хашм",
+      "sortOrder": 16,
+      "globalSortOrder": 103
+    },
+    {
+      "id": "topic_character_rudeness",
+      "area": "character",
+      "title": "Дуруштӣ",
+      "sortOrder": 17,
+      "globalSortOrder": 104
+    },
+    {
+      "id": "topic_character_lying",
+      "area": "character",
+      "title": "Дурӯғ",
+      "sortOrder": 18,
+      "globalSortOrder": 105
+    },
+    {
+      "id": "topic_character_gossip",
+      "area": "character",
+      "title": "Ғайбат",
+      "sortOrder": 19,
+      "globalSortOrder": 106
+    },
+    {
+      "id": "topic_character_slander",
+      "area": "character",
+      "title": "Тӯҳмат",
+      "sortOrder": 20,
+      "globalSortOrder": 107
+    },
+    {
+      "id": "topic_character_mockery",
+      "area": "character",
+      "title": "Масхара кардани дигарон",
+      "sortOrder": 21,
+      "globalSortOrder": 108
+    },
+    {
+      "id": "topic_character_schadenfreude",
+      "area": "character",
+      "title": "Шодӣ аз мусибати дигарон",
+      "sortOrder": 22,
+      "globalSortOrder": 109
+    },
+    {
+      "id": "topic_character_suspicion",
+      "area": "character",
+      "title": "Бадгумонӣ",
+      "sortOrder": 23,
+      "globalSortOrder": 110
+    },
+    {
+      "id": "topic_character_resentment",
+      "area": "character",
+      "title": "Зудранҷӣ",
+      "sortOrder": 24,
+      "globalSortOrder": 111
+    },
+    {
+      "id": "topic_character_stubbornness",
+      "area": "character",
+      "title": "Якравӣ",
+      "sortOrder": 25,
+      "globalSortOrder": 112
+    },
+    {
+      "id": "topic_character_haste",
+      "area": "character",
+      "title": "Шитобкорӣ",
+      "sortOrder": 26,
+      "globalSortOrder": 113
+    },
+    {
+      "id": "topic_character_idle_talk",
+      "area": "character",
+      "title": "Беҳудагӯӣ",
+      "sortOrder": 27,
+      "globalSortOrder": 114
+    },
+    {
+      "id": "topic_character_hypocrisy",
+      "area": "character",
+      "title": "Дурӯягӣ",
+      "sortOrder": 28,
+      "globalSortOrder": 115
+    },
+    {
+      "id": "topic_character_injustice",
+      "area": "character",
+      "title": "Беадолатӣ",
+      "sortOrder": 29,
+      "globalSortOrder": 116
+    },
+    {
+      "id": "topic_character_ingratitude",
+      "area": "character",
+      "title": "Ношукрӣ",
+      "sortOrder": 30,
+      "globalSortOrder": 117
+    },
+    {
+      "id": "topic_character_speech_adab",
+      "area": "character",
+      "title": "Одоби сухан гуфтан",
+      "sortOrder": 31,
+      "globalSortOrder": 118
+    },
+    {
+      "id": "topic_character_listening",
+      "area": "character",
+      "title": "Маҳорати гӯш кардан",
+      "sortOrder": 32,
+      "globalSortOrder": 119
+    },
+    {
+      "id": "topic_character_giving_advice",
+      "area": "character",
+      "title": "Чӣ гуна насиҳат кунем",
+      "sortOrder": 33,
+      "globalSortOrder": 120
+    },
+    {
+      "id": "topic_character_accepting_criticism",
+      "area": "character",
+      "title": "Чӣ гуна танқидро қабул кунем",
+      "sortOrder": 34,
+      "globalSortOrder": 121
+    },
+    {
+      "id": "topic_character_admitting_mistakes",
+      "area": "character",
+      "title": "Чӣ гуна хатои худро эътироф кунем",
+      "sortOrder": 35,
+      "globalSortOrder": 122
+    },
+    {
+      "id": "topic_character_conflict",
+      "area": "character",
+      "title": "Рафтор дар вақти муноқиша",
+      "sortOrder": 36,
+      "globalSortOrder": 123
+    },
+    {
+      "id": "topic_character_respect_elders",
+      "area": "character",
+      "title": "Эҳтироми калонсолон",
+      "sortOrder": 37,
+      "globalSortOrder": 124
+    },
+    {
+      "id": "topic_character_husnuz_zan",
+      "area": "character",
+      "title": "Гумони нек ба одамон",
+      "sortOrder": 38,
+      "globalSortOrder": 125
+    },
+    {
+      "id": "topic_character_others_rights",
+      "area": "character",
+      "title": "Риояи ҳуқуқи дигарон",
+      "sortOrder": 39,
+      "globalSortOrder": 126
+    },
+    {
+      "id": "topic_character_online",
+      "area": "character",
+      "title": "Ахлоқи исломӣ дар интернет",
+      "sortOrder": 40,
+      "globalSortOrder": 127
+    },
+    {
+      "id": "topic_family_honoring_parents",
+      "area": "family",
+      "title": "Некӣ ва эҳтиром ба падару модар",
+      "sortOrder": 1,
+      "globalSortOrder": 128
+    },
+    {
+      "id": "topic_family_children_duties",
+      "area": "family",
+      "title": "Вазифаҳои фарзандон дар назди падару модар",
+      "sortOrder": 2,
+      "globalSortOrder": 129
+    },
+    {
+      "id": "topic_family_elderly_care",
+      "area": "family",
+      "title": "Ғамхорӣ ба падару модари солхӯрда",
+      "sortOrder": 3,
+      "globalSortOrder": 130
+    },
+    {
+      "id": "topic_family_kinship",
+      "area": "family",
+      "title": "Пайвандҳои хешовандӣ",
+      "sortOrder": 4,
+      "globalSortOrder": 131
+    },
+    {
+      "id": "topic_family_restoring_ties",
+      "area": "family",
+      "title": "Чӣ гуна муносибатҳои вайроншударо барқарор кунем",
+      "sortOrder": 5,
+      "globalSortOrder": 132
+    },
+    {
+      "id": "topic_family_obedience_limits",
+      "area": "family",
+      "title": "Ҳудуди итоат ба падару модар",
+      "sortOrder": 6,
+      "globalSortOrder": 133
+    },
+    {
+      "id": "topic_family_non_muslim_relatives",
+      "area": "family",
+      "title": "Муносибат бо хешовандони ғайримусулмон",
+      "sortOrder": 7,
+      "globalSortOrder": 134
+    },
+    {
+      "id": "topic_family_property_disputes",
+      "area": "family",
+      "title": "Баҳсҳои оилавӣ бар сари молу мулк",
+      "sortOrder": 8,
+      "globalSortOrder": 135
+    },
+    {
+      "id": "topic_family_marriage_goals",
+      "area": "family",
+      "title": "Ҳадафҳои издивоҷ",
+      "sortOrder": 9,
+      "globalSortOrder": 136
+    },
+    {
+      "id": "topic_family_spouse_choice",
+      "area": "family",
+      "title": "Интихоби ҳамсар",
+      "sortOrder": 10,
+      "globalSortOrder": 137
+    },
+    {
+      "id": "topic_family_marriage_prep",
+      "area": "family",
+      "title": "Омодагӣ ба издивоҷ",
+      "sortOrder": 11,
+      "globalSortOrder": 138
+    },
+    {
+      "id": "topic_family_spouse_rights",
+      "area": "family",
+      "title": "Ҳуқуқи зану шавҳар",
+      "sortOrder": 12,
+      "globalSortOrder": 139
+    },
+    {
+      "id": "topic_family_mutual_respect",
+      "area": "family",
+      "title": "Эҳтироми мутақобила",
+      "sortOrder": 13,
+      "globalSortOrder": 140
+    },
+    {
+      "id": "topic_family_love_mercy",
+      "area": "family",
+      "title": "Муҳаббат ва раҳмдилӣ",
+      "sortOrder": 14,
+      "globalSortOrder": 141
+    },
+    {
+      "id": "topic_family_provision",
+      "area": "family",
+      "title": "Таъмини моддии оила",
+      "sortOrder": 15,
+      "globalSortOrder": 142
+    },
+    {
+      "id": "topic_family_household_duties",
+      "area": "family",
+      "title": "Вазифаҳои хонаводагӣ",
+      "sortOrder": 16,
+      "globalSortOrder": 143
+    },
+    {
+      "id": "topic_family_jealousy",
+      "area": "family",
+      "title": "Рашк",
+      "sortOrder": 17,
+      "globalSortOrder": 144
+    },
+    {
+      "id": "topic_family_secrets",
+      "area": "family",
+      "title": "Сирри оила",
+      "sortOrder": 18,
+      "globalSortOrder": 145
+    },
+    {
+      "id": "topic_family_conflicts",
+      "area": "family",
+      "title": "Муноқишаҳои оилавӣ",
+      "sortOrder": 19,
+      "globalSortOrder": 146
+    },
+    {
+      "id": "topic_family_spousal_forgiveness",
+      "area": "family",
+      "title": "Бахшиши ҳамдигар миёни ҳамсарон",
+      "sortOrder": 20,
+      "globalSortOrder": 147
+    },
+    {
+      "id": "topic_family_relatives_interference",
+      "area": "family",
+      "title": "Дахолати хешовандон ба зиндагии оилавӣ",
+      "sortOrder": 21,
+      "globalSortOrder": 148
+    },
+    {
+      "id": "topic_family_divorce",
+      "area": "family",
+      "title": "Талоқ",
+      "sortOrder": 22,
+      "globalSortOrder": 149
+    },
+    {
+      "id": "topic_family_post_divorce_rights",
+      "area": "family",
+      "title": "Ҳуқуқҳо пас аз талоқ",
+      "sortOrder": 23,
+      "globalSortOrder": 150
+    },
+    {
+      "id": "topic_family_children_amanah",
+      "area": "family",
+      "title": "Фарзандон ҳамчун амонат",
+      "sortOrder": 24,
+      "globalSortOrder": 151
+    },
+    {
+      "id": "topic_family_parent_responsibility",
+      "area": "family",
+      "title": "Масъулияти падару модар",
+      "sortOrder": 25,
+      "globalSortOrder": 152
+    },
+    {
+      "id": "topic_family_children_faith",
+      "area": "family",
+      "title": "Тарбияи имон дар фарзандон",
+      "sortOrder": 26,
+      "globalSortOrder": 153
+    },
+    {
+      "id": "topic_family_teaching_salah",
+      "area": "family",
+      "title": "Омӯзонидани намоз ба фарзанд",
+      "sortOrder": 27,
+      "globalSortOrder": 154
+    },
+    {
+      "id": "topic_family_discipline",
+      "area": "family",
+      "title": "Нармӣ ва интизом",
+      "sortOrder": 28,
+      "globalSortOrder": 155
+    },
+    {
+      "id": "topic_family_child_humiliation",
+      "area": "family",
+      "title": "Таҳқири фарзанд",
+      "sortOrder": 29,
+      "globalSortOrder": 156
+    },
+    {
+      "id": "topic_family_fairness_children",
+      "area": "family",
+      "title": "Адолат миёни фарзандон",
+      "sortOrder": 30,
+      "globalSortOrder": 157
+    },
+    {
+      "id": "topic_family_parent_example",
+      "area": "family",
+      "title": "Намунаи шахсии падару модар",
+      "sortOrder": 31,
+      "globalSortOrder": 158
+    },
+    {
+      "id": "topic_family_adolescence",
+      "area": "family",
+      "title": "Давраи наврасӣ",
+      "sortOrder": 32,
+      "globalSortOrder": 159
+    },
+    {
+      "id": "topic_family_children_internet",
+      "area": "family",
+      "title": "Интернет ва фарзандон",
+      "sortOrder": 33,
+      "globalSortOrder": 160
+    },
+    {
+      "id": "topic_family_children_education",
+      "area": "family",
+      "title": "Таҳсили фарзандон",
+      "sortOrder": 34,
+      "globalSortOrder": 161
+    },
+    {
+      "id": "topic_family_withdrawn_child",
+      "area": "family",
+      "title": "Муошират бо фарзанди камгап ва дарунгаро",
+      "sortOrder": 35,
+      "globalSortOrder": 162
+    },
+    {
+      "id": "topic_family_parents_dua",
+      "area": "family",
+      "title": "Дуои падару модар барои фарзандон",
+      "sortOrder": 36,
+      "globalSortOrder": 163
+    },
+    {
+      "id": "topic_family_islamic_atmosphere",
+      "area": "family",
+      "title": "Муҳити исломӣ дар хона",
+      "sortOrder": 37,
+      "globalSortOrder": 164
+    },
+    {
+      "id": "topic_family_joint_worship",
+      "area": "family",
+      "title": "Ибодати муштараки оила",
+      "sortOrder": 38,
+      "globalSortOrder": 165
+    },
+    {
+      "id": "topic_family_council",
+      "area": "family",
+      "title": "Машварати оилавӣ",
+      "sortOrder": 39,
+      "globalSortOrder": 166
+    },
+    {
+      "id": "topic_family_hospitality",
+      "area": "family",
+      "title": "Меҳмондорӣ",
+      "sortOrder": 40,
+      "globalSortOrder": 167
+    },
+    {
+      "id": "topic_family_neighbors",
+      "area": "family",
+      "title": "Муносибат бо ҳамсоягон",
+      "sortOrder": 41,
+      "globalSortOrder": 168
+    },
+    {
+      "id": "topic_family_budget",
+      "area": "family",
+      "title": "Буҷети оила",
+      "sortOrder": 42,
+      "globalSortOrder": 169
+    },
+    {
+      "id": "topic_family_internal_debts",
+      "area": "family",
+      "title": "Қарзҳо дар дохили оила",
+      "sortOrder": 43,
+      "globalSortOrder": 170
+    },
+    {
+      "id": "topic_family_sick_relatives",
+      "area": "family",
+      "title": "Ғамхорӣ ба хешовандони бемор",
+      "sortOrder": 44,
+      "globalSortOrder": 171
+    },
+    {
+      "id": "topic_life_halal_income",
+      "area": "life_responsibility",
+      "title": "Даромади ҳалол",
+      "sortOrder": 1,
+      "globalSortOrder": 172
+    },
+    {
+      "id": "topic_life_honest_trade",
+      "area": "life_responsibility",
+      "title": "Росткорӣ дар тиҷорат",
+      "sortOrder": 2,
+      "globalSortOrder": 173
+    },
+    {
+      "id": "topic_life_work_worship",
+      "area": "life_responsibility",
+      "title": "Кор ҳамчун ибодат",
+      "sortOrder": 3,
+      "globalSortOrder": 174
+    },
+    {
+      "id": "topic_life_diligence",
+      "area": "life_responsibility",
+      "title": "Поквиҷдонӣ дар меҳнат",
+      "sortOrder": 4,
+      "globalSortOrder": 175
+    },
+    {
+      "id": "topic_life_buyer_deception",
+      "area": "life_responsibility",
+      "title": "Фиреб додани харидор",
+      "sortOrder": 5,
+      "globalSortOrder": 176
+    },
+    {
+      "id": "topic_life_hiding_defects",
+      "area": "life_responsibility",
+      "title": "Пинҳон кардани нуқсони мол",
+      "sortOrder": 6,
+      "globalSortOrder": 177
+    },
+    {
+      "id": "topic_life_honest_measure",
+      "area": "life_responsibility",
+      "title": "Андоза ва вазни одилона",
+      "sortOrder": 7,
+      "globalSortOrder": 178
+    },
+    {
+      "id": "topic_life_bribery",
+      "area": "life_responsibility",
+      "title": "Ришва",
+      "sortOrder": 8,
+      "globalSortOrder": 179
+    },
+    {
+      "id": "topic_life_embezzlement",
+      "area": "life_responsibility",
+      "title": "Аз худ кардани моли дигарон",
+      "sortOrder": 9,
+      "globalSortOrder": 180
+    },
+    {
+      "id": "topic_life_work_time",
+      "area": "life_responsibility",
+      "title": "Истифодаи вақти корӣ",
+      "sortOrder": 10,
+      "globalSortOrder": 181
+    },
+    {
+      "id": "topic_life_employer_duty",
+      "area": "life_responsibility",
+      "title": "Масъулияти корфармо",
+      "sortOrder": 11,
+      "globalSortOrder": 182
+    },
+    {
+      "id": "topic_life_worker_rights",
+      "area": "life_responsibility",
+      "title": "Ҳуқуқи корманд",
+      "sortOrder": 12,
+      "globalSortOrder": 183
+    },
+    {
+      "id": "topic_life_delayed_wages",
+      "area": "life_responsibility",
+      "title": "Ба таъхир андохтани музди меҳнат",
+      "sortOrder": 13,
+      "globalSortOrder": 184
+    },
+    {
+      "id": "topic_life_business_partnership",
+      "area": "life_responsibility",
+      "title": "Шарикӣ дар тиҷорат",
+      "sortOrder": 14,
+      "globalSortOrder": 185
+    },
+    {
+      "id": "topic_life_trust_accountability",
+      "area": "life_responsibility",
+      "title": "Амонатдорӣ ва ҳисоботдиҳӣ",
+      "sortOrder": 15,
+      "globalSortOrder": 186
+    },
+    {
+      "id": "topic_life_fair_competition",
+      "area": "life_responsibility",
+      "title": "Рақобати бе зарар",
+      "sortOrder": 16,
+      "globalSortOrder": 187
+    },
+    {
+      "id": "topic_life_keeping_promises",
+      "area": "life_responsibility",
+      "title": "Вафо ба ваъдаҳо",
+      "sortOrder": 17,
+      "globalSortOrder": 188
+    },
+    {
+      "id": "topic_life_wealth_attitude",
+      "area": "life_responsibility",
+      "title": "Муносибат ба сарват",
+      "sortOrder": 18,
+      "globalSortOrder": 189
+    },
+    {
+      "id": "topic_life_debt_responsibility",
+      "area": "life_responsibility",
+      "title": "Қарз ва масъулияти қарздор",
+      "sortOrder": 19,
+      "globalSortOrder": 190
+    },
+    {
+      "id": "topic_life_dangerous_debt",
+      "area": "life_responsibility",
+      "title": "Кай қарз хатарнок мешавад",
+      "sortOrder": 20,
+      "globalSortOrder": 191
+    },
+    {
+      "id": "topic_life_repaying_debts",
+      "area": "life_responsibility",
+      "title": "Баргардонидани қарз",
+      "sortOrder": 21,
+      "globalSortOrder": 192
+    },
+    {
+      "id": "topic_life_wastefulness",
+      "area": "life_responsibility",
+      "title": "Исрофкорӣ",
+      "sortOrder": 22,
+      "globalSortOrder": 193
+    },
+    {
+      "id": "topic_life_greed",
+      "area": "life_responsibility",
+      "title": "Бахилӣ",
+      "sortOrder": 23,
+      "globalSortOrder": 194
+    },
+    {
+      "id": "topic_life_household_budget",
+      "area": "life_responsibility",
+      "title": "Буҷети оила",
+      "sortOrder": 24,
+      "globalSortOrder": 195
+    },
+    {
+      "id": "topic_life_savings",
+      "area": "life_responsibility",
+      "title": "Пасандоз",
+      "sortOrder": 25,
+      "globalSortOrder": 196
+    },
+    {
+      "id": "topic_life_zakat_wealth",
+      "area": "life_responsibility",
+      "title": "Закоти мол",
+      "sortOrder": 26,
+      "globalSortOrder": 197
+    },
+    {
+      "id": "topic_life_sadaqah",
+      "area": "life_responsibility",
+      "title": "Садақа",
+      "sortOrder": 27,
+      "globalSortOrder": 198
+    },
+    {
+      "id": "topic_life_inheritance",
+      "area": "life_responsibility",
+      "title": "Мерос",
+      "sortOrder": 28,
+      "globalSortOrder": 199
+    },
+    {
+      "id": "topic_life_others_property",
+      "area": "life_responsibility",
+      "title": "Моли дигарон",
+      "sortOrder": 29,
+      "globalSortOrder": 200
+    },
+    {
+      "id": "topic_life_usury",
+      "area": "life_responsibility",
+      "title": "Рибохорӣ",
+      "sortOrder": 30,
+      "globalSortOrder": 201
+    },
+    {
+      "id": "topic_life_time_value",
+      "area": "life_responsibility",
+      "title": "Қадри вақт",
+      "sortOrder": 31,
+      "globalSortOrder": 202
+    },
+    {
+      "id": "topic_life_daily_planning",
+      "area": "life_responsibility",
+      "title": "Банақшагирии рӯз",
+      "sortOrder": 32,
+      "globalSortOrder": 203
+    },
+    {
+      "id": "topic_life_procrastination",
+      "area": "life_responsibility",
+      "title": "Мубориза бо ба таъхир гузоштани корҳо",
+      "sortOrder": 33,
+      "globalSortOrder": 204
+    },
+    {
+      "id": "topic_life_balance",
+      "area": "life_responsibility",
+      "title": "Тавозуни оила, кор ва дин",
+      "sortOrder": 34,
+      "globalSortOrder": 205
+    },
+    {
+      "id": "topic_life_discipline",
+      "area": "life_responsibility",
+      "title": "Интизом",
+      "sortOrder": 35,
+      "globalSortOrder": 206
+    },
+    {
+      "id": "topic_life_sleep_routine",
+      "area": "life_responsibility",
+      "title": "Хоб ва тартиби субҳгоҳӣ",
+      "sortOrder": 36,
+      "globalSortOrder": 207
+    },
+    {
+      "id": "topic_life_early_morning",
+      "area": "life_responsibility",
+      "title": "Фоидаи барвақт оғоз кардани рӯз",
+      "sortOrder": 37,
+      "globalSortOrder": 208
+    },
+    {
+      "id": "topic_life_rest",
+      "area": "life_responsibility",
+      "title": "Истироҳат",
+      "sortOrder": 38,
+      "globalSortOrder": 209
+    },
+    {
+      "id": "topic_life_internet_time",
+      "area": "life_responsibility",
+      "title": "Интернет ва талафи вақт",
+      "sortOrder": 39,
+      "globalSortOrder": 210
+    },
+    {
+      "id": "topic_life_finishing_tasks",
+      "area": "life_responsibility",
+      "title": "Чӣ гуна корро то анҷом расонем",
+      "sortOrder": 40,
+      "globalSortOrder": 211
+    },
+    {
+      "id": "topic_life_neighbors_rights",
+      "area": "life_responsibility",
+      "title": "Ҳуқуқи ҳамсоягон",
+      "sortOrder": 41,
+      "globalSortOrder": 212
+    },
+    {
+      "id": "topic_life_helping_needy",
+      "area": "life_responsibility",
+      "title": "Ғамхорӣ ба ниёзмандон",
+      "sortOrder": 42,
+      "globalSortOrder": 213
+    },
+    {
+      "id": "topic_life_public_responsibility",
+      "area": "life_responsibility",
+      "title": "Масъулияти ҷамъиятӣ",
+      "sortOrder": 43,
+      "globalSortOrder": 214
+    },
+    {
+      "id": "topic_life_law_compliance",
+      "area": "life_responsibility",
+      "title": "Риояи қонун",
+      "sortOrder": 44,
+      "globalSortOrder": 215
+    },
+    {
+      "id": "topic_life_environment",
+      "area": "life_responsibility",
+      "title": "Ғамхорӣ ба муҳити зист",
+      "sortOrder": 45,
+      "globalSortOrder": 216
+    },
+    {
+      "id": "topic_life_public_cleanliness",
+      "area": "life_responsibility",
+      "title": "Покизагии ҷойҳои ҷамъиятӣ",
+      "sortOrder": 46,
+      "globalSortOrder": 217
+    },
+    {
+      "id": "topic_life_online_words",
+      "area": "life_responsibility",
+      "title": "Масъулият барои сухан дар интернет",
+      "sortOrder": 47,
+      "globalSortOrder": 218
+    },
+    {
+      "id": "topic_life_unverified_info",
+      "area": "life_responsibility",
+      "title": "Паҳн кардани маълумоти санҷиданашуда",
+      "sortOrder": 48,
+      "globalSortOrder": 219
+    },
+    {
+      "id": "topic_life_disagreement_adab",
+      "area": "life_responsibility",
+      "title": "Одоби исломии ихтилоф",
+      "sortOrder": 49,
+      "globalSortOrder": 220
+    },
+    {
+      "id": "topic_life_helping_hardship",
+      "area": "life_responsibility",
+      "title": "Кӯмак ба шахси дар мушкилӣ қарордошта",
+      "sortOrder": 50,
+      "globalSortOrder": 221
+    },
+    {
+      "id": "topic_life_non_muslim_justice",
+      "area": "life_responsibility",
+      "title": "Адолат нисбат ба ғайримусулмонон",
+      "sortOrder": 51,
+      "globalSortOrder": 222
+    },
+    {
+      "id": "topic_life_societal_benefit",
+      "area": "life_responsibility",
+      "title": "Судманд будан барои ҷомеа",
+      "sortOrder": 52,
+      "globalSortOrder": 223
+    },
+    {
+      "id": "topic_life_hard_decisions",
+      "area": "life_responsibility",
+      "title": "Чӣ гуна қарорҳои душвор қабул кунем",
+      "sortOrder": 53,
+      "globalSortOrder": 224
+    },
+    {
+      "id": "topic_life_istikhara_advice",
+      "area": "life_responsibility",
+      "title": "Истихора ва машварат",
+      "sortOrder": 54,
+      "globalSortOrder": 225
+    },
+    {
+      "id": "topic_life_success_failure",
+      "area": "life_responsibility",
+      "title": "Муносибат ба муваффақият ва нокомӣ",
+      "sortOrder": 55,
+      "globalSortOrder": 226
+    },
+    {
+      "id": "topic_life_property_loss",
+      "area": "life_responsibility",
+      "title": "Аз даст додани молу мулк",
+      "sortOrder": 56,
+      "globalSortOrder": 227
+    },
+    {
+      "id": "topic_life_unemployment",
+      "area": "life_responsibility",
+      "title": "Бекорӣ",
+      "sortOrder": 57,
+      "globalSortOrder": 228
+    },
+    {
+      "id": "topic_life_illness_treatment",
+      "area": "life_responsibility",
+      "title": "Беморӣ ва табобат",
+      "sortOrder": 58,
+      "globalSortOrder": 229
+    },
+    {
+      "id": "topic_life_death_loved_one",
+      "area": "life_responsibility",
+      "title": "Вафоти шахси наздик",
+      "sortOrder": 59,
+      "globalSortOrder": 230
+    },
+    {
+      "id": "topic_life_aging_preparation",
+      "area": "life_responsibility",
+      "title": "Омодагӣ ба пиронсолӣ",
+      "sortOrder": 60,
+      "globalSortOrder": 231
+    },
+    {
+      "id": "topic_worship_fajr",
+      "area": "worship",
+      "title": "Намози Бомдод",
+      "sortOrder": 31,
+      "globalSortOrder": 232
+    },
+    {
+      "id": "topic_worship_morning_evening_adhkar",
+      "area": "worship",
+      "title": "Азкори субҳу шом",
+      "sortOrder": 32,
+      "globalSortOrder": 233
+    },
+    {
+      "id": "topic_worship_dua_before_sleep",
+      "area": "worship",
+      "title": "Дуоҳои пеш аз хоб",
+      "sortOrder": 33,
+      "globalSortOrder": 234
+    },
+    {
+      "id": "topic_character_good_akhlaq",
+      "area": "character",
+      "title": "Ахлоқи нек",
+      "sortOrder": 41,
+      "globalSortOrder": 235
+    },
+    {
+      "id": "topic_life_redressing_harm",
+      "area": "life_responsibility",
+      "title": "Ҷуброни зарари расондашуда",
+      "sortOrder": 61,
+      "globalSortOrder": 236
+    }
+  ]
+}

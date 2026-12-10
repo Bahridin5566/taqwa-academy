@@ -1,0 +1,14 @@
+{
+  "id": "when_raining",
+  "status": "available",
+  "source": "Hadith, al-Bukhari, No. 1032",
+  "notes": "Recite when the rain begins.",
+  "entries": [
+    {
+      "arabic": "اللَّهُمَّ صَيِّبًا نَافِعًا",
+      "transliteration": "Allahumma sayyiban nafi‘an.",
+      "translation": "O Allah, make it a beneficial downpour."
+    }
+  ],
+  "repeat": 1
+}

@@ -1,0 +1,20 @@
+{
+  "id": "travel_uphill_downhill",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "اللَّهُ أَكْبَرُ",
+      "transliteration": "Allahu Akbar.",
+      "translation": "Allah is the Greatest.",
+      "source": "Hadith, al-Bukhari",
+      "notes": "Say when ascending a height during travel."
+    },
+    {
+      "arabic": "سُبْحَانَ اللَّهِ",
+      "transliteration": "Subhanallah.",
+      "translation": "Glory is to Allah.",
+      "source": "Hadith, al-Bukhari",
+      "notes": "Say when descending from a height during travel."
+    }
+  ]
+}

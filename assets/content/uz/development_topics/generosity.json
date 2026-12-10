@@ -1,0 +1,495 @@
+{
+  "lessonId": "topic_character_generosity",
+  "title": "Saxiylik",
+  "subtitle": "Saxiylik — Allohning ne'matlarini Uning roziligi va odamlarga yordam uchun sarflashdir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Munafiqun 63:10; Al-Baqarah 2:274; Aal 'Imran 3:92",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6, 1442; Muslim 2308, 1010",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "generosity_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "generosity_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "generosity_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri doimo mol-mulkini yo‘qotishdan qo‘rqadi."
+    },
+    {
+      "id": "generosity_why_3",
+      "type": "introduction",
+      "text": "U boshqalar bilan bo‘lishishni yoqtirmaydi, hatto yaxshi ishlarga ham mablag‘ sarflashga qiynaladi va asosan faqat o‘z manfaatini o‘ylaydi."
+    },
+    {
+      "id": "generosity_why_4",
+      "type": "introduction",
+      "text": "Ikkinchi kishi esa qo‘lidagi barcha ne'matlar Allohning in'omi ekanini yaxshi tushunadi."
+    },
+    {
+      "id": "generosity_why_5",
+      "type": "introduction",
+      "text": "U muhtojlarga yordam beradi, yaqinlarini qo‘llab-quvvatlaydi, molini ezgu ishlarga sarflaydi va buning sababli kambag‘al bo‘lib qolishdan qo‘rqmaydi."
+    },
+    {
+      "id": "generosity_why_6",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini ko‘proq yaxshi ko‘radilar?"
+    },
+    {
+      "id": "generosity_why_7",
+      "type": "introduction",
+      "text": "Alloh qaysi birini yaxshi ko‘radi?"
+    },
+    {
+      "id": "generosity_why_8",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "generosity_why_9",
+      "type": "introduction",
+      "text": "Aynan saxovat musulmonning eng go‘zal fazilatlaridan biridir."
+    },
+    {
+      "id": "generosity_why_10",
+      "type": "introduction",
+      "text": "U qalbni baxillikdan poklaydi, odamlar o‘rtasidagi birodarlikni mustahkamlaydi va mol-mulkka baraka olib keladi."
+    },
+    {
+      "id": "generosity_why_11",
+      "type": "introduction",
+      "text": "Saxovat degani inson qo‘lidagi hamma narsani o‘ylamasdan tarqatib yuborishi degani emas."
+    },
+    {
+      "id": "generosity_why_12",
+      "type": "introduction",
+      "text": "Haqiqiy saxovat — Alloh bergan ne'matlarni hikmat bilan va Uning roziligi yo‘lida ishlatishdir."
+    },
+    {
+      "id": "generosity_why_13",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar saxovatlari bilan mashhur bo‘lganlar."
+    },
+    {
+      "id": "generosity_why_14",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yorqin namoyon bo‘lgan."
+    },
+    {
+      "id": "generosity_why_15",
+      "type": "introduction",
+      "text": "U zot insonlarning eng saxovati edilar va Ramazon oyida saxovatlari yanada ortardi."
+    },
+    {
+      "id": "generosity_why_16",
+      "type": "introduction",
+      "text": "Shuning uchun Islom o‘rgatadiki, mol-dunyo inson uchun bir sinovdir."
+    },
+    {
+      "id": "generosity_why_17",
+      "type": "introduction",
+      "text": "Inson nafaqat uni qanday topgani, balki uni qanday sarflagani uchun ham Alloh oldida javob beradi."
+    },
+    {
+      "id": "generosity_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda saxovat nimani anglatishini;",
+        "nima uchun Alloh saxovatli insonlarni sevishini;",
+        "saxovat isrofdan qanday farq qilishini;",
+        "nima uchun baxillik qalbni buzishini;",
+        "qanday qilib o‘zingizda saxovat odatini tarbiyalashni."
+      ]
+    },
+    {
+      "id": "generosity_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "generosity_main_1",
+      "type": "mainText",
+      "text": "Saxovat — bu insonning mol-mulki, vaqti, kuchi va bilimini Allohning roziligi uchun ixtiyoriy ravishda sarflashi, boshqalarga kibrsiz va dunyoviy manfaat kutmasdan yordam berishidir. Saxovat qalbni poklaydi, jamiyatni mustahkamlaydi va go‘zal axloqning muhim belgilaridan biridir."
+    },
+    {
+      "id": "generosity_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "generosity_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Sizlarga rizq qilib bergan narsalarimizdan, sizlardan biringizga o‘lim kelishidan oldin infoq qilinglar...\"\n\"Al-Munofiqun\" surasi, 63:10."
+    },
+    {
+      "id": "generosity_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh bizga mol-dunyo inson bilan abadiy qolmasligini eslatadi. Shuning uchun imkon bor ekan, uni ezgu ishlarga sarflash lozim."
+    },
+    {
+      "id": "generosity_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Mol-mulklarini kechayu kunduz, yashirin va oshkora sarflaydiganlar uchun Parvardigorlari huzurida mukofot bordir. Ularga qo‘rquv bo‘lmaydi va ular g‘amgin ham bo‘lmaydilar.\"\n\"Al-Baqara\" surasi, 2:274."
+    },
+    {
+      "id": "generosity_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh O‘zi uchun ixlos bilan infoq qiladigan kishilarga ulkan mukofot va'da qilgan. Haqiqiy saxovat vaqtga, joyga yoki odamlarning ko‘rib turishiga bog‘liq emas."
+    },
+    {
+      "id": "generosity_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"O‘zingiz yaxshi ko‘rgan narsalaringizdan infoq qilmaguningizcha, haqiqiy yaxshilikka erisha olmaysiz.\"\n\"Oli Imron\" surasi, 3:92."
+    },
+    {
+      "id": "generosity_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nEng qimmatli sadaqa inson o‘zi sevgan narsadan bergan sadaqadir. Aynan shunday ehson qalbni poklaydi va ixlosni mustahkamlaydi."
+    },
+    {
+      "id": "generosity_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "generosity_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Ibn Abbos رضي الله عنهما rivoyat qiladilar:\nU kishi aytdilar:\n\"Rasululloh ﷺ odamlarning eng saxovati edilar. Ramazon oyida, Jabroil u zot huzurlariga kelganida esa, yanada saxovatli bo‘lardilar. U zotning saxovatlari yuborilgan shamoldan ham tezroq edi.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №6.\nImom Muslim, \"Sahih\", Hadis №2308."
+    },
+    {
+      "id": "generosity_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nSaxovatning eng mukammal namunasi Rasululloh ﷺdir. Insonning Qur'on va ibodat bilan aloqasi qanchalik mustahkam bo‘lsa, uning saxovati ham shunchalik ortadi."
+    },
+    {
+      "id": "generosity_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Har tong ikki farishta tushadi. Ulardan biri: 'Ey Alloh! Infoq qilgan kishiga o‘rnini to‘ldirib ber', deydi. Ikkinchisi esa: 'Ey Alloh! Baxillik qilgan kishining moliga ziyon ber', deydi.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №1442.\nImom Muslim, \"Sahih\", Hadis №1010."
+    },
+    {
+      "id": "generosity_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHaqiqiy saxovat insonning rizqini kamaytirmaydi. Alloh O‘zi uchun infoq qilgan kishiga baraka va o‘rnini to‘ldirishni va'da qilgan, baxillik esa insonni barakadan mahrum qiladi."
+    },
+    {
+      "id": "generosity_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "generosity_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Umar رضي الله عنهما aytganlar:\n\"Saxovat va olijanoblik Rasululloh ﷺning doimiy fazilatlaridan edi. U zotdan keyingi eng yaxshi insonlar esa Alloh yo‘lida boshqalardan ko‘proq infoq qilgan kishilar edilar.\"\nManba:\nBu ma'no Islom axloqiga oid kitoblarda va sahobalarning hayoti haqida yozilgan manbalarda ularning Alloh yo‘lida mol-dunyolarini sarflashga bo‘lgan intilishlari bayon qilingan."
+    },
+    {
+      "id": "generosity_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar haqiqiy boylik molning ko‘pligida emasligini yaxshi tushunganlar. Haqiqiy boylik — Alloh bergan ne'matlarni ezgulik yo‘lida sarflashga tayyor bo‘lishdir. Ular mol-mulkni mutlaq o‘z mulki deb emas, balki Allohning omonati deb bilganlar."
+    },
+    {
+      "id": "generosity_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Faqat ikki kishiga havas qilish joiz: Alloh mol bergan va uni haq yo‘lida sarflaydigan kishiga hamda Alloh ilm bergan, unga amal qiladigan va uni boshqalarga o‘rgatadigan kishiga.\"\nManba:\nBu ma'no Abdulloh ibn Mas'ud رضي الله عنه rivoyat qilgan mashhur hadisga asoslangan (Imom al-Buxoriy va Imom Muslim)."
+    },
+    {
+      "id": "generosity_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nBoylikning eng yaxshi ishlatilishi uni Allohning roziligi yo‘lida sarflashdir. Saxovat insonning Alloh huzuridagi martabasini yuksaltiradi."
+    },
+    {
+      "id": "generosity_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "generosity_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "generosity_scholars_2",
+      "type": "quote",
+      "text": "\"Maqtaladigan saxovat — bu molni halol, foydali va munosib ishlarga isrofsiz va baxilliksiz sarflashdir.\""
+    },
+    {
+      "id": "generosity_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* (sadaqa va infoq haqidagi hadislarga sharhlari)."
+    },
+    {
+      "id": "generosity_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar Islom oqilona saxovatga chaqirishini ko‘rsatadi."
+    },
+    {
+      "id": "generosity_scholars_5",
+      "type": "mainText",
+      "text": "Musulmon na baxil, na isrofgar bo‘lishi kerak."
+    },
+    {
+      "id": "generosity_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "generosity_scholars_7",
+      "type": "quote",
+      "text": "\"Saxovat Allohdan rozi bo‘lishning, U haqida yaxshi gumonda bo‘lishning va barcha mukofot hamda o‘rnini to‘ldirish Uning Qo‘lida ekaniga qat'iy ishonishning samarasidir.\""
+    },
+    {
+      "id": "generosity_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb tarbiyasi va Islom axloqi haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "generosity_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar saxovatli inson kambag‘al bo‘lib qolishdan qo‘rqmasligini, chunki u Allohning va'dasiga ishonishini eslatadi."
+    },
+    {
+      "id": "generosity_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "generosity_simple_1",
+      "type": "mainText",
+      "text": "Saxovat (karam, الكرم) — bu Alloh bergan ne'matlarning bir qismini ezgulik va Parvardigorning roziligi yo‘lida ixtiyoriy ravishda boshqalarga ulashishga tayyor bo‘lishdir."
+    },
+    {
+      "id": "generosity_simple_2",
+      "type": "mainText",
+      "text": "Saxovat faqat pul bilan cheklanmaydi."
+    },
+    {
+      "id": "generosity_simple_3",
+      "type": "mainText",
+      "text": "Inson quyidagi yo‘llar bilan ham saxovatli bo‘lishi mumkin:"
+    },
+    {
+      "id": "generosity_simple_4",
+      "type": "mainText",
+      "text": "muhtojlarga yordam berish;"
+    },
+    {
+      "id": "generosity_simple_5",
+      "type": "mainText",
+      "text": "boshqalarga o‘z vaqtini ajratish;"
+    },
+    {
+      "id": "generosity_simple_6",
+      "type": "mainText",
+      "text": "ilm ulashish;"
+    },
+    {
+      "id": "generosity_simple_7",
+      "type": "mainText",
+      "text": "yaxshi so‘z va dalda berish;"
+    },
+    {
+      "id": "generosity_simple_8",
+      "type": "mainText",
+      "text": "ota-onasi va qarindoshlariga yordam berish;"
+    },
+    {
+      "id": "generosity_simple_9",
+      "type": "mainText",
+      "text": "odamlarni kechirish;"
+    },
+    {
+      "id": "generosity_simple_10",
+      "type": "mainText",
+      "text": "mol-mulkini foydali ishlarga sarflash."
+    },
+    {
+      "id": "generosity_simple_11",
+      "type": "mainText",
+      "text": "Saxovatli inson:"
+    },
+    {
+      "id": "generosity_simple_12",
+      "type": "mainText",
+      "text": "ixlos bilan yordam beradi;"
+    },
+    {
+      "id": "generosity_simple_13",
+      "type": "mainText",
+      "text": "yordam bergan kishisini kamsitmaydi;"
+    },
+    {
+      "id": "generosity_simple_14",
+      "type": "mainText",
+      "text": "qilgan yaxshiliklarini yuziga solmaydi;"
+    },
+    {
+      "id": "generosity_simple_15",
+      "type": "mainText",
+      "text": "maqtov yoki minnatdorchilik kutmaydi;"
+    },
+    {
+      "id": "generosity_simple_16",
+      "type": "mainText",
+      "text": "haqiqiy mukofot faqat Allohdan ekanini biladi."
+    },
+    {
+      "id": "generosity_simple_17",
+      "type": "mainText",
+      "text": "Haqiqiy saxovat insonning barcha mol-mulki aslida Allohniki ekaniga va o‘zi esa bu ne'matlarning faqat vaqtinchalik omonatdor ekaniga bo‘lgan ishonchidan kelib chiqadi."
+    },
+    {
+      "id": "generosity_simple_18",
+      "type": "mainText",
+      "text": "Buloqni tasavvur qiling."
+    },
+    {
+      "id": "generosity_simple_19",
+      "type": "mainText",
+      "text": "Undan qancha ko‘p toza suv oqib chiqsa, ichidagi suv shuncha toza va musaffo bo‘lib qoladi."
+    },
+    {
+      "id": "generosity_simple_20",
+      "type": "mainText",
+      "text": "Agar suvning oqimi to‘xtatilsa, u asta-sekin turib qoladi va buzila boshlaydi."
+    },
+    {
+      "id": "generosity_simple_21",
+      "type": "mainText",
+      "text": "Inson qalbi ham xuddi shunday."
+    },
+    {
+      "id": "generosity_simple_22",
+      "type": "mainText",
+      "text": "Inson Alloh bergan ne'matlarni boshqalar bilan baham ko‘rsa, uning qalbi baxillikdan poklanadi va yanada yumshoq bo‘ladi."
+    },
+    {
+      "id": "generosity_simple_23",
+      "type": "mainText",
+      "text": "Ammo u hamma narsani faqat o‘zi uchun yig‘aversa, baxillik asta-sekin uning qalbini egallaydi."
+    },
+    {
+      "id": "generosity_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "generosity_life_examples",
+      "type": "list",
+      "items": [
+        "Undan qancha ko‘p toza suv oqib chiqsa, ichidagi suv shuncha toza va musaffo bo‘lib qoladi.",
+        "Agar suvning oqimi to‘xtatilsa, u asta-sekin turib qoladi va buzila boshlaydi.",
+        "Inson Alloh bergan ne'matlarni boshqalar bilan baham ko‘rsa, uning qalbi baxillikdan poklanadi va yanada yumshoq bo‘ladi."
+      ]
+    },
+    {
+      "id": "generosity_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "generosity_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Faqat boy odamlar saxovatli bo‘lishlari mumkin.\" Yo‘q. Saxovat molning miqdoriga emas, qalbning holatiga bog‘liq. Hatto yaxshi so‘z, tabassum, yordam yoki ozgina sadaqa ham saxovatning bir ko‘rinishidir."
+    },
+    {
+      "id": "generosity_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Agar ko‘p bersam, o‘zim kambag‘al bo‘lib qolaman.\" Yo‘q. Alloh O‘zi uchun infoq qilgan kishilarga baraka va o‘rnini to‘ldirishni va'da qilgan. Haqiqiy saxovat rizqni kamaytirmaydi, balki unga baraka olib keladi."
+    },
+    {
+      "id": "generosity_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Faqat keyinchalik menga foydasi tegadigan odamlargagina yordam berish kerak.\" Yo‘q. Alloh uchun qilingan saxovat evaziga minnatdorchilik yoki dunyoviy foyda kutilmaydi. Haqiqiy mukofot faqat Allohning huzuridadir."
+    },
+    {
+      "id": "generosity_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Qancha ko‘p tarqatsam, shuncha yaxshi, hatto oilam qiyinchilikka tushsa ham.\" Yo‘q. Islom baxillikni ham, isrofni ham taqiqlaydi. Saxovat oqilona bo‘lishi va oilaning qonuniy haqlarini poymol qilmasligi kerak."
+    },
+    {
+      "id": "generosity_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "generosity_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Alloh bergan ne'matlarim bilan bo‘lishish menga osonmi?",
+        "Men odamlarga ixlos bilan yordam beramanmi yoki minnatdorchilik kutamanmi?",
+        "Menda muntazam sadaqa qilish odati bormi?",
+        "Vaqtimni, bilimimni va kuchimni boshqalarga yordam berish uchun ishlatamanmi?",
+        "Baxillik meni yaxshilik qilishdan to‘xtatmayaptimi?"
+      ]
+    },
+    {
+      "id": "generosity_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "generosity_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Hech bo‘lmaganda bitta ezgu ishni faqat Allohning roziligi uchun qiling: sadaqa bering, biror kishiga yordam bering, vaqtingizni ajrating yoki bilimingizni ulashing.",
+        "Hech bo‘lmaganda bitta sadaqani yashirin bering, undan Allohdan boshqa hech kim xabardor bo‘lmasin.",
+        "Har kuni kechqurun ilovaga molingiz, vaqtingiz, bilimingiz yoki yaxshi muomalangiz bilan saxovat ko‘rsatgan bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "generosity_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "generosity_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Saxovat musulmonning eng go‘zal fazilatlaridan biridir.",
+        "U faqat mol bilan emas, balki vaqt, bilim, yordam va yaxshi muomala bilan ham namoyon bo‘ladi.",
+        "Alloh O‘zi uchun ixlos va hikmat bilan infoq qiladigan kishilarni sevadi.",
+        "Baxillik qalbni qotiradi, saxovat esa uni poklaydi va baraka olib keladi.",
+        "Rasululloh ﷺ insonlarning eng saxovati edilar va har bir musulmon uchun eng go‘zal namunadirlar.",
+        "Inson Allohning roziligi uchun qanchalik saxovatli bo‘lsa, uning hayotidagi baraka shunchalik ortadi va oxiratdagi mukofoti shunchalik ulug‘ bo‘ladi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_khushu",
+  "title": "Хушуъ в намазе",
+  "subtitle": "Хушу — смиренное присутствие сердца, проявляющееся во внимании, спокойствии и почтении перед Аллахом. Аллах назвал преуспевшими верующих, смиренных в намазе (Аль-Муминун, 23:1–2), и велел искать помощи в терпении и намазе (Аль-Бакара, 2:45).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_khushu_1",
+      "type": "introduction",
+      "text": "Хушу — смиренное присутствие сердца, проявляющееся во внимании, спокойствии и почтении перед Аллахом. Аллах назвал преуспевшими верующих, смиренных в намазе (Аль-Муминун, 23:1–2), и велел искать помощи в терпении и намазе (Аль-Бакара, 2:45)."
+    },
+    {
+      "id": "worship_khushu_2",
+      "type": "hadithEvidence",
+      "text": "Хушу не означает полное отсутствие каждой случайной мысли. Человек возвращает внимание к словам и действиям без паники. Полезны знание смысла читаемого, неспешность, устранение отвлекающего, взгляд в установленное место и подготовка до такбира. Посланник Аллаха ﷺ запретил молиться при поданной еде или когда человек сдерживает естественную нужду (Сахих Муслим, №560)."
+    },
+    {
+      "id": "worship_khushu_3",
+      "type": "mainText",
+      "text": "Не повторяйте намаз только потому, что чувство было слабым, если нет правового основания. Действительность намаза и полнота хушу различаются; конкретные нарушения проверяет ханафитский учёный."
+    }
+  ]
+}

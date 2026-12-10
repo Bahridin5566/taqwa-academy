@@ -1,0 +1,840 @@
+{
+  "lessonId": "topic_faith_strength_weakness",
+  "title": "Nima uchun iymon kuchayadi va zaiflashadi",
+  "subtitle": "Iymon Allohga itoat bilan kuchayadi, gunoh va g‘aflat bilan zaiflashadi — mo‘min qalb holatiga g‘amxo‘rlik qilishi kerak.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Anfal 8:2; At-Tawbah 9:124; Al-Fath 48:4",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim; Ibn Abu Shaybah; Ibn al-Mubarak",
+      "reference": "Muslim 2750; Muslim 49",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_strength_weakness_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "faith_strength_weakness_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "faith_strength_weakness_why_2",
+      "type": "introduction",
+      "text": "Ularning ikkalasi ham o‘zini musulmon deb biladi."
+    },
+    {
+      "id": "faith_strength_weakness_why_3",
+      "type": "introduction",
+      "text": "Ikkalasi ham Allohga iymon keltirgan."
+    },
+    {
+      "id": "faith_strength_weakness_why_4",
+      "type": "introduction",
+      "text": "Ikkalasi ham namoz o‘qiydi."
+    },
+    {
+      "id": "faith_strength_weakness_why_5",
+      "type": "introduction",
+      "text": "Ikkalasi ham Qur’on Allohning Kalomi ekanini biladi."
+    },
+    {
+      "id": "faith_strength_weakness_why_6",
+      "type": "introduction",
+      "text": "Ammo birinchi kishi iymon doimo bir xil holatda qoladi, deb o‘ylaydi."
+    },
+    {
+      "id": "faith_strength_weakness_why_7",
+      "type": "introduction",
+      "text": "U ibodat, gunoh, atrof-muhit va turmush tarzi qalbiga qanday ta’sir qilishini sezmaydi."
+    },
+    {
+      "id": "faith_strength_weakness_why_8",
+      "type": "introduction",
+      "text": "Namoz o‘qish va Qur’on tilovat qilish unga oson bo‘lganida, o‘zidan mamnun bo‘ladi."
+    },
+    {
+      "id": "faith_strength_weakness_why_9",
+      "type": "introduction",
+      "text": "Ibodat og‘irlashganida esa qo‘rqib, iymonini butunlay yo‘qotdim, deb o‘ylaydi."
+    },
+    {
+      "id": "faith_strength_weakness_why_10",
+      "type": "introduction",
+      "text": "Ba’zan u gunohlar iymoniga ta’sir qilmaydi, deb o‘ylab, ularni davom ettiradi."
+    },
+    {
+      "id": "faith_strength_weakness_why_11",
+      "type": "introduction",
+      "text": "Ba’zan esa bir marta iymon keltirganiga suyanib, qalbining holatiga e’tibor bermay qo‘yadi."
+    },
+    {
+      "id": "faith_strength_weakness_why_12",
+      "type": "introduction",
+      "text": "Ikkinchi kishi esa iymon kuchayishi va zaiflashishini biladi."
+    },
+    {
+      "id": "faith_strength_weakness_why_13",
+      "type": "introduction",
+      "text": "U ibodat iymonni mustahkamlashini biladi."
+    },
+    {
+      "id": "faith_strength_weakness_why_14",
+      "type": "introduction",
+      "text": "Gunohlar, g‘aflat va nafs istaklariga doimiy ergashish iymonni zaiflashtirishini ham biladi."
+    },
+    {
+      "id": "faith_strength_weakness_why_15",
+      "type": "introduction",
+      "text": "U qalbida ruhiy kuch va ibodatga ishtiyoq sezganida, Allohga shukr qiladi va bu holatni saqlab qolishga harakat qiladi."
+    },
+    {
+      "id": "faith_strength_weakness_why_16",
+      "type": "introduction",
+      "text": "Iymonida zaiflikni sezganida esa umidsizlikka tushmaydi."
+    },
+    {
+      "id": "faith_strength_weakness_why_17",
+      "type": "introduction",
+      "text": "U buning sababini izlaydi."
+    },
+    {
+      "id": "faith_strength_weakness_why_18",
+      "type": "introduction",
+      "text": "Namozga, Qur’onga, zikrga, duoga va tavbaga qaytadi."
+    },
+    {
+      "id": "faith_strength_weakness_why_19",
+      "type": "introduction",
+      "text": "U qalbning holati sababsiz o‘zgarmasligini tushunadi."
+    },
+    {
+      "id": "faith_strength_weakness_why_20",
+      "type": "introduction",
+      "text": "Bu ikki kishidan qaysi biri o‘z iymonini to‘g‘riroq tushunadi?"
+    },
+    {
+      "id": "faith_strength_weakness_why_21",
+      "type": "introduction",
+      "text": "Qaysi biri ruhiy xavfni tezroq sezadi?"
+    },
+    {
+      "id": "faith_strength_weakness_why_22",
+      "type": "introduction",
+      "text": "Qaysi biri iymon zaiflashgan davrga to‘g‘riroq munosabatda bo‘ladi?"
+    },
+    {
+      "id": "faith_strength_weakness_why_23",
+      "type": "introduction",
+      "text": "Qaysi biri qalbiga ko‘proq g‘amxo‘rlik qiladi?"
+    },
+    {
+      "id": "faith_strength_weakness_why_24",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "faith_strength_weakness_why_25",
+      "type": "introduction",
+      "text": "Iymon o‘zgarmas holat emas. U Allohga iymon, foydali ilm va itoat bilan kuchayadi, gunohlar, g‘aflat va ibodatdan uzoqlashish sababli zaiflashadi."
+    },
+    {
+      "id": "faith_strength_weakness_why_26",
+      "type": "introduction",
+      "text": "Bu tushuncha mo‘minning o‘zini aldab yurishiga yo‘l qo‘ymaydi."
+    },
+    {
+      "id": "faith_strength_weakness_why_27",
+      "type": "introduction",
+      "text": "Inson qanday yashashidan qat’i nazar, iymonim doimo mustahkam qoladi, deb o‘ylamasligi kerak."
+    },
+    {
+      "id": "faith_strength_weakness_why_28",
+      "type": "introduction",
+      "text": "Inson ko‘rgan, eshitgan, aytgan va qilgan har bir narsa qalbiga ta’sir qiladi."
+    },
+    {
+      "id": "faith_strength_weakness_why_29",
+      "type": "introduction",
+      "text": "Har bir namoz qalbda iz qoldiradi."
+    },
+    {
+      "id": "faith_strength_weakness_why_30",
+      "type": "introduction",
+      "text": "Har bir samimiy zikr qalbda iz qoldiradi."
+    },
+    {
+      "id": "faith_strength_weakness_why_31",
+      "type": "introduction",
+      "text": "Har bir o‘qilgan oyat qalbda iz qoldiradi."
+    },
+    {
+      "id": "faith_strength_weakness_why_32",
+      "type": "introduction",
+      "text": "Har bir yaxshi amal qalbda iz qoldiradi."
+    },
+    {
+      "id": "faith_strength_weakness_why_33",
+      "type": "introduction",
+      "text": "Ammo har bir gunoh ham qalbda iz qoldiradi."
+    },
+    {
+      "id": "faith_strength_weakness_why_34",
+      "type": "introduction",
+      "text": "G‘aflat ham iz qoldiradi."
+    },
+    {
+      "id": "faith_strength_weakness_why_35",
+      "type": "introduction",
+      "text": "Yomon muhit ham iz qoldiradi."
+    },
+    {
+      "id": "faith_strength_weakness_why_36",
+      "type": "introduction",
+      "text": "Qur’on va ibodatdan uzoq yurish ham qalbga ta’sir qiladi."
+    },
+    {
+      "id": "faith_strength_weakness_why_37",
+      "type": "introduction",
+      "text": "Shuning uchun mo‘min faqat:"
+    },
+    {
+      "id": "faith_strength_weakness_why_38",
+      "type": "introduction",
+      "text": "“Qalbimda iymon bor”, — deb kifoyalanmaydi."
+    },
+    {
+      "id": "faith_strength_weakness_why_39",
+      "type": "introduction",
+      "text": "U o‘zidan so‘raydi:"
+    },
+    {
+      "id": "faith_strength_weakness_why_40",
+      "type": "introduction",
+      "text": "Bugun iymonim qanday holatda?"
+    },
+    {
+      "id": "faith_strength_weakness_why_41",
+      "type": "introduction",
+      "text": "Uni nima kuchaytirdi?"
+    },
+    {
+      "id": "faith_strength_weakness_why_42",
+      "type": "introduction",
+      "text": "Uni nima zaiflashtirdi?"
+    },
+    {
+      "id": "faith_strength_weakness_why_43",
+      "type": "introduction",
+      "text": "Meni Allohga nima yaqinlashtirdi?"
+    },
+    {
+      "id": "faith_strength_weakness_why_44",
+      "type": "introduction",
+      "text": "Qalbimni nima g‘aflatga soldi?"
+    },
+    {
+      "id": "faith_strength_weakness_why_45",
+      "type": "introduction",
+      "text": "Payg‘ambarlar عليهم السلام odamlarni faqat haqiqatni tan olishga chaqirmaganlar."
+    },
+    {
+      "id": "faith_strength_weakness_why_46",
+      "type": "introduction",
+      "text": "Ular odamlarni o‘sha haqiqatga muvofiq yashashga chaqirganlar."
+    },
+    {
+      "id": "faith_strength_weakness_why_47",
+      "type": "introduction",
+      "text": "Rasululloh ﷺ sahobalarni iymon ularning so‘zlarida, amallarida, Allohdan qo‘rqishlarida, Undan umid qilishlarida va Unga itoatlarida namoyon bo‘ladigan tarzda tarbiyalaganlar."
+    },
+    {
+      "id": "faith_strength_weakness_why_48",
+      "type": "introduction",
+      "text": "Sahobalar iymonni shunchaki bir nom deb bilmaganlar."
+    },
+    {
+      "id": "faith_strength_weakness_why_49",
+      "type": "introduction",
+      "text": "Ular iymon parvarish, mustahkamlash va himoyaga muhtoj ekanini tushunganlar."
+    },
+    {
+      "id": "faith_strength_weakness_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun iymon doimo bir darajada qolmasligini;",
+        "Qur’on va Sunnat iymonning kuchayishi va zaiflashishini qanday dalillar bilan tasdiqlashini;",
+        "qaysi amallar iymonni mustahkamlashini;",
+        "nima uchun gunoh va g‘aflat qalbni zaiflashtirishini;",
+        "ruhiy zaiflik davrlariga qanday to‘g‘ri munosabatda bo‘lish kerakligini."
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_strength_weakness_main_1",
+      "type": "mainText",
+      "text": "Iymon — qalbning tasdig‘i, tilning iqror qilishi va insonning amallaridir. U Allohga itoat, foydali ilm va solih amallar bilan kuchayadi, gunohlar, g‘aflat va ibodatni tark etish bilan zaiflashadi."
+    },
+    {
+      "id": "faith_strength_weakness_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "faith_strength_weakness_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n“Haqiqiy mo‘minlar faqat shunday kishilarki, Alloh zikr qilinganida qalblari qo‘rquvga tushadi, Uning oyatlari ularga tilovat qilinganida iymonlari ziyoda bo‘ladi va ular Parvardigorlariga tavakkul qiladilar.”\n“Al-Anfol” surasi, 8:2."
+    },
+    {
+      "id": "faith_strength_weakness_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh O‘z oyatlarining tilovati mo‘minlarning iymonini ziyoda qilishini ochiq bayon qilgan. Inson Qur’onni qanchalik diqqat bilan tinglasa, uning ma’nolari haqida tafakkur qilsa va unga amal qilsa, iymoni shunchalik kuchli bo‘ladi."
+    },
+    {
+      "id": "faith_strength_weakness_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n“Biror sura nozil qilinganida, ulardan ayrimlari: ‘Bu qaysi biringizning iymoningizni ziyoda qildi?’ — deydilar. Iymon keltirganlarga kelsak, ularning iymonini ziyoda qiladi va ular xursand bo‘ladilar.”\n“At-Tavba” surasi, 9:124."
+    },
+    {
+      "id": "faith_strength_weakness_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nBir xil vahiy turli qalblarga turlicha ta’sir qiladi. Mo‘min Allohning Kalomini qabul qiladi, undan quvonadi va iymoni mustahkamlanadi. G‘aflatdagi yoki kasal qalb esa undan foyda olmasligi mumkin."
+    },
+    {
+      "id": "faith_strength_weakness_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n“U mo‘minlarning qalblariga xotirjamlik tushirdi, toki ular o‘z iymonlariga yana iymon qo‘shsinlar.”\n“Al-Fath” surasi, 48:4."
+    },
+    {
+      "id": "faith_strength_weakness_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMo‘minlarda bundan oldin ham iymon bor edi. Ammo Alloh xotirjamlik, ishonch va taslim bo‘lish orqali ularning iymonini ziyoda qildi. Bu oyat iymon kuchayishi va yanada mustahkam bo‘lishini ochiq ko‘rsatadi."
+    },
+    {
+      "id": "faith_strength_weakness_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "faith_strength_weakness_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Hanzala al-Usaydiy رضي الله عنه rivoyat qiladilar:\nU bir kuni Abu Bakr رضي الله عنه bilan uchrashib, qalbidagi holatning o‘zgarayotganidan shikoyat qilganini aytdi.\nUlar Rasululloh ﷺ huzurlarida bo‘lib, Jannat va Do‘zax haqidagi nasihatlarini tinglaganlarida, go‘yo bularning barchasini ko‘zlari bilan ko‘rib turgandek bo‘lardilar.\nAmmo oilalari va dunyoviy ishlariga qaytganlarida, bu kuchli holat susayar edi.\nRasululloh ﷺ dedilar:\n“Jonim Uning Qo‘lida bo‘lgan Zotga qasamki, agar sizlar mening huzurimda va Allohni zikr qilayotgan paytingizdagi holatda doimo qolsangizlar, farishtalar sizlar bilan to‘shaklaringizda va yo‘llaringizda qo‘l berib ko‘rishar edilar. Lekin, ey Hanzala, bir vaqt bunday, bir vaqt unday bo‘ladi.”\nRivoyat qilgan:\nImom Muslim, “Sahih”, Hadis №2750."
+    },
+    {
+      "id": "faith_strength_weakness_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nQalbning holati o‘zgarib turishi mumkin. Hatto sahobalar ham kuchli nasihat vaqtida va kundalik mashg‘ulotlar orasida farqni his qilganlar. Rasululloh ﷺ ularni g‘aflatga chaqirmaganlar. Balki inson doimo bir xil ruhiy darajada qolmasligini tushuntirganlar."
+    },
+    {
+      "id": "faith_strength_weakness_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Sa’id al-Xudriy رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n“Sizlardan kim bir yomonlikni ko‘rsa, uni qo‘li bilan o‘zgartirsin. Agar bunga qodir bo‘lmasa, tili bilan. Agar bunga ham qodir bo‘lmasa, qalbi bilan, bu esa iymonning eng zaif darajasidir.”\nRivoyat qilgan:\nImom Muslim, “Sahih”, Hadis №49."
+    },
+    {
+      "id": "faith_strength_weakness_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nRasululloh ﷺ iymonning kuch jihatidan turli darajalari borligini ko‘rsatganlar. Insonning iymoni qanchalik kuchli bo‘lsa, u o‘z imkoniyati doirasida va Islom qoidalariga muvofiq ravishda yomonlikka qarshi turishga shunchalik ko‘proq intiladi."
+    },
+    {
+      "id": "faith_strength_weakness_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "faith_strength_weakness_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه rivoyat qiladilar:\nU dedilar:\n“Yaqin — iymonning barchasidir, sabr esa iymonning yarmidir.”\nRivoyat qilgan:\nIbn Abu Shayba, *«Al-Musannaf»*, Hadis №34373."
+    },
+    {
+      "id": "faith_strength_weakness_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar iymonni faqat ayrim haqiqatlarni bilish deb tushunmaganlar. Iymon qalbning holati, sabr, qat'iy ishonch va Allohga itoatda namoyon bo‘ladi. Insonning yaqini qanchalik mustahkam bo‘lsa, uning iymoni ham shunchalik kuchli bo‘ladi."
+    },
+    {
+      "id": "faith_strength_weakness_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abu ad-Dardo رضي الله عنه rivoyat qiladilar:\nU dedilar:\n“Dinni to‘g‘ri tushunishning bir qismi shuki, banda o‘z iymonini kuzatib turadi: u kuchayaptimi yoki zaiflashyaptimi.”\nRivoyat qilgan:\nIbn al-Muborak, *«Az-Zuhd»*, Hadis №10."
+    },
+    {
+      "id": "faith_strength_weakness_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar qalblarining holatini doimo kuzatib borganlar. Ular bir marta iymon keltirishning o‘zi kifoya, deb o‘ylamaganlar. Aksincha, ruhiy holatlarini muntazam baholab, iymonlarini mustahkamlashga intilganlar."
+    },
+    {
+      "id": "faith_strength_weakness_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_1",
+      "type": "mainText",
+      "text": "Imom al-Buxoriy رحمه الله o‘zlarining «Sahih» kitoblarida alohida bob ochib, unga shunday nom berganlar:"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_2",
+      "type": "quote",
+      "text": "“Bob: Iymon kuchayadi va zaiflashadi.”"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *«Sahih al-Buxoriy», Iymon kitobi.*"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_4",
+      "type": "mainText",
+      "text": "Bu bobning nomi orqali Imom al-Buxoriy Ahli sunna val-jamoa ulamolarining aqidasini bayon qilganlar."
+    },
+    {
+      "id": "faith_strength_weakness_scholars_5",
+      "type": "mainText",
+      "text": "Ya'ni iymon doimo bir xil holatda qolmaydi."
+    },
+    {
+      "id": "faith_strength_weakness_scholars_6",
+      "type": "mainText",
+      "text": "U Allohga itoat bilan kuchayadi va gunoh sababli zaiflashadi."
+    },
+    {
+      "id": "faith_strength_weakness_scholars_7",
+      "type": "mainText",
+      "text": "Imom Ibn Taymiyya رحمه الله yozadilar:"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_8",
+      "type": "quote",
+      "text": "“Iymon Allohga itoat qilish bilan kuchayadi va gunohlar sababli zaiflashadi. Bu ushbu ummatning solih salaflari ittifoq qilgan aqidadir.”"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_9",
+      "type": "mainText",
+      "text": "Manba: *«Majmu' al-Fatava».*"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_10",
+      "type": "mainText",
+      "text": "Bu so‘zlar iymonning kuchayishi va zaiflashishi ayrim ulamolarning shaxsiy fikri emasligini ko‘rsatadi."
+    },
+    {
+      "id": "faith_strength_weakness_scholars_11",
+      "type": "mainText",
+      "text": "Bu musulmonlarning eng afzal avlodlari e'tiqod qilgan aqidadir."
+    },
+    {
+      "id": "faith_strength_weakness_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "faith_strength_weakness_simple_1",
+      "type": "mainText",
+      "text": "Iymonning kuchayishi har bir mo‘min yangi din topadi, degani emas."
+    },
+    {
+      "id": "faith_strength_weakness_simple_2",
+      "type": "mainText",
+      "text": "Bu uning qalbidagi iymon yanada kuchli, ravshan va chuqur bo‘lishini anglatadi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_3",
+      "type": "mainText",
+      "text": "Inson Allohning buyukligini yaxshiroq anglay boshlaydi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_4",
+      "type": "mainText",
+      "text": "Uning Allohga bo‘lgan muhabbati ortadi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_5",
+      "type": "mainText",
+      "text": "Allohdan umidi kuchayadi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_6",
+      "type": "mainText",
+      "text": "U Allohga osiy bo‘lishdan ko‘proq qo‘rqadi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_7",
+      "type": "mainText",
+      "text": "Ibodat qilish unga yengilroq bo‘ladi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_8",
+      "type": "mainText",
+      "text": "Gunohni tezroq tark etadi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_9",
+      "type": "mainText",
+      "text": "Sinovlarni xotirjamroq qarshi oladi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_10",
+      "type": "mainText",
+      "text": "Allohni ko‘proq eslaydi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_11",
+      "type": "mainText",
+      "text": "Uning va’dalariga yanada qat’iyroq ishonadi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_12",
+      "type": "mainText",
+      "text": "Iymonning zaiflashishi esa bu sifatlarning susayishini anglatadi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_13",
+      "type": "mainText",
+      "text": "Namoz inson uchun og‘ir tuyula boshlaydi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_14",
+      "type": "mainText",
+      "text": "Qur’on o‘qish doimo keyinga qoldiriladi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_15",
+      "type": "mainText",
+      "text": "Zikr e’tiborsiz bajariladi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_16",
+      "type": "mainText",
+      "text": "Qalb nasihatlardan kamroq ta’sirlanadi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_17",
+      "type": "mainText",
+      "text": "Gunoh kichik va ahamiyatsiz bo‘lib ko‘rina boshlaydi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_18",
+      "type": "mainText",
+      "text": "Inson g‘azab, hasad, nafs istaklari va g‘aflatga tezroq taslim bo‘ladi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_19",
+      "type": "mainText",
+      "text": "U hali ham o‘zini musulmon deb bilishi mumkin, ammo iymonining holati zaiflashgan bo‘ladi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_20",
+      "type": "mainText",
+      "text": "Iymon quyidagilar bilan kuchayadi:"
+    },
+    {
+      "id": "faith_strength_weakness_simple_21",
+      "type": "mainText",
+      "text": "Qur’onni o‘rganish va uning ma’nolari haqida tafakkur qilish;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_22",
+      "type": "mainText",
+      "text": "Allohni Uning ismlari va sifatlari orqali tanish;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_23",
+      "type": "mainText",
+      "text": "farz va nafl ibodatlarni ado etish;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_24",
+      "type": "mainText",
+      "text": "samimiy tavba;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_25",
+      "type": "mainText",
+      "text": "zikr va duo;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_26",
+      "type": "mainText",
+      "text": "solih insonlar bilan suhbatda bo‘lish;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_27",
+      "type": "mainText",
+      "text": "Allohning oyat va alomatlari haqida tafakkur qilish;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_28",
+      "type": "mainText",
+      "text": "nafs istaklariga qarshi kurashish;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_29",
+      "type": "mainText",
+      "text": "Alloh uchun gunohni tark etish;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_30",
+      "type": "mainText",
+      "text": "sinovlar vaqtida sabr qilish."
+    },
+    {
+      "id": "faith_strength_weakness_simple_31",
+      "type": "mainText",
+      "text": "Iymon quyidagilar sababli zaiflashadi:"
+    },
+    {
+      "id": "faith_strength_weakness_simple_32",
+      "type": "mainText",
+      "text": "gunohni davom ettirish;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_33",
+      "type": "mainText",
+      "text": "namozga beparvo bo‘lish;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_34",
+      "type": "mainText",
+      "text": "Qur’ondan uzoqlashish;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_35",
+      "type": "mainText",
+      "text": "g‘aflat;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_36",
+      "type": "mainText",
+      "text": "yomon muhit;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_37",
+      "type": "mainText",
+      "text": "dunyoga haddan tashqari bog‘lanish;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_38",
+      "type": "mainText",
+      "text": "nafs istaklariga ergashish;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_39",
+      "type": "mainText",
+      "text": "tavbani kechiktirish;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_40",
+      "type": "mainText",
+      "text": "kibr va o‘zidan mamnun bo‘lish;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_41",
+      "type": "mainText",
+      "text": "foydali ilm va nasihatlardan uzoq yurish."
+    },
+    {
+      "id": "faith_strength_weakness_simple_42",
+      "type": "mainText",
+      "text": "Mo‘min har kuni bir xil ruhiy kuchni his qilmaydi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_43",
+      "type": "mainText",
+      "text": "Ba’zan qalb yumshoq bo‘ladi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_44",
+      "type": "mainText",
+      "text": "Ba’zan esa parishon va beparvo bo‘lib qoladi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_45",
+      "type": "mainText",
+      "text": "Ba’zan ibodat insonga alohida huzur beradi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_46",
+      "type": "mainText",
+      "text": "Ba’zan esa u ibodatni qiyinchilik bilan ado etadi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_47",
+      "type": "mainText",
+      "text": "His-tuyg‘ularning o‘zgarishi inson Islomdan chiqib ketdi, degani emas."
+    },
+    {
+      "id": "faith_strength_weakness_simple_48",
+      "type": "mainText",
+      "text": "Ammo bu holat uni qalbiga ta’sir qilayotgan sabablarni tekshirishga undashi kerak."
+    },
+    {
+      "id": "faith_strength_weakness_simple_49",
+      "type": "mainText",
+      "text": "Asosiy xato insonning zaiflikni his qilganida emas."
+    },
+    {
+      "id": "faith_strength_weakness_simple_50",
+      "type": "mainText",
+      "text": "Asosiy xavf — bu zaiflikka qarshi kurashmay, Allohdan uzoqlashishga ko‘nikib qolishdir."
+    },
+    {
+      "id": "faith_strength_weakness_simple_51",
+      "type": "mainText",
+      "text": "Tasavvur qiling, gulxan yonib turibdi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_52",
+      "type": "mainText",
+      "text": "Agar unga muntazam ravishda quruq o‘tin tashlab turilsa, alangasi yanada balandroq va kuchliroq bo‘ladi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_53",
+      "type": "mainText",
+      "text": "Agar unga e'tibor berilmasa, olov asta-sekin pasaya boshlaydi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_54",
+      "type": "mainText",
+      "text": "Uzoq vaqt o‘tin tashlanmasa, faqat cho‘g‘ qoladi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_55",
+      "type": "mainText",
+      "text": "Iymon ham xuddi shunday."
+    },
+    {
+      "id": "faith_strength_weakness_simple_56",
+      "type": "mainText",
+      "text": "Namoz, Qur'on, zikr, foydali ilm va solih amallar uni doimo oziqlantirib turadi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_57",
+      "type": "mainText",
+      "text": "Gunohlar, g‘aflat va Allohdan uzoqlashish esa uni asta-sekin zaiflashtiradi."
+    },
+    {
+      "id": "faith_strength_weakness_simple_58",
+      "type": "mainText",
+      "text": "Shuning uchun qalb doimo parvarishga muhtoj."
+    },
+    {
+      "id": "faith_strength_weakness_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "faith_strength_weakness_life_examples",
+      "type": "list",
+      "items": [
+        "Agar unga muntazam ravishda quruq o‘tin tashlab turilsa, alangasi yanada balandroq va kuchliroq bo‘ladi.",
+        "Agar unga e'tibor berilmasa, olov asta-sekin pasaya boshlaydi.",
+        "Namoz, Qur'on, zikr, foydali ilm va solih amallar uni doimo oziqlantirib turadi."
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "faith_strength_weakness_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Iymon doimo bir xil bo‘ladi va o‘zgarmaydi.\" Yo‘q. Qur'on va sahih Sunnat iymon kuchayishi ham, zaiflashishi ham mumkinligini aniq bayon qiladi. Bu sahobalar va Ahli sunna val-jamoa ulamolarining aqidasidir."
+    },
+    {
+      "id": "faith_strength_weakness_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Agar iymonim zaiflashsa, demak men endi musulmon emasman.\" Yo‘q. Har bir mo‘min ruhiy kuch va ruhiy zaiflik davrlarini boshdan kechiradi. Muhimi, inson bu holatda qolib ketmasdan, qalbini yana Allohga qaytarishga harakat qilishi kerak."
+    },
+    {
+      "id": "faith_strength_weakness_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Gunohlar iymonga hech qanday ta'sir qilmaydi.\" Yo‘q. Har bir gunoh qalbda iz qoldiradi. Agar inson tavba qilmasa va gunohlarni davom ettirsa, uning iymoni asta-sekin zaiflashadi."
+    },
+    {
+      "id": "faith_strength_weakness_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Iymonni mustahkamlash uchun faqat ilmning o‘zi kifoya.\" Yo‘q. Foydali ilm ibodat, ixlos va o‘rganilgan narsaga amal qilish bilan birga bo‘lishi kerak. Aynan ilm va amal birgalikda iymonni mustahkamlaydi."
+    },
+    {
+      "id": "faith_strength_weakness_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "faith_strength_weakness_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga halol javob bering:",
+      "items": [
+        "Bugungi iymonim bir yil oldingiga qaraganda kuchliroqmi?",
+        "Qaysi amallar iymonimni eng ko‘p mustahkamlaydi?",
+        "Qaysi odatlar qalbimni ko‘proq zaiflashtiradi?",
+        "Ruhiy zaiflikni sezganimda nima qilaman?",
+        "Qalbimning holatiga dunyoviy ishlarim kabi e'tibor beramanmi?"
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_strength_weakness_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Har bir farz namozidan keyin Qur'ondan kamida bir necha oyat o‘qing va ularning ma'nolari haqida tafakkur qiling.",
+        "Har kuni Alloh uchun kamida bitta gunohni yoki zararli odatni tark etishga harakat qiling, u kichik bo‘lib ko‘rinsa ham.",
+        "Har oqshom ilovada bugun iymoningizni eng ko‘p nima mustahkamlagani va nima zaiflashtirganini yozib boring."
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_strength_weakness_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Iymon Allohga itoat bilan kuchayadi va gunohlar sababli zaiflashadi.",
+        "Qur'on va sahih Sunnat iymon kuchayishi va zaiflashishini ochiq tasdiqlaydi.",
+        "Qalbning holati doimo o‘zgarib turadi. Shuning uchun mo‘min uni muntazam kuzatib borishi kerak.",
+        "Ixlos bilan ado etilgan har bir ibodat iymonni mustahkamlaydi.",
+        "Tavba, Qur'on, namoz, zikr va foydali ilm iymonni kuchaytiradigan eng muhim vositalardandir.",
+        "Inson o‘z iymoniga qanchalik ko‘p g‘amxo‘rlik qilsa, uning Alloh bilan aloqasi shunchalik mustahkam bo‘ladi, qalbi poklanadi va to‘g‘ri yo‘lda sobit turishi osonlashadi."
+      ]
+    }
+  ]
+}

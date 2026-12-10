@@ -1,0 +1,505 @@
+{
+  "lessonId": "topic_character_anger_management",
+  "title": "Controlling Anger",
+  "subtitle": "Managing anger means restraining emotions for Allah's pleasure and not letting anger lead to injustice or sin.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al Imran 3:134; Fussilat 41:34; Al-Furqan 25:63",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6116, 6114; Muslim 2609",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "anger_management_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "anger_management_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "anger_management_why_2",
+      "type": "introduction",
+      "text": "One cannot control his anger."
+    },
+    {
+      "id": "anger_management_why_3",
+      "type": "introduction",
+      "text": "The moment someone says something offensive or does something he dislikes, he immediately begins shouting, insulting others, hurting people around him, or making reckless decisions."
+    },
+    {
+      "id": "anger_management_why_4",
+      "type": "introduction",
+      "text": "A few minutes later, his anger disappears."
+    },
+    {
+      "id": "anger_management_why_5",
+      "type": "introduction",
+      "text": "But broken relationships, hurtful words, and emotional wounds may remain for many years."
+    },
+    {
+      "id": "anger_management_why_6",
+      "type": "introduction",
+      "text": "The other person also becomes angry."
+    },
+    {
+      "id": "anger_management_why_7",
+      "type": "introduction",
+      "text": "However, he knows how to stop himself."
+    },
+    {
+      "id": "anger_management_why_8",
+      "type": "introduction",
+      "text": "He remembers Allah, restrains his tongue, calms down, and only then makes a decision."
+    },
+    {
+      "id": "anger_management_why_9",
+      "type": "introduction",
+      "text": "Because of this, he preserves his dignity, earns the respect of people, and gains the pleasure of Allah."
+    },
+    {
+      "id": "anger_management_why_10",
+      "type": "introduction",
+      "text": "Which of these two people will people respect?"
+    },
+    {
+      "id": "anger_management_why_11",
+      "type": "introduction",
+      "text": "Which one is beloved to Allah?"
+    },
+    {
+      "id": "anger_management_why_12",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "anger_management_why_13",
+      "type": "introduction",
+      "text": "The ability to manage anger is one of the most important qualities of a strong believer."
+    },
+    {
+      "id": "anger_management_why_14",
+      "type": "introduction",
+      "text": "It protects families, preserves friendships, prevents conflicts, and helps a person make wise decisions."
+    },
+    {
+      "id": "anger_management_why_15",
+      "type": "introduction",
+      "text": "Anger itself is not a sin."
+    },
+    {
+      "id": "anger_management_why_16",
+      "type": "introduction",
+      "text": "It is a natural emotion that Allah has placed within human beings."
+    },
+    {
+      "id": "anger_management_why_17",
+      "type": "introduction",
+      "text": "Sin begins with how a person responds to that emotion."
+    },
+    {
+      "id": "anger_management_why_18",
+      "type": "introduction",
+      "text": "If anger leads to injustice, harshness, violence, or sin, it becomes dangerous."
+    },
+    {
+      "id": "anger_management_why_19",
+      "type": "introduction",
+      "text": "But when a person controls himself and directs his anger only toward defending truth and justice, it becomes a virtue."
+    },
+    {
+      "id": "anger_management_why_20",
+      "type": "introduction",
+      "text": "All of the Prophets possessed remarkable self-control."
+    },
+    {
+      "id": "anger_management_why_21",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "anger_management_why_22",
+      "type": "introduction",
+      "text": "He became angry when the limits set by Allah were violated, but he never allowed his anger to turn into injustice or personal revenge."
+    },
+    {
+      "id": "anger_management_why_23",
+      "type": "introduction",
+      "text": "That is why Islam does not teach us to eliminate anger completely."
+    },
+    {
+      "id": "anger_management_why_24",
+      "type": "introduction",
+      "text": "Instead, it teaches us how to control it."
+    },
+    {
+      "id": "anger_management_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what anger means in Islam;",
+        "why controlling anger is considered a sign of strength;",
+        "the most common causes of anger;",
+        "how the Messenger of Allah ﷺ taught people to calm themselves;",
+        "how to develop self-control and patience."
+      ]
+    },
+    {
+      "id": "anger_management_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "anger_management_main_1",
+      "type": "mainText",
+      "text": "Managing anger is the quality by which a person, for the sake of Allah, controls his emotions, refuses to let anger lead him to injustice, sin, or harm toward others, and makes decisions through reason rather than emotional impulse. Controlling anger is one of the signs of strong faith and mature character."
+    },
+    {
+      "id": "anger_management_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "anger_management_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Those who restrain their anger and pardon people. And Allah loves those who do good.\"\nSurah Aal 'Imran, 3:134."
+    },
+    {
+      "id": "anger_management_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah especially praises those who control their anger and forgive others. These are among the qualities of those whom Allah loves."
+    },
+    {
+      "id": "anger_management_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Good and evil are not equal. Repel evil with what is better, and the one between whom and you there was enmity may become as though he were a devoted friend.\"\nSurah Fussilat, 41:34."
+    },
+    {
+      "id": "anger_management_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAnger often pushes people to respond to evil with evil. However, Allah teaches us to choose the better path—to respond with goodness, wisdom, and noble character."
+    },
+    {
+      "id": "anger_management_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"When the ignorant address them, they say, 'Peace.'\"\nSurah Al-Furqan, 25:63."
+    },
+    {
+      "id": "anger_management_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe righteous do not allow the rudeness of others to control their behavior. They remain calm and refuse to answer evil with evil."
+    },
+    {
+      "id": "anger_management_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "anger_management_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nA man asked the Messenger of Allah ﷺ:\n\"Give me advice.\"\nHe replied:\n\"Do not become angry.\"\nThe man repeated his request several times, and each time the Messenger of Allah ﷺ answered:\n\"Do not become angry.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6116."
+    },
+    {
+      "id": "anger_management_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe Messenger of Allah ﷺ did not forbid the natural emotion of anger. Rather, he warned against allowing anger to take control and become the cause of sin and injustice."
+    },
+    {
+      "id": "anger_management_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"The strong man is not the one who defeats others in wrestling. Rather, the truly strong man is the one who controls himself when he is angry.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6114.\nImam Muslim, Sahih, Hadith No. 2609."
+    },
+    {
+      "id": "anger_management_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nTrue strength is not measured by physical power. The greatest victory is the victory over one's own anger and desires."
+    },
+    {
+      "id": "anger_management_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "anger_management_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"A believer does not allow his anger to lead him to injustice.\"\nSource:\nThis meaning is found in works on Islamic ethics based on the teachings of the Companions."
+    },
+    {
+      "id": "anger_management_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that anger itself is not the problem. The real problem begins when a person allows anger to control his words, actions, and decisions."
+    },
+    {
+      "id": "anger_management_companion_2",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Malik رضي الله عنه said:\n\"I never saw the Messenger of Allah ﷺ take revenge for himself because of personal anger.\"\nThis meaning is confirmed by numerous authentic reports describing his life."
+    },
+    {
+      "id": "anger_management_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nEven when the Messenger of Allah ﷺ became angry, he always remained just. His emotions never caused him to oppress others or seek personal revenge."
+    },
+    {
+      "id": "anger_management_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "anger_management_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "anger_management_scholars_2",
+      "type": "quote",
+      "text": "\"The meaning of the Prophet's ﷺ words, 'Do not become angry,' is: do not act according to your anger and do not follow it into the actions to which it calls you.\""
+    },
+    {
+      "id": "anger_management_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Al-Bukhari* and his commentary on the hadith \"Do not become angry.\""
+    },
+    {
+      "id": "anger_management_scholars_4",
+      "type": "mainText",
+      "text": "These words show that Islam does not require a person to eliminate the feeling of anger completely."
+    },
+    {
+      "id": "anger_management_scholars_5",
+      "type": "mainText",
+      "text": "Rather, it teaches us to control it and not allow it to govern our behavior."
+    },
+    {
+      "id": "anger_management_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "anger_management_scholars_7",
+      "type": "quote",
+      "text": "\"Anger is like fire. If a person does not extinguish it at the beginning, it may burn his reason, his tongue, and his actions.\""
+    },
+    {
+      "id": "anger_management_scholars_8",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about the diseases of the heart and spiritual development."
+    },
+    {
+      "id": "anger_management_scholars_9",
+      "type": "mainText",
+      "text": "These words remind us that most mistakes are committed during moments of uncontrolled anger."
+    },
+    {
+      "id": "anger_management_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "anger_management_simple_1",
+      "type": "mainText",
+      "text": "Managing anger is the ability to control oneself during moments of irritation, offense, or intense emotional pressure."
+    },
+    {
+      "id": "anger_management_simple_2",
+      "type": "mainText",
+      "text": "A person who manages his anger:"
+    },
+    {
+      "id": "anger_management_simple_3",
+      "type": "mainText",
+      "text": "does not allow emotions to control his words;"
+    },
+    {
+      "id": "anger_management_simple_4",
+      "type": "mainText",
+      "text": "avoids making important decisions while extremely angry;"
+    },
+    {
+      "id": "anger_management_simple_5",
+      "type": "mainText",
+      "text": "knows how to stop himself before causing harm;"
+    },
+    {
+      "id": "anger_management_simple_6",
+      "type": "mainText",
+      "text": "controls his tongue and actions;"
+    },
+    {
+      "id": "anger_management_simple_7",
+      "type": "mainText",
+      "text": "seeks justice rather than revenge;"
+    },
+    {
+      "id": "anger_management_simple_8",
+      "type": "mainText",
+      "text": "remembers that Allah is watching him even during moments of intense emotion."
+    },
+    {
+      "id": "anger_management_simple_9",
+      "type": "mainText",
+      "text": "Controlling anger does not mean becoming indifferent."
+    },
+    {
+      "id": "anger_management_simple_10",
+      "type": "mainText",
+      "text": "It means choosing the right response instead of reacting with the first emotional outburst."
+    },
+    {
+      "id": "anger_management_simple_11",
+      "type": "mainText",
+      "text": "True strength is shown when a person is able to overcome himself."
+    },
+    {
+      "id": "anger_management_simple_12",
+      "type": "mainText",
+      "text": "Imagine a car."
+    },
+    {
+      "id": "anger_management_simple_13",
+      "type": "mainText",
+      "text": "Its engine is very powerful."
+    },
+    {
+      "id": "anger_management_simple_14",
+      "type": "mainText",
+      "text": "If the driver knows how to control it, that power helps him reach his destination quickly."
+    },
+    {
+      "id": "anger_management_simple_15",
+      "type": "mainText",
+      "text": "But if he lets go of the steering wheel, the same power will cause a serious accident."
+    },
+    {
+      "id": "anger_management_simple_16",
+      "type": "mainText",
+      "text": "Anger is like that powerful engine."
+    },
+    {
+      "id": "anger_management_simple_17",
+      "type": "mainText",
+      "text": "By itself, it is not bad."
+    },
+    {
+      "id": "anger_management_simple_18",
+      "type": "mainText",
+      "text": "The danger begins when a person stops controlling it."
+    },
+    {
+      "id": "anger_management_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "anger_management_life_examples",
+      "type": "list",
+      "items": [
+        "If the driver knows how to control it, that power helps him reach his destination quickly.",
+        "But if he lets go of the steering wheel, the same power will cause a serious accident.",
+        "The danger begins when a person stops controlling it."
+      ]
+    },
+    {
+      "id": "anger_management_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "anger_management_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"If I become angry, I have already sinned.\" No. The feeling of anger itself is not a sin. Sin begins when a person allows anger to lead him to injustice, forbidden speech, or harm toward others."
+    },
+    {
+      "id": "anger_management_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"A real man must always respond with force.\" No. The Messenger of Allah ﷺ described the truly strong person not as the one who defeats others, but as the one who defeats himself when he is angry."
+    },
+    {
+      "id": "anger_management_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"If I remain silent, people will think I am weak.\" No. In many situations, remaining silent, calming down, and responding later requires far greater strength than reacting immediately in anger."
+    },
+    {
+      "id": "anger_management_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"This is just my personality—I cannot change it.\" No. Islam teaches that noble character can be developed. A person can learn to control his emotions through consistent effort, practice, and seeking Allah's help."
+    },
+    {
+      "id": "anger_management_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "anger_management_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I often say things that I later regret?",
+        "Can I stop myself when I begin to feel angry?",
+        "Do I make important decisions while I am very angry?",
+        "Do I remember Allah during moments of irritation?",
+        "Am I becoming calmer with the passing of the years, or is my anger becoming stronger?"
+      ]
+    },
+    {
+      "id": "anger_management_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "anger_management_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "As soon as you feel anger, immediately say: \"A'udhu billahi min ash-shaytan ir-rajim.\" (*\"I seek refuge in Allah from the accursed Satan.\"*)",
+        "If your anger increases, stop the conversation, change your position (if you are standing, sit down; if you are sitting, lie down), and, if possible, perform wudu (ablution), as taught by the Messenger of Allah ﷺ.",
+        "Every evening, write in the app one occasion when you successfully controlled your anger or realized that you could have responded more wisely."
+      ]
+    },
+    {
+      "id": "anger_management_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "anger_management_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Anger is a natural emotion, but every believer is responsible for controlling it.",
+        "True strength lies not in defeating others but in conquering oneself.",
+        "Islam teaches us not to suppress emotions but to direct them in a lawful and just manner.",
+        "Most mistakes are made during moments of uncontrolled anger.",
+        "The Messenger of Allah ﷺ was the perfect example of self-control: he never allowed personal anger to lead him to injustice.",
+        "The better a person learns to control his anger for the sake of Allah, the more peaceful his heart becomes, the wiser his decisions become, the stronger his relationships grow, and the closer he comes to earning the pleasure of his Lord."
+      ]
+    }
+  ]
+}

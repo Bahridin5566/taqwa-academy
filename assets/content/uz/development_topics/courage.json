@@ -1,0 +1,485 @@
+{
+  "lessonId": "topic_character_courage",
+  "title": "Shijoat",
+  "subtitle": "Shijoat — Allohning roziligi uchun haqiqatga sodiq qolish va qo‘rquvni yengishdir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Aal 'Imran 3:139, 3:173; Al-Ahqaf 46:13",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Musnad Ahmad",
+      "reference": "Al-Bukhari 6114; Muslim 2609; Ahmad 1347",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "courage_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "courage_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "courage_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri doimo qiyinchiliklardan qo‘rqadi."
+    },
+    {
+      "id": "courage_why_3",
+      "type": "introduction",
+      "text": "Haq gapirish kerak bo‘lganda jim turadi."
+    },
+    {
+      "id": "courage_why_4",
+      "type": "introduction",
+      "text": "Mazlumni himoya qilish kerak bo‘lganda ortga chekinadi."
+    },
+    {
+      "id": "courage_why_5",
+      "type": "introduction",
+      "text": "Odamlardan qo‘rqib, Alloh yaxshi ko‘radigan ishlarni tark etadi."
+    },
+    {
+      "id": "courage_why_6",
+      "type": "introduction",
+      "text": "Ikkinchi kishi ham qo‘rquvni his qiladi."
+    },
+    {
+      "id": "courage_why_7",
+      "type": "introduction",
+      "text": "Ammo u qo‘rquvning o‘zini boshqarishiga yo‘l qo‘ymaydi."
+    },
+    {
+      "id": "courage_why_8",
+      "type": "introduction",
+      "text": "U haqiqatni gapiradi, adolatni himoya qiladi, sinovlarda sabr qiladi va Allohga tavakkal qilib o‘z burchini bajaradi."
+    },
+    {
+      "id": "courage_why_9",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "courage_why_10",
+      "type": "introduction",
+      "text": "Alloh qaysi birini yaxshi ko‘radi?"
+    },
+    {
+      "id": "courage_why_11",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "courage_why_12",
+      "type": "introduction",
+      "text": "Aynan jasorat mo‘minning eng ulug‘ fazilatlaridan biridir."
+    },
+    {
+      "id": "courage_why_13",
+      "type": "introduction",
+      "text": "Jasorat qo‘rquvning umuman bo‘lmasligi degani emas."
+    },
+    {
+      "id": "courage_why_14",
+      "type": "introduction",
+      "text": "Haqiqiy jasorat — qo‘rquv bo‘lsa ham to‘g‘ri ishni qilishdir."
+    },
+    {
+      "id": "courage_why_15",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar jasorat namunasi bo‘lganlar."
+    },
+    {
+      "id": "courage_why_16",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yorqin namoyon bo‘lgan."
+    },
+    {
+      "id": "courage_why_17",
+      "type": "introduction",
+      "text": "U zot haqiqatdan hech qachon chekinmaganlar, hatto butun qabilalar u zotga qarshi chiqqan paytlarda ham."
+    },
+    {
+      "id": "courage_why_18",
+      "type": "introduction",
+      "text": "U zot dinni himoya qilishda, janglarda, Islomga da'vat qilishda va kundalik hayotda ham jasorat ko‘rsatganlar."
+    },
+    {
+      "id": "courage_why_19",
+      "type": "introduction",
+      "text": "Shuning uchun Islom o‘rgatadiki, haqiqiy musulmon qalbi kuchli, haqiqatda sobit va sinovlar oldida bardoshli bo‘lishi kerak."
+    },
+    {
+      "id": "courage_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda jasorat nimani anglatishini;",
+        "jasorat bilan beparvolik o‘rtasidagi farqni;",
+        "nima uchun Alloh kuchli va sobit mo‘minlarni sevishini;",
+        "haqiqat yo‘lida qo‘rquvni qanday yengishni;",
+        "qanday qilib o‘zingizda haqiqiy jasoratni tarbiyalashni."
+      ]
+    },
+    {
+      "id": "courage_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "courage_main_1",
+      "type": "mainText",
+      "text": "Jasorat — bu insonning Allohning roziligi uchun qo‘rquvini yengib, haqiqatda sobit turishi, adolatni himoya qilishi va sinovlarni matonat bilan yengib o‘tishidir. Jasorat kuchli iymon, Allohga tavakkal va Uning yordamiga bo‘lgan qat'iy ishonchdan tug‘iladi."
+    },
+    {
+      "id": "courage_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "courage_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Sustlashmanglar va g‘amgin bo‘lmanglar. Agar mo‘min bo‘lsangizlar, albatta sizlar ustun bo‘lasizlar.\"\n\"Oli Imron\" surasi, 3:139."
+    },
+    {
+      "id": "courage_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh mo‘minlarning qalbini mustahkamlaydi. Haqiqiy iymon insonni bardoshli qiladi va uni qiyinchiliklar oldida taslim bo‘lishiga yo‘l qo‘ymaydi."
+    },
+    {
+      "id": "courage_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ularga odamlar: 'Albatta, sizlarga qarshi odamlar to‘plandilar, ulardan qo‘rqinglar', deganlarida, bu ularning iymonini yanada ziyoda qildi va ular: 'Bizga Allohning O‘zi kifoya. U eng yaxshi Vakildir', dedilar.\"\n\"Oli Imron\" surasi, 3:173."
+    },
+    {
+      "id": "courage_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMo‘min o‘z kuchini faqat o‘z imkoniyatlaridan emas, balki Allohga tavakkal qilishdan oladi. Aynan Allohga bo‘lgan ishonch insonni chinakam jasur qiladi."
+    },
+    {
+      "id": "courage_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta: 'Parvardigorimiz Allohdir', deb so‘ngra sobit bo‘lganlarga qo‘rquv yo‘q va ular g‘amgin ham bo‘lmaydilar.\"\n\"Al-Ahqof\" surasi, 46:13."
+    },
+    {
+      "id": "courage_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nJasorat haqiqat yo‘lida sobit qolishda namoyon bo‘ladi. Alloh iymonida mustahkam turgan kishilarga omonlik va buyuk mukofot va'da qilgan."
+    },
+    {
+      "id": "courage_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "courage_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kuchli kishi boshqalarni kurashda yengadigan emas. Haqiqiy kuchli kishi g‘azab paytida o‘zini boshqara oladigan kishidir.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №6114.\nImom Muslim, \"Sahih\", Hadis №2609."
+    },
+    {
+      "id": "courage_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nJasorat faqat jismoniy kuch emas. Eng buyuk jasorat — o‘z nafsini, g‘azabini va shahvatlarini boshqara olishdir."
+    },
+    {
+      "id": "courage_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abu Tolib رضي الله عنه rivoyat qiladilar:\nU kishi aytdilar:\n\"Jang eng og‘irlashib, ikki qo‘shin bir-biriga juda yaqinlashganida, biz Rasululloh ﷺning yonlarida panoh topardik. Hech kim u zotdan dushmanga yaqinroq emas edi.\"\nRivoyat qilgan:\nImom Ahmad, \"Musnad\", Hadis №1347."
+    },
+    {
+      "id": "courage_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nRasululloh ﷺ insonlarning eng jasur zotlari edilar. U zot boshqalarni o‘zlari tayyor bo‘lmagan joyga yubormas edilar. U zotning shaxsiy namunalari bizga haqiqiy rahbar birinchi bo‘lib jasorat, matonat va mas'uliyat ko‘rsatishini o‘rgatadi."
+    },
+    {
+      "id": "courage_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "courage_companion_1",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abu Tolib رضي الله عنه aytganlar:\n\"Jang eng og‘irlashib, ko‘zlar qo‘rquv va shiddatdan qizarib ketgan paytda biz Rasululloh ﷺning yonlarida panoh topardik. U zot dushmanga hammamizdan ham yaqinroq edilar.\"\nManba:\nImom Ahmad, \"Musnad\", Hadis №1347."
+    },
+    {
+      "id": "courage_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar o‘z ko‘zlari bilan Rasululloh ﷺ hech qachon boshqalarning ortiga yashirinmaganlarini ko‘rganlar. U zot birinchi bo‘lib jasorat, matonat va haqiqat yo‘lida jonini fido qilishga tayyor ekanliklarini namoyon etganlar."
+    },
+    {
+      "id": "courage_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Eng jasur inson — bu o‘z nafsini yenga oladigan va uni Allohga itoatsizlikdan to‘xtata oladigan kishidir.\"\nManba:\nBu ma'no sahobalarning nasihatlariga asoslangan Islom axloqi va nafs tarbiyasiga oid kitoblarda keltirilgan."
+    },
+    {
+      "id": "courage_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar haqiqiy jasorat faqat jang maydonida namoyon bo‘lmasligini yaxshi tushunganlar. O‘z nafsini, qo‘rquvini va zaifliklarini yengish ko‘pincha jismoniy jasoratdan ham ko‘proq kuch talab qiladi."
+    },
+    {
+      "id": "courage_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "courage_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "courage_scholars_2",
+      "type": "quote",
+      "text": "\"Jasorat — bu qalbning olijanob sifati bo‘lib, insonni qiyinchiliklarga bardosh berishga va aql hamda din talab qilgan joyda sobit turishga undaydi.\""
+    },
+    {
+      "id": "courage_scholars_3",
+      "type": "mainText",
+      "text": "Manba: Imom an-Navaviyning Islom axloqi va kuchli xulq haqidagi asarlari hamda hadislarga yozgan sharhlari."
+    },
+    {
+      "id": "courage_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar Islomdagi jasorat doimo hikmat bilan birga bo‘lishini ko‘rsatadi."
+    },
+    {
+      "id": "courage_scholars_5",
+      "type": "mainText",
+      "text": "Unda beparvolik va asossiz tavakkalchilikka o‘rin yo‘q."
+    },
+    {
+      "id": "courage_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "courage_scholars_7",
+      "type": "quote",
+      "text": "\"Qalbning kuchi iymonning kuchidan kelib chiqadi. Inson Allohga qanchalik ko‘p tavakkal qilsa, maxluqotdan shunchalik kam qo‘rqadi.\""
+    },
+    {
+      "id": "courage_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning tavakkul, qalbni poklash va ruhiy tarbiya haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "courage_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar haqiqiy jasorat barcha voqealar faqat Allohning irodasi bilan sodir bo‘lishiga qat'iy ishonishdan boshlanishini eslatadi."
+    },
+    {
+      "id": "courage_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "courage_simple_1",
+      "type": "mainText",
+      "text": "Jasorat (shajoat, الشجاعة) — bu insonni qiyin yoki xavfli vaziyatlarda ham to‘g‘ri ishni qilishga undaydigan qalb quvvatidir."
+    },
+    {
+      "id": "courage_simple_2",
+      "type": "mainText",
+      "text": "Jasorat xavfni ataylab izlash degani emas."
+    },
+    {
+      "id": "courage_simple_3",
+      "type": "mainText",
+      "text": "Jasur inson:"
+    },
+    {
+      "id": "courage_simple_4",
+      "type": "mainText",
+      "text": "o‘ziga zarar yetishi mumkin bo‘lsa ham haqiqatni gapiradi;"
+    },
+    {
+      "id": "courage_simple_5",
+      "type": "mainText",
+      "text": "mazlumlarni himoya qiladi;"
+    },
+    {
+      "id": "courage_simple_6",
+      "type": "mainText",
+      "text": "Allohning amrlarini bajarishdan qo‘rqmaydi;"
+    },
+    {
+      "id": "courage_simple_7",
+      "type": "mainText",
+      "text": "sinovlarda sabr va matonat ko‘rsatadi;"
+    },
+    {
+      "id": "courage_simple_8",
+      "type": "mainText",
+      "text": "odamlardan qo‘rqib yaxshilikni tark etmaydi;"
+    },
+    {
+      "id": "courage_simple_9",
+      "type": "mainText",
+      "text": "og‘ir vaziyatlarda xotirjamligini saqlaydi."
+    },
+    {
+      "id": "courage_simple_10",
+      "type": "mainText",
+      "text": "Haqiqiy jasorat doimo hikmat bilan birga bo‘ladi."
+    },
+    {
+      "id": "courage_simple_11",
+      "type": "mainText",
+      "text": "Beparvo odam shon-shuhrat yoki hissiyot ta'sirida o‘zini xavfga tashlaydi."
+    },
+    {
+      "id": "courage_simple_12",
+      "type": "mainText",
+      "text": "Jasur inson esa faqat Allohning roziligi uchun va haqiqatan zarur bo‘lgandagina harakat qiladi."
+    },
+    {
+      "id": "courage_simple_13",
+      "type": "mainText",
+      "text": "Kema kapitanini tasavvur qiling."
+    },
+    {
+      "id": "courage_simple_14",
+      "type": "mainText",
+      "text": "Kuchli bo‘ron paytida butun ekipaj aynan unga qaraydi."
+    },
+    {
+      "id": "courage_simple_15",
+      "type": "mainText",
+      "text": "Agar kapitan vahimaga tushsa, qo‘rquv tezda hammaga tarqaladi."
+    },
+    {
+      "id": "courage_simple_16",
+      "type": "mainText",
+      "text": "Ammo u xotirjamligini saqlab, ishonch bilan qaror qabul qilsa va kemani boshqarishda davom etsa, ekipaj ham o‘zini xotirjam his qiladi."
+    },
+    {
+      "id": "courage_simple_17",
+      "type": "mainText",
+      "text": "Jasur inson ham xuddi shunday."
+    },
+    {
+      "id": "courage_simple_18",
+      "type": "mainText",
+      "text": "U ham qo‘rquvni his qilishi mumkin."
+    },
+    {
+      "id": "courage_simple_19",
+      "type": "mainText",
+      "text": "Ammo u qo‘rquvning o‘z qarorlari va xatti-harakatlarini boshqarishiga yo‘l qo‘ymaydi."
+    },
+    {
+      "id": "courage_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "courage_life_examples",
+      "type": "list",
+      "items": [
+        "Kuchli bo‘ron paytida butun ekipaj aynan unga qaraydi.",
+        "Agar kapitan vahimaga tushsa, qo‘rquv tezda hammaga tarqaladi.",
+        "Ammo u xotirjamligini saqlab, ishonch bilan qaror qabul qilsa va kemani boshqarishda davom etsa, ekipaj ham o‘zini xotirjam his qiladi."
+      ]
+    },
+    {
+      "id": "courage_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "courage_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Jasorat hech narsadan qo‘rqmaslik degani.\" Yo‘q. Hatto payg‘ambarlar ham tabiiy insoniy qo‘rquvni his qilganlar. Jasorat — qo‘rquv insonni Alloh oldidagi burchini bajarishdan to‘xtata olmasligidir."
+    },
+    {
+      "id": "courage_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Jasur odam har doim tavakkal qilib o‘zini xavfga tashlashi kerak.\" Yo‘q. Islom insonning o‘zini behuda xavf ostiga qo‘yishini man qiladi. Haqiqiy jasorat doimo hikmat va oqilona qaror bilan birga bo‘ladi."
+    },
+    {
+      "id": "courage_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Jasorat faqat urushda namoyon bo‘ladi.\" Yo‘q. Ko‘pincha jasorat kundalik hayotda kerak bo‘ladi: xatoni tan olish; haqiqatni aytish; gunohdan voz kechish; mazlumni himoya qilish; sinovlarda sabr qilish."
+    },
+    {
+      "id": "courage_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Agar men qo‘rqsam, demak jasur emasman.\" Yo‘q. Qo‘rquv tabiiy insoniy tuyg‘udir. Jasorat inson qo‘rquviga qaramay to‘g‘ri yo‘lni tanlagan paytdan boshlanadi."
+    },
+    {
+      "id": "courage_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "courage_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Kerak bo‘lganda haqiqatni aytishdan qo‘rqamanmi?",
+        "Odamlardan qo‘rqib yaxshilikni tark etamanmi?",
+        "G‘azabimni boshqara olamanmi?",
+        "Sinovlar paytida Allohga tavakkal qilamanmi?",
+        "Qiyinchiliklarga duch kelganimda sobit tura olamanmi?"
+      ]
+    },
+    {
+      "id": "courage_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "courage_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Avvallari qo‘rquv yoki ikkilanish sababli kechiktirib kelgan bitta to‘g‘ri ishni bajaring.",
+        "Qo‘rquvni his qilganingizda quyidagini ayting: \"Hasbiyallohu va ni'mal vakil\" — \"Alloh menga kifoyadir va U eng yaxshi Vakildir.\"",
+        "Har kuni kechqurun ilovaga qo‘rquvingizni yengganingiz, matonat ko‘rsatganingiz yoki Allohning roziligi uchun haqiqatni himoya qilganingiz haqidagi bitta voqeani yozib boring."
+      ]
+    },
+    {
+      "id": "courage_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "courage_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Jasorat — qo‘rquvga qaramay to‘g‘ri ishni qilish qobiliyatidir.",
+        "U kuchli iymon va Allohga tavakkaldan tug‘iladi.",
+        "Haqiqiy jasorat doimo hikmat bilan birga bo‘ladi, beparvolik bilan emas.",
+        "O‘z nafsi va qo‘rquvini yengish jasoratning eng oliy ko‘rinishlaridan biridir.",
+        "Rasululloh ﷺ insonlarning eng jasur zotlari edilar va har bir mo‘min uchun eng go‘zal namuna bo‘lib qoladilar.",
+        "Inson Allohga qanchalik ko‘p tavakkal qilsa va haqiqatda sobit tursa, uning qalbi shunchalik kuchli bo‘ladi va Alloh huzuridagi martabasi shunchalik yuksaladi."
+      ]
+    }
+  ]
+}

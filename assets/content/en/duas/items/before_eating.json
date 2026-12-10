@@ -1,0 +1,14 @@
+{
+  "id": "before_eating",
+  "status": "available",
+  "source": "Hadith, al-Bukhari, no. 5376; Muslim",
+  "notes": "Recite before beginning to eat. Eat with the right hand and take food from the part of the shared dish nearest to you.",
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ",
+      "transliteration": "Bismillah.",
+      "translation": "In the Name of Allah."
+    }
+  ],
+  "repeat": 1
+}

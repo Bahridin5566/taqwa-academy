@@ -1,0 +1,50 @@
+{
+  "prayerCard": {
+    "title": "Prayer — the anchor of your day",
+    "prayers": [
+      {"id": "fajr", "name": "Fajr", "fardRakaat": 2},
+      {"id": "dhuhr", "name": "Dhuhr", "fardRakaat": 4},
+      {"id": "asr", "name": "Asr", "fardRakaat": 4},
+      {"id": "maghrib", "name": "Maghrib", "fardRakaat": 3},
+      {"id": "isha", "name": "Isha", "fardRakaat": 4}
+    ],
+    "dailyQuotes": [
+      {
+        "text": "Indeed, prayer has been prescribed for the believers at appointed times.",
+        "source": "Qur'an, 4:103",
+        "verifiedReference": "Quran 4:103"
+      },
+      {
+        "text": "O believers! Seek help through patience and prayer. Indeed, Allah is with those who are patient.",
+        "source": "Qur'an, 2:153",
+        "verifiedReference": "Quran 2:153"
+      },
+      {
+        "text": "Indeed, prayer restrains from immorality and wrongdoing.",
+        "source": "Qur'an, 29:45",
+        "verifiedReference": "Quran 29:45"
+      },
+      {
+        "text": "Establish prayer for My remembrance.",
+        "source": "Qur'an, 20:14",
+        "verifiedReference": "Quran 20:14"
+      },
+      {
+        "text": "Between a person and polytheism and disbelief is the abandonment of prayer.",
+        "source": "Hadith, Muslim",
+        "verifiedReference": "Hadith Muslim"
+      },
+      {
+        "text": "The deed most beloved to Allah is prayer performed at its proper time.",
+        "source": "Hadith, al-Bukhari and Muslim",
+        "verifiedReference": "Hadith al-Bukhari and Muslim"
+      }
+    ]
+  },
+  "recommended": [
+    {"type": "topic", "id": "develop_patience"}
+  ],
+  "newMaterials": [
+    {"type": "topic", "id": "develop_patience", "addedAt": "2026-07-13"}
+  ]
+}

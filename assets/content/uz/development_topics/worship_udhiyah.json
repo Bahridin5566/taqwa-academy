@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_udhiyah",
+  "title": "Qurbonlik va uning ma’nosi",
+  "subtitle": "Qurbonlik belgilangan kunlarda Alloh uchun jonliq so‘yish bo‘lib, itoat, shukr va yordam bilan bog‘liq. Alloh namoz va qurbonlikni buyurdi (Kavsar, 108:2) hamda Unga go‘sht va qon emas, taqvo yetishini bildirdi (Haj, 22:36–37).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_udhiyah_1",
+      "type": "introduction",
+      "text": "Qurbonlik belgilangan kunlarda Alloh uchun jonliq so‘yish bo‘lib, itoat, shukr va yordam bilan bog‘liq. Alloh namoz va qurbonlikni buyurdi (Kavsar, 108:2) hamda Unga go‘sht va qon emas, taqvo yetishini bildirdi (Haj, 22:36–37)."
+    },
+    {
+      "id": "worship_udhiyah_2",
+      "type": "mainText",
+      "text": "Hanafiy mazhabida qurbonlik shartlarga ega inson uchun vojib. Nisob, safar, ulush, jonliq, vaqt va taqsimot olim tomonidan tekshiriladi. Jonliq qiynoqqa solinmaydi, xavfsizlik va veterinariya qoidalari saqlanadi."
+    }
+  ]
+}

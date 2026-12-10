@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "course_template",
+  "type": "course",
+  "section": "character",
+  "status": "draft",
+  "title": "",
+  "subtitle": "",
+  "language": "ru",
+  "authoringStatus": "draft",
+  "contentReviewStatus": "notStarted",
+  "religiousReviewStatus": "notStarted",
+  "translationStatus": "notStarted",
+  "publicationStatus": "preparing",
+  "allowLocaleFallback": false,
+  "cover": {
+    "assetPath": null,
+    "fallbackIcon": "school"
+  },
+  "relatedResourceIds": [],
+  "levels": [
+    {
+      "id": "course_main",
+      "title": "",
+      "description": "",
+      "sortOrder": 1
+    }
+  ],
+  "groups": [
+    {
+      "id": "module_id",
+      "levelId": "course_main",
+      "title": "",
+      "description": "",
+      "lessonIds": [],
+      "sortOrder": 1,
+      "status": "draft",
+      "visibility": "hidden",
+      "reviewStatus": "draft"
+    }
+  ],
+  "content": {
+    "indexFile": "lessons.json",
+    "itemsDirectory": "lessons"
+  }
+}

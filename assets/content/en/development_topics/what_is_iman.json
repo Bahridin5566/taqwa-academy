@@ -1,0 +1,786 @@
+{
+  "lessonId": "topic_faith_what_is_iman",
+  "title": "What Is Iman?",
+  "subtitle": "Iman is the basis of religion: it lives in the heart and manifests itself in words and deeds.",
+  "metadata": {
+    "authoringStatus": "machine_translated_draft",
+    "contentReviewStatus": "pending",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "pending_full_native_review",
+    "sourceVerificationStatus": "pending",
+    "version": "2.0.0-draft",
+    "lastUpdated": "2026-08-22",
+    "publicationStatus": "not_connected"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:285; Al-Anfal 8:2; At-Tawbah 9:124; Al-Hujurat 49:14-15",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari and Sahih Muslim",
+      "reference": "Hadith of Jibril: Sahih Muslim 8a; branches of faith: Sahih Muslim 35b; deeds and faith: Sahih al-Bukhari 8, 9",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Abu Hanifa and At-Tahawi; classical Sunni commentary",
+      "reference": "Exact Arabic wording, attribution, Hanafi framing, and edition references require qualified review before publication",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "mentalHealth",
+      "title": "Professional review",
+      "reference": "Clinical review required for passages on intrusive thoughts, anxiety, and depression",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "iman_section_why",
+      "type": "section",
+      "title": "Why is it important to study this topic?"
+    },
+    {
+      "id": "iman_why_1",
+      "type": "introduction",
+      "text": "Imagine a person who regularly reads namaz, fasts, pays zakat and performs hajj. If he does not have iman, none of these deeds will benefit him before Allah."
+    },
+    {
+      "id": "iman_why_2",
+      "type": "introduction",
+      "text": "On the other hand, if a person has strong iman, then even small good deeds become dear to him before Allah, because they are done for the sake of Him."
+    },
+    {
+      "id": "iman_why_3",
+      "type": "introduction",
+      "text": "Therefore, the first thing that all the prophets called for was not prayer, fasting or zakat, but faith in Allah."
+    },
+    {
+      "id": "iman_why_4",
+      "type": "introduction",
+      "text": "That is why the study of iman is the beginning of the path of every Muslim."
+    },
+    {
+      "id": "iman_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic you will learn:",
+      "items": [
+        "what does the word \"iman\" mean?",
+        "what does iman consist of?",
+        "whether it increases or decreases;",
+        "why faith can be strong and weak;",
+        "how to strengthen your iman every day."
+      ]
+    },
+    {
+      "id": "iman_section_main",
+      "type": "section",
+      "title": "Main idea"
+    },
+    {
+      "id": "iman_main_1",
+      "type": "mainText",
+      "text": "Iman is faith of the heart, recognition with the tongue and confirmation with deeds. It increases due to submission to Allah and decreases due to sins."
+    },
+    {
+      "id": "iman_main_2",
+      "type": "mainText",
+      "text": "This truth is confirmed by the Quran, the reliable Sunnah and the understanding of the first generations of Muslims."
+    },
+    {
+      "id": "iman_section_quran",
+      "type": "section",
+      "title": "What the Qur’an says"
+    },
+    {
+      "id": "iman_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah said:\n“The Messenger believed in what was revealed to him from his Lord, and so did the believers. They all believed in Allah, His angels, His Scriptures and His messengers...\"\nSurah Al-Baqarah, 2:285"
+    },
+    {
+      "id": "iman_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we understand from this verse?\n\nAllah has listed the fundamentals of faith that all believers must have. It is not enough to recognize only the existence of Allah - you must believe in everything that He commanded. This verse shows that iman has certain foundations, without which it is not complete."
+    },
+    {
+      "id": "iman_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah said:\n“Verily, believers are only those whose hearts feel fear at the mention of Allah; when His verses are recited to them, it increases their faith; and they trust in their Lord.”\nSurah Al-Anfal, 8:2"
+    },
+    {
+      "id": "iman_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we understand from this verse?\n\nThis verse clearly indicates that faith increases. When a person listens to the Quran, meditates on it and submits to Allah, his iman becomes stronger. Therefore, iman does not remain unchanged."
+    },
+    {
+      "id": "iman_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah said:\n“When a surah is revealed, among them there are those who say: “Which of you has it added to faith?” As for those who believe, it increases their faith and they rejoice.”\nSurah At-Tawbah, 9:124"
+    },
+    {
+      "id": "iman_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we understand from this verse?\n\nThe Qur'an does not simply impart knowledge. It changes a person's heart. Some people become closer to Allah after each verse, others remain unchanged. The difference is in the condition of the heart."
+    },
+    {
+      "id": "iman_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ said"
+    },
+    {
+      "id": "iman_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurayrah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n“Iman includes more than seventy (in another version - more than sixty) branches. The highest of them is the words “There is no god worthy of worship except Allah,” and the least is to remove an obstacle from the road. And modesty is one of the branches of iman.”\nSent by:\nImam al-Bukhari, Sahih, no. 9.\nImam Muslim, Sahih, No. 35."
+    },
+    {
+      "id": "iman_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we understand from the hadith?\n\nThis hadith shows that iman is not just one quality. It includes the convictions of the heart, the words of the tongue, and the deeds of a person. Even removing a stone from the road for the sake of people can be a manifestation of iman."
+    },
+    {
+      "id": "iman_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Umar\nThe Messenger of Allah ﷺ said:\n\"Islam is built on five...\"\nSent by:\nImam al-Bukhari, No. 8.\nImam Muslim, No. 16."
+    },
+    {
+      "id": "iman_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we understand from the hadith?\n\nIslam manifests itself in the external affairs of man. However, these matters themselves are based on iman. If there is no foundation, then the structure cannot stand."
+    },
+    {
+      "id": "iman_section_companions",
+      "type": "section",
+      "title": "How did the Companions understand this?"
+    },
+    {
+      "id": "iman_companion_1",
+      "type": "quote",
+      "text": "Narrated Abdullah ibn Mas'ud رضي الله عنه:\n“Conviction (yaqin) is the whole of iman.”"
+    },
+    {
+      "id": "iman_companion_1_source",
+      "type": "importantNote",
+      "text": "Source: messages from Ibn Mas'ud, cited in early collections of asars; The meaning is widely cited by scholars when explaining the role of conviction in faith."
+    },
+    {
+      "id": "iman_companion_1_explanation",
+      "type": "mainText",
+      "text": "This means that strong faith is impossible without deep conviction in the promises of Allah."
+    },
+    {
+      "id": "iman_companion_2",
+      "type": "quote",
+      "text": "Narrated Abdullah ibn Mas'ud رضي الله عنه:\n“We studied iman before we studied the Quran. Then we studied the Qur’an, and thanks to it our iman increased.”\nNarrated by Ibn Majah in Sunan (with various transmission routes); The meaning of this message is widely cited by scholars in the education of faith. The degree of reliability of individual isnads is discussed among specialists."
+    },
+    {
+      "id": "iman_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we understand\n\nThe Companions first educated the heart. Only then did they increase the amount of knowledge. Therefore, knowledge without iman does not bring the benefit that knowledge with faith brings."
+    },
+    {
+      "id": "iman_section_scholars",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "iman_scholars_1",
+      "type": "mainText",
+      "text": "Imam Abu Hanifa (رحمه الله) in his works on belief explained the foundations of iman, emphasizing the need for true faith and acceptance of what the Messenger of Allah ﷺ came with."
+    },
+    {
+      "id": "iman_scholars_2",
+      "type": "mainText",
+      "text": "Imam at-Tahawi (رحمه الله) wrote:"
+    },
+    {
+      "id": "iman_scholars_3",
+      "type": "quote",
+      "text": "\"We believe in Allah, His angels, His books, His messengers, the Last Day and destiny - good and bad.\""
+    },
+    {
+      "id": "iman_scholars_4",
+      "type": "importantNote",
+      "text": "Source: “Aqida at-Tahawiya”."
+    },
+    {
+      "id": "iman_scholars_5",
+      "type": "mainText",
+      "text": "These words became one of the most famous summaries of Islamic belief among the scholars of Ahl-s-Sunnah."
+    },
+    {
+      "id": "iman_section_simple",
+      "type": "section",
+      "title": "Simple explanation"
+    },
+    {
+      "id": "iman_simple_1",
+      "type": "mainText",
+      "text": "The word \"iman\" (الإيمان) comes from the Arabic root أ م ن (amn), which means security, calm, confidence and trust."
+    },
+    {
+      "id": "iman_simple_2",
+      "type": "mainText",
+      "text": "Therefore, iman is not just knowledge."
+    },
+    {
+      "id": "iman_simple_3",
+      "type": "mainText",
+      "text": "Not just agreement."
+    },
+    {
+      "id": "iman_simple_4",
+      "type": "mainText",
+      "text": "Not just saying the Shahada."
+    },
+    {
+      "id": "iman_simple_5",
+      "type": "mainText",
+      "text": "Iman is a deep conviction of the heart that manifests itself in a person’s words and actions."
+    },
+    {
+      "id": "iman_simple_6",
+      "type": "mainText",
+      "text": "When a person truly believes, his faith begins to influence his entire life: decisions, actions, relationships with people and attitude towards Allah."
+    },
+    {
+      "id": "iman_simple_7",
+      "type": "mainText",
+      "text": "Imagine a tree."
+    },
+    {
+      "id": "iman_simple_8",
+      "type": "mainText",
+      "text": "The roots of the tree are hidden underground."
+    },
+    {
+      "id": "iman_simple_9",
+      "type": "mainText",
+      "text": "They are not visible."
+    },
+    {
+      "id": "iman_simple_10",
+      "type": "mainText",
+      "text": "But they are the ones who feed the entire tree."
+    },
+    {
+      "id": "iman_simple_11",
+      "type": "mainText",
+      "text": "If the roots are healthy, the tree grows."
+    },
+    {
+      "id": "iman_simple_12",
+      "type": "mainText",
+      "text": "If the roots dry out, the tree dies, even if it still looks green on the outside."
+    },
+    {
+      "id": "iman_simple_13",
+      "type": "mainText",
+      "text": "Iman is similar to these roots."
+    },
+    {
+      "id": "iman_simple_14",
+      "type": "mainText",
+      "text": "Namaz, fasting, zakat, sadaqa, kindness towards people are the branches and fruits of the tree."
+    },
+    {
+      "id": "iman_simple_15",
+      "type": "mainText",
+      "text": "If faith in the heart is strong, good deeds will appear naturally."
+    },
+    {
+      "id": "iman_simple_16",
+      "type": "mainText",
+      "text": "If the heart is empty, it becomes difficult for a person to worship. Namaz seems burdensome, the Qur’an does not touch the heart, and sin begins to seem ordinary."
+    },
+    {
+      "id": "iman_simple_17",
+      "type": "mainText",
+      "text": "Therefore, Allah first of all educates a person’s heart, and only then his actions."
+    },
+    {
+      "id": "iman_section_examples",
+      "type": "section",
+      "title": "Life examples"
+    },
+    {
+      "id": "iman_life_examples",
+      "type": "list",
+      "items": [
+        "A person performs worship regularly. When he does this with strong iman and for the sake of Allah, even a small good becomes of great value to him.",
+        "A person notices an obstacle on the road and removes it so that it does not harm people. Such a simple matter can be a manifestation of iman.",
+        "A person reads the Qur’an thoughtfully, and the verses read change his decisions and actions. Thus, knowledge becomes the reason for strengthening iman."
+      ]
+    },
+    {
+      "id": "iman_v2_001",
+      "type": "section",
+      "title": "Three interconnected aspects of iman"
+    },
+    {
+      "id": "iman_v2_002",
+      "type": "mainText",
+      "title": "Conviction of the Heart",
+      "text": "The heart recognizes the truth, believes in Allah and what He has communicated, loves Him, fears responsibility and hopes for mercy. Conviction is not limited to a fleeting emotion: a person can experience fatigue or anxiety while maintaining the accepted basis of belief. The hidden state is fully known only to Allah."
+    },
+    {
+      "id": "iman_v2_003",
+      "type": "mainText",
+      "title": "Recognition by language",
+      "text": "Shahada expresses acceptance of faith and introduces a person to the visible norms of the Muslim community. The tongue also confirms iman through truthful speech, dhikr, dua and testimony of truth. An involuntary thought, a slip of the tongue, or a dream is not the same as a consciously chosen negation; Specific dangerous cases cannot be resolved by vigilantism."
+    },
+    {
+      "id": "iman_v2_004",
+      "type": "mainText",
+      "title": "Confirmation by deeds",
+      "text": "Iman is manifested in prayer, fulfilling duties, leaving the forbidden, justice and mercy. Cases vary in degree and significance. It cannot be concluded that any sin automatically takes a person out of Islam, and it cannot be argued that actions are not related to faith at all."
+    },
+    {
+      "id": "iman_v2_005",
+      "type": "mainText",
+      "title": "Unity of the parties",
+      "text": "Heart, tongue and deeds are not three independent religions. Inner conviction guides speech and action; the action strengthens or weakens the condition of the heart; language has the power to support truth or cause harm. Therefore, spiritual education works with all parties together."
+    },
+    {
+      "id": "iman_v2_006",
+      "type": "section",
+      "title": "What does a Muslim believe in?"
+    },
+    {
+      "id": "iman_v2_007",
+      "type": "mainText",
+      "text": "The basics of Iman are listed in the famous hadith of Jibril: belief in Allah, His angels, His Scriptures, His messengers, the Last Day and the predestination of good and evil. Each pillar has content and practical fruits. Simply saying the list is the beginning of learning, not a substitute for understanding. A separate topic about the six pillars reveals them in more detail."
+    },
+    {
+      "id": "iman_v2_008",
+      "type": "mainText",
+      "text": "The pillars form a single picture. Belief in Allah determines the source of revelation; angels are associated with the invisible world and the transmission of commands; Scriptures and messengers provide guidance; The last day reveals responsibility; predestination connects human responsibility with the perfect knowledge and will of Allah. You cannot choose some pillars and deliberately reject others."
+    },
+    {
+      "id": "iman_v2_009",
+      "type": "mainText",
+      "text": "The study of the pillars must be based on the Qur'an and the authentic Sunnah. You cannot fill the invisible with legends, dreams and artistic images. Where revelation does not give a detail, it is safer to stop than to make a supposition a part of an obligatory faith."
+    },
+    {
+      "id": "iman_v2_010",
+      "type": "section",
+      "title": "Iman increases and decreases"
+    },
+    {
+      "id": "iman_v2_011",
+      "type": "mainText",
+      "title": "Increase through obedience",
+      "text": "The Quran describes the increase in faith by reading verses and events that confirm trust in Allah. Knowledge, meditation, obligatory worship, repentance and good character strengthen the heart. Enlargement does not always feel like an emotional uplift."
+    },
+    {
+      "id": "iman_v2_012",
+      "type": "mainText",
+      "title": "Diminishing due to sin",
+      "text": "Sin darkens the heart, weakens resolve, and makes the next offense easier. But the fact of weakness does not allow despair. A person stops sin, repents, restores rights and creates practical obstacles to repetition."
+    },
+    {
+      "id": "iman_v2_013",
+      "type": "mainText",
+      "title": "Trials and fluctuations",
+      "text": "During times of illness, grief, and overload, a person may feel less focused. This requires care and feasible constancy, and not an instant sentence of loss of faith. Emotional intensity and religious belief are not mechanically related."
+    },
+    {
+      "id": "iman_v2_014",
+      "type": "mainText",
+      "title": "Consistency is more important than impression",
+      "text": "A short, strong lift is beneficial if it leads to a sustained commitment. It is dangerous to take on an excessive load, then give up and consider yourself incapable. Small constant action builds a reliable environment for the growth of iman."
+    },
+    {
+      "id": "iman_v2_015",
+      "type": "mainText",
+      "title": "Communication and environment",
+      "text": "People, content, earnings and mode affect the heart. A wholesome environment reminds one of Allah and supports responsibilities; harmful normalizes sin or endless polemics. The choice of environment is the cause, but the guidance of the heart is given by Allah."
+    },
+    {
+      "id": "iman_v2_016",
+      "type": "section",
+      "title": "Relationship between the words \"Islam\" and \"iman\""
+    },
+    {
+      "id": "iman_v2_017",
+      "type": "mainText",
+      "text": "In some texts the words \"Islam\" and \"iman\" are used together: then Islam can indicate external submission and visible deeds, and iman - internal faith. In other contexts, one word includes the entire religion. The meaning is determined by the text and the explanation of scientists, so one cannot base a contradiction simply on the fact that the translation uses different words."
+    },
+    {
+      "id": "iman_v2_018",
+      "type": "mainText",
+      "text": "The hadith of Jibril distinguishes between questions about Islam, iman and ihsan to teach the levels of religion. This distinction does not make outward affairs empty, nor does it permit a man to profess perfection of heart while consciously neglecting duties. The visible and the internal are connected, but human judgment is limited by visible evidence."
+    },
+    {
+      "id": "iman_v2_019",
+      "type": "section",
+      "title": "Branches and fruits of iman"
+    },
+    {
+      "id": "iman_v2_020",
+      "type": "mainText",
+      "title": "Worship",
+      "text": "Namaz, fasting, zakat, dua, reading the Quran and other established deeds express submission to Allah. Their conditions and order are studied separately; sincerity does not replace correctness, and external correctness needs sincerity."
+    },
+    {
+      "id": "iman_v2_021",
+      "type": "mainText",
+      "title": "Temperament",
+      "text": "Truthfulness, patience, modesty, mercy, and keeping promises are among the fruits of faith. Rudeness cannot be considered insignificant just because the rituals are more visible. Human rights are part of religious responsibility."
+    },
+    {
+      "id": "iman_v2_022",
+      "type": "mainText",
+      "title": "Refusal to Harm",
+      "text": "The hadiths about the branches of faith mention the removal of harmful things from the road. A simple socially useful action is associated with faith when done correctly. Concern for safety and general cleanliness is not a “secular topic outside of religion.”"
+    },
+    {
+      "id": "iman_v2_023",
+      "type": "mainText",
+      "title": "Shyness",
+      "text": "Haya is restrained from obscenity and encouraged to maintain dignity. It does not mean being ashamed to learn, asking a doctor the right question, or reporting abuse. Proper modesty does not protect the offender and does not deprive a person of the right to help."
+    },
+    {
+      "id": "iman_v2_024",
+      "type": "mainText",
+      "title": "Intention",
+      "text": "The same external action may have different value due to the purpose. However, good intention is not enough for a prohibited remedy. The believer checks both the intention and the compliance of the action with the leadership."
+    },
+    {
+      "id": "iman_v2_025",
+      "type": "section",
+      "title": "Sin, weakness and danger of hasty takfir"
+    },
+    {
+      "id": "iman_v2_026",
+      "type": "mainText",
+      "text": "In the teachings of Ahl-s-Sunnah, committing a sin is not considered according to one simple formula, as if any sin automatically makes a person an unbeliever. There are actions and beliefs of varying degrees, conditions of responsibility, obstacles, knowledge, intention and determination of facts. Therefore, the average user of the application does not make a decision about the faith of a particular person based on one video or rumor."
+    },
+    {
+      "id": "iman_v2_027",
+      "type": "mainText",
+      "text": "At the same time, one cannot use the prohibition of hasty takfir as a statement that faith has no boundaries and any conscious denial of the foundations is indifferent. General rules are explained by qualified religious scholars, but application to a specific person requires authority, evidence, and the removal of obstacles. The learner's safe task is to correct himself and not spread blame."
+    },
+    {
+      "id": "iman_v2_028",
+      "type": "mainText",
+      "text": "A person who has committed a sin retains the obligation to repent. He does not justify the action with the words “the main thing is faith in the heart” and does not despair with the words “after this I am no longer a Muslim.” He recognizes the norm, stops the violation, asks for forgiveness and returns the rights. With obsessive fear of disbelief, a separate approach is needed without constant reassurances."
+    },
+    {
+      "id": "iman_v2_029",
+      "type": "section",
+      "title": "How to strengthen iman systematically"
+    },
+    {
+      "id": "iman_v2_030",
+      "type": "mainText",
+      "title": "Learn the basics",
+      "text": "Choose a consistent aqida program from a reliable teacher. Write down definitions and evidence, and do not assemble complex questions chaotically from short videos."
+    },
+    {
+      "id": "iman_v2_031",
+      "type": "mainText",
+      "title": "Keep mandatory",
+      "text": "Start with five prayers and other personal duties. Additional tasks are built around the obligatory, and do not displace sleep, family support and people's rights."
+    },
+    {
+      "id": "iman_v2_032",
+      "type": "mainText",
+      "title": "Read the Qur'an with understanding",
+      "text": "Read as much as you can regularly, study the meaning, and choose one practical change. Speed ​​and quantity are no substitute for reflection, but the pursuit of perfect understanding should not stop reading entirely."
+    },
+    {
+      "id": "iman_v2_033",
+      "type": "mainText",
+      "title": "Do repentance",
+      "text": "The daily muhasabah names the specific mistake and the next step. If a person is affected, repentance includes returning his right. Repeating a general phrase without changing the cause can leave harm."
+    },
+    {
+      "id": "iman_v2_034",
+      "type": "mainText",
+      "title": "Make dua",
+      "text": "Ask Allah to strengthen your heart, give you useful knowledge and perseverance. Dua connects with learning and action rather than becoming a way to avoid them."
+    },
+    {
+      "id": "iman_v2_035",
+      "type": "mainText",
+      "title": "Choose environment",
+      "text": "Keep in touch with people who combine knowledge, gentleness and responsibility. Avoid environments where faith is measured by constantly judging others or seeking sensation."
+    },
+    {
+      "id": "iman_v2_036",
+      "type": "mainText",
+      "title": "Take care of your health",
+      "text": "Sleep, nutrition, and healing support the ability to worship. Depression, anxiety and other illnesses are not limited to weak iman and require professional help."
+    },
+    {
+      "id": "iman_v2_037",
+      "type": "section",
+      "title": "Life situations"
+    },
+    {
+      "id": "iman_v2_038",
+      "type": "mainText",
+      "title": "1. Emotional decline after Ramadan",
+      "text": "Situation. A person no longer feels the same uplift and considers all past work to be hypocrisy.\n\nParsing. The emotion changes; It is more important to maintain the obligatory and reasonable part of good habits.\n\nPractical step. Choose a small, consistent volume of Quran and additional worship without abandoning the foundation."
+    },
+    {
+      "id": "iman_v2_039",
+      "type": "mainText",
+      "title": "2. Sin hidden by words about the heart",
+      "text": "Situation. The employer violates rights and says that Allah knows his good iman.\n\nParsing. Faith of the heart does not cancel the visible duty of justice.\n\nPractical step. Stop the violation, pay the rights, repent and change the process."
+    },
+    {
+      "id": "iman_v2_040",
+      "type": "mainText",
+      "title": "3. Obsessive fear of losing faith",
+      "text": "Situation. After an unwanted thought, a person recites the Shahada repeatedly.\n\nParsing. An involuntary thought is not the same as a belief; ritual can reinforce the cycle.\n\nPractical step. Receive one religious rule, do not repeat reassurances, and seek clinical help for persistent symptoms."
+    },
+    {
+      "id": "iman_v2_041",
+      "type": "mainText",
+      "title": "4. Teenager's question",
+      "text": "Situation. A teenager asks about the pillars, and an adult shames him for not knowing.\n\nParsing. Shame closes the path of learning and does not strengthen iman.\n\nPractical step. Calmly explain the basics, acknowledge the unknown and find a reliable lesson together."
+    },
+    {
+      "id": "iman_v2_042",
+      "type": "mainText",
+      "title": "5. Good deed for the sake of praise",
+      "text": "Situation. The person notices mixed intentions and wants to leave helping people entirely.\n\nParsing. A mixed intention requires correction, but not always the abandonment of a useful task.\n\nPractical step. Hide the possible part, renew the intention and do not deprive the person in need of help."
+    },
+    {
+      "id": "iman_v2_043",
+      "type": "mainText",
+      "title": "6. Serious illness",
+      "text": "Situation. The patient is not able to perform the usual additional volume and considers himself worse than everyone else.\n\nParsing. Opportunities change; religion contains relief, and illness is not a death sentence to faith.\n\nPractical step. Find out the norms for the patient, do what is feasible and receive treatment."
+    },
+    {
+      "id": "iman_v2_044",
+      "type": "mainText",
+      "title": "7. The public sin of another",
+      "text": "Situation. The viewer of the video declares the person an unbeliever.\n\nParsing. The fact, context and conditions are not established; takfir is not the task of the audience.\n\nPractical step. Do not spread the accusation, condemn a clear act within the limits of knowledge and turn to a scientist if necessary."
+    },
+    {
+      "id": "iman_v2_045",
+      "type": "mainText",
+      "title": "8. Strong rituals and bad morals",
+      "text": "Situation. A person worships a lot additionally, but humiliates his family.\n\nParsing. Iman also manifests itself in the rights of people; the extra does not justify the harm.\n\nPractical step. Correct speech, apologize, restore rights and examine priorities."
+    },
+    {
+      "id": "iman_v2_046",
+      "type": "mainText",
+      "title": "9. Doubt due to different terms",
+      "text": "Situation. In one lesson, Islam and iman are distinguished, and in another they are used as a general name.\n\nParsing. The context in which words are used varies; this is not necessarily a contradiction.\n\nPractical step. Study the hadith of Jibril and the explanation of scholars about joint and separate use."
+    },
+    {
+      "id": "iman_v2_047",
+      "type": "mainText",
+      "title": "10. Success as a measure of iman",
+      "text": "Situation. The rich consider income as proof of a stronger faith.\n\nParsing. The worldly result is a test and does not measure the hidden position.\n\nPractical step. Check the permissibility of income, thank and fulfill rights."
+    },
+    {
+      "id": "iman_v2_048",
+      "type": "mainText",
+      "title": "11. Poverty as a measure of weakness",
+      "text": "Situation. A person is accused of weak faith due to unemployment.\n\nParsing. Destiny and testing do not allow one to read the heart.\n\nPractical step. Provide help, support the search for causes and do not add spiritual shame."
+    },
+    {
+      "id": "iman_v2_049",
+      "type": "mainText",
+      "title": "12. Information overload",
+      "text": "Situation. The user watches dozens of polemical channels and loses the clarity of the basics.\n\nParsing. Fragments do not form a system and increase anxiety.\n\nPractical step. Limit the content, take the basic course and discuss questions with the teacher."
+    },
+    {
+      "id": "iman_v2_050",
+      "type": "section",
+      "title": "Additional common mistakes"
+    },
+    {
+      "id": "iman_v2_051",
+      "type": "commonMistake",
+      "text": "Reduce iman only to knowledge in the mind."
+    },
+    {
+      "id": "iman_v2_052",
+      "type": "commonMistake",
+      "text": "Reduce iman only to a strong emotion."
+    },
+    {
+      "id": "iman_v2_053",
+      "type": "commonMistake",
+      "text": "Claim that works have nothing to do with faith."
+    },
+    {
+      "id": "iman_v2_054",
+      "type": "commonMistake",
+      "text": "Consider any sin as an automatic exit from Islam."
+    },
+    {
+      "id": "iman_v2_055",
+      "type": "commonMistake",
+      "text": "Evaluate a person's hidden iman by wealth or poverty."
+    },
+    {
+      "id": "iman_v2_056",
+      "type": "commonMistake",
+      "text": "Considering treatment for a mental disorder a sign of weak faith."
+    },
+    {
+      "id": "iman_v2_057",
+      "type": "commonMistake",
+      "text": "Filling in the questions of the unseen with unverified stories."
+    },
+    {
+      "id": "iman_v2_058",
+      "type": "commonMistake",
+      "text": "Taking an excessive load and then leaving the obligatory."
+    },
+    {
+      "id": "iman_v2_059",
+      "type": "commonMistake",
+      "text": "Study only disputes without the basics of Aqida."
+    },
+    {
+      "id": "iman_v2_060",
+      "type": "commonMistake",
+      "text": "Make takfir according to the cut video or hearing."
+    },
+    {
+      "id": "iman_v2_061",
+      "type": "section",
+      "title": "Detailed self-review"
+    },
+    {
+      "id": "iman_v2_062",
+      "type": "questions",
+      "title": "Questions about the state and manifestation of iman",
+      "items": [
+        "What basics of iman can I explain in my own words?",
+        "How did my belief manifest itself in my action today?",
+        "Am I justifying violation by saying “it’s the heart that matters”?",
+        "What sin requires specific repentance and correction of law?",
+        "What obligatory task needs consistency?",
+        "Am I measuring faith only by emotion?",
+        "What environment strengthens or weakens me?",
+        "Am I judging the hidden state of another?",
+        "What basic question should you ask your teacher?",
+        "Do I need medical or psychological support?"
+      ]
+    },
+    {
+      "id": "iman_v2_063",
+      "type": "section",
+      "title": "Detailed practice for the week"
+    },
+    {
+      "id": "iman_v2_064",
+      "type": "practice",
+      "title": "Seven Steps to Strengthen Your Foundation",
+      "items": [
+        "Recite the six pillars of Iman with a brief meaning of each.",
+        "Read one verse about increasing faith with tafsir.",
+        "Save one must-do task exactly on time.",
+        "Fix one human right.",
+        "Leave one consistent source of harmful content.",
+        "Perform one hidden good deed.",
+        "Record changes in heart, speech and action without comparison with others."
+      ]
+    },
+    {
+      "id": "iman_v2_065",
+      "type": "section",
+      "title": "Iman and an honest assessment of oneself"
+    },
+    {
+      "id": "iman_v2_066",
+      "type": "mainText",
+      "text": "Muhasaba does not require declaring oneself the owner of perfect faith or, conversely, deprived of all good. The person thanks Allah for guidance, acknowledges specific weaknesses and chooses the next step. He does not compare the hidden heart with the visible side of other people. It is dangerous to turn every mistake into a final verdict and it is equally dangerous to consider any criticism unnecessary because of a good opinion of yourself."
+    },
+    {
+      "id": "iman_v2_067",
+      "type": "mainText",
+      "text": "The formulation “my iman needs strengthening” becomes useful when it is followed by an action: to study an issue, perform a missed duty, leave a source of sin, ask for forgiveness or get help. Without a step, general self-criticism can become habitual self-deprecation. Religion guides one to repentance and growth while maintaining hope in the mercy of Allah."
+    },
+    {
+      "id": "iman_section_mistakes",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "iman_mistake_1",
+      "type": "commonMistake",
+      "text": "Error 1. “Iman is only faith in the heart.” No. Faith also manifests itself in words and actions."
+    },
+    {
+      "id": "iman_mistake_2",
+      "type": "commonMistake",
+      "text": "Error 2. “Iman is always the same.” No. The Qur'an directly says that faith increases."
+    },
+    {
+      "id": "iman_mistake_3",
+      "type": "commonMistake",
+      "text": "Error 3. “If a person committed a sin, it means he immediately lost iman.” No. Sin weakens iman, but in itself does not lead a Muslim out of Islam unless he has committed something that really destroys the faith."
+    },
+    {
+      "id": "iman_mistake_4",
+      "type": "commonMistake",
+      "text": "Error 4. “The more knowledge, the stronger the iman.” Not always. Knowledge is useful only when a person lives according to it."
+    },
+    {
+      "id": "iman_section_reflect",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "iman_reflection",
+      "type": "questions",
+      "title": "Examine yourself",
+      "text": "Think honestly:",
+      "items": [
+        "What strengthens my iman?",
+        "What weakens it?",
+        "When was the last time reading the Quran changed my heart?",
+        "What is easier for me: reading about religion or living according to it?",
+        "What actions in my life are true manifestations of iman?"
+      ]
+    },
+    {
+      "id": "iman_section_practice",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "iman_practice",
+      "type": "practice",
+      "title": "Practice for this week",
+      "text": "Every day:",
+      "items": [
+        "Read at least 10 verses of the Quran and reflect on their meaning.",
+        "After each obligatory prayer, say a sincere dua: “O Allah, strengthen my iman and make my heart steadfast in Your religion.”",
+        "In the evening, write down in the app one action that helped strengthen your faith that day."
+      ]
+    },
+    {
+      "id": "iman_section_summary",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "iman_summary",
+      "type": "summary",
+      "title": "Brief conclusion",
+      "text": "Remember the main thing:",
+      "items": [
+        "Iman is the basis of all religion.",
+        "It begins with the conviction of the heart and manifests itself in words and deeds.",
+        "Iman increases through submission to Allah.",
+        "Sins weaken iman.",
+        "The Qur’an is one of the most powerful means of strengthening faith.",
+        "Strong iman changes not only a person’s thoughts, but his entire life."
+      ]
+    }
+  ]
+}

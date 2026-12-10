@@ -1,0 +1,439 @@
+{
+  "lessonId": "topic_life_bribery",
+  "title": "Bribery",
+  "subtitle": "Society cannot exist without justice and trust. People expect decisions to be made according to the law, what is right, and established rules—not in exchange for money, gifts, or personal connections. Therefore, Islam places great importance on honesty in fulfilling responsibilities and prohibits obtaining unlawful advantage through bribery.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_bribery_1",
+      "type": "introduction",
+      "text": "Society cannot exist without justice and trust. People expect decisions to be made according to the law, what is right, and established rules—not in exchange for money, gifts, or personal connections. Therefore, Islam places great importance on honesty in fulfilling responsibilities and prohibits obtaining unlawful advantage through bribery."
+    },
+    {
+      "id": "life_bribery_2",
+      "type": "introduction",
+      "text": "The problem arises when a person offers or gives an official money, property, services, gifts, or other benefits in order to secure a decision in their favor, speed up a process without lawful grounds, avoid responsibility, or harm the rights of others. Not every payment is a bribe. A lawful fee for a permitted service, an official government charge established by law, or compensation for permissible work is not, in itself, a bribe. Bribery must also be distinguished from situations in which a person is forced to defend a lawful right under conditions of injustice. Such complex situations require consulting a trustworthy and knowledgeable scholar."
+    },
+    {
+      "id": "life_bribery_3",
+      "type": "introduction",
+      "text": "Special caution must be exercised regarding gifts to officials. If a gift is connected to their official position, could influence a decision, or could create that appearance, it becomes extremely dangerous and may fall under the prohibition."
+    },
+    {
+      "id": "life_bribery_4",
+      "type": "introduction",
+      "text": "Sometimes a violation appears completely lawful: money is presented as “gratitude,” a gift is given after a service has been provided, an intermediary receives a “commission,” speeding up a procedure is called “assistance,” and an unlawful advantage is described as “solving the issue.” However, changing the name does not change the true nature of the act."
+    },
+    {
+      "id": "life_bribery_5",
+      "type": "section",
+      "title": "Why It Is Important to Study This Topic"
+    },
+    {
+      "id": "life_bribery_6",
+      "type": "introduction",
+      "text": "Some people believe that a small amount does not matter. Others say, “Nothing can be done without it,” “Everyone does it,” or “It is only a gift.”"
+    },
+    {
+      "id": "life_bribery_7",
+      "type": "introduction",
+      "text": "However, Islam teaches that justice must not depend on money, influence, or personal gain. When decisions are bought, people’s rights are violated, public trust is destroyed, injustice spreads, and accountability weakens."
+    },
+    {
+      "id": "life_bribery_8",
+      "type": "introduction",
+      "text": "A bribe can deprive another person of a lawful right, grant one person an unjust advantage, and harm many others. It contributes to the spread of corruption and makes wealth obtained through such means prohibited or doubtful."
+    },
+    {
+      "id": "life_bribery_9",
+      "type": "introduction",
+      "text": "The solution is to pursue one’s rights through permissible means, neither offer nor accept unlawful compensation, fulfill entrusted duties honestly, and uphold justice even when doing so requires patience."
+    },
+    {
+      "id": "life_bribery_10",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "life_bribery_11",
+      "type": "mainText",
+      "text": "Bribery is a prohibited means of obtaining an unlawful advantage or changing a decision through money, property, gifts, services, or other benefits."
+    },
+    {
+      "id": "life_bribery_12",
+      "type": "mainText",
+      "text": "Bribery must be distinguished from lawful payment for permissible work, officially established charges, and other permitted forms of compensation."
+    },
+    {
+      "id": "life_bribery_13",
+      "type": "mainText",
+      "text": "It is also necessary to distinguish prohibited bribery from a person’s compelled defense of a lawful right under conditions of injustice. Such cases may involve different circumstances and require consultation with a trustworthy and knowledgeable scholar."
+    },
+    {
+      "id": "life_bribery_14",
+      "type": "mainText",
+      "text": "A gift to an official that is connected to the person’s official authority or capable of influencing a decision presents a serious danger and may fall under the prohibition."
+    },
+    {
+      "id": "life_bribery_15",
+      "type": "mainText",
+      "text": "A Muslim must strive for justice, refrain from violating the rights of others, and not use personal wealth to achieve unjust aims."
+    },
+    {
+      "id": "life_bribery_16",
+      "type": "section",
+      "title": "What the Qur’an Says"
+    },
+    {
+      "id": "life_bribery_17",
+      "type": "quranEvidence",
+      "text": "Allah said:\n“Do not consume one another’s wealth unlawfully, nor use it to bribe judges so that you may knowingly consume a portion of other people’s wealth through sin.”\nSurah Al-Baqarah, 2:188.",
+      "_closed": true
+    },
+    {
+      "id": "life_bribery_18",
+      "type": "mainText",
+      "text": "This verse prohibits using wealth to influence decisions unlawfully and to obtain what does not rightfully belong to a person. Its meaning is not limited to court proceedings, but extends to every case in which money or other benefits are used to change decisions unjustly."
+    },
+    {
+      "id": "life_bribery_19",
+      "type": "quranEvidence",
+      "text": "Allah also said:\n“O you who believe! Do not consume one another’s wealth unlawfully, but only through trade by mutual consent.”\nSurah An-Nisa, 4:29.",
+      "_closed": true
+    },
+    {
+      "id": "life_bribery_20",
+      "type": "mainText",
+      "text": "This verse establishes the general principle of acquiring wealth through permissible means. Everything connected to the unlawful appropriation of property or the violation of people’s rights contradicts this principle."
+    },
+    {
+      "id": "life_bribery_21",
+      "type": "quranEvidence",
+      "text": "Allah also said:\n“Indeed, Allah commands justice, excellence, and giving to relatives. He forbids immorality, wrongdoing, and oppression.”\nSurah An-Nahl, 16:90.",
+      "_closed": true
+    },
+    {
+      "id": "life_bribery_22",
+      "type": "mainText",
+      "text": "Bribery destroys justice, contributes to oppression, and violates people’s rights. It therefore contradicts the general meaning of this great verse."
+    },
+    {
+      "id": "life_bribery_23",
+      "type": "section",
+      "title": "What the Authentic Sunnah Says"
+    },
+    {
+      "id": "life_bribery_24",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Amr رضي الله عنه reported:\n“The Messenger of Allah ﷺ cursed the one who gives a bribe and the one who takes it.”\nSunan Abu Dawud (3580); Jami‘ at-Tirmidhi (1337). The hadith is authentic.",
+      "_closed": true
+    },
+    {
+      "id": "life_bribery_25",
+      "type": "mainText",
+      "text": "This hadith demonstrates the gravity of this sin and indicates the prohibition of both receiving and giving a bribe in prohibited cases."
+    },
+    {
+      "id": "life_bribery_26",
+      "type": "hadithEvidence",
+      "text": "Abu Humayd as-Sa‘idi رضي الله عنه also reported that the Messenger of Allah ﷺ appointed a man to collect zakat. When the man returned, he said:\n“This is for you, and this was given to me as a gift.”\nThe Messenger of Allah ﷺ then said:\n“Why did he not remain in the house of his father or mother and see whether gifts would be given to him?”\nSahih al-Bukhari (7174); Sahih Muslim (1832).",
+      "_closed": true
+    },
+    {
+      "id": "life_bribery_27",
+      "type": "mainText",
+      "text": "This hadith demonstrates the particular danger of gifts given to officials when they are connected to the performance of official duties. Such gifts may cease to be an ordinary expression of respect and become a means of influencing decisions."
+    },
+    {
+      "id": "life_bribery_28",
+      "type": "mainText",
+      "text": "If a person faces complex circumstances connected to defending lawful rights under conditions of injustice, or if questions arise regarding particular gifts, official responsibilities, government procedures, employment relations, commercial transactions, or legislation, it is necessary to consult a trustworthy and knowledgeable scholar and an appropriately qualified specialist."
+    },
+    {
+      "id": "life_bribery_29",
+      "type": "section",
+      "title": "How the Companions Understood This"
+    },
+    {
+      "id": "life_bribery_30",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that bribery destroys justice and leads to the violation of people’s rights. They knew that a judge, ruler, collector of wealth, and anyone entrusted with public responsibilities must make decisions only according to what is right, not under the influence of personal gain."
+    },
+    {
+      "id": "life_bribery_31",
+      "type": "mainText",
+      "text": "Abdullah ibn Amr رضي الله عنه reported:"
+    },
+    {
+      "id": "life_bribery_32",
+      "type": "mainText",
+      "text": "“The Messenger of Allah ﷺ cursed the one who gives a bribe and the one who takes it.”"
+    },
+    {
+      "id": "life_bribery_33",
+      "type": "mainText",
+      "text": "Sunan Abu Dawud (3580); Jami‘ at-Tirmidhi (1337). The hadith is authentic."
+    },
+    {
+      "id": "life_bribery_34",
+      "type": "mainText",
+      "text": "The Companions understood that this severe warning is directed against prohibited bribery through which people’s rights are violated and unlawful advantage is obtained."
+    },
+    {
+      "id": "life_bribery_35",
+      "type": "mainText",
+      "text": "Abu Humayd as-Sa‘idi رضي الله عنه also reported that the Messenger of Allah ﷺ appointed a man to collect zakat. When the man returned, he said:"
+    },
+    {
+      "id": "life_bribery_36",
+      "type": "mainText",
+      "text": "“This is for you, and this was given to me as a gift.”"
+    },
+    {
+      "id": "life_bribery_37",
+      "type": "mainText",
+      "text": "The Messenger of Allah ﷺ then said:"
+    },
+    {
+      "id": "life_bribery_38",
+      "type": "mainText",
+      "text": "“Why did he not remain in the house of his father or mother and see whether gifts would be given to him?”"
+    },
+    {
+      "id": "life_bribery_39",
+      "type": "mainText",
+      "text": "Sahih al-Bukhari (7174); Sahih Muslim (1832)."
+    },
+    {
+      "id": "life_bribery_40",
+      "type": "mainText",
+      "text": "The Companions understood that an official position must not become a means of obtaining personal gain. If a gift is specifically connected to a person’s official authority, it ceases to be an ordinary gift and becomes a dangerous source of injustice."
+    },
+    {
+      "id": "life_bribery_41",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "life_bribery_42",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, while commenting on the hadith concerning gifts to officials, stated that accepting such gifts is prohibited because they are connected to the position a person holds, not to the person’s private relationships. See: Sharh Sahih Muslim, commentary on hadith no. 1832."
+    },
+    {
+      "id": "life_bribery_43",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, while explaining the hadith concerning the zakat collector, wrote that an official has no right to accept gifts received because of an official position, since this constitutes an abuse of the trust placed in that person. See: Fath al-Bari, commentary on hadith no. 7174."
+    },
+    {
+      "id": "life_bribery_44",
+      "type": "mainText",
+      "text": "It follows from this that a Muslim must avoid every means of using an official position for personal gain and must not influence others toward an unjust decision through money, gifts, or other benefits."
+    },
+    {
+      "id": "life_bribery_45",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "life_bribery_46",
+      "type": "mainText",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "life_bribery_47",
+      "type": "mainText",
+      "text": "The first gives money to an official in order to gain an advantage over others, speed up the review of a case without lawful grounds, or obtain a decision to which the person is not entitled."
+    },
+    {
+      "id": "life_bribery_48",
+      "type": "mainText",
+      "text": "The second pays an official government fee or the established price of a permitted service that is the same for everyone and provided for by law."
+    },
+    {
+      "id": "life_bribery_49",
+      "type": "mainText",
+      "text": "Outwardly, in both cases, a person is handing over money."
+    },
+    {
+      "id": "life_bribery_50",
+      "type": "mainText",
+      "text": "However, before Allah there is a fundamental difference between these two actions."
+    },
+    {
+      "id": "life_bribery_51",
+      "type": "mainText",
+      "text": "In the first case, money is used to influence a decision unlawfully."
+    },
+    {
+      "id": "life_bribery_52",
+      "type": "mainText",
+      "text": "In the second case, a person pays for a lawful service or a mandatory established charge without purchasing an unjust advantage."
+    },
+    {
+      "id": "life_bribery_53",
+      "type": "mainText",
+      "text": "Therefore, Islam assesses not only the act of handing over money itself, but also the purpose, basis, and nature of the action being carried out."
+    },
+    {
+      "id": "life_bribery_54",
+      "type": "section",
+      "title": "Real-Life Examples"
+    },
+    {
+      "id": "life_bribery_55",
+      "type": "mainText",
+      "text": "A person refuses to offer money to an employee of a government institution in order to have a case processed unlawfully faster."
+    },
+    {
+      "id": "life_bribery_56",
+      "type": "mainText",
+      "text": "An official does not accept gifts from people whose affairs fall under the official’s authority."
+    },
+    {
+      "id": "life_bribery_57",
+      "type": "mainText",
+      "text": "A company participates in a tender by relying on the quality of its work and compliance with the rules, not on unlawful influence."
+    },
+    {
+      "id": "life_bribery_58",
+      "type": "mainText",
+      "text": "An employee fulfills assigned duties honestly and does not demand additional compensation for work that must already be performed as part of the job."
+    },
+    {
+      "id": "life_bribery_59",
+      "type": "mainText",
+      "text": "A citizen pays only officially established charges and obtains supporting documents."
+    },
+    {
+      "id": "life_bribery_60",
+      "type": "mainText",
+      "text": "If a person faces injustice and complex circumstances connected to defending a lawful right, that person consults a trustworthy and knowledgeable scholar and a qualified lawyer rather than independently making categorical judgments."
+    },
+    {
+      "id": "life_bribery_61",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "life_bribery_62",
+      "type": "commonMistake",
+      "text": "Calling a bribe “gratitude,” a “gift,” or “speeding up the process,” while believing that changing the name changes its true nature."
+    },
+    {
+      "id": "life_bribery_63",
+      "type": "commonMistake",
+      "text": "Offering money or gifts in order to obtain an unlawful advantage."
+    },
+    {
+      "id": "life_bribery_64",
+      "type": "commonMistake",
+      "text": "Accepting gifts connected to an official position or the performance of official duties."
+    },
+    {
+      "id": "life_bribery_65",
+      "type": "commonMistake",
+      "text": "Believing that a small amount does not matter."
+    },
+    {
+      "id": "life_bribery_66",
+      "type": "commonMistake",
+      "text": "Justifying prohibited actions by saying, “Everyone does it.”"
+    },
+    {
+      "id": "life_bribery_67",
+      "type": "commonMistake",
+      "text": "Confusing lawful payment for a permitted service with prohibited bribery."
+    },
+    {
+      "id": "life_bribery_68",
+      "type": "commonMistake",
+      "text": "Independently issuing categorical religious or legal judgments in complex cases involving the compelled defense of a right, government procedures, or legislation."
+    },
+    {
+      "id": "life_bribery_69",
+      "type": "section",
+      "title": "Check Yourself"
+    },
+    {
+      "id": "life_bribery_70",
+      "type": "questions",
+      "title": "Check Yourself",
+      "text": "Reflect on the following questions.",
+      "items": [
+        "Do I strive to achieve my goals only through permissible means?",
+        "Am I trying to obtain an advantage through money, gifts, or personal influence?",
+        "Do I accept gifts connected to my official responsibilities?",
+        "Do I justify prohibited actions because they have become common?",
+        "Do I distinguish between lawful payment and prohibited bribery?",
+        "Do I consult knowledgeable people when I face complex questions involving government procedures, the protection of rights, or legislation?"
+      ]
+    },
+    {
+      "id": "life_bribery_71",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "life_bribery_72",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "During this week, try to carry out the following actions.",
+      "items": [
+        "Review your professional and business relationships for possible conflicts of interest.",
+        "Reject every offer of unlawful compensation or unlawful advantage.",
+        "If you hold a position of responsibility, carefully assess whether gifts offered to you are connected to the performance of your official duties.",
+        "Use only lawful means of obtaining services and processing documents.",
+        "At the end of each day, ask yourself: “Did I violate anyone’s rights today for my own benefit?”",
+        "Ask Allah to grant you honesty, justice, pure earnings, and protection from injustice and from violating people’s rights."
+      ]
+    },
+    {
+      "id": "life_bribery_73",
+      "type": "section",
+      "title": "Brief Conclusion"
+    },
+    {
+      "id": "life_bribery_74",
+      "type": "summary",
+      "title": "Brief Conclusion",
+      "text": "Remember:",
+      "items": [
+        "Bribery is one of the major sins and destroys justice.",
+        "Prohibited bribery must be distinguished from lawful payment for a permitted service, officially established charges, and other permitted forms of compensation.",
+        "Gifts connected to an official’s position present a serious danger and may fall under the prohibition.",
+        "A Muslim must pursue lawful rights only through permissible means and must not violate the rights of others.",
+        "Honesty, justice, and refusal to exert unlawful influence contribute to the purity of one’s wealth and the preservation of trust between people.",
+        "The general principles are justice, integrity, respect for people’s rights, and conscientious fulfillment of entrusted duties.",
+        "Complex questions involving the compelled defense of a lawful right, government procedures, commercial relationships, official responsibilities, legislation, and legal disputes require consultation with a trustworthy and knowledgeable scholar and an appropriately qualified lawyer."
+      ]
+    }
+  ]
+}

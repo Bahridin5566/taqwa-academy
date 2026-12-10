@@ -1,0 +1,239 @@
+{
+  "lessonId": "topic_life_online_words",
+  "title": "Responsibility for Words on the Internet",
+  "subtitle": "Responsible communication on the internet protects people's honor, strengthens trust, reduces conflicts, and helps people use modern technology for good.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_online_words_1",
+      "type": "section",
+      "title": "Responsibility for Words on the Internet"
+    },
+    {
+      "id": "life_online_words_2",
+      "type": "mainText",
+      "text": "Many people think that messages, comments, and posts on the internet are less significant than words spoken in person. Others justify rudeness, gossip, slander, revealing other people's secrets, or insults by hiding behind anonymity. However, Islam teaches that a person is accountable for every spoken and written word, whether it is said aloud or published in digital form."
+    },
+    {
+      "id": "life_online_words_3",
+      "type": "mainText",
+      "text": "The solution is to write only what is true and beneficial, avoid spreading rumors, refrain from forwarding unverified information or someone else's private information, avoid insulting people, and remember that a digital record does not remove one's responsibility before Allah."
+    },
+    {
+      "id": "life_online_words_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_online_words_5",
+      "type": "introduction",
+      "text": "Responsible communication on the internet protects people's honor, strengthens trust, reduces conflicts, and helps people use modern technology for good."
+    },
+    {
+      "id": "life_online_words_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_online_words_7",
+      "type": "mainText",
+      "text": "A believer is just as responsible for their words on the internet as for the words they speak in everyday life."
+    },
+    {
+      "id": "life_online_words_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_online_words_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Not a word does a person utter except that with him is an observer, ready to record.\"\nSurah Qaf, 50:18.",
+      "_closed": true
+    },
+    {
+      "id": "life_online_words_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...Do not pursue that of which you have no knowledge...\"\nSurah Al-Isra', 17:36.",
+      "_closed": true
+    },
+    {
+      "id": "life_online_words_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...Do not backbite one another...\"\nSurah Al-Hujurat, 49:12.",
+      "_closed": true
+    },
+    {
+      "id": "life_online_words_12",
+      "type": "mainText",
+      "text": "These verses remind us that every word is recorded, forbid the spread of unverified information, and warn against backbiting."
+    },
+    {
+      "id": "life_online_words_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_online_words_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"Whoever believes in Allah and the Last Day should speak what is good or remain silent.\"\nSahih al-Bukhari (6018); Sahih Muslim (47).",
+      "_closed": true
+    },
+    {
+      "id": "life_online_words_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"Indeed, a person may utter a word without considering its significance, because of which he will fall into the Fire farther than the distance between the east and the west.\"\nSahih al-Bukhari (6478); Sahih Muslim (2988).",
+      "_closed": true
+    },
+    {
+      "id": "life_online_words_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_online_words_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that the tongue can bring both great good and great harm. They were careful with their words, avoided backbiting, false accusations, and revealing information that could harm others."
+    },
+    {
+      "id": "life_online_words_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_online_words_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained, while commenting on the hadiths about a person's words, that even a word to which a person gives little importance may lead to grave consequences. Ibn Hajar al-Asqalani emphasized the necessity of guarding the tongue from everything prohibited and doubtful. See: Sharh Sahih Muslim, commentary on Hadiths no. 47 and no. 2988; Fath al-Bari, commentary on Hadiths no. 6018 and no. 6478."
+    },
+    {
+      "id": "life_online_words_20",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_online_words_21",
+      "type": "mainText",
+      "text": "The internet does not change Islamic rulings. A comment, message, post, forwarded message, or anonymous publication still represents a person's own words. It is not permissible to spread gossip, slander, insults, other people's secrets, or unverified information simply because it happens through a screen."
+    },
+    {
+      "id": "life_online_words_22",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_online_words_23",
+      "type": "mainText",
+      "text": "A person verifies information before forwarding it. A user refuses to participate in an online discussion where another person is being humiliated. A moderator removes insulting comments. A friend does not publish private correspondence without the permission of the other participant."
+    },
+    {
+      "id": "life_online_words_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_online_words_25",
+      "type": "commonMistake",
+      "text": "Believing that anonymity removes accountability."
+    },
+    {
+      "id": "life_online_words_26",
+      "type": "commonMistake",
+      "text": "Forwarding unverified messages and rumors."
+    },
+    {
+      "id": "life_online_words_27",
+      "type": "commonMistake",
+      "text": "Insulting people in comments."
+    },
+    {
+      "id": "life_online_words_28",
+      "type": "commonMistake",
+      "text": "Publishing someone else's photographs, private correspondence, or personal information without permission."
+    },
+    {
+      "id": "life_online_words_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_online_words_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I verify information before publishing or forwarding it?"
+      ]
+    },
+    {
+      "id": "life_online_words_31",
+      "type": "section",
+      "title": "Do my comments bring benefit or cause harm?"
+    },
+    {
+      "id": "life_online_words_32",
+      "type": "mainText",
+      "text": "Do I respect a person's honor, dignity, and right to keep their private matters confidential?"
+    },
+    {
+      "id": "life_online_words_33",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_online_words_34",
+      "type": "mainText",
+      "text": "✔ Before publishing anything, ask yourself: Will this bring benefit?"
+    },
+    {
+      "id": "life_online_words_35",
+      "type": "mainText",
+      "text": "✔ Do not forward messages unless you are confident they are authentic."
+    },
+    {
+      "id": "life_online_words_36",
+      "type": "mainText",
+      "text": "✔ Remove from your pages anything that may harm or offend others."
+    },
+    {
+      "id": "life_online_words_37",
+      "type": "mainText",
+      "text": "✔ Use the internet for kind words, beneficial knowledge, and reminders of goodness."
+    },
+    {
+      "id": "life_online_words_38",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_online_words_39",
+      "type": "mainText",
+      "text": "Islam holds every person accountable for every word, whether spoken aloud or published on the internet. A believer avoids gossip, slander, insults, revealing other people's secrets, and irresponsible forwarding of information, knowing that a digital record does not free them from accountability before Allah."
+    }
+  ]
+}

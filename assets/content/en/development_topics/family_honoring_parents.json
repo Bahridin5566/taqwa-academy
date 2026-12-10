@@ -1,0 +1,668 @@
+{
+  "lessonId": "topic_family_honoring_parents",
+  "title": "Honoring Parents",
+  "subtitle": "Among the greatest blessings Allah grants a person, after the blessing of life itself, are one’s parents. Through them, Allah made possible our coming into this world, our upbringing, our care, and our growth into adulthood. Even if parents are imperfect human beings, the very fact that they are one’s parents remains a great blessing from Allah for which a person should be grateful.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-20"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "family_honoring_parents_1",
+      "type": "section",
+      "title": "Honoring Parents"
+    },
+    {
+      "id": "family_honoring_parents_2",
+      "type": "section",
+      "title": "Introduction"
+    },
+    {
+      "id": "family_honoring_parents_3",
+      "type": "introduction",
+      "text": "Among the greatest blessings Allah grants a person, after the blessing of life itself, are one’s parents. Through them, Allah made possible our coming into this world, our upbringing, our care, and our growth into adulthood. Even if parents are imperfect human beings, the very fact that they are one’s parents remains a great blessing from Allah for which a person should be grateful."
+    },
+    {
+      "id": "family_honoring_parents_4",
+      "type": "introduction",
+      "text": "Today, many families face serious trials. Some children forget their parents once they become independent. Others reduce their relationship with them to financial support, while neglecting kind words, respect, and attention. There are also opposite situations in which parents act unjustly, hurt their children, or demand something contrary to the religion. It is therefore important to understand what honoring parents means in Islam and where its boundaries lie."
+    },
+    {
+      "id": "family_honoring_parents_5",
+      "type": "introduction",
+      "text": "Islam teaches two great principles at the same time: profound respect for parents and absolute obedience to Allah alone. These two principles do not contradict one another; rather, they complement one another."
+    },
+    {
+      "id": "family_honoring_parents_6",
+      "type": "section",
+      "title": "The Meaning of the Topic and Its Boundaries"
+    },
+    {
+      "id": "family_honoring_parents_7",
+      "type": "mainText",
+      "text": "Honoring parents, or birr al-walidayn, means sincerely striving to treat them with respect, kindness, gratitude, gentleness, patience, and care for the sake of Allah’s pleasure."
+    },
+    {
+      "id": "family_honoring_parents_8",
+      "type": "mainText",
+      "text": "This is shown not only in words, but also in actions:"
+    },
+    {
+      "id": "family_honoring_parents_9",
+      "type": "mainText",
+      "text": "speaking to them respectfully;"
+    },
+    {
+      "id": "family_honoring_parents_10",
+      "type": "mainText",
+      "text": "helping them with their needs;"
+    },
+    {
+      "id": "family_honoring_parents_11",
+      "type": "mainText",
+      "text": "caring for them in old age;"
+    },
+    {
+      "id": "family_honoring_parents_12",
+      "type": "mainText",
+      "text": "showing gratitude for their efforts;"
+    },
+    {
+      "id": "family_honoring_parents_13",
+      "type": "mainText",
+      "text": "making du‘a for them;"
+    },
+    {
+      "id": "family_honoring_parents_14",
+      "type": "mainText",
+      "text": "maintaining family ties they valued;"
+    },
+    {
+      "id": "family_honoring_parents_15",
+      "type": "mainText",
+      "text": "avoiding anything that causes them unnecessary pain."
+    },
+    {
+      "id": "family_honoring_parents_16",
+      "type": "mainText",
+      "text": "However, honoring parents does not mean that a person must commit sin for their sake or accept injustice, violence, or the violation of rights established by Allah. If parents command disobedience to Allah, a Muslim does not obey them in that matter, but continues to treat them respectfully and kindly as far as possible."
+    },
+    {
+      "id": "family_honoring_parents_17",
+      "type": "mainText",
+      "text": "Honoring parents also does not require a person to endure threats to life, severe abuse, or other dangerous situations. In such cases, respect should be maintained, but help should also be sought from a trustworthy scholar and an appropriately qualified professional when the matter concerns safety, health, mental well-being, or legal protection."
+    },
+    {
+      "id": "family_honoring_parents_18",
+      "type": "section",
+      "title": "Why This Matters"
+    },
+    {
+      "id": "family_honoring_parents_19",
+      "type": "introduction",
+      "text": "After commanding worship of Allah alone, the Qur’an repeatedly mentions kindness to parents immediately afterward. This close connection shows their exceptional status in Islam."
+    },
+    {
+      "id": "family_honoring_parents_20",
+      "type": "introduction",
+      "text": "A person’s treatment of parents is one of the most important expressions of gratitude to Allah. A grateful servant gives thanks not only to the Creator, but also to the people through whom Allah delivered His blessings."
+    },
+    {
+      "id": "family_honoring_parents_21",
+      "type": "introduction",
+      "text": "Honoring parents purifies the heart from arrogance, ingratitude, and harshness. It develops humility, patience, mercy, and the ability to appreciate the good done by others."
+    },
+    {
+      "id": "family_honoring_parents_22",
+      "type": "introduction",
+      "text": "The way children treat their parents also affects the atmosphere of the entire family. When younger generations see respect shown to elders, trust, love, and mutual support between generations grow stronger. When parents become elderly and weak, that is often when a child’s true gratitude appears for the years of care they once received."
+    },
+    {
+      "id": "family_honoring_parents_23",
+      "type": "section",
+      "title": "What the Qur’an Says"
+    },
+    {
+      "id": "family_honoring_parents_24",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“Your Lord has decreed that you worship none but Him, and that you show kindness to parents. If one or both of them reach old age in your care, do not even say ‘uff’ to them, nor rebuke them, but speak to them with honorable words. And lower to them the wing of humility out of mercy, and say, ‘My Lord, have mercy upon them, as they raised me when I was small.’”\n(Surah Al-Isra, 17:23–24)",
+      "_closed": true
+    },
+    {
+      "id": "family_honoring_parents_25",
+      "type": "mainText",
+      "text": "These verses are among the most comprehensive teachings concerning the treatment of parents. Allah forbids not only harshness and insult, but even the slightest expression of irritation. Instead, He commands gentle speech, humility, and sincere, continuous du‘a for one’s parents."
+    },
+    {
+      "id": "family_honoring_parents_26",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“We have commanded man to show kindness to his parents. His mother carried him in weakness upon weakness, and his weaning is in two years. Be grateful to Me and to your parents. To Me is the final return.”\n(Surah Luqman, 31:14)",
+      "_closed": true
+    },
+    {
+      "id": "family_honoring_parents_27",
+      "type": "mainText",
+      "text": "This verse reminds a person of the immense hardship especially endured by the mother. Gratitude to parents, therefore, should not be merely formal. It should be expressed through respect, care, and good deeds."
+    },
+    {
+      "id": "family_honoring_parents_28",
+      "type": "quranEvidence",
+      "text": "At the same time, Allah establishes an important boundary:\n“But if they strive to make you associate with Me that of which you have no knowledge, then do not obey them, but keep their company in this world with kindness.”\n(Surah Luqman, 31:15)",
+      "_closed": true
+    },
+    {
+      "id": "family_honoring_parents_29",
+      "type": "mainText",
+      "text": "Even if parents call a person to shirk or another act of disobedience to Allah, a Muslim does not obey them in that matter. However, refusal must not turn into harshness, humiliation, or the abandonment of respectful treatment. Islam preserves loyalty to Allah while also requiring good character toward parents."
+    },
+    {
+      "id": "family_honoring_parents_30",
+      "type": "section",
+      "title": "What the Authentic Sunnah Says"
+    },
+    {
+      "id": "family_honoring_parents_31",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ was asked:\n“Which deed is most beloved to Allah?”\nHe replied:\n“Prayer performed at its appointed time.”\nHe was asked:\n“Then what?”\nHe said:\n“Honoring one’s parents.”\nHe was then asked:\n“Then what?”\nHe replied:\n“Striving in the path of Allah.”\n(Sahih al-Bukhari, no. 527; Sahih Muslim, no. 85)",
+      "_closed": true
+    },
+    {
+      "id": "family_honoring_parents_32",
+      "type": "mainText",
+      "text": "This hadith shows the immense rank of honoring parents. Immediately after the most important obligation of prayer, the Prophet ﷺ mentioned good treatment of parents."
+    },
+    {
+      "id": "family_honoring_parents_33",
+      "type": "hadithEvidence",
+      "text": "In another hadith, the Messenger of Allah ﷺ said:\n“May he be humiliated, may he be humiliated, may he be humiliated—the one who finds one or both of his parents in old age, yet does not enter Paradise through them.”\n(Sahih Muslim, no. 2551)",
+      "_closed": true
+    },
+    {
+      "id": "family_honoring_parents_34",
+      "type": "mainText",
+      "text": "The old age of parents is not only a trial. It is also an opportunity to draw near to Allah’s pleasure through patient care, respect, and service."
+    },
+    {
+      "id": "family_honoring_parents_35",
+      "type": "hadithEvidence",
+      "text": "A man also came to the Prophet ﷺ seeking permission to take part in jihad. The Messenger of Allah ﷺ asked him:\n“Are your parents alive?”\nHe replied:\n“Yes.”\nThe Prophet ﷺ then said:\n“Then strive in serving them.”\n(Sahih al-Bukhari, no. 3004; Sahih Muslim, no. 2549)",
+      "_closed": true
+    },
+    {
+      "id": "family_honoring_parents_36",
+      "type": "mainText",
+      "text": "This hadith shows that, in the appropriate circumstances, caring for parents may carry such great importance that it is given priority over some other great acts of worship."
+    },
+    {
+      "id": "family_honoring_parents_37",
+      "type": "mainText",
+      "text": "All of these teachings make it clear that honoring parents is not merely a good custom or a sign of good upbringing. It is a great act of worship for Allah that requires sincerity, patience, gratitude, and consistent good treatment within the limits established by the Shari‘ah."
+    },
+    {
+      "id": "family_honoring_parents_38",
+      "type": "section",
+      "title": "The Approach of the Messenger of Allah ﷺ, His Family, and the Companions"
+    },
+    {
+      "id": "family_honoring_parents_39",
+      "type": "mainText",
+      "text": "The Messenger of Allah ﷺ taught honoring parents not merely as outward etiquette, but as continuous goodness expressed through attention, help, patience, maintaining ties, and gentle treatment."
+    },
+    {
+      "id": "family_honoring_parents_40",
+      "type": "mainText",
+      "text": "When Asma bint Abu Bakr رضي الله عنها asked about her mother, who was still a polytheist and had come to visit her, the Prophet ﷺ instructed her to maintain ties with her mother and treat her kindly. This shows that a difference in religion does not, by itself, remove the duty of good treatment toward parents. They are not obeyed in disbelief or sin, but family ties, justice, and good character must still be maintained. (Sahih al-Bukhari, no. 2620; Sahih Muslim, no. 1003)"
+    },
+    {
+      "id": "family_honoring_parents_41",
+      "type": "mainText",
+      "text": "Abu Hurayrah رضي الله عنه used to invite his mother to Islam. One day, he heard from her words that caused him deep pain. He did not respond by insulting her or seeking revenge. Instead, he went to the Messenger of Allah ﷺ and asked him to pray for her guidance. The Prophet ﷺ asked Allah to guide her, and she later accepted Islam. This authentic report teaches that even during severe disagreement, a person should restrain the tongue from insult, make du‘a to Allah, and seek lawful ways to improve the situation. (Sahih Muslim, no. 2491)"
+    },
+    {
+      "id": "family_honoring_parents_42",
+      "type": "mainText",
+      "text": "The Messenger of Allah ﷺ gave special emphasis to the mother’s right. When he was asked who was most deserving of a person’s best companionship, he named the mother three times, then the father, and then the nearest relatives. This is because of the particular burden of pregnancy, childbirth, breastfeeding, sleepless nights, and care that a mother usually bears. However, this hadith does not diminish the father’s right: after mentioning the mother, the Prophet ﷺ clearly mentioned the father. (Sahih al-Bukhari, no. 5971; Sahih Muslim, no. 2548)"
+    },
+    {
+      "id": "family_honoring_parents_43",
+      "type": "mainText",
+      "text": "When a man wanted to travel for migration and jihad, hoping for Allah’s reward, the Prophet ﷺ asked whether his parents were still alive. When he learned that they were, he instructed the man to return and treat them well. This shows that a person may search for great deeds far away while neglecting a duty close at hand. Sometimes true worship is not a highly visible act, but the daily care of an elderly father or an exhausted mother. (Sahih Muslim, no. 2549)"
+    },
+    {
+      "id": "family_honoring_parents_44",
+      "type": "mainText",
+      "text": "The way of the Companions was based on combining firmness in faith with gentleness in family relations. They did not consider honoring parents to be permission to commit sin, but neither did they use religious or other disagreements as an excuse for harshness, arrogance, or cutting family ties."
+    },
+    {
+      "id": "family_honoring_parents_45",
+      "type": "section",
+      "title": "Verified Scholarly Explanation"
+    },
+    {
+      "id": "family_honoring_parents_46",
+      "type": "mainText",
+      "text": "Scholars have explained that honoring parents includes every form of goodness recognized by the Shari‘ah and suited to their status and real needs: gentle speech, financial support when needed, personal involvement, care during illness and old age, protecting their dignity, and showing patience with the difficulties of their temperament."
+    },
+    {
+      "id": "family_honoring_parents_47",
+      "type": "mainText",
+      "text": "Honoring them is not limited to carrying out explicit requests. Sometimes parents are too embarrassed to ask for anything even when they are struggling. An attentive son or daughter therefore notices their needs without waiting to be asked: medicine, food, repairs, transport to a doctor, relief from loneliness, or the need for a calm conversation."
+    },
+    {
+      "id": "family_honoring_parents_48",
+      "type": "mainText",
+      "text": "At the same time, obedience to parents is not absolute. Absolute obedience belongs to Allah alone. Parents are obeyed in lawful and reasonable matters, especially when their request benefits them and does not cause unjust harm to the child or to others."
+    },
+    {
+      "id": "family_honoring_parents_49",
+      "type": "mainText",
+      "text": "If parents demand that a child abandon an obligatory act of worship, commit something forbidden, take part in deception, end a lawful marriage without a just reason, seize another person’s wealth, or harm someone, it is not permissible to obey such a demand. However, the refusal should remain as calm and respectful as possible."
+    },
+    {
+      "id": "family_honoring_parents_50",
+      "type": "mainText",
+      "text": "Not every request from parents automatically becomes a religious obligation. The content and purpose of the request, the child’s ability, and the consequences for the spouse, children, health, property, and other responsibilities must all be considered. Complex situations cannot always be resolved through emotion or general statements. Sometimes a detailed ruling is needed from a trustworthy scholar who has heard all the circumstances."
+    },
+    {
+      "id": "family_honoring_parents_51",
+      "type": "mainText",
+      "text": "It is also necessary to distinguish respect from uncontrolled obedience. Islam does not allow parents to insult their child’s spouse, destroy the family of an adult child, take the child’s property, control every part of the child’s life, or use guilt as a constant means of pressure. The rights of parents are immense, but they do not turn injustice into justice or what is forbidden into something lawful."
+    },
+    {
+      "id": "family_honoring_parents_52",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "family_honoring_parents_53",
+      "type": "mainText",
+      "text": "Honoring parents means remembering that the strength you have today came after the weakness they endured for you, and that their weakness often begins when you yourself have become strong."
+    },
+    {
+      "id": "family_honoring_parents_54",
+      "type": "mainText",
+      "text": "When you were a child, they repeated the same things to you many times, endured your crying, illness, mistakes, and dependence. When they become elderly, they may become slower, forgetful, anxious, easily irritated, or repeat the same questions. Respect means not treating them as a burden and not humiliating them for their weakness."
+    },
+    {
+      "id": "family_honoring_parents_55",
+      "type": "mainText",
+      "text": "But respect does not mean abandoning conscience, reason, and responsibility. A person may say to a father or mother: “I love and respect you, but I cannot do what Allah has forbidden or what would cause unjust harm.” If such a refusal is free from harshness and arrogance, it is not disrespect."
+    },
+    {
+      "id": "family_honoring_parents_56",
+      "type": "mainText",
+      "text": "Sometimes a person thinks, “I give them money, so I have fulfilled my duty.” Yet a phone call, a visit, a patient conversation, or the feeling of not having been forgotten may matter more to parents than money."
+    },
+    {
+      "id": "family_honoring_parents_57",
+      "type": "mainText",
+      "text": "Another person says, “My parents made many mistakes, so I owe them nothing.” Their mistakes may have been serious, and the child’s pain must not be denied. But protection from harm must be distinguished from revenge. It is possible to set necessary boundaries, refuse to support dangerous behavior, and still preserve whatever lawful kindness and respect remain possible."
+    },
+    {
+      "id": "family_honoring_parents_58",
+      "type": "section",
+      "title": "Realistic Family Examples"
+    },
+    {
+      "id": "family_honoring_parents_59",
+      "type": "section",
+      "title": "Elderly Parents Repeat the Same Thing Again and Again"
+    },
+    {
+      "id": "family_honoring_parents_60",
+      "type": "mainText",
+      "text": "A son comes home tired from work. His father once again tells a story the son has already heard many times. The son snaps:"
+    },
+    {
+      "id": "family_honoring_parents_61",
+      "type": "mainText",
+      "text": "“I’ve heard this a hundred times. How long are you going to keep repeating it?”"
+    },
+    {
+      "id": "family_honoring_parents_62",
+      "type": "mainText",
+      "text": "The problem is not that the son is tired. His tiredness is real. The problem is that he turned his exhaustion into humiliation of his father."
+    },
+    {
+      "id": "family_honoring_parents_63",
+      "type": "mainText",
+      "text": "A better response would be to listen calmly, change the subject gently, or say respectfully:"
+    },
+    {
+      "id": "family_honoring_parents_64",
+      "type": "mainText",
+      "text": "“Father, I am very tired today. Let me rest for a while, and then we can talk calmly.”"
+    },
+    {
+      "id": "family_honoring_parents_65",
+      "type": "mainText",
+      "text": "Respect does not require endless energy. It requires avoiding unnecessary hurt."
+    },
+    {
+      "id": "family_honoring_parents_66",
+      "type": "section",
+      "title": "Parents Need Help but Are Too Embarrassed to Ask"
+    },
+    {
+      "id": "family_honoring_parents_67",
+      "type": "mainText",
+      "text": "A mother lives alone and says that everything is fine. Her daughter occasionally sends money, but months pass without asking about her health or daily needs."
+    },
+    {
+      "id": "family_honoring_parents_68",
+      "type": "mainText",
+      "text": "Financial support is beneficial, but it does not replace personal involvement. The mother may not want to complain or feel like a burden."
+    },
+    {
+      "id": "family_honoring_parents_69",
+      "type": "mainText",
+      "text": "The better approach is not to wait for a request, but to ask regularly:"
+    },
+    {
+      "id": "family_honoring_parents_70",
+      "type": "mainText",
+      "text": "“What is difficult for you to manage on your own right now? Do you need medicine, someone to go with you to the doctor, or help around the house?”"
+    },
+    {
+      "id": "family_honoring_parents_71",
+      "type": "section",
+      "title": "Parents Demand That a Child Abandon a Lawful Decision"
+    },
+    {
+      "id": "family_honoring_parents_72",
+      "type": "mainText",
+      "text": "An adult son chooses a lawful profession or wants to move elsewhere for work. His parents oppose the decision only because it does not fit family custom or the expectations of relatives."
+    },
+    {
+      "id": "family_honoring_parents_73",
+      "type": "mainText",
+      "text": "The son should not humiliate them by saying, “It is my life; your opinion means nothing.” But parental displeasure does not automatically make a lawful decision forbidden."
+    },
+    {
+      "id": "family_honoring_parents_74",
+      "type": "mainText",
+      "text": "He should listen to their concerns, consider whether there is real benefit in what they say, explain his plan, accept sound advice, and try to reduce their anxiety. If the matter is complex and involves religious duties or serious rights, he should consult a trustworthy scholar."
+    },
+    {
+      "id": "family_honoring_parents_75",
+      "type": "section",
+      "title": "A Father or Mother Demands Participation in Sin"
+    },
+    {
+      "id": "family_honoring_parents_76",
+      "type": "mainText",
+      "text": "A father asks his son to conceal fraud in documents, give false testimony, or help take another person’s property."
+    },
+    {
+      "id": "family_honoring_parents_77",
+      "type": "mainText",
+      "text": "The son has no right to obey. But he should not respond with insult."
+    },
+    {
+      "id": "family_honoring_parents_78",
+      "type": "mainText",
+      "text": "He may say:"
+    },
+    {
+      "id": "family_honoring_parents_79",
+      "type": "mainText",
+      "text": "“I respect you and am ready to help in what is lawful, but I cannot take part in this because it is a sin and a violation of another person’s rights.”"
+    },
+    {
+      "id": "family_honoring_parents_80",
+      "type": "mainText",
+      "text": "He can then offer a lawful way to solve the problem."
+    },
+    {
+      "id": "family_honoring_parents_81",
+      "type": "section",
+      "title": "There Is Constant Conflict Between a Mother and Her Son’s Wife"
+    },
+    {
+      "id": "family_honoring_parents_82",
+      "type": "mainText",
+      "text": "A mother demands that her son always take her side, even when she unjustly insults his wife. The wife demands that he cut off all contact with his mother."
+    },
+    {
+      "id": "family_honoring_parents_83",
+      "type": "mainText",
+      "text": "If the son blindly sides with either one, he may wrong the other. Respect for his mother does not permit him to allow his wife to be insulted. Defending his wife does not permit him to speak harshly to his mother or cut family ties without necessity."
+    },
+    {
+      "id": "family_honoring_parents_84",
+      "type": "mainText",
+      "text": "The solution is to stop insults clearly, refuse to let either side speak badly about the other in their absence, separate living arrangements or forms of contact when necessary, and establish calm rules for communication. In a severe conflict, it may be helpful to involve a fair mediator, a qualified family professional, and a trustworthy scholar."
+    },
+    {
+      "id": "family_honoring_parents_85",
+      "type": "section",
+      "title": "A Father or Mother Behaves Aggressively or Abusively"
+    },
+    {
+      "id": "family_honoring_parents_86",
+      "type": "mainText",
+      "text": "A family may face threats, physical violence, severe emotional pressure, addiction, or dangerous behavior. A person who is being harmed cannot be required to remain in danger under the pretext of honoring parents."
+    },
+    {
+      "id": "family_honoring_parents_87",
+      "type": "mainText",
+      "text": "In such a situation, it may be permissible and sometimes necessary to create distance, limit contact, avoid being alone with an aggressive person, and seek protection. Depending on the nature of the threat, help should be sought from a trustworthy scholar, law enforcement, social services, a doctor, or a mental-health professional."
+    },
+    {
+      "id": "family_honoring_parents_88",
+      "type": "mainText",
+      "text": "Even when boundaries are set, the purpose should not be revenge or humiliation. The goal is to stop harm and preserve justice."
+    },
+    {
+      "id": "family_honoring_parents_89",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "family_honoring_parents_90",
+      "type": "section",
+      "title": "Thinking Money Replaces Everything"
+    },
+    {
+      "id": "family_honoring_parents_91",
+      "type": "mainText",
+      "text": "A person pays the parents’ expenses but speaks harshly to them, rarely visits, and does not ask about their condition. Financial support is only one part of honoring them."
+    },
+    {
+      "id": "family_honoring_parents_92",
+      "type": "section",
+      "title": "Being Polite to Strangers but Harsh with Parents"
+    },
+    {
+      "id": "family_honoring_parents_93",
+      "type": "mainText",
+      "text": "Some people are patient with employers, clients, and friends, yet raise their voices at home toward their father or mother. This shows that the problem is not always a lack of self-control, but sometimes whom a person considers safe to hurt."
+    },
+    {
+      "id": "family_honoring_parents_94",
+      "type": "section",
+      "title": "Reminding Parents of Every Favor"
+    },
+    {
+      "id": "family_honoring_parents_95",
+      "type": "mainText",
+      "text": "Statements such as “I support you,” “You would not manage without me,” or “Look at how much I have done for you” break their dignity and may damage the sincerity of the good deed."
+    },
+    {
+      "id": "family_honoring_parents_96",
+      "type": "section",
+      "title": "Expecting One’s Spouse to Fulfill Every Duty Toward One’s Parents"
+    },
+    {
+      "id": "family_honoring_parents_97",
+      "type": "mainText",
+      "text": "A son is personally responsible for honoring his own parents. He should not place all their care upon his wife and then accuse her of disrespect. Her voluntary help is an act of goodness, but coercion and humiliation are not permissible."
+    },
+    {
+      "id": "family_honoring_parents_98",
+      "type": "mainText",
+      "text": "Likewise, a woman should not make her husband the only means of maintaining ties with her own parents if she herself is able to give attention and help."
+    },
+    {
+      "id": "family_honoring_parents_99",
+      "type": "section",
+      "title": "Obeying in Sin Out of Fear of Being Accused"
+    },
+    {
+      "id": "family_honoring_parents_100",
+      "type": "mainText",
+      "text": "Some people fear that any refusal to a father or mother is automatically disrespect. But family pressure does not make what is forbidden lawful."
+    },
+    {
+      "id": "family_honoring_parents_101",
+      "type": "section",
+      "title": "Turning Boundaries into Revenge"
+    },
+    {
+      "id": "family_honoring_parents_102",
+      "type": "mainText",
+      "text": "A person may need distance for protection from harm, but then turns it into a way of punishing parents through silence, withholding necessary help, or humiliating them before relatives. Safe boundaries should stop harm, not become revenge."
+    },
+    {
+      "id": "family_honoring_parents_103",
+      "type": "section",
+      "title": "Treating Every Parental Suggestion as Interference"
+    },
+    {
+      "id": "family_honoring_parents_104",
+      "type": "mainText",
+      "text": "Some adult children reject even wise advice simply to prove independence. Maturity is not automatic opposition, but the ability to distinguish calmly between useful advice and unjust pressure."
+    },
+    {
+      "id": "family_honoring_parents_105",
+      "type": "section",
+      "title": "Comparing Parents with Others"
+    },
+    {
+      "id": "family_honoring_parents_106",
+      "type": "mainText",
+      "text": "Statements such as “Other people’s parents are better” or “You never did anything for me” can cause deep pain. Even where there were real failures in the past, they should be addressed honestly without humiliating comparisons."
+    },
+    {
+      "id": "family_honoring_parents_107",
+      "type": "section",
+      "title": "Delaying Kindness Until Parents Become Old"
+    },
+    {
+      "id": "family_honoring_parents_108",
+      "type": "mainText",
+      "text": "Some people begin paying attention only after serious illness appears. But the opportunity to talk, apologize, serve, and bring joy may disappear unexpectedly."
+    },
+    {
+      "id": "family_honoring_parents_109",
+      "type": "section",
+      "title": "Self-Check"
+    },
+    {
+      "id": "family_honoring_parents_110",
+      "type": "questions",
+      "title": "Self-Check",
+      "items": [
+        "Do I speak to my parents in the same respectful tone I use with someone whose opinion matters to me?",
+        "Do I show displeasure through sighing, harsh gestures, dismissive silence, or mockery?",
+        "Do I know what my parents genuinely need right now?",
+        "Do I help before they are forced to ask?",
+        "Do I remind them of the money I have given or the services I have provided?",
+        "Do I use old grievances to justify ongoing harshness?",
+        "Can I refuse a sinful request calmly, without insult or arrogance?",
+        "Do I prevent my parents from unjustly interfering with the rights of my spouse, children, or others?",
+        "Do I hide selfishness and unwillingness to help behind the language of personal boundaries?",
+        "Do I endure dangerous abuse under the name of respect when professional intervention is needed?",
+        "Do I make du‘a for my parents both in their presence and absence?"
+      ]
+    },
+    {
+      "id": "family_honoring_parents_111",
+      "type": "section",
+      "title": "If my parents have died, do I remember them in du‘a and maintain lawful family ties?"
+    },
+    {
+      "id": "family_honoring_parents_112",
+      "type": "section",
+      "title": "One-Week Practice"
+    },
+    {
+      "id": "family_honoring_parents_113",
+      "type": "practice",
+      "title": "One-Week Practice",
+      "text": "During this week, try to complete the following practices.",
+      "items": [
+        "Make sincere du‘a for your parents every day: “My Lord, have mercy upon them, as they raised me when I was small.” (Surah Al-Isra, 17:24)",
+        "Call or visit your parents not only to solve a problem, but simply to talk and show attention.",
+        "Ask them one direct question: “What can I do for you this week?”",
+        "Complete one useful request you have been postponing, provided it is lawful and within your ability.",
+        "For one day, pay special attention to your voice, facial expressions, and gestures when speaking with them.",
+        "Remember one specific kindness your father showed you and one specific kindness your mother showed you. Thank Allah for both and, if possible, tell them as well.",
+        "If there is tension between you, do not try to resolve the entire history of the relationship in one conversation. Begin with one calm step: a greeting, a short call, an act of help, or refraining from a harsh reply.",
+        "If your parents demand something forbidden, prepare in advance a respectful way to refuse without argument or insult.",
+        "If the relationship involves violence, threats, severe addiction, or mental illness, do not remain alone with the problem. Seek help from a trustworthy scholar and an appropriately qualified professional.",
+        "At the end of each day, ask yourself: “Which of my actions today could have pleased my parents for the sake of Allah, and which could have caused them unnecessary pain?”"
+      ]
+    },
+    {
+      "id": "family_honoring_parents_114",
+      "type": "section",
+      "title": "Conclusion"
+    },
+    {
+      "id": "family_honoring_parents_115",
+      "type": "mainText",
+      "text": "Honoring and respecting parents is among the greatest expressions of faith and good character. It is tested not by beautiful words, but by daily conduct: one’s tone, patience, care, timely help, gratitude, and ability to preserve respect even during disagreement."
+    },
+    {
+      "id": "family_honoring_parents_116",
+      "type": "mainText",
+      "text": "Parents are not infallible. They may make mistakes, act unjustly, or choose wrongly. Islam does not command us to call evil good or to participate in sin. But it teaches that even refusal and the setting of boundaries must be based not on arrogance and revenge, but on taqwa, justice, and mercy."
+    },
+    {
+      "id": "family_honoring_parents_117",
+      "type": "mainText",
+      "text": "Sometimes respect means obeying a lawful request. Sometimes it means providing long-term care for a sick father or mother. Sometimes it means overlooking a harsh word. Sometimes it means calmly refusing sin. And sometimes it means creating safe distance, involving professionals, and preventing abuse from continuing."
+    },
+    {
+      "id": "family_honoring_parents_118",
+      "type": "mainText",
+      "text": "Every person is accountable before Allah for his or her own deeds. The mistakes of parents do not justify harshness from children, and the rights of parents do not justify injustice toward children."
+    },
+    {
+      "id": "family_honoring_parents_119",
+      "type": "mainText",
+      "text": "As long as parents are alive, there remains an opportunity to benefit them, apologize, repair the relationship, and earn Allah’s reward. After their death, there remain du‘a, righteous deeds, fulfilling lawful obligations, and maintaining family ties."
+    },
+    {
+      "id": "family_honoring_parents_120",
+      "type": "mainText",
+      "text": "May our relationship with our parents not be seen as a heavy social duty, but as conscious worship for Allah. And may our respect appear not only when it is easy, but especially when patience, humility, and purity of heart are required."
+    }
+  ]
+}

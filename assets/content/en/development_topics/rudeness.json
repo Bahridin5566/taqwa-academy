@@ -1,0 +1,510 @@
+{
+  "lessonId": "topic_character_rudeness",
+  "title": "Harshness",
+  "subtitle": "Harshness means hurting people with words and tone; a believer strives for gentleness and respectful speech.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al Imran 3:159; Al-Baqarah 2:83; Ta-Ha 20:44",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim; Sunan at-Tirmidhi",
+      "reference": "Muslim 2593; At-Tirmidhi 2002",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "rudeness_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "rudeness_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "rudeness_why_2",
+      "type": "introduction",
+      "text": "One constantly speaks harshly."
+    },
+    {
+      "id": "rudeness_why_3",
+      "type": "introduction",
+      "text": "He quickly raises his voice, interrupts others, humiliates people, uses offensive language, and believes that this demonstrates strength of character."
+    },
+    {
+      "id": "rudeness_why_4",
+      "type": "introduction",
+      "text": "People try to avoid interacting with him."
+    },
+    {
+      "id": "rudeness_why_5",
+      "type": "introduction",
+      "text": "Even when he is right, his harshness pushes people away and destroys relationships."
+    },
+    {
+      "id": "rudeness_why_6",
+      "type": "introduction",
+      "text": "The other person is also capable of being firm."
+    },
+    {
+      "id": "rudeness_why_7",
+      "type": "introduction",
+      "text": "However, he speaks calmly, respectfully, and politely."
+    },
+    {
+      "id": "rudeness_why_8",
+      "type": "introduction",
+      "text": "Even when he disagrees with others, he never humiliates them."
+    },
+    {
+      "id": "rudeness_why_9",
+      "type": "introduction",
+      "text": "His words are accepted more readily, people trust him, and his advice brings benefit."
+    },
+    {
+      "id": "rudeness_why_10",
+      "type": "introduction",
+      "text": "Which of these two people will people respect?"
+    },
+    {
+      "id": "rudeness_why_11",
+      "type": "introduction",
+      "text": "Which one is beloved to Allah?"
+    },
+    {
+      "id": "rudeness_why_12",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "rudeness_why_13",
+      "type": "introduction",
+      "text": "Gentleness and avoiding harshness are among the most beautiful qualities of a Muslim."
+    },
+    {
+      "id": "rudeness_why_14",
+      "type": "introduction",
+      "text": "They preserve families, strengthen friendships, help people accept the truth, and make society more compassionate."
+    },
+    {
+      "id": "rudeness_why_15",
+      "type": "introduction",
+      "text": "Harshness is not a sign of strength."
+    },
+    {
+      "id": "rudeness_why_16",
+      "type": "introduction",
+      "text": "More often, it is a sign of poor self-control, arrogance, or the inability to manage one's emotions."
+    },
+    {
+      "id": "rudeness_why_17",
+      "type": "introduction",
+      "text": "Even when a person speaks the truth, a harsh manner may rob that truth of its benefit."
+    },
+    {
+      "id": "rudeness_why_18",
+      "type": "introduction",
+      "text": "All of the Prophets were known for their gentleness and noble character."
+    },
+    {
+      "id": "rudeness_why_19",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "rudeness_why_20",
+      "type": "introduction",
+      "text": "He spoke to people calmly, respectfully, and patiently."
+    },
+    {
+      "id": "rudeness_why_21",
+      "type": "introduction",
+      "text": "Even with those who made mistakes or caused him harm, he often treated them with kindness and gentleness, hoping for their guidance and reform."
+    },
+    {
+      "id": "rudeness_why_22",
+      "type": "introduction",
+      "text": "That is why Islam teaches us not only to speak the truth, but also to present it in a beautiful, wise, and respectful manner."
+    },
+    {
+      "id": "rudeness_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what harshness means in Islam;",
+        "why Allah loves gentleness;",
+        "the difference between firmness and harshness;",
+        "how harshness destroys relationships;",
+        "how to develop politeness, respect, and gentleness."
+      ]
+    },
+    {
+      "id": "rudeness_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "rudeness_main_1",
+      "type": "mainText",
+      "text": "Harshness is the quality by which a person hurts others through his words, tone, or behavior, showing severity where wisdom and respect are required. A believer strives to avoid harshness, to show gentleness, and to speak the truth in a dignified manner, because gentleness beautifies every action and brings a person closer to the pleasure of Allah."
+    },
+    {
+      "id": "rudeness_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "rudeness_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"It was by the mercy of Allah that you were gentle with them. Had you been harsh and hard-hearted, they would surely have dispersed from around you.\"\nSurah Aal 'Imran, 3:159."
+    },
+    {
+      "id": "rudeness_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nEven the Messenger of Allah ﷺ was reminded by Allah of the importance of gentleness. Gentleness brings hearts together, while harshness drives people away—even when the truth is being spoken."
+    },
+    {
+      "id": "rudeness_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Speak kindly to people.\"\nSurah Al-Baqarah, 2:83."
+    },
+    {
+      "id": "rudeness_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah commands Muslims to choose kind, respectful, and beautiful words. This command applies to all people, not only to those we like."
+    },
+    {
+      "id": "rudeness_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah said to Musa and Harun عليهما السلام before sending them to Pharaoh:\n\"Speak to him with gentle speech. Perhaps he may take heed or become fearful.\"\nSurah Ta-Ha, 20:44."
+    },
+    {
+      "id": "rudeness_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nIf Allah commanded even Pharaoh to be addressed with gentle words, then a Muslim should be even more courteous and respectful toward other people."
+    },
+    {
+      "id": "rudeness_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "rudeness_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Aishah رضي الله عنها\nThe Messenger of Allah ﷺ said:\n\"Indeed, Allah is Gentle and loves gentleness. He grants through gentleness what He does not grant through harshness or anything else.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2593."
+    },
+    {
+      "id": "rudeness_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nAllah loves gentleness. Very often, a calm and kind approach achieves results that harshness and severity can never achieve."
+    },
+    {
+      "id": "rudeness_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Ad-Darda رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Nothing will be heavier on the believer's scale on the Day of Resurrection than good character. Indeed, Allah hates the one who is harsh and obscene in speech.\"\nNarrated by:\nImam At-Tirmidhi, Sunan, Hadith No. 2002 (*hasan sahih*)."
+    },
+    {
+      "id": "rudeness_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nHarshness and offensive speech are incompatible with the noble character of a Muslim. A believer should pay attention not only to what he says, but also to how he says it."
+    },
+    {
+      "id": "rudeness_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "rudeness_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"A believer is not harsh, insulting, or foul in speech.\"\nSource:\nThis meaning is found in works on Islamic ethics based on the teachings of the Companions."
+    },
+    {
+      "id": "rudeness_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that harshness is incompatible with the noble character of a Muslim. Even while defending the truth, a believer must preserve dignity, respect, and justice."
+    },
+    {
+      "id": "rudeness_companion_2",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Malik رضي الله عنه said:\n\"The Messenger of Allah ﷺ was never harsh, never used obscene language, and never raised his voice without necessity.\"\nThis meaning is confirmed by numerous authentic reports describing his life."
+    },
+    {
+      "id": "rudeness_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThrough his own example, the Messenger of Allah ﷺ showed that treating people with respect is part of perfect character. That is why people willingly listened to him and accepted his guidance."
+    },
+    {
+      "id": "rudeness_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "rudeness_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "rudeness_scholars_2",
+      "type": "quote",
+      "text": "\"Gentleness beautifies speech, makes the acceptance of truth easier, and achieves what cannot be achieved through harshness.\""
+    },
+    {
+      "id": "rudeness_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim* (commentary on the hadith: \"Indeed, Allah is Gentle and loves gentleness.\")"
+    },
+    {
+      "id": "rudeness_scholars_4",
+      "type": "mainText",
+      "text": "These words show that the goal of a Muslim is not merely to win an argument."
+    },
+    {
+      "id": "rudeness_scholars_5",
+      "type": "mainText",
+      "text": "Rather, the goal is to convey the truth in the best possible manner."
+    },
+    {
+      "id": "rudeness_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "rudeness_scholars_7",
+      "type": "quote",
+      "text": "\"The beauty of speech comes from the beauty of the heart. When the heart becomes gentle, a person's words also become gentle.\""
+    },
+    {
+      "id": "rudeness_scholars_8",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about the purification of the heart and the cultivation of noble character."
+    },
+    {
+      "id": "rudeness_scholars_9",
+      "type": "mainText",
+      "text": "These words remind us that harshness begins not with the tongue, but with the condition of the heart."
+    },
+    {
+      "id": "rudeness_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "rudeness_simple_1",
+      "type": "mainText",
+      "text": "Harshness is roughness, severity, and lack of courtesy in one's words, tone of voice, or behavior that causes pain to others or humiliates their dignity."
+    },
+    {
+      "id": "rudeness_simple_2",
+      "type": "mainText",
+      "text": "A harsh person:"
+    },
+    {
+      "id": "rudeness_simple_3",
+      "type": "mainText",
+      "text": "quickly raises his voice;"
+    },
+    {
+      "id": "rudeness_simple_4",
+      "type": "mainText",
+      "text": "uses insulting and degrading language;"
+    },
+    {
+      "id": "rudeness_simple_5",
+      "type": "mainText",
+      "text": "interrupts others and does not know how to listen;"
+    },
+    {
+      "id": "rudeness_simple_6",
+      "type": "mainText",
+      "text": "responds with irritation and severity;"
+    },
+    {
+      "id": "rudeness_simple_7",
+      "type": "mainText",
+      "text": "humiliates people when correcting them;"
+    },
+    {
+      "id": "rudeness_simple_8",
+      "type": "mainText",
+      "text": "believes that harshness is a sign of strength."
+    },
+    {
+      "id": "rudeness_simple_9",
+      "type": "mainText",
+      "text": "A gentle person behaves differently."
+    },
+    {
+      "id": "rudeness_simple_10",
+      "type": "mainText",
+      "text": "He may disagree, correct mistakes, and even speak difficult truths."
+    },
+    {
+      "id": "rudeness_simple_11",
+      "type": "mainText",
+      "text": "But he does so with respect, calmness, and fairness."
+    },
+    {
+      "id": "rudeness_simple_12",
+      "type": "mainText",
+      "text": "Gentleness does not mean weakness."
+    },
+    {
+      "id": "rudeness_simple_13",
+      "type": "mainText",
+      "text": "It is the ability to preserve one's dignity and respect for others even during difficult conversations."
+    },
+    {
+      "id": "rudeness_simple_14",
+      "type": "mainText",
+      "text": "Imagine two tools."
+    },
+    {
+      "id": "rudeness_simple_15",
+      "type": "mainText",
+      "text": "One is a key made precisely to fit a lock."
+    },
+    {
+      "id": "rudeness_simple_16",
+      "type": "mainText",
+      "text": "The other is a heavy hammer."
+    },
+    {
+      "id": "rudeness_simple_17",
+      "type": "mainText",
+      "text": "The key opens the door quietly and without causing damage."
+    },
+    {
+      "id": "rudeness_simple_18",
+      "type": "mainText",
+      "text": "The hammer can also open the door—but only by breaking it."
+    },
+    {
+      "id": "rudeness_simple_19",
+      "type": "mainText",
+      "text": "Our words are like these two tools."
+    },
+    {
+      "id": "rudeness_simple_20",
+      "type": "mainText",
+      "text": "Gentle words open hearts."
+    },
+    {
+      "id": "rudeness_simple_21",
+      "type": "mainText",
+      "text": "Harsh words usually destroy relationships."
+    },
+    {
+      "id": "rudeness_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "rudeness_life_examples",
+      "type": "list",
+      "items": [
+        "Harshness is like barbed wire around words — even truth cannot pass if it wounds.",
+        "Gentleness brings hearts together; harshness drives people away, even when one is right.",
+        "Allah loves gentleness and grants through it what He does not grant through harshness."
+      ]
+    },
+    {
+      "id": "rudeness_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "rudeness_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"If I speak gently, people will think I am weak.\" No. Gentleness is not weakness. A person can be both firm and respectful at the same time. That is exactly how the Messenger of Allah ﷺ was."
+    },
+    {
+      "id": "rudeness_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"I'm just telling the truth, so I can speak harshly.\" No. In Islam, it is important not only what we say, but also how we say it. Truth delivered harshly often causes more harm than benefit."
+    },
+    {
+      "id": "rudeness_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"If someone is harsh with me, I should respond the same way.\" No. A believer strives to respond in the best possible manner. This does not mean giving up one's rights, but it does mean refusing to respond with injustice or harshness."
+    },
+    {
+      "id": "rudeness_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"This is just my personality—I can't change it.\" No. Good character can be developed. If a person sincerely works on himself and asks Allah for help, his speech and behavior will gradually become gentler."
+    },
+    {
+      "id": "rudeness_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "rudeness_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I often raise my voice while speaking?",
+        "Do my words hurt other people?",
+        "Can I correct someone's mistake respectfully?",
+        "Do I listen until the other person finishes speaking, or do I constantly interrupt?",
+        "Is my speech becoming gentler and kinder with each passing year?"
+      ]
+    },
+    {
+      "id": "rudeness_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "rudeness_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Before responding in a difficult conversation, pause for a moment and ask yourself: \"Will my words improve this situation or only make it worse?\"",
+        "If you need to correct someone, begin the conversation calmly, without raising your voice or humiliating the person.",
+        "Every evening, write in the app one situation in which you replaced harsh words with gentle ones or successfully avoided giving a harsh response."
+      ]
+    },
+    {
+      "id": "rudeness_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "rudeness_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Harshness hurts people and destroys relationships.",
+        "Gentleness is not weakness; it is a sign of strength of character and wisdom.",
+        "Islam teaches us to speak the truth with respect and beauty.",
+        "Even during disagreements, a believer must preserve dignity and noble character.",
+        "The Messenger of Allah ﷺ was the perfect example of gentleness, respect, and noble conduct in dealing with people.",
+        "The more a person softens his speech and behavior for the sake of Allah, the more he touches people's hearts, strengthens his relationships, and draws closer to the pleasure of his Lord."
+      ]
+    }
+  ]
+}

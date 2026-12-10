@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_worship_salah_on_time",
+  "type": "topic",
+  "area": "worship",
+  "title": "Namozni o‘z vaqtida o‘qish",
+  "sourceLocale": "ru",
+  "locale": "uz",
+  "language": "uz",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 14,
+  "contentFile": "worship_salah_on_time",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

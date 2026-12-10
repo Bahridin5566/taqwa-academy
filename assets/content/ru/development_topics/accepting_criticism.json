@@ -1,0 +1,625 @@
+{
+  "lessonId": "topic_character_accepting_criticism",
+  "title": "Как принимать критику",
+  "subtitle": "Правильно принимать критику — значит спокойно выслушивать замечания, искать в них истину и исправлять ошибки; верующий не позволяет гордости мешать росту.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Furqan 25:73; Az-Zariyat 51:55; Az-Zumar 39:18",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim",
+      "reference": "Muslim 91; Muslim 49",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; ash-Shafii",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "accepting_criticism_section_why",
+      "type": "section",
+      "title": "Почему важно изучить эту тему"
+    },
+    {
+      "id": "accepting_criticism_why_1",
+      "type": "introduction",
+      "text": "Представьте двух людей."
+    },
+    {
+      "id": "accepting_criticism_why_2",
+      "type": "introduction",
+      "text": "Первый человек очень болезненно воспринимает любую критику."
+    },
+    {
+      "id": "accepting_criticism_why_3",
+      "type": "introduction",
+      "text": "Стоит кому-то указать на его ошибку, как он сразу начинает оправдываться."
+    },
+    {
+      "id": "accepting_criticism_why_4",
+      "type": "introduction",
+      "text": "Он перебивает собеседника, сердится, пытается найти ответную ошибку и считает, что его хотят унизить."
+    },
+    {
+      "id": "accepting_criticism_why_5",
+      "type": "introduction",
+      "text": "Даже если замечание справедливо, он не хочет его принимать."
+    },
+    {
+      "id": "accepting_criticism_why_6",
+      "type": "introduction",
+      "text": "В результате он снова и снова повторяет одни и те же ошибки."
+    },
+    {
+      "id": "accepting_criticism_why_7",
+      "type": "introduction",
+      "text": "Другой человек тоже не любит слышать замечания."
+    },
+    {
+      "id": "accepting_criticism_why_8",
+      "type": "introduction",
+      "text": "Но он умеет владеть собой."
+    },
+    {
+      "id": "accepting_criticism_why_9",
+      "type": "introduction",
+      "text": "Сначала он спокойно выслушивает."
+    },
+    {
+      "id": "accepting_criticism_why_10",
+      "type": "introduction",
+      "text": "Потом размышляет над сказанным."
+    },
+    {
+      "id": "accepting_criticism_why_11",
+      "type": "introduction",
+      "text": "Если критика справедлива, он благодарит человека и старается исправиться."
+    },
+    {
+      "id": "accepting_criticism_why_12",
+      "type": "introduction",
+      "text": "Если же она несправедлива, он не отвечает грубостью, а сохраняет достоинство и спокойствие."
+    },
+    {
+      "id": "accepting_criticism_why_13",
+      "type": "introduction",
+      "text": "Со временем такой человек становится мудрее, опытнее и сильнее характером."
+    },
+    {
+      "id": "accepting_criticism_why_14",
+      "type": "introduction",
+      "text": "Кто из них быстрее будет развиваться?"
+    },
+    {
+      "id": "accepting_criticism_why_15",
+      "type": "introduction",
+      "text": "Кому Аллах легче откроет путь к исправлению?"
+    },
+    {
+      "id": "accepting_criticism_why_16",
+      "type": "introduction",
+      "text": "Ответ очевиден."
+    },
+    {
+      "id": "accepting_criticism_why_17",
+      "type": "introduction",
+      "text": "Именно умение правильно принимать критику является одним из признаков смирения, мудрости и благородного исламского характера."
+    },
+    {
+      "id": "accepting_criticism_why_18",
+      "type": "introduction",
+      "text": "Правильно принятая критика помогает человеку увидеть собственные недостатки, исправить ошибки и стать лучше."
+    },
+    {
+      "id": "accepting_criticism_why_19",
+      "type": "introduction",
+      "text": "Неправильная реакция на критику закрывает человеку путь к развитию."
+    },
+    {
+      "id": "accepting_criticism_why_20",
+      "type": "introduction",
+      "text": "Гордость заставляет оправдываться."
+    },
+    {
+      "id": "accepting_criticism_why_21",
+      "type": "introduction",
+      "text": "Самолюбие мешает признать ошибку."
+    },
+    {
+      "id": "accepting_criticism_why_22",
+      "type": "introduction",
+      "text": "А гнев делает невозможным спокойное размышление."
+    },
+    {
+      "id": "accepting_criticism_why_23",
+      "type": "introduction",
+      "text": "Очень часто проблема заключается не в самой критике, а в реакции человека на неё."
+    },
+    {
+      "id": "accepting_criticism_why_24",
+      "type": "introduction",
+      "text": "Даже неприятное замечание может стать причиной большого добра, если человек сумеет извлечь из него пользу."
+    },
+    {
+      "id": "accepting_criticism_why_25",
+      "type": "introduction",
+      "text": "Все пророки принимали истину независимо от того, кто её произносил."
+    },
+    {
+      "id": "accepting_criticism_why_26",
+      "type": "introduction",
+      "text": "Они учили своих последователей любить истину больше, чем собственное самолюбие."
+    },
+    {
+      "id": "accepting_criticism_why_27",
+      "type": "introduction",
+      "text": "Особенно ярко это проявилось в жизни Посланника Аллаха ﷺ."
+    },
+    {
+      "id": "accepting_criticism_why_28",
+      "type": "introduction",
+      "text": "Когда ему указывали на то, что соответствовало истине, он принимал это с мудростью и учил мусульман не ставить своё мнение выше истины."
+    },
+    {
+      "id": "accepting_criticism_why_29",
+      "type": "introduction",
+      "text": "Поэтому Ислам воспитывает человека, который умеет не только давать советы, но и достойно принимать замечания."
+    },
+    {
+      "id": "accepting_criticism_objectives",
+      "type": "lessonObjective",
+      "title": "После изучения этой темы вы узнаете:",
+      "items": [
+        "почему принятие справедливой критики является признаком сильного характера;",
+        "как Коран и Сунна учат относиться к замечаниям;",
+        "какие ошибки мешают человеку принять полезную критику;",
+        "как отличить полезное замечание от несправедливого обвинения;",
+        "как принимать критику так, чтобы она помогала приближаться к довольству Аллаха."
+      ]
+    },
+    {
+      "id": "accepting_criticism_section_main",
+      "type": "section",
+      "title": "Основная мысль"
+    },
+    {
+      "id": "accepting_criticism_main_1",
+      "type": "mainText",
+      "text": "Правильно принимать критику — значит спокойно выслушивать замечания, искренне искать в них истину, исправлять свои ошибки и не позволять гордости мешать собственному духовному и нравственному росту."
+    },
+    {
+      "id": "accepting_criticism_section_quran",
+      "type": "section",
+      "title": "Что говорит Коран"
+    },
+    {
+      "id": "accepting_criticism_quran_1",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«А когда богобоязненному напоминают о знамениях его Господа, он не отворачивается от них глухим и слепым.»\nСура «Аль-Фуркан», 25:73."
+    },
+    {
+      "id": "accepting_criticism_quran_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nВерующий не отвергает полезное напоминание. Он внимательно относится к истине и старается извлечь из неё пользу."
+    },
+    {
+      "id": "accepting_criticism_quran_2",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Напоминай, ибо напоминание приносит пользу верующим.»\nСура «Аз-Зарият», 51:55."
+    },
+    {
+      "id": "accepting_criticism_quran_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nЗамечания и напоминания приносят пользу тому, кто стремится к исправлению."
+    },
+    {
+      "id": "accepting_criticism_quran_3",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Те, которые слушают слово и следуют наилучшему из него. Именно их Аллах наставил, и именно они являются обладателями разума.»\nСура «Аз-Зумар», 39:18."
+    },
+    {
+      "id": "accepting_criticism_quran_3_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nМудрый человек сначала внимательно слушает, затем выбирает истину и следует ей."
+    },
+    {
+      "id": "accepting_criticism_section_hadith",
+      "type": "section",
+      "title": "Что сказал Посланник Аллаха ﷺ"
+    },
+    {
+      "id": "accepting_criticism_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Передал Абу Хурайра رضي الله عنه\nПосланник Аллаха ﷺ сказал:\n«Высокомерие — это отвергать истину и презирать людей.»\nПередал:\nИмам Муслим, «Сахих», хадис №91."
+    },
+    {
+      "id": "accepting_criticism_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого хадиса?\n\nОтказ принять справедливое замечание из-за гордости является проявлением высокомерия. Верующий принимает истину независимо от того, кто её сказал."
+    },
+    {
+      "id": "accepting_criticism_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Передал Абу Саид аль-Худри رضي الله عنه\nПосланник Аллаха ﷺ сказал:\n«Пусть тот из вас, кто увидит порицаемое, изменит его своей рукой; если не сможет — своим языком; если не сможет — своим сердцем, и это самая слабая степень веры.»\nПередал:\nИмам Муслим, «Сахих», хадис №49."
+    },
+    {
+      "id": "accepting_criticism_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого хадиса?\n\nИслам побуждает принимать напоминания и исправлять ошибки. Если замечание помогает отказаться от неправильного поступка, оно становится причиной духовного роста и приближения к довольству Аллаха."
+    },
+    {
+      "id": "accepting_criticism_section_companions",
+      "type": "section",
+      "title": "Как понимали это сподвижники"
+    },
+    {
+      "id": "accepting_criticism_companion_1",
+      "type": "hadithEvidence",
+      "text": "Передал Умар ибн аль-Хаттаб رضي الله عنه\nОн сказал:\n«Да помилует Аллах человека, который указывает мне на мои недостатки.»\nИсточник:\nЭто известное изречение Умара رضي الله عنه, приводимое в книгах по исламской нравственности и биографии праведных халифов."
+    },
+    {
+      "id": "accepting_criticism_companion_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого сообщения?\n\nСахабы считали замечание не унижением, а возможностью исправить свои недостатки. Они благодарили тех, кто искренне помогал им увидеть собственные ошибки."
+    },
+    {
+      "id": "accepting_criticism_companion_2",
+      "type": "hadithEvidence",
+      "text": "Передал Али ибн Абу Талиб رضي الله عنه\nОн сказал:\n«Не смотри на того, кто говорит, а смотри на то, что говорится.»\nИсточник:\nЭто известное изречение Али رضي الله عنه, приводимое в книгах исламской мудрости."
+    },
+    {
+      "id": "accepting_criticism_companion_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого сообщения?\n\nМудрый человек оценивает не личность говорящего, а истинность его слов. Даже если замечание исходит от человека, который нам неприятен, оно может содержать истину."
+    },
+    {
+      "id": "accepting_criticism_section_scholars",
+      "type": "section",
+      "title": "Как объяснили учёные"
+    },
+    {
+      "id": "accepting_criticism_scholars_1",
+      "type": "mainText",
+      "text": "Имам Ибн аль-Каййим رحمه الله писал:"
+    },
+    {
+      "id": "accepting_criticism_scholars_2",
+      "type": "quote",
+      "text": "«Счастлив тот, кого его собственные недостатки отвлекают от поиска недостатков других людей.»"
+    },
+    {
+      "id": "accepting_criticism_scholars_3",
+      "type": "importantNote",
+      "text": "Источник: *«Аль-Фаваид»*."
+    },
+    {
+      "id": "accepting_criticism_scholars_4",
+      "type": "mainText",
+      "text": "Эти слова напоминают, что человек должен больше заниматься исправлением самого себя, чем поиском чужих ошибок."
+    },
+    {
+      "id": "accepting_criticism_scholars_5",
+      "type": "mainText",
+      "text": "Имам аш-Шафии رحمه الله говорил:"
+    },
+    {
+      "id": "accepting_criticism_scholars_6",
+      "type": "quote",
+      "text": "«Я никогда не спорил с человеком, кроме как желая, чтобы истина проявилась через мои слова или через его слова.»"
+    },
+    {
+      "id": "accepting_criticism_scholars_7",
+      "type": "mainText",
+      "text": "Это высказывание приводится в книгах о жизни и нраве имама аш-Шафии."
+    },
+    {
+      "id": "accepting_criticism_scholars_8",
+      "type": "mainText",
+      "text": "Эти слова учат любить истину больше, чем собственную правоту."
+    },
+    {
+      "id": "accepting_criticism_section_simple",
+      "type": "section",
+      "title": "Простое объяснение"
+    },
+    {
+      "id": "accepting_criticism_simple_1",
+      "type": "mainText",
+      "text": "В Исламе принятие критики начинается со смирения перед истиной."
+    },
+    {
+      "id": "accepting_criticism_simple_2",
+      "type": "mainText",
+      "text": "Верующий понимает, что каждый человек может ошибаться."
+    },
+    {
+      "id": "accepting_criticism_simple_3",
+      "type": "mainText",
+      "text": "Поэтому он не считает себя выше замечаний."
+    },
+    {
+      "id": "accepting_criticism_simple_4",
+      "type": "mainText",
+      "text": "Если ему указывают на ошибку, он прежде всего старается понять, справедливо ли сказанное."
+    },
+    {
+      "id": "accepting_criticism_simple_5",
+      "type": "mainText",
+      "text": "Если замечание соответствует истине, он благодарит Аллаха за возможность исправиться."
+    },
+    {
+      "id": "accepting_criticism_simple_6",
+      "type": "mainText",
+      "text": "Если же критика несправедлива, он сохраняет спокойствие и не отвечает несправедливостью на несправедливость."
+    },
+    {
+      "id": "accepting_criticism_simple_7",
+      "type": "mainText",
+      "text": "Принять критику не означает соглашаться со всеми обвинениями."
+    },
+    {
+      "id": "accepting_criticism_simple_8",
+      "type": "mainText",
+      "text": "Это означает честно проверить себя перед Аллахом и признать истину, если она действительно есть."
+    },
+    {
+      "id": "accepting_criticism_simple_9",
+      "type": "mainText",
+      "text": "Правильное отношение к критике включает:"
+    },
+    {
+      "id": "accepting_criticism_simple_10",
+      "type": "mainText",
+      "text": "смирение;"
+    },
+    {
+      "id": "accepting_criticism_simple_11",
+      "type": "mainText",
+      "text": "спокойствие;"
+    },
+    {
+      "id": "accepting_criticism_simple_12",
+      "type": "mainText",
+      "text": "желание узнать истину;"
+    },
+    {
+      "id": "accepting_criticism_simple_13",
+      "type": "mainText",
+      "text": "готовность признавать ошибки;"
+    },
+    {
+      "id": "accepting_criticism_simple_14",
+      "type": "mainText",
+      "text": "благодарность за полезное замечание;"
+    },
+    {
+      "id": "accepting_criticism_simple_15",
+      "type": "mainText",
+      "text": "стремление исправиться;"
+    },
+    {
+      "id": "accepting_criticism_simple_16",
+      "type": "mainText",
+      "text": "терпение."
+    },
+    {
+      "id": "accepting_criticism_simple_17",
+      "type": "mainText",
+      "text": "Неправильное отношение проявляется по-разному:"
+    },
+    {
+      "id": "accepting_criticism_simple_18",
+      "type": "mainText",
+      "text": "мгновенные оправдания;"
+    },
+    {
+      "id": "accepting_criticism_simple_19",
+      "type": "mainText",
+      "text": "гнев;"
+    },
+    {
+      "id": "accepting_criticism_simple_20",
+      "type": "mainText",
+      "text": "отрицание очевидных ошибок;"
+    },
+    {
+      "id": "accepting_criticism_simple_21",
+      "type": "mainText",
+      "text": "поиск ответных недостатков у другого человека;"
+    },
+    {
+      "id": "accepting_criticism_simple_22",
+      "type": "mainText",
+      "text": "высокомерие;"
+    },
+    {
+      "id": "accepting_criticism_simple_23",
+      "type": "mainText",
+      "text": "отказ признавать истину;"
+    },
+    {
+      "id": "accepting_criticism_simple_24",
+      "type": "mainText",
+      "text": "желание победить в споре любой ценой."
+    },
+    {
+      "id": "accepting_criticism_simple_25",
+      "type": "mainText",
+      "text": "Верующий:"
+    },
+    {
+      "id": "accepting_criticism_simple_26",
+      "type": "mainText",
+      "text": "спокойно выслушивает замечание;"
+    },
+    {
+      "id": "accepting_criticism_simple_27",
+      "type": "mainText",
+      "text": "оценивает его справедливо;"
+    },
+    {
+      "id": "accepting_criticism_simple_28",
+      "type": "mainText",
+      "text": "принимает истину независимо от того, кто её сказал;"
+    },
+    {
+      "id": "accepting_criticism_simple_29",
+      "type": "mainText",
+      "text": "исправляет ошибки;"
+    },
+    {
+      "id": "accepting_criticism_simple_30",
+      "type": "mainText",
+      "text": "не позволяет гордости управлять своими поступками."
+    },
+    {
+      "id": "accepting_criticism_simple_31",
+      "type": "mainText",
+      "text": "Мудрый человек использует критику как возможность стать лучше."
+    },
+    {
+      "id": "accepting_criticism_simple_32",
+      "type": "mainText",
+      "text": "Гордый человек воспринимает её как личное оскорбление."
+    },
+    {
+      "id": "accepting_criticism_simple_33",
+      "type": "mainText",
+      "text": "Представьте зеркало."
+    },
+    {
+      "id": "accepting_criticism_simple_34",
+      "type": "mainText",
+      "text": "Когда человек смотрит в него и замечает грязь на своём лице, он не сердится на зеркало."
+    },
+    {
+      "id": "accepting_criticism_simple_35",
+      "type": "mainText",
+      "text": "Он благодарен ему за то, что оно показало проблему, которую можно исправить."
+    },
+    {
+      "id": "accepting_criticism_simple_36",
+      "type": "mainText",
+      "text": "Критика может выполнять такую же роль."
+    },
+    {
+      "id": "accepting_criticism_simple_37",
+      "type": "mainText",
+      "text": "Если замечание справедливо, оно помогает увидеть то, чего человек сам не замечал."
+    },
+    {
+      "id": "accepting_criticism_simple_38",
+      "type": "mainText",
+      "text": "Исправив это, он становится лучше."
+    },
+    {
+      "id": "accepting_criticism_section_examples",
+      "type": "section",
+      "title": "Жизненные примеры"
+    },
+    {
+      "id": "accepting_criticism_life_examples",
+      "type": "list",
+      "items": [
+        "Когда человек смотрит в него и замечает грязь на своём лице, он не сердится на зеркало.",
+        "Он благодарен ему за то, что оно показало проблему, которую можно исправить.",
+        "Если замечание справедливо, оно помогает увидеть то, чего человек сам не замечал."
+      ]
+    },
+    {
+      "id": "accepting_criticism_section_mistakes",
+      "type": "section",
+      "title": "Частые ошибки"
+    },
+    {
+      "id": "accepting_criticism_mistake_1",
+      "type": "commonMistake",
+      "text": "Ошибка 1. «Он не имеет права меня критиковать.» Даже если человек сам неидеален, его замечание всё равно может быть справедливым. Следует оценивать сказанное, а не только того, кто это сказал."
+    },
+    {
+      "id": "accepting_criticism_mistake_2",
+      "type": "commonMistake",
+      "text": "Ошибка 2. «Если меня критикуют, значит меня не уважают.» Не всякая критика является проявлением неприязни. Искреннее замечание часто является проявлением заботы."
+    },
+    {
+      "id": "accepting_criticism_mistake_3",
+      "type": "commonMistake",
+      "text": "Ошибка 3. «Я сразу начинаю оправдываться.» Поспешные оправдания мешают спокойно оценить замечание. Сначала лучше выслушать до конца и подумать."
+    },
+    {
+      "id": "accepting_criticism_mistake_4",
+      "type": "commonMistake",
+      "text": "Ошибка 4. «В ответ я напомню ему о его ошибках.» Чужие ошибки не делают наши ошибки правильными. Такой ответ только усиливает спор и не помогает исправлению."
+    },
+    {
+      "id": "accepting_criticism_section_reflect",
+      "type": "section",
+      "title": "Проверь себя"
+    },
+    {
+      "id": "accepting_criticism_reflection",
+      "type": "questions",
+      "title": "Проверь себя",
+      "text": "Подумайте честно:",
+      "items": [
+        "Спокойно ли я воспринимаю замечания?",
+        "Не начинаю ли я сразу оправдываться?",
+        "Готов ли я признать свою ошибку, если она действительно есть?",
+        "Благодарю ли я людей за полезные замечания?",
+        "Становлюсь ли я лучше благодаря критике или только обижаюсь на неё?"
+      ]
+    },
+    {
+      "id": "accepting_criticism_section_practice",
+      "type": "section",
+      "title": "Практика недели"
+    },
+    {
+      "id": "accepting_criticism_practice",
+      "type": "practice",
+      "title": "Практика недели",
+      "text": "Каждый день:",
+      "items": [
+        "Если кто-то сделает вам замечание, сначала внимательно выслушайте его до конца, не перебивая.",
+        "Перед тем как отвечать, спросите себя: «Есть ли в этих словах хотя бы часть истины, которую мне стоит принять?»",
+        "Каждый вечер записывайте в приложении один случай, когда критика помогла вам увидеть ошибку, исправить своё поведение или научиться чему-то полезному."
+      ]
+    },
+    {
+      "id": "accepting_criticism_section_summary",
+      "type": "section",
+      "title": "Краткий итог"
+    },
+    {
+      "id": "accepting_criticism_summary",
+      "type": "summary",
+      "title": "Краткий итог",
+      "text": "Запомните главное:",
+      "items": [
+        "Правильно принимать критику — значит спокойно искать в ней истину и использовать её для собственного исправления.",
+        "Ислам учит любить истину больше, чем своё самолюбие и гордость.",
+        "Полезная критика помогает человеку расти, исправлять ошибки и укреплять свой характер.",
+        "Верующий оценивает справедливость замечания, а не личность того, кто его высказал.",
+        "Посланник Аллаха ﷺ учил не отвергать истину из-за гордости и стремиться к постоянному исправлению себя.",
+        "Чем больше человек ради довольства Аллаха избавляется от высокомерия, честно признаёт свои ошибки и благодарно принимает полезные замечания, тем быстрее очищается его сердце, совершенствуется его нрав и тем ближе он становится к милости и довольству своего Господа."
+      ]
+    }
+  ]
+}

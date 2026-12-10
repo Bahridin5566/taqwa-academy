@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_salah_mistakes",
+  "title": "Namozga oid ko‘p uchraydigan xatolar",
+  "subtitle": "Xato namozdan oldin, uning ichida va undan keyin bo‘lishi mumkin: vaqtni noto‘g‘ri bilish, poklikka beparvolik, shoshish, xotirjam turmaslik, vasvasa sabab takrorlash yoki boshqalarni kamsitish.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_salah_mistakes_1",
+      "type": "introduction",
+      "text": "Xato namozdan oldin, uning ichida va undan keyin bo‘lishi mumkin: vaqtni noto‘g‘ri bilish, poklikka beparvolik, shoshish, xotirjam turmaslik, vasvasa sabab takrorlash yoki boshqalarni kamsitish."
+    },
+    {
+      "id": "worship_salah_mistakes_2",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ namozni noto‘g‘ri o‘qigan kishiga holatlarda xotirjamlikni o‘rgatganlar (Sahih al-Buxoriy, №757; Sahih Muslim, №397). Har xatoning hukmi bir xil emas; sajdai sahv va takror hanafiy fiqh bo‘yicha tekshiriladi."
+    }
+  ]
+}

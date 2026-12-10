@@ -1,0 +1,645 @@
+{
+  "lessonId": "topic_faith_quran_strengthens",
+  "title": "Qur'on iymonni qanday mustahkamlaydi",
+  "subtitle": "Qur'on — Allohning Kalomidir: muntazam o‘qish va tafakkur qalbni tiriltiradi, iymonni mustahkamlaydi va mo‘minni Rabbining roziligiga yo‘naltiradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Yunus 10:57; Al-Isra 17:9; Al-Anfal 8:2",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Musnad Ahmad",
+      "reference": "Muslim 804; Al-Bukhari 5027; Ahmad 23482",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; An-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_quran_strengthens_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "faith_quran_strengthens_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "faith_quran_strengthens_why_2",
+      "type": "introduction",
+      "text": "Ularning ikkalasi ham Allohga iymon keltirgan."
+    },
+    {
+      "id": "faith_quran_strengthens_why_3",
+      "type": "introduction",
+      "text": "Ikkalasi ham namoz o‘qiydi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_4",
+      "type": "introduction",
+      "text": "Ikkalasi ham Qur'onni muqaddas Kitob deb biladi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_5",
+      "type": "introduction",
+      "text": "Ammo birinchi kishi Qur'onni kamdan-kam ochadi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_6",
+      "type": "introduction",
+      "text": "U ba'zan faqat ayrim munosabatlarda tilovat qiladi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_7",
+      "type": "introduction",
+      "text": "O‘qiganida ham oyatlarning ma'nosi haqida chuqur o‘ylamaydi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_8",
+      "type": "introduction",
+      "text": "Shuning uchun uning qalbi sekin o‘zgaradi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_9",
+      "type": "introduction",
+      "text": "Sinov paytida tez xavotirga tushadi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_10",
+      "type": "introduction",
+      "text": "Shubhalar kelganida ichki tayanch topishi qiyin bo‘ladi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_11",
+      "type": "introduction",
+      "text": "Ikkinchi kishi esa Qur'onga muntazam murojaat qiladi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_12",
+      "type": "introduction",
+      "text": "U oyatlarni diqqat bilan o‘qiydi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_13",
+      "type": "introduction",
+      "text": "Ularning ma'nolari haqida tafakkur qiladi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_14",
+      "type": "introduction",
+      "text": "Qur'on ko‘rsatmalarini hayotida qo‘llashga intiladi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_15",
+      "type": "introduction",
+      "text": "Sinovlarda Allohning va'dalarini eslaydi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_16",
+      "type": "introduction",
+      "text": "Qo‘rquv paytida Parvardigorining Kalomidan taskin topadi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_17",
+      "type": "introduction",
+      "text": "Xato qilganida Qur'on uni tavbaga qaytaradi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_18",
+      "type": "introduction",
+      "text": "Zaiflashganida esa qalbida umidni jonlantiradi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_19",
+      "type": "introduction",
+      "text": "Bu ikki kishidan qaysi biri ruhiy jihatdan kuchliroq bo‘ladi?"
+    },
+    {
+      "id": "faith_quran_strengthens_why_20",
+      "type": "introduction",
+      "text": "Qaysi biri sinovlarda sobitroq turadi?"
+    },
+    {
+      "id": "faith_quran_strengthens_why_21",
+      "type": "introduction",
+      "text": "Qaysi biri qiyin vaziyatda to‘g‘ri yo‘lni tezroq topadi?"
+    },
+    {
+      "id": "faith_quran_strengthens_why_22",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "faith_quran_strengthens_why_23",
+      "type": "introduction",
+      "text": "Qur'on iymonni mustahkamlaydigan eng buyuk vositalardan biridir. Inson uni qanchalik ko‘p o‘qisa, ma'nolari haqida tafakkur qilsa va unga amal qilsa, iymoni shunchalik mustahkam va Allohga yaqinligi shunchalik kuchli bo‘ladi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_24",
+      "type": "introduction",
+      "text": "Alloh Qur'onni faqat chiroyli ovoz bilan o‘qish uchun nozil qilmagan."
+    },
+    {
+      "id": "faith_quran_strengthens_why_25",
+      "type": "introduction",
+      "text": "U uni hayot uchun hidoyat sifatida nozil qilgan."
+    },
+    {
+      "id": "faith_quran_strengthens_why_26",
+      "type": "introduction",
+      "text": "Qalblar uchun shifo sifatida."
+    },
+    {
+      "id": "faith_quran_strengthens_why_27",
+      "type": "introduction",
+      "text": "Nur sifatida."
+    },
+    {
+      "id": "faith_quran_strengthens_why_28",
+      "type": "introduction",
+      "text": "Mo‘minlar uchun rahmat sifatida."
+    },
+    {
+      "id": "faith_quran_strengthens_why_29",
+      "type": "introduction",
+      "text": "Shuning uchun har bir mo‘min Allohning Kitobi bilan doimiy aloqaga muhtoj."
+    },
+    {
+      "id": "faith_quran_strengthens_why_30",
+      "type": "introduction",
+      "text": "Qur'on qalbni poklaydi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_31",
+      "type": "introduction",
+      "text": "E'tiqodni to‘g‘rilaydi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_32",
+      "type": "introduction",
+      "text": "Sabrni mustahkamlaydi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_33",
+      "type": "introduction",
+      "text": "Umid beradi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_34",
+      "type": "introduction",
+      "text": "Haq bilan botilni ajratishni o‘rgatadi."
+    },
+    {
+      "id": "faith_quran_strengthens_why_35",
+      "type": "introduction",
+      "text": "Rasululloh ﷺ sahobalarni avvalo Qur'on orqali tarbiyalaganlar."
+    },
+    {
+      "id": "faith_quran_strengthens_why_36",
+      "type": "introduction",
+      "text": "Ular oyatlarni faqat yodlamaganlar."
+    },
+    {
+      "id": "faith_quran_strengthens_why_37",
+      "type": "introduction",
+      "text": "Ularni tushunganlar."
+    },
+    {
+      "id": "faith_quran_strengthens_why_38",
+      "type": "introduction",
+      "text": "Ma'nolari haqida tafakkur qilganlar."
+    },
+    {
+      "id": "faith_quran_strengthens_why_39",
+      "type": "introduction",
+      "text": "Ularni hayotlarida qo‘llaganlar."
+    },
+    {
+      "id": "faith_quran_strengthens_why_40",
+      "type": "introduction",
+      "text": "Shuning uchun ularning iymoni tobora kuchayib borgan."
+    },
+    {
+      "id": "faith_quran_strengthens_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun Qur'on iymonni mustahkamlovchi eng muhim manbalardan biri ekanini;",
+        "Qur'on tilovati va tafakkur qalbni qanday o‘zgartirishini;",
+        "nima uchun faqat o‘qishning o‘zi yetarli emasligini;",
+        "Qur'on mo‘minda qaysi sifatlarni rivojlantirishini;",
+        "Qur'onni hayotning doimiy qismiga qanday aylantirishni."
+      ]
+    },
+    {
+      "id": "faith_quran_strengthens_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_quran_strengthens_main_1",
+      "type": "mainText",
+      "text": "Qur'on iymonni mustahkamlaydi, chunki u Allohning Kalomidir. U qalbni tiriltiradi, yaqin va ishonchni kuchaytiradi, xotirjamlik beradi, xulqni to‘g‘rilaydi va insonni Alloh rozi bo‘ladigan yo‘lga boshlaydi."
+    },
+    {
+      "id": "faith_quran_strengthens_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "faith_quran_strengthens_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n“Ey insonlar! Sizlarga Parvardigoringizdan nasihat, qalblardagi narsalarga shifo, mo‘minlar uchun hidoyat va rahmat keldi.”\n“Yunus” surasi, 10:57."
+    },
+    {
+      "id": "faith_quran_strengthens_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh Qur'onni qalblar uchun shifo deb atagan. Agar inson unga ixlos bilan murojaat qilsa, Qur'on shubha, g‘aflat va ruhiy zaiflikdan davolaydi."
+    },
+    {
+      "id": "faith_quran_strengthens_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n“Albatta, bu Qur'on eng to‘g‘ri yo‘lga hidoyat qiladi...”\n“Al-Isro” surasi, 17:9."
+    },
+    {
+      "id": "faith_quran_strengthens_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nQur'on insonga eng to‘g‘ri yo‘lni ko‘rsatadi. Uning hidoyatiga ergashgan mo‘min iymonini mustahkamlaydi va hayotida to‘g‘riroq qarorlar qabul qiladi."
+    },
+    {
+      "id": "faith_quran_strengthens_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n“Uning oyatlari ularga tilovat qilinganida, iymonlari ziyoda bo‘ladi...”\n“Al-Anfol” surasi, 8:2."
+    },
+    {
+      "id": "faith_quran_strengthens_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAllohning O‘zi oyatlari mo‘minlarning iymonini ziyoda qilishini bayon qilgan. Shuning uchun Qur'onni muntazam o‘qish va uning ma'nolari haqida tafakkur qilish iymonni mustahkamlashning eng muhim sabablaridandir."
+    },
+    {
+      "id": "faith_quran_strengthens_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "faith_quran_strengthens_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Umoma رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n“Qur'onni o‘qinglar. Chunki u Qiyomat kunida uni o‘qiganlar uchun shafoatchi bo‘lib keladi.”\nRivoyat qilgan:\nImom Muslim, “Sahih”, Hadis №804."
+    },
+    {
+      "id": "faith_quran_strengthens_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nQur'on tilovati faqat dunyo hayotida foyda bermaydi. Allohning izni bilan u Qiyomat kunida uni muntazam o‘qigan va ko‘rsatmalariga amal qilganlar uchun shafoat qiladi."
+    },
+    {
+      "id": "faith_quran_strengthens_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Usmon ibn Affon رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n“Sizlarning eng yaxshilaringiz Qur'onni o‘rganib, uni boshqalarga o‘rgatganlaringizdir.”\nRivoyat qilgan:\nImom al-Buxoriy, “Sahih”, Hadis №5027."
+    },
+    {
+      "id": "faith_quran_strengthens_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nQur'onni o‘rganish mo‘min uchun eng fazilatli mashg‘ulotlardan biridir. Inson Allohning Kitobiga qanchalik yaqin bo‘lsa, iymoni shunchalik mustahkam va boshqalarga foydasi shunchalik ko‘p bo‘ladi."
+    },
+    {
+      "id": "faith_quran_strengthens_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "faith_quran_strengthens_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه rivoyat qiladilar:\nU dedilar:\n“Bizdan biror kishi Qur'ondan o‘n oyatni o‘rgansa, ularning ma'nosini tushunib, ularga amal qilmaguncha keyingi o‘n oyatga o‘tmas edi.”\nRivoyat qilgan:\nImom Ahmad, *«Al-Musnad»*, Hadis №23482. Ushbu rivoyatning mazmuni tafsir va Qur'on fazilatlariga oid manbalarda ham keltirilgan."
+    },
+    {
+      "id": "faith_quran_strengthens_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar Qur'onni faqat ko‘p o‘qishga intilmaganlar. Ular uchun Allohning Kalomini tushunish va unga amal qilish eng muhim maqsad edi. Ana shu yondashuv ularning iymonini tobora mustahkamlagan."
+    },
+    {
+      "id": "faith_quran_strengthens_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abu Abdurrahmon as-Sulamiy رحمه الله rivoyat qiladilar:\nU dedilar:\n“Bizga Qur'onni o‘rgatgan Payg‘ambar ﷺ sahobalari aytardilarki, ular Rasululloh ﷺ dan o‘n oyatni olardilar va ulardagi ilmni o‘rganib, unga amal qilmagunlaricha keyingi o‘n oyatga o‘tmas edilar.”\nRivoyat qilgan:\nImom Ahmad, *«Al-Musnad»*, Hadis №23482."
+    },
+    {
+      "id": "faith_quran_strengthens_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nEng yaxshi avlod Qur'onni bosqichma-bosqich o‘rgangan. Ular tilovatni, tushunishni va amal qilishni bir-biridan ajratmaganlar. Shuning uchun Qur'on ularning qalblarini chuqur o‘zgartirib, iymonlarini nihoyatda kuchli qilgan."
+    },
+    {
+      "id": "faith_quran_strengthens_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_2",
+      "type": "quote",
+      "text": "“Qalb uchun Qur'onni tafakkur va chuqur tushunish bilan o‘qishdan ko‘ra foydaliroq narsa yo‘q.”"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *«Miftah Dar as-Sa'adah».*"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar bizga haqiqiy foyda faqat tilovat bilan emas, balki Allohning Kalomi ustida tafakkur qilish bilan hosil bo‘lishini eslatadi."
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_5",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_6",
+      "type": "quote",
+      "text": "“Qur'on tilovatiga alohida e'tibor berish, uni muntazam o‘qish va tilovat odoblariga rioya qilish lozim.”"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *«At-Tibyan fi Adab Hamalat al-Qur'an».*"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_8",
+      "type": "mainText",
+      "text": "Qur'on bilan doimiy aloqada bo‘lish qalbni asta-sekin mustahkamlaydi va insonning to‘g‘ri yo‘lda sobit qolishiga yordam beradi."
+    },
+    {
+      "id": "faith_quran_strengthens_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_1",
+      "type": "mainText",
+      "text": "Qur'on avvalo insonning qalbiga murojaat qiladi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_2",
+      "type": "mainText",
+      "text": "U Allohning buyukligini eslatadi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_3",
+      "type": "mainText",
+      "text": "Uning rahmatidan xabar beradi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_4",
+      "type": "mainText",
+      "text": "Gunohlardan ogohlantiradi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_5",
+      "type": "mainText",
+      "text": "Sabrga o‘rgatadi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_6",
+      "type": "mainText",
+      "text": "Payg‘ambarlar عليهم السلام va solih insonlarning hayotidan misollar keltiradi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_7",
+      "type": "mainText",
+      "text": "Ko‘plab hayotiy savollarga javob beradi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_8",
+      "type": "mainText",
+      "text": "Inson Qur'onni muntazam va tafakkur bilan o‘qisa, qalbi asta-sekin o‘zgaradi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_9",
+      "type": "mainText",
+      "text": "U Allohga ko‘proq tavakkul qiladi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_10",
+      "type": "mainText",
+      "text": "Sinovlarga bardoshliroq bo‘ladi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_11",
+      "type": "mainText",
+      "text": "Qiyinchiliklarga xotirjamroq qaraydi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_12",
+      "type": "mainText",
+      "text": "Yaxshi amallarga ko‘proq intiladi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_13",
+      "type": "mainText",
+      "text": "Gunohlardan ko‘proq saqlanadi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_14",
+      "type": "mainText",
+      "text": "Qur'on iymonni quyidagilar orqali mustahkamlaydi:"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_15",
+      "type": "mainText",
+      "text": "oyatlarning ma'nolari haqida tafakkur qilish;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_16",
+      "type": "mainText",
+      "text": "Allohning ismlari va sifatlarini tanish;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_17",
+      "type": "mainText",
+      "text": "Qiyomat kunini eslatish;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_18",
+      "type": "mainText",
+      "text": "payg‘ambarlar va solihlar qissalari;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_19",
+      "type": "mainText",
+      "text": "yaxshilik uchun mukofot va'dasi;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_20",
+      "type": "mainText",
+      "text": "gunohlarning oqibatidan ogohlantirish;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_21",
+      "type": "mainText",
+      "text": "go‘zal xulqni o‘rgatish;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_22",
+      "type": "mainText",
+      "text": "hayotning asl maqsadini doimo eslatib turish."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_23",
+      "type": "mainText",
+      "text": "Agar inson Qur'onni faqat tili bilan o‘qisa, lekin qalbi hozir bo‘lmasa, uning ta'siri kamroq bo‘ladi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_24",
+      "type": "mainText",
+      "text": "Inson Allohning Kalomini qanchalik chuqur tushunsa va unga amal qilsa, iymoni shunchalik kuchli bo‘ladi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_25",
+      "type": "mainText",
+      "text": "Har kuni toza suv ichadigan insonni tasavvur qiling."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_26",
+      "type": "mainText",
+      "text": "Uning tanasi yashashi uchun zarur bo‘lgan narsani oladi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_27",
+      "type": "mainText",
+      "text": "Ammo uzoq vaqt suv ichmasa, kuchi asta-sekin kamayadi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_28",
+      "type": "mainText",
+      "text": "Qalb ham xuddi shunday."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_29",
+      "type": "mainText",
+      "text": "Qur'on mo‘minning ruhiy ozuqasidir."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_30",
+      "type": "mainText",
+      "text": "Inson uni muntazam o‘qib, ma'nolari haqida tafakkur qilsa, qalbi kuchga to‘ladi."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_31",
+      "type": "mainText",
+      "text": "Agar Qur'ondan uzoqlashsa, qalbi asta-sekin zaiflashadi."
+    },
+    {
+      "id": "faith_quran_strengthens_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "faith_quran_strengthens_life_examples",
+      "type": "list",
+      "items": [
+        "Uning tanasi yashashi uchun zarur bo‘lgan narsani oladi.",
+        "Ammo uzoq vaqt suv ichmasa, kuchi asta-sekin kamayadi.",
+        "Inson uni muntazam o‘qib, ma'nolari haqida tafakkur qilsa, qalbi kuchga to‘ladi."
+      ]
+    },
+    {
+      "id": "faith_quran_strengthens_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "faith_quran_strengthens_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Qur'onni faqat o‘qishning o‘zi kifoya, ma'nosini tushunish shart emas.\" Yo‘q. Tilovatning o‘zi ham savobdir. Ammo tushunish va tafakkur Qur'onning qalbga ta'sirini yanada kuchaytiradi."
+    },
+    {
+      "id": "faith_quran_strengthens_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Qur'on faqat ulamolarning iymonini mustahkamlaydi.\" Yo‘q. Qur'on barcha mo‘minlar uchun nozil qilingan. Har bir inson Allohning Kitobidan o‘z ixlosiga qarab foyda oladi."
+    },
+    {
+      "id": "faith_quran_strengthens_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Har kuni ozgina o‘qishning foydasi yo‘q.\" Yo‘q. Alloh eng yaxshi ko‘radigan amallar oz bo‘lsa ham muntazam bajariladigan amallardir. Har kuni bir necha oyat o‘qish, ba'zan juda ko‘p o‘qishdan afzaldir."
+    },
+    {
+      "id": "faith_quran_strengthens_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Qur'onga faqat qiyin paytlarda murojaat qilish kerak.\" Yo‘q. Mo‘min Qur'on bilan doimo birga yashaydi. Shunda sinovlar kelganida uning qalbi Allohning Kalomi bilan allaqachon mustahkamlangan bo‘ladi."
+    },
+    {
+      "id": "faith_quran_strengthens_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "faith_quran_strengthens_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga halol javob bering:",
+      "items": [
+        "Men har kuni Qur'on o‘qiymanmi?",
+        "O‘qigan oyatlarimning ma'nolari haqida tafakkur qilamanmi?",
+        "Ularni hayotimda qo‘llashga harakat qilamanmi?",
+        "Qur'on qalbimda qanday o‘zgarishlar qildi?",
+        "Meni Allohning Kitobiga ko‘proq murojaat qilishdan nima to‘smoqda?"
+      ]
+    },
+    {
+      "id": "faith_quran_strengthens_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_quran_strengthens_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Qur'ondan kamida o‘n oyatni tarjimasi bilan o‘qing va ularning ma'nosi haqida tafakkur qiling.",
+        "Bitta oyatni tanlang va o‘sha kuni uning ko‘rsatmasini hayotingizda amalga oshirishga harakat qiling.",
+        "Har oqshom ilovada bugun qaysi oyat qalbingizga eng kuchli ta'sir qilganini va undan qanday saboq olganingizni yozib boring."
+      ]
+    },
+    {
+      "id": "faith_quran_strengthens_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_quran_strengthens_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Qur'on iymonni mustahkamlovchi eng muhim manbadir.",
+        "Qur'on tilovati tafakkur va unga amal qilish bilan birga bo‘lishi kerak.",
+        "Allohning Kalomi qalbni tiriltiradi, ishonchni mustahkamlaydi va xotirjamlik beradi.",
+        "Qur'on bilan doimiy aloqada bo‘lish sinovlarda sabrli bo‘lishga va gunohlardan saqlanishga yordam beradi.",
+        "Eng yaxshi avlod Qur'onni o‘qish, tushunish va unga amal qilish orqali iymonini mustahkamlagan.",
+        "Inson Allohning Kitobiga ixlos va tafakkur bilan qanchalik ko‘p murojaat qilsa, uning iymoni shunchalik mustahkam, qalbi shunchalik pok va Allohning roziligiga shunchalik yaqin bo‘ladi."
+      ]
+    }
+  ]
+}

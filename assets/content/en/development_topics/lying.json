@@ -1,0 +1,545 @@
+{
+  "lessonId": "topic_character_lying",
+  "title": "Lying",
+  "subtitle": "Lying is deliberately speaking untruth or misleading people; a believer strives for truthfulness in all words and actions.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "At-Tawbah 9:119; Ghafir 40:28; Al-Isra 17:36",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Sunan at-Tirmidhi",
+      "reference": "Al-Bukhari 6094, 33; Muslim 2607, 59; At-Tirmidhi 1973",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lying_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "lying_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "lying_why_2",
+      "type": "introduction",
+      "text": "One lies easily."
+    },
+    {
+      "id": "lying_why_3",
+      "type": "introduction",
+      "text": "He deceives others for personal gain, justifies himself with lies, hides the truth, breaks promises, and believes that a \"small lie\" will not hurt anyone."
+    },
+    {
+      "id": "lying_why_4",
+      "type": "introduction",
+      "text": "Over time, people stop trusting him."
+    },
+    {
+      "id": "lying_why_5",
+      "type": "introduction",
+      "text": "Even when he tells the truth, others begin to doubt his words."
+    },
+    {
+      "id": "lying_why_6",
+      "type": "introduction",
+      "text": "The other person always speaks the truth."
+    },
+    {
+      "id": "lying_why_7",
+      "type": "introduction",
+      "text": "Sometimes it is difficult."
+    },
+    {
+      "id": "lying_why_8",
+      "type": "introduction",
+      "text": "Sometimes honesty costs him money, time, or personal benefit."
+    },
+    {
+      "id": "lying_why_9",
+      "type": "introduction",
+      "text": "But he knows that Allah sees and hears every word he says."
+    },
+    {
+      "id": "lying_why_10",
+      "type": "introduction",
+      "text": "For that reason, he would rather lose a worldly benefit than lose the pleasure of his Lord."
+    },
+    {
+      "id": "lying_why_11",
+      "type": "introduction",
+      "text": "Which of these two people will people respect?"
+    },
+    {
+      "id": "lying_why_12",
+      "type": "introduction",
+      "text": "Which one will Allah be pleased with?"
+    },
+    {
+      "id": "lying_why_13",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "lying_why_14",
+      "type": "introduction",
+      "text": "Truthfulness and avoiding lies are among the greatest qualities of a Muslim."
+    },
+    {
+      "id": "lying_why_15",
+      "type": "introduction",
+      "text": "They build trust, preserve families, make business honest, and create a healthy society."
+    },
+    {
+      "id": "lying_why_16",
+      "type": "introduction",
+      "text": "Lying destroys the opposite."
+    },
+    {
+      "id": "lying_why_17",
+      "type": "introduction",
+      "text": "It destroys trust, creates suspicion, ruins friendships, and becomes the cause of many other sins."
+    },
+    {
+      "id": "lying_why_18",
+      "type": "introduction",
+      "text": "Very often, one lie requires another, then another, until a person becomes trapped in his own deception."
+    },
+    {
+      "id": "lying_why_19",
+      "type": "introduction",
+      "text": "All of the Prophets were completely truthful."
+    },
+    {
+      "id": "lying_why_20",
+      "type": "introduction",
+      "text": "That is why people trusted them even before they received prophethood."
+    },
+    {
+      "id": "lying_why_21",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "lying_why_22",
+      "type": "introduction",
+      "text": "Even before the revelation, the people of Makkah called him As-Sadiq (The Truthful) and Al-Amin (The Trustworthy)."
+    },
+    {
+      "id": "lying_why_23",
+      "type": "introduction",
+      "text": "Even his enemies acknowledged his honesty."
+    },
+    {
+      "id": "lying_why_24",
+      "type": "introduction",
+      "text": "That is why Islam teaches a believer to speak the truth in every circumstance, except in the limited situations where Islamic law itself permits concealing the truth or using indirect speech to prevent a greater harm."
+    },
+    {
+      "id": "lying_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why truthfulness is the foundation of faith;",
+        "why lying is considered one of the major sins;",
+        "how lying destroys trust;",
+        "the different forms of lying;",
+        "how to develop the habit of always speaking the truth."
+      ]
+    },
+    {
+      "id": "lying_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "lying_main_1",
+      "type": "mainText",
+      "text": "Lying is the deliberate act of saying something false, concealing the truth, or misleading others. A believer strives to be truthful in all of his words and actions because truthfulness leads to righteousness and the pleasure of Allah, while lying leads to sin, the loss of trust, and punishment."
+    },
+    {
+      "id": "lying_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "lying_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! Fear Allah and be with those who are truthful.\"\nSurah At-Tawbah, 9:119."
+    },
+    {
+      "id": "lying_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah commands the believers to be among truthful people. Truthfulness is one of the qualities of those who fear their Lord."
+    },
+    {
+      "id": "lying_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, Allah does not guide one who is a transgressor and a liar.\"\nSurah Ghafir, 40:28."
+    },
+    {
+      "id": "lying_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nPersistent lying deprives a person of Allah's guidance. A habitual liar gradually moves farther away from the truth."
+    },
+    {
+      "id": "lying_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Do not follow that of which you have no knowledge. Indeed, the hearing, the sight, and the heart—about all of these you will be questioned.\"\nSurah Al-Isra, 17:36."
+    },
+    {
+      "id": "lying_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA Muslim should not speak about matters that he does not know for certain. Spreading rumors, assumptions, and unverified information may also become a form of lying."
+    },
+    {
+      "id": "lying_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "lying_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Indeed, truthfulness leads to righteousness, and righteousness leads to Paradise. A man continues to speak the truth until he is recorded with Allah as a truthful person. Indeed, lying leads to wickedness, and wickedness leads to the Fire. A man continues to lie until he is recorded with Allah as a liar.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6094.\nImam Muslim, Sahih, Hadith No. 2607."
+    },
+    {
+      "id": "lying_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nTruthfulness and lying shape a person's character. Every word a person speaks brings him either closer to righteousness or closer to sin."
+    },
+    {
+      "id": "lying_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"The signs of a hypocrite are three: when he speaks, he lies; when he makes a promise, he breaks it; and when he is entrusted, he betrays the trust.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 33.\nImam Muslim, Sahih, Hadith No. 59."
+    },
+    {
+      "id": "lying_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nLying is one of the most dangerous signs of hypocrisy. Even if a person considers his lie insignificant, the habit of lying gradually corrupts his character and destroys people's trust in him."
+    },
+    {
+      "id": "lying_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "lying_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"A believer chooses truthfulness even when it seems difficult, because he knows that its outcome is better than the outcome of lying.\"\nSource:\nThis meaning is found in works on Islamic ethics based on the teachings of the Companions."
+    },
+    {
+      "id": "lying_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that lying may sometimes bring temporary benefit. However, that benefit quickly disappears, while the trust of people and the pleasure of Allah may be lost for a very long time."
+    },
+    {
+      "id": "lying_companion_2",
+      "type": "hadithEvidence",
+      "text": "Aishah رضي الله عنها said:\n\"There was no quality more hateful to the Messenger of Allah ﷺ than lying. If someone told a lie in his presence, it remained in his heart until he learned that the person had repented.\"\nNarrated by:\nImam At-Tirmidhi, Sunan, Hadith No. 1973 (*hasan*)."
+    },
+    {
+      "id": "lying_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nLying was extremely hateful to the Messenger of Allah ﷺ. However, when a person sincerely repented and corrected himself, this removed his concern."
+    },
+    {
+      "id": "lying_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "lying_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "lying_scholars_2",
+      "type": "quote",
+      "text": "\"Truthfulness is the foundation of every noble quality, while lying is the foundation of most evil traits.\""
+    },
+    {
+      "id": "lying_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim* (commentary on the hadith about truthfulness and lying)."
+    },
+    {
+      "id": "lying_scholars_4",
+      "type": "mainText",
+      "text": "These words show that truthfulness is the foundation upon which all other noble qualities are built."
+    },
+    {
+      "id": "lying_scholars_5",
+      "type": "mainText",
+      "text": "A person who becomes accustomed to telling the truth finds it much easier to become honest, just, and trustworthy."
+    },
+    {
+      "id": "lying_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "lying_scholars_7",
+      "type": "quote",
+      "text": "\"The tongue is the interpreter of the heart. If the heart is filled with truth, the tongue speaks the truth. If the heart becomes corrupted, lying inevitably appears on the tongue.\""
+    },
+    {
+      "id": "lying_scholars_8",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about the purification of the heart and spiritual development."
+    },
+    {
+      "id": "lying_scholars_9",
+      "type": "mainText",
+      "text": "These words remind us that lying begins not with the tongue, but with the condition of the heart."
+    },
+    {
+      "id": "lying_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "lying_simple_1",
+      "type": "mainText",
+      "text": "Lying is deliberately saying something that is not true in order to deceive another person."
+    },
+    {
+      "id": "lying_simple_2",
+      "type": "mainText",
+      "text": "Lying is not limited to spoken words."
+    },
+    {
+      "id": "lying_simple_3",
+      "type": "mainText",
+      "text": "It can also appear in the form of:"
+    },
+    {
+      "id": "lying_simple_4",
+      "type": "mainText",
+      "text": "making false promises;"
+    },
+    {
+      "id": "lying_simple_5",
+      "type": "mainText",
+      "text": "cheating in business;"
+    },
+    {
+      "id": "lying_simple_6",
+      "type": "mainText",
+      "text": "hiding important facts;"
+    },
+    {
+      "id": "lying_simple_7",
+      "type": "mainText",
+      "text": "spreading unverified information;"
+    },
+    {
+      "id": "lying_simple_8",
+      "type": "mainText",
+      "text": "giving false testimony;"
+    },
+    {
+      "id": "lying_simple_9",
+      "type": "mainText",
+      "text": "pretending to be something one is not."
+    },
+    {
+      "id": "lying_simple_10",
+      "type": "mainText",
+      "text": "A truthful person:"
+    },
+    {
+      "id": "lying_simple_11",
+      "type": "mainText",
+      "text": "speaks only what he believes to be true;"
+    },
+    {
+      "id": "lying_simple_12",
+      "type": "mainText",
+      "text": "does not distort facts for personal benefit;"
+    },
+    {
+      "id": "lying_simple_13",
+      "type": "mainText",
+      "text": "admits his mistakes;"
+    },
+    {
+      "id": "lying_simple_14",
+      "type": "mainText",
+      "text": "fulfills his promises;"
+    },
+    {
+      "id": "lying_simple_15",
+      "type": "mainText",
+      "text": "does not mislead people;"
+    },
+    {
+      "id": "lying_simple_16",
+      "type": "mainText",
+      "text": "remembers that every word is recorded by the angels."
+    },
+    {
+      "id": "lying_simple_17",
+      "type": "mainText",
+      "text": "Truthfulness does not mean being harsh."
+    },
+    {
+      "id": "lying_simple_18",
+      "type": "mainText",
+      "text": "Sometimes the truth should be spoken gently and wisely."
+    },
+    {
+      "id": "lying_simple_19",
+      "type": "mainText",
+      "text": "But it must always remain the truth."
+    },
+    {
+      "id": "lying_simple_20",
+      "type": "mainText",
+      "text": "Imagine a clean mirror."
+    },
+    {
+      "id": "lying_simple_21",
+      "type": "mainText",
+      "text": "As long as it remains clean, it reflects everything accurately."
+    },
+    {
+      "id": "lying_simple_22",
+      "type": "mainText",
+      "text": "But once it becomes covered with dirt, the reflection becomes distorted."
+    },
+    {
+      "id": "lying_simple_23",
+      "type": "mainText",
+      "text": "Truthfulness is like that clean mirror."
+    },
+    {
+      "id": "lying_simple_24",
+      "type": "mainText",
+      "text": "It allows a person to see reality as it truly is."
+    },
+    {
+      "id": "lying_simple_25",
+      "type": "mainText",
+      "text": "Lying gradually covers the heart just as dirt covers a mirror."
+    },
+    {
+      "id": "lying_simple_26",
+      "type": "mainText",
+      "text": "Over time, it becomes more and more difficult for a person to distinguish the truth from his own fabrications."
+    },
+    {
+      "id": "lying_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "lying_life_examples",
+      "type": "list",
+      "items": [
+        "As long as it remains clean, it reflects everything accurately.",
+        "But once it becomes covered with dirt, the reflection becomes distorted.",
+        "Lying gradually covers the heart just as dirt covers a mirror."
+      ]
+    },
+    {
+      "id": "lying_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "lying_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"It was only a small lie. It won't hurt anyone.\" No. Most habitual liars began with what they considered to be \"small\" lies. Small lies gradually make bigger lies seem normal."
+    },
+    {
+      "id": "lying_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"If a lie brings benefit, then it is justified.\" Not always. In Islam, the general rule is truthfulness. Exceptions exist only in situations specifically permitted by the Shariah, such as reconciling people, between spouses to preserve harmony in the family, or during war, as established in authentic hadiths."
+    },
+    {
+      "id": "lying_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"If I hide part of the truth, it is not a lie.\" Not always. If a person intentionally conceals important information in order to mislead someone, this is also a form of deception."
+    },
+    {
+      "id": "lying_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"I lied for a good purpose.\" A good intention does not always justify a forbidden means. A believer first looks for a lawful way to achieve his goal before considering any other option."
+    },
+    {
+      "id": "lying_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "lying_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I always speak the truth, even when it is against my own interests?",
+        "Do I sometimes exaggerate events or hide important facts?",
+        "Do I keep my promises?",
+        "Do I verify information before sharing it with others?",
+        "Would people trust me if they knew all of my words and actions?"
+      ]
+    },
+    {
+      "id": "lying_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "lying_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Pay close attention to your speech and consciously avoid even the smallest lie.",
+        "If you make a mistake, do not justify yourself with falsehood. Admit it honestly and try to correct it.",
+        "Every evening, write in the app one situation in which it was difficult to tell the truth, but you chose truthfulness for the sake of Allah."
+      ]
+    },
+    {
+      "id": "lying_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "lying_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Lying destroys trust, relationships, and a person's character.",
+        "Truthfulness is the foundation of righteousness and one of the greatest qualities of a believer.",
+        "Even a small lie can gradually become a dangerous habit.",
+        "A Muslim must be truthful in his speech, promises, business dealings, testimony, and every other aspect of life.",
+        "The Messenger of Allah ﷺ was known for his complete truthfulness even before prophethood, and he raised his Ummah upon love for the truth.",
+        "The more a person speaks the truth for the sake of Allah, the purer his heart becomes, the stronger people's trust in him grows, and the closer he comes to righteousness, the mercy, and the pleasure of his Lord."
+      ]
+    }
+  ]
+}

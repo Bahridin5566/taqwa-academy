@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_transforms",
+  "title": "Чаро ибодат инсонро тағйир медиҳад",
+  "subtitle": "Ибодат огоҳӣ аз Аллоҳ, интизом, шукр ва масъулиятро тарбия мекунад. Намоз аз корҳои зишт бозмедорад (Ал-Анкабут, 29:45), рӯза барои такво фарз шудааст (Ал-Бақара, 2:183) ва закот пок месозад (Ат-Тавба, 9:103).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_transforms_1",
+      "type": "introduction",
+      "text": "Ибодат огоҳӣ аз Аллоҳ, интизом, шукр ва масъулиятро тарбия мекунад. Намоз аз корҳои зишт бозмедорад (Ал-Анкабут, 29:45), рӯза барои такво фарз шудааст (Ал-Бақара, 2:183) ва закот пок месозад (Ат-Тавба, 9:103)."
+    },
+    {
+      "id": "worship_transforms_2",
+      "type": "mainText",
+      "text": "Тағйир танҳо аз ҳаракати зоҳирӣ худкор пайдо намешавад. Ихлос, дурустӣ, фаҳм, давом ва тавба заруранд. Нишонаи фоида ростқавлӣ, кам шудани зарар, саховат ва баргардонидани ҳуқуқ мебошад. Қабули ниҳоиро танҳо Аллоҳ медонад."
+    }
+  ]
+}

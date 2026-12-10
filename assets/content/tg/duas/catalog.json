@@ -1,0 +1,1598 @@
+{
+  "version": 1,
+  "duaOfDayPriority": [
+    {
+      "slot": "after_prayer",
+      "itemId": "istighfar_3"
+    },
+    {
+      "slot": "evening",
+      "itemId": "evening_adhkar"
+    },
+    {
+      "slot": "night",
+      "itemId": "before_sleep_dua"
+    },
+    {
+      "slot": "morning",
+      "itemId": "morning_adhkar"
+    },
+    {
+      "slot": "after_waking",
+      "itemId": "after_sleep_dua"
+    },
+    {
+      "slot": "travel",
+      "itemId": "traveler_dua"
+    },
+    {
+      "slot": "mosque",
+      "itemId": "entering_mosque"
+    }
+  ],
+  "sections": [
+    {
+      "id": "favorites",
+      "emoji": "⭐",
+      "title": "Интихобшуда",
+      "kind": "favorites",
+      "items": []
+    },
+    {
+      "id": "morning_evening",
+      "emoji": "🌅",
+      "title": "Зикрҳои субҳ ва шом",
+      "items": [
+        {
+          "id": "morning_by_allah",
+          "title": "Субҳ: «Бо иродаи Ту субҳ кардем»",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_by_allah",
+          "title": "Шом: «Бо иродаи Ту шом кардем»",
+          "timeSlots": []
+        },
+        {
+          "id": "sayyidul_istighfar",
+          "title": "Беҳтарин дуои истиғфор",
+          "timeSlots": []
+        },
+        {
+          "id": "raditu_billahi",
+          "title": "Ризоият ба Аллоҳ, ислом ва Паёмбар ﷺ",
+          "timeSlots": []
+        },
+        {
+          "id": "bismillah_protection",
+          "title": "Паноҳ бо номи Аллоҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_evening_afiyah",
+          "title": "Дархости омурзиш ва офият",
+          "timeSlots": []
+        },
+        {
+          "id": "seeking_refuge_from_self",
+          "title": "Паноҳ аз бадии нафс ва шайтон",
+          "timeSlots": []
+        },
+        {
+          "id": "subhanallah_wa_bihamdihi_100",
+          "title": "«Аллоҳ пок аст ва ситоиш аз они Ӯст» — 100 бор",
+          "timeSlots": []
+        },
+        {
+          "id": "tahlil_100",
+          "title": "Калимаи тавҳид — 100 бор",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_beneficial_knowledge",
+          "title": "Субҳ пас аз намоз: илми судманд ва ризқи пок",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_by_your_power",
+          "title": "Субҳ бо иродаи Аллоҳ фаро расид",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_dominion_full",
+          "title": "Эътирофи ҳокимияти Аллоҳ дар субҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_blessings_acknowledgment",
+          "title": "Эътирофи неъматҳои Аллоҳ дар субҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_three_surahs",
+          "title": "Се сураи муҳофизатӣ дар субҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_creation_praise",
+          "title": "Тасбеҳи саҳарӣ ба шумораи офаридаҳо",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_adhkar",
+          "title": "Азкорҳои саҳар",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_by_your_power",
+          "title": "Шом бо иродаи Аллоҳ фаро расид",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_dominion_full",
+          "title": "Эътирофи ҳокимияти Аллоҳ дар шом",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_blessings_acknowledgment",
+          "title": "Эътирофи неъматҳои Аллоҳ дар шом",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_three_surahs",
+          "title": "Се сураи муҳофизатӣ дар шом",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_creation_protection",
+          "title": "Паноҳи шомгоҳӣ бо калимаҳои комили Аллоҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_adhkar",
+          "title": "Азкорҳои шом",
+          "timeSlots": []
+        },
+        {
+          "id": "ayat_al_kursi",
+          "title": "Оятулкурсӣ",
+          "timeSlots": []
+        },
+        {
+          "id": "three_quls",
+          "title": "Се сураи охири Қуръон",
+          "timeSlots": []
+        },
+        {
+          "id": "last_two_ayahs_baqarah",
+          "title": "Ду ояти охири сураи «Бақара»",
+          "timeSlots": []
+        },
+        {
+          "id": "daily_essential_duas",
+          "title": "Дуоҳои асосии ҳаррӯза",
+          "timeSlots": []
+        },
+        {
+          "id": "general_world_hereafter_good",
+          "title": "Некии дунё ва охират",
+          "timeSlots": []
+        },
+        {
+          "id": "ask_for_paradise",
+          "title": "Дархости биҳишт ва паноҳ аз оташ",
+          "timeSlots": []
+        },
+        {
+          "id": "religion_world_hereafter",
+          "title": "Ислоҳи дин, зиндагӣ ва оқибат",
+          "timeSlots": []
+        },
+        {
+          "id": "good_ending",
+          "title": "Дархости оқибати нек",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "after_prayer",
+      "emoji": "🤲",
+      "title": "Баъд аз намоз",
+      "items": [
+        {
+          "id": "after_prayer_istighfar",
+          "title": "Се бор талаби омурзиш пас аз намоз",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tahlil_no_preventer",
+          "title": "Тавҳид ва эътирофи ҳокимияти Аллоҳ пас аз намоз",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tahlil_full_praise",
+          "title": "Зикри пурраи тавҳид пас аз намоз",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tasbih_33_33_34",
+          "title": "Тасбеҳ пас аз намоз: 33, 33 ва 34",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tasbih_complete_100",
+          "title": "Тасбеҳ пас аз намоз бо пур кардани сад",
+          "timeSlots": []
+        },
+        {
+          "id": "ayat_al_kursi_after_prayer",
+          "title": "Оятулкурсӣ пас аз намози фарз",
+          "timeSlots": []
+        },
+        {
+          "id": "protective_surahs_after_prayer",
+          "title": "Сураҳои муҳофизатӣ пас аз намози фарз",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_refuge_disbelief_poverty_grave",
+          "title": "Паноҳ аз куфр, камбағалӣ ва азоби қабр",
+          "timeSlots": []
+        },
+        {
+          "id": "fajr_tahlil_ten",
+          "title": "Таҳлили даҳкарата пас аз фаҷр",
+          "timeSlots": []
+        },
+        {
+          "id": "maghrib_tahlil_ten",
+          "title": "Таҳлили даҳкарата пас аз мағриб",
+          "timeSlots": []
+        },
+        {
+          "id": "fajr_beneficial_knowledge_provision_deeds",
+          "title": "Дониши судманд, ризқи пок ва амали пазируфта",
+          "timeSlots": []
+        },
+        {
+          "id": "istighfar_3",
+          "title": "Истиғфор (3 бор)",
+          "timeSlots": []
+        },
+        {
+          "id": "allahumma_antas_salam",
+          "title": "Аллоҳумма антас-Салом",
+          "timeSlots": []
+        },
+        {
+          "id": "subhanallah_33",
+          "title": "Субҳоналлоҳ (33 бор)",
+          "timeSlots": []
+        },
+        {
+          "id": "alhamdulillah_33",
+          "title": "Алҳамдулиллоҳ (33 бор)",
+          "timeSlots": []
+        },
+        {
+          "id": "allahu_akbar_34",
+          "title": "Аллоҳу акбар (34 бор)",
+          "timeSlots": []
+        },
+        {
+          "id": "la_ilaha_illallah_wahdahu",
+          "title": "Ло илоҳа иллаллоҳу ваҳдаҳу",
+          "timeSlots": []
+        },
+        {
+          "id": "help_in_worship",
+          "title": "Ёрӣ дар зикр ва ибодат",
+          "timeSlots": []
+        },
+        {
+          "id": "forgiveness_in_prayer",
+          "title": "Эътирофи гуноҳ ва дархости омурзиш",
+          "timeSlots": []
+        },
+        {
+          "id": "other_after_prayer_adhkar",
+          "title": "Азкорҳои дигари баъд аз намоз",
+          "timeSlots": []
+        },
+        {
+          "id": "accept_our_deeds",
+          "title": "Дархости пазируфтани ибодат",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "faith_steadfastness",
+      "emoji": "🕋",
+      "title": "Имон ва устуворӣ",
+      "items": [
+        {
+          "id": "fear_of_shirk",
+          "title": "Паноҳ аз ширки ошкору пинҳон",
+          "timeSlots": []
+        },
+        {
+          "id": "guidance_piety_chastity",
+          "title": "Ҳидоят, тақво ва қаноат",
+          "timeSlots": []
+        },
+        {
+          "id": "purification_of_soul",
+          "title": "Поксозии нафс",
+          "timeSlots": []
+        },
+        {
+          "id": "steadfast_heart",
+          "title": "Устувории дил дар дин",
+          "timeSlots": []
+        },
+        {
+          "id": "ask_for_allahs_love",
+          "title": "Дархости муҳаббати Аллоҳ",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "character_heart",
+      "emoji": "💚",
+      "title": "Ахлоқ ва дил",
+      "items": [
+        {
+          "id": "evil_character_actions_desires",
+          "title": "Паноҳ аз ахлоқ, амал ва хоҳишҳои бад",
+          "timeSlots": []
+        },
+        {
+          "id": "evil_senses_heart_desire",
+          "title": "Паноҳ аз бадии шунавоӣ, биноӣ, забон ва дил",
+          "timeSlots": []
+        },
+        {
+          "id": "hunger_and_treachery",
+          "title": "Паноҳ аз гуруснагӣ ва хиёнат",
+          "timeSlots": []
+        },
+        {
+          "id": "evil_of_deeds",
+          "title": "Паноҳ аз бадии амалҳои гузашта ва оянда",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "before_sleep",
+      "emoji": "🌙",
+      "title": "Пеш аз хоб",
+      "items": [
+        {
+          "id": "before_sleep_dua",
+          "title": "Дуо пеш аз хоб",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "sleep_ayat_al_kursi",
+          "title": "Оятулкурсӣ пеш аз хоб",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "sleep_three_quls",
+          "title": "Се сураи охир пеш аз хоб",
+          "timeSlots": []
+        },
+        {
+          "id": "sleep_last_ayahs_baqarah",
+          "title": "Оятҳои охири «Бақара» пеш аз хоб",
+          "timeSlots": []
+        },
+        {
+          "id": "waking_at_night_dua",
+          "title": "Дуо ҳангоми бедор шудан шабона",
+          "timeSlots": []
+        },
+        {
+          "id": "before_sleep",
+          "title": "Пеш аз хоб",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "sleep_surrender",
+          "title": "Супоридани худ ба Аллоҳ пеш аз хоб",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "after_bad_dream",
+          "title": "Пас аз хоби нохуш",
+          "timeSlots": [
+            "night"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after_waking",
+      "emoji": "☀",
+      "title": "Баъд аз бедоршавӣ",
+      "items": [
+        {
+          "id": "after_sleep_dua",
+          "title": "Дуо баъд аз бедор шудан",
+          "timeSlots": [
+            "after_waking"
+          ]
+        },
+        {
+          "id": "gratitude_new_life",
+          "title": "Шукр барои зиндагии нав",
+          "timeSlots": []
+        },
+        {
+          "id": "after_waking_adhkar",
+          "title": "Азкорҳо баъд аз бедор шудан",
+          "timeSlots": []
+        },
+        {
+          "id": "waking_up",
+          "title": "Пас аз бедор шудан",
+          "timeSlots": [
+            "after_waking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prayer_mosque",
+      "emoji": "🕌",
+      "title": "Намоз ва масҷид",
+      "items": [
+        {
+          "id": "after_wudu",
+          "title": "Баъд аз таҳорат",
+          "timeSlots": []
+        },
+        {
+          "id": "entering_mosque",
+          "title": "Ҳангоми ворид шудан ба масҷид",
+          "timeSlots": []
+        },
+        {
+          "id": "leaving_mosque",
+          "title": "Ҳангоми баромадан аз масҷид",
+          "timeSlots": []
+        },
+        {
+          "id": "adhan_response",
+          "title": "Посух ба муаззин",
+          "timeSlots": []
+        },
+        {
+          "id": "after_adhan",
+          "title": "Баъд аз азон",
+          "timeSlots": []
+        },
+        {
+          "id": "between_adhan_iqamah",
+          "title": "Миёни азон ва иқомат",
+          "timeSlots": []
+        },
+        {
+          "id": "iqamah_started",
+          "title": "Оғози иқомат",
+          "timeSlots": []
+        },
+        {
+          "id": "straighten_rows",
+          "title": "Мутобиқ кардани сафҳо",
+          "timeSlots": []
+        },
+        {
+          "id": "opening_takbir",
+          "title": "Такбири оғози намоз",
+          "timeSlots": []
+        },
+        {
+          "id": "opening_supplication",
+          "title": "Дуои оғози намоз",
+          "timeSlots": []
+        },
+        {
+          "id": "before_wudu",
+          "title": "Пеш аз таҳорат",
+          "timeSlots": []
+        },
+        {
+          "id": "going_to_prayer",
+          "title": "Ҳангоми баромадан ба намоз",
+          "timeSlots": []
+        },
+        {
+          "id": "during_adhan",
+          "title": "Ҳангоми азон",
+          "timeSlots": []
+        },
+        {
+          "id": "prayer_opening_praise",
+          "title": "Дуои оғози намоз",
+          "timeSlots": []
+        },
+        {
+          "id": "prayer_opening_purification",
+          "title": "Дуои оғози намоз барои покшавӣ аз гуноҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_basic_glorification",
+          "title": "Зикри асосӣ дар рукуъ",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_forgiveness",
+          "title": "Тасбеҳ ва талаби омурзиш дар рукуъ ва саҷда",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_holy_lord",
+          "title": "Парвардигори поки фариштагон ва Рӯҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "rising_from_ruku",
+          "title": "Ҳангоми бархостан аз рукуъ",
+          "timeSlots": []
+        },
+        {
+          "id": "standing_abundant_praise",
+          "title": "Ҳамди фаровон пас аз рукуъ",
+          "timeSlots": []
+        },
+        {
+          "id": "sujud_basic_glorification",
+          "title": "Зикри асосӣ дар саҷда",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_forgiveness",
+          "title": "Тасбеҳ ва талаби омурзиш дар рукуъ ва саҷда",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_holy_lord",
+          "title": "Парвардигори поки фариштагон ва Рӯҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "sujud_complete_forgiveness",
+          "title": "Дархости пурраи омурзиш дар саҷда",
+          "timeSlots": []
+        },
+        {
+          "id": "between_prostrations_full",
+          "title": "Дуо миёни ду саҷда",
+          "timeSlots": []
+        },
+        {
+          "id": "tashahhud_ibn_masud",
+          "title": "Ташаҳҳуди Ибни Масъуд",
+          "timeSlots": []
+        },
+        {
+          "id": "salawat_ibrahimiyya",
+          "title": "Салавоти Иброҳимӣ",
+          "timeSlots": []
+        },
+        {
+          "id": "salawat_abu_humayd",
+          "title": "Салавот дар ривояти Абу Ҳумайд",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_sin_and_debt",
+          "title": "Паноҳ аз гуноҳ ва вазнинии қарз",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_tawhid_forgiveness",
+          "title": "Омурзиш бо шаҳодати тавҳид",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_greatest_name",
+          "title": "Дуо бо номи бузургтарини Аллоҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_mannan_paradise",
+          "title": "Дархости биҳишт бо номҳои Аллоҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "witr_qunut_hasan",
+          "title": "Қунути витр дар ривояти Ҳасан",
+          "timeSlots": []
+        },
+        {
+          "id": "witr_qunut_hanafi",
+          "title": "Қунути витр дар мазҳаби ҳанафӣ",
+          "timeSlots": []
+        },
+        {
+          "id": "after_witr_subhanal_malikil_quddus",
+          "title": "Пас аз анҷоми витр",
+          "timeSlots": []
+        },
+        {
+          "id": "four_trials_after_tashahhud",
+          "title": "Паноҳ аз чаҳор озмоиши бузург",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "food_drink",
+      "emoji": "🍽",
+      "title": "Таом ва нӯшиданӣ",
+      "items": [
+        {
+          "id": "before_eating",
+          "title": "Пеш аз хӯрок",
+          "timeSlots": []
+        },
+        {
+          "id": "after_eating_provision",
+          "title": "Пас аз хӯрок: шукр барои ризқи атошуда",
+          "timeSlots": []
+        },
+        {
+          "id": "after_eating_abundant_praise",
+          "title": "Пас аз хӯрок: ситоиши фаровону бобаракат",
+          "timeSlots": []
+        },
+        {
+          "id": "after_drinking",
+          "title": "Пас аз нӯшидан",
+          "timeSlots": []
+        },
+        {
+          "id": "after_eating",
+          "title": "Баъд аз таом",
+          "timeSlots": []
+        },
+        {
+          "id": "forgot_bismillah",
+          "title": "Агар гуфтани «Бисмиллоҳ» фаромӯш шавад",
+          "timeSlots": []
+        },
+        {
+          "id": "breaking_fast",
+          "title": "Ҳангоми ифтор",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_guests",
+          "title": "Дуои меҳмон барои соҳибони хона",
+          "timeSlots": []
+        },
+        {
+          "id": "after_meal_treat",
+          "title": "Барои касе, ки хӯроку нӯшокӣ дод",
+          "timeSlots": []
+        },
+        {
+          "id": "iftar_at_host",
+          "title": "Дуо барои соҳибони хона пас аз зиёфат",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "daily_purity",
+      "emoji": "🚿",
+      "title": "Зиндагии рӯзмарра ва покӣ",
+      "items": [
+        {
+          "id": "entering_toilet",
+          "title": "Пеш аз ворид шудан ба ҳоҷатхона",
+          "timeSlots": []
+        },
+        {
+          "id": "leaving_toilet",
+          "title": "Пас аз баромадан аз ҳоҷатхона",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "daily_etiquette",
+      "emoji": "🤝",
+      "title": "Одоби рӯзмарра",
+      "items": [
+        {
+          "id": "sneezing_etiquette",
+          "title": "Ҳангоми атса задан чӣ бояд гуфт",
+          "timeSlots": []
+        },
+        {
+          "id": "anger_refuge",
+          "title": "Ҳангоми хашм",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "communication_gatherings",
+      "emoji": "💬",
+      "title": "Мулоқот ва маҷлисҳо",
+      "items": [
+        {
+          "id": "gathering_expiation",
+          "title": "Каффораи хатогиҳои маҷлис",
+          "timeSlots": []
+        },
+        {
+          "id": "love_for_allah_response",
+          "title": "Ҷавоб ба касе, ки барои Аллоҳ дӯст медорад",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "daily_states",
+      "emoji": "🌿",
+      "title": "Ҳолатҳои ҳаррӯза",
+      "items": [
+        {
+          "id": "hearing_rooster",
+          "title": "Ҳангоми шунидани бонги хурӯс",
+          "timeSlots": []
+        },
+        {
+          "id": "hearing_donkey",
+          "title": "Ҳангоми шунидани овози хар",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "emoji": "👕",
+      "title": "Либос",
+      "items": [
+        {
+          "id": "new_clothes",
+          "title": "Ҳангоми пӯшидани либоси нав",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_for_new_clothes",
+          "title": "Дуо барои касе, ки либоси нав пӯшидааст",
+          "timeSlots": []
+        },
+        {
+          "id": "wearing_clothes",
+          "title": "Ҳангоми пӯшидани либос",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "home_travel",
+      "emoji": "🚶",
+      "title": "Хона ва сафар",
+      "items": [
+        {
+          "id": "leaving_home",
+          "title": "Пеш аз баромадан аз хона",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "entering_home",
+          "title": "Ҳангоми ворид шудан ба хона",
+          "timeSlots": []
+        },
+        {
+          "id": "before_travel",
+          "title": "Пеш аз сафар",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "travel_dua",
+          "title": "Дуои сафар",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "return_from_travel",
+          "title": "Ҳангоми бозгашт аз сафар",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "stopping_place",
+          "title": "Ҳангоми таваққуф дар ҷойи нав",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "entering_town",
+          "title": "Ҳангоми ворид шудан ба шаҳр ё деҳа",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "travel_uphill_downhill",
+          "title": "Ҳангоми болоравӣ ва поёнфароӣ дар сафар",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "traveler_dua",
+          "title": "Дуои мусофир",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "returning_home",
+          "title": "Ҳангоми бозгашт ба хона",
+          "timeSlots": []
+        },
+        {
+          "id": "new_home",
+          "title": "Ҳангоми ҷойгир шудан дар макони нав",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "emoji": "👨‍👩‍👧",
+      "title": "Оила",
+      "items": [
+        {
+          "id": "newlywed_blessing",
+          "title": "Табрики навхонадорон",
+          "timeSlots": []
+        },
+        {
+          "id": "spouse_goodness_and_protection",
+          "title": "Дархости хайри ҳамсар",
+          "timeSlots": []
+        },
+        {
+          "id": "before_intimacy",
+          "title": "Пеш аз наздикии заношӯӣ",
+          "timeSlots": []
+        },
+        {
+          "id": "family_comfort_and_leadership",
+          "title": "Хонаводаи солеҳ ва намуна барои парҳезгорон",
+          "timeSlots": []
+        },
+        {
+          "id": "prayer_for_self_and_offspring",
+          "title": "Пойдорӣ дар намоз барои худ ва фарзандон",
+          "timeSlots": []
+        },
+        {
+          "id": "gratitude_and_offspring_righteousness",
+          "title": "Шукри Аллоҳ ва ислоҳи фарзандон",
+          "timeSlots": []
+        },
+        {
+          "id": "submission_and_righteous_descendants",
+          "title": "Итоат ба Аллоҳ ва насли солеҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "righteous_offspring_zakariyya",
+          "title": "Дархости Закариё барои насли нек",
+          "timeSlots": []
+        },
+        {
+          "id": "not_left_childless",
+          "title": "Дархости бе насл намондан",
+          "timeSlots": []
+        },
+        {
+          "id": "righteous_child_ibrahim",
+          "title": "Дархости Иброҳим барои фарзанди солеҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "children_protection_ibrahim",
+          "title": "Ҳифзи кӯдакон бо калимаҳои комили Аллоҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "for_parents",
+          "title": "Дуо барои падару модар",
+          "timeSlots": []
+        },
+        {
+          "id": "for_children",
+          "title": "Дуо барои фарзандон",
+          "timeSlots": []
+        },
+        {
+          "id": "for_spouse",
+          "title": "Дуо барои ҳамсар",
+          "timeSlots": []
+        },
+        {
+          "id": "newborn",
+          "title": "Ҳангоми таваллуди кӯдак",
+          "timeSlots": []
+        },
+        {
+          "id": "for_family",
+          "title": "Дуо барои аҳли оила",
+          "timeSlots": []
+        },
+        {
+          "id": "for_relatives",
+          "title": "Дуо барои хешовандон",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "work_study",
+      "emoji": "💼",
+      "title": "Кор ва таҳсил",
+      "items": [
+        {
+          "id": "increase_in_knowledge",
+          "title": "Дархости зиёд шудани дониш",
+          "timeSlots": []
+        },
+        {
+          "id": "fajr_beneficial_knowledge_provision_deeds",
+          "title": "Дониши судманд, ризқи пок ва амали пазируфта",
+          "timeSlots": []
+        },
+        {
+          "id": "refuge_from_useless_knowledge_four",
+          "title": "Паноҳ аз чор офати маънавӣ",
+          "timeSlots": []
+        },
+        {
+          "id": "wisdom_and_righteous_company",
+          "title": "Ҳикмат ва пайвастан ба солеҳон",
+          "timeSlots": []
+        },
+        {
+          "id": "musa_ease_and_eloquence",
+          "title": "Осон шудани кор ва равшании сухан",
+          "timeSlots": []
+        },
+        {
+          "id": "truthful_entrance_and_exit",
+          "title": "Вуруди нек, хуруҷи нек ва ёрӣ",
+          "timeSlots": []
+        },
+        {
+          "id": "make_difficulty_easy",
+          "title": "Осон шудани кори душвор",
+          "timeSlots": []
+        },
+        {
+          "id": "before_work",
+          "title": "Пеш аз кор",
+          "timeSlots": []
+        },
+        {
+          "id": "before_exam",
+          "title": "Пеш аз имтиҳон",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbi_zidni_ilma",
+          "title": "Дархости афзоиши дониш",
+          "timeSlots": []
+        },
+        {
+          "id": "useful_knowledge",
+          "title": "Дархости дониши судманд",
+          "timeSlots": []
+        },
+        {
+          "id": "refuge_from_useless_knowledge",
+          "title": "Паноҳ аз илми бесуд",
+          "timeSlots": []
+        },
+        {
+          "id": "halal_rizq_work",
+          "title": "Дархости ризқи ҳалол",
+          "timeSlots": []
+        },
+        {
+          "id": "ease_in_affairs",
+          "title": "Дархости осонӣ дар корҳо",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "illness_healing",
+      "emoji": "🩺",
+      "title": "Беморӣ ва шифо",
+      "items": [
+        {
+          "id": "ayyub_affliction_mercy",
+          "title": "Дуои Айюб ҳангоми озмоиши беморӣ",
+          "timeSlots": []
+        },
+        {
+          "id": "calamity_dua",
+          "title": "Ҳангоми мусибат ё талафот",
+          "timeSlots": []
+        },
+        {
+          "id": "healing_lord_of_mankind",
+          "title": "Шифо аз Парвардигори мардум",
+          "timeSlots": []
+        },
+        {
+          "id": "ruqyah_in_name_of_allah",
+          "title": "Рукъия бо номи Аллоҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "body_pain_three_and_seven",
+          "title": "Дуо ҳангоми дарди бадан",
+          "timeSlots": []
+        },
+        {
+          "id": "visit_sick_healing_seven",
+          "title": "Дуои ҳафткарата ҳангоми аёдати бемор",
+          "timeSlots": []
+        },
+        {
+          "id": "visit_sick_no_harm_purification",
+          "title": "Тасаллои бемор ва умед ба покшавӣ",
+          "timeSlots": []
+        },
+        {
+          "id": "healing_with_soil_and_saliva",
+          "title": "Рукъияи ривоятшуда бо хок",
+          "timeSlots": []
+        },
+        {
+          "id": "refuge_from_severe_diseases",
+          "title": "Паноҳ аз бемориҳои вазнин",
+          "timeSlots": []
+        },
+        {
+          "id": "fever_cooling_supplication",
+          "title": "Муроҷиат ба Аллоҳ ҳангоми таб",
+          "timeSlots": []
+        },
+        {
+          "id": "pain_in_body",
+          "title": "Ҳангоми дарди бадан",
+          "timeSlots": []
+        },
+        {
+          "id": "healing_sick",
+          "title": "Дуо барои шифои бемор",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_sick_seven_times",
+          "title": "Дуои ҳафткарата барои бемор",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_sick_encouragement",
+          "title": "Суханони тасаллӣ ба бемор",
+          "timeSlots": []
+        },
+        {
+          "id": "ruqyah_for_illness",
+          "title": "Руқия аз беморӣ ва чашми бад",
+          "timeSlots": []
+        }
+      ],
+      "disclaimer": "Дуо ва рукъияи иҷозатдода шаклҳои ибодат ва муроҷиат ба Аллоҳ мебошанд. Онҳо ҷойгузини тафтиши тиббӣ, бекоркунии табобати таъиншуда ва таъхир дар ёрии таъҷилӣ нестанд."
+    },
+    {
+      "id": "funeral_janaza",
+      "emoji": "🕯",
+      "title": "Ҷаноза ва дафн",
+      "items": [
+        {
+          "id": "dying_person_shahada",
+          "title": "Талқини шаҳодат ба шахси дар ҳоли марг",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_living_and_dead",
+          "title": "Дуои умумии намози ҷаноза",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_deceased_full",
+          "title": "Дуои пурра барои майит дар намози ҷаноза",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_deceased_protection",
+          "title": "Дуо барои ҳифзи майит",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_child_supplication",
+          "title": "Дуои намози ҷаноза барои кӯдак",
+          "timeSlots": []
+        },
+        {
+          "id": "placing_deceased_in_grave",
+          "title": "Ҳангоми гузоштани майит ба қабр",
+          "timeSlots": []
+        },
+        {
+          "id": "after_burial_steadfastness",
+          "title": "Талаби омурзиш ва устуворӣ пас аз дафн",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_graves",
+          "title": "Дуо ҳангоми зиёрати қабристон",
+          "timeSlots": []
+        },
+        {
+          "id": "prophetic_condolence",
+          "title": "Суханони паёмбаронаи тасаллият",
+          "timeSlots": []
+        },
+        {
+          "id": "general_condolence_prayer",
+          "title": "Дуои кӯтоҳи тасаллият",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "trials",
+      "emoji": "❤️",
+      "title": "Озмоишҳо",
+      "items": [
+        {
+          "id": "distress_dua",
+          "title": "Ҳангоми изтироб ва мусибати сахт",
+          "timeSlots": []
+        },
+        {
+          "id": "anxiety_and_debt",
+          "title": "Аз изтироб, нотавонӣ ва қарз",
+          "timeSlots": []
+        },
+        {
+          "id": "calamity_dua",
+          "title": "Савоб ҳангоми мусибат ва ҷуброни беҳтар",
+          "timeSlots": []
+        },
+        {
+          "id": "condolence_words",
+          "title": "Суханони таъзия",
+          "timeSlots": []
+        },
+        {
+          "id": "anxiety",
+          "title": "Ҳангоми изтироб",
+          "timeSlots": []
+        },
+        {
+          "id": "grief",
+          "title": "Ҳангоми ғамгинӣ",
+          "timeSlots": []
+        },
+        {
+          "id": "fear",
+          "title": "Ҳангоми тарс",
+          "timeSlots": []
+        },
+        {
+          "id": "illness",
+          "title": "Ҳангоми беморӣ",
+          "timeSlots": []
+        },
+        {
+          "id": "distress",
+          "title": "Ҳангоми изтироби сахт",
+          "timeSlots": []
+        },
+        {
+          "id": "poverty",
+          "title": "Ҳангоми камбизоатӣ ва эҳтиёҷ",
+          "timeSlots": []
+        },
+        {
+          "id": "debts",
+          "title": "Ҳангоми қарздорӣ",
+          "timeSlots": []
+        },
+        {
+          "id": "misfortune",
+          "title": "Ҳангоми мусибат",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "emoji": "🌧",
+      "title": "Офатҳои табиӣ",
+      "items": [
+        {
+          "id": "during_rain",
+          "title": "Ҳангоми борон",
+          "timeSlots": []
+        },
+        {
+          "id": "when_raining",
+          "title": "Ҳангоми боридани борон",
+          "timeSlots": []
+        },
+        {
+          "id": "after_rain",
+          "title": "Пас аз борон",
+          "timeSlots": []
+        },
+        {
+          "id": "strong_wind",
+          "title": "Ҳангоми вазидани боди сахт",
+          "timeSlots": []
+        },
+        {
+          "id": "thunder_lightning",
+          "title": "Ҳангоми раъду барқ",
+          "timeSlots": []
+        },
+        {
+          "id": "new_moon",
+          "title": "Ҳангоми дидани моҳи нав",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "protection",
+      "emoji": "🛡",
+      "title": "Муҳофизат",
+      "items": [
+        {
+          "id": "from_shaytan",
+          "title": "Паноҳ аз шайтон",
+          "timeSlots": []
+        },
+        {
+          "id": "from_evil_eye",
+          "title": "Паноҳ аз чашми бад",
+          "timeSlots": []
+        },
+        {
+          "id": "from_sorcery",
+          "title": "Паноҳ аз сеҳру ҷоду",
+          "timeSlots": []
+        },
+        {
+          "id": "from_harm",
+          "title": "Паноҳ аз зарар",
+          "timeSlots": []
+        },
+        {
+          "id": "protect_children",
+          "title": "Ҳифзи фарзандон",
+          "timeSlots": []
+        },
+        {
+          "id": "protect_property",
+          "title": "Ҳифзи молу мулк",
+          "timeSlots": []
+        },
+        {
+          "id": "loss_of_blessings",
+          "title": "Паноҳ аз аз даст рафтани неъмат ва офият",
+          "timeSlots": []
+        },
+        {
+          "id": "severe_trials_bad_fate",
+          "title": "Паноҳ аз озмоиши сахт ва оқибати бад",
+          "timeSlots": []
+        },
+        {
+          "id": "laziness_old_age_dajjal_grave",
+          "title": "Аз танбалӣ, пирии нотавон ва озмоишҳои бузург",
+          "timeSlots": []
+        },
+        {
+          "id": "debt_enemy_rejoicing",
+          "title": "Аз вазнинии қарз ва шодии душманон",
+          "timeSlots": []
+        },
+        {
+          "id": "four_trials_after_tashahhud",
+          "title": "Паноҳ аз чаҳор озмоиши бузург",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "repentance",
+      "emoji": "🤲",
+      "title": "Тавба",
+      "items": [
+        {
+          "id": "istighfar",
+          "title": "Истиғфор",
+          "timeSlots": []
+        },
+        {
+          "id": "yunus_dua",
+          "title": "Дуои паёмбар Юнус",
+          "timeSlots": []
+        },
+        {
+          "id": "forgiveness_sins",
+          "title": "Дархости омурзиши гуноҳон",
+          "timeSlots": []
+        },
+        {
+          "id": "repentance_after_mistake",
+          "title": "Тавба баъд аз хато",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "rizq",
+      "emoji": "💰",
+      "title": "Ризқ ва баркат",
+      "items": [
+        {
+          "id": "need_for_allah_goodness",
+          "title": "Эътирофи ниёз ба хайри Аллоҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "lawful_sufficiency_and_grace",
+          "title": "Кифоят бо ҳалол ва бениёзӣ аз ҳаром",
+          "timeSlots": []
+        },
+        {
+          "id": "halal_rizq",
+          "title": "Дархости ризқи ҳалол",
+          "timeSlots": []
+        },
+        {
+          "id": "barakah",
+          "title": "Дархости баракат",
+          "timeSlots": []
+        },
+        {
+          "id": "ease_debts",
+          "title": "Дархости осонӣ дар пардохти қарз",
+          "timeSlots": []
+        },
+        {
+          "id": "success_trade",
+          "title": "Дархости муваффақият дар тиҷорат",
+          "timeSlots": []
+        },
+        {
+          "id": "blessing_work",
+          "title": "Дархости баракат дар кор",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "quranic_duas",
+      "emoji": "📖",
+      "title": "Дуоҳои Қуръон",
+      "items": [
+        {
+          "id": "parents_mercy",
+          "title": "Раҳмат барои падару модар",
+          "timeSlots": []
+        },
+        {
+          "id": "parents_and_believers_forgiveness",
+          "title": "Омурзиш барои худ, падару модар ва мӯъминон",
+          "timeSlots": []
+        },
+        {
+          "id": "noah_parents_home_believers",
+          "title": "Дуои Нуҳ барои падару модар ва мӯъминон",
+          "timeSlots": []
+        },
+        {
+          "id": "noah_help_against_denial",
+          "title": "Дуои Нуҳ барои ёрӣ дар баробари дурӯғ",
+          "timeSlots": []
+        },
+        {
+          "id": "noah_blessed_landing",
+          "title": "Дуои Нуҳ барои ҷойи бобаракат",
+          "timeSlots": []
+        },
+        {
+          "id": "solomon_gratitude_parents",
+          "title": "Шукр барои неъматҳои худ ва падару модар",
+          "timeSlots": []
+        },
+        {
+          "id": "believers_no_rancor",
+          "title": "Омурзиши мӯъминон ва покии дил",
+          "timeSlots": []
+        },
+        {
+          "id": "hearts_not_deviate",
+          "title": "Нигоҳ доштани дил пас аз ҳидоят",
+          "timeSlots": []
+        },
+        {
+          "id": "believers_forgiveness_mercy",
+          "title": "Имон, омурзиш ва раҳмат",
+          "timeSlots": []
+        },
+        {
+          "id": "steadfastness_and_victory",
+          "title": "Омурзиш, устуворӣ ва ёрӣ",
+          "timeSlots": []
+        },
+        {
+          "id": "reconcile_hearts_and_peace",
+          "title": "Оштии дилҳо ва роҳҳои сулҳ",
+          "timeSlots": []
+        },
+        {
+          "id": "guidance_piety_chastity_contentment",
+          "title": "Ҳидоят, тақво, покдоманӣ ва бениёзӣ",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_atina",
+          "title": "«Эй Парвардигори мо, ба мо некӣ ато кун»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_ghfir_lana",
+          "title": "«Эй Парвардигори мо, моро биёмурз»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbi_zidni_ilma_quran",
+          "title": "Дуои қуръонӣ барои зиёд шудани дониш",
+          "timeSlots": []
+        },
+        {
+          "id": "prophet_refuge_from_devils",
+          "title": "Паноҳ аз иғвоҳои шайтонҳо",
+          "timeSlots": []
+        },
+        {
+          "id": "prophet_judge_with_truth",
+          "title": "Доварӣ ба ҳақ",
+          "timeSlots": []
+        },
+        {
+          "id": "isa_table_spread",
+          "title": "Суфра аз осмон",
+          "timeSlots": []
+        },
+        {
+          "id": "isa_servants_forgiveness",
+          "title": "Биёмурзии барои бандагон",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbighfir_li",
+          "title": "«Эй Парвардигори ман, биёмурз ва раҳм кун»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbishrahli_sadri",
+          "title": "«Эй Парвардигори ман, синаамро кушода гардон»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbi_inni_lima_anzalta",
+          "title": "«Эй Парвардигори ман, ба хайре, ки мефиристӣ, ниёзмандам»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_la_tuzigh",
+          "title": "«Эй Парвардигори мо, дилҳои моро каҷ магардон»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_hablana",
+          "title": "«Эй Парвардигори мо, аз ҳамсарону фарзандонамон равшании чашм ато кун»",
+          "timeSlots": []
+        },
+        {
+          "id": "other_quranic_duas",
+          "title": "Дуоҳои дигари Қуръон",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "prophets_duas",
+      "emoji": "👤",
+      "title": "Дуоҳои анбиё",
+      "items": [
+        {
+          "id": "dua_adam",
+          "title": "Дуои Одам عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_nuh",
+          "title": "Дуои Нӯҳ عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_ibrahim",
+          "title": "Дуоҳои Иброҳим عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_musa",
+          "title": "Дуоҳои Мӯсо عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_yunus",
+          "title": "Дуои Юнус عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_ayyub",
+          "title": "Дуои Айюб عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_zakariya",
+          "title": "Дуоҳои Закариё عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_isa",
+          "title": "Дуоҳои Исо عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_muhammad",
+          "title": "Дуоҳои Паёмбар Муҳаммад ﷺ",
+          "timeSlots": []
+        }
+      ]
+    }
+  ]
+}

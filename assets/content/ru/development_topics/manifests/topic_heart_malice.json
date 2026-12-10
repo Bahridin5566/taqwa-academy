@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_heart_malice",
+  "type": "topic",
+  "area": "heart",
+  "title": "Злоба и желание мести",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 17,
+  "contentFile": "heart_malice",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

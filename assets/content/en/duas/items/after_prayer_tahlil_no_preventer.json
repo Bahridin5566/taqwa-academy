@@ -1,0 +1,14 @@
+{
+  "id": "after_prayer_tahlil_no_preventer",
+  "status": "available",
+  "source": "Hadith of al-Mughirah ibn Shu‘bah رضي الله عنه, al-Bukhari and Muslim",
+  "notes": "Recite after an obligatory prayer. In the expression «ذَا الْجَدِّ», the meaning is a person possessing wealth, power, fortune or high status, not a relative.",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+      "transliteration": "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ‘ala kulli shay’in qadir. Allahumma la mani‘a lima a‘tayt, wa la mu‘tiya lima mana‘t, wa la yanfa‘u dhal-jaddi minkal-jadd.",
+      "translation": "None has the right to be worshipped except Allah alone, without partner. To Him belong dominion and praise, and He has power over all things. O Allah, none can withhold what You give, and none can give what You withhold. Wealth and high status cannot benefit their possessor before You."
+    }
+  ]
+}

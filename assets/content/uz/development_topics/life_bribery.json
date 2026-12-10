@@ -1,0 +1,462 @@
+{
+  "lessonId": "topic_life_bribery",
+  "title": "Pora",
+  "subtitle": "Jamiyat adolat va ishonchsiz mavjud bo‘la olmaydi. Odamlar qarorlar pul, sovg‘alar yoki shaxsiy aloqalar asosida emas, balki qonun, haq va belgilangan qoidalar asosida qabul qilinishini kutadilar. Shuning uchun Islom vazifalarni bajarishda halollikka katta ahamiyat beradi va pora orqali noqonuniy ustunlikka erishishni taqiqlaydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_bribery_1",
+      "type": "introduction",
+      "text": "Jamiyat adolat va ishonchsiz mavjud bo‘la olmaydi. Odamlar qarorlar pul, sovg‘alar yoki shaxsiy aloqalar asosida emas, balki qonun, haq va belgilangan qoidalar asosida qabul qilinishini kutadilar. Shuning uchun Islom vazifalarni bajarishda halollikka katta ahamiyat beradi va pora orqali noqonuniy ustunlikka erishishni taqiqlaydi."
+    },
+    {
+      "id": "life_bribery_2",
+      "type": "introduction",
+      "text": "Muammo shunda yuzaga keladiki, inson mansabdor shaxsga pul, mol-mulk, xizmat, sovg‘a yoki boshqa manfaatlarni o‘z foydasiga qaror chiqarish, jarayonni qonuniy asossiz tezlashtirish, javobgarlikdan qochish yoki boshqa odamlarning huquqlariga zarar yetkazish maqsadida taklif qiladi yoki beradi. Har qanday to‘lov pora hisoblanmaydi. Ruxsat etilgan xizmat uchun qonuniy haq, qonun bilan belgilangan rasmiy davlat boji yoki halol ish uchun beriladigan haq o‘z-o‘zidan pora emas. Shuningdek, porani inson adolatsizlik sharoitida o‘zining qonuniy huquqini himoya qilishga majbur bo‘ladigan holatlardan farqlash lozim. Bunday murakkab vaziyatlarda ishonchli va ilmli olimga murojaat qilish zarur."
+    },
+    {
+      "id": "life_bribery_3",
+      "type": "introduction",
+      "text": "Mansabdor shaxslarga beriladigan sovg‘alar borasida alohida ehtiyotkorlik ko‘rsatish kerak. Agar sovg‘a ularning xizmat mavqei bilan bog‘liq bo‘lsa, qaror qabul qilishga ta'sir qilishi yoki shunday taassurot uyg‘otishi mumkin bo‘lsa, u nihoyatda xavfli bo‘ladi va taqiq doirasiga kirishi mumkin."
+    },
+    {
+      "id": "life_bribery_4",
+      "type": "introduction",
+      "text": "Ba'zan qonunbuzarlik mutlaqo qonuniydek ko‘rinadi: pul «minnatdorchilik» deb rasmiylashtiriladi, sovg‘a xizmat ko‘rsatilganidan keyin topshiriladi, vositachi «komissiya» oladi, jarayonni tezlashtirishni «yordam» deb atashadi, noqonuniy ustunlikni esa «masalani hal qilish» deb nomlashadi. Ammo nomning o‘zgarishi amalning mohiyatini o‘zgartirmaydi."
+    },
+    {
+      "id": "life_bribery_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_bribery_6",
+      "type": "introduction",
+      "text": "Ba'zilar ozgina pulning ahamiyati yo‘q deb hisoblaydi. Boshqalar esa: «Busiz hech narsa bo‘lmaydi», «Hamma shunday qiladi» yoki «Bu shunchaki sovg‘a», deydilar."
+    },
+    {
+      "id": "life_bribery_7",
+      "type": "introduction",
+      "text": "Ammo Islom adolat pulga, ta'sir kuchiga yoki shaxsiy manfaatga bog‘liq bo‘lmasligi kerakligini o‘rgatadi. Qarorlar sotib olinadigan bo‘lsa, odamlarning huquqlari buziladi, jamiyatdagi ishonch yemiriladi, adolatsizlik tarqaladi va mas'uliyat susayadi."
+    },
+    {
+      "id": "life_bribery_8",
+      "type": "introduction",
+      "text": "Pora boshqa insonni qonuniy huquqidan mahrum qilishi, bir kishiga nohaq ustunlik berishi va ko‘plab odamlarga zarar yetkazishi mumkin. U korrupsiyaning tarqalishiga sabab bo‘ladi hamda bu yo‘l bilan olingan mol-mulkni harom yoki shubhali qiladi."
+    },
+    {
+      "id": "life_bribery_9",
+      "type": "introduction",
+      "text": "Yechim shundan iboratki, inson o‘z huquqiga faqat halol yo‘llar bilan erishsin, noqonuniy mukofotlarni taklif qilmasin va qabul qilmasin, o‘ziga ishonib topshirilgan vazifalarni halollik bilan bajarsin hamda buning uchun sabr talab qilinsa ham adolatni saqlasin."
+    },
+    {
+      "id": "life_bribery_10",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_bribery_11",
+      "type": "mainText",
+      "text": "Pora — bu pul, mol-mulk, sovg‘alar, xizmatlar yoki boshqa manfaatlar orqali noqonuniy ustunlikka erishish yoki qarorni o‘zgartirishning harom usulidir."
+    },
+    {
+      "id": "life_bribery_12",
+      "type": "mainText",
+      "text": "Porani halol ish uchun qonuniy to‘lovdan, rasmiy belgilangan to‘lovlardan va mukofotning boshqa ruxsat etilgan shakllaridan farqlash kerak."
+    },
+    {
+      "id": "life_bribery_13",
+      "type": "mainText",
+      "text": "Shuningdek, harom porani inson adolatsizlik sharoitida o‘zining qonuniy huquqini himoya qilishga majbur bo‘ladigan holatlardan ham farqlash lozim. Bunday holatlar turli vaziyatlarga ega bo‘lishi mumkin va ishonchli hamda ilmli olimga murojaat qilishni talab qiladi."
+    },
+    {
+      "id": "life_bribery_14",
+      "type": "mainText",
+      "text": "Mansabdor shaxsga uning xizmat vakolatlari bilan bog‘liq yoki qaroriga ta'sir ko‘rsatishi mumkin bo‘lgan sovg‘a jiddiy xavf tug‘diradi va taqiq doirasiga kirishi mumkin."
+    },
+    {
+      "id": "life_bribery_15",
+      "type": "mainText",
+      "text": "Musulmon adolatga intilishi, boshqa odamlarning huquqlarini buzmasligi va o‘z mol-mulkidan nohaq maqsadlarga erishish uchun foydalanmasligi lozim."
+    },
+    {
+      "id": "life_bribery_16",
+      "type": "section",
+      "title": "Qur'on nima deydi"
+    },
+    {
+      "id": "life_bribery_17",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Mol-dunyolaringizni o‘zaro nohaq yo‘l bilan yemang va odamlarning molidan bir qismini gunoh yo‘li bilan egallab olish uchun, buni bilgan holda, uni hokimlarga pora qilib bermang.»\n«Al-Baqara» surasi, 2:188.",
+      "_closed": true
+    },
+    {
+      "id": "life_bribery_18",
+      "type": "mainText",
+      "text": "Bu oyat mol-mulkdan qarorlarga noqonuniy ta'sir ko‘rsatish va insonning haqqi bo‘lmagan narsani qo‘lga kiritish uchun foydalanishni man etadi. Uning ma'nosi faqat sud ishlari bilan cheklanmaydi, balki pul yoki boshqa manfaatlar qarorlarni nohaq o‘zgartirish uchun ishlatiladigan barcha holatlarga ham taalluqlidir."
+    },
+    {
+      "id": "life_bribery_19",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Ey imon keltirganlar! Mol-dunyolaringizni o‘zaro nohaq yo‘l bilan yemang. Faqat o‘zaro rozilik asosidagi tijorat bundan mustasnodir.»\n«An-Niso» surasi, 4:29.",
+      "_closed": true
+    },
+    {
+      "id": "life_bribery_20",
+      "type": "mainText",
+      "text": "Bu oyat mol-mulkni halol yo‘l bilan qo‘lga kiritishning umumiy tamoyilini belgilaydi. Mol-mulkni noqonuniy o‘zlashtirish yoki odamlarning huquqlarini buzish bilan bog‘liq har qanday ish ushbu tamoyilga ziddir."
+    },
+    {
+      "id": "life_bribery_21",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Albatta, Alloh adolatni, ezgulikni va qarindoshlarga berishni buyuradi. U buzuqlikdan, yomon ishlardan va zulmdan qaytaradi.»\n«An-Nahl» surasi, 16:90.",
+      "_closed": true
+    },
+    {
+      "id": "life_bribery_22",
+      "type": "mainText",
+      "text": "Pora adolatni buzadi, zulmga sabab bo‘ladi va odamlarning huquqlarini poymol qiladi. Shuning uchun u ushbu ulug‘ oyatning umumiy ma'nosiga ziddir."
+    },
+    {
+      "id": "life_bribery_23",
+      "type": "section",
+      "title": "Sahih Sunnat nima deydi"
+    },
+    {
+      "id": "life_bribery_24",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Amr رضي الله عنه rivoyat qilgan:\n«Allohning Rasuli ﷺ pora beruvchini ham, pora oluvchini ham la'natladilar.»\nSunan Abu Dovud (3580); Jome' at-Termiziy (1337). Hadis sahih.",
+      "_closed": true
+    },
+    {
+      "id": "life_bribery_25",
+      "type": "mainText",
+      "text": "Bu hadis ushbu gunohning naqadar og‘ir ekanini ko‘rsatadi va man qilingan holatlarda porani olish ham, berish ham harom ekaniga dalolat qiladi."
+    },
+    {
+      "id": "life_bribery_26",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Abu Humayd as-So‘idiy رضي الله عنه rivoyat qilganlar: Allohning Rasuli ﷺ bir kishini zakot yig‘ishga tayinladilar. U qaytib kelgach:\n«Bu sizlar uchun, buni esa menga sovg‘a qilishdi», dedi.\nShunda Allohning Rasuli ﷺ dedilar:\n«Nega u otasining yoki onasining uyida o‘tirmadi, ko‘rsin-chi, unga ham sovg‘a berarmikanlar?»\nSahih al-Buxoriy (7174); Sahih Muslim (1832).",
+      "_closed": true
+    },
+    {
+      "id": "life_bribery_27",
+      "type": "mainText",
+      "text": "Bu hadis mansabdor shaxslarga beriladigan sovg‘alarning alohida xavfini ko‘rsatadi, agar ular xizmat vazifalarini bajarish bilan bog‘liq bo‘lsa. Bunday sovg‘alar oddiy hurmat ifodasi bo‘lishdan chiqib, qabul qilinayotgan qarorlarga ta'sir ko‘rsatish vositasiga aylanishi mumkin."
+    },
+    {
+      "id": "life_bribery_28",
+      "type": "mainText",
+      "text": "Agar inson adolatsizlik sharoitida o‘zining qonuniy huquqlarini himoya qilish bilan bog‘liq murakkab vaziyatlarga duch kelsa yoki muayyan sovg‘alar, mansab vazifalari, davlat tartib-taomillari, mehnat munosabatlari, tijorat bitimlari yoki qonunchilikka oid savollar yuzaga kelsa, ishonchli va ilmli olim hamda tegishli malakali mutaxassisga murojaat qilish lozim."
+    },
+    {
+      "id": "life_bribery_29",
+      "type": "section",
+      "title": "Rasululloh ﷺning sahobalari buni qanday tushunganlar"
+    },
+    {
+      "id": "life_bribery_30",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari pora adolatni buzishini va odamlarning huquqlari poymol bo‘lishiga olib kelishini tushunganlar. Ular qozi, hokim, mol yig‘uvchi va jamiyat oldidagi vazifalar ishonib topshirilgan har qanday inson qarorlarni faqat haq asosida qabul qilishi, shaxsiy manfaat ta'sirida emasligini bilganlar."
+    },
+    {
+      "id": "life_bribery_31",
+      "type": "mainText",
+      "text": "Abdulloh ibn Amr رضي الله عنه rivoyat qilgan:"
+    },
+    {
+      "id": "life_bribery_32",
+      "type": "mainText",
+      "text": "«Allohning Rasuli ﷺ pora beruvchini ham, pora oluvchini ham la'natladilar.»"
+    },
+    {
+      "id": "life_bribery_33",
+      "type": "mainText",
+      "text": "Sunan Abu Dovud (3580); Jome' at-Termiziy (1337). Hadis sahih."
+    },
+    {
+      "id": "life_bribery_34",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari bu qattiq ogohlantirish odamlarning huquqlari buziladigan va noqonuniy ustunlikka erishiladigan harom poraga qaratilganini tushunganlar."
+    },
+    {
+      "id": "life_bribery_35",
+      "type": "mainText",
+      "text": "Shuningdek, Abu Humayd as-So‘idiy رضي الله عنه rivoyat qilganlar: Allohning Rasuli ﷺ bir kishini zakot yig‘ishga tayinladilar. U qaytib kelgach:"
+    },
+    {
+      "id": "life_bribery_36",
+      "type": "mainText",
+      "text": "«Bu sizlar uchun, buni esa menga sovg‘a qilishdi», dedi."
+    },
+    {
+      "id": "life_bribery_37",
+      "type": "mainText",
+      "text": "Shunda Allohning Rasuli ﷺ dedilar:"
+    },
+    {
+      "id": "life_bribery_38",
+      "type": "mainText",
+      "text": "«Nega u otasining yoki onasining uyida o‘tirmadi, ko‘rsin-chi, unga ham sovg‘a berarmikanlar?»"
+    },
+    {
+      "id": "life_bribery_39",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (7174); Sahih Muslim (1832)."
+    },
+    {
+      "id": "life_bribery_40",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari mansab insonning shaxsiy manfaat orttirishiga sabab bo‘lmasligi kerakligini tushunganlar. Agar sovg‘a aynan insonning xizmat vakolatlari bilan bog‘liq bo‘lsa, u oddiy sovg‘a bo‘lishdan chiqib, adolatsizlikning xavfli manbaiga aylanadi."
+    },
+    {
+      "id": "life_bribery_41",
+      "type": "section",
+      "title": "Olimlar qanday tushuntirganlar"
+    },
+    {
+      "id": "life_bribery_42",
+      "type": "mainText",
+      "text": "Imom an-Navaviy mansabdor shaxslarga beriladigan sovg‘alar haqidagi hadisni sharhlar ekan, bunday sovg‘alarni qabul qilish harom ekanini aytgan, chunki ular insonning shaxsiy munosabatlari bilan emas, balki egallab turgan lavozimi bilan bog‘liqdir. Qarang: «Sharh Sahih Muslim», 1832-hadis sharhi."
+    },
+    {
+      "id": "life_bribery_43",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy zakot yig‘uvchi haqidagi hadisni sharhlar ekan, mansabdor shaxs xizmat mavqei sababli berilgan sovg‘alarni qabul qilishga haqli emasligini yozgan, chunki bu unga ishonib topshirilgan omonatdan suiiste'mol qilish hisoblanadi. Qarang: «Fath al-Bari», 7174-hadis sharhi."
+    },
+    {
+      "id": "life_bribery_44",
+      "type": "mainText",
+      "text": "Bundan kelib chiqadiki, musulmon o‘z xizmat mavqeidan shaxsiy manfaat uchun foydalanishning har qanday ko‘rinishidan saqlanishi, shuningdek boshqalarni pul, sovg‘a yoki boshqa manfaatlar orqali nohaq qaror chiqarishga undamasligi lozim."
+    },
+    {
+      "id": "life_bribery_45",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_bribery_46",
+      "type": "mainText",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "life_bribery_47",
+      "type": "mainText",
+      "text": "Birinchisi mansabdor shaxsga boshqalardan ustunlikka erishish, o‘z ishini qonuniy asossiz tezlashtirish yoki o‘ziga tegishli bo‘lmagan qarorni olish uchun pul beradi."
+    },
+    {
+      "id": "life_bribery_48",
+      "type": "mainText",
+      "text": "Ikkinchisi esa qonunda belgilangan, hamma uchun bir xil bo‘lgan rasmiy davlat bojini yoki ruxsat etilgan xizmatning belgilangan narxini to‘laydi."
+    },
+    {
+      "id": "life_bribery_49",
+      "type": "mainText",
+      "text": "Tashqi tomondan qaraganda, har ikkala holatda ham inson pul bermoqda."
+    },
+    {
+      "id": "life_bribery_50",
+      "type": "mainText",
+      "text": "Ammo Alloh huzurida bu ikki amal o‘rtasida tub farq bor."
+    },
+    {
+      "id": "life_bribery_51",
+      "type": "mainText",
+      "text": "Birinchi holatda pul qarorga noqonuniy ta'sir ko‘rsatish uchun ishlatiladi."
+    },
+    {
+      "id": "life_bribery_52",
+      "type": "mainText",
+      "text": "Ikkinchi holatda esa inson nohaq ustunlikni sotib olmay, qonuniy xizmat yoki majburiy belgilangan to‘lovni amalga oshiradi."
+    },
+    {
+      "id": "life_bribery_53",
+      "type": "mainText",
+      "text": "Shuning uchun Islom faqat pul berilganining o‘zinigina emas, balki uning maqsadi, asosi va amalga oshirilayotgan ishning mohiyatini ham baholaydi."
+    },
+    {
+      "id": "life_bribery_54",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_bribery_55",
+      "type": "mainText",
+      "text": "Bir kishi davlat muassasasi xodimiga o‘z ishini noqonuniy ravishda tezlashtirish uchun pul taklif qilishdan bosh tortadi."
+    },
+    {
+      "id": "life_bribery_56",
+      "type": "mainText",
+      "text": "Mansabdor shaxs ishi o‘z qo‘lida bo‘lgan odamlardan sovg‘a qabul qilmaydi."
+    },
+    {
+      "id": "life_bribery_57",
+      "type": "mainText",
+      "text": "Kompaniya tanlovda noqonuniy ta'sirga emas, balki o‘z ishining sifati va qoidalarga rioya qilishiga tayanib qatnashadi."
+    },
+    {
+      "id": "life_bribery_58",
+      "type": "mainText",
+      "text": "Xodim o‘z vazifalarini halollik bilan bajaradi va lavozimiga ko‘ra bajarishi shart bo‘lgan ish uchun qo‘shimcha haq talab qilmaydi."
+    },
+    {
+      "id": "life_bribery_59",
+      "type": "mainText",
+      "text": "Fuqaro faqat rasmiy belgilangan to‘lovlarni to‘laydi va tasdiqlovchi hujjatlarni oladi."
+    },
+    {
+      "id": "life_bribery_60",
+      "type": "mainText",
+      "text": "Agar inson o‘zining qonuniy huquqini himoya qilish bilan bog‘liq adolatsizlik va murakkab vaziyatlarga duch kelsa, mustaqil ravishda qat'iy diniy yoki huquqiy qarorlar chiqarmasdan, ishonchli va ilmli olim hamda malakali yuristga murojaat qiladi."
+    },
+    {
+      "id": "life_bribery_61",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_bribery_62",
+      "type": "commonMistake",
+      "text": "Porani «minnatdorchilik», «sovg‘a» yoki «jarayonni tezlashtirish» deb atab, nomi o‘zgarsa mohiyati ham o‘zgaradi deb o‘ylash."
+    },
+    {
+      "id": "life_bribery_63",
+      "type": "commonMistake",
+      "text": "Noqonuniy ustunlik olish uchun pul yoki sovg‘a taklif qilish."
+    },
+    {
+      "id": "life_bribery_64",
+      "type": "commonMistake",
+      "text": "Xizmat mavqei yoki xizmat vazifalari bilan bog‘liq sovg‘alarni qabul qilish."
+    },
+    {
+      "id": "life_bribery_65",
+      "type": "commonMistake",
+      "text": "Kichik miqdordagi pulning ahamiyati yo‘q deb hisoblash."
+    },
+    {
+      "id": "life_bribery_66",
+      "type": "commonMistake",
+      "text": "Harom ishlarni: «Hamma shunday qiladi», degan gap bilan oqlash."
+    },
+    {
+      "id": "life_bribery_67",
+      "type": "commonMistake",
+      "text": "Ruxsat etilgan xizmat uchun qonuniy to‘lovni harom pora bilan aralashtirish."
+    },
+    {
+      "id": "life_bribery_68",
+      "type": "commonMistake",
+      "text": "Qonuniy huquqni majburan himoya qilish, davlat tartib-taomillari yoki qonunchilik bilan bog‘liq murakkab holatlarda yetarli ilmsiz mustaqil ravishda qat'iy diniy yoki huquqiy hukmlar chiqarish."
+    },
+    {
+      "id": "life_bribery_69",
+      "type": "section",
+      "title": "O‘zingizni tekshiring"
+    },
+    {
+      "id": "life_bribery_70",
+      "type": "questions",
+      "title": "O‘zingizni tekshiring",
+      "text": "Quyidagi savollar ustida o‘ylab ko‘ring.",
+      "items": []
+    },
+    {
+      "id": "life_bribery_71",
+      "type": "section",
+      "title": "Maqsadlarimga faqat halol yo‘llar bilan erishishga intilyapmanmi?"
+    },
+    {
+      "id": "life_bribery_72",
+      "type": "section",
+      "title": "Pul, sovg‘a yoki shaxsiy ta'sir orqali ustunlik olishga urinmayapmanmi?"
+    },
+    {
+      "id": "life_bribery_73",
+      "type": "section",
+      "title": "Xizmat vazifalarim bilan bog‘liq sovg‘alarni qabul qilmayapmanmi?"
+    },
+    {
+      "id": "life_bribery_74",
+      "type": "section",
+      "title": "Harom ishlarni odatiy holga aylangani bilan oqlamayapmanmi?"
+    },
+    {
+      "id": "life_bribery_75",
+      "type": "section",
+      "title": "Qonuniy to‘lov bilan harom porani farqlay olamanmi?"
+    },
+    {
+      "id": "life_bribery_76",
+      "type": "mainText",
+      "text": "Davlat tartib-taomillari, huquqlarni himoya qilish yoki qonunchilik bilan bog‘liq murakkab masalalarga duch kelganimda ilmli insonlarga murojaat qilamanmi?"
+    },
+    {
+      "id": "life_bribery_77",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_bribery_78",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Ushbu hafta davomida quyidagi ishlarni bajarishga harakat qiling.",
+      "items": [
+        "Ish va biznes munosabatlaringizni manfaatlar to‘qnashuvi ehtimoli nuqtai nazaridan tahlil qiling.",
+        "Har qanday noqonuniy mukofot yoki noqonuniy ustunlik takliflarini rad eting.",
+        "Agar mas'ul lavozimda ishlayotgan bo‘lsangiz, sizga taklif qilinayotgan sovg‘alar xizmat vazifalaringiz bilan bog‘liq yoki bog‘liq emasligini sinchiklab baholang.",
+        "Xizmatlardan foydalanish va hujjatlarni rasmiylashtirishda faqat qonuniy yo‘llardan foydalaning.",
+        "Har kun oxirida o‘zingizdan so‘rang: «Bugun shaxsiy manfaatim uchun birovning huquqini buzmadimmi?»",
+        "Allohdan sizga halollik, adolat, pok rizq ato etishini va sizni adolatsizlik hamda odamlarning huquqlarini buzishdan asrashini so‘rang."
+      ]
+    },
+    {
+      "id": "life_bribery_79",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_bribery_80",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Yodingizda tuting:",
+      "items": [
+        "Pora katta gunohlardan biri bo‘lib, adolatni buzadi.",
+        "Harom porani ruxsat etilgan xizmat uchun qonuniy to‘lovdan, rasmiy belgilangan to‘lovlardan va mukofotning boshqa ruxsat etilgan shakllaridan farqlash kerak.",
+        "Mansabdor shaxsning xizmat mavqei bilan bog‘liq sovg‘alar jiddiy xavf tug‘diradi va taqiq doirasiga kirishi mumkin.",
+        "Musulmon o‘z huquqlariga faqat halol yo‘llar bilan erishishi va boshqa odamlarning huquqlarini buzmasligi lozim.",
+        "Halollik, adolat va noqonuniy ta'sirdan voz kechish mol-mulkning pokligiga hamda odamlar o‘rtasidagi ishonchning saqlanishiga xizmat qiladi.",
+        "Umumiy tamoyillar — adolat, poraxo‘rlikdan yiroq bo‘lish, odamlarning huquqlarini hurmat qilish va ishonib topshirilgan vazifalarni vijdonan bajarishdir.",
+        "Qonuniy huquqni majburan himoya qilish, davlat tartib-taomillari, tijorat munosabatlari, mansab vazifalari, qonunchilik va huquqiy nizolar bilan bog‘liq murakkab masalalarda ishonchli va ilmli olim hamda tegishli malakali yuristga murojaat qilish zarur."
+      ]
+    }
+  ]
+}

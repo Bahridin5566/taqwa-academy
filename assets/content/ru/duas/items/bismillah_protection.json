@@ -1,0 +1,14 @@
+{
+  "id": "bismillah_protection",
+  "status": "available",
+  "source": "Хадис, ат-Тирмизи, № 3388; хороший",
+  "notes": "Произносится три раза утром и три раза вечером.",
+  "repeat": 3,
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ",
+      "transliteration": "Bismillahilladhi la yadurru ma‘asmihi shay’un fil-ardi wa la fis-sama’i, wa Huwas-Sami‘ul-‘Alim.",
+      "translation": "С именем Аллаха, с именем Которого ничто ни на земле, ни на небе не причинит вреда. Он — Всеслышащий, Всезнающий."
+    }
+  ]
+}

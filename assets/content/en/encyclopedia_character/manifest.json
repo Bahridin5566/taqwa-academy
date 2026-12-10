@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "encyclopedia_character",
+  "type": "book",
+  "section": "character",
+  "status": "available",
+  "title": "Encyclopedia of Islamic Character",
+  "subtitle": "21 chapters on Islamic ethics",
+  "language": "en",
+  "cover": {
+    "assetPath": null,
+    "fallbackIcon": "menu_book"
+  },
+  "relatedResourceIds": [],
+  "content": {
+    "indexFile": "lessons.json",
+    "itemsDirectory": "lessons",
+    "fallbackItemsDirectory": "assets/book/chapters"
+  },
+  "groups": [
+    {
+      "id": 0,
+      "title": "Introduction and conclusion",
+      "subtitle": ""
+    },
+    {
+      "id": 1,
+      "title": "Part I",
+      "subtitle": "Tazkiyatun-nafs"
+    },
+    {
+      "id": 2,
+      "title": "Part II",
+      "subtitle": "Life management"
+    },
+    {
+      "id": 3,
+      "title": "Part III",
+      "subtitle": "Noble character in relationships"
+    },
+    {
+      "id": 4,
+      "title": "Part IV",
+      "subtitle": "Higher stations of faith"
+    }
+  ]
+}

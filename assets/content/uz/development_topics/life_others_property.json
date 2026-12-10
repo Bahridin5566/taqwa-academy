@@ -1,0 +1,238 @@
+{
+  "lessonId": "topic_life_others_property",
+  "title": "O‘zganing mol-mulki",
+  "subtitle": "O‘zganing mol-mulkiga to‘g‘ri munosabat odamlar o‘rtasidagi ishonchni mustahkamlaydi, har bir insonning huquqini himoya qiladi va Alloh huzurida pok vijdonni saqlashga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_others_property_1",
+      "type": "section",
+      "title": "O‘zganing mol-mulki"
+    },
+    {
+      "id": "life_others_property_2",
+      "type": "mainText",
+      "text": "O‘zganing mol-mulki — bu boshqa bir shaxs yoki tashkilotga tegishli bo‘lgan va egasining ruxsatisiz yoki qonuniy asos bo‘lmasdan foydalanish mumkin bo‘lmagan barcha narsalardir. Bunga buyumlar, pul, transport vositalari, ish joyidagi mol-mulk, raqamli fayllar, dasturlar, foydalanuvchi hisoblari va boshqa qimmatliklar kiradi. Agar mol-mulk ijaraga yoki qarzga olingan bo‘lsa, undan kelishuvga muvofiq foydalanish va belgilangan muddatda qaytarish lozim. Topib olingan buyum ham uni topgan kishining mulkiga avtomatik ravishda aylanmaydi."
+    },
+    {
+      "id": "life_others_property_3",
+      "type": "mainText",
+      "text": "Muammolar inson o‘zganing buyumidan ruxsatsiz foydalanganda, topilgan narsani yashirganda, mol-mulkni buzib, yetkazilgan zararni qoplamaganda, ish joyidagi yoki raqamli resurslarni «egasiz» deb hisoblaganda yoki mulkiy nizoni o‘zboshimchalik bilan hal qilishga uringanda yuzaga keladi."
+    },
+    {
+      "id": "life_others_property_4",
+      "type": "mainText",
+      "text": "Yechim mulk huquqini hurmat qilish, egasidan ruxsat olish, ishonib topshirilgan mol-mulkka ehtiyotkorlik bilan munosabatda bo‘lish, olingan narsalarni o‘z vaqtida qaytarish va yetkazilgan zararni adolat bilan qoplashdan iborat."
+    },
+    {
+      "id": "life_others_property_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_others_property_6",
+      "type": "introduction",
+      "text": "O‘zganing mol-mulkiga to‘g‘ri munosabat odamlar o‘rtasidagi ishonchni mustahkamlaydi, har bir insonning huquqini himoya qiladi va Alloh huzurida pok vijdonni saqlashga yordam beradi."
+    },
+    {
+      "id": "life_others_property_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_others_property_8",
+      "type": "mainText",
+      "text": "Mo‘min o‘zganing mol-mulkidan haqsiz foydalanmaydi, o‘ziga ishonib topshirilgan narsaga ehtiyotkorlik bilan munosabatda bo‘ladi va qaytarishi lozim bo‘lgan hamma narsani qaytaradi."
+    },
+    {
+      "id": "life_others_property_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_others_property_10",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Bir-biringizning mol-mulkingizni nohaq yo‘l bilan yemanglar...»\n«Al-Baqara» surasi, 2:188.",
+      "_closed": true
+    },
+    {
+      "id": "life_others_property_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Albatta, Alloh sizlarga omonatlarni o‘z egalariga topshirishingizni buyuradi...»\n«An-Niso» surasi, 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_others_property_12",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Ahdga vafo qilinglar. Albatta, ahd haqida so‘raladi.»\n«Al-Isro» surasi, 17:34.",
+      "_closed": true
+    },
+    {
+      "id": "life_others_property_13",
+      "type": "mainText",
+      "text": "Bu oyatlar mulk huquqini hurmat qilishni, omonatni ado etishni va majburiyatlarga vafo qilishni o‘rgatadi."
+    },
+    {
+      "id": "life_others_property_14",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_others_property_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Omonatni uni senga topshirgan kishiga qaytar...»\nSunan at-Termiziy (1264). Hadis sahih.",
+      "_closed": true
+    },
+    {
+      "id": "life_others_property_16",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Umar رضي الله عنهما rivoyat qilganlar, Payg‘ambar ﷺ dedilar:\n«Musulmon — boshqa musulmonlar uning tili va qo‘lidan omonda bo‘ladigan kishidir.»\nSahih al-Buxoriy (10); Sahih Muslim (40).",
+      "_closed": true
+    },
+    {
+      "id": "life_others_property_17",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_others_property_18",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari o‘zganing mol-mulki daxlsizligini burch deb bilganlar, omonatlarni vijdonan qaytarganlar va har qanday nohaq o‘zlashtirishdan saqlanganlar."
+    },
+    {
+      "id": "life_others_property_19",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_others_property_20",
+      "type": "mainText",
+      "text": "Imom an-Navaviy omonatni qaytarish va insonlarning huquqlariga rioya qilish majburiyatini tushuntirgan. Qarang: «Sharh Sahih Muslim», 40-hadis sharhi."
+    },
+    {
+      "id": "life_others_property_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy odamlarga zarar yetkazish islomiy axloqqa zid ekanini va ularning huquqlarini buzishini ta’kidlagan. Qarang: «Fath al-Bari», 10-hadis sharhi."
+    },
+    {
+      "id": "life_others_property_22",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_others_property_23",
+      "type": "mainText",
+      "text": "O‘zganing buyumini egasining ruxsatisiz olish mumkin emas, hatto egasi bunga qarshi bo‘lmaydigandek tuyulsa ham. Ijaraga yoki qarzga olingan narsa o‘z vaqtida va tegishli holatda qaytarilishi kerak. Agar o‘zganing buyumi topib olinsa, uni o‘ziniki qilib olish emas, balki Shariat va qonun qoidalariga muvofiq ish tutish lozim. Ish joyidagi jihozlar, tashkilot mablag‘lari, dasturlar, ma’lumotlar bazalari va raqamli hisoblar ham o‘zganing mol-mulki hisoblanadi. Agar ehtiyotsizlik sabab zarar yetkazilgan bo‘lsa, bu haqda halollik bilan xabar berish va uni qoplashga harakat qilish kerak. Mulkiy nizolarda bahsli mol-mulkni o‘zboshimchalik bilan olib qo‘yish yoki kuch ishlatish mumkin emas."
+    },
+    {
+      "id": "life_others_property_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_others_property_25",
+      "type": "commonMistake",
+      "text": "O‘zganing mol-mulkidan ruxsatsiz foydalanish."
+    },
+    {
+      "id": "life_others_property_26",
+      "type": "commonMistake",
+      "text": "Topib olingan buyumni o‘zlashtirib olish."
+    },
+    {
+      "id": "life_others_property_27",
+      "type": "commonMistake",
+      "text": "Mol-mulkni buzish va yetkazilgan zararni yashirish."
+    },
+    {
+      "id": "life_others_property_28",
+      "type": "commonMistake",
+      "text": "Ish joyidagi yoki raqamli mol-mulkdan qoidalarga zid ravishda shaxsiy maqsadlarda foydalanish."
+    },
+    {
+      "id": "life_others_property_29",
+      "type": "commonMistake",
+      "text": "Mulkiy nizolarni kuch bilan yoki o‘zboshimchalik bilan hal qilish."
+    },
+    {
+      "id": "life_others_property_30",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_others_property_31",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_others_property_32",
+      "type": "section",
+      "title": "Men har doim egasidan ruxsat so‘raymanmi?"
+    },
+    {
+      "id": "life_others_property_33",
+      "type": "section",
+      "title": "Menga ishonib topshirilgan narsaga ehtiyotkorlik bilan munosabatda bo‘lamanmi?"
+    },
+    {
+      "id": "life_others_property_34",
+      "type": "section",
+      "title": "Buyumni qaytarishga va yetkazilgan zararni qoplashga tayyormanmi?"
+    },
+    {
+      "id": "life_others_property_35",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_others_property_36",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Qaytarishingiz kerak bo‘lgan barcha narsalarni qaytaring.",
+        "O‘zganing buyumidan foydalanishdan oldin ruxsat so‘rang.",
+        "Sizda o‘zganing mol-mulki yoki qaytarilmagan omonatlar yo‘qligini tekshiring.",
+        "Agar tasodifan zarar yetkazgan bo‘lsangiz, bu haqda halollik bilan xabar bering va uni qoplashga harakat qiling."
+      ]
+    },
+    {
+      "id": "life_others_property_37",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_others_property_38",
+      "type": "mainText",
+      "text": "O‘zganing mol-mulki uning egasining daxlsiz haqqidir. Mo‘min undan faqat ruxsat yoki qonuniy asos bilan foydalanadi, o‘ziga ishonib topshirilgan narsaga ehtiyotkorlik bilan munosabatda bo‘ladi, olganini o‘z vaqtida qaytaradi va yetkazilgan zararni qoplaydi. Topib olingan buyumlar, ijara, qarz, raqamli huquqlar, mehnat munosabatlari, mulkiy nizolar va zararni qoplash bilan bog‘liq murakkab masalalarda ishonchli, ilmli olim hamda tegishli malakali yuristga murojaat qilish zarur."
+    }
+  ]
+}

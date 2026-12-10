@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 3,
+  "id": "prayer_step_by_step",
+  "type": "course",
+  "section": "worship",
+  "status": "available",
+  "title": "Namoz qadam-baqadam",
+  "subtitle": "Kurs materiallari tayyorlanmoqda",
+  "language": "uz",
+  "authoringStatus": "draft",
+  "contentReviewStatus": "notStarted",
+  "religiousReviewStatus": "notStarted",
+  "translationStatus": "notStarted",
+  "publicationStatus": "preparing",
+  "fiqhSchool": "hanafi",
+  "allowLocaleFallback": false,
+  "cover": {
+    "assetPath": null,
+    "fallbackIcon": "school"
+  },
+  "relatedResourceIds": [],
+  "levels": [
+    {
+      "id": "course_main",
+      "title": "",
+      "description": "",
+      "sortOrder": 1
+    }
+  ],
+  "groups": [
+    {
+      "id": "introduction_to_prayer",
+      "levelId": "course_main",
+      "title": "Namoz bilan tanishuv",
+      "description": "",
+      "lessonIds": [],
+      "sortOrder": 1,
+      "status": "draft",
+      "visibility": "hidden",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "preparation_for_prayer",
+      "levelId": "course_main",
+      "title": "Namozga tayyorgarlik",
+      "description": "",
+      "lessonIds": [],
+      "sortOrder": 2,
+      "status": "draft",
+      "visibility": "hidden",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "performing_prayer",
+      "levelId": "course_main",
+      "title": "Namozni bajarish",
+      "description": "",
+      "lessonIds": [],
+      "sortOrder": 3,
+      "status": "draft",
+      "visibility": "hidden",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "mistakes_and_correction",
+      "levelId": "course_main",
+      "title": "Xatolar va tuzatish",
+      "description": "",
+      "lessonIds": [],
+      "sortOrder": 4,
+      "status": "draft",
+      "visibility": "hidden",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "mindfulness_and_consistency",
+      "levelId": "course_main",
+      "title": "Onglik va doimiylik",
+      "description": "",
+      "lessonIds": [],
+      "sortOrder": 5,
+      "status": "draft",
+      "visibility": "hidden",
+      "reviewStatus": "draft"
+    }
+  ],
+  "content": {
+    "indexFile": "lessons.json",
+    "itemsDirectory": "lessons"
+  }
+}

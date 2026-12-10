@@ -1,0 +1,485 @@
+{
+  "lessonId": "topic_character_chastity",
+  "title": "Iffat",
+  "subtitle": "Iffat — Allohning roziligi uchun haromdan tiyilish va nazar, so‘z va amallarning pokligini saqlashdir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Nur 24:30-31, 24:33",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 5066, 660; Muslim 1400, 1031",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "chastity_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "chastity_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "chastity_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri nafsining istaklari ortidan ergashadi."
+    },
+    {
+      "id": "chastity_why_3",
+      "type": "introduction",
+      "text": "U nimaga qarayotgani, nimani tinglayotgani, nima gapirayotgani va qanday yashayotgani haqida o‘ylamaydi."
+    },
+    {
+      "id": "chastity_why_4",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning qalbi zaiflashadi va gunoh unga odatiy hol bo‘lib ko‘rina boshlaydi."
+    },
+    {
+      "id": "chastity_why_5",
+      "type": "introduction",
+      "text": "Ikkinchi kishi ham nafs istaklari va vasvasalarni his qiladi."
+    },
+    {
+      "id": "chastity_why_6",
+      "type": "introduction",
+      "text": "Ammo u Allohning roziligi uchun o‘zini tiyadi."
+    },
+    {
+      "id": "chastity_why_7",
+      "type": "introduction",
+      "text": "U ko‘zini, tilini, fikrlarini va tanasini harom narsalardan asraydi."
+    },
+    {
+      "id": "chastity_why_8",
+      "type": "introduction",
+      "text": "U insonning haqiqiy sharafi har bir istakka ergashishda emas, balki o‘z nafsini boshqara olishida ekanini yaxshi biladi."
+    },
+    {
+      "id": "chastity_why_9",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "chastity_why_10",
+      "type": "introduction",
+      "text": "Alloh qaysi birini yaxshi ko‘radi?"
+    },
+    {
+      "id": "chastity_why_11",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "chastity_why_12",
+      "type": "introduction",
+      "text": "Aynan iffat mo‘minning eng go‘zal fazilatlaridan biridir."
+    },
+    {
+      "id": "chastity_why_13",
+      "type": "introduction",
+      "text": "U qalbning pokligini saqlaydi, insonni gunohlardan himoya qiladi va jamiyatning axloqini mustahkamlaydi."
+    },
+    {
+      "id": "chastity_why_14",
+      "type": "introduction",
+      "text": "Iffat faqat erkak va ayol o‘rtasidagi munosabatlargagina tegishli emas."
+    },
+    {
+      "id": "chastity_why_15",
+      "type": "introduction",
+      "text": "U ko‘zning pokligi, so‘zning pokligi, fikrning pokligi, kiyinish, muomala va xulq-atvorda ham namoyon bo‘ladi."
+    },
+    {
+      "id": "chastity_why_16",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar iffatlari bilan mashhur bo‘lganlar."
+    },
+    {
+      "id": "chastity_why_17",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yorqin namoyon bo‘lgan."
+    },
+    {
+      "id": "chastity_why_18",
+      "type": "introduction",
+      "text": "U zot qalbi eng pok, xulqi eng hayo bilan bezangan va harom narsalardan eng uzoq bo‘lgan inson edilar."
+    },
+    {
+      "id": "chastity_why_19",
+      "type": "introduction",
+      "text": "Shuning uchun Islom o‘rgatadiki, haqiqiy musulmon o‘zining or-nomusi, sha'ni va axloqiy pokligini asrashi kerak."
+    },
+    {
+      "id": "chastity_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda iffat nimani anglatishini;",
+        "nima uchun Alloh pokdomon insonlarni sevishini;",
+        "iffat qalbni gunohlardan qanday himoya qilishini;",
+        "nima uchun nafs istaklarini boshqarish insonni kuchliroq qilishini;",
+        "bugungi zamonda o‘zingizda iffatni qanday tarbiyalashni."
+      ]
+    },
+    {
+      "id": "chastity_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "chastity_main_1",
+      "type": "mainText",
+      "text": "Iffat — bu insonning Allohning roziligi uchun o‘zini harom narsalardan tiyishi, fikrini, nigohini, so‘zini va amallarini pok saqlashi hamda o‘zining sha'ni va nomusini himoya qilishidir. Iffat kuchli iymon va go‘zal axloqning eng muhim belgilaridan biridir."
+    },
+    {
+      "id": "chastity_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "chastity_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Mo‘min erkaklarga ayting: ko‘zlarini (haromdan) tiyib tursinlar va pokdomonliklarini saqlasinlar. Bu ular uchun pokizaroqdir...\"\n\"An-Nur\" surasi, 24:30."
+    },
+    {
+      "id": "chastity_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh poklikni saqlash nigohni nazorat qilishdan boshlanishini o‘rgatadi. Ko‘pincha aynan nigoh gunoh sari birinchi qadam bo‘ladi."
+    },
+    {
+      "id": "chastity_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Mo‘min ayollarga ham ayting: ko‘zlarini (haromdan) tiyib tursinlar va pokdomonliklarini saqlasinlar...\"\n\"An-Nur\" surasi, 24:31."
+    },
+    {
+      "id": "chastity_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nPokdomonlikni saqlash amri erkaklarga ham, ayollarga ham birdek tegishlidir. Islom har bir insonning axloqiy pokligini bir xil darajada muhim deb biladi."
+    },
+    {
+      "id": "chastity_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Nikoh qurishga imkon topa olmayotganlar esa, Alloh O‘z fazli bilan ularni behojat qilgunicha pokdomon bo‘lib yursinlar.\"\n\"An-Nur\" surasi, 24:33."
+    },
+    {
+      "id": "chastity_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHatto og‘ir sharoitlarda ham musulmon o‘z pokligini saqlashi lozim. Alloh O‘zi uchun sabr va o‘zini tiygan kishilarga yengillik va yordam va'da qiladi."
+    },
+    {
+      "id": "chastity_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "chastity_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Ey yoshlar! Sizlardan kim nikoh qurishga qodir bo‘lsa, uylansin. Chunki bu ko‘zni tiyishga va pokdomonlikni saqlashga eng yaxshi vositadir. Kim bunga qodir bo‘lmasa, ro‘za tutsin. Chunki ro‘za uning uchun qalqondir.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №5066.\nImom Muslim, \"Sahih\", Hadis №1400."
+    },
+    {
+      "id": "chastity_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nIslom faqat taqiqlarni aytish bilan cheklanmaydi. U pokdomonlikni saqlashning amaliy yo‘llarini ham ko‘rsatadi. Nikoh va nafl ro‘zalari insonning nafsini boshqarishga va uni gunohlardan himoya qilishga yordam beradi."
+    },
+    {
+      "id": "chastity_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Yetti toifa insonni Alloh O‘z Arshining soyasida soyalantiradi, o‘sha kunda Undan boshqa soya bo‘lmaydi... Ularning biri — mansabdor va chiroyli ayol uni gunohga chorlaganda: 'Men Allohdan qo‘rqaman', degan kishidir.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №660.\nImom Muslim, \"Sahih\", Hadis №1031."
+    },
+    {
+      "id": "chastity_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nIffatning eng buyuk ko‘rinishlaridan biri — gunoh qilish imkoniyati bo‘lsa ham, faqat Allohdan qo‘rqqani uchun undan voz kechishdir. Bunday o‘zini tiyish Alloh huzuridagi eng sevimli amallardan biridir."
+    },
+    {
+      "id": "chastity_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "chastity_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Kim Alloh uchun nafsining istaklarini jilovlay olsa, u eng kuchli insonlardan biridir.\"\nManba:\nBu ma'no sahobalarning nasihatlariga asoslangan Islom axloqi va nafs tarbiyasiga oid kitoblarda keltirilgan."
+    },
+    {
+      "id": "chastity_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar haqiqiy kuch jismoniy quvvatda emasligini yaxshi tushunganlar. Eng katta g‘alaba — bu o‘z nafsi, shahvati va istaklari ustidan g‘alaba qozonishdir."
+    },
+    {
+      "id": "chastity_companion_2",
+      "type": "hadithEvidence",
+      "text": "Yusuf ibn Asbat رحمه الله solih salaflarning so‘zlarini rivoyat qilganlar:\nU kishi aytdilar:\n\"O‘z nafsi bilan kurashish ko‘plab dushmanlar bilan kurashishdan ham qiyinroqdir.\"\nManba:\nBu mashhur nasihat ruhiy tarbiya va Islom axloqiga oid kitoblarda keltirilgan."
+    },
+    {
+      "id": "chastity_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSolih salaflar iffatni saqlash insondan doimiy ravishda o‘z nafsi bilan kurashishni talab qilishini yaxshi bilganlar. Inson har safar Allohning roziligi uchun gunohdan tiyilsa, uning iymoni yanada mustahkamlanadi."
+    },
+    {
+      "id": "chastity_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "chastity_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "chastity_scholars_2",
+      "type": "quote",
+      "text": "\"Iffat — bu insonning nafsi istasa ham, o‘zini harom va nomunosib narsalardan tiyishidir.\""
+    },
+    {
+      "id": "chastity_scholars_3",
+      "type": "mainText",
+      "text": "Manba: Imom an-Navaviyning Islom axloqi haqidagi asarlari va odob-axloq mavzusidagi hadislarga yozgan sharhlari."
+    },
+    {
+      "id": "chastity_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar iffat faqat gunohni tark etish emasligini ko‘rsatadi."
+    },
+    {
+      "id": "chastity_scholars_5",
+      "type": "mainText",
+      "text": "U nafsni tarbiyalashni va halol yo‘lni tanlash odatini ham o‘z ichiga oladi."
+    },
+    {
+      "id": "chastity_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "chastity_scholars_7",
+      "type": "quote",
+      "text": "\"Kim Alloh uchun shahvatlarini tark etsa, Alloh uning o‘rniga iymonning shirinligini, qalb xotirjamligini va haqiqiy izzatni beradi.\""
+    },
+    {
+      "id": "chastity_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalbni poklash va ruhiy tarbiya haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "chastity_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar haromdan voz kechish hech qachon yo‘qotish emasligini eslatadi."
+    },
+    {
+      "id": "chastity_scholars_10",
+      "type": "mainText",
+      "text": "Alloh har doim uning o‘rniga undan yaxshiroq narsani beradi."
+    },
+    {
+      "id": "chastity_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "chastity_simple_1",
+      "type": "mainText",
+      "text": "Iffat (al-'iffah, العفة) — bu insonning nafs istaklarini boshqara olishi va Alloh harom qilgan narsalardan o‘zini tiyish qobiliyatidir."
+    },
+    {
+      "id": "chastity_simple_2",
+      "type": "mainText",
+      "text": "Iffatli inson:"
+    },
+    {
+      "id": "chastity_simple_3",
+      "type": "mainText",
+      "text": "ko‘zini harom narsalardan saqlaydi;"
+    },
+    {
+      "id": "chastity_simple_4",
+      "type": "mainText",
+      "text": "odobsiz so‘z va suhbatlardan uzoq yuradi;"
+    },
+    {
+      "id": "chastity_simple_5",
+      "type": "mainText",
+      "text": "kiyinishida va xulq-atvorida hayo va kamtarlikni saqlaydi;"
+    },
+    {
+      "id": "chastity_simple_6",
+      "type": "mainText",
+      "text": "harom lazzatlarga intilmaydi;"
+    },
+    {
+      "id": "chastity_simple_7",
+      "type": "mainText",
+      "text": "boshqalarning sha'ni va nomusini hurmat qiladi;"
+    },
+    {
+      "id": "chastity_simple_8",
+      "type": "mainText",
+      "text": "nafsini boshqara oladi."
+    },
+    {
+      "id": "chastity_simple_9",
+      "type": "mainText",
+      "text": "Iffat faqat tashqi xulq-atvor bilan cheklanmaydi."
+    },
+    {
+      "id": "chastity_simple_10",
+      "type": "mainText",
+      "text": "U qalbdan boshlanadi."
+    },
+    {
+      "id": "chastity_simple_11",
+      "type": "mainText",
+      "text": "Aynan pok qalb insonni vasvasalarga qarshi turishga yordam beradi va hech kim ko‘rmayotgan paytda ham Allohdan qo‘rqishga undaydi."
+    },
+    {
+      "id": "chastity_simple_12",
+      "type": "mainText",
+      "text": "Haqiqiy iffat Allohni sevish va Unga pok qalb bilan ro‘baro‘ bo‘lish istagidan tug‘iladi."
+    },
+    {
+      "id": "chastity_simple_13",
+      "type": "mainText",
+      "text": "Otliq chavandozni tasavvur qiling."
+    },
+    {
+      "id": "chastity_simple_14",
+      "type": "mainText",
+      "text": "Agar u otini boshqara olmasa, ot uni o‘zi istagan tomonga olib ketadi."
+    },
+    {
+      "id": "chastity_simple_15",
+      "type": "mainText",
+      "text": "Ammo agar u jilovni mahkam ushlab tursa, qaysi tomonga borishni o‘zi tanlaydi."
+    },
+    {
+      "id": "chastity_simple_16",
+      "type": "mainText",
+      "text": "Inson ham xuddi shunday."
+    },
+    {
+      "id": "chastity_simple_17",
+      "type": "mainText",
+      "text": "Agar u nafs istaklarini boshqara olmasa, ular insonni boshqaradi."
+    },
+    {
+      "id": "chastity_simple_18",
+      "type": "mainText",
+      "text": "Ammo u Alloh uchun o‘zini tarbiyalasa va haromdan tiyilsa, o‘z hayoti va amallarining haqiqiy egasiga aylanadi."
+    },
+    {
+      "id": "chastity_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "chastity_life_examples",
+      "type": "list",
+      "items": [
+        "Agar u otini boshqara olmasa, ot uni o‘zi istagan tomonga olib ketadi.",
+        "Ammo agar u jilovni mahkam ushlab tursa, qaysi tomonga borishni o‘zi tanlaydi.",
+        "Agar u nafs istaklarini boshqara olmasa, ular insonni boshqaradi."
+      ]
+    },
+    {
+      "id": "chastity_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "chastity_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Iffat faqat erkak va ayol o‘rtasidagi munosabatlarga tegishli.\" Yo‘q. Iffat ko‘zni, tilni, fikrni, kiyinishni, xulq-atvorni va odamlar bilan muomalani ham o‘z ichiga oladi."
+    },
+    {
+      "id": "chastity_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Agar menda yomon istaklar paydo bo‘lsa, demak men yomon odamman.\" Yo‘q. Istak va vasvasalarning paydo bo‘lishi inson tabiatining bir qismidir. Gunoh inson o‘z ixtiyori bilan haromga ergashganida boshlanadi. Alloh uchun nafs bilan kurashishning o‘zi ham ibodatdir."
+    },
+    {
+      "id": "chastity_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Hech kim ko‘rmasa, kichik gunohning ahamiyati yo‘q.\" Yo‘q. Alloh hamma narsani ko‘radi. Haqiqiy iffat aynan inson yolg‘iz qolganida namoyon bo‘ladi."
+    },
+    {
+      "id": "chastity_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Eng muhimi tashqi hayo.\" Yo‘q. Tashqi hayo juda muhim. Ammo haqiqiy iffat qalb pokligi, ixlos va fikrlarni boshqarishdan boshlanadi."
+    },
+    {
+      "id": "chastity_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "chastity_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Ko‘zimni harom narsalardan asray olamanmi?",
+        "Nafsimni boshqaramanmi yoki u meni boshqaradimi?",
+        "Odobsiz suhbatlar va harom tasvirlardan uzoq yuramanmi?",
+        "Tashqi xulqim kabi qalbimning pokligiga ham e'tibor beramanmi?",
+        "Allohning roziligi uchun gunohdan voz kechamanmi?"
+      ]
+    },
+    {
+      "id": "chastity_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "chastity_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Ko‘zingizni, tilingizni va fikrlaringizni harom narsalardan ongli ravishda asrang.",
+        "Agar vasvasa yoki gunohga duch kelsangiz, darhol Alloh sizni ko‘rib turganini eslang va foydali mashg‘ulotga o‘ting: Qur'on tilovati, zikr, mehnat yoki boshqalarga yordam berish.",
+        "Har kuni kechqurun ilovaga Allohning roziligi uchun o‘zingizni gunohdan tiyishga muvaffaq bo‘lgan bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "chastity_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "chastity_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Iffat — bu Allohning roziligi uchun nafs istaklarini boshqara olish qobiliyatidir.",
+        "U faqat erkak va ayol o‘rtasidagi munosabatlarga emas, balki ko‘z, til, fikr va xulq-atvorga ham taalluqlidir.",
+        "Haqiqiy kuch nafs va shahvat ustidan g‘alaba qozonishda namoyon bo‘ladi.",
+        "Alloh yolg‘iz qolganida ham axloqiy pokligini saqlaydigan insonlarni sevadi.",
+        "Rasululloh ﷺ insonlarning eng pokdomoni va eng hayoli zotlari edilar hamda har bir mo‘min uchun eng go‘zal namunadirlar.",
+        "Inson qalbini qanchalik yaxshi asrasa va o‘zini haromdan tiyib yursa, uning ruhi shunchalik poklanadi, iymoni mustahkamlanadi va Allohning roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

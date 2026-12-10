@@ -1,0 +1,8 @@
+{
+  "id": "returning_home",
+  "type": "reference",
+  "status": "available",
+  "related_dua_id": "return_from_travel",
+  "context": "returning_home_after_travel",
+  "notes": "Карточка ба бозгашт ба хона баъд аз сафар дахл дорад ва дуои собитшудаи бозгашт аз сафарро мекушояд. Он ҷойгузини дуои одии ворид шудан ба хона нест."
+}

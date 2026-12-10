@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_worship_zakat",
+  "type": "topic",
+  "area": "worship",
+  "title": "Zakat and Purification of Wealth",
+  "sourceLocale": "ru",
+  "locale": "en",
+  "language": "en",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 22,
+  "contentFile": "worship_zakat",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

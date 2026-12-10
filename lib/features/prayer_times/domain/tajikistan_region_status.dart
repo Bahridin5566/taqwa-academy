@@ -1,0 +1,1 @@
+enum TajikistanRegionStatus { official, requiresSourceVerification }

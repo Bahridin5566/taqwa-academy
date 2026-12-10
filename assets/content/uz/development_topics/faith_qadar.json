@@ -1,0 +1,575 @@
+{
+  "lessonId": "topic_faith_qadar",
+  "title": "Taqdirga iymon",
+  "subtitle": "Taqdirga iymon — iymonning olti ruknidan biri: Alloh hamma narsani biladi va taqdir qilganiga ishonch, inson tanlov qiladi va javobgar.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Qamar 54:49; Al-Hadid 57:22; Al-Baqarah 2:286",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim",
+      "reference": "Muslim 8; Muslim 2664",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_qadar_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "faith_qadar_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "faith_qadar_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam Allohga imon keltirgan, namoz o‘qiydi va o‘zini musulmon deb biladi."
+    },
+    {
+      "id": "faith_qadar_why_3",
+      "type": "introduction",
+      "text": "Ammo u taqdirning asl ma'nosini yaxshi tushunmaydi."
+    },
+    {
+      "id": "faith_qadar_why_4",
+      "type": "introduction",
+      "text": "Boshiga musibat tushganda, odamlarni yoki sharoitni ayblaydi, hatto: «Nega aynan men bilan bunday bo‘ldi?» deb o‘ylaydi."
+    },
+    {
+      "id": "faith_qadar_why_5",
+      "type": "introduction",
+      "text": "Agar muvaffaqiyatsizlikka uchrasa, umidsizlikka tushadi."
+    },
+    {
+      "id": "faith_qadar_why_6",
+      "type": "introduction",
+      "text": "Agar muvaffaqiyatga erishsa, buni faqat o‘z qobiliyati va mehnati tufayli deb hisoblaydi."
+    },
+    {
+      "id": "faith_qadar_why_7",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning qalbi bezovta bo‘lib, imoni zaiflashadi."
+    },
+    {
+      "id": "faith_qadar_why_8",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham Allohga ibodat qiladi."
+    },
+    {
+      "id": "faith_qadar_why_9",
+      "type": "introduction",
+      "text": "Ammo u taqdirga qat'iy imon keltirgan."
+    },
+    {
+      "id": "faith_qadar_why_10",
+      "type": "introduction",
+      "text": "U Alloh o‘tgan, hozirgi va kelajakdagi barcha narsani mukammal bilishini yaxshi tushunadi."
+    },
+    {
+      "id": "faith_qadar_why_11",
+      "type": "introduction",
+      "text": "U hamma narsa faqat Allohning ilmi, hikmati va irodasi bilan sodir bo‘lishini biladi."
+    },
+    {
+      "id": "faith_qadar_why_12",
+      "type": "introduction",
+      "text": "Ammo shu bilan birga, Alloh insonga mehnat qilishni, tanlov qilishni va o‘z amallari uchun javobgar bo‘lishni buyurganini ham biladi."
+    },
+    {
+      "id": "faith_qadar_why_13",
+      "type": "introduction",
+      "text": "Sinovga duch kelganda sabr qiladi va Allohning mukofotidan umid qiladi."
+    },
+    {
+      "id": "faith_qadar_why_14",
+      "type": "introduction",
+      "text": "Muvaffaqiyatga erishganda Allohga shukr qiladi va kibrga berilmaydi."
+    },
+    {
+      "id": "faith_qadar_why_15",
+      "type": "introduction",
+      "text": "Xato qilsa, tavba qiladi, o‘zini tuzatadi va to‘g‘ri yo‘lda davom etadi."
+    },
+    {
+      "id": "faith_qadar_why_16",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning qalbi xotirjamlik, tavakkul va Allohga ishonch bilan to‘ladi."
+    },
+    {
+      "id": "faith_qadar_why_17",
+      "type": "introduction",
+      "text": "Bu ikki kishidan qaysi biri sinovlarni yengilroq yengib o‘tadi?"
+    },
+    {
+      "id": "faith_qadar_why_18",
+      "type": "introduction",
+      "text": "Qaysi birining imoni mustahkamroq bo‘ladi?"
+    },
+    {
+      "id": "faith_qadar_why_19",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "faith_qadar_why_20",
+      "type": "introduction",
+      "text": "Taqdirga imon imonning olti ruknidan biri bo‘lib, insonga bir vaqtning o‘zida Allohga tavakkul qilishni, Uning hukmiga rozi bo‘lishni va barcha halol sabablarni ishga solishni o‘rgatadi."
+    },
+    {
+      "id": "faith_qadar_why_21",
+      "type": "introduction",
+      "text": "Alloh hamma narsani mukammal ilm bilan biladi."
+    },
+    {
+      "id": "faith_qadar_why_22",
+      "type": "introduction",
+      "text": "Hech narsa Uning ilmi va irodasisiz sodir bo‘lmaydi."
+    },
+    {
+      "id": "faith_qadar_why_23",
+      "type": "introduction",
+      "text": "Ammo Alloh insonga aql, tanlash imkoniyati va ixtiyor bergan hamda unga yaxshi amallar qilishni va gunohlardan saqlanishni buyurgan."
+    },
+    {
+      "id": "faith_qadar_why_24",
+      "type": "introduction",
+      "text": "Shuning uchun musulmon taqdirni gunohlari uchun bahona qilmaydi."
+    },
+    {
+      "id": "faith_qadar_why_25",
+      "type": "introduction",
+      "text": "U to‘g‘ri ish qilishga harakat qiladi, so‘ngra har qanday natijani Allohning hikmatli qarori sifatida qabul qiladi."
+    },
+    {
+      "id": "faith_qadar_why_26",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar o‘z qavmlariga taqdirni to‘g‘ri tushunishni o‘rgatganlar."
+    },
+    {
+      "id": "faith_qadar_why_27",
+      "type": "introduction",
+      "text": "Ular mehnat qilganlar, odamlarni haqiqatga da'vat qilganlar, sinovlarda sabr qilganlar va to‘liq Allohga tavakkul qilganlar."
+    },
+    {
+      "id": "faith_qadar_why_28",
+      "type": "introduction",
+      "text": "Bu haqiqat ayniqsa Rasululloh ﷺning hayotlarida yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "faith_qadar_why_29",
+      "type": "introduction",
+      "text": "U zot Allohga mukammal tavakkul qilgan bo‘lsalar ham, barcha zarur choralarni ko‘rganlar, qiyinchiliklarga tayyorgarlik ko‘rganlar, sahobalar bilan maslahatlashganlar va astoydil harakat qilganlar."
+    },
+    {
+      "id": "faith_qadar_why_30",
+      "type": "introduction",
+      "text": "Shu bilan u zot taqdirga imon harakatsizlik degani emasligini ko‘rsatganlar."
+    },
+    {
+      "id": "faith_qadar_why_31",
+      "type": "introduction",
+      "text": "Shuning uchun Islom halol sabablarni qo‘llaydigan, astoydil mehnat qiladigan, Allohga tavakkul qiladigan va U taqdir qilgan har bir natijani xotirjamlik bilan qabul qiladigan insonni tarbiyalaydi."
+    },
+    {
+      "id": "faith_qadar_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun taqdirga imon imonning ajralmas qismi ekanini;",
+        "Islomda taqdir nimani anglatishini;",
+        "Allohga tavakkul qilish bilan shaxsiy sa'y-harakatni qanday uyg‘unlashtirishni;",
+        "Qur'on va Sunnat taqdir haqida nima deyishini;",
+        "taqdirga bo‘lgan imon sinovlarni yengishda qanday yordam berishini."
+      ]
+    },
+    {
+      "id": "faith_qadar_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_qadar_main_1",
+      "type": "mainText",
+      "text": "Taqdirga imon — bu Alloh barcha narsani oldindan bilishiga, hamma narsa Uning amri bilan yozilganiga, hamma narsa Uning irodasi bilan sodir bo‘lishiga va barcha mavjudotni U yaratganiga qat'iy ishonishdir. Shu bilan birga, inson Alloh bergan ixtiyorga ega, o‘z amallari uchun javobgardir va yaxshilik qilish uchun harakat qilib, Allohga tavakkul qilishi shart."
+    },
+    {
+      "id": "faith_qadar_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "faith_qadar_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, Biz har bir narsani taqdir bilan yaratdik.\"\n\"Al-Qamar\" surasi, 54:49."
+    },
+    {
+      "id": "faith_qadar_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nBarcha voqealar Allohning hikmatli taqdiri asosida sodir bo‘ladi."
+    },
+    {
+      "id": "faith_qadar_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Yer yuzida ham, o‘zlaringizda ham yuz beradigan biror musibat yo‘qki, Biz uni yaratishimizdan oldin Kitobda yozilgan bo‘lmasin. Albatta, bu Alloh uchun osondir.\"\n\"Al-Hadid\" surasi, 57:22."
+    },
+    {
+      "id": "faith_qadar_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh barcha voqealarni oldindan biladi va bu mo‘minning qalbida xotirjamlik hamda Parvardigoriga bo‘lgan ishonchni mustahkamlashi kerak."
+    },
+    {
+      "id": "faith_qadar_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Alloh hech bir jonga uning toqatidan tashqari yuk yuklamaydi.\"\n\"Al-Baqara\" surasi, 2:286."
+    },
+    {
+      "id": "faith_qadar_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHar bir sinov insonning imkoniyatiga mosdir va Allohning yordami bilan uni sabr bilan yengib o‘tish mumkin."
+    },
+    {
+      "id": "faith_qadar_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "faith_qadar_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Xattob رضي الله عنه rivoyat qiladilar:\nJibril haqidagi mashhur hadisda Rasululloh ﷺ dedilar:\n\"Imon — bu Allohga, Uning farishtalariga, Kitoblariga, payg‘ambarlariga, Oxirat kuniga va taqdirning yaxshisi ham, yomoni ham Allohdan ekaniga imon keltirishdir.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №8."
+    },
+    {
+      "id": "faith_qadar_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nTaqdirga imon imonning olti asosiy ruknidan biridir."
+    },
+    {
+      "id": "faith_qadar_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Senga foyda beradigan narsaga intil, Allohdan yordam so‘ra va ojizlik qilma. Agar senga biror narsa yuz bersa: 'Agar men bunday qilganimda edi...' deme. Aksincha: 'Bu Allohning taqdiri. U O‘zi xohlagan narsani qiladi', deb ayt. Chunki 'agar' so‘zi shaytonning ishiga yo‘l ochadi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №2664."
+    },
+    {
+      "id": "faith_qadar_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nMusulmon barcha halol sabablarni ishga solishi, Allohdan yordam so‘rashi va voqea sodir bo‘lgandan keyin foydasiz pushaymonlikka berilmay, Allohning taqdirini xotirjamlik bilan qabul qilishi kerak."
+    },
+    {
+      "id": "faith_qadar_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "faith_qadar_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنه aytganlar:\n\"Hamma narsa Allohning taqdiri bilan sodir bo‘ladi, hatto insonning aqli va tushunishi ham.\"\nManba:\nBu tushuncha Ibn Abbos رضي الله عنهdan aqida va tafsir kitoblarida rivoyat qilingan."
+    },
+    {
+      "id": "faith_qadar_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar barcha voqealar Allohning ilmi va hikmati bilan sodir bo‘lishiga qat'iy ishonganlar. Ammo bu ularni mehnat qilishdan, yaxshi amallar qilishdan va o‘z amallari uchun mas'uliyatni zimmasiga olishdan to‘xtatmagan."
+    },
+    {
+      "id": "faith_qadar_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kuchli mo‘min Alloh huzurida zaif mo‘mindan yaxshiroq va sevimliroqdir, garchi har ikkisida ham yaxshilik bo‘lsa-da. Senga foyda beradigan narsaga intil, Allohdan yordam so‘ra va ojizlik qilma...\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №2664."
+    },
+    {
+      "id": "faith_qadar_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nSahobalar taqdirga imon harakatsizlik degani emasligini yaxshi tushunganlar. Ular astoydil mehnat qilganlar, barcha halol sabablarni ishga solganlar va shu bilan birga to‘liq Allohga tavakkul qilganlar."
+    },
+    {
+      "id": "faith_qadar_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "faith_qadar_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn Taymiyya رحمه الله yozganlar:"
+    },
+    {
+      "id": "faith_qadar_scholars_2",
+      "type": "quote",
+      "text": "\"Taqdir Allohning buyruqlarini tark etish yoki harom ishlarni qilish uchun bahona bo‘la olmaydi.\""
+    },
+    {
+      "id": "faith_qadar_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Majmu' al-Fatava\".*"
+    },
+    {
+      "id": "faith_qadar_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar inson Allohning amrlarini bajarishi shartligini va gunohlarini taqdir bilan oqlashga haqqi yo‘qligini ko‘rsatadi."
+    },
+    {
+      "id": "faith_qadar_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "faith_qadar_scholars_6",
+      "type": "quote",
+      "text": "\"Allohga tavakkul qilish sabablarni qo‘llashga zid emas. Aksincha, sabablarni tark etish shariat va hikmatga ziddir.\""
+    },
+    {
+      "id": "faith_qadar_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Zad al-Ma'ad\".*"
+    },
+    {
+      "id": "faith_qadar_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar haqiqiy tavakkul har doim to‘g‘ri harakat va sa'y-harakat bilan birga bo‘lishini eslatadi."
+    },
+    {
+      "id": "faith_qadar_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "faith_qadar_simple_1",
+      "type": "mainText",
+      "text": "Taqdir (Al-Qadar) imonning asosiy ruknlaridan biridir."
+    },
+    {
+      "id": "faith_qadar_simple_2",
+      "type": "mainText",
+      "text": "Musulmon barcha voqealar Allohga ma'lum ekaniga imon keltiradi."
+    },
+    {
+      "id": "faith_qadar_simple_3",
+      "type": "mainText",
+      "text": "Alloh o‘tmishni, hozirni va kelajakni mukammal biladi."
+    },
+    {
+      "id": "faith_qadar_simple_4",
+      "type": "mainText",
+      "text": "Hech narsa Uning ilmidan yashirin emas."
+    },
+    {
+      "id": "faith_qadar_simple_5",
+      "type": "mainText",
+      "text": "Islom ta'limotiga ko‘ra, taqdirga imon to‘rtta asosni o‘z ichiga oladi:"
+    },
+    {
+      "id": "faith_qadar_simple_6",
+      "type": "mainText",
+      "text": "Alloh hamma narsani biladi;"
+    },
+    {
+      "id": "faith_qadar_simple_7",
+      "type": "mainText",
+      "text": "Alloh hamma narsani Lavhul Mahfuzga yozgan;"
+    },
+    {
+      "id": "faith_qadar_simple_8",
+      "type": "mainText",
+      "text": "hamma narsa faqat Allohning irodasi bilan sodir bo‘ladi;"
+    },
+    {
+      "id": "faith_qadar_simple_9",
+      "type": "mainText",
+      "text": "barcha mavjudotni Alloh yaratgan."
+    },
+    {
+      "id": "faith_qadar_simple_10",
+      "type": "mainText",
+      "text": "Shu bilan birga, inson o‘z amallariga majbur qilingan emas."
+    },
+    {
+      "id": "faith_qadar_simple_11",
+      "type": "mainText",
+      "text": "Alloh unga aql, tanlash imkoniyati va ixtiyor bergan hamda O‘z hukmlariga amal qilishni buyurgan."
+    },
+    {
+      "id": "faith_qadar_simple_12",
+      "type": "mainText",
+      "text": "Shuning uchun inson o‘z qarorlari va amallari uchun javobgardir."
+    },
+    {
+      "id": "faith_qadar_simple_13",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "faith_qadar_simple_14",
+      "type": "mainText",
+      "text": "mehnat qiladi va halol sabablarni ishga soladi;"
+    },
+    {
+      "id": "faith_qadar_simple_15",
+      "type": "mainText",
+      "text": "Allohdan yordam so‘raydi;"
+    },
+    {
+      "id": "faith_qadar_simple_16",
+      "type": "mainText",
+      "text": "Unga tavakkul qiladi;"
+    },
+    {
+      "id": "faith_qadar_simple_17",
+      "type": "mainText",
+      "text": "gunohlarini taqdir bilan oqlamaydi;"
+    },
+    {
+      "id": "faith_qadar_simple_18",
+      "type": "mainText",
+      "text": "sodir bo‘lgan narsalarni xotirjamlik bilan qabul qiladi."
+    },
+    {
+      "id": "faith_qadar_simple_19",
+      "type": "mainText",
+      "text": "Taqdirni ana shunday tushunish qalbga xotirjamlik beradi va insonga quvonchda ham, sinovlarda ham muvozanatni saqlashga yordam beradi."
+    },
+    {
+      "id": "faith_qadar_simple_20",
+      "type": "mainText",
+      "text": "Bir dehqonni tasavvur qiling."
+    },
+    {
+      "id": "faith_qadar_simple_21",
+      "type": "mainText",
+      "text": "U hosil faqat Allohning irodasi bilan bo‘lishini biladi."
+    },
+    {
+      "id": "faith_qadar_simple_22",
+      "type": "mainText",
+      "text": "Ammo u qo‘l qovushtirib o‘tirmaydi."
+    },
+    {
+      "id": "faith_qadar_simple_23",
+      "type": "mainText",
+      "text": "U yerni haydaydi, urug‘ sepadi, ekinlarni sug‘oradi va qo‘lidan kelgan barcha ishni qiladi."
+    },
+    {
+      "id": "faith_qadar_simple_24",
+      "type": "mainText",
+      "text": "Shundan keyin u har qanday natijani xotirjamlik bilan qabul qiladi, chunki yakuniy qaror Allohga tegishli ekanini biladi."
+    },
+    {
+      "id": "faith_qadar_simple_25",
+      "type": "mainText",
+      "text": "Musulmon ham xuddi shunday yo‘l tutishi kerak."
+    },
+    {
+      "id": "faith_qadar_simple_26",
+      "type": "mainText",
+      "text": "U barcha halol sabablarni ishga solishi, mehnat qilishi, Allohdan yordam so‘rashi va har qanday natijani Allohning hikmatli taqdiri sifatida xotirjamlik bilan qabul qilishi lozim."
+    },
+    {
+      "id": "faith_qadar_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "faith_qadar_life_examples",
+      "type": "list",
+      "items": [
+        "U hosil faqat Allohning irodasi bilan bo‘lishini biladi.",
+        "U yerni haydaydi, urug‘ sepadi, ekinlarni sug‘oradi va qo‘lidan kelgan barcha ishni qiladi.",
+        "Shundan keyin u har qanday natijani xotirjamlik bilan qabul qiladi, chunki yakuniy qaror Allohga tegishli ekanini biladi."
+      ]
+    },
+    {
+      "id": "faith_qadar_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "faith_qadar_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Agar hamma narsa oldindan taqdir qilingan bo‘lsa, unda hech narsa qilishning hojati yo‘q.\" Alloh insonga mehnat qilishni, halol sabablarni qo‘llashni va o‘z vazifalarini bajarishni buyurgan. Taqdir hech qachon harakatsizlik uchun bahona bo‘la olmaydi."
+    },
+    {
+      "id": "faith_qadar_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Men gunoh qildim, chunki bu taqdirda bor edi.\" Inson o‘zi tanlov qiladi va o‘z amallari uchun javobgardir. Shuning uchun u tavba qilishi kerak, gunohini taqdir bilan oqlamasligi lozim."
+    },
+    {
+      "id": "faith_qadar_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Agar men muvaffaqiyatga erishgan bo‘lsam, bu faqat mening xizmatim.\" Barcha qobiliyatlar, imkoniyatlar va muvaffaqiyatlarni Alloh ato etgan. Shuning uchun mo‘min Allohga shukr qiladi va kibrga berilmaydi."
+    },
+    {
+      "id": "faith_qadar_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Har bir musibat Alloh meni sevmayotganini anglatadi.\" Sinovlar Allohning taqdirining bir qismidir. Alloh ular orqali mo‘minni poklaydi, uning darajasini ko‘taradi va sabri hamda ixlosini sinaydi."
+    },
+    {
+      "id": "faith_qadar_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "faith_qadar_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Allohga tavakkul qilishdan oldin barcha halol sabablarni ishga solamanmi?",
+        "Sodir bo‘lgan voqealarni xotirjamlik bilan qabul qilamanmi?",
+        "Gunohlarimni taqdir bilan oqlamaymanmi?",
+        "Har bir muvaffaqiyat uchun Allohga shukr qilamanmi?",
+        "Taqdirga bo‘lgan imon sinovlar vaqtida xotirjam bo‘lishimga yordam beradimi?"
+      ]
+    },
+    {
+      "id": "faith_qadar_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_qadar_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Har qanday muhim ishni boshlashdan oldin qo‘lingizdan kelgan barcha harakatni qiling, so‘ng Allohdan yordam so‘rang va Unga tavakkul qiling.",
+        "Agar yoqimsiz bir voqea yuz bersa, \"Agar men bunday qilganimda edi...\" demang. Aksincha, ayting: \"Bu Allohning taqdiri. U O‘zi xohlagan narsani qiladi.\"",
+        "Har kuni kechqurun ilovaga sabr bilan qabul qilgan bitta sinovni va Allohga shukr qilgan bitta ne'mat yoki muvaffaqiyatni yozib boring."
+      ]
+    },
+    {
+      "id": "faith_qadar_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_qadar_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Taqdirga imon imonning olti ruknidan biridir.",
+        "Alloh hamma narsani oldindan biladi, hamma narsa Uning amri bilan yozilgan, Uning irodasi bilan sodir bo‘ladi va barcha mavjudotni U yaratgan.",
+        "Inson tanlash ixtiyoriga ega, o‘z amallari uchun javobgardir va halol sabablarni ishga solishi shart.",
+        "Taqdir gunoh yoki harakatsizlik uchun bahona emas.",
+        "Haqiqiy tavakkul har doim mehnat, sa'y-harakat va o‘z vazifalarini bajarish bilan birga bo‘ladi.",
+        "Inson Allohning taqdirini qanchalik chuqur tushunsa, sinovlarni shunchalik xotirjam yengib o‘tadi, ne'matlar uchun chin dildan shukr qiladi, o‘tib ketgan voqealar haqida kamroq tashvishlanadi va uning imoni, tavakkuli hamda Allohning hukmiga roziligi yanada mustahkam bo‘ladi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "lessonId": "topic_faith_dua",
+  "title": "Duo iymonning namoyoni sifatida",
+  "subtitle": "Duo shunchaki yordam so‘rash emas — u iymonning eng ravshan namoyonlaridan biridir: banda duo bilan o‘z ojizligini va Allohning to‘liq qudratini tan oladi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-19"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:186; Ghafir 40:60; An-Naml 27:62",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sunan Abi Dawud; Jami' at-Tirmidhi; Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Abu Dawud 1479; At-Tirmidhi 2969; Al-Bukhari 1145; Muslim 758",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "An-Nawawi; Ibn al-Qayyim; Al-Ghazali",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_dua_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "faith_dua_why_1",
+      "type": "introduction",
+      "text": "Duo shunchaki yordam so‘rash emas."
+    },
+    {
+      "id": "faith_dua_why_2",
+      "type": "introduction",
+      "text": "U insonning Allohga bo‘lgan iymonini namoyon qiladigan eng ravshan amallardan biridir."
+    },
+    {
+      "id": "faith_dua_why_3",
+      "type": "introduction",
+      "text": "Mo‘min qo‘llarini ko‘tarib, Parvardigoriga murojaat qilganida, barcha voqealar ustidan mukammal qudrat, mukammal ilm va to‘liq hukmronlik faqat Allohga tegishli ekanini tan oladi."
+    },
+    {
+      "id": "faith_dua_why_4",
+      "type": "introduction",
+      "text": "Inson maslahat, davolanish, ko‘mak yoki halol ishlarda yordam olish uchun boshqa odamlarga murojaat qilishi mumkin."
+    },
+    {
+      "id": "faith_dua_why_5",
+      "type": "introduction",
+      "text": "Ammo uning qalbi yakuniy natija faqat Allohga bog‘liq ekanini bilishi kerak."
+    },
+    {
+      "id": "faith_dua_why_6",
+      "type": "introduction",
+      "text": "Shifoni Alloh beradi."
+    },
+    {
+      "id": "faith_dua_why_7",
+      "type": "introduction",
+      "text": "Rizq eshiklarini Alloh ochadi."
+    },
+    {
+      "id": "faith_dua_why_8",
+      "type": "introduction",
+      "text": "Musibatdan Alloh qutqaradi."
+    },
+    {
+      "id": "faith_dua_why_9",
+      "type": "introduction",
+      "text": "Qalblarni Alloh hidoyat qiladi, qiyinchiliklarni Alloh yengillashtiradi va duolarga Alloh javob beradi."
+    },
+    {
+      "id": "faith_dua_why_10",
+      "type": "introduction",
+      "text": "Ba’zan inson barcha imkoniyatlari tugagandan keyingina duoni eslaydi."
+    },
+    {
+      "id": "faith_dua_why_11",
+      "type": "introduction",
+      "text": "Lekin mo‘min uchun duo so‘nggi chora bo‘lmasligi kerak."
+    },
+    {
+      "id": "faith_dua_why_12",
+      "type": "introduction",
+      "text": "Duo qalbning birinchi panohidir."
+    },
+    {
+      "id": "faith_dua_why_13",
+      "type": "introduction",
+      "text": "Mo‘min qiyinchilikda ham, farovonlikda ham Allohga murojaat qiladi."
+    },
+    {
+      "id": "faith_dua_why_14",
+      "type": "introduction",
+      "text": "U faqat dunyoviy ehtiyojlarini emas, balki mag‘firat, hidoyat, qalb pokligi, iymon mustahkamligi va hayotining go‘zal yakunini ham so‘raydi."
+    },
+    {
+      "id": "faith_dua_objectives",
+      "type": "lessonObjective",
+      "title": "Bu mavzuni o‘rganib, quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun duo ibodat hisoblanadi;",
+        "duo tavhid va iymon bilan qanday bog‘liq;",
+        "nima uchun Alloh bandasining Unga murojaat qilishini sevadi;",
+        "javobning kechikishi duoning qabul qilinmaganini anglatadimi;",
+        "duo paytida qalb qanday holatda bo‘lishi kerak;",
+        "duoni hayotning doimiy qismiga qanday aylantirish mumkin."
+      ]
+    },
+    {
+      "id": "faith_dua_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_dua_main_1",
+      "type": "mainText",
+      "text": "Duo — bandaning Allohga iltijo, umid, qo‘rquv, tavoze va muhabbat bilan murojaat qilishidir."
+    },
+    {
+      "id": "faith_dua_main_2",
+      "type": "mainText",
+      "text": "Duo qilayotgan inson o‘zining ojizligini va Allohga to‘liq muhtoj ekanini tan oladi."
+    },
+    {
+      "id": "faith_dua_main_3",
+      "type": "mainText",
+      "text": "U Alloh uni eshitishiga, uning holatini bilishiga va unga yaxshilik ato etishga qodir ekaniga iymon keltiradi."
+    },
+    {
+      "id": "faith_dua_main_4",
+      "type": "mainText",
+      "text": "Shuning uchun samimiy duo tirik iymonning dalilidir."
+    },
+    {
+      "id": "faith_dua_main_5",
+      "type": "mainText",
+      "text": "Inson Allohning ulug‘ligini va o‘zining Unga qanchalik muhtoj ekanini qanchalik chuqur anglasa, uning duosi shunchalik samimiy bo‘ladi."
+    },
+    {
+      "id": "faith_dua_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "faith_dua_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n“Bandalarim sizdan Men haqimda so‘rasalar, albatta, Men yaqindirman. Duo qiluvchi Menga duo qilganida, uning duosiga javob beraman. Bas, ular ham Mening da’vatimga javob bersinlar va Menga iymon keltirsinlar, shoyad to‘g‘ri yo‘lni topsalar.”\n“Baqara” surasi, 186-oyat."
+    },
+    {
+      "id": "faith_dua_quran_1_explanation",
+      "type": "mainText",
+      "text": "Bu oyatdan nimani tushunamiz?\n\nAlloh O‘z ilmi, eshitishi, rahmati va javobi bilan bandalariga yaqindir. Inson Parvardigoriga murojaat qilish uchun vositachiga muhtoj emas. U duosi halol bo‘lsa, istalgan vaqtda va istalgan joyda Allohga duo qilishi mumkin. Alloh inson ovoz chiqarib aytmagan, hatto qalbida yashirgan duosini ham eshitadi. Ammo bu oyatda faqat Allohning javobi haqida aytilmagan. Alloh odamlarni itoat va iymon bilan Unga javob berishga ham chaqiradi. Bu esa duo ibodat, halol-haromga rioya qilish va gunohlarni tark etishga intilish bilan birga bo‘lishi kerakligini anglatadi."
+    },
+    {
+      "id": "faith_dua_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n“Parvardigoringiz dedi: ‘Menga duo qilinglar, sizlarga javob beraman. Albatta, Menga ibodat qilishdan kibr qilganlar xor bo‘lgan holda jahannamga kirurlar.’”\n“G‘ofir” surasi, 60-oyat."
+    },
+    {
+      "id": "faith_dua_quran_2_explanation",
+      "type": "mainText",
+      "text": "Bu oyatdan nimani tushunamiz?\n\nAlloh bandalariga Unga duo qilishni buyurdi. Bu duo faqat joiz amal emas, balki Alloh sevadigan ibodat ekanini ko‘rsatadi. Kibr sababli duo qilmaslik inson o‘z ojizligi va Parvardigoriga muhtojligini anglamaganini bildiradi. Mo‘min esa Allohning yordamisiz hatto o‘zida bor ne’matlarni ham saqlab qola olmasligini tushunadi. Shuning uchun u doim Allohdan so‘raydi va o‘zini Undan behojat deb bilmaydi."
+    },
+    {
+      "id": "faith_dua_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n“Tang ahvolda qolgan kishi Unga duo qilganida, kim javob beradi, yomonlikni ketkazadi va sizlarni yer yuzida vorislar qiladi? Alloh bilan birga boshqa iloh bormi? Juda oz nasihat olasizlar.”\n“Naml” surasi, 62-oyat."
+    },
+    {
+      "id": "faith_dua_quran_3_explanation",
+      "type": "mainText",
+      "text": "Bu oyatdan nimani tushunamiz?\n\nInson Allohdan boshqa hech kim uni musibatdan qutqara olmasligini anglaganida, uning duosi ayniqsa samimiy bo‘ladi. Og‘ir muhtojlik holatida qalb o‘z kuchiga, moliga, tanish-bilishlariga va mavqeiga suyanmay qo‘yadi. U barcha sabablar va natijalar ustidan hukmron bo‘lgan Zotga yuzlanadi. Bu oyat bizga qiyinchiliklardan najotning sabablarning o‘zidan emas, balki ularni ta’sirli qiluvchi Allohdan ekanini eslatadi. Shuning uchun mo‘min halol sabablarni qo‘llaydi, lekin qalbi bilan faqat Parvardigoriga suyanadi."
+    },
+    {
+      "id": "faith_dua_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "faith_dua_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Nu’mon ibn Bashir رضي الله عنه rivoyat qiladi, Allohning Rasuli ﷺ dedilar:\n“Duo — ibodatning o‘zidir.”\nSo‘ng u zot Allohning quyidagi oyatini o‘qidilar:\n“Menga duo qilinglar, sizlarga javob beraman.”\nRivoyat qilganlar:\nImom Abu Dovud, “Sunan”, 1479-hadis.\nImom Termiziy, “Sunan”, 2969-hadis."
+    },
+    {
+      "id": "faith_dua_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Bu hadisdan nimani tushunamiz?\n\nDuo ibodatda juda ulug‘ o‘rin tutadi. Duo paytida inson qalbning bir necha holatini bir vaqtda namoyon qiladi: Allohning ulug‘ligini tan oladi; o‘zining ojizligini tan oladi; Parvardigorining rahmatidan umid qiladi; Uning yordamisiz qolishdan qo‘rqadi; Uning hikmatiga ishonadi; Uning huzurida tavoze qiladi. Shuning uchun duoni faqat istakka erishish vositasi deb tushunish to‘g‘ri emas. Allohga samimiy murojaat qilishning o‘zi ibodatdir, hatto inson hali so‘ragan narsasining javobini ko‘rmagan bo‘lsa ham."
+    },
+    {
+      "id": "faith_dua_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladi, Allohning Rasuli ﷺ dedilar:\n“Parvardigorimiz, Tabarok va Taolo, har kecha tunning oxirgi uchdan biri qolganda dunyo osmoniga tushadi va shunday deydi: ‘Kim Menga duo qiladi, Men unga javob beray? Kim Mendan so‘raydi, Men unga ato etay? Kim Mendan mag‘firat so‘raydi, Men uni mag‘firat qilay?’”\nRivoyat qilganlar:\nImom Buxoriy, “Sahih”, 1145-hadis.\nImom Muslim, “Sahih”, 758-hadis."
+    },
+    {
+      "id": "faith_dua_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Bu hadisdan nimani tushunamiz?\n\nAlloh bandalarining Unga murojaat qilishini sevadi. U bandalari uchun duo qabul bo‘lishiga umid kuchli bo‘lgan alohida vaqtlarni belgilagan. Tunning oxirgi uchdan biri sokinlik, ixlos va Parvardigor bilan yolg‘iz qolish vaqtidir. Bu paytda ko‘pchilik uxlaydi, mo‘min esa turib, Allohga muhtojligini tan oladi. U mag‘firat, hidoyat, salomatlik, oilasi uchun xotirjamlik, rizq, qarzlardan qutulish va boshqa halol ne’matlarni so‘rashi mumkin. Bu hadis mo‘min Allohdan qayta-qayta so‘rashdan uyalmashi kerakligini ham o‘rgatadi. Alloh bandalarining iltijolarini eshitishdan charchamaydi. Aksincha, U ularni O‘ziga murojaat qilishga chaqiradi."
+    },
+    {
+      "id": "faith_dua_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "faith_dua_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abu Bakr Siddiq رضي الله عنه tashqi tomondan hech qanday musibat bo‘lmagan paytlarda ham Allohga ko‘p duo qilardilar.\nU zot inson har doim Parvardigorining yordamiga muhtoj ekanini yaxshi bilardilar."
+    },
+    {
+      "id": "faith_dua_companion_1_explanation",
+      "type": "mainText",
+      "text": "Bundan nimani tushunamiz?\n\nHaqiqiy duo faqat musibat vaqtida qilinmaydi. Mo‘min har kuni Allohga murojaat qiladi. U mag‘firat, hidoyat, go‘zal xulq, gunohlardan himoya va iymonda sobitlikni so‘raydi. Doimiy duo tirik qalbning belgisidir."
+    },
+    {
+      "id": "faith_dua_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Xattob رضي الله عنه shunday deganlar:\n“Meni duomning qabul bo‘lishidan ko‘ra, duo qilishga muvaffaq bo‘lishim ko‘proq tashvishlantiradi. Chunki agar Alloh meni duo qilishga muvaffaq qilgan bo‘lsa, uning javobi ham albatta birga keladi.”"
+    },
+    {
+      "id": "faith_dua_companion_2_explanation",
+      "type": "mainText",
+      "text": "Bu so‘zlardan nimani tushunamiz?\n\nDuo qilishning o‘zi Allohning ulkan ne’matidir. Agar Alloh insonning qalbini O‘ziga murojaat qilish uchun ochgan bo‘lsa, bu allaqachon buyuk fazldir. Shuning uchun mo‘min hali javobni ko‘rmagan bo‘lsa ham, duoni tark etmaydi."
+    },
+    {
+      "id": "faith_dua_companion_3",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنه shunday deganlar:\n“Eng afzal ibodat — duodir.”"
+    },
+    {
+      "id": "faith_dua_companion_3_explanation",
+      "type": "mainText",
+      "text": "Bu so‘zlardan nimani tushunamiz?\n\nDuo qilayotgan paytda inson bir vaqtning o‘zida qalbning ko‘plab ibodatlarini amalga oshiradi. U umid qiladi. Allohdan qo‘rqadi. Uni sevadi. Uning hikmatiga ishonadi. Uning huzurida tavoze qiladi. Shuning uchun duo eng ulug‘ ibodatlardan biri hisoblanadi."
+    },
+    {
+      "id": "faith_dua_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "faith_dua_scholars_1",
+      "type": "mainText",
+      "text": "Imom Navaviy رحمه الله yozganlar: duo qilayotgan inson Allohning javob berishiga qat’iy ishonishi va shoshqaloqlik qilmasligi kerak.\nAgar javob kechiksa, Alloh duosini eshitmadi deb o‘ylamasligi lozim."
+    },
+    {
+      "id": "faith_dua_scholars_1_explanation",
+      "type": "mainText",
+      "text": "Bundan nimani tushunamiz?\n\nAlloh har bir samimiy duoga javob beradi. Lekin javobning shakli inson kutganidek bo‘lavermaydi. Ba’zan Alloh uni darhol beradi. Ba’zan eng munosib vaqtgacha kechiktiradi. Ba’zan undan ham yaxshiroq narsani ato qiladi. Ba’zan esa uning savobini Qiyomat kuniga saqlab qo‘yadi."
+    },
+    {
+      "id": "faith_dua_scholars_2",
+      "type": "mainText",
+      "text": "Imom Ibn Qayyim رحمه الله yozganlar: duo insonning holatini o‘zgartiradigan eng kuchli sabablaridan biridir.\nAmmo buning uchun ixlos, sabr va harom rizq hamda doimiy gunohlar kabi to‘siqlardan uzoq bo‘lish kerak."
+    },
+    {
+      "id": "faith_dua_scholars_2_explanation",
+      "type": "mainText",
+      "text": "Bundan nimani tushunamiz?\n\nDuo shunchaki so‘zlarni aytish emas. U pok qalb, samimiy niyat va Allohga itoat qilishga intilishni talab qiladigan ibodatdir. Inson Allohga qanchalik yaqin bo‘lsa, uning duosi ham shunchalik kuchli bo‘ladi."
+    },
+    {
+      "id": "faith_dua_scholars_3",
+      "type": "mainText",
+      "text": "Imom G‘azzoliy رحمه الله yozganlar: duo vaqtida inson Allohga bo‘lgan muhtojligini to‘liq his qilishi kerak.\nQalb o‘zining Parvardigoriga haqiqatan muhtoj ekanini his qilganida, duodagi so‘zlar chin dildan chiqadi."
+    },
+    {
+      "id": "faith_dua_scholars_3_explanation",
+      "type": "mainText",
+      "text": "Bundan nimani tushunamiz?\n\nDuoning asosiy kuchi chiroyli iboralarda emas. Asosiysi — qalbning holatidir. Ko‘pincha qalbdan chiqqan qisqa va samimiy duo Alloh huzurida qalbsiz aytilgan uzun duodan afzal bo‘ladi."
+    },
+    {
+      "id": "faith_dua_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "faith_dua_simple_1",
+      "type": "mainText",
+      "text": "Ba’zi odamlar shunday savol beradilar:"
+    },
+    {
+      "id": "faith_dua_simple_2",
+      "type": "mainText",
+      "text": "“Agar Alloh hamma narsani bilsa, nega duo qilishimiz kerak?”"
+    },
+    {
+      "id": "faith_dua_simple_3",
+      "type": "mainText",
+      "text": "Bu savolning javobi juda muhim."
+    },
+    {
+      "id": "faith_dua_simple_4",
+      "type": "mainText",
+      "text": "Alloh haqiqatan ham hamma narsani biladi."
+    },
+    {
+      "id": "faith_dua_simple_5",
+      "type": "mainText",
+      "text": "U bizning fikrlarimizni, orzularimizni, muammolarimizni va ehtiyojlarimizni biz so‘rashimizdan oldin ham biladi."
+    },
+    {
+      "id": "faith_dua_simple_6",
+      "type": "mainText",
+      "text": "Ammo duo Alloh nimanidir bilmagani uchun emas."
+    },
+    {
+      "id": "faith_dua_simple_7",
+      "type": "mainText",
+      "text": "Duo insonning o‘zi uchun kerak."
+    },
+    {
+      "id": "faith_dua_simple_8",
+      "type": "mainText",
+      "text": "Duo qilayotgan paytda inson o‘zining ojizligini tan oladi."
+    },
+    {
+      "id": "faith_dua_simple_9",
+      "type": "mainText",
+      "text": "Allohning ulug‘ligini tan oladi."
+    },
+    {
+      "id": "faith_dua_simple_10",
+      "type": "mainText",
+      "text": "Parvardigoriga to‘liq tavakkal qilishni o‘rganadi."
+    },
+    {
+      "id": "faith_dua_simple_11",
+      "type": "mainText",
+      "text": "Duo banda bilan Alloh o‘rtasidagi aloqani mustahkamlaydi."
+    },
+    {
+      "id": "faith_dua_simple_12",
+      "type": "mainText",
+      "text": "Inson Allohga qanchalik ko‘p murojaat qilsa, uning iymoni shunchalik mustahkam bo‘ladi."
+    },
+    {
+      "id": "faith_dua_simple_13",
+      "type": "mainText",
+      "text": "Ba’zan inson uzoq vaqt duo qiladi, lekin so‘ragan narsasini hali olmaydi."
+    },
+    {
+      "id": "faith_dua_simple_14",
+      "type": "mainText",
+      "text": "Bunday paytda Alloh uni rad etdi, deb o‘ylamasligi kerak."
+    },
+    {
+      "id": "faith_dua_simple_15",
+      "type": "mainText",
+      "text": "Balki Alloh uning uchun undan ham yaxshiroq narsani tayyorlagandir."
+    },
+    {
+      "id": "faith_dua_simple_16",
+      "type": "mainText",
+      "text": "Balki ayni paytda bu tilagining amalga oshishi unga zarar bo‘lardi."
+    },
+    {
+      "id": "faith_dua_simple_17",
+      "type": "mainText",
+      "text": "Balki shu duo sababli Alloh undan o‘zi bilmaydigan bir musibatni qaytargandir."
+    },
+    {
+      "id": "faith_dua_simple_18",
+      "type": "mainText",
+      "text": "Shuning uchun mo‘min hech qachon duo qilishni to‘xtatmaydi."
+    },
+    {
+      "id": "faith_dua_simple_19",
+      "type": "mainText",
+      "text": "U har bir samimiy duo albatta foyda keltirishini biladi."
+    },
+    {
+      "id": "faith_dua_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "faith_dua_example_1",
+      "type": "mainText",
+      "text": "Bir inson uzoq vaqt ish qidiradi."
+    },
+    {
+      "id": "faith_dua_example_2",
+      "type": "mainText",
+      "text": "Har kuni ishga hujjat topshiradi, suhbatlardan o‘tadi va shu bilan birga Allohdan ishini osonlashtirishni so‘raydi."
+    },
+    {
+      "id": "faith_dua_example_3",
+      "type": "mainText",
+      "text": "Oradan vaqt o‘tib, u avval istagan ishidan ham yaxshiroq ish topadi."
+    },
+    {
+      "id": "faith_dua_example_4",
+      "type": "mainText",
+      "text": "Keyin esa duosining kechikishi uning foydasiga bo‘lganini tushunadi."
+    },
+    {
+      "id": "faith_dua_example_5",
+      "type": "mainText",
+      "text": "Yana bir inson uzoq vaqt Allohdan shifo so‘raydi."
+    },
+    {
+      "id": "faith_dua_example_6",
+      "type": "mainText",
+      "text": "Kasalligi davom etadi."
+    },
+    {
+      "id": "faith_dua_example_7",
+      "type": "mainText",
+      "text": "Ammo aynan shu davrda u Qur’onni ko‘proq o‘qiy boshlaydi, tungi namozlarni ado etadi va chin dildan Allohga murojaat qiladi."
+    },
+    {
+      "id": "faith_dua_example_8",
+      "type": "mainText",
+      "text": "Kasallik hali tugamagan bo‘lsa ham, uning qalbi Allohga ancha yaqinlashadi."
+    },
+    {
+      "id": "faith_dua_example_9",
+      "type": "mainText",
+      "text": "Bu ham uning duosiga berilgan ulkan javoblardan biridir."
+    },
+    {
+      "id": "faith_dua_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "faith_dua_mistake_1",
+      "type": "commonMistake",
+      "text": "Faqat musibat vaqtida duo qilish. Mo‘min qiyinchilikda ham, farovonlikda ham Allohga murojaat qiladi."
+    },
+    {
+      "id": "faith_dua_mistake_2",
+      "type": "commonMistake",
+      "text": "Javob kechiksa, umidni yo‘qotish. Alloh har doim javob beradi, lekin har doim ham inson kutgan shaklda emas."
+    },
+    {
+      "id": "faith_dua_mistake_3",
+      "type": "commonMistake",
+      "text": "Harom narsani yoki gunohni so‘rash. Alloh faqat halol va yaxshi duolarni sevadi."
+    },
+    {
+      "id": "faith_dua_mistake_4",
+      "type": "commonMistake",
+      "text": "Duoni qalb ishtirokisiz aytish. Ixlos chiroyli so‘zlardan muhimroqdir."
+    },
+    {
+      "id": "faith_dua_mistake_5",
+      "type": "commonMistake",
+      "text": "Faqat duoga suyanib, halol sabablarni tark etish. Islom samimiy duoni zarur sa’y-harakatlar bilan birlashtirishni o‘rgatadi."
+    },
+    {
+      "id": "faith_dua_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "faith_dua_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "Quyidagi savollarga samimiy javob bering:",
+      "items": [
+        "Men hech qanday alohida sabab bo‘lmasa ham Allohga duo qilamanmi?",
+        "Men ko‘proq dunyoviy narsalarni so‘raymanmi yoki dinim uchun ham duo qilamanmi?",
+        "Javob kechiksa, sabrimni yo‘qotamanmi?",
+        "Duo vaqtida qalbim qanchalik samimiy bo‘ladi?",
+        "Qaysi duolar hayotimning doimiy qismiga aylangan?"
+      ]
+    },
+    {
+      "id": "faith_dua_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_dua_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Ushbu hafta quyidagilarni bajarishga harakat qiling:",
+      "items": [
+        "Har bir farz namozidan keyin kamida ikki daqiqa shaxsiy duo qiling.",
+        "Har tong Allohdan iymoningizni mustahkamlashini, qalbingizni poklashini va sizni yaxshi amallarga hidoyat qilishini so‘rang.",
+        "Har oqshom Alloh sizga shu kuni bergan kamida uchta ne’mat uchun shukr qiling.",
+        "Faqat dunyoviy ehtiyojlar emas, balki mag‘firat, taqvo, ixlos, foydali ilm va hayotingizning go‘zal yakuni uchun ham duo qiling."
+      ]
+    },
+    {
+      "id": "faith_dua_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_dua_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Yodingizda tuting:",
+      "items": [
+        "✔ Duo — ibodatdir.",
+        "✔ Samimiy duo iymonning eng kuchli namoyonlaridan biridir.",
+        "✔ Alloh bandalarining O‘ziga murojaat qilishini sevadi.",
+        "✔ Duoning javobi darhol, keyinroq yoki inson uchun foydaliroq shaklda kelishi mumkin.",
+        "✔ Duo paytida qalb umid, tavoze va Allohga tavakkal bilan to‘lishi kerak.",
+        "✔ Mo‘min duoni halol sabablar bilan birga olib boradi.",
+        "✔ Inson Parvardigoriga qanchalik ko‘p murojaat qilsa, uning iymoni va Alloh bilan aloqasi shunchalik mustahkam bo‘ladi."
+      ]
+    }
+  ]
+}

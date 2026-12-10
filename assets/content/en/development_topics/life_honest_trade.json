@@ -1,0 +1,422 @@
+{
+  "lessonId": "topic_life_honest_trade",
+  "title": "Honesty in Trade",
+  "subtitle": "Trade is part of a person’s life almost every day. Even if a person does not sell anything, they regularly become a buyer. Trust within society, the protection of property, the peace of families, and fairness in relationships between people all depend on the honesty of sellers and buyers.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_honest_trade_1",
+      "type": "section",
+      "title": "Honesty in Trade"
+    },
+    {
+      "id": "life_honest_trade_2",
+      "type": "mainText",
+      "text": "Every day, people buy and sell things. Some work in shops, while others run businesses, provide services, sell goods online, engage in manufacturing, or act as intermediaries. Trade is a natural part of life in society. However, Islam pays attention not only to profit, but also to the way in which it is earned."
+    },
+    {
+      "id": "life_honest_trade_3",
+      "type": "mainText",
+      "text": "Sometimes a person thinks that slightly exaggerating the merits of a product does not matter. Someone may believe that if the buyer did not notice a defect on their own, there is no need to mention it. Another person justifies deception by saying, “Everyone does it.” Gradually, such habits weaken one’s fear of Allah, destroy trust between people, and deprive wealth of barakah."
+    },
+    {
+      "id": "life_honest_trade_4",
+      "type": "mainText",
+      "text": "Therefore, it is beneficial for every Muslim to understand why honesty in trade is part of worshipping Allah, how it protects people’s rights, and how to preserve the purity of one’s transactions."
+    },
+    {
+      "id": "life_honest_trade_5",
+      "type": "section",
+      "title": "Why Study This Topic?"
+    },
+    {
+      "id": "life_honest_trade_6",
+      "type": "introduction",
+      "text": "Trade is part of a person’s life almost every day. Even if a person does not sell anything, they regularly become a buyer. Trust within society, the protection of property, the peace of families, and fairness in relationships between people all depend on the honesty of sellers and buyers."
+    },
+    {
+      "id": "life_honest_trade_7",
+      "type": "introduction",
+      "text": "Studying this topic helps not only to avoid obvious deception, but also to cultivate truthfulness, responsibility, respect for the property of others, and an awareness that Allah knows even what people cannot see."
+    },
+    {
+      "id": "life_honest_trade_8",
+      "type": "introduction",
+      "text": "This knowledge also helps distinguish actual deception from ordinary advertising, lawful persuasion of a buyer from forbidden lying, and reasonable commercial confidentiality from concealing significant defects in a product."
+    },
+    {
+      "id": "life_honest_trade_9",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "life_honest_trade_10",
+      "type": "mainText",
+      "text": "Honesty in trade means telling the truth about a product or service, honoring agreements, not violating people’s rights, and not using lies, fraud, or injustice for the sake of profit."
+    },
+    {
+      "id": "life_honest_trade_11",
+      "type": "mainText",
+      "text": "It is not enough to sell a lawful product. The transaction itself must also be conducted honestly."
+    },
+    {
+      "id": "life_honest_trade_12",
+      "type": "mainText",
+      "text": "Sometimes a product is lawful, but the way it is sold becomes a cause of sin."
+    },
+    {
+      "id": "life_honest_trade_13",
+      "type": "mainText",
+      "text": "For example, a person sells a functioning product but deliberately conceals a serious defect. Or they promise features that the product does not possess. Or they deliberately create a false impression of the product’s quality."
+    },
+    {
+      "id": "life_honest_trade_14",
+      "type": "mainText",
+      "text": "On the other hand, a person may describe a product honestly, disclose all known defects, and give the buyer an opportunity to make an informed decision. Such trade is consistent with Islamic ethics."
+    },
+    {
+      "id": "life_honest_trade_15",
+      "type": "mainText",
+      "text": "Therefore, it is useful to distinguish between three things."
+    },
+    {
+      "id": "life_honest_trade_16",
+      "type": "mainText",
+      "text": "The first is the product or service itself."
+    },
+    {
+      "id": "life_honest_trade_17",
+      "type": "mainText",
+      "text": "The second is the way in which the transaction is concluded."
+    },
+    {
+      "id": "life_honest_trade_18",
+      "type": "mainText",
+      "text": "The third is the conduct of those involved in the transaction."
+    },
+    {
+      "id": "life_honest_trade_19",
+      "type": "mainText",
+      "text": "Making this distinction helps a person act fairly, without declaring what is lawful to be forbidden and without justifying deception merely because it brings profit."
+    },
+    {
+      "id": "life_honest_trade_20",
+      "type": "section",
+      "title": "What Does the Qur’an Say?"
+    },
+    {
+      "id": "life_honest_trade_21",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“…And do not deprive people of what rightfully belongs to them, and do not spread corruption on the earth, causing disorder.”\nSurah Al-A‘raf, 7:85.",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_trade_22",
+      "type": "mainText",
+      "text": "This verse reminds us that violating people’s property rights is an injustice that Allah has forbidden."
+    },
+    {
+      "id": "life_honest_trade_23",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“Woe to those who give less in measure, who, when they receive a measure from people, take it in full, but when they measure or weigh for others, cause them loss.”\nSurah Al-Mutaffifin, 83:1–3.",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_trade_24",
+      "type": "mainText",
+      "text": "These verses condemn every form of injustice in trade, regardless of its extent."
+    },
+    {
+      "id": "life_honest_trade_25",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“…Fulfill the covenant. Indeed, the covenant will be questioned about.”\nSurah Al-Isra, 17:34.",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_trade_26",
+      "type": "mainText",
+      "text": "A Muslim is accountable before Allah for promises made and agreements concluded."
+    },
+    {
+      "id": "life_honest_trade_27",
+      "type": "section",
+      "title": "What Does the Authentic Sunnah Say?"
+    },
+    {
+      "id": "life_honest_trade_28",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ once passed by a pile of grain. He put his hand inside it and found moisture. He asked the seller:\n“What is this?”\nThe man replied:\n“It was soaked by the rain, O Messenger of Allah.”\nThe Prophet ﷺ then said:\n“Why did you not place it on top so that people could see it? Whoever deceives us is not one of us.”\nSahih Muslim (102).",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_trade_29",
+      "type": "mainText",
+      "text": "This hadith shows that concealing a significant defect in a product is deception."
+    },
+    {
+      "id": "life_honest_trade_30",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ also said:\n“The truthful and trustworthy merchant will be with the prophets, the most truthful, and the martyrs.”\nSunan at-Tirmidhi (1209). The hadith was graded good (hasan) by a number of scholars, including Shaykh al-Albani.",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_trade_31",
+      "type": "mainText",
+      "text": "This hadith demonstrates the high virtue of honest trade."
+    },
+    {
+      "id": "life_honest_trade_32",
+      "type": "hadithEvidence",
+      "text": "In another authentic hadith, the Messenger of Allah ﷺ said:\n“The buyer and the seller have the right of choice until they separate. If they are truthful and clarify everything, their transaction will be blessed. But if they conceal and lie, the blessing of their transaction will be erased.”\nSahih al-Bukhari (2079); Sahih Muslim (1532).",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_trade_33",
+      "type": "mainText",
+      "text": "Thus, barakah depends not only on the amount of profit, but also on the honesty of those involved in the transaction."
+    },
+    {
+      "id": "life_honest_trade_34",
+      "type": "mainText",
+      "text": "If complex questions arise concerning modern contracts, online marketplaces, e-commerce, intellectual property, banking instruments, taxation, corporate relationships, or legislation, one should consult a trustworthy and knowledgeable scholar as well as an appropriately qualified specialist."
+    },
+    {
+      "id": "life_honest_trade_35",
+      "type": "section",
+      "title": "How the Companions Understood This"
+    },
+    {
+      "id": "life_honest_trade_36",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that honesty in trade is part of piety. They sought to avoid injustice, fearing accountability before Allah even when people might not notice anything."
+    },
+    {
+      "id": "life_honest_trade_37",
+      "type": "mainText",
+      "text": "It is narrated that Abdullah ibn Umar رضي الله عنه exercised great caution in matters of property and avoided anything that could lead to doubtful profit. His attitude demonstrates the Companions’ determination to preserve the purity of their wealth."
+    },
+    {
+      "id": "life_honest_trade_38",
+      "type": "mainText",
+      "text": "It is also known that the Companions took the fulfillment of agreements seriously and regarded observing people’s rights as a duty before Allah."
+    },
+    {
+      "id": "life_honest_trade_39",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "life_honest_trade_40",
+      "type": "mainText",
+      "text": "Imam al-Nawawi, while commenting on the hadith concerning the truthfulness of the seller and the buyer, explained that the blessing of a transaction is connected to truthfulness and disclosing the defects of the product, while lying and concealment become causes for the loss of barakah. See: Sharh Sahih Muslim, commentary on hadith no. 1532."
+    },
+    {
+      "id": "life_honest_trade_41",
+      "type": "mainText",
+      "text": "Ibn Hajar al-‘Asqalani, while commenting on the corresponding hadith in Fath al-Bari, also explained that the seller is obliged not to conceal defects in the product that are known to him, because this is part of sincerity toward Muslims."
+    },
+    {
+      "id": "life_honest_trade_42",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "life_honest_trade_43",
+      "type": "mainText",
+      "text": "Imagine two sellers."
+    },
+    {
+      "id": "life_honest_trade_44",
+      "type": "mainText",
+      "text": "Both sell the same product at the same price."
+    },
+    {
+      "id": "life_honest_trade_45",
+      "type": "mainText",
+      "text": "The first says honestly:"
+    },
+    {
+      "id": "life_honest_trade_46",
+      "type": "mainText",
+      "text": "“There is a small scratch here. It does not affect how the product works.”"
+    },
+    {
+      "id": "life_honest_trade_47",
+      "type": "mainText",
+      "text": "The buyer knows all the relevant information and makes the decision independently."
+    },
+    {
+      "id": "life_honest_trade_48",
+      "type": "mainText",
+      "text": "The second seller deliberately conceals the same defect."
+    },
+    {
+      "id": "life_honest_trade_49",
+      "type": "mainText",
+      "text": "After making the purchase, the buyer discovers the problem and feels deceived."
+    },
+    {
+      "id": "life_honest_trade_50",
+      "type": "mainText",
+      "text": "The product is the same."
+    },
+    {
+      "id": "life_honest_trade_51",
+      "type": "mainText",
+      "text": "The price is the same."
+    },
+    {
+      "id": "life_honest_trade_52",
+      "type": "mainText",
+      "text": "The difference lies in honesty."
+    },
+    {
+      "id": "life_honest_trade_53",
+      "type": "mainText",
+      "text": "It is honesty that determines whether the transaction will be blessed."
+    },
+    {
+      "id": "life_honest_trade_54",
+      "type": "section",
+      "title": "Real-Life Examples"
+    },
+    {
+      "id": "life_honest_trade_55",
+      "type": "mainText",
+      "text": "A buyer accidentally transfers more money to the seller than required. The seller notices the mistake and immediately returns the excess amount."
+    },
+    {
+      "id": "life_honest_trade_56",
+      "type": "mainText",
+      "text": "An online shop publishes genuine photographs of the product instead of using someone else’s promotional images that could mislead buyers."
+    },
+    {
+      "id": "life_honest_trade_57",
+      "type": "mainText",
+      "text": "A service provider realizes that they will not be able to complete an order within the promised timeframe. Instead of making empty promises, they inform the client in advance and offer a new solution."
+    },
+    {
+      "id": "life_honest_trade_58",
+      "type": "mainText",
+      "text": "A supplier discovers a manufacturing defect after the product has already been shipped. The supplier informs the buyer and offers possible ways to resolve the situation."
+    },
+    {
+      "id": "life_honest_trade_59",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "life_honest_trade_60",
+      "type": "commonMistake",
+      "text": "Concealing known defects in a product."
+    },
+    {
+      "id": "life_honest_trade_61",
+      "type": "commonMistake",
+      "text": "Making promises that are known in advance to be impossible to fulfill."
+    },
+    {
+      "id": "life_honest_trade_62",
+      "type": "commonMistake",
+      "text": "Using false reviews, fabricated photographs, or fictitious product specifications."
+    },
+    {
+      "id": "life_honest_trade_63",
+      "type": "commonMistake",
+      "text": "Pressuring a buyer and forcing them to make a hasty decision."
+    },
+    {
+      "id": "life_honest_trade_64",
+      "type": "commonMistake",
+      "text": "Believing that a small lie for the sake of profit does not matter."
+    },
+    {
+      "id": "life_honest_trade_65",
+      "type": "commonMistake",
+      "text": "Judging a person’s honesty solely by the outward success of their business."
+    },
+    {
+      "id": "life_honest_trade_66",
+      "type": "section",
+      "title": "Examine Yourself"
+    },
+    {
+      "id": "life_honest_trade_67",
+      "type": "questions",
+      "title": "Examine Yourself",
+      "text": "Reflect on the following questions.",
+      "items": [
+        "Do I always tell buyers the truth?",
+        "Do I conceal information that could influence the other party’s decision?",
+        "Do I fulfill the promises I make?",
+        "Would I agree to buy a product if the seller treated me in the same way that I treat others?",
+        "Do I remember that Allah knows everything, even when people notice nothing?"
+      ]
+    },
+    {
+      "id": "life_honest_trade_68",
+      "type": "section",
+      "title": "One-Week Practice"
+    },
+    {
+      "id": "life_honest_trade_69",
+      "type": "practice",
+      "title": "One-Week Practice",
+      "text": "Throughout this week, try to do the following.",
+      "items": [
+        "Before every transaction, ask yourself: “If I were in the other party’s position, would I consider this transaction honest?”",
+        "Review the descriptions of your products or services and remove anything that could mislead people.",
+        "If you previously concealed a known defect in a product or made a mistake, try to correct the situation as far as possible.",
+        "Remind yourself every day that people’s trust takes years to earn but can be lost very quickly.",
+        "Ask Allah to make your transactions honest, pure, and blessed."
+      ]
+    },
+    {
+      "id": "life_honest_trade_70",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "life_honest_trade_71",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember:",
+      "items": [
+        "Honesty is the foundation of Islamic trade.",
+        "Truthfulness brings barakah, while lying deprives a transaction of it.",
+        "A lawful product does not justify a dishonest method of selling it.",
+        "Respecting people’s rights is a duty before Allah.",
+        "Complex financial and legal matters require consulting a trustworthy and knowledgeable scholar as well as an appropriately qualified specialist.",
+        "A believer strives not only to make a profit, but above all to earn Allah’s pleasure through honesty, justice, and the trust of others."
+      ]
+    }
+  ]
+}

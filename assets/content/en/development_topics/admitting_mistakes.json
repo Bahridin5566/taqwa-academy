@@ -1,0 +1,635 @@
+{
+  "lessonId": "topic_character_admitting_mistakes",
+  "title": "How to Admit Mistakes",
+  "subtitle": "Admitting mistakes means honestly recognizing shortcomings, refusing false excuses, and striving to repair harm; a believer returns to the truth for Allah's pleasure.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al Imran 3:135; Al-A'raf 7:23; Al-Baqarah 2:222",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sunan at-Tirmidhi; Sahih Muslim",
+      "reference": "At-Tirmidhi 2499; Muslim 2749",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; al-Ghazali",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "admitting_mistakes_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "admitting_mistakes_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "admitting_mistakes_why_2",
+      "type": "introduction",
+      "text": "The first person never admits his mistakes."
+    },
+    {
+      "id": "admitting_mistakes_why_3",
+      "type": "introduction",
+      "text": "Even when his fault is obvious, he searches for excuses."
+    },
+    {
+      "id": "admitting_mistakes_why_4",
+      "type": "introduction",
+      "text": "He blames circumstances, other people, or claims that he was misunderstood."
+    },
+    {
+      "id": "admitting_mistakes_why_5",
+      "type": "introduction",
+      "text": "He believes that admitting a mistake will make him appear weak and diminish his dignity."
+    },
+    {
+      "id": "admitting_mistakes_why_6",
+      "type": "introduction",
+      "text": "As a result, people gradually lose their trust in him."
+    },
+    {
+      "id": "admitting_mistakes_why_7",
+      "type": "introduction",
+      "text": "He does not grow because he continues repeating the same mistakes."
+    },
+    {
+      "id": "admitting_mistakes_why_8",
+      "type": "introduction",
+      "text": "The second person also makes mistakes."
+    },
+    {
+      "id": "admitting_mistakes_why_9",
+      "type": "introduction",
+      "text": "But when he realizes that he is wrong, he has the courage to admit it."
+    },
+    {
+      "id": "admitting_mistakes_why_10",
+      "type": "introduction",
+      "text": "He does not make excuses."
+    },
+    {
+      "id": "admitting_mistakes_why_11",
+      "type": "introduction",
+      "text": "If he has harmed someone, he apologizes."
+    },
+    {
+      "id": "admitting_mistakes_why_12",
+      "type": "introduction",
+      "text": "If he has violated another person's rights, he tries to restore them."
+    },
+    {
+      "id": "admitting_mistakes_why_13",
+      "type": "introduction",
+      "text": "If he has sinned against Allah, he sincerely repents and corrects his behavior."
+    },
+    {
+      "id": "admitting_mistakes_why_14",
+      "type": "introduction",
+      "text": "Over time, such a person becomes more honest, wiser, and stronger in character."
+    },
+    {
+      "id": "admitting_mistakes_why_15",
+      "type": "introduction",
+      "text": "Which of these two people will earn greater trust?"
+    },
+    {
+      "id": "admitting_mistakes_why_16",
+      "type": "introduction",
+      "text": "Whom will Allah guide more quickly toward self-improvement?"
+    },
+    {
+      "id": "admitting_mistakes_why_17",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "admitting_mistakes_why_18",
+      "type": "introduction",
+      "text": "The ability to admit one's mistakes is one of the signs of sincerity, humility, and noble Islamic character."
+    },
+    {
+      "id": "admitting_mistakes_why_19",
+      "type": "introduction",
+      "text": "Admitting mistakes purifies the heart, strengthens trust between people, and helps a person become better."
+    },
+    {
+      "id": "admitting_mistakes_why_20",
+      "type": "introduction",
+      "text": "Refusing to admit mistakes produces the opposite result."
+    },
+    {
+      "id": "admitting_mistakes_why_21",
+      "type": "introduction",
+      "text": "It gives rise to arrogance, self-deception, and blocks the path to improvement."
+    },
+    {
+      "id": "admitting_mistakes_why_22",
+      "type": "introduction",
+      "text": "Very often, the real problem is not the mistake itself but the unwillingness to admit it."
+    },
+    {
+      "id": "admitting_mistakes_why_23",
+      "type": "introduction",
+      "text": "Every human being makes mistakes."
+    },
+    {
+      "id": "admitting_mistakes_why_24",
+      "type": "introduction",
+      "text": "What distinguishes a noble person is not that he never errs, but that he honestly acknowledges his mistakes and strives to correct them."
+    },
+    {
+      "id": "admitting_mistakes_why_25",
+      "type": "introduction",
+      "text": "All of the Prophets taught their followers to repent before Allah, acknowledge their mistakes, and never justify their sins."
+    },
+    {
+      "id": "admitting_mistakes_why_26",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "admitting_mistakes_why_27",
+      "type": "introduction",
+      "text": "He taught Muslims to be truthful before Allah and before people, not to hide their mistakes behind false excuses, and to hasten toward repentance and reform."
+    },
+    {
+      "id": "admitting_mistakes_why_28",
+      "type": "introduction",
+      "text": "That is why Islam develops believers who are not afraid to admit their mistakes, because they understand that true honor lies not in being flawless, but in sincerely returning to the truth."
+    },
+    {
+      "id": "admitting_mistakes_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why admitting mistakes is a sign of strength rather than weakness;",
+        "how the Qur'an and the Sunnah teach believers to deal with their own mistakes;",
+        "the obstacles that prevent people from admitting they are wrong;",
+        "why admitting mistakes strengthens trust between people;",
+        "how to acknowledge your mistakes in a way that brings you closer to the pleasure of Allah."
+      ]
+    },
+    {
+      "id": "admitting_mistakes_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "admitting_mistakes_main_1",
+      "type": "mainText",
+      "text": "Admitting your mistakes means honestly recognizing your shortcomings, refusing to justify yourself with false excuses, accepting responsibility for your actions, striving to repair any harm you have caused, and sincerely returning to the truth for the sake of Allah's pleasure."
+    },
+    {
+      "id": "admitting_mistakes_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "admitting_mistakes_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Those who, when they commit an immorality or wrong themselves, remember Allah and seek forgiveness for their sins—and who can forgive sins except Allah?—and they do not knowingly persist in what they have done.\"\nSurah Aal 'Imran, 3:135."
+    },
+    {
+      "id": "admitting_mistakes_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA believer does not stubbornly persist in his mistakes. He acknowledges them, seeks Allah's forgiveness, and strives to improve."
+    },
+    {
+      "id": "admitting_mistakes_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Our Lord, we have wronged ourselves. If You do not forgive us and have mercy upon us, we will surely be among the losers.\"\nSurah Al-A'raf, 7:23."
+    },
+    {
+      "id": "admitting_mistakes_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThis is the repentance of Adam and Hawwa (Eve) عليهما السلام. They did not make excuses for themselves. Instead, they immediately admitted their mistake and turned to Allah in repentance."
+    },
+    {
+      "id": "admitting_mistakes_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, Allah loves those who constantly repent and loves those who purify themselves.\"\nSurah Al-Baqarah, 2:222."
+    },
+    {
+      "id": "admitting_mistakes_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah loves those who acknowledge their mistakes, sincerely repent, and purify themselves from sin."
+    },
+    {
+      "id": "admitting_mistakes_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "admitting_mistakes_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Anas ibn Malik رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Every son of Adam commits mistakes, and the best of those who make mistakes are those who repent.\"\nNarrated by:\nImam At-Tirmidhi, Sunan, Hadith No. 2499."
+    },
+    {
+      "id": "admitting_mistakes_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nMaking mistakes is part of human nature. A believer's excellence lies not in never making mistakes but in sincerely repenting and correcting them."
+    },
+    {
+      "id": "admitting_mistakes_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"By the One in Whose Hand is my soul, if you did not commit sins, Allah would replace you with people who would commit sins, then seek Allah's forgiveness, and He would forgive them.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2749."
+    },
+    {
+      "id": "admitting_mistakes_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nAllah has opened the door of repentance for His servants. The important thing is not to persist in one's mistakes but to acknowledge them sincerely, seek forgiveness, and strive to improve."
+    },
+    {
+      "id": "admitting_mistakes_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "admitting_mistakes_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abu Bakr As-Siddiq رضي الله عنه said:\n\"There is no servant who commits a sin and then sincerely turns back to Allah except that Allah opens the door of repentance for him.\"\nSource:\nThis meaning is mentioned in books of Islamic creed and ethics based on the understanding of the Companions regarding repentance."
+    },
+    {
+      "id": "admitting_mistakes_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions did not consider admitting mistakes to be humiliating. They understood that sincere repentance and acknowledging one's wrongdoing are among the paths to Allah's mercy."
+    },
+    {
+      "id": "admitting_mistakes_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Khattab رضي الله عنه said:\n\"Hold yourselves accountable before you are brought to account, and evaluate your deeds before they are weighed.\"\nSource:\nThis is a well-known saying of Umar رضي الله عنه, recorded in books on Islamic ethics."
+    },
+    {
+      "id": "admitting_mistakes_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions constantly examined their own actions. A person who regularly evaluates himself notices his mistakes more quickly and finds it easier to admit them."
+    },
+    {
+      "id": "admitting_mistakes_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "admitting_mistakes_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "admitting_mistakes_scholars_2",
+      "type": "quote",
+      "text": "\"Acknowledging one's sins and one's helplessness before Allah is the beginning of repentance.\""
+    },
+    {
+      "id": "admitting_mistakes_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Madarij As-Salikin.*"
+    },
+    {
+      "id": "admitting_mistakes_scholars_4",
+      "type": "mainText",
+      "text": "These words show that the journey toward self-improvement begins with honestly admitting one's mistakes."
+    },
+    {
+      "id": "admitting_mistakes_scholars_5",
+      "type": "mainText",
+      "text": "Imam Al-Ghazali رحمه الله wrote:"
+    },
+    {
+      "id": "admitting_mistakes_scholars_6",
+      "type": "quote",
+      "text": "\"Whoever does not recognize his own faults will never be able to correct them.\""
+    },
+    {
+      "id": "admitting_mistakes_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Ihya' 'Ulum Ad-Din.*"
+    },
+    {
+      "id": "admitting_mistakes_scholars_8",
+      "type": "mainText",
+      "text": "These words remind us that spiritual growth is impossible without honestly examining ourselves."
+    },
+    {
+      "id": "admitting_mistakes_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "admitting_mistakes_simple_1",
+      "type": "mainText",
+      "text": "In Islam, admitting mistakes begins with honesty before yourself and before Allah."
+    },
+    {
+      "id": "admitting_mistakes_simple_2",
+      "type": "mainText",
+      "text": "A believer understands that perfection belongs to Allah alone."
+    },
+    {
+      "id": "admitting_mistakes_simple_3",
+      "type": "mainText",
+      "text": "Every human being is capable of making mistakes."
+    },
+    {
+      "id": "admitting_mistakes_simple_4",
+      "type": "mainText",
+      "text": "For this reason, admitting a mistake does not diminish a person."
+    },
+    {
+      "id": "admitting_mistakes_simple_5",
+      "type": "mainText",
+      "text": "On the contrary, it elevates him in the sight of Allah and in the eyes of people."
+    },
+    {
+      "id": "admitting_mistakes_simple_6",
+      "type": "mainText",
+      "text": "Admitting a mistake is more than simply saying, \"I was wrong.\""
+    },
+    {
+      "id": "admitting_mistakes_simple_7",
+      "type": "mainText",
+      "text": "True acknowledgment includes a sincere desire to repair the consequences of the mistake and to do everything possible not to repeat it."
+    },
+    {
+      "id": "admitting_mistakes_simple_8",
+      "type": "mainText",
+      "text": "If the mistake concerns one's relationship with Allah, the person sincerely repents (*tawbah*)."
+    },
+    {
+      "id": "admitting_mistakes_simple_9",
+      "type": "mainText",
+      "text": "If it concerns the rights of another person, he strives to restore those rights and asks for forgiveness."
+    },
+    {
+      "id": "admitting_mistakes_simple_10",
+      "type": "mainText",
+      "text": "For this reason, admitting mistakes is always connected with responsibility."
+    },
+    {
+      "id": "admitting_mistakes_simple_11",
+      "type": "mainText",
+      "text": "A proper attitude toward one's mistakes includes:"
+    },
+    {
+      "id": "admitting_mistakes_simple_12",
+      "type": "mainText",
+      "text": "honesty;"
+    },
+    {
+      "id": "admitting_mistakes_simple_13",
+      "type": "mainText",
+      "text": "humility;"
+    },
+    {
+      "id": "admitting_mistakes_simple_14",
+      "type": "mainText",
+      "text": "responsibility;"
+    },
+    {
+      "id": "admitting_mistakes_simple_15",
+      "type": "mainText",
+      "text": "sincere repentance;"
+    },
+    {
+      "id": "admitting_mistakes_simple_16",
+      "type": "mainText",
+      "text": "a desire to improve;"
+    },
+    {
+      "id": "admitting_mistakes_simple_17",
+      "type": "mainText",
+      "text": "willingness to apologize;"
+    },
+    {
+      "id": "admitting_mistakes_simple_18",
+      "type": "mainText",
+      "text": "determination not to repeat the mistake."
+    },
+    {
+      "id": "admitting_mistakes_simple_19",
+      "type": "mainText",
+      "text": "An improper attitude may appear in many forms:"
+    },
+    {
+      "id": "admitting_mistakes_simple_20",
+      "type": "mainText",
+      "text": "denying one's fault;"
+    },
+    {
+      "id": "admitting_mistakes_simple_21",
+      "type": "mainText",
+      "text": "constantly making excuses;"
+    },
+    {
+      "id": "admitting_mistakes_simple_22",
+      "type": "mainText",
+      "text": "blaming others;"
+    },
+    {
+      "id": "admitting_mistakes_simple_23",
+      "type": "mainText",
+      "text": "stubbornness;"
+    },
+    {
+      "id": "admitting_mistakes_simple_24",
+      "type": "mainText",
+      "text": "hiding the obvious truth;"
+    },
+    {
+      "id": "admitting_mistakes_simple_25",
+      "type": "mainText",
+      "text": "shifting responsibility to others;"
+    },
+    {
+      "id": "admitting_mistakes_simple_26",
+      "type": "mainText",
+      "text": "repeating the same mistake without any desire to change."
+    },
+    {
+      "id": "admitting_mistakes_simple_27",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "admitting_mistakes_simple_28",
+      "type": "mainText",
+      "text": "honestly admits his mistakes;"
+    },
+    {
+      "id": "admitting_mistakes_simple_29",
+      "type": "mainText",
+      "text": "does not justify himself with falsehood;"
+    },
+    {
+      "id": "admitting_mistakes_simple_30",
+      "type": "mainText",
+      "text": "accepts responsibility for his actions;"
+    },
+    {
+      "id": "admitting_mistakes_simple_31",
+      "type": "mainText",
+      "text": "apologizes if he has harmed someone;"
+    },
+    {
+      "id": "admitting_mistakes_simple_32",
+      "type": "mainText",
+      "text": "corrects his mistakes;"
+    },
+    {
+      "id": "admitting_mistakes_simple_33",
+      "type": "mainText",
+      "text": "thanks Allah for giving him the opportunity to repent and improve."
+    },
+    {
+      "id": "admitting_mistakes_simple_34",
+      "type": "mainText",
+      "text": "An honest admission of mistakes purifies the heart."
+    },
+    {
+      "id": "admitting_mistakes_simple_35",
+      "type": "mainText",
+      "text": "Persistent denial only hardens it."
+    },
+    {
+      "id": "admitting_mistakes_simple_36",
+      "type": "mainText",
+      "text": "Imagine a person who becomes ill."
+    },
+    {
+      "id": "admitting_mistakes_simple_37",
+      "type": "mainText",
+      "text": "If he refuses to admit that he is sick, he will never visit a doctor or begin treatment."
+    },
+    {
+      "id": "admitting_mistakes_simple_38",
+      "type": "mainText",
+      "text": "But once he honestly accepts his condition, the path toward recovery begins."
+    },
+    {
+      "id": "admitting_mistakes_simple_39",
+      "type": "mainText",
+      "text": "The same is true with mistakes."
+    },
+    {
+      "id": "admitting_mistakes_simple_40",
+      "type": "mainText",
+      "text": "As long as a person keeps making excuses, he remains where he is."
+    },
+    {
+      "id": "admitting_mistakes_simple_41",
+      "type": "mainText",
+      "text": "The moment he honestly admits his mistake, the path to improvement opens before him."
+    },
+    {
+      "id": "admitting_mistakes_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "admitting_mistakes_life_examples",
+      "type": "list",
+      "items": [
+        "If he refuses to admit that he is sick, he will never visit a doctor or begin treatment.",
+        "But once he honestly accepts his condition, the path toward recovery begins.",
+        "As long as a person keeps making excuses, he remains where he is."
+      ]
+    },
+    {
+      "id": "admitting_mistakes_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "admitting_mistakes_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"If I admit my mistake, people will think I am weak.\" In reality, admitting that you are wrong requires far more strength than constantly making excuses."
+    },
+    {
+      "id": "admitting_mistakes_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"The circumstances are to blame for everything.\" Circumstances may indeed influence a person. However, they do not remove personal responsibility for one's actions."
+    },
+    {
+      "id": "admitting_mistakes_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"I've already made the mistake; nothing can be changed now.\" Sincere repentance, repairing the harm that was caused, and changing one's behavior can transform a person's future. That is why a believer should never lose hope."
+    },
+    {
+      "id": "admitting_mistakes_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"I only need to admit my mistake before Allah. I don't need to apologize to people.\" If a mistake violated another person's rights, Islam teaches us not only to repent to Allah but also to apologize to the person who was wronged and, whenever possible, restore what was taken or repair the harm that was done."
+    },
+    {
+      "id": "admitting_mistakes_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "admitting_mistakes_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Is it easy for me to admit my mistakes?",
+        "Do I make excuses instead of accepting responsibility?",
+        "Do I apologize when I have harmed someone?",
+        "Do I repair the consequences of my mistakes?",
+        "Do I keep repeating the same mistakes?"
+      ]
+    },
+    {
+      "id": "admitting_mistakes_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "admitting_mistakes_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Whenever you notice one of your mistakes, do not immediately try to justify yourself. Instead, honestly acknowledge it before yourself and before Allah.",
+        "If your mistake has harmed another person, make a sincere effort to apologize and, whenever possible, repair the damage you caused.",
+        "Every evening, record in the app one situation in which you honestly admitted a mistake, learned from it, and took a step toward improving your behavior."
+      ]
+    },
+    {
+      "id": "admitting_mistakes_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "admitting_mistakes_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Admitting your mistakes means honestly accepting responsibility for your actions and striving to correct them.",
+        "Islam teaches believers not to hide behind false excuses but to return to the truth through sincere repentance and genuine reform.",
+        "Admitting mistakes strengthens trust between people and purifies the heart.",
+        "A believer is not afraid to say, \"I was wrong,\" because he knows that this is the path to spiritual growth.",
+        "The Messenger of Allah ﷺ taught that the best of those who make mistakes are those who sincerely repent and correct themselves.",
+        "The more a person, for the sake of Allah, abandons self-justification, honestly acknowledges his mistakes, restores the rights of others, and sincerely returns to his Lord, the purer his heart becomes, the nobler his character grows, and the closer he comes to the mercy and pleasure of Allah."
+      ]
+    }
+  ]
+}

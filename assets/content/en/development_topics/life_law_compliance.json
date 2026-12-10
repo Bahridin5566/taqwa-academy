@@ -1,0 +1,231 @@
+{
+  "lessonId": "topic_life_law_compliance",
+  "title": "Obeying the Law",
+  "subtitle": "Obeying the law strengthens trust, security, and order in society, protects people's rights, and helps a Muslim be a worthy representative of their faith.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_law_compliance_1",
+      "type": "section",
+      "title": "Obeying the Law"
+    },
+    {
+      "id": "life_law_compliance_2",
+      "type": "mainText",
+      "text": "Some people believe that obeying the law concerns only the state and has nothing to do with religion. Others fulfill their religious duties but neglect agreements, public order, or lawful requirements. Islam teaches respect for the rights of others, fulfillment of obligations, and observance of lawful rules, provided they do not compel a person to disobey Allah."
+    },
+    {
+      "id": "life_law_compliance_3",
+      "type": "mainText",
+      "text": "The solution is to fulfill contracts honestly, respect public order, carry out lawful obligations, honor the rights of others, and never seek personal gain through breaking the law or deception."
+    },
+    {
+      "id": "life_law_compliance_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_law_compliance_5",
+      "type": "introduction",
+      "text": "Obeying the law strengthens trust, security, and order in society, protects people's rights, and helps a Muslim be a worthy representative of their faith."
+    },
+    {
+      "id": "life_law_compliance_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_law_compliance_7",
+      "type": "mainText",
+      "text": "A believer respects lawful obligations, fulfills their commitments, and strives to benefit society through honest means."
+    },
+    {
+      "id": "life_law_compliance_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_law_compliance_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who have believed, fulfill your contracts.\"\nSurah Al-Ma'idah, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_law_compliance_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Indeed, Allah commands you to return trusts to their owners, and when you judge between people, judge with justice.\"\nSurah An-Nisa', 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_law_compliance_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...And fulfill every commitment, for every commitment will be questioned.\"\nSurah Al-Isra', 17:34.",
+      "_closed": true
+    },
+    {
+      "id": "life_law_compliance_12",
+      "type": "mainText",
+      "text": "These verses call upon believers to fulfill contracts, discharge entrusted responsibilities, and act with justice."
+    },
+    {
+      "id": "life_law_compliance_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_law_compliance_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abdullah ibn Amr رضي الله عنهما that the Messenger of Allah ﷺ said:\n\"A hypocrite has four characteristics... when he makes an agreement, he breaks it...\"\nSahih al-Bukhari (34); Sahih Muslim (58).",
+      "_closed": true
+    },
+    {
+      "id": "life_law_compliance_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"Return the trust to the one who entrusted it to you, and do not betray the one who betrayed you.\"\nSunan at-Tirmidhi (1264). Hasan hadith.",
+      "_closed": true
+    },
+    {
+      "id": "life_law_compliance_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_law_compliance_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ took the fulfillment of agreements seriously. They honored their promises, returned entrusted property, and understood that honesty in dealing with people is part of faith."
+    },
+    {
+      "id": "life_law_compliance_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_law_compliance_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained that fulfilling obligations and honoring agreements are among the important duties of a Muslim. Ibn Hajar al-Asqalani noted that breaking commitments without a legitimate justification is a serious moral failing. See: Sharh Sahih Muslim, commentary on Hadith no. 58; Fath al-Bari, commentary on Hadith no. 34."
+    },
+    {
+      "id": "life_law_compliance_20",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_law_compliance_21",
+      "type": "mainText",
+      "text": "Obeying the law includes fulfilling lawful obligations, respecting public order, complying with the terms of lawful contracts, honestly paying mandatory payments, following traffic regulations, and observing other established rules. If complex questions arise concerning a possible conflict between the law of the country and a religious obligation, one should consult a qualified and trustworthy scholar together with a qualified lawyer. One should not rush to personal conclusions."
+    },
+    {
+      "id": "life_law_compliance_22",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_law_compliance_23",
+      "type": "mainText",
+      "text": "An employee conscientiously fulfills the terms of an employment contract. A driver follows traffic laws out of concern for people's safety. A business owner fulfills the requirements of a contract with a customer and does not use unlawful methods to earn a profit."
+    },
+    {
+      "id": "life_law_compliance_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_law_compliance_25",
+      "type": "commonMistake",
+      "text": "Believing that agreements may be broken if doing so brings personal benefit."
+    },
+    {
+      "id": "life_law_compliance_26",
+      "type": "commonMistake",
+      "text": "Ignoring public order and lawful obligations."
+    },
+    {
+      "id": "life_law_compliance_27",
+      "type": "commonMistake",
+      "text": "Trying to justify dishonesty with religious slogans."
+    },
+    {
+      "id": "life_law_compliance_28",
+      "type": "commonMistake",
+      "text": "Reaching conclusions on complex matters without consulting a qualified scholar and a qualified lawyer."
+    },
+    {
+      "id": "life_law_compliance_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_law_compliance_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I fulfill my agreements and promises?",
+        "Do I respect the lawful rights of others and public order?",
+        "Do I remain honest even when breaking the rules could benefit me?"
+      ]
+    },
+    {
+      "id": "life_law_compliance_31",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_law_compliance_32",
+      "type": "mainText",
+      "text": "✔ Review whether you are conscientiously fulfilling all of your obligations toward others."
+    },
+    {
+      "id": "life_law_compliance_33",
+      "type": "mainText",
+      "text": "✔ Observe public order and lawful rules in your daily life."
+    },
+    {
+      "id": "life_law_compliance_34",
+      "type": "mainText",
+      "text": "✔ If you discover an unfulfilled promise or obligation, make every effort to correct it."
+    },
+    {
+      "id": "life_law_compliance_35",
+      "type": "mainText",
+      "text": "✔ If a complex question arises concerning the relationship between the law of the country and a religious obligation, consult a qualified scholar and a qualified lawyer."
+    },
+    {
+      "id": "life_law_compliance_36",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_law_compliance_37",
+      "type": "mainText",
+      "text": "Islam cultivates respect for commitments, justice, and the rights of others. A believer honors lawful agreements, respects public order, faithfully fulfills their responsibilities, and does not seek personal gain through breaking the law or deception. Such conduct strengthens trust, promotes security, and is part of noble Islamic character."
+    }
+  ]
+}

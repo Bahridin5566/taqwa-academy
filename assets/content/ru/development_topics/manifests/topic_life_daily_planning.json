@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_life_daily_planning",
+  "type": "topic",
+  "area": "life_responsibility",
+  "title": "Планирование дня",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 32,
+  "contentFile": "life_daily_planning",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

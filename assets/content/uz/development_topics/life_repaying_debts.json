@@ -1,0 +1,237 @@
+{
+  "lessonId": "topic_life_repaying_debts",
+  "title": "Qarzlarni qaytarish",
+  "subtitle": "Qarz majburiyatlarini to‘g‘ri bajarish odamlar o‘rtasidagi ishonchni mustahkamlaydi, har ikki tomonning huquqlarini himoya qiladi hamda nizolar va adolatsizlikning oldini olishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_repaying_debts_1",
+      "type": "section",
+      "title": "Qarzlarni qaytarish"
+    },
+    {
+      "id": "life_repaying_debts_2",
+      "type": "mainText",
+      "text": "Islom insonni qarz majburiyatlarini vijdonan bajarishga undaydi. Qarzni o‘z vaqtida qaytarish nafaqat moliyaviy majburiyat, balki halollik, mas’uliyat va boshqa insonning huquqlariga hurmatning ham ifodasidir. Agar haqiqiy qiyinchiliklar yuzaga kelsa, Islom yashirinishni emas, balki adolatli va o‘zaro kelishilgan yechim izlashni o‘rgatadi."
+    },
+    {
+      "id": "life_repaying_debts_3",
+      "type": "mainText",
+      "text": "Muammo inson uzrli sababsiz qarzni qaytarishni kechiktirganda, to‘lov muddatlari yoki miqdorini o‘zboshimchalik bilan o‘zgartirganda, amalga oshirilgan to‘lovlarni tasdiqlovchi hujjatlarni saqlamaganida, qarz bergan kishi bilan muloqotdan qochganida yoki o‘z majburiyatlarini bajarish o‘rniga ikkinchi darajali xarajatlarga ustunlik berganida boshlanadi. Shu bilan birga, qarz bergan kishi ham adolatga amal qilishi va qarzdorning haqiqiy holatini hisobga olishi lozim."
+    },
+    {
+      "id": "life_repaying_debts_4",
+      "type": "mainText",
+      "text": "Yechim qarzlarni o‘z vaqtida qaytarish, to‘lovlarni oldindan rejalashtirish, to‘lov tasdiqlarini saqlash, qarz bergan kishi bilan halol aloqani davom ettirish va qiyinchilik yuzaga kelganda yangi to‘lov jadvali bo‘yicha o‘z vaqtida kelishib olishdan iborat. Qarzni qaytarish shartlarini ikkinchi tomonning roziligisiz bir tomonlama o‘zgartirish joiz emas. Qarzdor ham, qarz bergan kishi ham o‘z huquq va majburiyatlariga ega."
+    },
+    {
+      "id": "life_repaying_debts_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_repaying_debts_6",
+      "type": "introduction",
+      "text": "Qarz majburiyatlarini to‘g‘ri bajarish odamlar o‘rtasidagi ishonchni mustahkamlaydi, har ikki tomonning huquqlarini himoya qiladi hamda nizolar va adolatsizlikning oldini olishga yordam beradi."
+    },
+    {
+      "id": "life_repaying_debts_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_repaying_debts_8",
+      "type": "mainText",
+      "text": "Mo‘min o‘z majburiyatlarini o‘z vaqtida bajarishga intiladi. Agar qiyinchilik yuzaga kelsa, bu haqda halol xabar beradi va o‘zaro rozilik asosida yechim izlaydi."
+    },
+    {
+      "id": "life_repaying_debts_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_repaying_debts_10",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Ey imon keltirganlar! Agar ma’lum muddatga qarzlashsangiz, uni yozib qo‘ying.»\n«Al-Baqara» surasi, 2:282.",
+      "_closed": true
+    },
+    {
+      "id": "life_repaying_debts_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Agar qarzdor tang ahvolda bo‘lsa, unga ahvoli yengillashguncha muhlat bering...»\n«Al-Baqara» surasi, 2:280.",
+      "_closed": true
+    },
+    {
+      "id": "life_repaying_debts_12",
+      "type": "mainText",
+      "text": "Bu oyatlar kelishuvlarga rioya qilishni, har ikki tomonning huquqlarini saqlashni va haqiqatan ham og‘ir ahvolga tushgan kishiga rahm-shafqat ko‘rsatishni o‘rgatadi."
+    },
+    {
+      "id": "life_repaying_debts_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_repaying_debts_14",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Boy odamning qarzni kechiktirib to‘lashi zulmdir.»\nSahih al-Buxoriy (2400); Sahih Muslim (1564).",
+      "_closed": true
+    },
+    {
+      "id": "life_repaying_debts_15",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Kim odamlarning molini uni qaytarish niyati bilan olsa, Alloh unga uni qaytarishga yordam beradi...»\nSahih al-Buxoriy (2387).",
+      "_closed": true
+    },
+    {
+      "id": "life_repaying_debts_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_repaying_debts_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari qarz majburiyatlarini bajarishga katta e’tibor berganlar, qarzlarini o‘z vaqtida qaytarishga va odamlarning ishonchini saqlashga harakat qilganlar. Ular boshqa insonning huquqlariga rioya qilish taqvoning bir qismi ekanini tushunganlar."
+    },
+    {
+      "id": "life_repaying_debts_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_repaying_debts_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy to‘lash imkoniyati bo‘la turib qarzni qaytarishni kechiktirish zulm ekanini, haqiqatan ham to‘lay olmaydigan kishi esa masalani halollik bilan hal etishga intilishi lozimligini tushuntirgan. Qarang: «Sharh Sahih Muslim», 1564-hadis sharhi."
+    },
+    {
+      "id": "life_repaying_debts_20",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy «Fath al-Bari»da qarzni qaytarishga bo‘lgan samimiy niyat va majburiyatlarni bajarish halollik hamda vijdonlilik belgilaridan ekanini ta’kidlagan."
+    },
+    {
+      "id": "life_repaying_debts_21",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_repaying_debts_22",
+      "type": "mainText",
+      "text": "Bir inson navbatdagi to‘lov uchun pulni oldindan ajratib qo‘yar, pul o‘tkazmalarining tasdiqlarini saqlar va vaqtinchalik moliyaviy qiyinchilik yuzaga kelganda darhol qarz bergan kishi bilan bog‘lanardi. Ular birgalikda har ikki tomonni qoniqtiradigan yangi to‘lov jadvalini kelishib oldilar. Boshqa bir inson esa ogohlantirmasdan to‘lovni to‘xtatdi, muddatlarni o‘zboshimchalik bilan o‘zgartirdi va xabarlarga javob bermay qo‘ydi. Birinchisi boshqa insonning huquqlarini hurmat qiladi, ikkinchisi esa adolatsizlikni keltirib chiqarib, ishonchni yemiradi."
+    },
+    {
+      "id": "life_repaying_debts_23",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_repaying_debts_24",
+      "type": "commonMistake",
+      "text": "Uzrli sababsiz qarzni qaytarishni kechiktirish."
+    },
+    {
+      "id": "life_repaying_debts_25",
+      "type": "commonMistake",
+      "text": "To‘lov muddatlari yoki tartibini o‘zboshimchalik bilan o‘zgartirish."
+    },
+    {
+      "id": "life_repaying_debts_26",
+      "type": "commonMistake",
+      "text": "To‘lov tasdiqlarini saqlamaslik."
+    },
+    {
+      "id": "life_repaying_debts_27",
+      "type": "commonMistake",
+      "text": "Qarz bergan kishi bilan muloqotdan qochish."
+    },
+    {
+      "id": "life_repaying_debts_28",
+      "type": "commonMistake",
+      "text": "Zarur bo‘lmagan xarajatlarni qarz majburiyatlarini bajarishdan ustun qo‘yish."
+    },
+    {
+      "id": "life_repaying_debts_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_repaying_debts_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_repaying_debts_31",
+      "type": "section",
+      "title": "Qarz majburiyatlarimni o‘z vaqtida bajarayapmanmi?"
+    },
+    {
+      "id": "life_repaying_debts_32",
+      "type": "section",
+      "title": "Amalga oshirilgan to‘lovlarimning tasdiqlari bormi?"
+    },
+    {
+      "id": "life_repaying_debts_33",
+      "type": "section",
+      "title": "Qiyinchilik yuzaga kelganda bu haqda oldindan xabar beramanmi?"
+    },
+    {
+      "id": "life_repaying_debts_34",
+      "type": "section",
+      "title": "Boshqa tomonning huquqlarini ham o‘z huquqlarimni himoya qilganimdek hurmat qilamanmi?"
+    },
+    {
+      "id": "life_repaying_debts_35",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_repaying_debts_36",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Barcha qarzlaringizning muddatlarini tekshiring.",
+        "Amalga oshirilgan to‘lovlarning tasdiqlarini yig‘ing va saqlang.",
+        "Agar qiyinchilik yuzaga kelsa, imkon qadar tezroq yangi to‘lov jadvalini qarz bergan kishi bilan muhokama qiling.",
+        "Xarajatlaringizni qayta ko‘rib chiqing va majburiy qarzlarni qaytarishni ustuvor vazifa qilib belgilang."
+      ]
+    },
+    {
+      "id": "life_repaying_debts_37",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_repaying_debts_38",
+      "type": "mainText",
+      "text": "Islom halollikni, mas’uliyatni va kelishuvlarga hurmatni tarbiyalaydi. Qarzlarni o‘z vaqtida qaytarish, to‘lov tasdiqlarini saqlash, qarz bergan kishi bilan ochiq muloqot qilish va shartlarni faqat o‘zaro rozilik bilan o‘zgartirish ishonchni saqlashga hamda har ikki tomonning huquqlarini himoya qilishga yordam beradi. Qarz shartnomalari, majburiyatlar shartlarini o‘zgartirish, sud nizolari, ijro ishlari va qonunchilik bilan bog‘liq murakkab masalalarda ishonchli, ilmli olim hamda tegishli malakali mutaxassisga murojaat qilish lozim."
+    }
+  ]
+}

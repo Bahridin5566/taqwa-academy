@@ -1,0 +1,22 @@
+{
+  "id": "body_pain_three_and_seven",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ",
+      "transliteration": "Bismillah.",
+      "translation": "In the Name of Allah.",
+      "source": "Hadith of ‘Uthman ibn Abu al-‘As رضي الله عنه, Muslim",
+      "notes": "If touching the area is safe and causes no additional harm, place the hand over the painful location and recite three times.",
+      "repeat": 3
+    },
+    {
+      "arabic": "أَعُوذُ بِعِزَّةِ اللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+      "transliteration": "A‘udhu bi‘izzatillahi wa qudratihi min sharri ma ajidu wa uhadhir.",
+      "translation": "I seek refuge in Allah’s might and power from the evil of what I feel and what I fear.",
+      "source": "Hadith of ‘Uthman ibn Abu al-‘As رضي الله عنه, Muslim",
+      "notes": "Recite seven times after saying `بِسْمِ اللَّهِ` three times. Do not delay urgent medical care.",
+      "repeat": 7
+    }
+  ]
+}

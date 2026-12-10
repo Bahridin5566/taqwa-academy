@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_zakat",
+  "title": "Zakot va mol-mulkni poklash",
+  "subtitle": "Zakot ma’lum shartlar bajarilganda ayrim mol turlaridagi vojib haqdir, oddiy ixtiyoriy ehson emas. Alloh zakot orqali poklash va o‘stirishni bayon qildi (Tavba, 9:103) va oluvchilar toifalarini belgiladi (Tavba, 9:60).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_zakat_1",
+      "type": "introduction",
+      "text": "Zakot ma’lum shartlar bajarilganda ayrim mol turlaridagi vojib haqdir, oddiy ixtiyoriy ehson emas. Alloh zakot orqali poklash va o‘stirishni bayon qildi (Tavba, 9:103) va oluvchilar toifalarini belgiladi (Tavba, 9:60)."
+    },
+    {
+      "id": "worship_zakat_2",
+      "type": "mainText",
+      "text": "Pul, tijorat moli, oltin, mahsulot va zamonaviy aktivlar turli qoidalarga ega. Nisob va qarz ta’siri joriy qiymat hamda hanafiy olim maslahati bilan hisoblanadi. Sana va usulsiz qat’iy miqdor e’lon qilinmaydi."
+    }
+  ]
+}

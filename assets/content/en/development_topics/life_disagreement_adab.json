@@ -1,0 +1,231 @@
+{
+  "lessonId": "topic_life_disagreement_adab",
+  "title": "Islamic Etiquette of Disagreement",
+  "subtitle": "Proper etiquette in disagreement preserves brotherhood, reduces hostility, helps people seek the truth, and protects the Muslim community from injustice.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_disagreement_adab_1",
+      "type": "section",
+      "title": "Islamic Etiquette of Disagreement"
+    },
+    {
+      "id": "life_disagreement_adab_2",
+      "type": "mainText",
+      "text": "Disagreements arise within families, communities, workplaces, and when discussing religious matters. Some people argue simply to win, while others resort to insults, accusations, and even unfounded takfir. There is also the opposite extreme—treating every disagreement as equally correct. Islam teaches us to seek the truth with sincere intentions, uphold justice, and treat people with respect."
+    },
+    {
+      "id": "life_disagreement_adab_3",
+      "type": "mainText",
+      "text": "The solution is to verify one's knowledge, discuss issues calmly, distinguish between legitimate scholarly differences of opinion and matters that are clearly prohibited by the Qur'an and the authentic Sunnah, refrain from insulting people, and never accuse Muslims of disbelief without a valid Shariah basis."
+    },
+    {
+      "id": "life_disagreement_adab_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_disagreement_adab_5",
+      "type": "introduction",
+      "text": "Proper etiquette in disagreement preserves brotherhood, reduces hostility, helps people seek the truth, and protects the Muslim community from injustice."
+    },
+    {
+      "id": "life_disagreement_adab_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_disagreement_adab_7",
+      "type": "mainText",
+      "text": "A believer seeks the truth rather than victory in an argument and maintains Islamic character even when disagreeing."
+    },
+    {
+      "id": "life_disagreement_adab_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_disagreement_adab_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"...Do not dispute with one another, lest you lose courage and your strength depart...\"\nSurah Al-Anfal, 8:46.",
+      "_closed": true
+    },
+    {
+      "id": "life_disagreement_adab_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...If you disagree over anything, refer it to Allah and the Messenger...\"\nSurah An-Nisa', 4:59.",
+      "_closed": true
+    },
+    {
+      "id": "life_disagreement_adab_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...Do not let hatred for a people lead you to act unjustly. Be just; that is closer to righteousness.\"\nSurah Al-Ma'idah, 5:8.",
+      "_closed": true
+    },
+    {
+      "id": "life_disagreement_adab_12",
+      "type": "mainText",
+      "text": "These verses call upon believers to preserve unity, return to the Qur'an and the Sunnah, and uphold justice even in times of disagreement."
+    },
+    {
+      "id": "life_disagreement_adab_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_disagreement_adab_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"Whoever believes in Allah and the Last Day should speak what is good or remain silent.\"\nSahih al-Bukhari (6018); Sahih Muslim (47).",
+      "_closed": true
+    },
+    {
+      "id": "life_disagreement_adab_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abdullah ibn Umar رضي الله عنهما that the Messenger of Allah ﷺ said:\n\"If a person says to his brother, 'O disbeliever,' then it returns upon one of them.\"\nSahih al-Bukhari (6104); Sahih Muslim (60).",
+      "_closed": true
+    },
+    {
+      "id": "life_disagreement_adab_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_disagreement_adab_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ referred matters back to the Qur'an and the Sunnah, treated one another with respect, and did not turn disagreements into causes of hostility. When an issue allowed for more than one well-founded scholarly opinion, they did not rush to accuse one another of sin or disbelief."
+    },
+    {
+      "id": "life_disagreement_adab_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_disagreement_adab_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained that the hadiths prohibiting unfounded takfir are a serious warning for Muslims. Ibn Hajar al-Asqalani stated that such accusations are impermissible without clear evidence. See: Sharh Sahih Muslim, commentary on Hadith no. 60; Fath al-Bari, commentary on Hadith no. 6104."
+    },
+    {
+      "id": "life_disagreement_adab_20",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_disagreement_adab_21",
+      "type": "mainText",
+      "text": "Not every disagreement concerns truth and falsehood to the same degree. There are matters in which recognized scholars have held legitimate differences of opinion, and there are clear prohibitions established by the Qur'an and the authentic Sunnah. Therefore, it is important to verify one's knowledge, discuss issues respectfully, avoid humiliating the other person, and refrain from drawing hasty conclusions. Complex matters should be referred to trustworthy and knowledgeable scholars."
+    },
+    {
+      "id": "life_disagreement_adab_22",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_disagreement_adab_23",
+      "type": "mainText",
+      "text": "A person checks the evidence before raising an objection. Two people discuss an issue calmly without making personal attacks. A user does not spread accusations against Muslims without knowledge. When faced with a difficult religious question, a family consults a trustworthy scholar."
+    },
+    {
+      "id": "life_disagreement_adab_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_disagreement_adab_25",
+      "type": "commonMistake",
+      "text": "Arguing out of pride and the desire to win."
+    },
+    {
+      "id": "life_disagreement_adab_26",
+      "type": "commonMistake",
+      "text": "Insulting or humiliating the other person."
+    },
+    {
+      "id": "life_disagreement_adab_27",
+      "type": "commonMistake",
+      "text": "Accusing Muslims of disbelief without clear evidence."
+    },
+    {
+      "id": "life_disagreement_adab_28",
+      "type": "commonMistake",
+      "text": "Speaking without sufficient knowledge."
+    },
+    {
+      "id": "life_disagreement_adab_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_disagreement_adab_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Am I seeking the truth, or do I simply want to win the argument?",
+        "Do I verify my knowledge before engaging in debate?",
+        "Do I continue to respect the other person even when I disagree with them?"
+      ]
+    },
+    {
+      "id": "life_disagreement_adab_31",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_disagreement_adab_32",
+      "type": "mainText",
+      "text": "✔ Verify your evidence before discussing an issue."
+    },
+    {
+      "id": "life_disagreement_adab_33",
+      "type": "mainText",
+      "text": "✔ If you are unsure, honestly say, \"I do not know.\""
+    },
+    {
+      "id": "life_disagreement_adab_34",
+      "type": "mainText",
+      "text": "✔ Avoid insults and harsh words even when you disagree."
+    },
+    {
+      "id": "life_disagreement_adab_35",
+      "type": "mainText",
+      "text": "✔ Refer complex questions to trustworthy and knowledgeable scholars."
+    },
+    {
+      "id": "life_disagreement_adab_36",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_disagreement_adab_37",
+      "type": "mainText",
+      "text": "Islam teaches believers to handle disagreements with sincerity, justice, and respect. A believer verifies their knowledge, distinguishes between legitimate differences of opinion and clear prohibitions, refrains from insults and unfounded takfir, and refers complex matters to knowledgeable scholars while striving for the truth and the pleasure of Allah."
+    }
+  ]
+}

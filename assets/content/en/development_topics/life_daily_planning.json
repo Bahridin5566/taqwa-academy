@@ -1,0 +1,241 @@
+{
+  "lessonId": "topic_life_daily_planning",
+  "title": "Planning the Day",
+  "subtitle": "Good planning helps a person perform obligatory acts of worship on time, be responsible toward others, reduce disorder, and make better use of each day.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_daily_planning_1",
+      "type": "section",
+      "title": "Planning the Day"
+    },
+    {
+      "id": "life_daily_planning_2",
+      "type": "mainText",
+      "text": "Planning the day is a permissible means of using time wisely, not a separate act of worship. It helps a person fulfill responsibilities toward Allah, family, other people, and oneself, while not neglecting work, seeking knowledge, and rest. The plan itself is not the goal—the real value lies in what a person uses their time for."
+    },
+    {
+      "id": "life_daily_planning_3",
+      "type": "mainText",
+      "text": "Problems begin when a person lives without order, constantly postpones important tasks, neglects responsibilities, or, on the other hand, turns a schedule into a source of constant stress and considers every disruption a failure."
+    },
+    {
+      "id": "life_daily_planning_4",
+      "type": "mainText",
+      "text": "The solution is to manage time wisely, keep the most important things as the highest priority, remember worship, take real circumstances into account, and accept changes without despair."
+    },
+    {
+      "id": "life_daily_planning_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_daily_planning_6",
+      "type": "introduction",
+      "text": "Good planning helps a person perform obligatory acts of worship on time, be responsible toward others, reduce disorder, and make better use of each day."
+    },
+    {
+      "id": "life_daily_planning_7",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_daily_planning_8",
+      "type": "mainText",
+      "text": "A believer plans the day seeking the pleasure of Allah, yet relies not on the plan itself but on Allah, doing everything within their ability while accepting His decree."
+    },
+    {
+      "id": "life_daily_planning_9",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_daily_planning_10",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Then, when you have finished one task, devote yourself diligently to the next. And turn your longing to your Lord.\"\nSurah Ash-Sharh, 94:7–8.",
+      "_closed": true
+    },
+    {
+      "id": "life_daily_planning_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Indeed, Allah loves those who put their trust in Him.\"\nSurah Al 'Imran, 3:159.",
+      "_closed": true
+    },
+    {
+      "id": "life_daily_planning_12",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...And fear Allah. Indeed, Allah is fully aware of what you do.\"\nSurah Al-Hashr, 59:18.",
+      "_closed": true
+    },
+    {
+      "id": "life_daily_planning_13",
+      "type": "mainText",
+      "text": "These verses teach us to work diligently, look ahead, remember our responsibility before Allah, and combine effort with trust in Him."
+    },
+    {
+      "id": "life_daily_planning_14",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_daily_planning_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"Strive for what benefits you, seek Allah's help, and do not give up.\"\nSahih Muslim (2664).",
+      "_closed": true
+    },
+    {
+      "id": "life_daily_planning_16",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Ibn Umar رضي الله عنهما that the Messenger of Allah ﷺ said:\n\"Be in this world as though you were a stranger or a traveler.\"\nSahih al-Bukhari (6416).",
+      "_closed": true
+    },
+    {
+      "id": "life_daily_planning_17",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_daily_planning_18",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ valued their time, strove to perform acts of worship on time, fulfill their responsibilities, and make every day beneficial, without delaying good deeds without a valid reason."
+    },
+    {
+      "id": "life_daily_planning_19",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_daily_planning_20",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith, \"Strive for what benefits you...,\" explained the necessity of combining beneficial means with reliance upon Allah. See: Sharh Sahih Muslim, commentary on Hadith no. 2664."
+    },
+    {
+      "id": "life_daily_planning_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, commenting on the hadith about the traveler, reminded believers that life is short and should be used to prepare for the Hereafter. See: Fath al-Bari, commentary on Hadith no. 6416."
+    },
+    {
+      "id": "life_daily_planning_22",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_daily_planning_23",
+      "type": "mainText",
+      "text": "It is beneficial to determine in advance the times for the obligatory prayers, work, family, rest, and important tasks. However, circumstances may change, and not every disrupted plan is a mistake. Planning should serve the person rather than become a heavy burden."
+    },
+    {
+      "id": "life_daily_planning_24",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_daily_planning_25",
+      "type": "mainText",
+      "text": "An employee organizes tasks in advance so as not to miss a prayer. Parents set aside time for their children. A student balances study, rest, and reading the Qur'an. An entrepreneur plans meetings while leaving extra time for unexpected situations."
+    },
+    {
+      "id": "life_daily_planning_26",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_daily_planning_27",
+      "type": "commonMistake",
+      "text": "Living without any plan at all."
+    },
+    {
+      "id": "life_daily_planning_28",
+      "type": "commonMistake",
+      "text": "Making a schedule more important than one's duties toward Allah."
+    },
+    {
+      "id": "life_daily_planning_29",
+      "type": "commonMistake",
+      "text": "Overloading the day with unrealistic tasks."
+    },
+    {
+      "id": "life_daily_planning_30",
+      "type": "commonMistake",
+      "text": "Falling into despair whenever plans change."
+    },
+    {
+      "id": "life_daily_planning_31",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_daily_planning_32",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I make time for my obligatory acts of worship?",
+        "Does my plan help me fulfill my responsibilities more effectively?",
+        "Do I leave room for unexpected circumstances?"
+      ]
+    },
+    {
+      "id": "life_daily_planning_33",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_daily_planning_34",
+      "type": "mainText",
+      "text": "✔ Each evening, prepare a simple plan for the following day."
+    },
+    {
+      "id": "life_daily_planning_35",
+      "type": "mainText",
+      "text": "✔ Begin by scheduling the obligatory prayers and your most important responsibilities."
+    },
+    {
+      "id": "life_daily_planning_36",
+      "type": "mainText",
+      "text": "✔ Set aside time for family, beneficial knowledge, and rest."
+    },
+    {
+      "id": "life_daily_planning_37",
+      "type": "mainText",
+      "text": "✔ Every evening, review what you were able to improve without condemning yourself."
+    },
+    {
+      "id": "life_daily_planning_38",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_daily_planning_39",
+      "type": "mainText",
+      "text": "Planning the day is a permissible means of using time wisely, not an end in itself. A believer combines effort, responsibility, and trust in Allah, striving to fulfill duties toward Him and toward other people while maintaining a healthy balance between worship, family, work, and rest."
+    }
+  ]
+}

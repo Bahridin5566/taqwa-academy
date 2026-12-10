@@ -1,0 +1,188 @@
+{
+  "lessons": [
+    {
+      "id": "intro",
+      "order": 0,
+      "groupId": "0",
+      "type": "introduction",
+      "title": "Введение",
+      "subtitle": ""
+    },
+    {
+      "id": "01-sidq",
+      "order": 1,
+      "groupId": "1",
+      "type": "lesson",
+      "title": "Сидк — правдивость",
+      "subtitle": "الصدق"
+    },
+    {
+      "id": "02-haya",
+      "order": 2,
+      "groupId": "1",
+      "type": "lesson",
+      "title": "Хая — стыдливость",
+      "subtitle": "الحياء"
+    },
+    {
+      "id": "03-muhasaba",
+      "order": 3,
+      "groupId": "1",
+      "type": "lesson",
+      "title": "Мухасаба — самоотчёт",
+      "subtitle": "المحاسبة"
+    },
+    {
+      "id": "04-jihad-nafs",
+      "order": 4,
+      "groupId": "1",
+      "type": "lesson",
+      "title": "Джихад ан-нафс — борьба с эго",
+      "subtitle": "جهاد النفس"
+    },
+    {
+      "id": "05-sabr",
+      "order": 5,
+      "groupId": "1",
+      "type": "lesson",
+      "title": "Сабр — терпение",
+      "subtitle": "الصبر"
+    },
+    {
+      "id": "06-hifz-vaqt",
+      "order": 6,
+      "groupId": "2",
+      "type": "lesson",
+      "title": "Хифз аль-вакт — бережное отношение ко времени",
+      "subtitle": "حفظ الوقت"
+    },
+    {
+      "id": "07-talab-ilm",
+      "order": 7,
+      "groupId": "2",
+      "type": "lesson",
+      "title": "Талаб аль-ильм — стремление к знанию",
+      "subtitle": "طلب العلم"
+    },
+    {
+      "id": "08-kasb-halol",
+      "order": 8,
+      "groupId": "2",
+      "type": "lesson",
+      "title": "Касб аль-халяль — дозволенный заработок",
+      "subtitle": "كسب الحلال"
+    },
+    {
+      "id": "09-amanat",
+      "order": 9,
+      "groupId": "3",
+      "type": "lesson",
+      "title": "Аманат — доверенное",
+      "subtitle": "الأمانة"
+    },
+    {
+      "id": "10-adl",
+      "order": 10,
+      "groupId": "3",
+      "type": "lesson",
+      "title": "Адль — справедливость",
+      "subtitle": "العدل"
+    },
+    {
+      "id": "11-rahmat",
+      "order": 11,
+      "groupId": "3",
+      "type": "lesson",
+      "title": "Рахма — милосердие",
+      "subtitle": "الرحمة"
+    },
+    {
+      "id": "12-hilm",
+      "order": 12,
+      "groupId": "3",
+      "type": "lesson",
+      "title": "Хильм — сдержанность и кротость",
+      "subtitle": "الحلم"
+    },
+    {
+      "id": "13-tavazo",
+      "order": 13,
+      "groupId": "3",
+      "type": "lesson",
+      "title": "Таваду — смирение",
+      "subtitle": "التواضع"
+    },
+    {
+      "id": "14-afv",
+      "order": 14,
+      "groupId": "3",
+      "type": "lesson",
+      "title": "Афв — прощение",
+      "subtitle": "العفو"
+    },
+    {
+      "id": "15-isor",
+      "order": 15,
+      "groupId": "3",
+      "type": "lesson",
+      "title": "Исар — предпочтение блага другого",
+      "subtitle": "الإيثار"
+    },
+    {
+      "id": "16-husnuz-zan",
+      "order": 16,
+      "groupId": "3",
+      "type": "lesson",
+      "title": "Хусн аз-занн — хорошее мнение",
+      "subtitle": "حسن الظن"
+    },
+    {
+      "id": "17-silatur-rahim",
+      "order": 17,
+      "groupId": "3",
+      "type": "lesson",
+      "title": "Силат ар-рахим — поддержание родственных связей",
+      "subtitle": "صلة الرحم"
+    },
+    {
+      "id": "18-tavakkul",
+      "order": 18,
+      "groupId": "4",
+      "type": "lesson",
+      "title": "Таваккуль — упование на Аллаха",
+      "subtitle": "التوكل"
+    },
+    {
+      "id": "19-shukr",
+      "order": 19,
+      "groupId": "4",
+      "type": "lesson",
+      "title": "Шукр — благодарность",
+      "subtitle": "الشكر"
+    },
+    {
+      "id": "20-rizo",
+      "order": 20,
+      "groupId": "4",
+      "type": "lesson",
+      "title": "Рида — довольство предопределением",
+      "subtitle": "الرضا"
+    },
+    {
+      "id": "21-muhabbat",
+      "order": 21,
+      "groupId": "4",
+      "type": "lesson",
+      "title": "Махабба — любовь к Аллаху",
+      "subtitle": "المحبة"
+    },
+    {
+      "id": "conclusion",
+      "order": 22,
+      "groupId": "0",
+      "type": "conclusion",
+      "title": "Заключение",
+      "subtitle": ""
+    }
+  ]
+}

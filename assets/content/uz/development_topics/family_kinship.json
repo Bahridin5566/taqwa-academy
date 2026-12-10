@@ -1,0 +1,801 @@
+{
+  "lessonId": "topic_family_kinship",
+  "title": "Qarindoshlik aloqalari",
+  "subtitle": "Deyarli har bir inson oila haqida gapirishni yaxshi ko‘radi, ammo har kim ham qarindoshlari bilan to‘g‘ri munosabat o‘rnatishni bilavermaydi. Ba'zilar qarindoshlarini butunlay unutib qo‘yadi va ularni faqat bayramlarda yoki muammo tug‘ilgandagina eslaydi. Boshqalar esa, aksincha, qarindoshlar uchun har qanday nohaqlikka chidash, zo‘ravonlikka indamaslik, gunohga rozi bo‘lish yoki o‘zining shar'iy va qonuniy haqlaridan butunlay voz kechish kerak, deb o‘ylaydi. Yana ayrimlar dinni mahalliy urf-odatlar bilan aralashtirib, Alloh vojib qilmagan narsalarni vojib deb hisoblaydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-20"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "family_kinship_1",
+      "type": "section",
+      "title": "Qarindoshlik aloqalari"
+    },
+    {
+      "id": "family_kinship_2",
+      "type": "section",
+      "title": "Nima uchun bu mavzu muhim?"
+    },
+    {
+      "id": "family_kinship_3",
+      "type": "introduction",
+      "text": "Deyarli har bir inson oila haqida gapirishni yaxshi ko‘radi, ammo har kim ham qarindoshlari bilan to‘g‘ri munosabat o‘rnatishni bilavermaydi. Ba'zilar qarindoshlarini butunlay unutib qo‘yadi va ularni faqat bayramlarda yoki muammo tug‘ilgandagina eslaydi. Boshqalar esa, aksincha, qarindoshlar uchun har qanday nohaqlikka chidash, zo‘ravonlikka indamaslik, gunohga rozi bo‘lish yoki o‘zining shar'iy va qonuniy haqlaridan butunlay voz kechish kerak, deb o‘ylaydi. Yana ayrimlar dinni mahalliy urf-odatlar bilan aralashtirib, Alloh vojib qilmagan narsalarni vojib deb hisoblaydi."
+    },
+    {
+      "id": "family_kinship_4",
+      "type": "introduction",
+      "text": "Islom esa boshqa yo‘lni — adolat, rahm-shafqat va taqvo yo‘lini o‘rgatadi."
+    },
+    {
+      "id": "family_kinship_5",
+      "type": "introduction",
+      "text": "Qarindoshlik rishtalarini saqlash (silatur-rahim) Allohga qilingan eng ulug‘ ibodatlardan biridir. U qalbni kibru havo, xudbinlik va beparvolikdan poklaydi, oilalar va jamiyatni mustahkamlaydi hamda insonning Parvardigorining roziligiga erishishiga sabab bo‘ladi."
+    },
+    {
+      "id": "family_kinship_6",
+      "type": "introduction",
+      "text": "Lekin bu vazifani Qur'on va Sunnat asosida, odamlarning odatlari asosida emas, balki to‘g‘ri ado etish lozim."
+    },
+    {
+      "id": "family_kinship_7",
+      "type": "section",
+      "title": "Qarindoshlik rishtalarini saqlash nimani anglatadi?"
+    },
+    {
+      "id": "family_kinship_8",
+      "type": "mainText",
+      "text": "Qarindoshlik rishtalarini saqlash degani, inson Allohning roziligi uchun qarindoshlari bilan joiz bo‘lgan aloqani saqlashi, ularga yaxshilik, hurmat, yordam, g‘amxo‘rlik, adolat va rahm-shafqat ko‘rsatishi demakdir. Bu esa insonning imkoniyati va sharoitiga qarab amalga oshiriladi."
+    },
+    {
+      "id": "family_kinship_9",
+      "type": "mainText",
+      "text": "Bu faqat moddiy yordam bilan cheklanmaydi."
+    },
+    {
+      "id": "family_kinship_10",
+      "type": "mainText",
+      "text": "Ba'zan qarindoshlik rishtasini saqlash yaxshi bir so‘z bilan bo‘ladi."
+    },
+    {
+      "id": "family_kinship_11",
+      "type": "mainText",
+      "text": "Ba'zan telefon orqali qo‘ng‘iroq qilish bilan."
+    },
+    {
+      "id": "family_kinship_12",
+      "type": "mainText",
+      "text": "Ba'zan borib holidan xabar olish bilan."
+    },
+    {
+      "id": "family_kinship_13",
+      "type": "mainText",
+      "text": "Ba'zan kasallik yoki qiyinchilik paytida yordam berish bilan."
+    },
+    {
+      "id": "family_kinship_14",
+      "type": "mainText",
+      "text": "Ba'zan samimiy duo qilish bilan."
+    },
+    {
+      "id": "family_kinship_15",
+      "type": "mainText",
+      "text": "Ba'zan eski ranjlarni kechirish bilan."
+    },
+    {
+      "id": "family_kinship_16",
+      "type": "mainText",
+      "text": "Eng muhimi, inson uzrli sababsiz qarindoshlik aloqasini uzmasligi va yomonlikka nohaqlik bilan javob bermasligidir."
+    },
+    {
+      "id": "family_kinship_17",
+      "type": "section",
+      "title": "Kimlar qarindosh hisoblanadi?"
+    },
+    {
+      "id": "family_kinship_18",
+      "type": "mainText",
+      "text": "Avvalo ota-onalar, farzandlar, aka-ukalar, opa-singillar, bobo-buvilar, nabiralar, amakilar, tog‘alar, ammalar, xolalar, jiyanlar va boshqa nasab jihatidan qarindoshlar."
+    },
+    {
+      "id": "family_kinship_19",
+      "type": "mainText",
+      "text": "Ularga nisbatan mas'uliyat va huquqlar bir xil emas. Allohning haqqidan keyin eng ulug‘ haq ota-onaning haqqidir. So‘ngra boshqa yaqin qarindoshlar bilan yaxshi munosabatda bo‘lish katta ahamiyatga ega."
+    },
+    {
+      "id": "family_kinship_20",
+      "type": "mainText",
+      "text": "Shuningdek, Islom insonni turmush o‘rtog‘ining qarindoshlari bilan ham yaxshi munosabatda bo‘lishga targ‘ib qiladi. Biroq ularning haqlari nasabiy qarindoshlarning haqlaridan farq qiladi."
+    },
+    {
+      "id": "family_kinship_21",
+      "type": "mainText",
+      "text": "Qarindoshlik qanchalik yaqin bo‘lsa, ularga e'tibor va yaxshilik qilish mas'uliyati ham shunchalik katta bo‘ladi."
+    },
+    {
+      "id": "family_kinship_22",
+      "type": "section",
+      "title": "Qarindoshlik aloqasini saqlash chegaralarning yo‘qligini anglatmaydi"
+    },
+    {
+      "id": "family_kinship_23",
+      "type": "mainText",
+      "text": "Ba'zi odamlar shunday o‘ylashadi:"
+    },
+    {
+      "id": "family_kinship_24",
+      "type": "mainText",
+      "text": "“Agar qarindoshim menga nohaqlik qilsa, men hammasiga chidashim kerak.”"
+    },
+    {
+      "id": "family_kinship_25",
+      "type": "mainText",
+      "text": "Yoki:"
+    },
+    {
+      "id": "family_kinship_26",
+      "type": "mainText",
+      "text": "“Agar qarindoshim meni gunohga chaqirsa, unga itoat qilishim kerak.”"
+    },
+    {
+      "id": "family_kinship_27",
+      "type": "mainText",
+      "text": "Yoki:"
+    },
+    {
+      "id": "family_kinship_28",
+      "type": "mainText",
+      "text": "“Agar qarindoshim meni doimo kamsitsa yoki menga va oilamga zarar yetkazsa, men baribir u bilan yaqin munosabatni davom ettirishga majburman.”"
+    },
+    {
+      "id": "family_kinship_29",
+      "type": "mainText",
+      "text": "Bu noto‘g‘ri tushunchadir."
+    },
+    {
+      "id": "family_kinship_30",
+      "type": "mainText",
+      "text": "Islom maxluqqa Xoliqqa osiylik qilinadigan ishlarda itoat etishni harom qilgan."
+    },
+    {
+      "id": "family_kinship_31",
+      "type": "mainText",
+      "text": "Shuningdek, Islom insondan o‘zini ixtiyoriy ravishda xavf ostiga qo‘yishni yoki zulm va nohaqlikning davom etishiga sabab bo‘lishni talab qilmaydi."
+    },
+    {
+      "id": "family_kinship_32",
+      "type": "mainText",
+      "text": "Qarindoshlik rishtalarini saqlash har doim ham doimiy uchrashuvlar, birga yashash, shaxsiy ma'lumotlarni oshkor qilish yoki xavfli muhitda bo‘lishni anglatmaydi."
+    },
+    {
+      "id": "family_kinship_33",
+      "type": "mainText",
+      "text": "Ba'zan aloqani kamroq muloqot qilish, yozma xabar yuborish, yordamni boshqa kishilar orqali yetkazish, bayram bilan tabriklash, duo qilish yoki boshqa xavfsiz aloqa shakllari orqali ham saqlash mumkin."
+    },
+    {
+      "id": "family_kinship_34",
+      "type": "mainText",
+      "text": "Agar zo‘ravonlik, jiddiy tahdid, og‘ir oilaviy mojaro yoki huquqiy, tibbiy yoxud ruhiy muammolar mavjud bo‘lsa, ishonchli islom olimiga va shu bilan birga tegishli malakali mutaxassisga murojaat qilish lozim. O‘zining va oilasining xavfsizligini ta'minlash qarindoshlik rishtalarini saqlashga zid emas."
+    },
+    {
+      "id": "family_kinship_35",
+      "type": "section",
+      "title": "Din qayerda tugaydi va urf-odat qayerdan boshlanadi?"
+    },
+    {
+      "id": "family_kinship_36",
+      "type": "mainText",
+      "text": "Ko‘plab jamiyatlarda oilaviy urf-odatlar mavjud. Ularning ba'zilari yaxshi bo‘lib, Islomga mos keladi, ba'zilari esa unga zid bo‘ladi."
+    },
+    {
+      "id": "family_kinship_37",
+      "type": "mainText",
+      "text": "Masalan, kattalarni hurmat qilish, bir-biriga yordam berish va mehmondo‘stlik go‘zal fazilatlardandir."
+    },
+    {
+      "id": "family_kinship_38",
+      "type": "mainText",
+      "text": "Ammo ba'zan odamlar Alloh vojib qilmagan narsalarni diniy majburiyat deb hisoblay boshlaydilar."
+    },
+    {
+      "id": "family_kinship_39",
+      "type": "mainText",
+      "text": "Masalan, har qanday sharoitda har bir oilaviy yig‘ilishga albatta borishni, qimmatbaho sovg‘alar uchun qarz olishni, harom aralash yig‘inlarda qatnashishni, qarindosh bo‘lgani uchun ularning nohaqligini qo‘llab-quvvatlashni yoki oilaning obro‘sini saqlash uchun ochiq gunohni yashirishni talab qiladilar."
+    },
+    {
+      "id": "family_kinship_40",
+      "type": "mainText",
+      "text": "Islom bunday narsalarni talab qilmaydi."
+    },
+    {
+      "id": "family_kinship_41",
+      "type": "mainText",
+      "text": "Har bir urf-odat Qur'on va Sunnat mezoni bilan baholanishi kerak."
+    },
+    {
+      "id": "family_kinship_42",
+      "type": "mainText",
+      "text": "Agar urf-odat yaxshilikka xizmat qilsa va dinga zid bo‘lmasa, uni saqlash mumkin."
+    },
+    {
+      "id": "family_kinship_43",
+      "type": "mainText",
+      "text": "Agar u Allohning amrlariga zid bo‘lsa, musulmon uni hikmat, hurmat va go‘zal xulq bilan tark etadi."
+    },
+    {
+      "id": "family_kinship_44",
+      "type": "section",
+      "title": "Nima uchun qarindoshlik rishtalarini saqlash iymonni mustahkamlaydi?"
+    },
+    {
+      "id": "family_kinship_45",
+      "type": "mainText",
+      "text": "Inson o‘ziga yaxshilik qilgan kishilarga yaxshilik qilishni oson deb biladi."
+    },
+    {
+      "id": "family_kinship_46",
+      "type": "mainText",
+      "text": "Haqiqiy sinov esa qarindoshlar unutganida, ranjitganida, minnatdor bo‘lmaganida yoki hatto ozor berganida boshlanadi."
+    },
+    {
+      "id": "family_kinship_47",
+      "type": "mainText",
+      "text": "Ana shunday vaziyatlarda niyatning ixlosi, sabr, kamtarlik va Allohning ajriga bo‘lgan umid namoyon bo‘ladi."
+    },
+    {
+      "id": "family_kinship_48",
+      "type": "mainText",
+      "text": "Inson qarindoshlik aloqasini odamlarning maqtovi yoki shaxsiy manfaat uchun emas, balki Allohning roziligi uchun saqlasa, uning qalbi yumshaydi, kibri kamayadi, doimo hisob-kitob qilish istagi yo‘qoladi va taqvosi ortadi."
+    },
+    {
+      "id": "family_kinship_49",
+      "type": "mainText",
+      "text": "Shuning uchun qarindoshlik rishtalarini saqlash faqat oilaga g‘amxo‘rlik qilish emas, balki o‘z qalbi ustida doimiy ishlash hamdir."
+    },
+    {
+      "id": "family_kinship_50",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "family_kinship_51",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n«...Allohdan qo‘rqinglar. Sizlar Uning nomi bilan bir-biringizdan so‘raysizlar. Qarindoshlik rishtalarini uzmanglar. Albatta, Alloh sizlarni kuzatib turuvchidir.»\n(\"An-Niso\" surasi, 4:1)",
+      "_closed": true
+    },
+    {
+      "id": "family_kinship_52",
+      "type": "mainText",
+      "text": "Bu oyat qarindoshlarning haqlarini ado etish taqvo bilan chambarchas bog‘liq ekanini eslatadi. Ularning haqlarini poymol qilish shunchaki oilaviy muammo emas, balki insonning Parvardigori bilan bo‘lgan munosabatiga ham taalluqlidir."
+    },
+    {
+      "id": "family_kinship_53",
+      "type": "quranEvidence",
+      "text": "Yana Alloh taolo marhamat qiladi:\n«Ular Alloh bog‘lanishini amr qilgan narsalarni bog‘laydilar, Parvardigorlaridan qo‘rqadilar va og‘ir hisobdan xavfsiraydilar.»\n(\"Ar-Ra'd\" surasi, 13:21)",
+      "_closed": true
+    },
+    {
+      "id": "family_kinship_54",
+      "type": "mainText",
+      "text": "Ulamolar ushbu oyatdagi eng muhim ma'nolardan biri qarindoshlik rishtalarini saqlash ekanini, bu esa Alloh oldidagi boshqa burchlar bilan bir qatorda ekanini bayon qilganlar."
+    },
+    {
+      "id": "family_kinship_55",
+      "type": "quranEvidence",
+      "text": "Yana Alloh taolo marhamat qiladi:\n«Agar yuz o‘girsangiz, yer yuzida fasod qilib, qarindoshlik rishtalarini uzishingiz ehtimol emasmi? Ana o‘shalarni Alloh la'natlagan, ularni kar qilgan va ko‘zlarini ko‘r qilgan.»\n(\"Muhammad\" surasi, 47:22–23)",
+      "_closed": true
+    },
+    {
+      "id": "family_kinship_56",
+      "type": "mainText",
+      "text": "Bu oyatlar qarindoshlik rishtalarini ataylab uzish naqadar og‘ir gunoh ekanini ko‘rsatadi."
+    },
+    {
+      "id": "family_kinship_57",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima dedilar?"
+    },
+    {
+      "id": "family_kinship_58",
+      "type": "mainText",
+      "text": "Rasululloh ﷺ dedilar:"
+    },
+    {
+      "id": "family_kinship_59",
+      "type": "mainText",
+      "text": "«Kim rizqi kengaytirilishini va umri uzaytirilishini istasa, qarindoshlik rishtalarini saqlasin.»"
+    },
+    {
+      "id": "family_kinship_60",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (5986); Sahih Muslim (2557)."
+    },
+    {
+      "id": "family_kinship_61",
+      "type": "mainText",
+      "text": "Ulamolar bu hadisi sharifdagi baraka Allohning irodasi bilan rizqning ko‘payishi yoki umr, vaqt va solih amallardagi baraka shaklida namoyon bo‘lishi mumkinligini tushuntirganlar."
+    },
+    {
+      "id": "family_kinship_62",
+      "type": "mainText",
+      "text": "Yana Rasululloh ﷺ dedilar:"
+    },
+    {
+      "id": "family_kinship_63",
+      "type": "mainText",
+      "text": "«Qarindoshlik rishtalarini uzuvchi Jannatga kirmaydi.»"
+    },
+    {
+      "id": "family_kinship_64",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (5984); Sahih Muslim (2556)."
+    },
+    {
+      "id": "family_kinship_65",
+      "type": "mainText",
+      "text": "Bu og‘ir ogohlantirish qarindoshlik aloqalarini uzrli sababsiz ataylab va davomli ravishda uzish naqadar xavfli ekanini ko‘rsatadi."
+    },
+    {
+      "id": "family_kinship_66",
+      "type": "mainText",
+      "text": "Yana Rasululloh ﷺ dedilar:"
+    },
+    {
+      "id": "family_kinship_67",
+      "type": "mainText",
+      "text": "«Qarindoshlik rishtalarini saqlovchi faqat yaxshilikka yaxshilik bilan javob beruvchi emas. Haqiqiy qarindoshlik rishtalarini saqlovchi — ular uzilganida ularni qayta bog‘lovchi kishidir.»"
+    },
+    {
+      "id": "family_kinship_68",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (5991)."
+    },
+    {
+      "id": "family_kinship_69",
+      "type": "mainText",
+      "text": "Bu hadis juda muhim bir qoidani o‘rgatadi: go‘zal xulq odamlar bizga yaxshi munosabatda bo‘lganidagina emas, balki ular ozor berganidan keyin ham, imkon qadar gunoh qilmasdan va o‘ziga ham, boshqalarga ham zulm qilmasdan, Allohning roziligi uchun to‘g‘ri yo‘lda davom etganimizda namoyon bo‘ladi."
+    },
+    {
+      "id": "family_kinship_70",
+      "type": "mainText",
+      "text": "Qarindoshlik rishtalarini saqlash rahmat, hikmat va adolat yo‘lidir. Islom yomonlikka cheksiz chidashni ham talab qilmaydi, qarindoshlik haqlarini bahona qilib gunohni oqlashga ham yo‘l qo‘ymaydi. Aksincha, u imkon bor joyda qalblarni yaqinlashtirishga, har bir insonning haqqini ado etishga va oqilona chegaralar, go‘zal xulq hamda ixlosli niyat bilan Allohning roziligini izlashga da'vat etadi."
+    },
+    {
+      "id": "family_kinship_71",
+      "type": "section",
+      "title": "Rasululloh ﷺ bunga qanday yondashganlar?"
+    },
+    {
+      "id": "family_kinship_72",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning hayotlari qarindoshlik rishtalarini saqlash rahm-shafqat, sabr, adolat va Alloh uchun ixlos asosida bo‘lishini ko‘rsatadi."
+    },
+    {
+      "id": "family_kinship_73",
+      "type": "mainText",
+      "text": "Hatto ko‘plab qarindoshlari u zotning da'vatlarini rad etganlarida, masxara qilganlarida yoki ozor yetkazganlarida ham, u zot ularga nisbatan nohaqlikka chaqirmadilar va oilaviy kelishmovchiliklarni qasos olishga sabab qilmadilar."
+    },
+    {
+      "id": "family_kinship_74",
+      "type": "mainText",
+      "text": "Buning mashhur misollaridan biri u zotning amakilari Abu Tolibga bo‘lgan munosabatlaridir. Abu Tolib Islomni qabul qilmagan bo‘lsa-da, Rasululloh ﷺ uning hayotligida ko‘rsatgan himoyasi uchun unga hurmat va minnatdorlikni saqlab qoldilar. Bu shuni ko‘rsatadiki, qarindoshlarga yaxshi munosabat faqat munosabatlarning oson bo‘lishiga bog‘liq emas."
+    },
+    {
+      "id": "family_kinship_75",
+      "type": "mainText",
+      "text": "Shu bilan birga, Rasululloh ﷺ oilaviy tinchlikni saqlash uchun hech qachon gunohga rozi bo‘lmaganlar. Qarindoshlari va qabiladoshlari nizoni tugatish evaziga tavhidga da'vatni tark etishni taklif qilganlarida, u zot din masalasida hech qanday murosaga bormadilar."
+    },
+    {
+      "id": "family_kinship_76",
+      "type": "mainText",
+      "text": "Demak, Islom qarindoshlar bilan yaxshi munosabatni saqlashni ham, halol va harom masalasida sobit turishni ham o‘rgatadi."
+    },
+    {
+      "id": "family_kinship_77",
+      "type": "section",
+      "title": "U zotning ahli baytlari va sahobalari qanday yo‘l tutganlar?"
+    },
+    {
+      "id": "family_kinship_78",
+      "type": "mainText",
+      "text": "Sahobalar qarindoshlik rishtalarini saqlash Allohga qilingan ibodat ekanini, bu faqat yaxshilikka javoban qilinadigan yaxshilik emasligini yaxshi tushunganlar."
+    },
+    {
+      "id": "family_kinship_79",
+      "type": "mainText",
+      "text": "Buning eng mashhur misollaridan biri Abu Bakr Siddiq roziyallohu anhuning voqeasidir."
+    },
+    {
+      "id": "family_kinship_80",
+      "type": "mainText",
+      "text": "Mo‘minlarning onasi Oisha roziyallohu anho haqida tarqatilgan tuhmat voqeasidan keyin Abu Bakr roziyallohu anhu o‘z qarindoshi Mistah ibn Usosaga, u bu tuhmatni tarqatishda qatnashganligi sababli, endi moddiy yordam bermaslikka qasam ichdilar."
+    },
+    {
+      "id": "family_kinship_81",
+      "type": "mainText",
+      "text": "Shunda Alloh taolo quyidagi oyatni nozil qildi:"
+    },
+    {
+      "id": "family_kinship_82",
+      "type": "mainText",
+      "text": "«Orangizdagi fazilat va mol-davlat egalari qarindoshlarga, miskinlarga va Alloh yo‘lida hijrat qilganlarga yordam bermaslikka qasam ichmasinlar. Ular afv etsinlar va kechirsinlar. Axir Alloh sizlarni mag‘firat qilishini xohlamaysizlarmi? Alloh Mag‘firat qiluvchi va Mehribondir.»"
+    },
+    {
+      "id": "family_kinship_83",
+      "type": "mainText",
+      "text": "(\"An-Nur\" surasi, 24:22)"
+    },
+    {
+      "id": "family_kinship_84",
+      "type": "mainText",
+      "text": "Bu oyat nozil bo‘lgach, Abu Bakr roziyallohu anhu Allohning mag‘firatini umid qilishlarini aytdilar va qarindoshlariga yordam berishni yana davom ettirdilar."
+    },
+    {
+      "id": "family_kinship_85",
+      "type": "mainText",
+      "text": "Bu voqea shuni ko‘rsatadiki, hatto og‘ir ozordan keyin ham musulmon, agar bu gunoh yoki nohaqlikni qo‘llab-quvvatlashga olib bormasa, kechirishga va qarindoshlik aloqalarining joiz shakllarini saqlashga intilishi kerak."
+    },
+    {
+      "id": "family_kinship_86",
+      "type": "section",
+      "title": "Ulamolar buni qanday tushuntirganlar?"
+    },
+    {
+      "id": "family_kinship_87",
+      "type": "mainText",
+      "text": "Turli davrlardagi ulamolar qarindoshlik rishtalarini saqlash barcha odamlar uchun bir xil shaklda bo‘lishi shart emasligini tushuntirganlar."
+    },
+    {
+      "id": "family_kinship_88",
+      "type": "mainText",
+      "text": "Bu qarindoshlik darajasiga, insonning imkoniyatlariga, yashash sharoitiga va aniq vaziyatga qarab farq qiladi."
+    },
+    {
+      "id": "family_kinship_89",
+      "type": "section",
+      "title": "Shuning uchun ayrim qarindoshlar bilan tez-tez uchrashib turish tabiiy bo‘lsa,"
+    },
+    {
+      "id": "family_kinship_90",
+      "type": "mainText",
+      "text": "boshqalari bilan telefon orqali suhbatlashish kifoya bo‘lishi mumkin."
+    },
+    {
+      "id": "family_kinship_91",
+      "type": "mainText",
+      "text": "Yana boshqalar uchun muntazam moddiy yordam ko‘rsatish zarur bo‘lishi mumkin."
+    },
+    {
+      "id": "family_kinship_92",
+      "type": "mainText",
+      "text": "Boshqalar uchun esa bayram bilan tabriklash, kasallik paytida holidan xabar olish, qiyin kunlarda yordam berish yoki samimiy duo qilishning o‘zi ham qarindoshlik rishtalarini saqlash hisoblanadi."
+    },
+    {
+      "id": "family_kinship_93",
+      "type": "mainText",
+      "text": "Muhimi, inson kibr, beparvolik yoki nohaqlik sababli qarindoshlik aloqalarini ataylab uzmasligidir."
+    },
+    {
+      "id": "family_kinship_94",
+      "type": "mainText",
+      "text": "Shuningdek, ulamolar tushuntirganlarki, agar muloqot din, hayot, sog‘liq yoki insonning xavfsizligiga jiddiy zarar yetkazayotgan bo‘lsa, joiz bo‘lgan aloqani saqlagan holda va nohaqlikka yo‘l qo‘ymasdan, zarurat miqdorida muloqot shaklini cheklash mumkin."
+    },
+    {
+      "id": "family_kinship_95",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "family_kinship_96",
+      "type": "mainText",
+      "text": "Bir daraxtni tasavvur qiling."
+    },
+    {
+      "id": "family_kinship_97",
+      "type": "mainText",
+      "text": "Uning ildizlari yer ostida bo‘ladi, ammo aynan ular butun daraxtni oziqlantiradi."
+    },
+    {
+      "id": "family_kinship_98",
+      "type": "mainText",
+      "text": "Agar inson hech qanday sababsiz o‘z ildizlarini kesib tashlasa, daraxt asta-sekin zaiflashadi."
+    },
+    {
+      "id": "family_kinship_99",
+      "type": "mainText",
+      "text": "Oilada ham xuddi shunday."
+    },
+    {
+      "id": "family_kinship_100",
+      "type": "mainText",
+      "text": "Qarindoshlar bilan munosabatlar har doim ham oson bo‘lavermaydi."
+    },
+    {
+      "id": "family_kinship_101",
+      "type": "mainText",
+      "text": "Ba'zan ularning fe'l-atvori turlicha bo‘ladi."
+    },
+    {
+      "id": "family_kinship_102",
+      "type": "mainText",
+      "text": "Ba'zan ular juda uzoqda yashaydilar."
+    },
+    {
+      "id": "family_kinship_103",
+      "type": "mainText",
+      "text": "Ba'zan xato qiladilar."
+    },
+    {
+      "id": "family_kinship_104",
+      "type": "mainText",
+      "text": "Ammo Islom mukammal munosabatlarni emas, balki insonning Alloh huzuridagi to‘g‘ri munosabatini o‘rgatadi."
+    },
+    {
+      "id": "family_kinship_105",
+      "type": "mainText",
+      "text": "Qarindoshlik aloqasini saqlash doimo ularning yonida bo‘lish degani emas."
+    },
+    {
+      "id": "family_kinship_106",
+      "type": "mainText",
+      "text": "Bu insonning hech qanday sababsiz qalbini yopib qo‘ymasligi deganidir."
+    },
+    {
+      "id": "family_kinship_107",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "family_kinship_108",
+      "type": "mainText",
+      "text": "Bir kishi boshqa mamlakatga ko‘chib ketgan va endi qarindoshlarini tez-tez borib ko‘rish imkoniga ega emas."
+    },
+    {
+      "id": "family_kinship_109",
+      "type": "mainText",
+      "text": "U muntazam ravishda ota-onasiga qo‘ng‘iroq qiladi, buvisining sog‘lig‘idan xabar oladi, zarurat tug‘ilganda akasiga yoki ukasiga yordam beradi, qarindoshlarini bayramlar bilan tabriklaydi va ular uchun duo qiladi."
+    },
+    {
+      "id": "family_kinship_110",
+      "type": "mainText",
+      "text": "Masofa uzoq bo‘lsa ham, qarindoshlik rishtalari saqlanib qoladi."
+    },
+    {
+      "id": "family_kinship_111",
+      "type": "mainText",
+      "text": "Ikki aka-uka meros taqsimlanganidan keyin ko‘p yillar davomida bir-biri bilan gaplashmaydi."
+    },
+    {
+      "id": "family_kinship_112",
+      "type": "mainText",
+      "text": "Ulardan biri birinchi bo‘lib qo‘ng‘iroq qilishga, xotirjam salom berishga, bayram bilan tabriklashga va yangi janjal boshlamasdan yaxshilik tilashga qaror qiladi."
+    },
+    {
+      "id": "family_kinship_113",
+      "type": "mainText",
+      "text": "Yarashuv darhol yuz bermasa ham, Alloh uchun tashlangan ana shu birinchi qadamning o‘zi savobli amaldir."
+    },
+    {
+      "id": "family_kinship_114",
+      "type": "mainText",
+      "text": "Bir opa doimo keksa ota-onasiga g‘amxo‘rlik qiladi, qolgan farzandlar esa deyarli ishtirok etmaydilar."
+    },
+    {
+      "id": "family_kinship_115",
+      "type": "mainText",
+      "text": "Vaqt o‘tishi bilan unda adolatsizlik hissi paydo bo‘ladi."
+    },
+    {
+      "id": "family_kinship_116",
+      "type": "mainText",
+      "text": "Islom unga boshqa qarindoshlardan vazifalarni adolatliroq taqsimlashni xotirjamlik bilan so‘rashni man qilmaydi."
+    },
+    {
+      "id": "family_kinship_117",
+      "type": "mainText",
+      "text": "Shu bilan birga, u Alloh uchun qilgan yaxshiliklari boshqalar kamroq hissa qo‘shgani sababli bekor bo‘lib qolmaydi."
+    },
+    {
+      "id": "family_kinship_118",
+      "type": "mainText",
+      "text": "Bir qarindosh muntazam ravishda pul so‘raydi, holbuki uning bu pullarni harom ishlarga sarflashi ma'lum."
+    },
+    {
+      "id": "family_kinship_119",
+      "type": "mainText",
+      "text": "Qarindoshlik rishtalarini saqlash gunohni moliyalashtirish degani emas."
+    },
+    {
+      "id": "family_kinship_120",
+      "type": "mainText",
+      "text": "Pul berishni rad etib, ammo oziq-ovqat, dori-darmon, zarur xizmatlar uchun to‘lov yoki boshqa joiz yordam bilan ko‘maklashish mumkin."
+    },
+    {
+      "id": "family_kinship_121",
+      "type": "mainText",
+      "text": "Ba'zi qarindoshlar oilaning barcha daromadlari, xarajatlari, farzandlar tarbiyasi yoki er-xotinning shaxsiy hayoti haqida batafsil ma'lumot berishni talab qiladilar."
+    },
+    {
+      "id": "family_kinship_122",
+      "type": "mainText",
+      "text": "Islom ishonch va hurmatni rag‘batlantiradi, ammo har bir qarindoshga shaxsiy ma'lumotlarni oshkor qilishni talab qilmaydi."
+    },
+    {
+      "id": "family_kinship_123",
+      "type": "mainText",
+      "text": "Oilaning shaxsiy hayotiga oid masalalarni muhokama qilishdan muloyimlik bilan bosh tortish mumkin."
+    },
+    {
+      "id": "family_kinship_124",
+      "type": "mainText",
+      "text": "Ba'zan qarindosh tajovuzkor bo‘ladi, tahdid qiladi, zo‘ravonlik qiladi yoki xavf tug‘diradigan xatti-harakatlarni sodir etadi."
+    },
+    {
+      "id": "family_kinship_125",
+      "type": "mainText",
+      "text": "Bunday holatda Islom insondan o‘zini yoki oilasini xavf ostiga qo‘yishni talab qilmaydi."
+    },
+    {
+      "id": "family_kinship_126",
+      "type": "mainText",
+      "text": "Muloqotni xavfsiz shakl bilan cheklash joizdir. Zarurat tug‘ilganda ishonchli islom olimiga va shu bilan birga tegishli malakali mutaxassislarga — huquqshunosga, shifokorga, psixologga yoki vaziyat talab qilsa, vakolatli davlat idoralariga murojaat qilish lozim."
+    },
+    {
+      "id": "family_kinship_127",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "family_kinship_128",
+      "type": "mainText",
+      "text": "Ba'zilar qarindoshlarini butunlay unutadilar va faqat o‘zlariga yordam kerak bo‘lgandagina ularni eslaydilar."
+    },
+    {
+      "id": "family_kinship_129",
+      "type": "mainText",
+      "text": "Ba'zilar faqat o‘zlariga foydasi tegadigan qarindoshlargagina yaxshilik qiladilar."
+    },
+    {
+      "id": "family_kinship_130",
+      "type": "mainText",
+      "text": "Ayrimlar: «Agar u birinchi bo‘lib qo‘ng‘iroq qilmasa, men ham hech narsa qilishga majbur emasman», deb o‘ylaydilar."
+    },
+    {
+      "id": "family_kinship_131",
+      "type": "mainText",
+      "text": "Ba'zilar oilaviy urf-odatlarni bahona qilib, harom ishlarda qatnashadilar."
+    },
+    {
+      "id": "family_kinship_132",
+      "type": "mainText",
+      "text": "Ayrimlar yillar davomida ranj va adovatni saqlab, uzrli sababsiz qarindoshlik aloqalarini butunlay uzadilar."
+    },
+    {
+      "id": "family_kinship_133",
+      "type": "mainText",
+      "text": "Boshqalar esa, aksincha, qarindoshlariga o‘z oilalarining haqlarini doimiy ravishda poymol qilishiga yo‘l qo‘yib, buni: «Islom shuni talab qiladi», deb oqlaydilar."
+    },
+    {
+      "id": "family_kinship_134",
+      "type": "mainText",
+      "text": "Yana ayrimlar kattalarning har qanday talabini, hatto u gunoh yoki nohaqlik bo‘lsa ham, bajarish vojib deb hisoblaydilar."
+    },
+    {
+      "id": "family_kinship_135",
+      "type": "mainText",
+      "text": "Bularning barchasi Qur'on va Sunnat yo‘lidan uzoq bo‘lgan ikki chekkadir."
+    },
+    {
+      "id": "family_kinship_136",
+      "type": "section",
+      "title": "O‘z-o‘zini tekshirish uchun savollar"
+    },
+    {
+      "id": "family_kinship_137",
+      "type": "questions",
+      "title": "O‘z-o‘zini tekshirish uchun savollar",
+      "items": [
+        "Men qarindoshlik rishtalarini Allohning roziligi uchun saqlayapmanmi yoki faqat evaziga nimadir olganimdagina shunday qilamanmi?",
+        "Men kibr, ranj yoki dunyoviy tortishuvlar sababli biror qarindoshim bilan aloqani uzganmanmi?"
+      ]
+    },
+    {
+      "id": "family_kinship_138",
+      "type": "section",
+      "title": "Men oilaviy urf-odatlarni Islomga zid bo‘lgan narsalarni oqlash uchun ishlatyapmanmi?"
+    },
+    {
+      "id": "family_kinship_139",
+      "type": "mainText",
+      "text": "Men qarindoshlarga hurmat bahonasida oila a'zolarimni nohaqlikka chidashga majbur qilmayapmanmi?"
+    },
+    {
+      "id": "family_kinship_140",
+      "type": "section",
+      "title": "Men hurmatni saqlagan holda joiz va xavfsiz chegaralarni ham saqlay olyapmanmi?"
+    },
+    {
+      "id": "family_kinship_141",
+      "type": "section",
+      "title": "Men qarindoshlarim uzoqda yashagani uchun ularga beparvo bo‘lib qolmaganmanmi?"
+    },
+    {
+      "id": "family_kinship_142",
+      "type": "section",
+      "title": "Mening \"qat'iyatim\" ortida aslida nafsoniyat yoki kibr yashirinmaganmi?"
+    },
+    {
+      "id": "family_kinship_143",
+      "type": "section",
+      "title": "Bir haftalik amaliy mashg‘ulot"
+    },
+    {
+      "id": "family_kinship_144",
+      "type": "practice",
+      "title": "Bir haftalik amaliy mashg‘ulot",
+      "text": "Ushbu hafta davomida quyidagi amallarni bajarishga harakat qiling.",
+      "items": [
+        "Uzoq vaqtdan beri gaplashmagan bir qarindoshingiz bilan Alloh uchun yaxshi so‘z bilan bog‘laning.",
+        "Har kuni tirik va vafot etgan qarindoshlaringizdan hech bo‘lmaganda bir nechtasi uchun samimiy duo qiling.",
+        "Agar siz bilan biror qarindoshingiz o‘rtasida eski ranj bo‘lsa, chegaralarni buzmasdan va gunohni qo‘llab-quvvatlamasdan yarashish yo‘lida xavfsiz va joiz birinchi qadamni qo‘yish mumkinmi, deb o‘ylab ko‘ring.",
+        "Agar qarindoshlaringizga yordam berayotgan bo‘lsangiz, niyatingizni tekshiring: buni Allohning roziligi uchun qilyapsizmi yoki minnatdorchilik va maqtov kutyapsizmi?",
+        "Agar qarindoshlardan biri sizning chegaralaringizni buzayotgan bo‘lsa, imkon qadar joiz muloqot shaklini saqlagan holda, xotirjamlik, hurmat va adolat bilan javob berishga harakat qiling."
+      ]
+    },
+    {
+      "id": "family_kinship_145",
+      "type": "section",
+      "title": "Xulosa"
+    },
+    {
+      "id": "family_kinship_146",
+      "type": "mainText",
+      "text": "Qarindoshlik rishtalarini saqlash shunchaki yaxshi odob belgisi emas. Bu insonni Allohga yaqinlashtiradigan, qalbini poklaydigan va jamiyatni mustahkamlaydigan ulug‘ ibodatlardan biridir."
+    },
+    {
+      "id": "family_kinship_147",
+      "type": "mainText",
+      "text": "Islom insonni qarindoshlariga muhabbat, g‘amxo‘rlik, saxovat, sabr va kechirimlilik bilan munosabatda bo‘lishga da'vat qiladi. Shu bilan birga, qarindoshlik bahonasida gunohni, nohaqlikni, tahqirlashni, zo‘ravonlikni, majburlashni, manipulyatsiyani yoki boshqalarning haqlarini poymol qilishni oqlashga yo‘l qo‘ymaydi."
+    },
+    {
+      "id": "family_kinship_148",
+      "type": "mainText",
+      "text": "Har bir oila ham oson emas. Har bir mojaro ham tezda hal bo‘lavermaydi. Har bir qarindosh ham yaxshilikka yaxshilik bilan javob bermaydi. Ammo musulmon Alloh huzurida o‘z niyati, so‘zlari va amallari uchun javobgardir."
+    },
+    {
+      "id": "family_kinship_149",
+      "type": "mainText",
+      "text": "Agar inson qarindoshlik aloqalarining joiz shaklini saqlashga chin dildan harakat qilsa, adolatni ushlasa, insonlarning haqlarini hurmat qilsa, oqilona va xavfsiz chegaralarni saqlasa hamda Allohning roziligini izlasa, u Qur'on va Sunnat ko‘rsatgan yo‘ldan ketayotgan bo‘ladi."
+    },
+    {
+      "id": "family_kinship_150",
+      "type": "mainText",
+      "text": "Allohdan so‘raymizki, qalblarimizni haq yo‘lida birlashtirsin, qarindoshlarimizning haqlarini hikmat va adolat bilan ado etishimizga tavfiq bersin, xatolarimizni mag‘firat qilsin va oilalarimizni iymon, rahmat va baraka manbaiga aylantirsin. Omin."
+    }
+  ]
+}

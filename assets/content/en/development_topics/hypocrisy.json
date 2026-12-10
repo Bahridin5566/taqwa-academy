@@ -1,0 +1,615 @@
+{
+  "lessonId": "topic_character_hypocrisy",
+  "title": "Hypocrisy",
+  "subtitle": "Two-facedness is the habit of showing opposite faces to different people for personal gain; a believer remains sincere, honest, and fair with people.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "At-Tawba 9:119; As-Saff 61:2-3; Al-Baqara 2:14",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6058, 34; Muslim 2526, 58",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn Hajar al-Asqalani",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "hypocrisy_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "hypocrisy_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "hypocrisy_why_2",
+      "type": "introduction",
+      "text": "The first changes his face depending on whom he is speaking to."
+    },
+    {
+      "id": "hypocrisy_why_3",
+      "type": "introduction",
+      "text": "To one person he says:"
+    },
+    {
+      "id": "hypocrisy_why_4",
+      "type": "introduction",
+      "text": "\"I am completely on your side.\""
+    },
+    {
+      "id": "hypocrisy_why_5",
+      "type": "introduction",
+      "text": "Then he goes to that person's opponent and says exactly the same thing."
+    },
+    {
+      "id": "hypocrisy_why_6",
+      "type": "introduction",
+      "text": "When someone is present, he praises him, smiles at him, and behaves like a loyal friend."
+    },
+    {
+      "id": "hypocrisy_why_7",
+      "type": "introduction",
+      "text": "But as soon as that person leaves, he mocks him, exposes his faults, and says things behind his back that he would never dare say to his face."
+    },
+    {
+      "id": "hypocrisy_why_8",
+      "type": "introduction",
+      "text": "He carries words from one side to another, fuels disagreements, and tries to secure his own benefit regardless of the outcome."
+    },
+    {
+      "id": "hypocrisy_why_9",
+      "type": "introduction",
+      "text": "Outwardly, he appears to be everyone's friend, but in reality, no one truly trusts him."
+    },
+    {
+      "id": "hypocrisy_why_10",
+      "type": "introduction",
+      "text": "The second person behaves consistently with everyone."
+    },
+    {
+      "id": "hypocrisy_why_11",
+      "type": "introduction",
+      "text": "He does not flatter people to their faces and then speak badly about them behind their backs."
+    },
+    {
+      "id": "hypocrisy_why_12",
+      "type": "introduction",
+      "text": "If he supports someone, he does so sincerely."
+    },
+    {
+      "id": "hypocrisy_why_13",
+      "type": "introduction",
+      "text": "If he disagrees, he expresses his opinion honestly, fairly, and respectfully."
+    },
+    {
+      "id": "hypocrisy_why_14",
+      "type": "introduction",
+      "text": "He does not sacrifice the truth or his integrity merely to gain everyone's approval."
+    },
+    {
+      "id": "hypocrisy_why_15",
+      "type": "introduction",
+      "text": "Which of these two people will others respect?"
+    },
+    {
+      "id": "hypocrisy_why_16",
+      "type": "introduction",
+      "text": "Which one will people trust?"
+    },
+    {
+      "id": "hypocrisy_why_17",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "hypocrisy_why_18",
+      "type": "introduction",
+      "text": "Sincerity, honesty, and consistency in dealing with people are signs of noble character and mature faith."
+    },
+    {
+      "id": "hypocrisy_why_19",
+      "type": "introduction",
+      "text": "These qualities strengthen trust, preserve friendships, protect society from hostility, and give a person inner peace."
+    },
+    {
+      "id": "hypocrisy_why_20",
+      "type": "introduction",
+      "text": "Two-facedness does the opposite."
+    },
+    {
+      "id": "hypocrisy_why_21",
+      "type": "introduction",
+      "text": "It destroys trust, fuels conflicts, turns friendships into hypocrisy, and forces a person to hide his true words and intentions."
+    },
+    {
+      "id": "hypocrisy_why_22",
+      "type": "introduction",
+      "text": "A two-faced person must constantly remember what he told each individual."
+    },
+    {
+      "id": "hypocrisy_why_23",
+      "type": "introduction",
+      "text": "He lives in fear of being exposed and is burdened by constant inner anxiety."
+    },
+    {
+      "id": "hypocrisy_why_24",
+      "type": "introduction",
+      "text": "Sooner or later, his contradictory words become known, and he loses the respect of both sides."
+    },
+    {
+      "id": "hypocrisy_why_25",
+      "type": "introduction",
+      "text": "All of the Prophets were known for sincerity and truthfulness."
+    },
+    {
+      "id": "hypocrisy_why_26",
+      "type": "introduction",
+      "text": "Their words matched what was in their hearts."
+    },
+    {
+      "id": "hypocrisy_why_27",
+      "type": "introduction",
+      "text": "This was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "hypocrisy_why_28",
+      "type": "introduction",
+      "text": "He was honest with his friends and just with his opponents."
+    },
+    {
+      "id": "hypocrisy_why_29",
+      "type": "introduction",
+      "text": "He did not tell each group only what they wanted to hear."
+    },
+    {
+      "id": "hypocrisy_why_30",
+      "type": "introduction",
+      "text": "Instead, he remained committed to the truth regardless of personal benefit or people's reactions."
+    },
+    {
+      "id": "hypocrisy_why_31",
+      "type": "introduction",
+      "text": "That is why Islam teaches a believer to have one face, one character, and one set of moral principles—both in people's presence and in their absence."
+    },
+    {
+      "id": "hypocrisy_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what two-facedness means in Islam;",
+        "how it differs from politeness, wisdom, and reconciling people;",
+        "why it is connected with lying and betraying trust;",
+        "the consequences it brings to individuals and society;",
+        "how to develop sincerity, honesty, and consistency of character."
+      ]
+    },
+    {
+      "id": "hypocrisy_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "hypocrisy_main_1",
+      "type": "mainText",
+      "text": "Two-facedness is the habit of presenting different faces to different people, telling each side what it wants to hear, and hiding one's true attitude for personal gain. A believer remains sincere, honest, and just with people. He does not flatter them to their faces or betray them behind their backs."
+    },
+    {
+      "id": "hypocrisy_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "hypocrisy_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! Fear Allah and be with those who are truthful.\"\nSurah At-Tawbah, 9:119."
+    },
+    {
+      "id": "hypocrisy_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA believer must be truthful not only in isolated statements but in his entire character. What he says about people in their absence should not contradict what he says in their presence."
+    },
+    {
+      "id": "hypocrisy_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! Why do you say what you do not do? It is greatly hateful in the sight of Allah that you say what you do not do.\"\nSurah As-Saff, 61:2–3."
+    },
+    {
+      "id": "hypocrisy_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah condemns the contradiction between words and actions. A person should not create a false image before people that contradicts his true character."
+    },
+    {
+      "id": "hypocrisy_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"When they meet the believers, they say, 'We believe.' But when they are alone with their devils, they say, 'Indeed, we are with you; we were only mocking.'\"\nSurah Al-Baqarah, 2:14."
+    },
+    {
+      "id": "hypocrisy_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nOne of the characteristics of the hypocrites was that they presented different faces to different people. They said one thing among the believers and something completely opposite in another gathering. However, it is important to understand that not every isolated act of two-faced behavior automatically takes a person out of Islam. It is a serious moral fault and one of the characteristics of practical hypocrisy from which every Muslim must strive to purify himself."
+    },
+    {
+      "id": "hypocrisy_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "hypocrisy_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"You will find that the worst of people are the two-faced ones, who come to one group with one face and to another group with a different face.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6058.\nImam Muslim, Sahih, Hadith No. 2526."
+    },
+    {
+      "id": "hypocrisy_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nTwo-facedness is one of the most dangerous moral diseases. Such a person deceives both sides and exploits people's trust for his own benefit."
+    },
+    {
+      "id": "hypocrisy_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Amr رضي الله عنهما\nThe Messenger of Allah ﷺ said:\n\"Whoever possesses four qualities is a complete hypocrite. Whoever possesses one of them has one characteristic of hypocrisy until he abandons it: when entrusted, he betrays; when he speaks, he lies; when he makes a covenant, he breaks it; and when he argues, he transgresses.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 34.\nImam Muslim, Sahih, Hadith No. 58."
+    },
+    {
+      "id": "hypocrisy_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nTwo-facedness is often accompanied by lying, betraying trust, breaking promises, and acting unjustly. If a person finds such qualities within himself, he should not justify them but sincerely repent and strive to correct his character."
+    },
+    {
+      "id": "hypocrisy_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "hypocrisy_companion_1",
+      "type": "hadithEvidence",
+      "text": "Ammar ibn Yasir رضي الله عنه said:\n\"A believer is sincere, straightforward, and open-hearted, while a hypocrite is two-faced and deceitful.\"\nSource:\nThis meaning is found in books on Islamic ethics that describe the qualities of believers and hypocrites."
+    },
+    {
+      "id": "hypocrisy_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions regarded sincerity, honesty, and openness as qualities of a true believer. They considered two-facedness to be completely incompatible with noble character."
+    },
+    {
+      "id": "hypocrisy_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"The most truthful person is the one whose outward appearance matches his inner reality.\"\nSource:\nThis meaning is transmitted in books on Islamic education and the teachings of the righteous predecessors."
+    },
+    {
+      "id": "hypocrisy_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nA believer should not live two different lives. What he says in front of people should be consistent with what is in his heart."
+    },
+    {
+      "id": "hypocrisy_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "hypocrisy_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "hypocrisy_scholars_2",
+      "type": "quote",
+      "text": "\"A two-faced person is one who approaches each group with the face that pleases them, seeking either to corrupt relationships between people or to gain personal benefit. This is among the most despicable forms of prohibited behavior.\""
+    },
+    {
+      "id": "hypocrisy_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim* (commentary on the hadith about the two-faced person)."
+    },
+    {
+      "id": "hypocrisy_scholars_4",
+      "type": "mainText",
+      "text": "These words show that Islam forbids changing one's principles and speech merely to gain people's approval."
+    },
+    {
+      "id": "hypocrisy_scholars_5",
+      "type": "mainText",
+      "text": "Imam Ibn Hajar Al-Asqalani رحمه الله wrote:"
+    },
+    {
+      "id": "hypocrisy_scholars_6",
+      "type": "quote",
+      "text": "\"The blameworthy form of two-facedness is when a person tells each side what it wants to hear, especially if this creates hostility between people or supports falsehood.\""
+    },
+    {
+      "id": "hypocrisy_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Fath al-Bari*."
+    },
+    {
+      "id": "hypocrisy_scholars_8",
+      "type": "mainText",
+      "text": "These words remind us that kindness, diplomacy, and reconciling people are praiseworthy, but lying, hypocrisy, and playing both sides can never be justified."
+    },
+    {
+      "id": "hypocrisy_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "hypocrisy_simple_1",
+      "type": "mainText",
+      "text": "Two-facedness is the behavior of presenting oneself differently to different people while hiding one's true words, intentions, or attitudes for the sake of personal benefit, approval, or avoiding responsibility."
+    },
+    {
+      "id": "hypocrisy_simple_2",
+      "type": "mainText",
+      "text": "A two-faced person may speak kindly to someone in his presence but oppose him after he leaves."
+    },
+    {
+      "id": "hypocrisy_simple_3",
+      "type": "mainText",
+      "text": "He promises support to one side while telling the opposite to the other."
+    },
+    {
+      "id": "hypocrisy_simple_4",
+      "type": "mainText",
+      "text": "He tries to please everyone, even if doing so requires lying, flattery, or betraying trust."
+    },
+    {
+      "id": "hypocrisy_simple_5",
+      "type": "mainText",
+      "text": "It is important to distinguish two-facedness from wise politeness."
+    },
+    {
+      "id": "hypocrisy_simple_6",
+      "type": "mainText",
+      "text": "A Muslim may speak gently to a harsh person in order to prevent harm."
+    },
+    {
+      "id": "hypocrisy_simple_7",
+      "type": "mainText",
+      "text": "He is not required to reveal every thought or feeling to everyone he meets."
+    },
+    {
+      "id": "hypocrisy_simple_8",
+      "type": "mainText",
+      "text": "Likewise, he may convey good words between people who are in conflict in order to reconcile them."
+    },
+    {
+      "id": "hypocrisy_simple_9",
+      "type": "mainText",
+      "text": "This is not considered two-facedness as long as he does not lie, betray trust, or support injustice."
+    },
+    {
+      "id": "hypocrisy_simple_10",
+      "type": "mainText",
+      "text": "Two-facedness begins when a person:"
+    },
+    {
+      "id": "hypocrisy_simple_11",
+      "type": "mainText",
+      "text": "tells different sides contradictory things;"
+    },
+    {
+      "id": "hypocrisy_simple_12",
+      "type": "mainText",
+      "text": "praises someone to his face but humiliates him behind his back;"
+    },
+    {
+      "id": "hypocrisy_simple_13",
+      "type": "mainText",
+      "text": "pretends to be a friend for personal benefit;"
+    },
+    {
+      "id": "hypocrisy_simple_14",
+      "type": "mainText",
+      "text": "carries words to create hostility between people;"
+    },
+    {
+      "id": "hypocrisy_simple_15",
+      "type": "mainText",
+      "text": "promises support to both sides of a conflict;"
+    },
+    {
+      "id": "hypocrisy_simple_16",
+      "type": "mainText",
+      "text": "hides betrayal behind a mask of sincerity;"
+    },
+    {
+      "id": "hypocrisy_simple_17",
+      "type": "mainText",
+      "text": "changes his principles according to personal interests."
+    },
+    {
+      "id": "hypocrisy_simple_18",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "hypocrisy_simple_19",
+      "type": "mainText",
+      "text": "speaks the truth;"
+    },
+    {
+      "id": "hypocrisy_simple_20",
+      "type": "mainText",
+      "text": "does not flatter people for personal gain;"
+    },
+    {
+      "id": "hypocrisy_simple_21",
+      "type": "mainText",
+      "text": "keeps entrusted secrets;"
+    },
+    {
+      "id": "hypocrisy_simple_22",
+      "type": "mainText",
+      "text": "does not carry words to create conflict;"
+    },
+    {
+      "id": "hypocrisy_simple_23",
+      "type": "mainText",
+      "text": "treats everyone with justice;"
+    },
+    {
+      "id": "hypocrisy_simple_24",
+      "type": "mainText",
+      "text": "does not say behind a person's back what he would not respectfully say to his face."
+    },
+    {
+      "id": "hypocrisy_simple_25",
+      "type": "mainText",
+      "text": "Sincerity builds trust."
+    },
+    {
+      "id": "hypocrisy_simple_26",
+      "type": "mainText",
+      "text": "Two-facedness destroys it."
+    },
+    {
+      "id": "hypocrisy_simple_27",
+      "type": "mainText",
+      "text": "Imagine a mirror."
+    },
+    {
+      "id": "hypocrisy_simple_28",
+      "type": "mainText",
+      "text": "A good mirror always reflects the same image."
+    },
+    {
+      "id": "hypocrisy_simple_29",
+      "type": "mainText",
+      "text": "It does not change depending on who stands in front of it."
+    },
+    {
+      "id": "hypocrisy_simple_30",
+      "type": "mainText",
+      "text": "A two-faced person is like a mirror that shows a different reflection to every person."
+    },
+    {
+      "id": "hypocrisy_simple_31",
+      "type": "mainText",
+      "text": "No one knows which reflection is the real one."
+    },
+    {
+      "id": "hypocrisy_simple_32",
+      "type": "mainText",
+      "text": "As a result, people eventually stop trusting him."
+    },
+    {
+      "id": "hypocrisy_simple_33",
+      "type": "mainText",
+      "text": "A sincere person has only one face."
+    },
+    {
+      "id": "hypocrisy_simple_34",
+      "type": "mainText",
+      "text": "That is why people feel safe and at peace around him."
+    },
+    {
+      "id": "hypocrisy_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "hypocrisy_life_examples",
+      "type": "list",
+      "items": [
+        "It does not change depending on who stands in front of it.",
+        "A two-faced person is like a mirror that shows a different reflection to every person.",
+        "That is why people feel safe and at peace around him."
+      ]
+    },
+    {
+      "id": "hypocrisy_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "hypocrisy_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"I just tell everyone what they want to hear.\" If that requires hiding the truth, lying, or telling different people contradictory things, it has become two-facedness."
+    },
+    {
+      "id": "hypocrisy_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"I don't want to offend anyone, so I agree with everybody.\" Politeness does not require agreeing with falsehood. You can disagree respectfully without becoming two-faced."
+    },
+    {
+      "id": "hypocrisy_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"A little flattery helps maintain good relationships.\" Flattery destroys trust. A sincere compliment is very different from false praise given for personal gain."
+    },
+    {
+      "id": "hypocrisy_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"If nobody finds out, there's no problem.\" Even if people never discover it, Allah knows everything hidden in the heart and everything spoken by the tongue."
+    },
+    {
+      "id": "hypocrisy_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "hypocrisy_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I behave the same way in people's presence and in their absence?",
+        "Do I tell different people contradictory things for my own benefit?",
+        "Do I praise someone to his face and then speak badly about him behind his back?",
+        "Do I protect the secrets that have been entrusted to me?",
+        "Can I truly be described as a sincere person?"
+      ]
+    },
+    {
+      "id": "hypocrisy_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "hypocrisy_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Make sure that what you say about a person in his absence is something you would also be willing to say respectfully to his face.",
+        "Whenever you feel tempted to flatter someone for personal gain, deliberately avoid doing so and speak the truth with courtesy.",
+        "Every evening, write in the app one situation in which you remained sincere, resisted two-faced behavior, and acted honestly for the sake of Allah."
+      ]
+    },
+    {
+      "id": "hypocrisy_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "hypocrisy_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Two-facedness is the habit of presenting different faces to different people for personal gain.",
+        "Islam teaches sincerity, honesty, and consistency of character.",
+        "Two-facedness destroys trust, friendship, and unity among people.",
+        "A believer does not flatter others for personal benefit, tell contradictory stories to different people, or betray trust.",
+        "The Messenger of Allah ﷺ described the two-faced person as one of the worst of people and warned against the characteristics of practical hypocrisy.",
+        "The more a person, for the sake of Allah, strives for sincerity, truthfulness, and consistency between his words, intentions, and actions, the stronger his character becomes, the purer his heart becomes, and the closer he comes to the mercy and pleasure of his Lord."
+      ]
+    }
+  ]
+}

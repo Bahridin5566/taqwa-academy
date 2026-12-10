@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_quran_reading",
+  "title": "Қироати Қуръон ҳамчун ибодат",
+  "subtitle": "Қироати Қуръон ибодати забон, гӯш, ақл ва қалб аст. Аллоҳ қироати Китобро ситоиш кард (Фотир, 35:29) ва ба қироати ором фармуд (Ал-Муззаммил, 73:4).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_quran_reading_1",
+      "type": "introduction",
+      "text": "Қироати Қуръон ибодати забон, гӯш, ақл ва қалб аст. Аллоҳ қироати Китобро ситоиш кард (Фотир, 35:29) ва ба қироати ором фармуд (Ал-Муззаммил, 73:4)."
+    },
+    {
+      "id": "worship_quran_reading_2",
+      "type": "hadithEvidence",
+      "text": "Расули Худо ﷺ аз савоби ҳар ҳарф хабар доданд (Ҷомеъ ат-Тирмизӣ, №2910) ва беҳтаринҳоро омӯзандагону омӯзгорони Қуръон номиданд (Саҳеҳ Бухорӣ, №5027). Тарҷума барои фаҳм аст, аммо худи матни арабии Қуръон нест. Қоидаҳои фиқҳӣ ҳанафӣ санҷида мешаванд."
+    }
+  ]
+}

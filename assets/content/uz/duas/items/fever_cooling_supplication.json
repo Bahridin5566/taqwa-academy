@@ -1,0 +1,14 @@
+{
+  "id": "fever_cooling_supplication",
+  "status": "available",
+  "source": "Ishonchli umumiy shifo duosining qisqa qismi; al-Buxoriy va Muslim",
+  "notes": "Kartochka isitma paytida tez foydalanish uchun mo‘ljallangan, ammo to‘liq sobit duoning faqat bir qismini ishlatadi. To‘liq shakl `healing_lord_of_mankind` kartochkasida mavjud. Yuqori harorat, ong chalkashishi, tirishish, nafas qisishi, suvsizlanish yoki holat yomonlashsa, tibbiy baholash zarur.",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "اللَّهُمَّ رَبَّ النَّاسِ، أَذْهِبِ الْبَأْسَ، اشْفِ أَنْتَ الشَّافِي",
+      "transliteration": "Allahumma Rabban-nas, adh-hibil-ba’s, ishfi Antash-Shafi.",
+      "translation": "Ey Alloh, odamlarning Parvardigori, kasallikni ketkazgin. Shifo bergin — Sen Shifo beruvchi Zotsan."
+    }
+  ]
+}

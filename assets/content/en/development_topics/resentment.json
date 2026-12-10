@@ -1,0 +1,585 @@
+{
+  "lessonId": "topic_character_resentment",
+  "title": "Being Easily Offended",
+  "subtitle": "Being easily offended is holding onto hurt too easily and for too long; a believer shows patience, seeks forgiveness, and does not let resentment control the heart.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al Imran 3:134; Ash-Shura 42:40; An-Nur 24:22",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6077, 6114; Muslim 2560, 2609",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "resentment_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "resentment_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "resentment_why_2",
+      "type": "introduction",
+      "text": "The first is easily offended."
+    },
+    {
+      "id": "resentment_why_3",
+      "type": "introduction",
+      "text": "A single careless word, a forgotten greeting, or a simple disagreement is enough for him to feel insulted."
+    },
+    {
+      "id": "resentment_why_4",
+      "type": "introduction",
+      "text": "He keeps replaying conversations in his mind, remembers hurtful words for a long time, and carries resentment in his heart."
+    },
+    {
+      "id": "resentment_why_5",
+      "type": "introduction",
+      "text": "Sometimes he stops speaking to people, avoids them, or treats them coldly."
+    },
+    {
+      "id": "resentment_why_6",
+      "type": "introduction",
+      "text": "Even months or years later, he still cannot let go of what happened."
+    },
+    {
+      "id": "resentment_why_7",
+      "type": "introduction",
+      "text": "As a result, his heart is constantly burdened with heaviness, anxiety, and inner pain."
+    },
+    {
+      "id": "resentment_why_8",
+      "type": "introduction",
+      "text": "The second person also experiences hurtful words and people's mistakes."
+    },
+    {
+      "id": "resentment_why_9",
+      "type": "introduction",
+      "text": "However, he tries not to take everything personally."
+    },
+    {
+      "id": "resentment_why_10",
+      "type": "introduction",
+      "text": "He understands that people make mistakes, become tired, lose patience, or sometimes speak without thinking."
+    },
+    {
+      "id": "resentment_why_11",
+      "type": "introduction",
+      "text": "If someone truly hurts him, he prefers to forgive, discuss the matter calmly, or let it go for the sake of Allah."
+    },
+    {
+      "id": "resentment_why_12",
+      "type": "introduction",
+      "text": "He does not allow resentment to control his life."
+    },
+    {
+      "id": "resentment_why_13",
+      "type": "introduction",
+      "text": "Which of these two people will others respect?"
+    },
+    {
+      "id": "resentment_why_14",
+      "type": "introduction",
+      "text": "Which one will Allah love?"
+    },
+    {
+      "id": "resentment_why_15",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "resentment_why_16",
+      "type": "introduction",
+      "text": "The ability to forgive, remain patient, and avoid being overly sensitive is a sign of strong character and mature faith."
+    },
+    {
+      "id": "resentment_why_17",
+      "type": "introduction",
+      "text": "These qualities bring peace to the heart, preserve friendships, strengthen families, and protect the heart from hatred."
+    },
+    {
+      "id": "resentment_why_18",
+      "type": "introduction",
+      "text": "Being easily offended does exactly the opposite."
+    },
+    {
+      "id": "resentment_why_19",
+      "type": "introduction",
+      "text": "It damages relationships, increases conflicts, makes a person unhappy, and robs him of inner peace."
+    },
+    {
+      "id": "resentment_why_20",
+      "type": "introduction",
+      "text": "Very often, a person suffers not because of other people's words, but because he continues to carry those words in his heart for a long time."
+    },
+    {
+      "id": "resentment_why_21",
+      "type": "introduction",
+      "text": "All of the Prophets demonstrated remarkable patience."
+    },
+    {
+      "id": "resentment_why_22",
+      "type": "introduction",
+      "text": "They faced ridicule, insults, and injustice, yet they never allowed resentment to control their actions."
+    },
+    {
+      "id": "resentment_why_23",
+      "type": "introduction",
+      "text": "This was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "resentment_why_24",
+      "type": "introduction",
+      "text": "He endured great hurt, yet he always responded with patience, forgiveness, and noble character."
+    },
+    {
+      "id": "resentment_why_25",
+      "type": "introduction",
+      "text": "That is why Islam teaches a believer to control his emotions, avoid storing resentment in his heart, and strive to keep his heart pure."
+    },
+    {
+      "id": "resentment_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what being easily offended means in Islam;",
+        "the difference between natural emotional pain and excessive sensitivity;",
+        "why constantly holding onto resentment harms the heart;",
+        "the consequences it brings to individuals and society;",
+        "how to develop patience, generosity, and a forgiving character."
+      ]
+    },
+    {
+      "id": "resentment_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "resentment_main_1",
+      "type": "mainText",
+      "text": "Being easily offended is the habit of becoming hurt too easily and holding resentment in the heart for a long time because of other people's words or actions. A believer is patient, looks for excuses for others, lets go of resentment quickly, and chooses forgiveness for the sake of Allah."
+    },
+    {
+      "id": "resentment_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "resentment_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"...Those who restrain their anger and forgive people. Allah loves those who do good.\"\nSurah Aal 'Imran, 3:134."
+    },
+    {
+      "id": "resentment_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah loves those who control their emotions and forgive others. Forgiveness is a sign of strength, not weakness."
+    },
+    {
+      "id": "resentment_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"The recompense of an evil deed is its equivalent. But whoever forgives and makes reconciliation, his reward is with Allah.\"\nSurah Ash-Shura, 42:40."
+    },
+    {
+      "id": "resentment_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nIslam allows a person to defend his rights. However, forgiveness and reconciliation are the better choice when they lead to goodness."
+    },
+    {
+      "id": "resentment_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Let them pardon and overlook. Do you not love that Allah should forgive you?\"\nSurah An-Nur, 24:22."
+    },
+    {
+      "id": "resentment_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nOur desire to receive Allah's forgiveness should encourage us to forgive others."
+    },
+    {
+      "id": "resentment_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "resentment_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"It is not lawful for a Muslim to abandon his brother for more than three days.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6077.\nImam Muslim, Sahih, Hadith No. 2560."
+    },
+    {
+      "id": "resentment_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nIslam does not approve of holding onto resentment and cutting off relationships for a long time. A believer strives to restore peace as soon as possible."
+    },
+    {
+      "id": "resentment_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"The strong person is not the one who overcomes others in wrestling, but the one who controls himself when he is angry.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6114.\nImam Muslim, Sahih, Hadith No. 2609."
+    },
+    {
+      "id": "resentment_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nTrue strength is not responding to every offense, but controlling one's emotions, showing patience, and preserving one's dignity."
+    },
+    {
+      "id": "resentment_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "resentment_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abu Ad-Darda رضي الله عنه said:\n\"The best response to being hurt is forgiveness, and the best response to harshness is gentleness.\"\nSource:\nThis meaning is found in works on Islamic ethics based on the teachings of the righteous predecessors."
+    },
+    {
+      "id": "resentment_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that constantly being offended brings no benefit. Forgiveness purifies the heart and helps preserve brotherhood."
+    },
+    {
+      "id": "resentment_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Abbas رضي الله عنهما said:\n\"Whoever forgives people, Allah will elevate him.\"\nSource:\nThis meaning is mentioned in books on Islamic ethics and is based on numerous Qur'anic verses and authentic hadiths about the virtue of forgiveness."
+    },
+    {
+      "id": "resentment_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nForgiving others does not lower a person's status. On the contrary, it is a sign of nobility and inner strength."
+    },
+    {
+      "id": "resentment_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "resentment_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "resentment_scholars_2",
+      "type": "quote",
+      "text": "\"Forgiving people and abandoning long-lasting hostility are among the finest qualities of a Muslim. This is the path of the Prophets and the righteous.\""
+    },
+    {
+      "id": "resentment_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Riyad As-Salihin* and *Sharh Sahih Muslim*."
+    },
+    {
+      "id": "resentment_scholars_4",
+      "type": "mainText",
+      "text": "These words show that a Muslim should not make being easily offended part of his character."
+    },
+    {
+      "id": "resentment_scholars_5",
+      "type": "mainText",
+      "text": "He strives to cleanse his heart from resentment as quickly as possible."
+    },
+    {
+      "id": "resentment_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "resentment_scholars_7",
+      "type": "quote",
+      "text": "\"There is no punishment for the heart more severe than constant resentment, hatred, and the desire for revenge. These destroy a person's inner peace before they ever harm anyone else.\""
+    },
+    {
+      "id": "resentment_scholars_8",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about the diseases of the heart and the purification of the soul."
+    },
+    {
+      "id": "resentment_scholars_9",
+      "type": "mainText",
+      "text": "These words remind us that the person who carries resentment for a long time is the one who suffers the most."
+    },
+    {
+      "id": "resentment_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "resentment_simple_1",
+      "type": "mainText",
+      "text": "Being easily offended is the habit of taking other people's words and actions too personally, holding onto hurt feelings for a long time, and allowing those feelings to control one's emotions and relationships."
+    },
+    {
+      "id": "resentment_simple_2",
+      "type": "mainText",
+      "text": "Not every feeling of hurt is sinful."
+    },
+    {
+      "id": "resentment_simple_3",
+      "type": "mainText",
+      "text": "A person may naturally feel pain after being treated unfairly."
+    },
+    {
+      "id": "resentment_simple_4",
+      "type": "mainText",
+      "text": "The danger begins when that pain turns into lasting resentment, hatred, a desire for revenge, or a prolonged break in relationships."
+    },
+    {
+      "id": "resentment_simple_5",
+      "type": "mainText",
+      "text": "Being easily offended often leads to other sins, such as:"
+    },
+    {
+      "id": "resentment_simple_6",
+      "type": "mainText",
+      "text": "long-lasting hostility;"
+    },
+    {
+      "id": "resentment_simple_7",
+      "type": "mainText",
+      "text": "refusing to speak to someone;"
+    },
+    {
+      "id": "resentment_simple_8",
+      "type": "mainText",
+      "text": "hatred;"
+    },
+    {
+      "id": "resentment_simple_9",
+      "type": "mainText",
+      "text": "backbiting;"
+    },
+    {
+      "id": "resentment_simple_10",
+      "type": "mainText",
+      "text": "revenge;"
+    },
+    {
+      "id": "resentment_simple_11",
+      "type": "mainText",
+      "text": "destroying families and friendships."
+    },
+    {
+      "id": "resentment_simple_12",
+      "type": "mainText",
+      "text": "It may appear in different forms:"
+    },
+    {
+      "id": "resentment_simple_13",
+      "type": "mainText",
+      "text": "constantly remembering old hurts;"
+    },
+    {
+      "id": "resentment_simple_14",
+      "type": "mainText",
+      "text": "taking every criticism too personally;"
+    },
+    {
+      "id": "resentment_simple_15",
+      "type": "mainText",
+      "text": "expecting disrespect from others;"
+    },
+    {
+      "id": "resentment_simple_16",
+      "type": "mainText",
+      "text": "refusing to forgive;"
+    },
+    {
+      "id": "resentment_simple_17",
+      "type": "mainText",
+      "text": "wanting to punish the one who caused the hurt;"
+    },
+    {
+      "id": "resentment_simple_18",
+      "type": "mainText",
+      "text": "ending relationships without a valid reason."
+    },
+    {
+      "id": "resentment_simple_19",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "resentment_simple_20",
+      "type": "mainText",
+      "text": "practices patience;"
+    },
+    {
+      "id": "resentment_simple_21",
+      "type": "mainText",
+      "text": "is not quick to become offended;"
+    },
+    {
+      "id": "resentment_simple_22",
+      "type": "mainText",
+      "text": "tries to understand other people;"
+    },
+    {
+      "id": "resentment_simple_23",
+      "type": "mainText",
+      "text": "lets go of resentment quickly;"
+    },
+    {
+      "id": "resentment_simple_24",
+      "type": "mainText",
+      "text": "strives for reconciliation;"
+    },
+    {
+      "id": "resentment_simple_25",
+      "type": "mainText",
+      "text": "remembers that forgiving for the sake of Allah brings a great reward."
+    },
+    {
+      "id": "resentment_simple_26",
+      "type": "mainText",
+      "text": "Forgiveness frees the heart."
+    },
+    {
+      "id": "resentment_simple_27",
+      "type": "mainText",
+      "text": "Resentment makes it heavy."
+    },
+    {
+      "id": "resentment_simple_28",
+      "type": "mainText",
+      "text": "Imagine a person carrying a heavy stone in a backpack every day."
+    },
+    {
+      "id": "resentment_simple_29",
+      "type": "mainText",
+      "text": "With every step, walking becomes more difficult."
+    },
+    {
+      "id": "resentment_simple_30",
+      "type": "mainText",
+      "text": "The moment he puts the stone down, the journey becomes much easier."
+    },
+    {
+      "id": "resentment_simple_31",
+      "type": "mainText",
+      "text": "Resentment is like that heavy stone."
+    },
+    {
+      "id": "resentment_simple_32",
+      "type": "mainText",
+      "text": "As long as a person carries it in his heart, it weighs him down."
+    },
+    {
+      "id": "resentment_simple_33",
+      "type": "mainText",
+      "text": "But when he sincerely forgives for the sake of Allah, his heart becomes lighter and more peaceful."
+    },
+    {
+      "id": "resentment_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "resentment_life_examples",
+      "type": "list",
+      "items": [
+        "The moment he puts the stone down, the journey becomes much easier.",
+        "As long as a person carries it in his heart, it weighs him down.",
+        "But when he sincerely forgives for the sake of Allah, his heart becomes lighter and more peaceful."
+      ]
+    },
+    {
+      "id": "resentment_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "resentment_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"If I forgive, people will think I'm weak.\" No. In Islam, forgiveness is a sign of strength, not weakness. Only a truly strong person can overcome his own ego."
+    },
+    {
+      "id": "resentment_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"I'll never forget what he did.\" Remembering what happened is not a sin. However, holding onto resentment and hatred for years is harmful to the heart."
+    },
+    {
+      "id": "resentment_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"He has to apologize first.\" If a person repents and apologizes, that is good. But even if he does not, a Muslim may still forgive for the sake of Allah and refuse to carry resentment in his heart."
+    },
+    {
+      "id": "resentment_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"I haven't spoken to him for years, and that's normal.\" No. Islam forbids Muslims from cutting off relations for a long time without a valid reason. A believer seeks reconciliation whenever the opportunity arises."
+    },
+    {
+      "id": "resentment_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "resentment_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Am I easily offended by what people say?",
+        "Do I hold onto old resentments for a long time?",
+        "Do I try to find good excuses for other people's actions?",
+        "Am I willing to take the first step toward reconciliation?",
+        "Do I forgive others as I hope Allah will forgive me?"
+      ]
+    },
+    {
+      "id": "resentment_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "resentment_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "If someone hurts you, do not respond immediately. First calm yourself and consider whether there might be another explanation for that person's behavior.",
+        "Make du'a for the person who hurt you. Ask Allah to guide him and to cleanse your own heart from resentment.",
+        "Every evening, write in the app one situation in which you managed to control your resentment, forgive someone, or refrain from responding in the same hurtful way."
+      ]
+    },
+    {
+      "id": "resentment_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "resentment_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Being easily offended is the habit of becoming hurt too easily and holding onto resentment for a long time.",
+        "Islam calls believers to patience, forgiveness, and reconciliation.",
+        "Forgiveness is a sign of inner strength, not weakness.",
+        "Long-lasting resentment damages both the heart and human relationships.",
+        "The Messenger of Allah ﷺ showed nobility even toward those who harmed him and instructed Muslims not to sever relationships for long periods.",
+        "The more a person purifies his heart from resentment for the sake of Allah, the more peaceful his heart becomes, the stronger his relationships grow, and the closer he comes to the mercy, forgiveness, and pleasure of his Lord."
+      ]
+    }
+  ]
+}

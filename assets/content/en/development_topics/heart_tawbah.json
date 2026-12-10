@@ -1,0 +1,497 @@
+{
+  "lessonId": "topic_heart_tawbah",
+  "title": "Tawbah: Returning to Allah",
+  "subtitle": "Tawbah is sincere return to Allah—a door that remains open until death.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "At-Tahrim 66:8; Al-Baqarah 2:222; Az-Zumar 39:53",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari, Sahih Muslim, Sunan Abu Dawud, Sunan at-Tirmidhi",
+      "reference": "Al-Bukhari 6308, 6309; Muslim 2747, 2749; Abu Dawud 1521; At-Tirmidhi 406",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "An-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "tawbah_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "tawbah_why_1",
+      "type": "introduction",
+      "text": "Every human being makes mistakes."
+    },
+    {
+      "id": "tawbah_why_2",
+      "type": "introduction",
+      "text": "After the prophets, there is no person who has lived a life completely free from sin."
+    },
+    {
+      "id": "tawbah_why_3",
+      "type": "introduction",
+      "text": "Some people sin with their words."
+    },
+    {
+      "id": "tawbah_why_4",
+      "type": "introduction",
+      "text": "Others with their actions."
+    },
+    {
+      "id": "tawbah_why_5",
+      "type": "introduction",
+      "text": "Still others with their hearts, allowing envy, arrogance, hatred, or evil thoughts to settle within them."
+    },
+    {
+      "id": "tawbah_why_6",
+      "type": "introduction",
+      "text": "Yet Islam does not leave a person alone with his sins."
+    },
+    {
+      "id": "tawbah_why_7",
+      "type": "introduction",
+      "text": "Allah has opened a door for His servants that remains open until the moment of death."
+    },
+    {
+      "id": "tawbah_why_8",
+      "type": "introduction",
+      "text": "This door is called tawbah—a sincere return to Allah."
+    },
+    {
+      "id": "tawbah_why_9",
+      "type": "introduction",
+      "text": "It does not matter how many sins a person has committed."
+    },
+    {
+      "id": "tawbah_why_10",
+      "type": "introduction",
+      "text": "It does not matter how far he has drifted from his Lord."
+    },
+    {
+      "id": "tawbah_why_11",
+      "type": "introduction",
+      "text": "As long as a person is alive and sincerely repents, the path back to Allah remains open."
+    },
+    {
+      "id": "tawbah_why_12",
+      "type": "introduction",
+      "text": "For this reason, tawbah is not merely feeling sorry for the past."
+    },
+    {
+      "id": "tawbah_why_13",
+      "type": "introduction",
+      "text": "It is the beginning of a new life."
+    },
+    {
+      "id": "tawbah_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what tawbah truly is;",
+        "why Allah loves those who repent;",
+        "the conditions of sincere repentance;",
+        "the common mistakes people make when repenting;",
+        "how to make tawbah a permanent part of your daily life.",
+        "________________________________________"
+      ]
+    },
+    {
+      "id": "tawbah_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "tawbah_main_1",
+      "type": "mainText",
+      "text": "Tawbah is a sincere return to Allah through regretting one's sin, abandoning it, firmly resolving never to return to it, and striving to correct any harm that was caused."
+    },
+    {
+      "id": "tawbah_main_2",
+      "type": "mainText",
+      "text": "Sincere tawbah purifies the heart, erases sins, and brings a person closer to his Lord."
+    },
+    {
+      "id": "tawbah_main_3",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "tawbah_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "tawbah_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! Turn to Allah in sincere repentance.\"\nSurah At-Tahrim, 66:8."
+    },
+    {
+      "id": "tawbah_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah is addressing the believers, not the disbelievers. This shows that even a believer is in constant need of repentance. Tawbah is not a one-time event but an essential part of every Muslim's life. ________________________________________"
+    },
+    {
+      "id": "tawbah_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, Allah loves those who constantly repent and He loves those who purify themselves.\"\nSurah Al-Baqarah, 2:222."
+    },
+    {
+      "id": "tawbah_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe love of Allah is the greatest reward a believer can receive. This verse demonstrates Allah's immense mercy. He does not merely accept the repentance of His servants—He loves those who continually return to Him. Therefore, sin should never lead a person to despair. Instead, it should lead him to sincere repentance. ________________________________________"
+    },
+    {
+      "id": "tawbah_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Say: 'O My servants who have wronged themselves! Do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Truly, He is the Most Forgiving, the Most Merciful.'\"\nSurah Az-Zumar, 39:53."
+    },
+    {
+      "id": "tawbah_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThis is one of the most hope-giving verses in the entire Qur'an. No matter how great a person's sins may be, Allah's mercy is greater. The only thing a person must never do is lose hope in Allah's mercy and refuse to return to Him. ________________________________________"
+    },
+    {
+      "id": "tawbah_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "tawbah_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Anas ibn Malik رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Allah rejoices more over the repentance of His servant than a man who loses his camel in a barren desert and then unexpectedly finds it again.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6309.\nImam Muslim, Sahih, Hadith No. 2747."
+    },
+    {
+      "id": "tawbah_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThis hadith illustrates the immense mercy of Allah. Allah does not reject the servant who returns to Him. Rather, He loves it when His servant sincerely repents and returns to the straight path. ________________________________________"
+    },
+    {
+      "id": "tawbah_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurayrah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"By Him in Whose Hand is my soul! If you were not to commit sins, Allah would replace you with people who would commit sins, then seek Allah's forgiveness, and He would forgive them.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2749."
+    },
+    {
+      "id": "tawbah_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nIslam does not teach that a human being must be completely free from sin. Islam teaches that after every sin, a person should return to Allah. A person's true greatness is not found in never making mistakes, but in sincerely repenting and striving to correct himself."
+    },
+    {
+      "id": "tawbah_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "tawbah_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nHe said:\n\"A believer sees his sins as though he were sitting at the foot of a mountain, fearing that it might fall upon him. A wicked person, however, sees his sins like a fly that passes by his nose, and he simply brushes it away.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6308."
+    },
+    {
+      "id": "tawbah_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this narration?\n\nThe stronger a person's faith becomes, the more seriously he takes even his smallest sins. He does not justify himself, nor does he become accustomed to disobeying Allah. This attitude constantly motivates a believer to repent and to purify his heart. ________________________________________"
+    },
+    {
+      "id": "tawbah_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Bakr As-Siddiq رضي الله عنه\nHe said:\n\"There is no person who commits a sin, then performs ablution, prays two rak'ahs, and asks Allah for forgiveness, except that Allah will forgive him.\"\nThen he recited the words of Allah:\n\"And those who, when they commit an immoral deed or wrong themselves, remember Allah and seek forgiveness for their sins...\"\nSurah Aal 'Imran, 3:135.\nNarrated by:\nImam Abu Dawud, Sunan, Hadith No. 1521.\nImam At-Tirmidhi, Sunan, Hadith No. 406.\nThe hadith has been authenticated by a number of scholars."
+    },
+    {
+      "id": "tawbah_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this narration?\n\nRepentance should never be delayed after committing a sin. The best response is to immediately return to Allah through ablution, prayer, and sincere supplication for forgiveness. ________________________________________"
+    },
+    {
+      "id": "tawbah_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "tawbah_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "tawbah_scholars_2",
+      "type": "quote",
+      "text": "\"The scholars unanimously agreed that repentance is obligatory after every sin. If the sin concerns only the relationship between the servant and Allah, then three conditions are required for sincere repentance: abandoning the sin, regretting having committed it, and firmly resolving never to return to it. If the sin involves the rights of another person, then those rights must also be restored or forgiveness must be sought from the one who was wronged.\""
+    },
+    {
+      "id": "tawbah_scholars_3",
+      "type": "importantNote",
+      "text": "Source: Riyadh As-Salihin, Chapter: Repentance."
+    },
+    {
+      "id": "tawbah_scholars_4",
+      "type": "mainText",
+      "text": "These conditions form the foundation of genuine tawbah and have been accepted by the scholars of Ahl as-Sunnah."
+    },
+    {
+      "id": "tawbah_scholars_5",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "tawbah_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "tawbah_scholars_7",
+      "type": "quote",
+      "text": "\"Repentance is the beginning of the journey, the middle of the journey, and the end of the journey. A servant of Allah will never cease to need repentance until the day he dies.\""
+    },
+    {
+      "id": "tawbah_scholars_8",
+      "type": "importantNote",
+      "text": "Source: Madarij As-Salikin."
+    },
+    {
+      "id": "tawbah_scholars_9",
+      "type": "mainText",
+      "text": "This means that repentance is not only for those who commit major sins."
+    },
+    {
+      "id": "tawbah_scholars_10",
+      "type": "mainText",
+      "text": "Even the most righteous people constantly returned to Allah in repentance."
+    },
+    {
+      "id": "tawbah_scholars_11",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "tawbah_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "tawbah_simple_1",
+      "type": "mainText",
+      "text": "The word tawbah (التوبة) comes from the Arabic root ت و ب, which means:"
+    },
+    {
+      "id": "tawbah_simple_2",
+      "type": "mainText",
+      "text": "to return;"
+    },
+    {
+      "id": "tawbah_simple_3",
+      "type": "mainText",
+      "text": "to turn back;"
+    },
+    {
+      "id": "tawbah_simple_4",
+      "type": "mainText",
+      "text": "to come back after having gone away."
+    },
+    {
+      "id": "tawbah_simple_5",
+      "type": "mainText",
+      "text": "Therefore, tawbah is not simply saying,"
+    },
+    {
+      "id": "tawbah_simple_6",
+      "type": "mainText",
+      "text": "\"I repent.\""
+    },
+    {
+      "id": "tawbah_simple_7",
+      "type": "mainText",
+      "text": "True tawbah means leaving the path of sin and returning to the path of obedience to Allah."
+    },
+    {
+      "id": "tawbah_simple_8",
+      "type": "mainText",
+      "text": "This return begins in the heart."
+    },
+    {
+      "id": "tawbah_simple_9",
+      "type": "mainText",
+      "text": "Then it becomes visible through a person's words, actions, and the way he lives."
+    },
+    {
+      "id": "tawbah_simple_10",
+      "type": "mainText",
+      "text": "Every sincere act of repentance brings a person closer to Allah."
+    },
+    {
+      "id": "tawbah_simple_11",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "tawbah_simple_12",
+      "type": "mainText",
+      "text": "Imagine a traveler on his way home."
+    },
+    {
+      "id": "tawbah_simple_13",
+      "type": "mainText",
+      "text": "Along the road, he accidentally takes the wrong path."
+    },
+    {
+      "id": "tawbah_simple_14",
+      "type": "mainText",
+      "text": "What would be the wise decision?"
+    },
+    {
+      "id": "tawbah_simple_15",
+      "type": "mainText",
+      "text": "Should he continue walking in the wrong direction simply because he has already walked a long distance?"
+    },
+    {
+      "id": "tawbah_simple_16",
+      "type": "mainText",
+      "text": "Or should he stop immediately, turn back, and return to the correct path?"
+    },
+    {
+      "id": "tawbah_simple_17",
+      "type": "mainText",
+      "text": "Every sensible person would choose the second option."
+    },
+    {
+      "id": "tawbah_simple_18",
+      "type": "mainText",
+      "text": "Tawbah is exactly like that."
+    },
+    {
+      "id": "tawbah_simple_19",
+      "type": "mainText",
+      "text": "Sin is a departure from the path that leads to Allah."
+    },
+    {
+      "id": "tawbah_simple_20",
+      "type": "mainText",
+      "text": "Repentance is the decision to stop moving away and begin returning to Him."
+    },
+    {
+      "id": "tawbah_simple_21",
+      "type": "mainText",
+      "text": "Therefore, tawbah is not a sign of weakness."
+    },
+    {
+      "id": "tawbah_simple_22",
+      "type": "mainText",
+      "text": "Rather, it is a sign of a living heart that refuses to remain distant from its Lord."
+    },
+    {
+      "id": "tawbah_simple_23",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "tawbah_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "tawbah_life_examples",
+      "type": "list",
+      "items": [
+        "Along the road, he accidentally takes the wrong path.",
+        "Every sensible person would choose the second option.",
+        "Sin is a departure from the path that leads to Allah."
+      ]
+    },
+    {
+      "id": "tawbah_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "tawbah_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"I'm still young. I'll repent later.\" No. No one knows how much time remains before death. Delaying repentance is one of Satan's most dangerous deceptions. ________________________________________"
+    },
+    {
+      "id": "tawbah_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"My sins are too great. Allah will never forgive me.\" No. Allah's mercy is greater than every sin, provided that a person sincerely repents. ________________________________________"
+    },
+    {
+      "id": "tawbah_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"I've repented many times, but I keep falling into the same sin.\" This is not a reason to stop repenting. Every time a person sincerely returns to Allah, he should repent again. ________________________________________"
+    },
+    {
+      "id": "tawbah_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"It is enough just to say, 'Astaghfirullah,' and my repentance is complete.\" Not always. If a person knowingly continues committing the same sin without any intention of abandoning it, this cannot be considered complete and sincere repentance. ________________________________________"
+    },
+    {
+      "id": "tawbah_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "tawbah_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Is there a sin that I continue postponing giving up?",
+        "Do I truly feel regret after disobeying Allah?",
+        "If today were my last day, with which sins would I stand before Allah?",
+        "Do I genuinely believe in Allah's limitless mercy?",
+        "What is preventing me from beginning a new life today?",
+        "________________________________________"
+      ]
+    },
+    {
+      "id": "tawbah_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "tawbah_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "After Maghrib or 'Isha prayer, spend five minutes making sincere tawbah.",
+        "Repeat at least one hundred times: \"Astaghfirullaha wa atubu ilayh.\" \"I seek Allah's forgiveness and I repent to Him.\"",
+        "Choose one recurring sin and consciously struggle against it throughout the week. Record your daily progress in the app each evening. ________________________________________"
+      ]
+    },
+    {
+      "id": "tawbah_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "tawbah_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Tawbah is a sincere return to Allah.",
+        "Allah loves those who continually repent.",
+        "Genuine repentance requires abandoning the sin, regretting it, and firmly resolving never to return to it.",
+        "If the rights of other people have been violated, they must be restored or forgiveness must be sought.",
+        "Never lose hope in Allah's mercy.",
+        "Every sincere act of repentance purifies the heart, brings a person closer to Allah, and marks the beginning of a new and more righteous life."
+      ]
+    }
+  ]
+}

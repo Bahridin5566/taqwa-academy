@@ -1,0 +1,14 @@
+{
+  "id": "evening_creation_protection",
+  "status": "available",
+  "source": "Хадис, ат-Тирмизи, № 3604b",
+  "notes": "Читайте это поминание вечером три раза.",
+  "repeat": 3,
+  "entries": [
+    {
+      "arabic": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+      "transliteration": "A‘udhu bikalimatillahit-tammati min sharri ma khalaq.",
+      "translation": "Прибегаю к защите совершенных слов Аллаха от зла всего, что Он сотворил."
+    }
+  ]
+}

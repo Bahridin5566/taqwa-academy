@@ -1,0 +1,14 @@
+{
+  "id": "placing_deceased_in_grave",
+  "status": "available",
+  "source": "Hadith, Abu Dawud; variants also transmitted in Ahmad, al-Tirmidhi and Ibn Majah; sahih",
+  "notes": "Recite by those directly placing the deceased into the grave. Authentic variants with `عَلَى مِلَّةِ رَسُولِ اللَّهِ` also exist; do not merge different wordings into one card.",
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ، وَعَلَى سُنَّةِ رَسُولِ اللَّهِ",
+      "transliteration": "Bismillahi, wa ‘ala sunnati Rasulillah.",
+      "translation": "In the Name of Allah and according to the Sunnah of the Messenger of Allah."
+    }
+  ],
+  "repeat": 1
+}

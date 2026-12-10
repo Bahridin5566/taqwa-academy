@@ -1,0 +1,351 @@
+{
+  "lessonId": "topic_life_delayed_wages",
+  "title": "Delaying Wages",
+  "subtitle": "Some people consider delayed wages to be a normal part of doing business. Others demand the immediate fulfillment of every obligation without taking actual circumstances into account.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_delayed_wages_1",
+      "type": "section",
+      "title": "Delaying Wages"
+    },
+    {
+      "id": "life_delayed_wages_2",
+      "type": "mainText",
+      "text": "In Islam, wages become the employee's right once the agreed payment date established by a lawful contract has arrived. Unjustified delay in payment contradicts justice, destroys trust between people, and may cause serious harm to an employee's family. At the same time, Islam distinguishes between deliberately delaying payment despite having the ability to pay and a situation in which an employer is genuinely facing severe financial hardship. Therefore, every case requires honesty, adherence to the agreement, and a sincere effort to reach a just solution."
+    },
+    {
+      "id": "life_delayed_wages_3",
+      "type": "mainText",
+      "text": "The problem arises when an employer delays paying wages without a valid reason, conceals the true situation, breaks promises, or forces employees to wait continually for the payments that are rightfully due to them. Sometimes the reason is the genuine insolvency of the business. In such a case, one injustice should not be replaced with another: the situation should be explained openly, the agreement should be honored, lawful solutions should be sought, and people's rights should be violated as little as possible."
+    },
+    {
+      "id": "life_delayed_wages_4",
+      "type": "mainText",
+      "text": "The solution is for the payment terms and deadlines to be agreed upon in advance and observed honestly. If financial difficulties arise, both parties should engage in open dialogue, fulfill their responsibilities conscientiously, and strive for a fair resolution within the framework of the agreement and the law."
+    },
+    {
+      "id": "life_delayed_wages_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_delayed_wages_6",
+      "type": "introduction",
+      "text": "Some people consider delayed wages to be a normal part of doing business. Others demand the immediate fulfillment of every obligation without taking actual circumstances into account."
+    },
+    {
+      "id": "life_delayed_wages_7",
+      "type": "introduction",
+      "text": "Islam teaches justice. An employer is obligated to fulfill their obligations on time, and if genuine insolvency occurs, they have no right to deceive employees or conceal the situation. The employee, in turn, should not resort to unjust actions, breach the agreement, or unlawfully take another person's property."
+    },
+    {
+      "id": "life_delayed_wages_8",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_delayed_wages_9",
+      "type": "mainText",
+      "text": "Paying wages on time is part of fulfilling a trust, honoring agreements, and acting justly before Allah."
+    },
+    {
+      "id": "life_delayed_wages_10",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_delayed_wages_11",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“O you who have believed, fulfill your contracts.”\nSurah Al-Ma'idah, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_delayed_wages_12",
+      "type": "mainText",
+      "text": "This verse establishes the general principle that agreements must be fulfilled, including the lawful terms governing the payment of wages."
+    },
+    {
+      "id": "life_delayed_wages_13",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“Indeed, Allah commands you to render trusts to whom they are due and, when you judge between people, to judge with justice.”\nSurah An-Nisa', 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_delayed_wages_14",
+      "type": "mainText",
+      "text": "This verse reminds us that the rights of employees are among the obligations that must be fulfilled with justice."
+    },
+    {
+      "id": "life_delayed_wages_15",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“And if the debtor is in hardship, then grant them time until ease comes.”\nSurah Al-Baqarah, 2:280.",
+      "_closed": true
+    },
+    {
+      "id": "life_delayed_wages_16",
+      "type": "mainText",
+      "text": "Although this verse speaks about debt, it establishes the general principle of showing mercy when there is a confirmed inability to fulfill a financial obligation on time."
+    },
+    {
+      "id": "life_delayed_wages_17",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_delayed_wages_18",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayrah رضي الله عنه reported that the Prophet ﷺ said:\n“A wealthy person who delays the repayment of a debt commits injustice.”\nSahih al-Bukhari (2400); Sahih Muslim (1564).",
+      "_closed": true
+    },
+    {
+      "id": "life_delayed_wages_19",
+      "type": "mainText",
+      "text": "The scholars explained that this hadith establishes the general prohibition against unjustifiably delaying the fulfillment of financial obligations when one has the ability to fulfill them."
+    },
+    {
+      "id": "life_delayed_wages_20",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Umar رضي الله عنه also reported that the Messenger of Allah ﷺ said:\n“Each of you is a shepherd, and each of you is responsible for his flock...”\nSahih al-Bukhari (7138); Sahih Muslim (1829).",
+      "_closed": true
+    },
+    {
+      "id": "life_delayed_wages_21",
+      "type": "mainText",
+      "text": "An employer is accountable before Allah for treating those under their responsibility with justice."
+    },
+    {
+      "id": "life_delayed_wages_22",
+      "type": "mainText",
+      "text": "Questions concerning delayed wages, an employer's insolvency, changes to the terms of an agreement, compensation, bankruptcy, labour law, and the judicial protection of rights depend on the specific circumstances of each case. In complex situations, one should consult a trustworthy and knowledgeable scholar as well as an appropriately qualified labour law specialist."
+    },
+    {
+      "id": "life_delayed_wages_23",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_delayed_wages_24",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that fulfilling financial obligations is part of God-consciousness and justice. Therefore, they understood the hadith prohibiting the delay of debt repayment as a serious warning against violating people's rights when one has the ability to fulfill an obligation."
+    },
+    {
+      "id": "life_delayed_wages_25",
+      "type": "mainText",
+      "text": "Abu Hurayrah رضي الله عنه narrated that the Prophet ﷺ said:"
+    },
+    {
+      "id": "life_delayed_wages_26",
+      "type": "mainText",
+      "text": "“A wealthy person who delays the repayment of a debt commits injustice.”"
+    },
+    {
+      "id": "life_delayed_wages_27",
+      "type": "mainText",
+      "text": "Sahih al-Bukhari (2400); Sahih Muslim (1564)."
+    },
+    {
+      "id": "life_delayed_wages_28",
+      "type": "mainText",
+      "text": "They also understood that every leader is responsible for those under their care."
+    },
+    {
+      "id": "life_delayed_wages_29",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_delayed_wages_30",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith about delaying the repayment of a debt, explained that when a person has the ability to fulfill an obligation, delaying it is prohibited. See: Sharh Sahih Muslim, commentary on Hadith no. 1564."
+    },
+    {
+      "id": "life_delayed_wages_31",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, in Fath al-Bari, commenting on Hadith no. 2400, likewise explained that it refers to the unjustified delay of a person who is capable of fulfilling their obligation."
+    },
+    {
+      "id": "life_delayed_wages_32",
+      "type": "mainText",
+      "text": "Accordingly, if an employer is genuinely able to pay wages, an unjustified delay is an act of injustice. However, if there is objectively no possibility of making payment on time, one should act honestly, openly, and within the framework of the agreement and the law."
+    },
+    {
+      "id": "life_delayed_wages_33",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_delayed_wages_34",
+      "type": "mainText",
+      "text": "Two managers encountered financial difficulties."
+    },
+    {
+      "id": "life_delayed_wages_35",
+      "type": "mainText",
+      "text": "The first immediately informs the employees about the situation, demonstrates a commitment to fulfilling the company's obligations, seeks a lawful solution, and does not make false promises."
+    },
+    {
+      "id": "life_delayed_wages_36",
+      "type": "mainText",
+      "text": "The second conceals the problem and continues promising that payment will be made soon, even though no real action is being taken."
+    },
+    {
+      "id": "life_delayed_wages_37",
+      "type": "mainText",
+      "text": "Both are facing difficulties, but only one preserves trust and strives for justice."
+    },
+    {
+      "id": "life_delayed_wages_38",
+      "type": "section",
+      "title": "Practical examples"
+    },
+    {
+      "id": "life_delayed_wages_39",
+      "type": "mainText",
+      "text": "An employer informs employees in advance about temporary financial difficulties and discusses a possible payment schedule."
+    },
+    {
+      "id": "life_delayed_wages_40",
+      "type": "mainText",
+      "text": "An employee calmly seeks to understand the reasons for the delay and first tries to resolve the matter peacefully."
+    },
+    {
+      "id": "life_delayed_wages_41",
+      "type": "mainText",
+      "text": "If the agreement allows payment deadlines to be changed lawfully by mutual consent, the changes are documented properly."
+    },
+    {
+      "id": "life_delayed_wages_42",
+      "type": "mainText",
+      "text": "If the dispute cannot be resolved, both parties use the legal means available to protect their rights."
+    },
+    {
+      "id": "life_delayed_wages_43",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_delayed_wages_44",
+      "type": "commonMistake",
+      "text": "Delaying wages despite having the funds to pay."
+    },
+    {
+      "id": "life_delayed_wages_45",
+      "type": "commonMistake",
+      "text": "Making false promises about payment dates."
+    },
+    {
+      "id": "life_delayed_wages_46",
+      "type": "commonMistake",
+      "text": "Concealing the true financial situation."
+    },
+    {
+      "id": "life_delayed_wages_47",
+      "type": "commonMistake",
+      "text": "Unilaterally withholding the employer's property to recover unpaid wages."
+    },
+    {
+      "id": "life_delayed_wages_48",
+      "type": "commonMistake",
+      "text": "Ignoring the terms of the agreement and the requirements of the law."
+    },
+    {
+      "id": "life_delayed_wages_49",
+      "type": "commonMistake",
+      "text": "Issuing categorical religious or legal judgments without sufficient knowledge."
+    },
+    {
+      "id": "life_delayed_wages_50",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_delayed_wages_51",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I respect the property rights of others?",
+        "Do I fulfill my financial obligations honestly?",
+        "Do I justify injustice by appealing to circumstances?",
+        "Do I strive to find a lawful and just solution?",
+        "Do I consult knowledgeable people when complex issues arise?"
+      ]
+    },
+    {
+      "id": "life_delayed_wages_52",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_delayed_wages_53",
+      "type": "mainText",
+      "text": "✔ Check whether the payment deadlines specified in the agreement are being observed."
+    },
+    {
+      "id": "life_delayed_wages_54",
+      "type": "mainText",
+      "text": "✔ If financial difficulties arise, discuss them honestly with the other party."
+    },
+    {
+      "id": "life_delayed_wages_55",
+      "type": "mainText",
+      "text": "✔ Do not make promises that you cannot fulfill."
+    },
+    {
+      "id": "life_delayed_wages_56",
+      "type": "mainText",
+      "text": "✔ If the matter cannot be resolved, use the procedures provided by the agreement and the law to settle the dispute."
+    },
+    {
+      "id": "life_delayed_wages_57",
+      "type": "mainText",
+      "text": "✔ Ask Allah to grant you honesty, justice, wisdom, and barakah in your livelihood."
+    },
+    {
+      "id": "life_delayed_wages_58",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_delayed_wages_59",
+      "type": "summary",
+      "title": "Brief conclusion",
+      "text": "Remember:",
+      "items": [
+        "Unjustified delays in paying wages are contrary to justice.",
+        "Genuine insolvency requires honesty, openness, and the search for a lawful solution—not deception.",
+        "Honoring agreements strengthens trust between people.",
+        "Both the employer and the employee are obligated to respect one another's rights.",
+        "Complex issues concerning delayed wages, compensation, amendments to agreements, insolvency, bankruptcy, and labour law require consultation with a trustworthy and knowledgeable scholar as well as an appropriately qualified labour law specialist."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,625 @@
+{
+  "lessonId": "topic_character_accepting_criticism",
+  "title": "Чӣ гуна танқидро қабул кунем",
+  "subtitle": "Дуруст қабул кардани танқид — ин бо оромӣ гӯш кардани эродҳо, ҷустуҷӯи ҳақиқат ва ислоҳи хатоҳо мебошад; мӯъмин нагузорад, ки ғурур пешрафтро боздорад.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Furqan 25:73; Az-Zariyat 51:55; Az-Zumar 39:18",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim",
+      "reference": "Muslim 91; Muslim 49",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; ash-Shafii",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "accepting_criticism_section_why",
+      "type": "section",
+      "title": "Чаро омӯхтани ин мавзӯъ муҳим аст?"
+    },
+    {
+      "id": "accepting_criticism_why_1",
+      "type": "introduction",
+      "text": "Ду нафарро тасаввур кунед."
+    },
+    {
+      "id": "accepting_criticism_why_2",
+      "type": "introduction",
+      "text": "Нафари аввал ҳар гуна танқидро бисёр вазнин қабул мекунад."
+    },
+    {
+      "id": "accepting_criticism_why_3",
+      "type": "introduction",
+      "text": "Ҳамин ки касе ба хатояш ишора кунад, ӯ фавран худро сафед карданро оғоз мекунад."
+    },
+    {
+      "id": "accepting_criticism_why_4",
+      "type": "introduction",
+      "text": "Ӯ сухани ҳамсуҳбатро мебурад, асабонӣ мешавад, мекӯшад дар ҷавоб хатои дигареро ёбад ва гумон мекунад, ки мехоҳанд ӯро таҳқир кунанд."
+    },
+    {
+      "id": "accepting_criticism_why_5",
+      "type": "introduction",
+      "text": "Ҳатто агар эрод дуруст бошад ҳам, ӯ онро қабул кардан намехоҳад."
+    },
+    {
+      "id": "accepting_criticism_why_6",
+      "type": "introduction",
+      "text": "Дар натиҷа ҳамон хатоҳоро боз ва боз такрор мекунад."
+    },
+    {
+      "id": "accepting_criticism_why_7",
+      "type": "introduction",
+      "text": "Нафари дигар низ шунидани эродро дӯст намедорад."
+    },
+    {
+      "id": "accepting_criticism_why_8",
+      "type": "introduction",
+      "text": "Аммо ӯ худро идора карда метавонад."
+    },
+    {
+      "id": "accepting_criticism_why_9",
+      "type": "introduction",
+      "text": "Аввал оромона гӯш мекунад."
+    },
+    {
+      "id": "accepting_criticism_why_10",
+      "type": "introduction",
+      "text": "Баъд дар бораи гуфтаҳо андеша мекунад."
+    },
+    {
+      "id": "accepting_criticism_why_11",
+      "type": "introduction",
+      "text": "Агар танқид ҳақ бошад, ба он шахс ташаккур мегӯяд ва мекӯшад худро ислоҳ кунад."
+    },
+    {
+      "id": "accepting_criticism_why_12",
+      "type": "introduction",
+      "text": "Агар танқид беадолатона бошад, ӯ бо дағалӣ ҷавоб намедиҳад, балки оромӣ ва обрӯи худро нигоҳ медорад."
+    },
+    {
+      "id": "accepting_criticism_why_13",
+      "type": "introduction",
+      "text": "Бо гузашти вақт чунин инсон боҳикматтар, ботаҷрибатар ва қавитар мегардад."
+    },
+    {
+      "id": "accepting_criticism_why_14",
+      "type": "introduction",
+      "text": "Кадоме аз онҳо зудтар рушд мекунад?"
+    },
+    {
+      "id": "accepting_criticism_why_15",
+      "type": "introduction",
+      "text": "Барои кадоме Аллоҳ роҳи ислоҳро осонтар мегардонад?"
+    },
+    {
+      "id": "accepting_criticism_why_16",
+      "type": "introduction",
+      "text": "Ҷавоб равшан аст."
+    },
+    {
+      "id": "accepting_criticism_why_17",
+      "type": "introduction",
+      "text": "Маҳз қобилияти дуруст қабул кардани танқид яке аз нишонаҳои фурӯтанӣ, ҳикмат ва ахлоқи зебои исломӣ мебошад."
+    },
+    {
+      "id": "accepting_criticism_why_18",
+      "type": "introduction",
+      "text": "Танқиди дуруст қабулшуда ба инсон кӯмак мекунад, ки нуқсонҳои худро бубинад, хатоҳояшро ислоҳ намояд ва беҳтар шавад."
+    },
+    {
+      "id": "accepting_criticism_why_19",
+      "type": "introduction",
+      "text": "Вокуниши нодуруст ба танқид роҳи пешрафти инсонро мебандад."
+    },
+    {
+      "id": "accepting_criticism_why_20",
+      "type": "introduction",
+      "text": "Ғурур инсонро маҷбур мекунад, ки худро сафед намояд."
+    },
+    {
+      "id": "accepting_criticism_why_21",
+      "type": "introduction",
+      "text": "Худписандӣ намегузорад, ки хатояшро эътироф кунад."
+    },
+    {
+      "id": "accepting_criticism_why_22",
+      "type": "introduction",
+      "text": "Хашм бошад, имкони оромона андеша карданро аз байн мебарад."
+    },
+    {
+      "id": "accepting_criticism_why_23",
+      "type": "introduction",
+      "text": "Бисёр вақт мушкил дар худи танқид нест, балки дар муносибати инсон ба он мебошад."
+    },
+    {
+      "id": "accepting_criticism_why_24",
+      "type": "introduction",
+      "text": "Ҳатто эроди нохуш метавонад сабаби хайри бузург гардад, агар инсон аз он фоида гирифта тавонад."
+    },
+    {
+      "id": "accepting_criticism_why_25",
+      "type": "introduction",
+      "text": "Ҳамаи паёмбарон ҳақиқатро қабул мекарданд, новобаста аз он ки онро кӣ мегуфт."
+    },
+    {
+      "id": "accepting_criticism_why_26",
+      "type": "introduction",
+      "text": "Онҳо пайравони худро таълим медоданд, ки ҳақиқатро аз нафси худ бештар дӯст доранд."
+    },
+    {
+      "id": "accepting_criticism_why_27",
+      "type": "introduction",
+      "text": "Ин сифат махсусан дар зиндагии Расули Аллоҳ ﷺ равшан намоён буд."
+    },
+    {
+      "id": "accepting_criticism_why_28",
+      "type": "introduction",
+      "text": "Вақте ба эшон чизе гуфта мешуд, ки ба ҳақиқат мувофиқ буд, онро бо ҳикмат қабул мекарданд ва мусулмононро меомӯзонданд, ки фикри худро аз ҳақиқат болотар нагузоранд."
+    },
+    {
+      "id": "accepting_criticism_why_29",
+      "type": "introduction",
+      "text": "Аз ҳамин сабаб Ислом инсонеро тарбия мекунад, ки на танҳо насиҳат додан, балки бо шаъну шараф қабул кардани эродро низ медонад."
+    },
+    {
+      "id": "accepting_criticism_objectives",
+      "type": "lessonObjective",
+      "title": "Пас аз омӯзиши ин мавзуъ шумо мефаҳмед:",
+      "items": [
+        "чаро қабул кардани танқиди одилона нишонаи қавии хислат мебошад;",
+        "Қуръон ва Суннат чӣ гуна муносибат карданро бо эродҳо таълим медиҳанд;",
+        "кадом хатоҳо намегузоранд, ки инсон танқиди судмандро қабул кунад;",
+        "чӣ гуна танқиди фоидаоварро аз айбдоркунии беадолатона фарқ кардан мумкин аст;",
+        "чӣ гуна танқидро қабул кардан лозим аст, то он сабаби ризои Аллоҳ гардад."
+      ]
+    },
+    {
+      "id": "accepting_criticism_section_main",
+      "type": "section",
+      "title": "Андешаи асосӣ"
+    },
+    {
+      "id": "accepting_criticism_main_1",
+      "type": "mainText",
+      "text": "Дуруст қабул кардани танқид — ин бо оромӣ гӯш кардани эродҳо, бо ихлос ҷустуҷӯи ҳақиқат дар онҳо, ислоҳ кардани хатоҳои худ ва роҳ надодан ба он аст, ки ғурур пешрафти маънавӣ ва ахлоқии инсонро боздорад."
+    },
+    {
+      "id": "accepting_criticism_section_quran",
+      "type": "section",
+      "title": "Қуръон чӣ мегӯяд?"
+    },
+    {
+      "id": "accepting_criticism_quran_1",
+      "type": "quranEvidence",
+      "text": "Аллоҳ таъоло мефармояд:\n«Вақте ки ба парҳезгорон оятҳои Парвардигорашон хотиррасон карда мешаванд, онҳо нисбат ба онҳо кӯру кар намешаванд.»\nСураи «Фурқон», 25:73."
+    },
+    {
+      "id": "accepting_criticism_quran_1_explanation",
+      "type": "mainText",
+      "text": "Аз ин оят чӣ мефаҳмем?\n\nМӯъмин панди судмандро рад намекунад. Ӯ ба ҳақиқат бодиққат муносибат мекунад ва мекӯшад аз он фоида бигирад."
+    },
+    {
+      "id": "accepting_criticism_quran_2",
+      "type": "quranEvidence",
+      "text": "Аллоҳ таъоло мефармояд:\n«Панд деҳ, зеро панд ба мӯъминон фоида мерасонад.»\nСураи «Зориёт», 51:55."
+    },
+    {
+      "id": "accepting_criticism_quran_2_explanation",
+      "type": "mainText",
+      "text": "Аз ин оят чӣ мефаҳмем?\n\nЭрод ва ёдоварӣ ба касе фоида мерасонад, ки мехоҳад худро ислоҳ кунад."
+    },
+    {
+      "id": "accepting_criticism_quran_3",
+      "type": "quranEvidence",
+      "text": "Аллоҳ таъоло мефармояд:\n«Онҳо суханро бодиққат мешунаванд ва аз беҳтарини он пайравӣ мекунанд. Онҳо касоне ҳастанд, ки Аллоҳ онҳоро ҳидоят кардааст ва онҳо соҳибони ақл мебошанд.»\nСураи «Зумар», 39:18."
+    },
+    {
+      "id": "accepting_criticism_quran_3_explanation",
+      "type": "mainText",
+      "text": "Аз ин оят чӣ мефаҳмем?\n\nИнсони боҳикмат аввал бодиққат гӯш мекунад, сипас ҳақиқатро интихоб намуда, аз он пайравӣ мекунад."
+    },
+    {
+      "id": "accepting_criticism_section_hadith",
+      "type": "section",
+      "title": "Паёмбари Аллоҳ ﷺ чӣ фармудааст?"
+    },
+    {
+      "id": "accepting_criticism_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Аз Абу Ҳурайра رضي الله عنه ривоят шудааст:\nРасули Аллоҳ ﷺ фармуданд:\n«Такаббур — ин рад кардани ҳақиқат ва хор шуморидани мардум аст.»\nРивоят кардааст:\nИмом Муслим, «Саҳеҳ», ҳадиси №91."
+    },
+    {
+      "id": "accepting_criticism_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Аз ин ҳадис чӣ мефаҳмем?\n\nРад кардани эроди одилона аз рӯи ғурур яке аз нишонаҳои такаббур мебошад. Мӯъмин ҳақиқатро қабул мекунад, новобаста аз он ки онро кӣ гуфтааст."
+    },
+    {
+      "id": "accepting_criticism_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Аз Абу Саъид ал-Худрӣ رضي الله عنه ривоят шудааст:\nРасули Аллоҳ ﷺ фармуданд:\n«Ҳар кас аз шумо кори нописандеро бубинад, онро бо дасти худ тағйир диҳад. Агар натавонад — бо забонаш. Агар ин ҳам натавонад — бо дилаш, ва ин заифтарин дараҷаи имон аст.»\nРивоят кардааст:\nИмом Муслим, «Саҳеҳ», ҳадиси №49."
+    },
+    {
+      "id": "accepting_criticism_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Аз ин ҳадис чӣ мефаҳмем?\n\nИслом инсонро ташвиқ мекунад, ки панди некро қабул намояд ва хатоҳояшро ислоҳ кунад. Агар эрод ба инсон кӯмак кунад, ки аз кори нодуруст даст кашад, он сабаби рушди маънавӣ ва наздик шудан ба ризои Аллоҳ мегардад."
+    },
+    {
+      "id": "accepting_criticism_section_companions",
+      "type": "section",
+      "title": "Саҳобагон инро чӣ гуна мефаҳмиданд?"
+    },
+    {
+      "id": "accepting_criticism_companion_1",
+      "type": "hadithEvidence",
+      "text": "Аз Умар ибни Хаттоб رضي الله عنه ривоят шудааст:\nӮ гуфт:\n«Аллоҳ раҳмат кунад он шахсеро, ки нуқсонҳои маро ба ман нишон медиҳад.»\nМанбаъ:\nИн сухани машҳури Умар رضي الله عنه аст, ки дар китобҳои ахлоқи исломӣ ва зиндагиномаи хулафои рошидин оварда шудааст."
+    },
+    {
+      "id": "accepting_criticism_companion_1_explanation",
+      "type": "mainText",
+      "text": "Аз ин сухан чӣ мефаҳмем?\n\nСаҳобаҳо эродро таҳқир намешумориданд, балки онро имконияти ислоҳи камбудиҳои худ медонистанд. Онҳо ба касоне, ки бо ихлос хатоҳояшонро нишон медоданд, сипосгузор буданд."
+    },
+    {
+      "id": "accepting_criticism_companion_2",
+      "type": "hadithEvidence",
+      "text": "Аз Алӣ ибни Абӯ Толиб رضي الله عنه ривоят шудааст:\nӮ гуфт:\n«Ба он ки сухан мегӯяд нигоҳ накун, балки ба он чи гуфта мешавад нигоҳ кун.»\nМанбаъ:\nИн сухани машҳури Алӣ رضي الله عنه аст, ки дар китобҳои ҳикмати исломӣ оварда шудааст."
+    },
+    {
+      "id": "accepting_criticism_companion_2_explanation",
+      "type": "mainText",
+      "text": "Аз ин сухан чӣ мефаҳмем?\n\nИнсони боҳикмат шахсияти сухангӯро не, балки ҳақиқати сухани ӯро арзёбӣ мекунад. Ҳатто агар эрод аз касе бошад, ки мо ӯро дӯст намедорем, мумкин аст дар он ҳақиқат бошад."
+    },
+    {
+      "id": "accepting_criticism_section_scholars",
+      "type": "section",
+      "title": "Уламо чӣ гуна шарҳ додаанд?"
+    },
+    {
+      "id": "accepting_criticism_scholars_1",
+      "type": "mainText",
+      "text": "Имом Ибни Қаййим رحمه الله навиштааст:"
+    },
+    {
+      "id": "accepting_criticism_scholars_2",
+      "type": "quote",
+      "text": "«Хушбахт касест, ки айбҳои худ ӯро аз ҷустуҷӯи айбҳои дигарон бозмедоранд.»"
+    },
+    {
+      "id": "accepting_criticism_scholars_3",
+      "type": "importantNote",
+      "text": "Манбаъ: *«Ал-Фавоид»*."
+    },
+    {
+      "id": "accepting_criticism_scholars_4",
+      "type": "mainText",
+      "text": "Ин суханон хотиррасон мекунанд, ки инсон бояд бештар ба ислоҳи худ машғул бошад, на ба ҷустуҷӯи хатои дигарон."
+    },
+    {
+      "id": "accepting_criticism_scholars_5",
+      "type": "mainText",
+      "text": "Имом Шофеӣ رحمه الله гуфтааст:"
+    },
+    {
+      "id": "accepting_criticism_scholars_6",
+      "type": "quote",
+      "text": "«Ман ҳеҷ гоҳ бо касе баҳс накардаам, магар бо орзуи он ки ҳақиқат ё аз забони ӯ ошкор гардад ё аз забони ман.»"
+    },
+    {
+      "id": "accepting_criticism_scholars_7",
+      "type": "mainText",
+      "text": "Ин сухан дар китобҳои марбут ба зиндагӣ ва ахлоқи Имом Шофеӣ оварда шудааст."
+    },
+    {
+      "id": "accepting_criticism_scholars_8",
+      "type": "mainText",
+      "text": "Ин суханон меомӯзанд, ки ҳақиқат бояд аз худписандӣ ва хоҳиши ғолиб шудан дар баҳс дӯстдоштатар бошад."
+    },
+    {
+      "id": "accepting_criticism_section_simple",
+      "type": "section",
+      "title": "Шарҳи сода"
+    },
+    {
+      "id": "accepting_criticism_simple_1",
+      "type": "mainText",
+      "text": "Дар Ислом қабул кардани танқид аз фурӯтанӣ дар назди ҳақиқат оғоз мешавад."
+    },
+    {
+      "id": "accepting_criticism_simple_2",
+      "type": "mainText",
+      "text": "Мӯъмин медонад, ки ҳар инсон метавонад хато кунад."
+    },
+    {
+      "id": "accepting_criticism_simple_3",
+      "type": "mainText",
+      "text": "Аз ҳамин сабаб худро болотар аз эрод намедонад."
+    },
+    {
+      "id": "accepting_criticism_simple_4",
+      "type": "mainText",
+      "text": "Агар касе ба хатояш ишора кунад, пеш аз ҳама мекӯшад бифаҳмад, ки оё гуфтаҳо ҳақ ҳастанд ё не."
+    },
+    {
+      "id": "accepting_criticism_simple_5",
+      "type": "mainText",
+      "text": "Агар эрод ҳақ бошад, ӯ Аллоҳро шукр мегӯяд, ки имкони ислоҳи худро пайдо кард."
+    },
+    {
+      "id": "accepting_criticism_simple_6",
+      "type": "mainText",
+      "text": "Агар танқид беадолатона бошад, оромиро нигоҳ медорад ва ба беадолатӣ бо беадолатӣ ҷавоб намедиҳад."
+    },
+    {
+      "id": "accepting_criticism_simple_7",
+      "type": "mainText",
+      "text": "Қабул кардани танқид маънои онро надорад, ки инсон бояд бо ҳар гуна айбдоркунӣ розӣ шавад."
+    },
+    {
+      "id": "accepting_criticism_simple_8",
+      "type": "mainText",
+      "text": "Ин маънои онро дорад, ки инсон худро дар назди Аллоҳ ростқавлона бисанҷад ва агар ҳақиқат вуҷуд дошта бошад, онро қабул намояд."
+    },
+    {
+      "id": "accepting_criticism_simple_9",
+      "type": "mainText",
+      "text": "Муносибати дуруст ба танқид инҳоро дар бар мегирад:"
+    },
+    {
+      "id": "accepting_criticism_simple_10",
+      "type": "mainText",
+      "text": "фурӯтанӣ;"
+    },
+    {
+      "id": "accepting_criticism_simple_11",
+      "type": "mainText",
+      "text": "оромӣ;"
+    },
+    {
+      "id": "accepting_criticism_simple_12",
+      "type": "mainText",
+      "text": "хоҳиши ёфтани ҳақиқат;"
+    },
+    {
+      "id": "accepting_criticism_simple_13",
+      "type": "mainText",
+      "text": "омодагӣ барои эътирофи хато;"
+    },
+    {
+      "id": "accepting_criticism_simple_14",
+      "type": "mainText",
+      "text": "сипосгузорӣ барои эроди судманд;"
+    },
+    {
+      "id": "accepting_criticism_simple_15",
+      "type": "mainText",
+      "text": "кӯшиш барои ислоҳ шудан;"
+    },
+    {
+      "id": "accepting_criticism_simple_16",
+      "type": "mainText",
+      "text": "сабр."
+    },
+    {
+      "id": "accepting_criticism_simple_17",
+      "type": "mainText",
+      "text": "Муносибати нодуруст чунин зоҳир мешавад:"
+    },
+    {
+      "id": "accepting_criticism_simple_18",
+      "type": "mainText",
+      "text": "фавран худро сафед кардан;"
+    },
+    {
+      "id": "accepting_criticism_simple_19",
+      "type": "mainText",
+      "text": "хашм;"
+    },
+    {
+      "id": "accepting_criticism_simple_20",
+      "type": "mainText",
+      "text": "инкор кардани хатоҳои равшан;"
+    },
+    {
+      "id": "accepting_criticism_simple_21",
+      "type": "mainText",
+      "text": "ҷустуҷӯи хатоҳои ҷавобӣ дар шахси дигар;"
+    },
+    {
+      "id": "accepting_criticism_simple_22",
+      "type": "mainText",
+      "text": "такаббур;"
+    },
+    {
+      "id": "accepting_criticism_simple_23",
+      "type": "mainText",
+      "text": "саркашӣ аз қабул кардани ҳақиқат;"
+    },
+    {
+      "id": "accepting_criticism_simple_24",
+      "type": "mainText",
+      "text": "хоҳиши бо ҳар роҳ ғолиб шудан дар баҳс."
+    },
+    {
+      "id": "accepting_criticism_simple_25",
+      "type": "mainText",
+      "text": "Мӯъмин:"
+    },
+    {
+      "id": "accepting_criticism_simple_26",
+      "type": "mainText",
+      "text": "эродро оромона гӯш мекунад;"
+    },
+    {
+      "id": "accepting_criticism_simple_27",
+      "type": "mainText",
+      "text": "онро бо адолат арзёбӣ менамояд;"
+    },
+    {
+      "id": "accepting_criticism_simple_28",
+      "type": "mainText",
+      "text": "ҳақиқатро новобаста аз он ки кӣ гуфтааст, қабул мекунад;"
+    },
+    {
+      "id": "accepting_criticism_simple_29",
+      "type": "mainText",
+      "text": "хатояшро ислоҳ мекунад;"
+    },
+    {
+      "id": "accepting_criticism_simple_30",
+      "type": "mainText",
+      "text": "намегузорад, ки ғурур рафторашро идора кунад."
+    },
+    {
+      "id": "accepting_criticism_simple_31",
+      "type": "mainText",
+      "text": "Инсони боҳикмат танқидро ҳамчун имконияти беҳтар шудан истифода мебарад."
+    },
+    {
+      "id": "accepting_criticism_simple_32",
+      "type": "mainText",
+      "text": "Инсони мағрур бошад, онро ҳамчун таҳқири шахсӣ қабул мекунад."
+    },
+    {
+      "id": "accepting_criticism_simple_33",
+      "type": "mainText",
+      "text": "Оинаро тасаввур кунед."
+    },
+    {
+      "id": "accepting_criticism_simple_34",
+      "type": "mainText",
+      "text": "Вақте инсон ба он менигарад ва дар рӯи худ доғеро мебинад, ба оина хашм намегирад."
+    },
+    {
+      "id": "accepting_criticism_simple_35",
+      "type": "mainText",
+      "text": "Баръакс, аз он миннатдор мешавад, ки нуқсонеро нишон дод, ки ислоҳ кардан мумкин аст."
+    },
+    {
+      "id": "accepting_criticism_simple_36",
+      "type": "mainText",
+      "text": "Танқид низ метавонад чунин нақш дошта бошад."
+    },
+    {
+      "id": "accepting_criticism_simple_37",
+      "type": "mainText",
+      "text": "Агар эрод ҳақ бошад, он ба инсон чизеро нишон медиҳад, ки шояд худ пай набурда буд."
+    },
+    {
+      "id": "accepting_criticism_simple_38",
+      "type": "mainText",
+      "text": "Вақте онро ислоҳ мекунад, беҳтар мегардад."
+    },
+    {
+      "id": "accepting_criticism_section_examples",
+      "type": "section",
+      "title": "Мисолҳои зиндагӣ"
+    },
+    {
+      "id": "accepting_criticism_life_examples",
+      "type": "list",
+      "items": [
+        "Вақте инсон ба он менигарад ва дар рӯи худ доғеро мебинад, ба оина хашм намегирад.",
+        "Баръакс, аз он миннатдор мешавад, ки нуқсонеро нишон дод, ки ислоҳ кардан мумкин аст.",
+        "Агар эрод ҳақ бошад, он ба инсон чизеро нишон медиҳад, ки шояд худ пай набурда буд."
+      ]
+    },
+    {
+      "id": "accepting_criticism_section_mistakes",
+      "type": "section",
+      "title": "Хатоҳои маъмул"
+    },
+    {
+      "id": "accepting_criticism_mistake_1",
+      "type": "commonMistake",
+      "text": "Хатои 1. «Ӯ ҳақ надорад маро танқид кунад.» Ҳатто агар худи он шахс комил набошад ҳам, эроди ӯ метавонад дуруст бошад. Бояд аввал гуфтаҳоро арзёбӣ кард, на танҳо шахсеро, ки онҳоро мегӯяд."
+    },
+    {
+      "id": "accepting_criticism_mistake_2",
+      "type": "commonMistake",
+      "text": "Хатои 2. «Агар маро танқид кунанд, пас маро эҳтиром намекунанд.» На ҳар танқид нишонаи душманӣ аст. Эроди самимӣ бисёр вақт нишонаи ғамхорӣ мебошад."
+    },
+    {
+      "id": "accepting_criticism_mistake_3",
+      "type": "commonMistake",
+      "text": "Хатои 3. «Ман фавран худро сафед карданро оғоз мекунам.» Худсафедкунӣ намегузорад, ки инсон эродро оромона арзёбӣ кунад. Аввал беҳтар аст то охир гӯш кард ва баъд андеша намуд."
+    },
+    {
+      "id": "accepting_criticism_mistake_4",
+      "type": "commonMistake",
+      "text": "Хатои 4. «Дар ҷавоб ман хатои ӯро ба ёдаш меорам.» Хатои дигарон хатои моро дуруст намекунад. Чунин ҷавоб танҳо баҳсро шиддат медиҳад ва барои ислоҳ фоида намеорад."
+    },
+    {
+      "id": "accepting_criticism_section_reflect",
+      "type": "section",
+      "title": "Худро бисанҷ"
+    },
+    {
+      "id": "accepting_criticism_reflection",
+      "type": "questions",
+      "title": "Худро бисанҷ",
+      "text": "Бо худ ростқавлона андеша кунед:",
+      "items": [
+        "Оё ман эродҳоро оромона қабул мекунам?",
+        "Оё фавран худро сафед карданро оғоз намекунам?",
+        "Агар воқеан хато карда бошам, оё омодаам онро эътироф намоям?",
+        "Оё барои эродҳои судманд ба мардум ташаккур мегӯям?",
+        "Оё ба воситаи танқид беҳтар мешавам ё танҳо аз он меранҷам?"
+      ]
+    },
+    {
+      "id": "accepting_criticism_section_practice",
+      "type": "section",
+      "title": "Машқи ҳафта"
+    },
+    {
+      "id": "accepting_criticism_practice",
+      "type": "practice",
+      "title": "Машқи ҳафта",
+      "text": "Ҳар рӯз:",
+      "items": [
+        "Агар касе ба шумо эрод кунад, аввал онро то охир бодиққат гӯш кунед ва миёни суханаш надароед.",
+        "Пеш аз ҷавоб додан, аз худ бипурсед: «Оё дар ин суханон ҳадди ақал қисми ҳақиқате ҳаст, ки ман бояд онро қабул кунам?»",
+        "Ҳар шаб дар барнома як ҳолатеро сабт кунед, ки дар он танқид ба шумо кӯмак кард хатоятонро бинед, рафтори худро ислоҳ кунед ё чизи муфиде омӯзед."
+      ]
+    },
+    {
+      "id": "accepting_criticism_section_summary",
+      "type": "section",
+      "title": "Хулосаи кӯтоҳ"
+    },
+    {
+      "id": "accepting_criticism_summary",
+      "type": "summary",
+      "title": "Хулосаи кӯтоҳ",
+      "text": "Дар хотир доред:",
+      "items": [
+        "Дуруст қабул кардани танқид — ин бо оромӣ ҷустуҷӯи ҳақиқат дар эродҳо ва истифода бурдани онҳо барои ислоҳи худ мебошад.",
+        "Ислом меомӯзонад, ки ҳақиқатро аз ғурур ва худписандӣ бештар дӯст дорем.",
+        "Танқиди судманд ба инсон кӯмак мекунад, ки рушд кунад, хатоҳояшро ислоҳ намояд ва ахлоқи худро такмил диҳад.",
+        "Мӯъмин адолати эродро арзёбӣ мекунад, на шахсияти касеро, ки онро мегӯяд.",
+        "Расули Аллоҳ ﷺ таълим додаанд, ки ҳақиқатро аз рӯи ғурур рад накунем ва ҳамеша барои ислоҳи худ кӯшиш намоем.",
+        "Ҳар қадар инсон барои ризои Аллоҳ аз такаббур дур шавад, хатоҳояшро бо ростқавлӣ эътироф кунад ва эродҳои судмандро бо сипос қабул намояд, ҳамон қадар дилаш поктар, ахлоқаш комилтар ва худи ӯ ба раҳмату ризои Парвардигораш наздиктар мегардад."
+      ]
+    }
+  ]
+}

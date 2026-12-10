@@ -1,0 +1,485 @@
+{
+  "lessonId": "topic_life_buyer_deception",
+  "title": "Xaridorni aldash",
+  "subtitle": "Ba’zan odamlar eng muhimi bitimni tuzish va haqni olish, deb hisoblaydilar. Shu bilan birga, ular tovar yoki xizmatni tavsiflashdagi halollikning ahamiyatini yetarlicha qadrlamaydilar.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_buyer_deception_1",
+      "type": "section",
+      "title": "Xaridorni aldash"
+    },
+    {
+      "id": "life_buyer_deception_2",
+      "type": "mainText",
+      "text": "Savdo inson hayotining odatiy qismlaridan biridir. Har kuni odamlar tovar sotib oladi va sotadi, xizmatlarga buyurtma beradi, bitimlar tuzadi va bir-birining so‘zlariga ishonadi. Shuning uchun sotuvchi va xaridor o‘rtasidagi halollik nafaqat ishbilarmonlik obro‘si masalasi, balki Alloh oldidagi mas’uliyatning ham bir qismidir."
+    },
+    {
+      "id": "life_buyer_deception_3",
+      "type": "mainText",
+      "text": "Muammo sotuvchi har qanday yo‘l bilan foyda olishga intilganda yuzaga keladi. U tovarning muhim nuqsonlarini ataylab yashirishi, yolg‘on ma’lumot berishi, mahsulotning sifati, kelib chiqishi yoki xususiyatlarini bo‘rttirib ko‘rsatishi, chalg‘ituvchi reklamadan foydalanishi yoki xaridorning qaroriga ta’sir qilishi mumkin bo‘lgan ma’lumotni yashirishi mumkin."
+    },
+    {
+      "id": "life_buyer_deception_4",
+      "type": "mainText",
+      "text": "Shu bilan birga, qasddan qilingan aldov, muhim ma’lumotni yashirish va qasddan bo‘lmagan xatoni bir-biridan farqlash muhimdir."
+    },
+    {
+      "id": "life_buyer_deception_5",
+      "type": "mainText",
+      "text": "Qasddan qilingan aldov — bu shaxsiy manfaat uchun ataylab yolg‘on ma’lumot berish yoki noto‘g‘ri tasavvur hosil qilishdir."
+    },
+    {
+      "id": "life_buyer_deception_6",
+      "type": "mainText",
+      "text": "Muhim ma’lumotni yashirish — bu sotuvchiga ma’lum bo‘lgan hamda tovar yoki xizmatning qiymati, xavfsizligi, sifati yoki foydalanishga yaroqliligiga jiddiy ta’sir qiladigan holatlarni qasddan aytmaslikdir."
+    },
+    {
+      "id": "life_buyer_deception_7",
+      "type": "mainText",
+      "text": "Qasddan bo‘lmagan xato shundan iboratki, inson nuqson haqida bilmaydi, tovar tavsifida samimiy ravishda xato qiladi yoki aldash niyatisiz xatoga yo‘l qo‘yadi. Agar xato keyinchalik aniqlansa, musulmon bu haqda halol ravishda xabar berishi va imkon qadar uni tuzatishi lozim."
+    },
+    {
+      "id": "life_buyer_deception_8",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_buyer_deception_9",
+      "type": "introduction",
+      "text": "Ba’zan odamlar eng muhimi bitimni tuzish va haqni olish, deb hisoblaydilar. Shu bilan birga, ular tovar yoki xizmatni tavsiflashdagi halollikning ahamiyatini yetarlicha qadrlamaydilar."
+    },
+    {
+      "id": "life_buyer_deception_10",
+      "type": "introduction",
+      "text": "Yana bir xato — agar xaridorning o‘zi nuqsonlar haqida so‘ramagan bo‘lsa, ularni aytish shart emas, deb o‘ylashdir. Ammo xaridorning qarorini o‘zgartirishi mumkin bo‘lgan ma’lumot yashirilsa, sukutning o‘zi ham adolatsizlikka sabab bo‘lishi mumkin."
+    },
+    {
+      "id": "life_buyer_deception_11",
+      "type": "introduction",
+      "text": "Bunday munosabat odamlar o‘rtasidagi ishonchni buzadi, moddiy zarar yetkazadi va topilgan daromadni shubhali qiladi. Yechim savdoni rostgo‘ylik, ochiqlik va har ikki tomonning huquqlariga rioya qilish asosida qurishdir."
+    },
+    {
+      "id": "life_buyer_deception_12",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_buyer_deception_13",
+      "type": "mainText",
+      "text": "Halol savdo bir-biri bilan bog‘liq bir nechta fazilatlarni talab qiladi."
+    },
+    {
+      "id": "life_buyer_deception_14",
+      "type": "mainText",
+      "text": "Sotuvchi tovar yoki xizmatni rostgo‘ylik bilan tavsiflashi va ularda mavjud bo‘lmagan sifatlarni ularga nisbat bermasligi kerak."
+    },
+    {
+      "id": "life_buyer_deception_15",
+      "type": "mainText",
+      "text": "Agar unga tovarning muhim nuqsoni ma’lum bo‘lsa, uni xaridordan yashirmasligi lozim."
+    },
+    {
+      "id": "life_buyer_deception_16",
+      "type": "mainText",
+      "text": "Agar sotuvchining o‘zi yashirin nuqson haqida bilmasa va keyinchalik undan xabardor bo‘lsa, u faqat bilmaganligi sababli aldovchi hisoblanmaydi. Ammo muammo aniqlangach, u vaziyat, shartnoma va tomonlarning qonuniy huquqlari imkon bergan darajada halol yo‘l tutishi shart."
+    },
+    {
+      "id": "life_buyer_deception_17",
+      "type": "mainText",
+      "text": "Xaridor ham halollikni namoyon etishi lozim: yolg‘on da’volar qilmasligi, bitim shartlarini o‘zi buzganini yashirmasligi va sotuvchi hisobidan noqonuniy foyda olishga urinmasligi kerak."
+    },
+    {
+      "id": "life_buyer_deception_18",
+      "type": "mainText",
+      "text": "Halollik sotuvchi har bir arzimas tafsilotni aytib berishi kerakligini anglatmaydi. Ammo xaridorning qarori, xavfsizlik, sifat, narx yoki tovarning maqsadli foydalanilishiga oqilona ta’sir qiladigan barcha narsalar ataylab yashirilmasligi kerak."
+    },
+    {
+      "id": "life_buyer_deception_19",
+      "type": "section",
+      "title": "Qur'on nima deydi"
+    },
+    {
+      "id": "life_buyer_deception_20",
+      "type": "quranEvidence",
+      "text": "Alloh taolo aytdi:\n«Bir-biringizning mol-mulkingizni nohaq yo‘l bilan yemang. Faqat o‘zaro rozilik asosidagi savdo bundan mustasno.»\n«An-Niso» surasi, 4:29.",
+      "_closed": true
+    },
+    {
+      "id": "life_buyer_deception_21",
+      "type": "mainText",
+      "text": "Bu oyat odamlarning mol-mulki faqat adolatli va ixtiyoriy bitim orqali halol bo‘lishini eslatadi. Aldov va muhim ma’lumotni yashirish haqiqiy o‘zaro rozilikka ziddir."
+    },
+    {
+      "id": "life_buyer_deception_22",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo aytdi:\n«Odamlarning haqini kamaytirmang va yer yuzida buzg‘unchilik qilmang.»\n«Al-A'rof» surasi, 7:85.",
+      "_closed": true
+    },
+    {
+      "id": "life_buyer_deception_23",
+      "type": "mainText",
+      "text": "Bu oyat odamlarning huquqlarini nohaq kamaytirishni taqiqlaydi. Bu taqiq faqat tovarning vazni yoki miqdoriga emas, balki bitim tuzishda insonni o‘z haqqidan mahrum qiladigan har qanday usulga ham taalluqlidir."
+    },
+    {
+      "id": "life_buyer_deception_24",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo aytdi:\n«O‘lchov va vaznda urib qoluvchilarga halokat bo‘lsin! Ular odamlardan o‘lchab olganlarida to‘liq oladilar, ammo odamlarga o‘lchab yoki tortib berganlarida ularga kam beradilar.»\n«Al-Mutaffifin» surasi, 83:1–3.",
+      "_closed": true
+    },
+    {
+      "id": "life_buyer_deception_25",
+      "type": "mainText",
+      "text": "Bu oyatlar ikki xil mezonni qoralaydi: o‘zi uchun huquqlarining to‘liq bajarilishini talab qilish, ammo boshqalarning huquqlarini kamaytirish."
+    },
+    {
+      "id": "life_buyer_deception_26",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_buyer_deception_27",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ dedilar:\n«Kim bizni aldasa, u bizdan emas.»\nSahih Muslim (101).",
+      "_closed": true
+    },
+    {
+      "id": "life_buyer_deception_28",
+      "type": "mainText",
+      "text": "Bu hadis savdodagi har qanday qasddan qilingan aldovni taqiqlaydi, u tovarning sifati, kelib chiqishi, miqdori, holati yoki boshqa muhim xususiyatlariga taalluqli bo‘lishidan qat’i nazar."
+    },
+    {
+      "id": "life_buyer_deception_29",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Rasululloh ﷺ don sotayotgan bir kishining yonidan o‘tdilar. Qo‘llarini don uyumining ichiga tiqdilar va namlikni sezib, so‘radilar:\n«Ey don egasi, bu nima?»\nU javob berdi:\n«Ey Allohning Rasuli, uni yomg‘ir ho‘l qilgan.»\nShunda u zot dedilar:\n«Nega uni ustiga qo‘ymadingki, odamlar ko‘rsinlar? Kim bizni aldasa, u bizdan emas.»\nSahih Muslim (102).",
+      "_closed": true
+    },
+    {
+      "id": "life_buyer_deception_30",
+      "type": "mainText",
+      "text": "Bu hadis tovarning ma’lum nuqsonini yashirish aldovning bir shakli ekanini ko‘rsatadi."
+    },
+    {
+      "id": "life_buyer_deception_31",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Rasululloh ﷺ dedilar:\n«Agar sotuvchi va xaridor rostgo‘y bo‘lib, hamma narsani ochiq bayon qilsalar, ularning bitimi barakali bo‘ladi. Agar esa yashirsalar va yolg‘on gapirsalar, ularning bitimidagi baraka yo‘q qilinadi.»\nSahih al-Buxoriy (2079); Sahih Muslim (1532).",
+      "_closed": true
+    },
+    {
+      "id": "life_buyer_deception_32",
+      "type": "mainText",
+      "text": "Bu hadis savdodagi barakani rostgo‘ylik va ochiqlik bilan bog‘laydi. Halollik odamlar o‘rtasidagi ishonchni mustahkamlaydi, yolg‘on va muhim holatlarni yashirish esa bitimni barakadan mahrum qiladi."
+    },
+    {
+      "id": "life_buyer_deception_33",
+      "type": "mainText",
+      "text": "Agar tovarning muhim nuqsonlarini baholash, kafolat majburiyatlari, tovarni qaytarish, iste’molchilar huquqlarini himoya qilish, tijorat shartnomalari yoki qonunchilik bilan bog‘liq murakkab masalalar yuzaga kelsa, ishonchli va bilimli olim hamda tegishli sohaning malakali mutaxassisiga murojaat qilish lozim."
+    },
+    {
+      "id": "life_buyer_deception_34",
+      "type": "section",
+      "title": "Buni sahobalar qanday tushunganlar"
+    },
+    {
+      "id": "life_buyer_deception_35",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari halollik savdodagi taqvoning bir qismi ekanini va odamlarning mol-mulkini aldov yoki haqiqatni yashirish orqali qo‘lga kiritish mumkin emasligini tushunganlar."
+    },
+    {
+      "id": "life_buyer_deception_36",
+      "type": "mainText",
+      "text": "Hakim ibn Hizom رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:"
+    },
+    {
+      "id": "life_buyer_deception_37",
+      "type": "mainText",
+      "text": "«Agar sotuvchi va xaridor rostgo‘y bo‘lib, hamma narsani ochiq bayon qilsalar, ularning bitimi barakali bo‘ladi. Agar esa yashirsalar va yolg‘on gapirsalar, ularning bitimidagi baraka yo‘q qilinadi.»"
+    },
+    {
+      "id": "life_buyer_deception_38",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (2079); Sahih Muslim (1532)."
+    },
+    {
+      "id": "life_buyer_deception_39",
+      "type": "mainText",
+      "text": "Sahobalar rostgo‘ylik va ochiqlik savdodagi barakaning sababi ekanini, yolg‘on va ma’lum nuqsonlarni yashirish esa bitimni barakadan mahrum qilishini tushunganlar."
+    },
+    {
+      "id": "life_buyer_deception_40",
+      "type": "mainText",
+      "text": "Shuningdek, Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ don uyumining ichida nam donni topganlarida dedilar:"
+    },
+    {
+      "id": "life_buyer_deception_41",
+      "type": "mainText",
+      "text": "«Nega uni ustiga qo‘ymadingki, odamlar ko‘rsinlar? Kim bizni aldasa, u bizdan emas.»"
+    },
+    {
+      "id": "life_buyer_deception_42",
+      "type": "mainText",
+      "text": "Sahih Muslim (102)."
+    },
+    {
+      "id": "life_buyer_deception_43",
+      "type": "mainText",
+      "text": "Bu hadis xaridor tovarning muhim nuqsonini bilishga haqli ekanini va sotuvchi uning sifati haqida ataylab noto‘g‘ri tasavvur hosil qilmasligi kerakligini ko‘rsatadi."
+    },
+    {
+      "id": "life_buyer_deception_44",
+      "type": "section",
+      "title": "Olimlar qanday tushuntirganlar"
+    },
+    {
+      "id": "life_buyer_deception_45",
+      "type": "mainText",
+      "text": "Imom an-Navaviy «Kim bizni aldasa, u bizdan emas» hadisini sharhlar ekan, bu hadis musulmonlar o‘rtasidagi har qanday aldovdan qat’iy ogohlantirish ekanini hamda firibgarlik, nuqsonlarni yashirish va odamlarni chalg‘itishning boshqa usullari harom ekaniga dalolat qilishini yozganlar. Qarang: «Sharh Sahih Muslim», 101–102-hadislar sharhi."
+    },
+    {
+      "id": "life_buyer_deception_46",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy sotuvchi va xaridorning rostgo‘yligi haqidagi hadisni sharhlar ekan, bitimning barakasi halollik va bitimga ta’sir qiladigan ma’lum holatlarni ochiq bayon qilish bilan bog‘liq ekanini ta’kidlaganlar. Qarang: «Fath al-Boriy», 2079-hadis sharhi."
+    },
+    {
+      "id": "life_buyer_deception_47",
+      "type": "mainText",
+      "text": "Bundan ma’lum bo‘ladiki, Islom nafaqat ochiq yolg‘onni, balki boshqa tomonning qaroriga ta’sir qilishi mumkin bo‘lgan muhim ma’lumotni ataylab yashirishni ham taqiqlaydi. Shu bilan birga, qasddan bo‘lmagan xato, agar inson undan haqiqatan bexabar bo‘lgan va keyinchalik aniqlangach halol yo‘l tutgan bo‘lsa, uni o‘z-o‘zidan aldovchi qilib qo‘ymaydi."
+    },
+    {
+      "id": "life_buyer_deception_48",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_buyer_deception_49",
+      "type": "mainText",
+      "text": "Ikki nafar sotuvchini tasavvur qiling."
+    },
+    {
+      "id": "life_buyer_deception_50",
+      "type": "mainText",
+      "text": "Ikkalasi ham bir xil tovarni bir xil narxda sotmoqda."
+    },
+    {
+      "id": "life_buyer_deception_51",
+      "type": "mainText",
+      "text": "Birinchisi yashirin nuqsonni biladi, ammo xaridor uni sezmaydi, degan umidda ataylab indamaydi."
+    },
+    {
+      "id": "life_buyer_deception_52",
+      "type": "mainText",
+      "text": "Ikkinchisi ham tovarni sotadi, lekin o‘ziga ma’lum bo‘lgan barcha narsani halol ravishda aytadi. Agar keyinchalik ilgari bilmagan muammo haqida xabar topsa, uni yashirishga urinmaydi, balki adolatli yo‘l tutishga harakat qiladi."
+    },
+    {
+      "id": "life_buyer_deception_53",
+      "type": "mainText",
+      "text": "Tashqaridan qaraganda, ikkala bitim ham bir xil ko‘rinishi mumkin."
+    },
+    {
+      "id": "life_buyer_deception_54",
+      "type": "mainText",
+      "text": "Ammo Alloh huzurida ular o‘rtasida juda katta farq bor."
+    },
+    {
+      "id": "life_buyer_deception_55",
+      "type": "mainText",
+      "text": "Birinchi holatda qasddan qilingan aldov yoki muhim ma’lumotni yashirish mavjud."
+    },
+    {
+      "id": "life_buyer_deception_56",
+      "type": "mainText",
+      "text": "Ikkinchi holatda esa inson xato keyinroq aniqlansa ham halollikni saqlashga intiladi."
+    },
+    {
+      "id": "life_buyer_deception_57",
+      "type": "mainText",
+      "text": "Shuning uchun Islom nafaqat savdoning o‘zini, balki rostgo‘ylikni, niyatni va boshqa insonning huquqlariga bo‘lgan munosabatni ham baholaydi."
+    },
+    {
+      "id": "life_buyer_deception_58",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_buyer_deception_59",
+      "type": "mainText",
+      "text": "Agar avtomobil sotuvchisiga mashina ilgari og‘ir yo‘l-transport hodisasiga uchragani ma’lum bo‘lsa, u bu haqda xaridorga xabar beradi."
+    },
+    {
+      "id": "life_buyer_deception_60",
+      "type": "mainText",
+      "text": "Maishiy texnika sotuvchisi mahsulot ta’mirdan chiqqanini yoki narxga ta’sir qiladigan tashqi nuqsoni borligini halol ravishda ogohlantiradi."
+    },
+    {
+      "id": "life_buyer_deception_61",
+      "type": "mainText",
+      "text": "Internet-do‘kon tovarning haqiqiy suratlaridan foydalanadi va xaridorlarni chalg‘itadigan tavsifni e’lon qilmaydi."
+    },
+    {
+      "id": "life_buyer_deception_62",
+      "type": "mainText",
+      "text": "Xizmat ko‘rsatuvchi shaxs buyurtmachiga oldindan ma’lum cheklovlar, ehtimoliy xavflar va kutilayotgan natijani tushuntiradi hamda oldindan ishonch bilan kafolatlab bo‘lmaydigan narsani va’da qilmaydi."
+    },
+    {
+      "id": "life_buyer_deception_63",
+      "type": "mainText",
+      "text": "Sotuvdan keyin sotuvchi ilgari bilmagan yashirin ishlab chiqarish nuqsoni haqida xabar topadi. U yangi ma’lumotni yashirmaydi, balki shartnoma va tomonlarning qonuniy huquqlari doirasida vaziyatni halol va adolatli hal qilishga harakat qiladi."
+    },
+    {
+      "id": "life_buyer_deception_64",
+      "type": "mainText",
+      "text": "Xaridor ham halol yo‘l tutadi: mavjud bo‘lmagan nuqsonlarni da’vo qilmaydi, asossiz ravishda pulni qaytarishni talab qilmaydi va sotuvchining xatosidan shaxsiy foyda olish uchun foydalanishga urinmaydi."
+    },
+    {
+      "id": "life_buyer_deception_65",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_buyer_deception_66",
+      "type": "commonMistake",
+      "text": "Agar xaridor so‘ramagan bo‘lsa, nuqsonni aytmasa ham bo‘ladi, deb hisoblash."
+    },
+    {
+      "id": "life_buyer_deception_67",
+      "type": "commonMistake",
+      "text": "Tovarning sifati, kelib chiqishi yoki xususiyatlarini bo‘rttirib ko‘rsatish."
+    },
+    {
+      "id": "life_buyer_deception_68",
+      "type": "commonMistake",
+      "text": "Noto‘g‘ri tasavvur hosil qilish uchun ikki ma’noli iboralardan foydalanish."
+    },
+    {
+      "id": "life_buyer_deception_69",
+      "type": "commonMistake",
+      "text": "Ko‘proq foyda olish istagi bilan yolg‘onni oqlash."
+    },
+    {
+      "id": "life_buyer_deception_70",
+      "type": "commonMistake",
+      "text": "Qasddan bo‘lmagan xatoni qasddan qilingan aldov bilan aralashtirib yuborish."
+    },
+    {
+      "id": "life_buyer_deception_71",
+      "type": "commonMistake",
+      "text": "Barcha mas’uliyatni faqat xaridor zimmasiga yuklash."
+    },
+    {
+      "id": "life_buyer_deception_72",
+      "type": "commonMistake",
+      "text": "Murakkab tijorat nizolari bo‘yicha yetarli bilimga ega bo‘lmasdan qat’iy diniy yoki huquqiy hukmlar chiqarish."
+    },
+    {
+      "id": "life_buyer_deception_73",
+      "type": "section",
+      "title": "O‘zingizni tekshiring"
+    },
+    {
+      "id": "life_buyer_deception_74",
+      "type": "questions",
+      "title": "O‘zingizni tekshiring",
+      "text": "Quyidagi savollar ustida o‘ylab ko‘ring.",
+      "items": [
+        "Men xaridorga uning qaroriga oqilona ta’sir qilishi mumkin bo‘lgan barcha ma’lumotni aytyapmanmi?"
+      ]
+    },
+    {
+      "id": "life_buyer_deception_75",
+      "type": "section",
+      "title": "Menga ma’lum bo‘lgan tovar yoki xizmatning muhim nuqsonlarini yashirmayapmanmi?"
+    },
+    {
+      "id": "life_buyer_deception_76",
+      "type": "section",
+      "title": "Ko‘proq foyda olish uchun tovar sifatini bo‘rttirib ko‘rsatmayapmanmi?"
+    },
+    {
+      "id": "life_buyer_deception_77",
+      "type": "mainText",
+      "text": "Agar xato qilsam, uni halol tan olib, vaziyatni tuzatishga tayyormanmi?"
+    },
+    {
+      "id": "life_buyer_deception_78",
+      "type": "section",
+      "title": "Boshqa tomonning bilmasligidan foydalanmayapmanmi?"
+    },
+    {
+      "id": "life_buyer_deception_79",
+      "type": "mainText",
+      "text": "Bu menga foydali bo‘lganda ham, qo‘shimcha xarajat talab qilinganda ham bir xil darajada halol bo‘lishga harakat qilamanmi?"
+    },
+    {
+      "id": "life_buyer_deception_80",
+      "type": "mainText",
+      "text": "Savdo, shartnomalar yoki qonunchilikka oid murakkab masalalarga duch kelganimda bilimli insonlarga murojaat qilamanmi?"
+    },
+    {
+      "id": "life_buyer_deception_81",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_buyer_deception_82",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Bu hafta davomida quyidagi amallarni bajarishga harakat qiling.",
+      "items": [
+        "Har bir bitimdan oldin o‘zingizdan xaridorning qaroriga ta’sir qilishi mumkin bo‘lgan barcha muhim ma’lumotni aytdimmi, deb so‘rang.",
+        "Tovar yoki xizmatlaringiz tavsifini tekshirib chiqing va u odamlarni chalg‘itmasligiga ishonch hosil qiling.",
+        "Agar tavsifda, narxda yoki tovar xususiyatlarida xato topsangiz, uni imkon qadar tezroq tuzatishga harakat qiling.",
+        "Xaridorga ishonch bilan kafolatlay olmaydigan narsani va’da qilmang.",
+        "Har ish kunining oxirida o‘zingizdan shunday so‘rang: «Bugun men yanada halolroq va ochiqroq bo‘lishim mumkin bo‘lgan hech bo‘lmaganda bitta vaziyat bo‘ldimi?»",
+        "Allohdan sizga rostgo‘ylik, savdoda baraka va odamlarga nisbatan adolatsizlikdan asrashini so‘rang."
+      ]
+    },
+    {
+      "id": "life_buyer_deception_83",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_buyer_deception_84",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Yodingizda tuting:",
+      "items": [
+        "Qasddan qilingan aldov har qanday shaklda bo‘lishidan qat’i nazar haromdir.",
+        "Muhim ma’lumotni ataylab yashirish ham Islomning savdo axloqiga ziddir.",
+        "Qasddan bo‘lmagan xato qasddan qilingan aldovdan farq qiladi. Ammo u aniqlangach, musulmon halol yo‘l tutishi lozim.",
+        "Rostgo‘ylik va ochiqlik savdodagi barakaning sababidir.",
+        "Halol bitim sotuvchi ham, xaridorning ham huquqlarini himoya qiladi.",
+        "Odamlarning ishonchi nafaqat tovar sifatiga, balki sotuvchining halolligiga ham asoslanadi.",
+        "Kafolat majburiyatlari, tovarni qaytarish, tijorat shartnomalari, iste’molchilar huquqlarini himoya qilish, qonunchilik va mulkiy nizolar bilan bog‘liq murakkab masalalarda ishonchli va bilimli olim hamda tegishli sohaning malakali mutaxassisiga murojaat qilish lozim."
+      ]
+    }
+  ]
+}

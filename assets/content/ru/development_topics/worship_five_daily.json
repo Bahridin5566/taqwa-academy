@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_five_daily",
+  "title": "Сохранение пяти ежедневных намазов",
+  "subtitle": "Пять намазов — повторяющаяся обязанность, которая организует весь день вокруг поминания Аллаха. Коран повелевает беречь намазы (Аль-Бакара, 2:238) и сообщает, что они предписаны в определённые времена (Ан-Ниса, 4:103).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_five_daily_1",
+      "type": "introduction",
+      "text": "Пять намазов — повторяющаяся обязанность, которая организует весь день вокруг поминания Аллаха. Коран повелевает беречь намазы (Аль-Бакара, 2:238) и сообщает, что они предписаны в определённые времена (Ан-Ниса, 4:103)."
+    },
+    {
+      "id": "worship_five_daily_2",
+      "type": "hadithEvidence",
+      "text": "Посланник Аллаха ﷺ сравнил пять намазов с рекой, в которой человек омывается пять раз в день, так что грязь не остаётся (Сахих аль-Бухари, №528; Сахих Муслим, №667; смысловой перевод). Это обещание не разрешает сознательно упорствовать в нарушении прав: намаз сопровождается покаянием и исправлением."
+    },
+    {
+      "id": "worship_five_daily_3",
+      "type": "mainText",
+      "text": "Устойчивый порядок: знать границы времени; поставить надёжные напоминания; заранее готовить вуду и место; иметь план для работы, учёбы и дороги; не откладывать без причины до конца времени; после пропуска немедленно узнать обязанность по восполнению. Болезнь и путешествие имеют установленные облегчения, которые изучаются по ханафитскому мазхабу."
+    }
+  ]
+}

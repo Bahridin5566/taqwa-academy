@@ -1,0 +1,143 @@
+{
+  "lessonId": "topic_family_parent_example",
+  "title": "Parents as Role Models",
+  "subtitle": "The topic “Parents as Role Models” requires knowledge, honesty before Allah, and careful respect for people’s rights. It must not be reduced to a slogan, a detached quotation, or a verdict about another person’s heart. This lesson connects belief, intention, conduct, and consequences.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "family_parent_example_1",
+      "type": "section",
+      "title": "Why this topic matters"
+    },
+    {
+      "id": "family_parent_example_2",
+      "type": "introduction",
+      "text": "The topic “Parents as Role Models” requires knowledge, honesty before Allah, and careful respect for people’s rights. It must not be reduced to a slogan, a detached quotation, or a verdict about another person’s heart. This lesson connects belief, intention, conduct, and consequences."
+    },
+    {
+      "id": "family_parent_example_3",
+      "type": "section",
+      "title": "Learning aim"
+    },
+    {
+      "id": "family_parent_example_4",
+      "type": "mainText",
+      "text": "For “Parents as Role Models”: The learner should understand the central spiritual principle, recognize opposing extremes, choose one small achievable step, and know when a qualified scholar, physician, mental-health professional, lawyer, or other specialist is needed."
+    },
+    {
+      "id": "family_parent_example_5",
+      "type": "section",
+      "title": "Guiding principles from the Qur’an and Sunnah"
+    },
+    {
+      "id": "family_parent_example_6",
+      "type": "mainText",
+      "text": "For “Parents as Role Models”: The Qur’an commands justice and excellence (16:90), forbids following what one has no knowledge of (17:36), calls for self-accounting (59:18), and connects change to what people change within themselves (13:11). The Sunnah ties deeds to intentions (al-Bukhari 1; Muslim 1907), teaches wishing good for others (al-Bukhari 13; Muslim 45), and rejects harm (Ibn Majah 2340; grading and context require editorial verification)."
+    },
+    {
+      "id": "family_parent_example_7",
+      "type": "section",
+      "title": "How to understand the topic"
+    },
+    {
+      "id": "family_parent_example_8",
+      "type": "mainText",
+      "text": "For “Parents as Role Models”: Family ethics rests on mercy, consultation, dignity, and fulfilling established rights. No educational advice excuses abuse. When life, health, a child, or property is at risk, safety, qualified help, and lawful measures take priority. The jurisprudence of marriage, divorce, maintenance, and custody depends on case details and jurisdiction."
+    },
+    {
+      "id": "family_parent_example_9",
+      "type": "section",
+      "title": "Practical application"
+    },
+    {
+      "id": "family_parent_example_10",
+      "type": "practice",
+      "title": "Practical application",
+      "items": [
+        "For “Parents as Role Models”: Begin with self-accounting that avoids both excuses and destructive self-contempt. Record the fact, intention, another person’s right, and foreseeable harm. Then choose a lawful step, deadline, and source of help. For divorce, property, health, or safety, do not rely on this educational text as an individual ruling."
+      ]
+    },
+    {
+      "id": "family_parent_example_11",
+      "type": "section",
+      "title": "Mistakes to avoid"
+    },
+    {
+      "id": "family_parent_example_12",
+      "type": "mainText",
+      "text": "For “Parents as Role Models”: Do not claim knowledge of hidden intentions; turn spiritual advice into a diagnosis; present one juristic preference as the only valid view; use religious language to control, abuse, or remove a lawful right; or quote scripture without checking source, meaning, and context."
+    },
+    {
+      "id": "family_parent_example_13",
+      "type": "section",
+      "title": "Questions for self-review"
+    },
+    {
+      "id": "family_parent_example_14",
+      "type": "section",
+      "title": "For “Parents as Role Models”: 1. What belief underlies my decision?"
+    },
+    {
+      "id": "family_parent_example_15",
+      "type": "mainText",
+      "text": "2. Whose right may be affected?"
+    },
+    {
+      "id": "family_parent_example_16",
+      "type": "mainText",
+      "text": "3. Is there verified evidence rather than a familiar slogan?"
+    },
+    {
+      "id": "family_parent_example_17",
+      "type": "mainText",
+      "text": "4. What small action is possible today?"
+    },
+    {
+      "id": "family_parent_example_18",
+      "type": "mainText",
+      "text": "5. Is qualified consultation needed?"
+    },
+    {
+      "id": "family_parent_example_19",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "family_parent_example_20",
+      "type": "summary",
+      "title": "Brief conclusion",
+      "text": "A sound study of “Parents as Role Models” joins sincerity, knowledge, action, and accountability. It directs a person toward worshipping Allah and reforming the self, not rushing to condemn others.",
+      "items": [
+        "A sound study of “Parents as Role Models” joins sincerity, knowledge, action, and accountability. It directs a person toward worshipping Allah and reforming the self, not rushing to condemn others."
+      ]
+    }
+  ]
+}

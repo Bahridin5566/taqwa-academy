@@ -1,0 +1,490 @@
+{
+  "lessonId": "develop_patience",
+  "title": "Patience",
+  "subtitle": "Sabr is the inner strength of a believer in worship, in resisting sin, and during life's trials.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:153, 2:155-156; Az-Zumar 39:10",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari, Sahih Muslim, Al-Musannaf",
+      "reference": "Al-Bukhari 1469, 1283; Muslim 1053, 926",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; an-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "sabr_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "sabr_why_1",
+      "type": "introduction",
+      "text": "Every person faces trials throughout life."
+    },
+    {
+      "id": "sabr_why_2",
+      "type": "introduction",
+      "text": "Some lose their health."
+    },
+    {
+      "id": "sabr_why_3",
+      "type": "introduction",
+      "text": "Others lose their wealth."
+    },
+    {
+      "id": "sabr_why_4",
+      "type": "introduction",
+      "text": "Some experience injustice, betrayal, or loneliness."
+    },
+    {
+      "id": "sabr_why_5",
+      "type": "introduction",
+      "text": "Sometimes even wealth, success, and power become tests from Allah."
+    },
+    {
+      "id": "sabr_why_6",
+      "type": "introduction",
+      "text": "In every one of these situations, there is one quality that saves a believer — sabr."
+    },
+    {
+      "id": "sabr_why_7",
+      "type": "introduction",
+      "text": "Sabr is not weakness."
+    },
+    {
+      "id": "sabr_why_8",
+      "type": "introduction",
+      "text": "It is not surrendering to injustice."
+    },
+    {
+      "id": "sabr_why_9",
+      "type": "introduction",
+      "text": "It is not doing nothing."
+    },
+    {
+      "id": "sabr_why_10",
+      "type": "introduction",
+      "text": "Sabr is an inner strength that enables a person to remain obedient to Allah, stay firm upon the truth, and never lose hope even during the most difficult moments of life."
+    },
+    {
+      "id": "sabr_why_11",
+      "type": "introduction",
+      "text": "For this reason, Allah mentions sabr repeatedly throughout the Qur'an."
+    },
+    {
+      "id": "sabr_why_12",
+      "type": "introduction",
+      "text": "Very few qualities are promised such an immense reward as patience."
+    },
+    {
+      "id": "sabr_why_13",
+      "type": "introduction",
+      "text": "Allah has promised His help, His mercy, and His special support to those who are patient."
+    },
+    {
+      "id": "sabr_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what sabr means in Islam;",
+        "the different types of patience;",
+        "why patience is a sign of strong faith;",
+        "how to remain patient during trials;",
+        "how to develop sabr in everyday life."
+      ]
+    },
+    {
+      "id": "sabr_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "sabr_main_1",
+      "type": "mainText",
+      "text": "Sabr is the ability to remain steadfast in obedience to Allah, restrain oneself from sin, and endure life's trials with dignity for the sake of Allah's pleasure. Patience strengthens the heart, increases iman, and brings a person closer to Allah."
+    },
+    {
+      "id": "sabr_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "sabr_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! Seek help through patience and prayer. Indeed, Allah is with those who are patient.\"\nSurah Al-Baqarah, 2:153."
+    },
+    {
+      "id": "sabr_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nWhen a Muslim faces difficulties, Allah directs him to the two greatest sources of strength: patience and prayer. This teaches us that patience is not passive waiting, but a means of drawing closer to Allah and receiving His help."
+    },
+    {
+      "id": "sabr_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, those who are patient will be given their reward without measure.\"\nSurah Az-Zumar, 39:10."
+    },
+    {
+      "id": "sabr_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nFor most righteous deeds, Allah mentions a specific reward. But the reward for patience is so great that Allah places no limit upon it. This demonstrates the extraordinary status of sabr in Islam."
+    },
+    {
+      "id": "sabr_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"We will certainly test you with something of fear, hunger, loss of wealth, lives, and fruits. But give glad tidings to those who are patient—those who, when disaster strikes them, say: 'Indeed, we belong to Allah, and indeed to Him we shall return.'\"\nSurah Al-Baqarah, 2:155–156."
+    },
+    {
+      "id": "sabr_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nTrials are an unavoidable part of every person's life. They do not mean that Allah has abandoned someone. On the contrary, through trials Allah purifies the hearts of the believers, elevates their ranks, and strengthens their faith."
+    },
+    {
+      "id": "sabr_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "sabr_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Sa'id Al-Khudri رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"No one has ever been given a gift better and more comprehensive than patience.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 1469.\nImam Muslim, Sahih, Hadith No. 1053."
+    },
+    {
+      "id": "sabr_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nPatience is one of the greatest blessings Allah grants to a person. Wealth, health, and knowledge bring their greatest benefit only when accompanied by patience. That is why the Prophet ﷺ described sabr as one of the finest gifts a believer can receive."
+    },
+    {
+      "id": "sabr_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Anas ibn Malik رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"True patience is shown at the first shock of a calamity.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 1283.\nImam Muslim, Sahih, Hadith No. 926."
+    },
+    {
+      "id": "sabr_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nReal patience appears in the very first moments of hardship. When a person immediately remembers Allah, restrains his tongue from complaining, and protects his heart from despair, the true strength of his faith becomes evident."
+    },
+    {
+      "id": "sabr_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "sabr_companion_1",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abu Talib رضي الله عنه said:\n\"The relationship of patience to faith is like the relationship of the head to the body. Whoever has no patience has no complete faith.\"\nSource:\nIbn Abi Shaybah, *Al-Musannaf*.\nThis well-known statement of Ali رضي الله عنه has been widely quoted by scholars when explaining the importance of sabr."
+    },
+    {
+      "id": "sabr_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nJust as the body cannot live without the head, faith cannot remain strong without patience. Every Muslim needs sabr every single day: in worship, in resisting sins, and in enduring the trials of life."
+    },
+    {
+      "id": "sabr_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Khattab رضي الله عنه said:\n\"We found the best part of our lives through patience.\"\nNarrated by:\nImam Al-Bukhari in *Sahih* (Book of Patience, as a statement of Umar رضي الله عنه)."
+    },
+    {
+      "id": "sabr_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that true happiness does not come when trials disappear. Rather, it comes when a person learns to endure them for the sake of Allah. It was patience that enabled them to overcome poverty, migration, wars, and countless hardships."
+    },
+    {
+      "id": "sabr_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "sabr_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "sabr_scholars_2",
+      "type": "quote",
+      "text": "\"Patience is to faith what the head is to the body. If the head is lost, the entire body perishes.\""
+    },
+    {
+      "id": "sabr_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Uddat As-Sabirin wa Dhakhirat Ash-Shakirin.*"
+    },
+    {
+      "id": "sabr_scholars_4",
+      "type": "mainText",
+      "text": "This means that without patience, it is impossible to preserve one's faith, remain consistent in worship, or stay away from sins."
+    },
+    {
+      "id": "sabr_scholars_5",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "sabr_scholars_6",
+      "type": "quote",
+      "text": "\"Patience is restraining the soul from discontent, the tongue from complaining, and the limbs from forbidden actions.\""
+    },
+    {
+      "id": "sabr_scholars_7",
+      "type": "mainText",
+      "text": "This definition is based on his explanations in *Sharh Sahih Muslim* and his other scholarly works."
+    },
+    {
+      "id": "sabr_scholars_8",
+      "type": "mainText",
+      "text": "These words summarize the true essence of sabr."
+    },
+    {
+      "id": "sabr_scholars_9",
+      "type": "mainText",
+      "text": "Real patience is reflected not only within the heart but also in a person's speech and actions."
+    },
+    {
+      "id": "sabr_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "sabr_simple_1",
+      "type": "mainText",
+      "text": "The word \"sabr\" (الصبر) comes from the Arabic root ص ب ر, which means:"
+    },
+    {
+      "id": "sabr_simple_2",
+      "type": "mainText",
+      "text": "to restrain;"
+    },
+    {
+      "id": "sabr_simple_3",
+      "type": "mainText",
+      "text": "to hold oneself back;"
+    },
+    {
+      "id": "sabr_simple_4",
+      "type": "mainText",
+      "text": "to remain steadfast;"
+    },
+    {
+      "id": "sabr_simple_5",
+      "type": "mainText",
+      "text": "to stay firm."
+    },
+    {
+      "id": "sabr_simple_6",
+      "type": "mainText",
+      "text": "Therefore, sabr is not simply waiting."
+    },
+    {
+      "id": "sabr_simple_7",
+      "type": "mainText",
+      "text": "It is the ability to control oneself for the sake of Allah."
+    },
+    {
+      "id": "sabr_simple_8",
+      "type": "mainText",
+      "text": "True sabr consists of three essential forms:"
+    },
+    {
+      "id": "sabr_simple_9",
+      "type": "mainText",
+      "text": "patience in obeying Allah;"
+    },
+    {
+      "id": "sabr_simple_10",
+      "type": "mainText",
+      "text": "patience in avoiding sins;"
+    },
+    {
+      "id": "sabr_simple_11",
+      "type": "mainText",
+      "text": "patience during the trials and hardships of life."
+    },
+    {
+      "id": "sabr_simple_12",
+      "type": "mainText",
+      "text": "When a person practices sabr, he does not stop taking action."
+    },
+    {
+      "id": "sabr_simple_13",
+      "type": "mainText",
+      "text": "Instead, he continues doing what pleases Allah despite difficulties."
+    },
+    {
+      "id": "sabr_simple_14",
+      "type": "mainText",
+      "text": "For this reason, patience is considered one of the greatest signs of a believer's strength."
+    },
+    {
+      "id": "sabr_simple_15",
+      "type": "mainText",
+      "text": "Imagine an experienced ship captain."
+    },
+    {
+      "id": "sabr_simple_16",
+      "type": "mainText",
+      "text": "When the sea is calm, steering the ship is easy."
+    },
+    {
+      "id": "sabr_simple_17",
+      "type": "mainText",
+      "text": "But a captain's true skill becomes evident when the storm begins."
+    },
+    {
+      "id": "sabr_simple_18",
+      "type": "mainText",
+      "text": "He does not abandon the wheel."
+    },
+    {
+      "id": "sabr_simple_19",
+      "type": "mainText",
+      "text": "He does not panic."
+    },
+    {
+      "id": "sabr_simple_20",
+      "type": "mainText",
+      "text": "He does not lose hope."
+    },
+    {
+      "id": "sabr_simple_21",
+      "type": "mainText",
+      "text": "Instead, he continues guiding the ship toward its destination."
+    },
+    {
+      "id": "sabr_simple_22",
+      "type": "mainText",
+      "text": "A believer is the same."
+    },
+    {
+      "id": "sabr_simple_23",
+      "type": "mainText",
+      "text": "When life is easy, remaining calm is not difficult."
+    },
+    {
+      "id": "sabr_simple_24",
+      "type": "mainText",
+      "text": "But when illness, loss, injustice, or severe hardships arrive, true sabr becomes visible."
+    },
+    {
+      "id": "sabr_simple_25",
+      "type": "mainText",
+      "text": "Patience does not remove the trial immediately."
+    },
+    {
+      "id": "sabr_simple_26",
+      "type": "mainText",
+      "text": "Rather, it enables a person to pass through it without losing his faith, his dignity, or his trust in Allah."
+    },
+    {
+      "id": "sabr_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "sabr_life_examples",
+      "type": "list",
+      "items": [
+        "But a captain's true skill becomes evident when the storm begins.",
+        "Instead, he continues guiding the ship toward its destination.",
+        "When life is easy, remaining calm is not difficult."
+      ]
+    },
+    {
+      "id": "sabr_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "sabr_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"Patience means doing nothing.\" No. Sabr does not mean passivity. A Muslim must take every lawful means to solve a problem while remaining patient and trusting Allah."
+    },
+    {
+      "id": "sabr_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"If my life is difficult, Allah must be displeased with me.\" No. The greatest trials were experienced by the prophets, followed by the most righteous people. Trials are often a sign that Allah is purifying a believer and raising his rank."
+    },
+    {
+      "id": "sabr_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"Complaining to everyone is part of patience.\" No. It is permissible to explain one's hardship to someone who can genuinely help. However, constant complaining, objecting to one's destiny, or showing dissatisfaction with Allah's decree contradicts true sabr."
+    },
+    {
+      "id": "sabr_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Patience is only needed during calamities.\" No. Patience is equally necessary in worship, in resisting sins, and during times of prosperity so that a person does not become arrogant or heedless."
+    },
+    {
+      "id": "sabr_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "sabr_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "How do I usually react when the first difficulty appears?",
+        "Which is harder for me: remaining patient in worship or resisting temptation?",
+        "Do I complain to people more than I turn to Allah in supplication?",
+        "During hardships, do I remember the immense reward Allah has promised for patience?",
+        "Which trials in my life have brought me closer to Allah?"
+      ]
+    },
+    {
+      "id": "sabr_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "sabr_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Whenever you face any hardship, immediately say: \"Inna lillahi wa inna ilayhi raji'un.\" \"Indeed, we belong to Allah, and indeed to Him we shall return.\"",
+        "Consciously practice patience in at least one situation where you would normally become angry, complain, or lose your temper.",
+        "Every evening, write in the app one trial you experienced that day and what it taught you about drawing closer to Allah."
+      ]
+    },
+    {
+      "id": "sabr_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "sabr_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Sabr is one of the greatest qualities of a believer.",
+        "Patience is required in worship, in avoiding sins, and in enduring life's trials.",
+        "Allah loves those who are patient and has promised them an immeasurable reward.",
+        "True patience is demonstrated at the very first moment of hardship.",
+        "Patience is not weakness or passivity—it is one of the clearest signs of strong faith.",
+        "A person who develops sabr becomes calmer, wiser, more resilient, and closer to Allah."
+      ]
+    }
+  ]
+}

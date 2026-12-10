@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_zakat",
+  "title": "Закот ва поксозии мол",
+  "subtitle": "Закот ҳаққи воҷиб дар навъҳои муайяни мол бо шартҳои муайян аст, на танҳо садақаи ихтиёрӣ. Аллоҳ аз поксозӣ ва парвариш тавассути закот хабар дод (Ат-Тавба, 9:103) ва гурӯҳҳои гирандагонро муайян кард (Ат-Тавба, 9:60).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_zakat_1",
+      "type": "introduction",
+      "text": "Закот ҳаққи воҷиб дар навъҳои муайяни мол бо шартҳои муайян аст, на танҳо садақаи ихтиёрӣ. Аллоҳ аз поксозӣ ва парвариш тавассути закот хабар дод (Ат-Тавба, 9:103) ва гурӯҳҳои гирандагонро муайян кард (Ат-Тавба, 9:60)."
+    },
+    {
+      "id": "worship_zakat_2",
+      "type": "mainText",
+      "text": "Пул, моли тиҷорат, тилло, маҳсулот ва дороиҳои нав қоидаҳои гуногун доранд. Нисоб ва таъсири қарз бояд бо арзиши рӯз ва машварати олими ҳанафӣ ҳисоб шавад. Маблағи собит бе сана ва метод нашр намешавад."
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "lessonId": "topic_life_non_muslim_justice",
+  "title": "Musulmon bo‘lmaganlarga nisbatan adolat",
+  "subtitle": "Adolatli munosabat ishonchni mustahkamlaydi, adovatni kamaytiradi, odamlarning huquqlarini himoya qiladi va Islomni o‘z xulqi bilan munosib tarzda namoyon etishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religio‘sReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "so‘rceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "so‘rces": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_non_muslim_justice_1",
+      "type": "section",
+      "title": "Musulmon bo‘lmaganlarga nisbatan adolat"
+    },
+    {
+      "id": "life_non_muslim_justice_2",
+      "type": "mainText",
+      "text": "Musulmon boshqa dinga e’tiqod qiluvchi insonlar bilan birga o‘qishi, ishlashi, savdo qilishi yoki qo‘shni bo‘lib yashashi mumkin. Ba’zilar Islom musulmon bo‘lmaganlarga har qanday yaxshilik qilishni taqiqlaydi, deb o‘ylaydilar. Boshqalar esa yaxshi munosabatlarni saqlash uchun o‘z dinidan chekinishga tayyor bo‘ladilar. Islom bu ikki haddan oshishni ham rad etadi. U adolatni saqlashga, ahd va shartnomalarga vafo qilishga, odamlarning huquqlarini hurmat qilishga va o‘z diniga sodiq qolishga buyuradi."
+    },
+    {
+      "id": "life_non_muslim_justice_3",
+      "type": "mainText",
+      "text": "Yechim shundaki, har bir insonga adolat bilan munosabatda bo‘lish, va’dalar va shartnomalarni bajarish, hech kimga zulm qilmaslik, joiz bo‘lgan yaxshilikni qilish va shu bilan birga Alloh belgilagan chegaralarni buzmaslik kerak."
+    },
+    {
+      "id": "life_non_muslim_justice_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_non_muslim_justice_5",
+      "type": "introduction",
+      "text": "Adolatli munosabat ishonchni mustahkamlaydi, adovatni kamaytiradi, odamlarning huquqlarini himoya qiladi va Islomni o‘z xulqi bilan munosib tarzda namoyon etishga yordam beradi."
+    },
+    {
+      "id": "life_non_muslim_justice_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_non_muslim_justice_7",
+      "type": "mainText",
+      "text": "Mo‘min Islom diniga sodiq qoladi va ayni paytda musulmon bo‘lmaganlarga nisbatan adolat, halollik va hurmatni namoyon etadi."
+    },
+    {
+      "id": "life_non_muslim_justice_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_non_muslim_justice_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Din sababli sizlarga qarshi urushmagan va sizlarni yurtlaringizdan quvib chiqarmagan kishilarga yaxshilik qilishingiz va ularga nisbatan adolatli bo‘lishingizni Alloh taqiqlamaydi. Albatta, Alloh adolat qiluvchilarni sevadi.»\n«Al-Mumtahana» surasi, 60:8.",
+      "_closed": true
+    },
+    {
+      "id": "life_non_muslim_justice_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Bir qavmga bo‘lgan nafratingiz sizlarni adolatsizlik qilishga undamasin. Adolat qilinglar, bu taqvoga yaqinroqdir.»\n«Al-Moida» surasi, 5:8.",
+      "_closed": true
+    },
+    {
+      "id": "life_non_muslim_justice_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Ey imon keltirganlar! Ahdlarga vafo qilinglar.»\n«Al-Moida» surasi, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_non_muslim_justice_12",
+      "type": "mainText",
+      "text": "Bu oyatlar adolatni saqlashga, majburiyatlarni bajarishga va zulmga yo‘l qo‘ymaslikka chaqiradi."
+    },
+    {
+      "id": "life_non_muslim_justice_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_non_muslim_justice_14",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Amr رضي الله عنهما rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Kim ahd ostidagi kishini o‘ldirsa, Jannatning hidini ham sezmaydi.»\nSahih al-Buxoriy (3166).",
+      "_closed": true
+    },
+    {
+      "id": "life_non_muslim_justice_15",
+      "type": "mainText",
+      "text": "Oisha رضي الله عنها rivoyat qilganlar, Rasululloh ﷺ barcha ishlarda muloyimlikni yaxshi ko‘rar edilar."
+    },
+    {
+      "id": "life_non_muslim_justice_16",
+      "type": "hadithEvidence",
+      "text": "Sahih al-Buxoriy (6927); Sahih Muslim (2165).",
+      "_closed": true
+    },
+    {
+      "id": "life_non_muslim_justice_17",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_non_muslim_justice_18",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari ahd va shartnomalarga vafo qilganlar, odamlarning huquqlarini hurmat qilganlar va musulmonlarga qarshi urushmagan kishilarga nisbatan zulm qilmaganlar. Ular Islomga sodiq qolgan holda adolat va go‘zal xulqni saqlaganlar."
+    },
+    {
+      "id": "life_non_muslim_justice_19",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_non_muslim_justice_20",
+      "type": "mainText",
+      "text": "Imom an-Navaviy adolat va yaxshi muomala botil e’tiqodlarni ma’qullash degani emas, balki Shariat buyruqlarini bajarish ekanini tushuntirgan. Ibn Hajar al-Asqaloniy ahdni buzish va himoya ostidagi kishilarga zulm qilishning og‘ir g‘noh ekanini ta’kidlagan. Qarang: «Sharh Sahih Muslim», muloyimlik haqidagi hadislarga sharhlar; «Fath al-Bari», 3166-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_non_muslim_justice_21",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_non_muslim_justice_22",
+      "type": "mainText",
+      "text": "Musulmon har bir insonga nisbatan halol bo‘lishi shart: aldamasligi, ahd va shartnomalarni buzmasligi, o‘zganing molini o‘zlashtirmasligi va zarar yetkazmasligi kerak. Yaxshi muomala, xushmuomalalik, joiz ishlarda yordam berish va odamlarning huquqlarini himoya qilish Islomga mustahkam sodiqlik bilan uyg‘undir. Agar diniy majburiyatlar, shartnomalar yoki huquqiy oqibatlarga oid murakkab masalalar yuzaga kelsa, ishonchli bilimli olim va tegishli malakali mutaxassisga murojaat qilish lozim."
+    },
+    {
+      "id": "life_non_muslim_justice_23",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_non_muslim_justice_24",
+      "type": "mainText",
+      "text": "Xodim musulmon bo‘lmagan ish beruvchi oldidagi vazifalarini halol bajaradi. Xaridor boshqa dinga mansub sotuvchiga to‘lovni o‘z vaqtida amalga oshiradi. Qo‘shni joiz ishda yoshi katta insonga yordam beradi. Inson Islomga zid bo‘lgan ishlarda qatnashmasdan, boshqalar bilan hurmat bilan muomala qiladi."
+    },
+    {
+      "id": "life_non_muslim_justice_25",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_non_muslim_justice_26",
+      "type": "commonMistake",
+      "text": "Dinidagi farqni bahona qilib adolatsizlikni oqlash."
+    },
+    {
+      "id": "life_non_muslim_justice_27",
+      "type": "commonMistake",
+      "text": "Ahd va va’dalarni buzish."
+    },
+    {
+      "id": "life_non_muslim_justice_28",
+      "type": "commonMistake",
+      "text": "Odamlarga qo‘pol muomala qilish va ularni haqoratlash."
+    },
+    {
+      "id": "life_non_muslim_justice_29",
+      "type": "commonMistake",
+      "text": "Odamlarning roziligini olish uchun Islom belgilagan chegaralardan chiqib ketish."
+    },
+    {
+      "id": "life_non_muslim_justice_30",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_non_muslim_justice_31",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_non_muslim_justice_32",
+      "type": "section",
+      "title": "Men barcha odamlarga nisbatan adolatlimanmi?"
+    },
+    {
+      "id": "life_non_muslim_justice_33",
+      "type": "section",
+      "title": "Men ahd va va’dalarimni bajaramanmi?"
+    },
+    {
+      "id": "life_non_muslim_justice_34",
+      "type": "section",
+      "title": "Men dinimdan chekinmagan holda boshqalarga hurmat ko‘rsatamanmi?"
+    },
+    {
+      "id": "life_non_muslim_justice_35",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_non_muslim_justice_36",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Bergan va’dangizni aniq va o‘z vaqtida bajaring.",
+        "Insonning dinidan qat’i nazar, unga yaxshilik va xushmuomalalik ko‘rsating.",
+        "Boshqalar oldida bajarilmagan majburiyatlaringiz yo‘qligini tekshirib ko‘ring.",
+        "Adolatsiz so‘z va ishlardan saqlaning."
+      ]
+    },
+    {
+      "id": "life_non_muslim_justice_37",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_non_muslim_justice_38",
+      "type": "mainText",
+      "text": "Islom musulmon bo‘lmaganlarga nisbatan adolat, yaxshilik va halollik ko‘rsatishni, ahd va shartnomalarga vafo qilishni, odamlarning huquqlarini himoya qilishni hamda zulmga yo‘l qo‘ymaslikni o‘rgatadi. Mo‘min o‘z diniga sodiq qoladi, joiz chegaralarga amal qiladi va atrofdagilarga nisbatan adolatli hamda munosib muomala orqali Allohning roziligiga erishishga intiladi."
+    }
+  ]
+}

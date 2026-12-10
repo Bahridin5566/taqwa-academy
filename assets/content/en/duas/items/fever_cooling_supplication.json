@@ -1,0 +1,14 @@
+{
+  "id": "fever_cooling_supplication",
+  "status": "available",
+  "source": "Short part of the authentic general healing supplication; al-Bukhari and Muslim",
+  "notes": "This card provides quick access during fever but uses only part of the complete established supplication. The full version is available under `healing_lord_of_mankind`. High fever, confusion, seizures, breathing difficulty, dehydration or worsening symptoms require medical assessment.",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "اللَّهُمَّ رَبَّ النَّاسِ، أَذْهِبِ الْبَأْسَ، اشْفِ أَنْتَ الشَّافِي",
+      "transliteration": "Allahumma Rabban-nas, adh-hibil-ba’s, ishfi Antash-Shafi.",
+      "translation": "O Allah, Lord of mankind, remove the illness. Heal—You are the Healer."
+    }
+  ]
+}

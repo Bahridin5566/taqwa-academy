@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_reduced_reward",
+  "title": "Что уменьшает награду за поклонение",
+  "subtitle": "Действительность поклонения и полнота его награды — связанные, но не одинаковые вопросы. Недостаток искренности, показуха, причинение вреда, попрёки после благотворительности, запретный доход и сознательная небрежность могут повредить делу. Однако нельзя без доказательства объявлять каждую рассеянность полным аннулированием поклонения.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_reduced_reward_1",
+      "type": "introduction",
+      "text": "Действительность поклонения и полнота его награды — связанные, но не одинаковые вопросы. Недостаток искренности, показуха, причинение вреда, попрёки после благотворительности, запретный доход и сознательная небрежность могут повредить делу. Однако нельзя без доказательства объявлять каждую рассеянность полным аннулированием поклонения."
+    },
+    {
+      "id": "worship_reduced_reward_2",
+      "type": "hadithEvidence",
+      "text": "Аллах запретил уничтожать милостыню попрёками и обидой (Аль-Бакара, 2:264) и повелел не делать дела тщетными (Мухаммад, 47:33). Посланник Аллаха ﷺ передал суровое предупреждение о людях, совершавших заметные дела ради людской оценки (Сахих Муслим, №1905; нумерацию и перевод проверить)."
+    },
+    {
+      "id": "worship_reduced_reward_3",
+      "type": "mainText",
+      "text": "Перед делом исправьте намерение; во время дела соблюдайте установленную форму и права людей; после дела избегайте хвастовства, просите принятия и исправляйте причинённый вред. Вопрос о том, делает ли конкретный недостаток поклонение недействительным, относится к фикху и требует ханафитского заключения."
+    }
+  ]
+}

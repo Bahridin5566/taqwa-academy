@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_faith_prophets",
+  "type": "topic",
+  "area": "faith",
+  "title": "Payg‘ambarlar va rasullarga iymon",
+  "sourceLocale": "ru",
+  "locale": "uz",
+  "language": "uz",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 8,
+  "contentFile": "faith_prophets",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

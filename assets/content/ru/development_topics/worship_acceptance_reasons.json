@@ -1,0 +1,56 @@
+{
+  "lessonId": "topic_worship_acceptance_reasons",
+  "title": "Причины принятия благих дел",
+  "subtitle": "Никто не может гарантировать себе принятие поклонения. Верующий соединяет надежду с осторожностью: посвящает дело Аллаху, следует Сунне, использует дозволенное, исполняет условия и после завершения просит о принятии.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_acceptance_reasons_1",
+      "type": "introduction",
+      "text": "Никто не может гарантировать себе принятие поклонения. Верующий соединяет надежду с осторожностью: посвящает дело Аллаху, следует Сунне, использует дозволенное, исполняет условия и после завершения просит о принятии."
+    },
+    {
+      "id": "worship_acceptance_reasons_2",
+      "type": "quranEvidence",
+      "text": "Аллах сказал: «Кто надеется на встречу со своим Господом, пусть совершает праведные дела и никому не поклоняется наряду со своим Господом» (Аль-Кахф, 18:110). Он принимает от богобоязненных (Аль-Маида, 5:27), однако аят нельзя превращать в право объявлять конкретного человека принятым или отвергнутым."
+    },
+    {
+      "id": "worship_acceptance_reasons_3",
+      "type": "hadithEvidence",
+      "text": "Основы: искренность; соответствие руководству Пророка ﷺ; правильные условия поклонения; дозволенный заработок и питание; отсутствие присвоенных прав людей; покаяние в сопутствующем грехе. Посланник Аллаха ﷺ сказал, что Аллах Благ и принимает только благое, затем упомянул человека, чья пища и одежда из запретного (Сахих Муслим, №1015; смысловой перевод). Хадис о намерениях передан аль-Бухари №1 и Муслимом №1907."
+    },
+    {
+      "id": "worship_acceptance_reasons_4",
+      "type": "mainText",
+      "text": "После дела полезны истигфар, скрытие добровольного поклонения от показухи и страх перед самодовольством. Не следует мучительно повторять правильно завершённое поклонение без основания. Юридическая действительность и духовное принятие — не полностью одинаковые понятия; различие должен проверить учёный."
+    }
+  ]
+}

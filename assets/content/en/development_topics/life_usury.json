@@ -1,0 +1,231 @@
+{
+  "lessonId": "topic_life_usury",
+  "title": "Usury (Riba)",
+  "subtitle": "Usury (riba) is one of the gravest prohibitions in Islam. It involves an unjust increase that is forbidden by the Shariah. Unlike trade, where goods or services are exchanged through the mutual consent of both parties while accepting commercial risk, a loan is intended to provide assistance and the repayment of the amount lent, not to generate prohibited income. Therefore, trade and riba are not the same.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_usury_1",
+      "type": "introduction",
+      "text": "Usury (riba) is one of the gravest prohibitions in Islam. It involves an unjust increase that is forbidden by the Shariah. Unlike trade, where goods or services are exchanged through the mutual consent of both parties while accepting commercial risk, a loan is intended to provide assistance and the repayment of the amount lent, not to generate prohibited income. Therefore, trade and riba are not the same."
+    },
+    {
+      "id": "life_usury_2",
+      "type": "introduction",
+      "text": "Problems arise when a person seeks profit at any cost, fails to distinguish between lawful trade and prohibited riba, signs contracts they do not understand, or treats this prohibition lightly."
+    },
+    {
+      "id": "life_usury_3",
+      "type": "introduction",
+      "text": "The solution is to study the general principles of the Shariah, choose lawful means of earning, approach contracts with care, and refrain from making doubtful decisions without knowledge."
+    },
+    {
+      "id": "life_usury_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_usury_5",
+      "type": "introduction",
+      "text": "Understanding the general prohibition of riba helps preserve taqwa, protect one's wealth from what is prohibited, and build financial relationships based on justice."
+    },
+    {
+      "id": "life_usury_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_usury_7",
+      "type": "mainText",
+      "text": "A believer avoids riba, strives for lawful trade, and does not enter financial arrangements whose prohibited nature is unknown to them."
+    },
+    {
+      "id": "life_usury_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_usury_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“Allah has permitted trade and forbidden usury.”\nSurah Al-Baqarah, 2:275.",
+      "_closed": true
+    },
+    {
+      "id": "life_usury_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“O you who have believed! Fear Allah and give up what remains of usury, if you are believers.”\nSurah Al-Baqarah, 2:278.",
+      "_closed": true
+    },
+    {
+      "id": "life_usury_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“But if you do not do so, then be informed of a war from Allah and His Messenger...”\nSurah Al-Baqarah, 2:279.",
+      "_closed": true
+    },
+    {
+      "id": "life_usury_12",
+      "type": "mainText",
+      "text": "These verses clearly distinguish lawful trade from prohibited riba and warn of the gravity of this sin."
+    },
+    {
+      "id": "life_usury_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_usury_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Jabir رضي الله عنه:\n“The Messenger of Allah ﷺ cursed the one who consumes usury, the one who pays it, the one who records the transaction, and its two witnesses, saying: ‘They are all alike.’”\nSahih Muslim (1598).",
+      "_closed": true
+    },
+    {
+      "id": "life_usury_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Prophet ﷺ said:\n“Avoid the seven destructive sins...”\nAmong them, he mentioned usury.\nSahih al-Bukhari (2766); Sahih Muslim (89).",
+      "_closed": true
+    },
+    {
+      "id": "life_usury_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_usury_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ took the prohibition of riba very seriously, strove to avoid doubtful financial dealings, and adhered to lawful trade."
+    },
+    {
+      "id": "life_usury_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_usury_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained the gravity of the prohibition of riba and the obligation to refrain from it. See: Sharh Sahih Muslim, commentary on Hadith no. 1598."
+    },
+    {
+      "id": "life_usury_20",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani discussed in detail the hadiths concerning the major sins and the prohibition of usury. See: Fath al-Bari, commentary on Hadith no. 2766."
+    },
+    {
+      "id": "life_usury_21",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_usury_22",
+      "type": "mainText",
+      "text": "Trade is based on the exchange of goods or services and involves commercial risk, whereas a loan is intended as temporary assistance followed by repayment of the debt. Therefore, not every profit should be regarded as trade, nor should every contract be considered lawful without proper knowledge. Before signing complex financial documents, it is beneficial to study their contents carefully and seek qualified advice. One should not independently issue religious rulings regarding specific banking products, loans, investments, or other financial contracts."
+    },
+    {
+      "id": "life_usury_23",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_usury_24",
+      "type": "commonMistake",
+      "text": "Treating trade and riba as the same."
+    },
+    {
+      "id": "life_usury_25",
+      "type": "commonMistake",
+      "text": "Signing contracts without understanding their terms."
+    },
+    {
+      "id": "life_usury_26",
+      "type": "commonMistake",
+      "text": "Seeking profit at any cost."
+    },
+    {
+      "id": "life_usury_27",
+      "type": "commonMistake",
+      "text": "Giving or accepting religious rulings without knowledge."
+    },
+    {
+      "id": "life_usury_28",
+      "type": "commonMistake",
+      "text": "Independently declaring specific financial products to be lawful or prohibited."
+    },
+    {
+      "id": "life_usury_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_usury_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Am I striving to earn a lawful income?",
+        "Do I study the terms of contracts before signing them?",
+        "Do I seek clarification when I do not understand financial matters?"
+      ]
+    },
+    {
+      "id": "life_usury_31",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_usury_32",
+      "type": "mainText",
+      "text": "✔ Read the verses about the prohibition of riba in Surah Al-Baqarah."
+    },
+    {
+      "id": "life_usury_33",
+      "type": "mainText",
+      "text": "✔ Check whether you understand the terms of your current contracts."
+    },
+    {
+      "id": "life_usury_34",
+      "type": "mainText",
+      "text": "✔ Do not sign financial documents whose meaning you do not understand."
+    },
+    {
+      "id": "life_usury_35",
+      "type": "mainText",
+      "text": "✔ If a complex issue arises, consult a trustworthy and knowledgeable scholar as well as a qualified financial and legal specialist."
+    },
+    {
+      "id": "life_usury_36",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_usury_37",
+      "type": "mainText",
+      "text": "Riba is one of the gravest prohibitions in Islam, whereas trade is fundamentally lawful when conducted in accordance with the requirements of the Shariah. A believer avoids prohibited income, approaches financial obligations with care, and does not make hasty judgments about complex agreements. Every specific banking product, financial contract, investment arrangement, or other complex property-related matter requires consultation with a trustworthy and knowledgeable scholar and an appropriately qualified financial and legal specialist."
+    }
+  ]
+}

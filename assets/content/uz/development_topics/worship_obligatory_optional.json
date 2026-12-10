@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_obligatory_optional",
+  "title": "Farz va qo‘shimcha ibodat muvozanati",
+  "subtitle": "Qo‘shimcha ibodat qalbni mustahkamlaydi, ammo farz yoki insonlar haqqining o‘rnini bosmaydi. Hadisi qudsiyda bandaning Allohga eng sevimli yaqinlashuvi avval farz qilingan amallar bilan boshlanishi, so‘ng nafl bilan davom etishi bayon qilingan (Sahih al-Buxoriy, №6502; ma’no tarjimasi).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_obligatory_optional_1",
+      "type": "introduction",
+      "text": "Qo‘shimcha ibodat qalbni mustahkamlaydi, ammo farz yoki insonlar haqqining o‘rnini bosmaydi. Hadisi qudsiyda bandaning Allohga eng sevimli yaqinlashuvi avval farz qilingan amallar bilan boshlanishi, so‘ng nafl bilan davom etishi bayon qilingan (Sahih al-Buxoriy, №6502; ma’no tarjimasi)."
+    },
+    {
+      "id": "worship_obligatory_optional_2",
+      "type": "hadithEvidence",
+      "text": "Salmon رضي الله عنه Robb, tana va oilaning haqlari borligini eslatgan, Rasululloh ﷺ bu so‘zni tasdiqlaganlar (Sahih al-Buxoriy, №1968). Avval farzlar va huquqlar, keyin barqaror qo‘shimcha amal saqlanadi."
+    },
+    {
+      "id": "worship_obligatory_optional_3",
+      "type": "mainText",
+      "text": "Farz, vojib, sunnati muakkada va nafl toifalari hanafiy mazhabi bo‘yicha olim tomonidan tekshirilishi kerak."
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_disagreement_adab",
+  "title": "Islomiy ixtilof odobi",
+  "subtitle": "Ixtilof odobiga rioya qilish birodarlikni saqlaydi, adovatni kamaytiradi, haqiqatni izlashga yordam beradi va jamiyatni adolatsizlikdan himoya qiladi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religio‘sReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "so‘rceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "so‘rces": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_disagreement_adab_1",
+      "type": "section",
+      "title": "Islomiy ixtilof odobi"
+    },
+    {
+      "id": "life_disagreement_adab_2",
+      "type": "mainText",
+      "text": "Ixtiloflar oila, jamiyat, ish joyi va diniy masalalarni muhokama qilishda yuzaga keladi. Ba’zilar bahsni g‘alaba qozonish uchun boshlaydi, boshqalar esa haqorat, ayblash va hatto asossiz takfirgacha borib yetadi. Yana boshqa bir chekka yo‘l ham bor — har qanday ixtilofni birdek to‘g‘ri deb hisoblash. Islom samimiy niyat bilan haqiqatni izlashni, adolatni saqlashni va odamlarga hurmat bilan munosabatda bo‘lishni o‘rgatadi."
+    },
+    {
+      "id": "life_disagreement_adab_3",
+      "type": "mainText",
+      "text": "Yechim shundaki, o‘z bilimini tekshirish, masalalarni xotirjam muhokama qilish, ulamolar o‘rtasidagi joiz ixtiloflarni Qur’on va ishonchli Sunnatda ochiq taqiqlangan narsalardan ajrata bilish, odamlarni haqorat qilmaslik va musulmonlarni shar’iy asos bo‘lmasdan kufrda ayblamaslik kerak."
+    },
+    {
+      "id": "life_disagreement_adab_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_disagreement_adab_5",
+      "type": "introduction",
+      "text": "Ixtilof odobiga rioya qilish birodarlikni saqlaydi, adovatni kamaytiradi, haqiqatni izlashga yordam beradi va jamiyatni adolatsizlikdan himoya qiladi."
+    },
+    {
+      "id": "life_disagreement_adab_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_disagreement_adab_7",
+      "type": "mainText",
+      "text": "Mo‘min bahsda g‘alaba qozonishga emas, haqiqatni topishga intiladi va kelisha olmagan taqdirda ham Islom odobini saqlaydi."
+    },
+    {
+      "id": "life_disagreement_adab_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_disagreement_adab_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«...O‘zaro tortishmanglar, aks holda sustlashib, kuchingiz ketadi...»\n«Al-Anfol» surasi, 8:46.",
+      "_closed": true
+    },
+    {
+      "id": "life_disagreement_adab_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Agar biror narsa haqida ixtilof qilsangiz, uni Allohga va Rasuliga qaytaring...»\n«An-Niso» surasi, 4:59.",
+      "_closed": true
+    },
+    {
+      "id": "life_disagreement_adab_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Bir qavmga bo‘lgan nafratingiz sizlarni adolatsizlik qilishga undamasin. Adolat qilinglar. Bu taqvoga yaqinroqdir.»\n«Al-Moida» surasi, 5:8.",
+      "_closed": true
+    },
+    {
+      "id": "life_disagreement_adab_12",
+      "type": "mainText",
+      "text": "Bu oyatlar birlikni saqlashga, Qur’on va Sunnatga qaytishga hamda ixtilof paytida ham adolatni saqlashga chaqiradi."
+    },
+    {
+      "id": "life_disagreement_adab_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_disagreement_adab_14",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Kim Allohga va Oxirat kuniga iymon keltirgan bo‘lsa, yaxshi so‘z gapirsin yoki sukut saqlasin.»\nSahih al-Buxoriy (6018); Sahih Muslim (47).",
+      "_closed": true
+    },
+    {
+      "id": "life_disagreement_adab_15",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Umar رضي الله عنهما rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Agar bir kishi birodariga: “Ey kofir!” desa, bu so‘z ularning biriga qaytadi.»\nSahih al-Buxoriy (6104); Sahih Muslim (60).",
+      "_closed": true
+    },
+    {
+      "id": "life_disagreement_adab_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_disagreement_adab_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari Qur’on va Sunnatga murojaat qilganlar, bir-birlariga hurmat ko‘rsatganlar va ixtilofni adovatga sabab qilmaganlar. Masala asosli turli qarashlarga imkon berganida, ular bir-birlarini g‘noh yoki kufrda ayblashga shoshilmaganlar."
+    },
+    {
+      "id": "life_disagreement_adab_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_disagreement_adab_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy asossiz takfirni taqiqlovchi hadislar musulmonlar uchun jiddiy ogohlantirish ekanini tushuntirgan. Ibn Hajar al-Asqaloniy esa bunday ayblovlar ochiq dalilsiz joiz emasligini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 60-raqamli hadis sharhi; «Fath al-Bari», 6104-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_disagreement_adab_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_disagreement_adab_21",
+      "type": "mainText",
+      "text": "Har bir bahs bir xil darajada haq va botil masalasi emas. Tan olingan ulamolar o‘rtasida joiz ixtilof mavjud bo‘lgan masalalar ham bor, Qur’on va ishonchli Sunnat bilan aniq taqiqlangan masalalar ham bor. Shuning uchun bilimni tekshirish, masalani hurmat bilan muhokama qilish, suhbatdoshni kamsitmaslik va shoshma-shosharlik bilan xulosa chiqarmaslik muhimdir. Murakkab masalalarda ishonchli va ilmli ulamolarga murojaat qilish lozim."
+    },
+    {
+      "id": "life_disagreement_adab_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_disagreement_adab_23",
+      "type": "mainText",
+      "text": "Inson e’tiroz bildirishdan oldin dalillarini tekshiradi. Suhbatdoshlar masalani xotirjam muhokama qilib, shaxsiyatga o‘tmaydilar. Foydalanuvchi musulmonlarga qarshi ayblovlarni ilmsiz tarqatmaydi. Murakkab diniy masalada oila ishonchli olimga murojaat qiladi."
+    },
+    {
+      "id": "life_disagreement_adab_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_disagreement_adab_25",
+      "type": "commonMistake",
+      "text": "Bahslashishni nafs va g‘alaba uchun qilish."
+    },
+    {
+      "id": "life_disagreement_adab_26",
+      "type": "commonMistake",
+      "text": "Qarshi tomonni haqorat qilish yoki kamsitish."
+    },
+    {
+      "id": "life_disagreement_adab_27",
+      "type": "commonMistake",
+      "text": "Musulmonlarni ochiq dalilsiz kufrda ayblash."
+    },
+    {
+      "id": "life_disagreement_adab_28",
+      "type": "commonMistake",
+      "text": "Yetarli ilmsiz fikr bildirish."
+    },
+    {
+      "id": "life_disagreement_adab_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_disagreement_adab_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_disagreement_adab_31",
+      "type": "section",
+      "title": "Men haqiqatni izlayapmanmi yoki bahsda g‘alaba qozonishni istayapmanmi?"
+    },
+    {
+      "id": "life_disagreement_adab_32",
+      "type": "section",
+      "title": "Bahslashishdan oldin bilimimni tekshiramanmi?"
+    },
+    {
+      "id": "life_disagreement_adab_33",
+      "type": "section",
+      "title": "Men rozi bo‘lmasam ham insonga hurmatni saqlaymanmi?"
+    },
+    {
+      "id": "life_disagreement_adab_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_disagreement_adab_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Muhokamadan oldin dalillaringizni tekshiring.",
+        "Agar ishonchingiz komil bo‘lmasa, halol ayting: «Bilmayman».",
+        "Kelishmovchilik bo‘lsa ham haqorat va qo‘pol so‘zlardan saqlaning.",
+        "Murakkab masalalarda ishonchli va ilmli ulamolarga murojaat qiling."
+      ]
+    },
+    {
+      "id": "life_disagreement_adab_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_disagreement_adab_37",
+      "type": "mainText",
+      "text": "Islom ixtiloflarni samimiyat, adolat va hurmat bilan olib borishni o‘rgatadi. Mo‘min o‘z bilimini tekshiradi, joiz ixtiloflarni ochiq taqiqlardan ajratadi, haqorat va asossiz takfirga murojaat qilmaydi, murakkab masalalarda esa ilmli ulamolarga murojaat qilib, haqiqat va Allohning roziligiga intiladi."
+    }
+  ]
+}

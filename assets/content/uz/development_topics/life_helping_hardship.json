@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_helping_hardship",
+  "title": "Qiyinchilikdagi insonga yordam berish",
+  "subtitle": "Odamlarga yordam berish birodarlikni mustahkamlaydi, azob-uqubatni yengillashtiradi, rahm-shafqatni rivojlantiradi va jamiyatni yanada xavfsiz hamda ahil qiladi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religio‘sReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "so‘rceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "so‘rces": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_helping_hardship_1",
+      "type": "section",
+      "title": "Qiyinchilikdagi insonga yordam berish"
+    },
+    {
+      "id": "life_helping_hardship_2",
+      "type": "mainText",
+      "text": "Har bir inson kasallik, yaqinini yo‘qotish, qarzlar, oilaviy muammolar, yolg‘izlik yoki boshqa og‘ir sinovlarga duch kelishi mumkin. Ba’zan odamlar boshqalarning musibatiga aralashishni istamay, beparvo o‘tib ketadilar. Ba’zan esa o‘zlari bajara olmaydigan va’dalarni beradilar. Islom rahm-shafqat ko‘rsatishni, muhtoj insonni qo‘llab-quvvatlashni va uning qadr-qimmatini saqlagan holda imkon qadar yordam berishni o‘rgatadi."
+    },
+    {
+      "id": "life_helping_hardship_3",
+      "type": "mainText",
+      "text": "Yechim shundaki, insonni diqqat bilan tinglash, amaliy yordam taklif qilish, uni kamsitmaslik, zarurat bo‘lmasa uning sirini oshkor qilmaslik hamda vaziyat talab qilsa, shifokor, yurist, psixolog, ijtimoiy yoki favqulodda xizmatlarga murojaat qilishiga yordam berish kerak. Bajarib bo‘lmaydigan narsani va’da qilish mumkin emas."
+    },
+    {
+      "id": "life_helping_hardship_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_helping_hardship_5",
+      "type": "introduction",
+      "text": "Odamlarga yordam berish birodarlikni mustahkamlaydi, azob-uqubatni yengillashtiradi, rahm-shafqatni rivojlantiradi va jamiyatni yanada xavfsiz hamda ahil qiladi."
+    },
+    {
+      "id": "life_helping_hardship_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_helping_hardship_7",
+      "type": "mainText",
+      "text": "Mo‘min boshqa insonning ahvolini imkon qadar samimiyat, hikmat va o‘z imkoniyatlari doirasida yengillashtirishga harakat qiladi."
+    },
+    {
+      "id": "life_helping_hardship_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_helping_hardship_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«...Yaxshilik va taqvo yo‘lida bir-biringizga yordam beringlar. G‘noh va adovat yo‘lida esa bir-biringizga yordam bermanglar...»\n«Al-Moida» surasi, 5:2.",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_hardship_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Ular o‘zlari uni yaxshi ko‘rsalar ham, miskinga, yetimga va asirga taom beradilar.»\n«Al-Inson» surasi, 76:8.",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_hardship_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Yaxshilik qilinglar. Albatta, Alloh yaxshilik qiluvchilarni sevadi.»\n«Al-Baqara» surasi, 2:195.",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_hardship_12",
+      "type": "mainText",
+      "text": "Bu oyatlar odamlarga yordam berishga, yaxshilik qilishga va muhtojlarni qo‘llab-quvvatlashga chaqiradi."
+    },
+    {
+      "id": "life_helping_hardship_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_helping_hardship_14",
+      "type": "hadithEvidence",
+      "text": "Ibn Umar رضي الله عنهما rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Banda birodariga yordam berib turgan ekan, Alloh ham bandasiga yordam beradi.»\nSahih al-Buxoriy (2442); Sahih Muslim (2580).",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_hardship_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Kim mo‘minni dunyo mashaqqatlaridan biridan xalos qilsa, Alloh uni Qiyomat kunining mashaqqatlaridan biridan xalos qiladi.»\nSahih Muslim (2699).",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_hardship_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_helping_hardship_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari muhtojlarni qo‘llab-quvvatlashga intilganlar, mol-mulklarini ulashganlar, so‘z va amal bilan yordam berganlar hamda odamlarga g‘amxo‘rlik qilishni Allohga ibodatning bir qismi deb bilganlar. Ular yordamni samimiyat bilan ko‘rsatganlar va yordam oluvchini kamsitishga intilmaganlar."
+    },
+    {
+      "id": "life_helping_hardship_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_helping_hardship_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy odamlarga yordam berish Alloh mukofot va’da qilgan ulug‘ savobli amallardan ekanini tushuntirgan. Ibn Hajar al-Asqaloniy esa muhtojlarni qo‘llab-quvvatlash va ularning qadr-qimmatini himoya qilishning muhimligini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 2699-raqamli hadis sharhi; «Fath al-Bari», 2442-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_helping_hardship_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_helping_hardship_21",
+      "type": "mainText",
+      "text": "Yordam har doim ham pul degani emas. Ba’zan inson uchun diqqat bilan tinglash, foydali maslahat berish, yechimni birgalikda izlash, shifokor huzuriga hamrohlik qilish, hujjatlar bilan yordam berish, oziq-ovqat, transport yoki parvarishda ko‘maklashish muhimroq bo‘ladi. Shu bilan birga, o‘z imkoniyatlarining chegarasini bilish ham muhimdir. Agar hayotga xavf, zo‘ravonlik, og‘ir kasallik yoki murakkab huquqiy masalalar mavjud bo‘lsa, kechiktirmasdan shifokorlar, yuristlar yoki favqulodda xizmatlarga murojaat qilish kerak."
+    },
+    {
+      "id": "life_helping_hardship_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_helping_hardship_23",
+      "type": "mainText",
+      "text": "Inson do‘stini gapini bo‘lmasdan xotirjam tinglaydi. Qo‘shnilar kasal bo‘lgan oila uchun oziq-ovqat yig‘adilar. Qarindosh yoshi katta insonning shifokor qabuliga borishiga yordam beradi. Tanish malakali yuristni topishga yordam beradi, ammo asossiz va’dalar bermaydi."
+    },
+    {
+      "id": "life_helping_hardship_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_helping_hardship_25",
+      "type": "commonMistake",
+      "text": "Maqtov yoki manfaat uchun yordam berish."
+    },
+    {
+      "id": "life_helping_hardship_26",
+      "type": "commonMistake",
+      "text": "O‘z yordamini eslatib, insonni kamsitish."
+    },
+    {
+      "id": "life_helping_hardship_27",
+      "type": "commonMistake",
+      "text": "Imkoni bo‘lmagan muammoni hal qilishni va’da berish."
+    },
+    {
+      "id": "life_helping_hardship_28",
+      "type": "commonMistake",
+      "text": "Professional tibbiy, huquqiy yoki favqulodda yordam zarurligini e’tiborsiz qoldirish."
+    },
+    {
+      "id": "life_helping_hardship_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_helping_hardship_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_helping_hardship_31",
+      "type": "section",
+      "title": "Men insonni diqqat bilan tinglashga tayyormanmi?"
+    },
+    {
+      "id": "life_helping_hardship_32",
+      "type": "section",
+      "title": "Men samimiyat bilan yordam beramanmi va uning qadr-qimmatini saqlaymanmi?"
+    },
+    {
+      "id": "life_helping_hardship_33",
+      "type": "section",
+      "title": "Qachon mutaxassislarga murojaat qilish kerakligini tushunamanmi?"
+    },
+    {
+      "id": "life_helping_hardship_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_helping_hardship_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Hozir qiyinchilikda bo‘lgan insonni diqqat bilan tinglang.",
+        "Muhtoj inson uchun bitta haqiqiy yaxshilik qiling.",
+        "Agar uni himoya qilish uchun zarur bo‘lmasa, uning sirini saqlang.",
+        "Agar vaziyat sizning imkoniyatingizdan tashqarida bo‘lsa, tegishli mutaxassislarga murojaat qilishiga yordam bering."
+      ]
+    },
+    {
+      "id": "life_helping_hardship_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_helping_hardship_37",
+      "type": "mainText",
+      "text": "Islom qiyinchilikdagi insonga samimiyat, rahm-shafqat va hurmat bilan yordam berishni o‘rgatadi. Mo‘min diqqat bilan tinglaydi, imkoni doirasida amaliy yordam ko‘rsatadi, muhtojning qadr-qimmatini asraydi, bajarib bo‘lmaydigan va’dalarni bermaydi va zarurat tug‘ilganda shifokorlar, yuristlar yoki favqulodda xizmatlarga murojaat qilishiga yordam beradi. Shu bilan u Allohning roziligini va insonlarga foyda yetkazishni ko‘zlaydi."
+    }
+  ]
+}

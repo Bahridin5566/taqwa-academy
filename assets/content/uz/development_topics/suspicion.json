@@ -1,0 +1,595 @@
+{
+  "lessonId": "topic_character_suspicion",
+  "title": "Badgumonlik",
+  "subtitle": "Badgumonlik — odamlar haqida asossiz yomon o‘ylash; mo‘min asossiz gumonlardan saqlanadi va odamlarga yaxshi niyat bilan qaraydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Hujurat 49:12; Al-Isra 17:36; An-Nahl 16:90",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6064; Muslim 2563",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "suspicion_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "suspicion_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "suspicion_why_2",
+      "type": "introduction",
+      "text": "Birinchisi doimo boshqalardan gumon qiladi."
+    },
+    {
+      "id": "suspicion_why_3",
+      "type": "introduction",
+      "text": "Agar kimdir unga salom bermasa, uni mensimayapti deb o‘ylaydi."
+    },
+    {
+      "id": "suspicion_why_4",
+      "type": "introduction",
+      "text": "Agar hamkasbi indamay qolsa, unga qarshi nimadir rejalashtiryapti, deb hisoblaydi."
+    },
+    {
+      "id": "suspicion_why_5",
+      "type": "introduction",
+      "text": "Agar do‘sti javob berishga kechiksa, darhol xiyonat, aldov yoki hurmatsizlikdan shubhalanadi."
+    },
+    {
+      "id": "suspicion_why_6",
+      "type": "introduction",
+      "text": "U odatda odamlarning xatti-harakatlari uchun yaxshi izoh topishga harakat qilmaydi."
+    },
+    {
+      "id": "suspicion_why_7",
+      "type": "introduction",
+      "text": "Shuning uchun uning qalbi doimo xavotir, ishonchsizlik va ichki bezovtalik bilan to‘ladi."
+    },
+    {
+      "id": "suspicion_why_8",
+      "type": "introduction",
+      "text": "Ikkinchi inson ham odamlarning tushunarsiz xatti-harakatlariga duch keladi."
+    },
+    {
+      "id": "suspicion_why_9",
+      "type": "introduction",
+      "text": "Lekin u xulosa chiqarishga shoshilmaydi."
+    },
+    {
+      "id": "suspicion_why_10",
+      "type": "introduction",
+      "text": "Aniq dalillar bo‘lmaguncha, u birodariga yaxshi bahona topishga harakat qiladi."
+    },
+    {
+      "id": "suspicion_why_11",
+      "type": "introduction",
+      "text": "U ko‘plab tushunmovchiliklar yomon niyatdan emas, balki xato, unutuvchanlik, charchoq yoki turli sharoitlar sababli yuz berishini tushunadi."
+    },
+    {
+      "id": "suspicion_why_12",
+      "type": "introduction",
+      "text": "U odamlar haqida kuchli dalillar paydo bo‘lmaguncha yaxshi fikrda bo‘ladi."
+    },
+    {
+      "id": "suspicion_why_13",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "suspicion_why_14",
+      "type": "introduction",
+      "text": "Alloh qaysi birini sevadi?"
+    },
+    {
+      "id": "suspicion_why_15",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "suspicion_why_16",
+      "type": "introduction",
+      "text": "Aynan odamlar haqida yaxshi gumonda bo‘lish va asossiz gumonsirashdan tiyilish pok qalb va yetuk xulqning belgilaridandir."
+    },
+    {
+      "id": "suspicion_why_17",
+      "type": "introduction",
+      "text": "Bu fazilatlar ishonchni mustahkamlaydi, do‘stlikni saqlaydi, oilalarni yanada mustahkam qiladi va odamlarning tinch-totuv yashashiga yordam beradi."
+    },
+    {
+      "id": "suspicion_why_18",
+      "type": "introduction",
+      "text": "Gumonsirash esa buning aksini qiladi."
+    },
+    {
+      "id": "suspicion_why_19",
+      "type": "introduction",
+      "text": "U ishonchni buzadi, xavotirni kuchaytiradi, nizolarni keltirib chiqaradi va hatto yaxshi munosabatlarni ham asta-sekin janjallarga aylantiradi."
+    },
+    {
+      "id": "suspicion_why_20",
+      "type": "introduction",
+      "text": "Ko‘pincha gumonlar yolg‘on bo‘lib chiqadi."
+    },
+    {
+      "id": "suspicion_why_21",
+      "type": "introduction",
+      "text": "Ammo ular qalb va insonlar o‘rtasidagi munosabatlarga yetkazgan zarar uzoq vaqt saqlanib qoladi."
+    },
+    {
+      "id": "suspicion_why_22",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar odamlarni adolatga chaqirganlar."
+    },
+    {
+      "id": "suspicion_why_23",
+      "type": "introduction",
+      "text": "Ular hech qachon odamlarni dalilsiz ayblamaganlar va munosabatlarni taxmin hamda gumonlar ustiga qurishni man qilganlar."
+    },
+    {
+      "id": "suspicion_why_24",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "suspicion_why_25",
+      "type": "introduction",
+      "text": "U zot aksini isbotlaydigan aniq dalillar paydo bo‘lmaguncha, odamlarning xatti-harakatlariga eng yaxshi izohni tanlaganlar."
+    },
+    {
+      "id": "suspicion_why_26",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni odamlar haqida yaxshi fikr yuritadigan, ularni ayblashga shoshilmaydigan va gumonlarga qalbini boshqarishga yo‘l qo‘ymaydigan shaxs qilib tarbiyalaydi."
+    },
+    {
+      "id": "suspicion_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda gumonsirash nima ekanini;",
+        "nima uchun asossiz gumonlar taqiqlanganini;",
+        "oqilona ehtiyotkorlik gumonsirashdan qanday farq qilishini;",
+        "gumonsirash inson va jamiyat uchun qanday oqibatlarga olib kelishini;",
+        "odamlar haqida yaxshi fikr yuritish va shoshma-shosharlik bilan xulosa chiqarmaslik odatini qanday rivojlantirishni."
+      ]
+    },
+    {
+      "id": "suspicion_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "suspicion_main_1",
+      "type": "mainText",
+      "text": "Gumonsirash — bu odamlar haqida yetarli asos va dalillarsiz yomon o‘ylash odatidir. Mo‘min asossiz gumonlardan tiyiladi, odamlar haqida yaxshi fikrda bo‘lishga harakat qiladi va faqat aniq dalillar mavjud bo‘lgandagina xulosa chiqaradi."
+    },
+    {
+      "id": "suspicion_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "suspicion_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey iymon keltirganlar! Ko‘p gumonlardan saqlaninglar. Albatta, ba'zi gumonlar gunohdir. Bir-biringizni kuzatmanglar va bir-biringizni g‘iybat qilmanglar...\"\n\"Al-Hujurot\" surasi, 49:12."
+    },
+    {
+      "id": "suspicion_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh asossiz gumonlarni ochiqchasiga taqiqlaydi. Ko‘pincha aynan gumon josuslik, g‘iybat va nohaq ayblovlarning boshlanishiga sabab bo‘ladi."
+    },
+    {
+      "id": "suspicion_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"O‘zing bilmagan narsaga ergashma. Albatta, quloq, ko‘z va qalbning barchasi uchun javob beriladi.\"\n\"Al-Isro\" surasi, 17:36."
+    },
+    {
+      "id": "suspicion_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMo‘min ilm va dalilsiz xulosa chiqarmaydi. Har qanday ayblov taxminlarga emas, balki haqiqat va dalillarga asoslanishi kerak."
+    },
+    {
+      "id": "suspicion_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, Alloh adolatni buyuradi...\"\n\"An-Nahl\" surasi, 16:90."
+    },
+    {
+      "id": "suspicion_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAdolat asossiz gumonlardan voz kechmasdan turib amalga oshmaydi. Islom odamlarni taxminlarga emas, balki aniq ma'lum bo‘lgan dalillarga qarab baholashni buyuradi."
+    },
+    {
+      "id": "suspicion_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "suspicion_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Gumondan saqlaninglar, chunki gumon eng yolg‘on gapdir. Bir-biringizni kuzatmanglar, ayblaringizni qidirmanglar, hasad qilmanglar, bir-biringizdan yuz o‘girmanglar va dushmanlashmanglar. Ey Allohning bandalari, birodar bo‘linglar.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", Hadis №6064.\nImom Muslim, \"Sahih\", Hadis №2563."
+    },
+    {
+      "id": "suspicion_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nAsossiz gumonlar ko‘plab boshqa gunohlarning boshlanishiga aylanadi. Shuning uchun Rasululloh ﷺ ularni so‘z va amallarga aylanishidan oldin qalbdan chiqarib tashlashni buyurganlar."
+    },
+    {
+      "id": "suspicion_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه aytganlar:\n\"Agar birodaringning so‘ziga yaxshi ma'no topish imkoning bo‘lsa, u haqida yomon gumon qilma.\"\nBu adolatli xalifa Umar رضي الله عنهning mashhur nasihatlaridan bo‘lib, Islom axloqi kitoblarida keng keltirilgan."
+    },
+    {
+      "id": "suspicion_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu nasihatdan nimani tushunamiz?\n\nMo‘min birodarining so‘zlari va amallari uchun eng yaxshi izohni topishga harakat qiladi. Bu musulmonlar o‘rtasidagi ishonchni, muhabbatni va birodarlikni saqlab qoladi."
+    },
+    {
+      "id": "suspicion_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "suspicion_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه aytganlar:\n\"Agar birodaringning so‘ziga yaxshi ma'no topish imkoning bo‘lsa, u haqida yomon gumon qilma.\"\nManba:\nBu adolatli xalifa Umar رضي الله عنهning mashhur nasihatlaridan bo‘lib, Islom axloqi kitoblarida keng keltirilgan."
+    },
+    {
+      "id": "suspicion_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar aniq dalil paydo bo‘lmaguncha o‘z birodarlariga yaxshi bahona topishga harakat qilganlar. Ular yaxshi gumon birodarlikni saqlab qolishini va qalbni adolatsizlikdan himoya qilishini yaxshi bilganlar."
+    },
+    {
+      "id": "suspicion_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Mo‘min birodariga uzr izlaydi, munofiq esa uning ayblarini izlaydi.\"\nManba:\nBu ma'no solih o‘tmishdoshlarning nasihatlariga asoslangan Islom axloqi kitoblarida keltirilgan."
+    },
+    {
+      "id": "suspicion_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nMusulmon insonni tushunishga va unga yaxshi bahona topishga harakat qiladi. Gumonsiraydigan odam esa doimo boshqalarni ayblash uchun sabab izlaydi."
+    },
+    {
+      "id": "suspicion_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "suspicion_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "suspicion_scholars_2",
+      "type": "quote",
+      "text": "\"Harom bo‘lgan gumon — bu hech qanday asosga ega bo‘lmagan gumondir. Ammo aniq belgilar va ishonchli dalillarga asoslangan gumon taqiqlangan gumonlarga kirmaydi.\""
+    },
+    {
+      "id": "suspicion_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* ( «Gumondan saqlaninglar...» hadisi sharhi)."
+    },
+    {
+      "id": "suspicion_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar Islom oqilona ehtiyotkorlikni taqiqlamasligini ko‘rsatadi."
+    },
+    {
+      "id": "suspicion_scholars_5",
+      "type": "mainText",
+      "text": "U faqat odamlarni dalilsiz ayblashni va fikrni taxminlar ustiga qurishni man etadi."
+    },
+    {
+      "id": "suspicion_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "suspicion_scholars_7",
+      "type": "quote",
+      "text": "\"Odamlar haqida yaxshi gumon qilish qalbni poklaydi, doimiy gumonsirash esa uni xavotir, nafrat va bezovtalik bilan to‘ldiradi.\""
+    },
+    {
+      "id": "suspicion_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb kasalliklari va go‘zal axloq tarbiyasi haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "suspicion_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar gumonsirash, eng avvalo, insonning o‘ziga zarar yetkazishini eslatadi."
+    },
+    {
+      "id": "suspicion_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "suspicion_simple_1",
+      "type": "mainText",
+      "text": "Gumonsirash — bu odamlar haqida dalilsiz yoki yetarli asoslarsiz yomon niyatlarni taxmin qilish odatidir."
+    },
+    {
+      "id": "suspicion_simple_2",
+      "type": "mainText",
+      "text": "U avval qalbda paydo bo‘ladi, keyin esa so‘z va amallarda namoyon bo‘ladi."
+    },
+    {
+      "id": "suspicion_simple_3",
+      "type": "mainText",
+      "text": "Gumonsirash ko‘pincha boshqa gunohlarga olib boradi:"
+    },
+    {
+      "id": "suspicion_simple_4",
+      "type": "mainText",
+      "text": "shoshma-shosharlik bilan ayblash;"
+    },
+    {
+      "id": "suspicion_simple_5",
+      "type": "mainText",
+      "text": "g‘iybat;"
+    },
+    {
+      "id": "suspicion_simple_6",
+      "type": "mainText",
+      "text": "odamlarni kuzatish va josuslik qilish;"
+    },
+    {
+      "id": "suspicion_simple_7",
+      "type": "mainText",
+      "text": "boshqalarning ayblarini qidirish;"
+    },
+    {
+      "id": "suspicion_simple_8",
+      "type": "mainText",
+      "text": "ishonchni yo‘qotish;"
+    },
+    {
+      "id": "suspicion_simple_9",
+      "type": "mainText",
+      "text": "odamlarga nisbatan adolatsiz munosabat."
+    },
+    {
+      "id": "suspicion_simple_10",
+      "type": "mainText",
+      "text": "Gumonsirashni oqilona ehtiyotkorlikdan farqlash muhimdir."
+    },
+    {
+      "id": "suspicion_simple_11",
+      "type": "mainText",
+      "text": "Agar xavfning aniq belgilari yoki ishonchli dalillar mavjud bo‘lsa, inson ehtiyotkor bo‘lishga haqli."
+    },
+    {
+      "id": "suspicion_simple_12",
+      "type": "mainText",
+      "text": "Ammo dalillar bo‘lmasa, taxminlarga asoslanib odamlarni ayblash taqiqlanadi."
+    },
+    {
+      "id": "suspicion_simple_13",
+      "type": "mainText",
+      "text": "Gumonsirash quyidagi ko‘rinishlarda namoyon bo‘lishi mumkin:"
+    },
+    {
+      "id": "suspicion_simple_14",
+      "type": "mainText",
+      "text": "sababsiz yomon niyat kutish;"
+    },
+    {
+      "id": "suspicion_simple_15",
+      "type": "mainText",
+      "text": "odamlarga doimiy ishonchsizlik;"
+    },
+    {
+      "id": "suspicion_simple_16",
+      "type": "mainText",
+      "text": "oddiy so‘zlardan yashirin ma'no izlash;"
+    },
+    {
+      "id": "suspicion_simple_17",
+      "type": "mainText",
+      "text": "atrofdagilar zarar yetkazmoqchi deb o‘ylash;"
+    },
+    {
+      "id": "suspicion_simple_18",
+      "type": "mainText",
+      "text": "dalilsiz ayblash;"
+    },
+    {
+      "id": "suspicion_simple_19",
+      "type": "mainText",
+      "text": "hatto ishonchli odamlarga ham ishonmaslik."
+    },
+    {
+      "id": "suspicion_simple_20",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "suspicion_simple_21",
+      "type": "mainText",
+      "text": "odamlar haqida yaxshi fikr yuritishga harakat qiladi;"
+    },
+    {
+      "id": "suspicion_simple_22",
+      "type": "mainText",
+      "text": "hech kimni dalilsiz ayblamaydi;"
+    },
+    {
+      "id": "suspicion_simple_23",
+      "type": "mainText",
+      "text": "ma'lumotni tekshiradi;"
+    },
+    {
+      "id": "suspicion_simple_24",
+      "type": "mainText",
+      "text": "shoshilib xulosa chiqarmaydi;"
+    },
+    {
+      "id": "suspicion_simple_25",
+      "type": "mainText",
+      "text": "oqilona ehtiyotkorlikni asossiz gumondan ajrata oladi;"
+    },
+    {
+      "id": "suspicion_simple_26",
+      "type": "mainText",
+      "text": "qalblarda nima borligini faqat Alloh bilishini unutmaydi."
+    },
+    {
+      "id": "suspicion_simple_27",
+      "type": "mainText",
+      "text": "Yaxshi gumon qalblarni yaqinlashtiradi."
+    },
+    {
+      "id": "suspicion_simple_28",
+      "type": "mainText",
+      "text": "Gumonsirash esa ularni bir-biridan uzoqlashtiradi."
+    },
+    {
+      "id": "suspicion_simple_29",
+      "type": "mainText",
+      "text": "Derazani tasavvur qiling."
+    },
+    {
+      "id": "suspicion_simple_30",
+      "type": "mainText",
+      "text": "Agar oynasi toza bo‘lsa, hamma narsa aniq ko‘rinadi."
+    },
+    {
+      "id": "suspicion_simple_31",
+      "type": "mainText",
+      "text": "Ammo oynasi chang va kir bilan qoplangan bo‘lsa, hatto yaxshi narsalar ham xira ko‘rinadi."
+    },
+    {
+      "id": "suspicion_simple_32",
+      "type": "mainText",
+      "text": "Gumonsirash ana shu kir oynaga o‘xshaydi."
+    },
+    {
+      "id": "suspicion_simple_33",
+      "type": "mainText",
+      "text": "U insonni aslida yomonlik bo‘lmagan joyda ham yomonlikni ko‘rishga majbur qiladi."
+    },
+    {
+      "id": "suspicion_simple_34",
+      "type": "mainText",
+      "text": "Yaxshi gumon esa odamlarga adolat va xotirjamlik bilan qarashga yordam beradi."
+    },
+    {
+      "id": "suspicion_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "suspicion_life_examples",
+      "type": "list",
+      "items": [
+        "Agar oynasi toza bo‘lsa, hamma narsa aniq ko‘rinadi.",
+        "Ammo oynasi chang va kir bilan qoplangan bo‘lsa, hatto yaxshi narsalar ham xira ko‘rinadi.",
+        "U insonni aslida yomonlik bo‘lmagan joyda ham yomonlikni ko‘rishga majbur qiladi."
+      ]
+    },
+    {
+      "id": "suspicion_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "suspicion_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Men shunchaki ehtiyotkor odamman.\" Ehtiyotkorlik va gumonsirash bir xil narsa emas. Ehtiyotkorlik dalillarga asoslanadi. Gumonsirash esa taxminlarga tayanadi."
+    },
+    {
+      "id": "suspicion_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Men odamning yomonligini doimo sezaman.\" His-tuyg‘ular dalil hisoblanmaydi. Mo‘min qarorlarini hislariga emas, dalillarga asoslaydi."
+    },
+    {
+      "id": "suspicion_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Aldanmaslik uchun hammani avvaldan gumon qilish kerak.\" Bunday fikrlash ishonchni buzadi va insonni yolg‘iz qiladi. Islom oqilona ehtiyotkorlikni o‘rgatadi, ammo doimiy ishonchsizlik bilan yashashni emas."
+    },
+    {
+      "id": "suspicion_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Keyinchalik gumonim to‘g‘ri chiqdi, demak men haq edim.\" Ba'zan gumonlar haqiqatan ham to‘g‘ri chiqishi mumkin. Lekin gunoh keyin nima bo‘lganida emas, balki inson dalilsiz turib o‘z qalbida birovni aybdor deb hukm qilganidadir."
+    },
+    {
+      "id": "suspicion_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "suspicion_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men odamlarga yetarli asoslarsiz yomon gumon qilamanmi?",
+        "Avval boshqalarning xatti-harakatlariga yaxshi izoh topishga harakat qilamanmi?",
+        "Xulosa chiqarishdan oldin dalillarni tekshiramanmi?",
+        "Oqilona ehtiyotkorlik bilan asossiz gumonni farqlay olamanmi?",
+        "Mening fikrlarim ishonchni mustahkamlayaptimi yoki munosabatlarni buzayaptimi?"
+      ]
+    },
+    {
+      "id": "suspicion_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "suspicion_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Agar biror odam haqida yomon gumon tug‘ilsa, avval uning xatti-harakatiga kamida bitta yaxshi izoh topishga harakat qiling.",
+        "Aniq dalillar bo‘lmaguncha xulosa chiqarmang.",
+        "Har kuni kechqurun ilovaga gumonni yaxshi gumon bilan almashtira olganingiz yoki shoshma-shosharlik bilan hukm chiqarishdan tiyilganingiz haqida bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "suspicion_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "suspicion_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Gumonsirash — bu odamlar haqida dalil va yetarli asos bo‘lmasdan yomon o‘ylash odatidir.",
+        "Islom asossiz gumonlarni taqiqlaydi va faqat aniq dalillarga tayangan holda hukm chiqarishni buyuradi.",
+        "Oqilona ehtiyotkorlik gumonsirashdan shunisi bilan farq qiladiki, u dalillarga asoslanadi, taxminlarga emas.",
+        "Yaxshi gumon ishonchni mustahkamlaydi, gumonsirash esa munosabatlarni buzadi.",
+        "Rasululloh ﷺ gumonlardan ogohlantirganlar, chunki ular ko‘plab boshqa gunohlarning boshlanishiga sabab bo‘ladi.",
+        "Inson Allohning roziligi uchun qalbini asossiz gumonlardan qanchalik ko‘proq poklasa, uning qalbi shunchalik xotirjam bo‘ladi, odamlar bilan munosabatlari shunchalik mustahkamlanadi va u adolatga, birodarlik muhabbatiga hamda Parvardigorining rahmati va roziligiga shunchalik yaqinlashadi."
+      ]
+    }
+  ]
+}

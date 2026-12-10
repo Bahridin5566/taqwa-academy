@@ -1,0 +1,490 @@
+{
+  "lessonId": "develop_patience",
+  "title": "Sabr",
+  "subtitle": "Sabr — ibodatda, gunohlardan tiyilishda va sinovlarda mo‘minning ichki kuchidir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:153, 2:155-156; Az-Zumar 39:10",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari, Sahih Muslim, Al-Musannaf",
+      "reference": "Al-Bukhari 1469, 1283; Muslim 1053, 926",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; an-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "sabr_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "sabr_why_1",
+      "type": "introduction",
+      "text": "Har bir inson hayotida sinovlarga duch keladi."
+    },
+    {
+      "id": "sabr_why_2",
+      "type": "introduction",
+      "text": "Kimdir sog‘lig‘ini yo‘qotadi."
+    },
+    {
+      "id": "sabr_why_3",
+      "type": "introduction",
+      "text": "Kimdir mol-mulkidan ayriladi."
+    },
+    {
+      "id": "sabr_why_4",
+      "type": "introduction",
+      "text": "Boshqalar esa adolatsizlik, xiyonat yoki yolg‘izlikni boshdan kechiradi."
+    },
+    {
+      "id": "sabr_why_5",
+      "type": "introduction",
+      "text": "Ba'zan esa boylik, muvaffaqiyat va hokimiyatning o‘zi ham inson uchun sinov bo‘ladi."
+    },
+    {
+      "id": "sabr_why_6",
+      "type": "introduction",
+      "text": "Mana shunday vaziyatlarning barchasida insonni qutqaradigan bitta buyuk fazilat bor — sabr."
+    },
+    {
+      "id": "sabr_why_7",
+      "type": "introduction",
+      "text": "Sabr zaiflik emas."
+    },
+    {
+      "id": "sabr_why_8",
+      "type": "introduction",
+      "text": "U adolatsizlikka bo‘ysunish ham emas."
+    },
+    {
+      "id": "sabr_why_9",
+      "type": "introduction",
+      "text": "U hech narsa qilmay kutib o‘tirish ham emas."
+    },
+    {
+      "id": "sabr_why_10",
+      "type": "introduction",
+      "text": "Sabr — bu insonni Allohga itoatda sobit turishga, haqiqatni tark etmaslikka va eng og‘ir damlarda ham umidini yo‘qotmaslikka yordam beradigan ichki kuchdir."
+    },
+    {
+      "id": "sabr_why_11",
+      "type": "introduction",
+      "text": "Shuning uchun Alloh Qur'oni Karimda sabr haqida juda ko‘p marotaba zikr qilgan."
+    },
+    {
+      "id": "sabr_why_12",
+      "type": "introduction",
+      "text": "Hech bir fazilat sabr kabi ulkan mukofot va'dasi bilan tilga olinmagan."
+    },
+    {
+      "id": "sabr_why_13",
+      "type": "introduction",
+      "text": "Aynan sabr qiluvchilarga Alloh O‘z yordamini, rahmatini va alohida qo‘llab-quvvatlashini va'da qilgan."
+    },
+    {
+      "id": "sabr_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda sabr nimani anglatishini;",
+        "sabrning qanday turlari borligini;",
+        "nima uchun sabr kuchli iymon belgisi ekanini;",
+        "sinovlar vaqtida sabrni qanday saqlashni;",
+        "kundalik hayotda sabrni qanday tarbiyalashni."
+      ]
+    },
+    {
+      "id": "sabr_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "sabr_main_1",
+      "type": "mainText",
+      "text": "Sabr — bu Allohning roziligi uchun Unga itoatda sobit turish, o‘zini gunohlardan tiyish va hayot sinovlarini munosib ravishda yengib o‘tish qobiliyatidir. Sabr qalbni mustahkamlaydi, iymonni kuchaytiradi va insonni Allohga yaqinlashtiradi."
+    },
+    {
+      "id": "sabr_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "sabr_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey iymon keltirganlar! Sabr va namoz bilan yordam so‘ranglar. Albatta, Alloh sabr qiluvchilar bilan birgadir.\"\n\"Al-Baqara\" surasi, 2:153."
+    },
+    {
+      "id": "sabr_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMusulmon qiyinchiliklarga duch kelganda, Alloh unga eng buyuk ikki yordam manbaini ko‘rsatadi: sabr va namoz. Bu shuni anglatadiki, sabr shunchaki passiv kutish emas, balki Allohga yaqinlashish va Uning yordamini olish vositasidir."
+    },
+    {
+      "id": "sabr_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, sabr qiluvchilarga mukofotlari hisob-kitobsiz to‘liq beriladi.\"\n\"Az-Zumar\" surasi, 39:10."
+    },
+    {
+      "id": "sabr_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nKo‘pchilik yaxshi amallar uchun Alloh ma'lum mukofotni zikr qiladi. Ammo sabrning mukofoti shu qadar ulkanki, Alloh unga hech qanday chegara qo‘ymagan. Bu Islomda sabrning naqadar ulug‘ martabaga ega ekanini ko‘rsatadi."
+    },
+    {
+      "id": "sabr_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, Biz sizlarni biroz qo‘rquv, ochlik, mol-mulk, jonlar va hosillarning kamayishi bilan sinaymiz. Sabr qiluvchilarga xushxabar bering. Ular boshlariga musibat kelganda: 'Albatta, biz Allohnikimiz va albatta, Unga qaytuvchilarmiz', deydilar.\"\n\"Al-Baqara\" surasi, 2:155–156."
+    },
+    {
+      "id": "sabr_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nSinovlar har bir inson hayotining ajralmas qismidir. Ular Alloh insonni tark etganini anglatmaydi. Aksincha, aynan sinovlar orqali Alloh mo‘minlarning qalbini poklaydi, ularning darajasini yuksaltiradi va iymonini mustahkamlaydi."
+    },
+    {
+      "id": "sabr_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "sabr_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Sa'id al-Xudriy رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Hech kimga sabrdan ko‘ra yaxshiroq va kengroq ne'mat berilmagan.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", Hadis №1469.\nImom Muslim, \"Sahih\", Hadis №1053."
+    },
+    {
+      "id": "sabr_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nSabr — Allohning insonga bergan eng buyuk ne'matlaridan biridir. Mol-dunyo, sog‘liq va ilm faqat inson sabrli bo‘lsa haqiqiy foyda beradi. Shuning uchun Rasululloh ﷺ sabrni eng ulug‘ ne'matlardan biri deb ataganlar."
+    },
+    {
+      "id": "sabr_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Molik رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Haqiqiy sabr musibatning ilk zarbasida namoyon bo‘ladi.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", Hadis №1283.\nImom Muslim, \"Sahih\", Hadis №926."
+    },
+    {
+      "id": "sabr_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHaqiqiy sabr sinovning dastlabki lahzalarida namoyon bo‘ladi. Inson darhol Allohni eslasa, tilini shikoyatdan, qalbini esa noumidlikdan saqlasa, aynan o‘sha paytda uning iymonining kuchi bilinadi."
+    },
+    {
+      "id": "sabr_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "sabr_companion_1",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abu Tolib رضي الله عنه aytganlar:\n\"Sabrning iymonga nisbati xuddi boshning tanaga nisbati kabidir. Kimda sabr bo‘lmasa, uning iymoni ham to‘liq bo‘lmaydi.\"\nManba:\nIbn Abu Shayba, *\"Al-Musannaf\"*.\nBu Ali رضي الله عنهning mashhur hikmatli so‘zlaridan bo‘lib, ulamolar sabrning ahamiyatini tushuntirishda uni keng keltirganlar."
+    },
+    {
+      "id": "sabr_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nQanday qilib tana boshsiz yashay olmasa, insonning iymoni ham sabrsiz mustahkam bo‘la olmaydi. Har bir musulmon har kuni sabrga muhtoj: ibodatda, gunohlardan tiyilishda va hayot sinovlarini yengib o‘tishda."
+    },
+    {
+      "id": "sabr_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه aytganlar:\n\"Hayotimizdagi eng go‘zal davrlarni biz sabr tufayli topdik.\"\nRivoyat qilgan:\nImom al-Buxoriy *\"Sahih\"* asarida (Sabr bobida Umar رضي الله عنهning so‘zi sifatida)."
+    },
+    {
+      "id": "sabr_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar haqiqiy baxt sinovlarning yo‘qolishida emasligini yaxshi tushunganlar. Haqiqiy baxt inson Alloh uchun sabr qilishni o‘rganganida keladi. Aynan sabr ularga qashshoqlikni, hijratni, urushlarni va ko‘plab og‘ir sinovlarni yengib o‘tishga yordam bergan."
+    },
+    {
+      "id": "sabr_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "sabr_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "sabr_scholars_2",
+      "type": "quote",
+      "text": "\"Sabrning iymonga nisbati xuddi boshning tanaga nisbati kabidir. Agar bosh ketadigan bo‘lsa, butun tana halok bo‘ladi.\""
+    },
+    {
+      "id": "sabr_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Uddat as-Sobirin va Zakhirat ash-Shokirin\".*"
+    },
+    {
+      "id": "sabr_scholars_4",
+      "type": "mainText",
+      "text": "Bu shuni anglatadiki, sabrsiz iymonni saqlash, ibodatni davom ettirish va gunohlardan tiyilish mumkin emas."
+    },
+    {
+      "id": "sabr_scholars_5",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "sabr_scholars_6",
+      "type": "quote",
+      "text": "\"Sabr — bu nafsni norozilikdan, tilni shikoyatdan va a'zolarni harom ishlardan tiyib turishdir.\""
+    },
+    {
+      "id": "sabr_scholars_7",
+      "type": "mainText",
+      "text": "Bu ta'rif uning *\"Sharh Sahih Muslim\"* va boshqa asarlaridagi izohlariga asoslanadi."
+    },
+    {
+      "id": "sabr_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar sabrning mohiyatini juda qisqa va aniq ifodalaydi."
+    },
+    {
+      "id": "sabr_scholars_9",
+      "type": "mainText",
+      "text": "Haqiqiy sabr faqat qalbda emas, balki insonning so‘zlari va amallarida ham namoyon bo‘ladi."
+    },
+    {
+      "id": "sabr_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "sabr_simple_1",
+      "type": "mainText",
+      "text": "«Sabr» (الصبر) so‘zi arab tilidagi ص ب ر ildizidan kelib chiqqan bo‘lib, quyidagi ma'nolarni anglatadi:"
+    },
+    {
+      "id": "sabr_simple_2",
+      "type": "mainText",
+      "text": "o‘zini tiyish;"
+    },
+    {
+      "id": "sabr_simple_3",
+      "type": "mainText",
+      "text": "o‘zini ushlab turish;"
+    },
+    {
+      "id": "sabr_simple_4",
+      "type": "mainText",
+      "text": "sobit bo‘lish;"
+    },
+    {
+      "id": "sabr_simple_5",
+      "type": "mainText",
+      "text": "matonat ko‘rsatish."
+    },
+    {
+      "id": "sabr_simple_6",
+      "type": "mainText",
+      "text": "Shuning uchun sabr shunchaki kutish emas."
+    },
+    {
+      "id": "sabr_simple_7",
+      "type": "mainText",
+      "text": "Sabr — bu Alloh uchun o‘z nafsini boshqara bilishdir."
+    },
+    {
+      "id": "sabr_simple_8",
+      "type": "mainText",
+      "text": "Haqiqiy sabr uchta asosiy yo‘nalishni o‘z ichiga oladi:"
+    },
+    {
+      "id": "sabr_simple_9",
+      "type": "mainText",
+      "text": "Allohga itoatda sabr qilish;"
+    },
+    {
+      "id": "sabr_simple_10",
+      "type": "mainText",
+      "text": "gunohlardan tiyilishda sabr qilish;"
+    },
+    {
+      "id": "sabr_simple_11",
+      "type": "mainText",
+      "text": "hayot sinovlari va musibatlariga sabr qilish."
+    },
+    {
+      "id": "sabr_simple_12",
+      "type": "mainText",
+      "text": "Inson sabr qilganda, u harakat qilishdan to‘xtamaydi."
+    },
+    {
+      "id": "sabr_simple_13",
+      "type": "mainText",
+      "text": "U qiyinchiliklarga qaramay, Alloh yaxshi ko‘radigan amallarni davom ettiradi."
+    },
+    {
+      "id": "sabr_simple_14",
+      "type": "mainText",
+      "text": "Shuning uchun sabr mo‘minning eng buyuk kuchlaridan biri hisoblanadi."
+    },
+    {
+      "id": "sabr_simple_15",
+      "type": "mainText",
+      "text": "Tajribali kema kapitanini tasavvur qiling."
+    },
+    {
+      "id": "sabr_simple_16",
+      "type": "mainText",
+      "text": "Dengiz tinch bo‘lsa, kemani boshqarish oson."
+    },
+    {
+      "id": "sabr_simple_17",
+      "type": "mainText",
+      "text": "Ammo haqiqiy mahorat bo‘ron boshlanganda namoyon bo‘ladi."
+    },
+    {
+      "id": "sabr_simple_18",
+      "type": "mainText",
+      "text": "U rulni tashlab ketmaydi."
+    },
+    {
+      "id": "sabr_simple_19",
+      "type": "mainText",
+      "text": "Vahimaga tushmaydi."
+    },
+    {
+      "id": "sabr_simple_20",
+      "type": "mainText",
+      "text": "Umidini yo‘qotmaydi."
+    },
+    {
+      "id": "sabr_simple_21",
+      "type": "mainText",
+      "text": "U kemani maqsad sari boshqarishda davom etadi."
+    },
+    {
+      "id": "sabr_simple_22",
+      "type": "mainText",
+      "text": "Mo‘min ham xuddi shunday bo‘lishi kerak."
+    },
+    {
+      "id": "sabr_simple_23",
+      "type": "mainText",
+      "text": "Hayot tinch va osuda bo‘lsa, xotirjam bo‘lish oson."
+    },
+    {
+      "id": "sabr_simple_24",
+      "type": "mainText",
+      "text": "Ammo kasallik, yo‘qotishlar, adolatsizlik yoki og‘ir sinovlar kelganda haqiqiy sabr namoyon bo‘ladi."
+    },
+    {
+      "id": "sabr_simple_25",
+      "type": "mainText",
+      "text": "Sabr sinovni darhol yo‘q qilmaydi."
+    },
+    {
+      "id": "sabr_simple_26",
+      "type": "mainText",
+      "text": "Lekin u insonga sinovdan iymonini, or-nomusini va Allohga bo‘lgan ishonchini yo‘qotmagan holda o‘tishga yordam beradi."
+    },
+    {
+      "id": "sabr_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "sabr_life_examples",
+      "type": "list",
+      "items": [
+        "Ammo haqiqiy mahorat bo‘ron boshlanganda namoyon bo‘ladi.",
+        "Hayot tinch va osuda bo‘lsa, xotirjam bo‘lish oson.",
+        "Ammo kasallik, yo‘qotishlar, adolatsizlik yoki og‘ir sinovlar kelganda haqiqiy sabr namoyon bo‘ladi."
+      ]
+    },
+    {
+      "id": "sabr_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "sabr_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Sabr — hech narsa qilmaslik.\" Yo‘q. Sabr harakatsizlik degani emas. Musulmon halol sabablarni qo‘llashi, muammoni hal qilish uchun harakat qilishi va shu bilan birga sabr qilishi lozim."
+    },
+    {
+      "id": "sabr_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Agar hayotim og‘ir bo‘lsa, demak Alloh mendan norozi.\" Yo‘q. Eng og‘ir sinovlar avvalo payg‘ambarlarga, undan keyin esa eng solih insonlarga berilgan. Ko‘pincha sinovlar Alloh bandani poklashi va uning martabasini yuksaltirishining belgisidir."
+    },
+    {
+      "id": "sabr_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Hamma odamlarga shikoyat qilish ham sabr hisoblanadi.\" Yo‘q. Yordam bera oladigan kishiga muammosini aytish joiz. Ammo doimo shikoyat qilish, taqdirdan nolish va Allohning hukmidan norozi bo‘lish haqiqiy sabrga zid keladi."
+    },
+    {
+      "id": "sabr_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Sabr faqat musibat paytida kerak.\" Yo‘q. Sabr ibodatni davom ettirishda, gunohlardan tiyilishda va ne'matlar davrida ham zarur, toki inson kibru g‘urur va g‘aflatga tushib qolmasin."
+    },
+    {
+      "id": "sabr_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "sabr_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Qiyinchiliklarga duch kelganimda odatda qanday munosabat bildiraman?",
+        "Men uchun qaysi biri qiyinroq: ibodatda sabr qilishmi yoki gunohdan tiyilishmi?",
+        "Men odamlarga ko‘proq shikoyat qilamanmi yoki Allohga ko‘proq duo qilamanmi?",
+        "Sinov vaqtida sabr qiluvchilarga va'da qilingan buyuk mukofotni eslaymanmi?",
+        "Hayotimdagi qaysi sinovlar meni Allohga yanada yaqinlashtirdi?"
+      ]
+    },
+    {
+      "id": "sabr_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "sabr_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Har qanday qiyinchilikka duch kelganingizda darhol ayting: \"Inna lillahi va inna ilayhi roji'un.\" \"Albatta, biz Allohnikimiz va albatta Unga qaytuvchilarmiz.\"",
+        "Oldin jahlingiz chiqadigan, shikoyat qiladigan yoki g‘azablanadigan hech bo‘lmaganda bitta vaziyatda bu safar ongli ravishda sabr qiling.",
+        "Har kuni kechqurun ilovaga o‘sha kundagi bitta sinovni va u sizni Alloh uchun nimaga o‘rgatganini yozib boring."
+      ]
+    },
+    {
+      "id": "sabr_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "sabr_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Sabr — mo‘minning eng buyuk fazilatlaridan biridir.",
+        "Sabr ibodatda, gunohlarni tark etishda va hayot sinovlarini yengib o‘tishda zarur.",
+        "Alloh sabr qiluvchilarni sevadi va ularga hisobsiz mukofot va'da qilgan.",
+        "Haqiqiy sabr musibatning dastlabki lahzalarida namoyon bo‘ladi.",
+        "Sabr zaiflik yoki harakatsizlik emas — u kuchli iymonning belgisi.",
+        "O‘zida sabrni tarbiyalagan inson xotirjamroq, dono va Allohga yanada yaqinroq bo‘ladi."
+      ]
+    }
+  ]
+}

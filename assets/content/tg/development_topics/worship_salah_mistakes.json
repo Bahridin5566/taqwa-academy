@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_salah_mistakes",
+  "title": "Хатоҳои маъмул нисбат ба намоз",
+  "subtitle": "Хато пеш аз намоз, дар дохили он ва баъд аз он мешавад: вақти нодуруст, покии нокифоя, шитоб, ором нагирифтан, такрори васвасавӣ ё сарзаниши дигарон.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_salah_mistakes_1",
+      "type": "section",
+      "title": "Хатоҳои маъмул нисбат ба намоз"
+    },
+    {
+      "id": "worship_salah_mistakes_2",
+      "type": "introduction",
+      "text": "Хато пеш аз намоз, дар дохили он ва баъд аз он мешавад: вақти нодуруст, покии нокифоя, шитоб, ором нагирифтан, такрори васвасавӣ ё сарзаниши дигарон."
+    },
+    {
+      "id": "worship_salah_mistakes_3",
+      "type": "hadithEvidence",
+      "text": "Расули Худо ﷺ шахси нодуруст намозхондаро ба оромӣ дар ҳолатҳои намоз омӯзонданд (Саҳеҳ Бухорӣ, №757; Саҳеҳ Муслим, №397). Ҳар хато як ҳукм надорад; саҷдаи саҳв ва такрор бояд ҳанафӣ санҷида шавад."
+    }
+  ]
+}

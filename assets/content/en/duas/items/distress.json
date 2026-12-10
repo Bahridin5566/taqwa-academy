@@ -1,0 +1,8 @@
+{
+  "id": "distress",
+  "type": "reference",
+  "status": "available",
+  "related_dua_id": "distress_dua",
+  "context": "trials",
+  "notes": "A contextual entry to the established supplication for severe distress. In crisis, thoughts of self-harm or loss of control require urgent professional help."
+}

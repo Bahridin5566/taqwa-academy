@@ -1,0 +1,14 @@
+{
+  "id": "when_raining",
+  "status": "available",
+  "source": "Хадис, аль-Бухари, № 1032",
+  "notes": "Произносится, когда начинается дождь.",
+  "entries": [
+    {
+      "arabic": "اللَّهُمَّ صَيِّبًا نَافِعًا",
+      "transliteration": "Allahumma sayyiban nafi‘an.",
+      "translation": "О Аллах, сделай этот дождь обильным и полезным."
+    }
+  ],
+  "repeat": 1
+}

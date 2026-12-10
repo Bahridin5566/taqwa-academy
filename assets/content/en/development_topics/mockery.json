@@ -1,0 +1,530 @@
+{
+  "lessonId": "topic_character_mockery",
+  "title": "Mockery",
+  "subtitle": "Mockery is humiliating someone through words, gestures, or actions for laughter; a believer respects everyone's dignity and avoids ridicule.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Hujurat 49:11; Al-Humazah 104:1; Al-Baqarah 2:83",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 10; Muslim 40, 2564",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "mockery_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "mockery_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "mockery_why_2",
+      "type": "introduction",
+      "text": "One enjoys making fun of others."
+    },
+    {
+      "id": "mockery_why_3",
+      "type": "introduction",
+      "text": "He mocks people's appearance, mistakes, way of speaking, clothing, background, or weaknesses, believing that it is only a joke."
+    },
+    {
+      "id": "mockery_why_4",
+      "type": "introduction",
+      "text": "He thinks that if everyone is laughing, then nothing is wrong."
+    },
+    {
+      "id": "mockery_why_5",
+      "type": "introduction",
+      "text": "But he fails to realize that his words may deeply wound another person's heart."
+    },
+    {
+      "id": "mockery_why_6",
+      "type": "introduction",
+      "text": "The other person also has a good sense of humor."
+    },
+    {
+      "id": "mockery_why_7",
+      "type": "introduction",
+      "text": "However, he never humiliates people just to make others laugh."
+    },
+    {
+      "id": "mockery_why_8",
+      "type": "introduction",
+      "text": "He knows that kind words bring happiness, while mockery brings pain."
+    },
+    {
+      "id": "mockery_why_9",
+      "type": "introduction",
+      "text": "If a joke might hurt someone, he chooses not to say it."
+    },
+    {
+      "id": "mockery_why_10",
+      "type": "introduction",
+      "text": "He understands that every person's dignity is a gift from Allah and should never become the object of ridicule."
+    },
+    {
+      "id": "mockery_why_11",
+      "type": "introduction",
+      "text": "Which of these two people will people respect?"
+    },
+    {
+      "id": "mockery_why_12",
+      "type": "introduction",
+      "text": "Which one will Allah love?"
+    },
+    {
+      "id": "mockery_why_13",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "mockery_why_14",
+      "type": "introduction",
+      "text": "Respecting people and avoiding mockery are among the signs of a noble Muslim character."
+    },
+    {
+      "id": "mockery_why_15",
+      "type": "introduction",
+      "text": "These qualities strengthen friendships, make society kinder, and create an atmosphere of mutual respect."
+    },
+    {
+      "id": "mockery_why_16",
+      "type": "introduction",
+      "text": "Mockery does exactly the opposite."
+    },
+    {
+      "id": "mockery_why_17",
+      "type": "introduction",
+      "text": "It humiliates people, destroys trust, creates resentment, hostility, and hatred."
+    },
+    {
+      "id": "mockery_why_18",
+      "type": "introduction",
+      "text": "Very often, a single mocking remark remains in a person's memory for many years."
+    },
+    {
+      "id": "mockery_why_19",
+      "type": "introduction",
+      "text": "It may leave an emotional wound that even sincere apologies cannot completely heal."
+    },
+    {
+      "id": "mockery_why_20",
+      "type": "introduction",
+      "text": "All of the Prophets respected the dignity of people."
+    },
+    {
+      "id": "mockery_why_21",
+      "type": "introduction",
+      "text": "They never humiliated others for entertainment and never allowed people to laugh at someone else's weaknesses."
+    },
+    {
+      "id": "mockery_why_22",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "mockery_why_23",
+      "type": "introduction",
+      "text": "He smiled, joked with people, and brought them joy, but he never lied in his jokes and never hurt anyone through humor."
+    },
+    {
+      "id": "mockery_why_24",
+      "type": "introduction",
+      "text": "That is why Islam teaches a believer to make people happy with his words—not to humiliate them for amusement."
+    },
+    {
+      "id": "mockery_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what mockery means in Islam;",
+        "why it is prohibited;",
+        "how good humor differs from humiliation;",
+        "the consequences of mockery for individuals and society;",
+        "how to develop the habit of speaking respectfully, even while joking."
+      ]
+    },
+    {
+      "id": "mockery_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "mockery_main_1",
+      "type": "mainText",
+      "text": "Mockery is humiliating a person through words, gestures, or actions for the purpose of making others laugh or showing contempt. A believer respects the dignity of every person, avoids mockery, and uses humor only when it causes no harm and does not violate the limits set by Allah."
+    },
+    {
+      "id": "mockery_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "mockery_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! Let not one group ridicule another; perhaps they may be better than them. Nor let women ridicule other women; perhaps they may be better than them. Do not insult one another and do not call one another by offensive nicknames.\"\nSurah Al-Hujurat, 49:11."
+    },
+    {
+      "id": "mockery_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah clearly forbids mockery, humiliating others, and giving offensive nicknames. The person being mocked may be far better in the sight of Allah than the one doing the mocking."
+    },
+    {
+      "id": "mockery_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Woe to every scorner and mocker.\"\nSurah Al-Humazah, 104:1."
+    },
+    {
+      "id": "mockery_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah warns of severe consequences for those who insult and ridicule people with their words."
+    },
+    {
+      "id": "mockery_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Speak kindly to people.\"\nSurah Al-Baqarah, 2:83."
+    },
+    {
+      "id": "mockery_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA Muslim's speech should always bring goodness. Even jokes should remain kind, respectful, and free from harm."
+    },
+    {
+      "id": "mockery_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "mockery_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"A Muslim is the one from whose tongue and hands other Muslims are safe.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 10.\nImam Muslim, Sahih, Hadith No. 40."
+    },
+    {
+      "id": "mockery_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nA believer does not harm people either through his actions or through his words. Mockery is also a form of harm caused by the tongue."
+    },
+    {
+      "id": "mockery_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"It is enough evil for a person to look down upon his Muslim brother.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2564."
+    },
+    {
+      "id": "mockery_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nLooking down on other people is itself a serious sin. Mockery usually grows out of arrogance and the feeling of being superior to others."
+    },
+    {
+      "id": "mockery_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "mockery_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Umar رضي الله عنهما said:\n\"Do not humiliate your brother, for Allah may raise him in rank and lower you.\"\nSource:\nThis meaning is found in works on Islamic ethics based on the teachings of the Companions."
+    },
+    {
+      "id": "mockery_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that humiliating others is a sign of arrogance. A believer respects the dignity of every person and never considers himself better than others."
+    },
+    {
+      "id": "mockery_companion_2",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Malik رضي الله عنه said:\n\"The Messenger of Allah ﷺ had the best character among all people. He never insulted people nor mocked them.\"\nThis meaning is confirmed by numerous authentic reports describing his noble character."
+    },
+    {
+      "id": "mockery_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe humor of the Messenger of Allah ﷺ always brought joy to people. He never used jokes as a means of humiliation or ridicule."
+    },
+    {
+      "id": "mockery_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "mockery_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "mockery_scholars_2",
+      "type": "quote",
+      "text": "\"It is forbidden to mock a Muslim, humiliate him, or call him by offensive nicknames, because this hurts the heart of a believer and violates his rights.\""
+    },
+    {
+      "id": "mockery_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Riyad As-Salihin* and *Sharh Sahih Muslim*."
+    },
+    {
+      "id": "mockery_scholars_4",
+      "type": "mainText",
+      "text": "These words show that respecting a person's dignity is an obligation upon every Muslim."
+    },
+    {
+      "id": "mockery_scholars_5",
+      "type": "mainText",
+      "text": "Even if mockery appears harmless, it may deeply wound another person's heart."
+    },
+    {
+      "id": "mockery_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "mockery_scholars_7",
+      "type": "quote",
+      "text": "\"Arrogance often begins with looking down on people, and this contempt appears in words, looks, and mockery.\""
+    },
+    {
+      "id": "mockery_scholars_8",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about the diseases of the heart and the cultivation of noble character."
+    },
+    {
+      "id": "mockery_scholars_9",
+      "type": "mainText",
+      "text": "These words remind us that mockery is often a sign of hidden arrogance."
+    },
+    {
+      "id": "mockery_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "mockery_simple_1",
+      "type": "mainText",
+      "text": "Mockery is making fun of a person's appearance, character, background, mistakes, weaknesses, or personal traits in order to amuse others or humiliate that person."
+    },
+    {
+      "id": "mockery_simple_2",
+      "type": "mainText",
+      "text": "Mockery is not limited to spoken words."
+    },
+    {
+      "id": "mockery_simple_3",
+      "type": "mainText",
+      "text": "It can also include:"
+    },
+    {
+      "id": "mockery_simple_4",
+      "type": "mainText",
+      "text": "insulting nicknames;"
+    },
+    {
+      "id": "mockery_simple_5",
+      "type": "mainText",
+      "text": "mocking gestures;"
+    },
+    {
+      "id": "mockery_simple_6",
+      "type": "mainText",
+      "text": "imitating someone to make people laugh;"
+    },
+    {
+      "id": "mockery_simple_7",
+      "type": "mainText",
+      "text": "scornful looks;"
+    },
+    {
+      "id": "mockery_simple_8",
+      "type": "mainText",
+      "text": "posting humiliating pictures or messages;"
+    },
+    {
+      "id": "mockery_simple_9",
+      "type": "mainText",
+      "text": "sarcasm intended to belittle another person."
+    },
+    {
+      "id": "mockery_simple_10",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "mockery_simple_11",
+      "type": "mainText",
+      "text": "respects the dignity of every human being;"
+    },
+    {
+      "id": "mockery_simple_12",
+      "type": "mainText",
+      "text": "does not laugh at other people's shortcomings;"
+    },
+    {
+      "id": "mockery_simple_13",
+      "type": "mainText",
+      "text": "does not give offensive nicknames;"
+    },
+    {
+      "id": "mockery_simple_14",
+      "type": "mainText",
+      "text": "uses humor only for good purposes;"
+    },
+    {
+      "id": "mockery_simple_15",
+      "type": "mainText",
+      "text": "never hurts people for entertainment;"
+    },
+    {
+      "id": "mockery_simple_16",
+      "type": "mainText",
+      "text": "remembers that Allah hears every word and knows every intention."
+    },
+    {
+      "id": "mockery_simple_17",
+      "type": "mainText",
+      "text": "Good humor brings people together."
+    },
+    {
+      "id": "mockery_simple_18",
+      "type": "mainText",
+      "text": "Mockery drives them apart."
+    },
+    {
+      "id": "mockery_simple_19",
+      "type": "mainText",
+      "text": "Imagine a glass vase."
+    },
+    {
+      "id": "mockery_simple_20",
+      "type": "mainText",
+      "text": "One careless blow is enough to leave a crack."
+    },
+    {
+      "id": "mockery_simple_21",
+      "type": "mainText",
+      "text": "Even if it is repaired, the mark remains."
+    },
+    {
+      "id": "mockery_simple_22",
+      "type": "mainText",
+      "text": "The human heart is much the same."
+    },
+    {
+      "id": "mockery_simple_23",
+      "type": "mainText",
+      "text": "Sometimes a single mocking remark leaves an emotional wound that a person remembers for many years."
+    },
+    {
+      "id": "mockery_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "mockery_life_examples",
+      "type": "list",
+      "items": [
+        "The heart is like a glass vase—one careless word can leave a crack.",
+        "Even after apologies, the mark of mockery may remain in memory for years.",
+        "A single mockery can leave a spiritual wound that is hard to heal."
+      ]
+    },
+    {
+      "id": "mockery_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "mockery_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"It was only a joke.\" Not every joke is acceptable. If it causes someone pain, embarrassment, or humiliation, it is no longer an innocent joke."
+    },
+    {
+      "id": "mockery_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"Everyone laughed, so it must have been fine.\" No. The fact that many people laugh does not mean Allah is pleased with it. A believer judges his words by the Qur'an and the Sunnah, not by the reaction of the crowd."
+    },
+    {
+      "id": "mockery_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"It's his own fault that he got offended.\" No. A Muslim is responsible first and foremost for his own words. If his speech humiliates another person, he is accountable for the harm he has caused."
+    },
+    {
+      "id": "mockery_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"I'm only doing what everyone else does.\" Following bad examples does not make a sin permissible. A believer follows the guidance of Allah and His Messenger ﷺ, not the bad habits of society."
+    },
+    {
+      "id": "mockery_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "mockery_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I laugh at other people's appearance, mistakes, or weaknesses?",
+        "Would I like to hear the same words said about me?",
+        "Do my jokes bring people joy, or do they hurt them?",
+        "Do I use offensive nicknames?",
+        "Do I defend someone when others begin to mock him?"
+      ]
+    },
+    {
+      "id": "mockery_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "mockery_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Before making a joke, ask yourself: \"Could my words hurt someone's heart?\"",
+        "If people begin mocking someone in your presence, try to stop the conversation or redirect it in a respectful way.",
+        "Every evening, write in the app one situation in which you refrained from mocking someone or supported a person who was being humiliated."
+      ]
+    },
+    {
+      "id": "mockery_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "mockery_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Mockery is humiliating a person through words, gestures, or actions for amusement or contempt.",
+        "Islam forbids ridiculing people, giving them offensive nicknames, and violating their dignity.",
+        "Good humor brings people together, while mockery damages hearts and relationships.",
+        "A believer must respect every person and remember that only Allah knows a person's true worth.",
+        "The Messenger of Allah ﷺ joked with people, but he never humiliated anyone or caused pain through his words.",
+        "The more a person guards his tongue from mockery for the sake of Allah, the softer his heart becomes, the stronger his relationships grow, and the closer he comes to the mercy and pleasure of his Lord."
+      ]
+    }
+  ]
+}

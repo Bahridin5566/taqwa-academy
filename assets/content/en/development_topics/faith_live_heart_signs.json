@@ -1,0 +1,660 @@
+{
+  "lessonId": "topic_faith_live_heart_signs",
+  "title": "Signs of a Living Heart and Strong Faith",
+  "subtitle": "A living heart loves Allah, responds to the truth, and returns quickly in repentance — strong iman is seen first in the state of the heart.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Hadid 57:16; Qaf 50:37; Ar-Ra'd 13:28",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Ibn Abu Shaybah",
+      "reference": "Al-Bukhari 52, 6308; Muslim 1599, 2564; Ibn Abu Shaybah 30384",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; Ibn Taymiyyah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_live_heart_signs_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "faith_live_heart_signs_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "faith_live_heart_signs_why_2",
+      "type": "introduction",
+      "text": "Both consider themselves Muslims."
+    },
+    {
+      "id": "faith_live_heart_signs_why_3",
+      "type": "introduction",
+      "text": "Both know the foundations of Islam."
+    },
+    {
+      "id": "faith_live_heart_signs_why_4",
+      "type": "introduction",
+      "text": "Both perform acts of worship."
+    },
+    {
+      "id": "faith_live_heart_signs_why_5",
+      "type": "introduction",
+      "text": "But the first person's heart has become hard."
+    },
+    {
+      "id": "faith_live_heart_signs_why_6",
+      "type": "introduction",
+      "text": "He rarely remembers Allah."
+    },
+    {
+      "id": "faith_live_heart_signs_why_7",
+      "type": "introduction",
+      "text": "The Qur'an hardly affects him."
+    },
+    {
+      "id": "faith_live_heart_signs_why_8",
+      "type": "introduction",
+      "text": "Sins no longer make him feel regret."
+    },
+    {
+      "id": "faith_live_heart_signs_why_9",
+      "type": "introduction",
+      "text": "Reminders do not change his behavior."
+    },
+    {
+      "id": "faith_live_heart_signs_why_10",
+      "type": "introduction",
+      "text": "He gradually becomes comfortable with heedlessness."
+    },
+    {
+      "id": "faith_live_heart_signs_why_11",
+      "type": "introduction",
+      "text": "The second person also makes mistakes and sometimes falls into sin."
+    },
+    {
+      "id": "faith_live_heart_signs_why_12",
+      "type": "introduction",
+      "text": "But his heart remains alive."
+    },
+    {
+      "id": "faith_live_heart_signs_why_13",
+      "type": "introduction",
+      "text": "When he hears the verses of the Qur'an, his heart softens."
+    },
+    {
+      "id": "faith_live_heart_signs_why_14",
+      "type": "introduction",
+      "text": "When he makes a mistake, he quickly repents."
+    },
+    {
+      "id": "faith_live_heart_signs_why_15",
+      "type": "introduction",
+      "text": "He feels joy when he has an opportunity to do good."
+    },
+    {
+      "id": "faith_live_heart_signs_why_16",
+      "type": "introduction",
+      "text": "He feels concerned when he misses an act of worship."
+    },
+    {
+      "id": "faith_live_heart_signs_why_17",
+      "type": "introduction",
+      "text": "He continually asks Allah to keep his heart firm."
+    },
+    {
+      "id": "faith_live_heart_signs_why_18",
+      "type": "introduction",
+      "text": "Which of these two people is in greater safety?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_19",
+      "type": "introduction",
+      "text": "Who returns to Allah more quickly after making a mistake?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_20",
+      "type": "introduction",
+      "text": "Who faces trials with greater strength?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_21",
+      "type": "introduction",
+      "text": "Who continues to grow spiritually?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_22",
+      "type": "introduction",
+      "text": "The answer is clear."
+    },
+    {
+      "id": "faith_live_heart_signs_why_23",
+      "type": "introduction",
+      "text": "A living heart is a heart filled with iman, love for Allah, fear of Him, and the desire to obey Him. The more alive the heart is, the stronger a person's faith becomes and the easier it is to remain on the straight path."
+    },
+    {
+      "id": "faith_live_heart_signs_why_24",
+      "type": "introduction",
+      "text": "Islam does not focus only on a person's outward actions."
+    },
+    {
+      "id": "faith_live_heart_signs_why_25",
+      "type": "introduction",
+      "text": "It teaches a believer to care first and foremost about the condition of the heart."
+    },
+    {
+      "id": "faith_live_heart_signs_why_26",
+      "type": "introduction",
+      "text": "The heart guides a person's words and deeds."
+    },
+    {
+      "id": "faith_live_heart_signs_why_27",
+      "type": "introduction",
+      "text": "When the heart is alive, it leads a person toward goodness."
+    },
+    {
+      "id": "faith_live_heart_signs_why_28",
+      "type": "introduction",
+      "text": "When the heart becomes diseased, obedience to Allah becomes more difficult."
+    },
+    {
+      "id": "faith_live_heart_signs_why_29",
+      "type": "introduction",
+      "text": "For this reason, a believer regularly examines his heart."
+    },
+    {
+      "id": "faith_live_heart_signs_why_30",
+      "type": "introduction",
+      "text": "He tries to notice the first signs of weakness."
+    },
+    {
+      "id": "faith_live_heart_signs_why_31",
+      "type": "introduction",
+      "text": "He does not wait until heedlessness completely takes control."
+    },
+    {
+      "id": "faith_live_heart_signs_why_32",
+      "type": "introduction",
+      "text": "The Prophets عليهم السلام purified people's hearts before their actions changed."
+    },
+    {
+      "id": "faith_live_heart_signs_why_33",
+      "type": "introduction",
+      "text": "The Messenger of Allah ﷺ raised the Companions so that their hearts were filled with sincerity, taqwa, and love for Allah."
+    },
+    {
+      "id": "faith_live_heart_signs_why_34",
+      "type": "introduction",
+      "text": "That is why their faith remained strong even during the most difficult trials."
+    },
+    {
+      "id": "faith_live_heart_signs_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "which signs indicate that the heart is alive;",
+        "how strong faith appears in daily life;",
+        "which signs reveal that the heart is becoming weak;",
+        "what helps keep the heart alive;",
+        "how to care for the condition of your iman every day."
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "faith_live_heart_signs_main_1",
+      "type": "mainText",
+      "text": "A living heart is a heart that loves Allah, responds quickly to the truth, longs for worship, dislikes sin, and continually returns to its Lord. Such a heart is a sign of strong iman."
+    },
+    {
+      "id": "faith_live_heart_signs_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "faith_live_heart_signs_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Has the time not come for those who believe that their hearts should humble themselves at the remembrance of Allah and at the truth that has been revealed?\"\nSurah Al-Hadid, 57:16."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA living heart becomes humble before the words of Allah. If a person no longer feels this effect for a long time, he should examine his spiritual condition and return more often to the Qur'an."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, in this is a reminder for whoever has a heart or listens attentively while being fully present.\"\nSurah Qaf, 50:37."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nNot everyone benefits from reminders in the same way. The person who benefits is the one whose heart is alive, attentive, and ready to accept the truth."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Those who believe and whose hearts find comfort in the remembrance of Allah. Surely, in the remembrance of Allah do hearts find comfort.\"\nSurah Ar-Ra'd, 13:28."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nOne of the clearest signs of a living heart is that it finds peace in remembering Allah. The closer a person becomes to his Lord, the greater the inner tranquility he experiences."
+    },
+    {
+      "id": "faith_live_heart_signs_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by An-Nu'man ibn Bashir رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Indeed, in the body there is a piece of flesh. If it is sound, the entire body is sound. If it is corrupt, the entire body is corrupt. Indeed, it is the heart.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 52.\nImam Muslim, Sahih, Hadith No. 1599."
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nA person's actions begin with the condition of the heart. When the heart is corrected, the rest of life begins to improve. For this reason, caring for the heart is one of the believer's most important responsibilities."
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurayrah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Indeed, Allah does not look at your bodies or your outward appearances, but He looks at your hearts and your deeds.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2564."
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nA person's true worth before Allah is not determined by outward appearance. What matters most is the condition of the heart and the sincerity of one's deeds. True success therefore begins with purifying the heart and strengthening iman."
+    },
+    {
+      "id": "faith_live_heart_signs_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "faith_live_heart_signs_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nHe said:\n\"Indeed, the believer sees his sins as if he were sitting beneath a mountain, fearing that it might fall upon him. The wicked person, however, sees his sins like a fly that passes by his nose.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6308."
+    },
+    {
+      "id": "faith_live_heart_signs_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nOne of the signs of a living heart is that a believer never treats his sins lightly. The stronger a person's iman becomes, the more he fears disobeying Allah and the quicker he returns to repentance."
+    },
+    {
+      "id": "faith_live_heart_signs_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Ali ibn Abi Talib رضي الله عنه\nHe said:\n\"Iman begins as a white spot in the heart. As iman increases, that whiteness grows until the entire heart becomes white. Hypocrisy begins as a black spot. As it increases, the darkness spreads until the whole heart becomes black.\"\nNarrated by:\nIbn Abu Shaybah, *Al-Musannaf*, Hadith No. 30384."
+    },
+    {
+      "id": "faith_live_heart_signs_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that the condition of the heart is constantly changing. Righteous deeds strengthen the heart and fill it with light. Sins gradually harden the heart if a person does not repent."
+    },
+    {
+      "id": "faith_live_heart_signs_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_2",
+      "type": "quote",
+      "text": "\"The heart has illnesses, and it has remedies. Its life is in the remembrance of Allah, its nourishment is iman, and its healing is sincerity and repentance.\""
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Ighathat al-Lahfan.*"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_4",
+      "type": "mainText",
+      "text": "These words teach us that the heart requires constant spiritual nourishment."
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_5",
+      "type": "mainText",
+      "text": "If a person stops feeding it with faith, it gradually becomes weak."
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Taymiyyah رحمه الله wrote:"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_7",
+      "type": "quote",
+      "text": "\"There is a Paradise in this world. Whoever does not enter it here will not enter the Paradise of the Hereafter.\""
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_8",
+      "type": "importantNote",
+      "text": "Source: *Majmu' al-Fatawa.*"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_9",
+      "type": "mainText",
+      "text": "The scholars explained that this refers to the sweetness of iman, love for Allah, tranquility of the heart, and closeness to Him."
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_10",
+      "type": "mainText",
+      "text": "This is one of the greatest signs of a living heart."
+    },
+    {
+      "id": "faith_live_heart_signs_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_1",
+      "type": "mainText",
+      "text": "A living heart is not a heart that never makes mistakes."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_2",
+      "type": "mainText",
+      "text": "It is a heart that never stops returning to Allah."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_3",
+      "type": "mainText",
+      "text": "Such a heart accepts the truth quickly."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_4",
+      "type": "mainText",
+      "text": "It loves listening to the Qur'an."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_5",
+      "type": "mainText",
+      "text": "It benefits from reminders."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_6",
+      "type": "mainText",
+      "text": "It finds joy in worship."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_7",
+      "type": "mainText",
+      "text": "It feels regret after sin."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_8",
+      "type": "mainText",
+      "text": "It seeks to correct itself."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_9",
+      "type": "mainText",
+      "text": "It loves righteous people."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_10",
+      "type": "mainText",
+      "text": "It tries to avoid everything that distances it from Allah."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_11",
+      "type": "mainText",
+      "text": "The signs of a living heart include:"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_12",
+      "type": "mainText",
+      "text": "love for Allah and the desire to draw closer to Him;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_13",
+      "type": "mainText",
+      "text": "joy in prayer, Qur'an, dhikr, and dua;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_14",
+      "type": "mainText",
+      "text": "regret after committing a sin;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_15",
+      "type": "mainText",
+      "text": "the desire to repent and improve;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_16",
+      "type": "mainText",
+      "text": "humility before the words of Allah;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_17",
+      "type": "mainText",
+      "text": "eagerness to perform good deeds;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_18",
+      "type": "mainText",
+      "text": "love of the truth, even when it opposes personal desires;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_19",
+      "type": "mainText",
+      "text": "interest in beneficial knowledge;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_20",
+      "type": "mainText",
+      "text": "compassion toward people;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_21",
+      "type": "mainText",
+      "text": "continual concern for the purity of the heart."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_22",
+      "type": "mainText",
+      "text": "If a person sees these qualities in himself, he should thank Allah and ask Him to preserve them."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_23",
+      "type": "mainText",
+      "text": "If some of these qualities have become weak, that is not a reason for despair."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_24",
+      "type": "mainText",
+      "text": "It is a call to return to Allah."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_25",
+      "type": "mainText",
+      "text": "A heart can come back to life after weakness."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_26",
+      "type": "mainText",
+      "text": "By the mercy of Allah, it can once again be filled with the light of iman."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_27",
+      "type": "mainText",
+      "text": "Imagine a healthy tree."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_28",
+      "type": "mainText",
+      "text": "It receives enough water and sunlight."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_29",
+      "type": "mainText",
+      "text": "Its leaves remain green."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_30",
+      "type": "mainText",
+      "text": "It produces fruit."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_31",
+      "type": "mainText",
+      "text": "Even a strong wind cannot easily break it."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_32",
+      "type": "mainText",
+      "text": "But if the tree is left without water for a long time, it slowly begins to dry out."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_33",
+      "type": "mainText",
+      "text": "At first, the change is hardly noticeable."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_34",
+      "type": "mainText",
+      "text": "Then the leaves begin to turn yellow."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_35",
+      "type": "mainText",
+      "text": "Eventually, the tree no longer bears fruit."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_36",
+      "type": "mainText",
+      "text": "The human heart is very similar."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_37",
+      "type": "mainText",
+      "text": "When it is continually nourished by the Qur'an, prayer, dhikr, and sincerity, it remains alive and strong."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_38",
+      "type": "mainText",
+      "text": "But when a person forgets Allah, the heart gradually loses its spiritual strength."
+    },
+    {
+      "id": "faith_live_heart_signs_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "faith_live_heart_signs_life_examples",
+      "type": "list",
+      "items": [
+        "But if the tree is left without water for a long time, it slowly begins to dry out.",
+        "When it is continually nourished by the Qur'an, prayer, dhikr, and sincerity, it remains alive and strong.",
+        "But when a person forgets Allah, the heart gradually loses its spiritual strength."
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1. \"A living heart never commits sins.\" No. Even righteous people make mistakes. The difference is that a living heart quickly repents and returns to Allah."
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2. \"If I do not feel strong emotions during worship, my heart must be dead.\" No. The condition of the heart changes over time. A believer continues worshipping Allah even during periods when he does not experience strong spiritual feelings."
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3. \"It is enough to improve only my outward actions.\" No. Islam teaches us to purify the heart before anything else. The heart directs a person's words and actions."
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4. \"If my heart has become hard, it can never change.\" No. Allah has left the door of repentance open for everyone who sincerely returns to Him. Even after many years of heedlessness, the heart can come back to life through the mercy of Allah."
+    },
+    {
+      "id": "faith_live_heart_signs_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "faith_live_heart_signs_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Does prayer bring peace to my heart?",
+        "Does my heart soften when I read or listen to the Qur'an?",
+        "Do I feel sincere regret after committing a sin?",
+        "Do I try to remember Allah more often throughout the day?",
+        "Which signs of a living heart can I see in myself today?"
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "faith_live_heart_signs_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "After every obligatory prayer, spend at least five minutes reading the Qur'an or making quiet dhikr while reflecting on the condition of your heart.",
+        "Perform at least one deed each day that brings you closer to Allah, such as helping someone, giving a secret charity, or sincerely repenting for a sin.",
+        "Every evening, record in the app what brought life to your heart today and what weakened it."
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "faith_live_heart_signs_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "A living heart loves Allah and longs to obey Him.",
+        "Strong iman is reflected not only in words but also in the condition of the heart.",
+        "The Qur'an, prayer, dhikr, and sincere repentance bring the heart to life.",
+        "Sins, heedlessness, and prolonged distance from Allah harden the heart.",
+        "A believer constantly watches over the condition of his heart and asks Allah to keep it firm.",
+        "The more alive a person's heart becomes, the stronger his iman grows, the easier righteous deeds become, and the closer he comes to earning the pleasure of Allah."
+      ]
+    }
+  ]
+}

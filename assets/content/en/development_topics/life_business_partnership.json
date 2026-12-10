@@ -1,0 +1,272 @@
+{
+  "lessonId": "topic_life_business_partnership",
+  "title": "Business Partnerships",
+  "subtitle": "Even close friends or relatives may fall into conflict if they do not clearly define each person's rights and responsibilities in advance.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_business_partnership_1",
+      "type": "section",
+      "title": "Business Partnerships"
+    },
+    {
+      "id": "life_business_partnership_2",
+      "type": "mainText",
+      "text": "In Islam, business partnerships are built upon trust, honesty, and justice. They can become a source of mutual benefit and barakah if the partners clearly define their responsibilities, ownership shares, and decision-making procedures. However, the absence of clear agreements, concealing information, and unfair distribution of profits often lead to conflict and the loss of trust."
+    },
+    {
+      "id": "life_business_partnership_3",
+      "type": "mainText",
+      "text": "Problems arise when partners begin relying only on verbal promises, fail to document the terms of their cooperation, conceal income, shift responsibilities onto one another, or attempt to change the agreement for their own benefit."
+    },
+    {
+      "id": "life_business_partnership_4",
+      "type": "mainText",
+      "text": "The solution is to define the partnership terms in writing from the outset, including the distribution of responsibilities, profit shares, the method of covering losses in accordance with the agreement and the Shariah, decision-making procedures, transparent accounting, and the process for a partner's withdrawal. Honesty must be maintained not only when the agreement is made, but throughout the entire partnership."
+    },
+    {
+      "id": "life_business_partnership_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_business_partnership_6",
+      "type": "introduction",
+      "text": "Even close friends or relatives may fall into conflict if they do not clearly define each person's rights and responsibilities in advance."
+    },
+    {
+      "id": "life_business_partnership_7",
+      "type": "introduction",
+      "text": "Islam calls upon believers to honor agreements, preserve trust, and deal justly with one another. Transparency protects not only property but also brotherly relationships."
+    },
+    {
+      "id": "life_business_partnership_8",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_business_partnership_9",
+      "type": "mainText",
+      "text": "A trustworthy partnership is built upon God-consciousness, honesty, a clear agreement, and mutual responsibility."
+    },
+    {
+      "id": "life_business_partnership_10",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_business_partnership_11",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“O you who have believed, fulfill your contracts.”\nSurah Al-Ma'idah, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_business_partnership_12",
+      "type": "mainText",
+      "text": "This verse establishes the obligation to fulfill lawful agreements, including partnership agreements."
+    },
+    {
+      "id": "life_business_partnership_13",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“Indeed, Allah commands you to render trusts to whom they are due and, when you judge between people, to judge with justice.”\nSurah An-Nisa', 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_business_partnership_14",
+      "type": "mainText",
+      "text": "This verse reminds us that a partner's property and entrusted funds are an amanah."
+    },
+    {
+      "id": "life_business_partnership_15",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“And do not consume one another's wealth unlawfully.”\nSurah Al-Baqarah, 2:188.",
+      "_closed": true
+    },
+    {
+      "id": "life_business_partnership_16",
+      "type": "mainText",
+      "text": "This verse prohibits the unjust appropriation of property and any income acquired through dishonest means."
+    },
+    {
+      "id": "life_business_partnership_17",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_business_partnership_18",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Prophet ﷺ said:\n“The signs of a hypocrite are three: whenever he speaks, he lies; whenever he makes a promise, he breaks it; and whenever he is entrusted, he betrays the trust.”\nSahih al-Bukhari (33); Sahih Muslim (59).",
+      "_closed": true
+    },
+    {
+      "id": "life_business_partnership_19",
+      "type": "mainText",
+      "text": "Honesty and preserving trust are the foundation of every joint undertaking."
+    },
+    {
+      "id": "life_business_partnership_20",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Umar رضي الله عنه also reported that the Messenger of Allah ﷺ said:\n“Each of you is a shepherd, and each of you is responsible for his flock...”\nSahih al-Bukhari (7138); Sahih Muslim (1829).",
+      "_closed": true
+    },
+    {
+      "id": "life_business_partnership_21",
+      "type": "mainText",
+      "text": "Every partner is accountable before Allah for the property entrusted to them, their responsibilities, and the decisions they make."
+    },
+    {
+      "id": "life_business_partnership_22",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_business_partnership_23",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that honoring agreements and preserving trust are part of faith. They strove to fulfill their commitments honestly and avoided injustice in financial dealings."
+    },
+    {
+      "id": "life_business_partnership_24",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_business_partnership_25",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith about the signs of a hypocrite, explained that betraying a trust is among the major sins. See: Sharh Sahih Muslim, commentary on Hadith no. 59."
+    },
+    {
+      "id": "life_business_partnership_26",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, in Fath al-Bari, commenting on Hadith no. 33, explained that it condemns the deliberate breaking of promises and betrayal of trust."
+    },
+    {
+      "id": "life_business_partnership_27",
+      "type": "mainText",
+      "text": "Therefore, a successful partnership is impossible without truthfulness, transparency, and fulfilling one's obligations."
+    },
+    {
+      "id": "life_business_partnership_28",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_business_partnership_29",
+      "type": "mainText",
+      "text": "Two partners signed a written agreement in advance, maintain shared accounts, and regularly discuss the results of their work. Even when disagreements arise, they can rely on clear rules."
+    },
+    {
+      "id": "life_business_partnership_30",
+      "type": "mainText",
+      "text": "Others started a business without a written agreement. After some time, disputes arose over profits, responsibilities, and capital contributions."
+    },
+    {
+      "id": "life_business_partnership_31",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_business_partnership_32",
+      "type": "commonMistake",
+      "text": "Starting a partnership without a written agreement."
+    },
+    {
+      "id": "life_business_partnership_33",
+      "type": "commonMistake",
+      "text": "Failing to define responsibilities and ownership shares in advance."
+    },
+    {
+      "id": "life_business_partnership_34",
+      "type": "commonMistake",
+      "text": "Concealing income or expenses."
+    },
+    {
+      "id": "life_business_partnership_35",
+      "type": "commonMistake",
+      "text": "Using partnership property for personal purposes without consent."
+    },
+    {
+      "id": "life_business_partnership_36",
+      "type": "commonMistake",
+      "text": "Failing to discuss the procedure for a partner's withdrawal."
+    },
+    {
+      "id": "life_business_partnership_37",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_business_partnership_38",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Am I honest with my partner?",
+        "Do I understand my responsibilities?",
+        "Am I willing to maintain transparent records?",
+        "Do I keep my promises?"
+      ]
+    },
+    {
+      "id": "life_business_partnership_39",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_business_partnership_40",
+      "type": "mainText",
+      "text": "✔ Check whether your partnership has been documented in writing."
+    },
+    {
+      "id": "life_business_partnership_41",
+      "type": "mainText",
+      "text": "✔ Make sure the distribution of responsibilities is clear to everyone."
+    },
+    {
+      "id": "life_business_partnership_42",
+      "type": "mainText",
+      "text": "✔ Establish transparent accounting for income and expenses."
+    },
+    {
+      "id": "life_business_partnership_43",
+      "type": "mainText",
+      "text": "✔ Discuss in advance the procedure for a partner's withdrawal and how potential disputes will be resolved."
+    },
+    {
+      "id": "life_business_partnership_44",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_business_partnership_45",
+      "type": "mainText",
+      "text": "A trustworthy partnership grows not only from good personal relationships but also from honesty, a clear agreement, and mutual responsibility. Complex issues involving partnership structures, the distribution of profits and losses, changes in ownership shares, termination of agreements, taxation, and legal matters require consultation with a trustworthy and knowledgeable scholar as well as a qualified lawyer."
+    }
+  ]
+}

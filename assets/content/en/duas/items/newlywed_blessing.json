@@ -1,0 +1,14 @@
+{
+  "id": "newlywed_blessing",
+  "status": "available",
+  "source": "Hadith of Abu Hurayrah رضي الله عنه, al-Tirmidhi, no. 1091; Abu Dawud and Ibn Majah; hasan and sahih",
+  "notes": "Recite when congratulating someone upon marriage. This formula replaced a pre-Islamic congratulation focused only on having many children.",
+  "entries": [
+    {
+      "arabic": "بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
+      "transliteration": "Barakallahu laka, wa baraka ‘alayka, wa jama‘a baynakuma fi khayr.",
+      "translation": "May Allah bless you, send His blessing upon you and unite both of you in goodness."
+    }
+  ],
+  "repeat": 1
+}

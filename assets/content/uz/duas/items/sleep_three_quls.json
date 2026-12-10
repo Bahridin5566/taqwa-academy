@@ -1,0 +1,10 @@
+{
+  "id": "sleep_three_quls",
+  "type": "collection_reference",
+  "status": "available",
+  "related_collection_id": "three_quls",
+  "context": "before_sleep",
+  "sequence_repeat": 3,
+  "notes": "Uyqudan oldin kaftlarni birlashtirib, ularga yengil dam solib, «Ixlos», «Falaq» va «Nos» suralarini o‘qing, so‘ng tananing yetadigan qismlarini silang. Butun ketma-ketlikni uch marta takrorlang.",
+  "context_source": "Oyisha رضي الله عنها hadisi, al-Buxoriy"
+}

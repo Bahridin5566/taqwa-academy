@@ -1,0 +1,1000 @@
+{
+  "@@locale": "tg",
+  "appName": "T- Academy",
+  "appSlogan": "Дониш барои имон ва зиндагӣ",
+  "navHome": "Асосӣ",
+  "navLearning": "Омӯзиш",
+  "navFavorites": "Интихобшуда",
+  "navSettings": "Танзимот",
+  "welcomeGreeting": "Ассалому алайкум",
+  "welcomeSubtitle": "Дониш барои имон ва зиндагӣ",
+  "continueReading": "Идома диҳед",
+  "startLearning": "Омӯзишро оғоз кунед",
+  "startLearningSubtitle": "Энсиклопедияи ахлоқи исломӣ",
+  "bookCompleted": "Китоб хонда шуд",
+  "bookCompletedSubtitle": "Феҳристро кушоед ё аз нав бихонед",
+  "continueLastPosition": "Боби охирин: {title}",
+  "@continueLastPosition": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "continueProgress": "{percent}% омӯхта шуд",
+  "@continueProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "continueFrom": "Аз «{title}»",
+  "@continueFrom": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "sectionCharacter": "Ахлоқ ва рӯҳоният",
+  "homeSectionsTitle": "Бахшҳо",
+  "sectionCharacterDesc": "Тарбияи нафс ва ахлоқи нек",
+  "sectionWorship": "Ибодат",
+  "sectionWorshipDesc": "Намоз, рӯза, закот ва дигар асосҳо",
+  "sectionDuas": "Дуо ва зикрҳо",
+  "sectionDuasDesc": "Дуоҳо ва азкори ҳаррӯза",
+  "sectionTools": "Воситаҳои муфид",
+  "sectionToolsDesc": "Ҳисобҳо ва ёварҳои амалӣ",
+  "sectionCharacterIntro": "Мавод барои тарбияи нафс, таҳкими имон ва парвариши ахлоқи нек.",
+  "sectionWorshipIntro": "Дастурҳои равшан оид ба ибодат ва омӯзиши асосҳои дин.",
+  "sectionDuasIntro": "Дуоҳо ва зикрҳо барои ҳар рӯз.",
+  "sectionToolsIntro": "Воситаҳои амалӣ барои осон намудани корҳои ҳаррӯза.",
+  "sectionMaterialsPreparing": "Ин бахш ҳоло омода мешавад.",
+  "sectionToolsPreparing": "Воситаҳои ин бахш ҳоло омода мешаванд.",
+  "todayForYou": "Имрӯз барои шумо",
+  "todaySuggestion": "Боби нави ахлоқро оғоз кунед",
+  "learningTitle": "Омӯзиш",
+  "learningSearchHint": "Ҷустуҷӯи маводҳо...",
+  "learningAll": "Ҳама",
+  "learningBooks": "Китобҳо",
+  "learningCourses": "Курсҳои таълимӣ",
+  "learningDuas": "Дуоҳо",
+  "learningTools": "Воситаҳо",
+  "favoritesTitle": "Баргузидаҳо",
+  "favoritesBookmarks": "Хатчӯбҳо",
+  "favoritesNotes": "Қайдҳо",
+  "favoritesMaterials": "Материалҳо",
+  "settingsTitle": "Танзимот",
+  "settingsLanguage": "Забон",
+  "settingsLanguageDesc": "Забони интерфейс",
+  "settingsTheme": "Мавзӯъ",
+  "settingsThemeDesc": "Ба зудӣ",
+  "settingsAbout": "Дар бораи барнома",
+
+  "aboutTitle": "Дар бораи барнома",
+  "aboutVersion": "Версия",
+  "aboutDeveloper": "Таҳиягар",
+  "aboutContact": "Тамос",
+  "aboutDescription": "T- Academy — барномаи таълимии исломӣ: ensiklopediya, мавзӯъҳои рушд, курси намоз, вақти намоз ва терминология. Мазмун ба чаҳор забон. Бе интернет кор мекунад.",
+  "aboutLanguages": "Забонҳо: русӣ, тоҷикӣ, узбекӣ, англӣ",
+  "aboutFeatures": "Бе реклама · Бе бақайдгирӣ",
+  "aboutCopyright": "© {year} Bahridin",
+  "@aboutCopyright": {
+    "placeholders": {
+      "year": {
+        "type": "int"
+      }
+    }
+  },
+  "aboutEmailCopied": "Нусха шуд",
+  "languageTg": "Тоҷикӣ",
+  "languageRu": "Русский",
+  "languageEn": "English",
+  "languageUz": "O‘zbekcha",
+  "comingSoon": "Ба зудӣ",
+  "noResults": "Чизе ёфт нашуд",
+  "open": "Кушодан",
+  "encyclopediaTitle": "Энсиклопедияи Ахлоқи Исломӣ",
+  "encyclopediaSubtitle": "21 боб оид ба ахлоқи исломӣ",
+  "materialContents": "Мундариҷаи мавод",
+  "courseTypeLabel": "Курс",
+  "startCourse": "Курсро оғоз кунед",
+  "courseStatusPreparing": "Дар омодасозӣ",
+  "coursePreparingHeadline": "Курси «Намоз қадам ба қадам» дар ҳоли омодасозӣ аст.",
+  "coursePreparingBody": "Сохтори курс омода шудааст. Маводи дарсӣ баъд аз таҳрир ва санҷиши динӣ илова карда мешавад.",
+  "coursePreparingBackToLearning": "Бозгашт ба «Омӯзиш»",
+  "continueCourse": "Идомаи омӯзиш",
+  "restartCourse": "Аз нав гузаред",
+  "moduleLabel": "Модул",
+  "lessonLabel": "Дарс",
+  "moduleCount": "{count, plural, =0{0 модул} =1{1 модул} other{{count} модул}}",
+  "@moduleCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonCount": "{count, plural, =0{0 дарс} =1{1 дарс} other{{count} дарс}}",
+  "@lessonCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "estimatedMinutes": "Тақрибан {count} дақиқа",
+  "@estimatedMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "courseProgress": "Пешрафти курс: {completed} аз {total}",
+  "@courseProgress": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonPosition": "Дарси {current} аз {total}",
+  "@lessonPosition": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "completeLesson": "Дарсро ба анҷом расонед",
+  "lessonCompleted": "Дарс анҷом ёфт",
+  "previousLesson": "Дарси қаблӣ",
+  "nextLesson": "Дарси баъдӣ",
+  "courseCompleted": "Курс анҷом ёфт",
+  "moduleCompleted": "Модул анҷом ёфт",
+  "returnToCourse": "Ба саҳифаи курс баргардед",
+  "materialLocaleUnavailable": "Тарҷума муваққатан дастрас нест.",
+  "contentLoadError": "Мавод бор карда нашуд.",
+  "retry": "Аз нав кӯшиш кунед",
+  "whatYouWillLearn": "Шумо чиро меомӯзед",
+  "whatToRemember": "Чиро бояд дар хотир дошт",
+  "quranEvidence": "Далел аз Қуръон",
+  "hadithEvidence": "Далел аз ҳадис",
+  "importantNote": "Қайдҳои муҳим",
+  "practice": "Машқ",
+  "commonMistake": "Хатои маъмул",
+  "reviewQuestions": "Саволҳои санҷишӣ",
+  "lessonSummary": "Хулосаи кӯтоҳ",
+  "hanafiPosition": "Мавқеи мазҳаби ҳанафӣ",
+  "skillsChecklist": "Рӯйхати малакаҳо",
+  "moduleRecap": "Хулосаи модул",
+  "sourcesTitle": "Манбаъҳо",
+  "sourceNeedsVerification": "Манбаъ бояд санҷида шавад",
+  "checkAnswer": "Ҷавобро санҷед",
+  "correctAnswer": "Ҷавоби дуруст",
+  "incorrectAnswer": "Ҷавоби нодуруст",
+  "showAnswer": "Ҷавобро нишон диҳед",
+  "moduleSummaryHint": "Санҷиши болоро гузаред ва рӯйхатро қайд кунед. Баъд барои модули нав ба курс баргардед.",
+  "sectionHubTitle": "Бахш",
+  "bookToc": "Феҳристи китоб",
+  "myNotes": "Қайдҳо",
+  "notesEmpty": "Ҳанӯз заметка нест",
+  "deleteNote": "Нест кардани қайд",
+  "editNote": "Таҳрири қайд",
+  "cancel": "Бекор",
+  "save": "Сабт кунед",
+  "next": "Баъдӣ",
+  "addNote": "Қайд илова кунед",
+  "noteSaveFailed": "Қайд нигоҳ дошта нашуд. Боз кӯшиш кунед.",
+  "navTopics": "Мавзӯъҳо",
+  "topicsTitle": "Мавзӯъҳо",
+  "homeContinueLearning": "Идомаи омӯзиш",
+  "ridhaPathTitle": "🌿 Роҳи ман ба ризои Аллоҳ",
+  "ridhaPathSubtitle": "Ҳар рӯз — сафари нав\nба сӯйи ризои Аллоҳ.",
+  "ridhaPathHomeTitle": "🌿 Асоси рӯз",
+  "ridhaPathHomeSlogan": "Муҳимтарин чизҳоро аз даст надеҳ.",
+  "ridhaPathOpenRoute": "Кушодани роҳ",
+  "ridhaPathStageComingSoon": "Ин экран ҳанӯз дар ҳоли омодагӣ аст.",
+  "ridhaPathMaterialPreparing": "Мавод омода мешавад",
+  "ridhaPathSectionMainMessage": "Андешаи асосӣ",
+  "ridhaPathSectionRememberToday": "Имрӯз дар хотир дор",
+  "ridhaPathSectionStrengthenKnowledge": "Донишатро мустаҳкам намо",
+  "ridhaPathSectionForReflection": "Барои андеша",
+  "ridhaPathStageBeginWithAllahTitle": "Аз Аллоҳ оғоз кун",
+  "ridhaPathStageBeginWithAllahCaption": "Ният • Бомдод • Зикрҳо",
+  "ridhaPathStageKeepObligatoryTitle": "Воҷибро нигоҳ дор",
+  "ridhaPathStageKeepObligatoryCaption": "Намозҳо • Фарзҳо • Ҳуқуқи мардум",
+  "ridhaPathStageLiveDignifiedTitle": "Бо шараф зиндагӣ кун",
+  "ridhaPathStageLiveDignifiedCaption": "Кори ҳалол • Оила • Масъулият",
+  "ridhaPathStageLeaveGoodTitle": "Пас аз худ некиро боқӣ гузор",
+  "ridhaPathStageLeaveGoodCaption": "Кӯмак • Меҳрубонӣ • Хулуқи нек",
+  "ridhaPathStageReturnToAllahTitle": "Ба Аллоҳ бозгард",
+  "ridhaPathStageReturnToAllahCaption": "Зикрҳо • Муҳосибаи нафс • Тавба",
+  "homeRecommended": "Тавсияҳо",
+  "homeNewMaterials": "Маводи нав",
+  "homeGreetingMorning": "Субҳ ба хайр!",
+  "homeGreetingAfternoon": "Рӯзи осуда!",
+  "homeGreetingEvening": "Шом ба хайр!",
+  "homeGreetingNight": "Шаби осуда!",
+  "homeLearningProgress": "Пешрафти омӯзиш",
+  "homeDailyWisdom": "Ҳикмати рӯз",
+  "homeApplyInLife": "Дар зиндагӣ амал кунед",
+  "homeWisdomApplied": "Бигзор ин ёдрас имрӯз ба шумо кӯмак кунад",
+  "homeQuickActions": "Дастрасии зуд",
+  "homeQuickDua": "Дуои рӯз",
+  "homeQuickJournal": "Қайдномаи дил",
+  "heartJournalNewEntry": "Қайди нав",
+  "heartJournalFilterAll": "Ҳама",
+  "heartJournalFilterReflections": "Тафаккурот",
+  "heartJournalFilterMaterialNotes": "Қайдҳо ба маводҳо",
+  "heartJournalCreateFirstEntry": "Аввалин қайдро эҷод кунед",
+  "heartJournalAnswerDailyQuestion": "Ба саволи имрӯз ҷавоб диҳед",
+  "heartJournalAnswerInJournal": "Дар Қайдномаи дил ҷавоб диҳед",
+  "heartJournalFreeEntryTitle": "Қайди озод",
+  "heartJournalTopicReflectionTitle": "Тафаккур дар бораи мавзӯъ",
+  "heartJournalEditEntry": "Таҳрир",
+  "heartJournalDeleteEntry": "Нест кардани қайд",
+  "heartJournalDeleteEntryMessage": "Ин қайд бе имкони барқароркунӣ нест мешавад.",
+  "heartJournalEmptyTitle": "Қайднома холӣ аст",
+  "heartJournalEmptyMessage": "Дар ин ҷо тафаккурот, ҷавобҳои мавзӯъҳо ва қайдҳои маводҳо ҷамъ мешаванд.",
+  "heartJournalEntryHint": "Афкори худро навишед…",
+  "heartJournalEntryTitleHint": "Унвон (ихтиёрӣ)",
+  "heartJournalOpenSource": "Ба манбаъ гузаред",
+  "homeQuickCourses": "Курсҳо",
+  "homeContinueButton": "Идома додан",
+  "homeShowAllPrayers": "Намозҳои ҳамаашро нишон додан",
+  "homeHideAllPrayers": "Ҷадвалро пинҳон кардан",
+  "homeNoContinueTitle": "Сафари худро оғоз кунед",
+  "homeNoContinueSubtitle": "Мавзӯъ ё курсро интихоб кунед — мо кӯмак мекунем, ки аз ҷое, ки мондед, идома диҳед",
+  "homePrayerToday": "Намози имрӯз",
+  "duasOfTheDay": "Дуои рӯз",
+  "duasRecommendedNow": "Ҳозир тавсия мешавад",
+  "duasFullCatalog": "Феҳристи пурра",
+  "duasFavorites": "Интихобшуда",
+  "duasFavoritesEmpty": "Ҳанӯз дуои интихобшуда нест. Дуоро кушоед ва нишони ситораро пахш кунед.",
+  "duasAddFavorite": "Ба интихобшуда илова кардан",
+  "duasRemoveFavorite": "Аз интихобшуда нест кардан",
+  "duasContentPreparing": "Матни ин дуо омода мешавад",
+  "duasRepeatCount": "{count} маротиба такрор кунед",
+  "@duasRepeatCount": {"placeholders": {"count": {"type": "int"}}},
+  "duasSequenceRepeatCount": "Тамоми пайдарпайиро {count} маротиба такрор кунед",
+  "@duasSequenceRepeatCount": {"placeholders": {"count": {"type": "int"}}},
+  "navMy": "Ман",
+  "yourPathTitle": "Роҳи шумо",
+  "yourPathQuestion": "Шумо чӣ гуна одам мехоҳед шавед?",
+  "chooseGoal": "Ҳадаф интихоб кунед",
+  "currentGoalLabel": "Ҳадафи ҷорӣ",
+  "nextStepLabel": "Қадами навбатӣ",
+  "pathProgress": "Пешрафти роҳ: {current} аз {total}",
+  "@pathProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "continuePath": "Роҳро идома диҳед",
+  "todayTitle": "Имрӯз",
+  "todayContinueCourse": "Курсро идома диҳед",
+  "todayPracticeTask": "Вазифаи амалиро иҷро кунед",
+  "todayRepeatLesson": "Дарси анҷомёфтаро такрор кунед",
+  "todayMarkHabit": "Одатро қайд кунед",
+  "todaySavedMaterial": "Маводи нигоҳдошташударо хонед",
+  "developmentAreasTitle": "Самтҳои омӯзиш",
+  "continueLearningTitle": "Омӯзишро идома диҳед",
+  "developmentTitle": "Мавзӯъҳо",
+  "developmentSubtitle": "Роҳ ба сӯи имон, ибодат ва хулқи нек",
+  "developmentEncyclopediaSubtitle": "Энсиклопедияи тарбияи мусулмон бар асоси Қуръон, Суннат ва осори уламои классикӣ.",
+  "devTopicsSection": "Мавзӯъҳо",
+  "devAreaTopicsComingSoon": "Мавзӯъҳои ин бахш ба наздикӣ дастрас мешаванд.",
+  "devTopicSabrTitle": "Сабр",
+  "devTopicSabrDesc": "Сабр — устуворӣ дар тоати Аллоҳ, худдорӣ аз гуноҳ ва таҳаммули мусибатҳо.",
+  "topicPreparingLead": "Ин мавод дар ҳоли омодасозӣ аст.",
+  "topicPreparingBody": "Мавод пас аз таҳрир, санҷиши манбаъҳо ва баррасии динӣ ба барнома илова карда мешавад.",
+  "topicPreparingAutoPublish": "",
+  "topicPreparingStatusLabel": "Мақом",
+  "topicPreparingStatusValue": "Дар ҳоли омодасозӣ",
+  "topicPreparingBackToList": "Бозгашт ба рӯйхати мавзӯъҳо",
+  "devTopicReadingTime": "≈ {minutes} дақиқа барои хондан",
+  "@devTopicReadingTime": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "devTopicStudiedBadge": "Омӯхта шуд",
+  "devMarkTopicStudied": "Мавзӯъро ҳамчун омӯхташуда қайд кунед",
+  "devTopicMarkedStudied": "Мавзӯъ ҳамчун омӯхташуда қайд шуд",
+  "devTopicAlreadyStudied": "Ин мавзӯъ аллакай ҳамчун омӯхташуда қайд шудааст.",
+  "devTopicNotFound": "Мавзӯъ ёфт нашуд",
+  "devTopicsStudiedProgress": "Омӯхта шуд: {studied} аз {total}",
+  "@devTopicsStudiedProgress": {
+    "placeholders": {
+      "studied": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "devTopicsStudiedCount": "Мавзӯъҳои омӯхташуда: {count}",
+  "@devTopicsStudiedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "devAreaTopicCount": "{count} мавзӯъ",
+  "@devAreaTopicCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "devContinueStudying": "Идомаи омӯзиш",
+  "devStudiedTopicsSection": "Мавзӯъҳои омӯхташуда",
+  "devNoStudiedTopics": "Шумо ҳанӯз ягон мавзӯъро ҳамчун омӯхташуда қайд накардаед. Барои оғоз ба бахши «Мавзӯъҳо» гузаред.",
+  "activeGoalSection": "Ҳадафи ҷорӣ",
+  "activePathSection": "Роҳи фаъол",
+  "availableGoalsSection": "Ҳадафҳои дастрас",
+  "goalSelectionTitle": "Интихоби ҳадаф",
+  "goalSelectionSubtitle": "Як ҳадафро интихоб кунед ва омӯзишро аз он оғоз намоед.",
+  "activePathTitle": "Роҳи рушди шумо",
+  "openResource": "Маводро кушоед",
+  "stepOf": "Қадами {current} аз {total} қадам",
+  "@stepOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "materialPreparing": "Мавод омода мешавад",
+  "materialPreparingDesc": "Маводи ин бахш ҳоло омода шуда истодааст.",
+  "marked": "Қайд карда шуд",
+  "practiceCompleted": "Машқ иҷро шуд",
+  "devGoalComingSoon": "Ба наздикӣ",
+  "myTitle": "Ман",
+  "myFavorites": "Интихобшуда",
+  "mySectionNotes": "Қайдҳо",
+  "myHistory": "Таърих",
+  "myCompleted": "Роҳҳои анҷомёфта",
+  "myCurrentGoals": "Ҳадафҳои ҷорӣ",
+  "myPractices": "Машқҳо",
+  "myHabits": "Одатҳо",
+  "myComingSoon": "Ба зудӣ",
+  "devAreaFaith": "Имон",
+  "devAreaFaithDesc": "Ақида ва асосҳои имон",
+  "devAreaWorship": "Ибодат",
+  "devAreaWorshipDesc": "Намоз, рӯза ва дигар ибодатҳо",
+  "devAreaHeart": "Дил",
+  "devAreaHeartDesc": "Покии дил ва тарбияи рӯҳ",
+  "devAreaCharacter": "Ахлоқ",
+  "devAreaCharacterDesc": "Ахлоқи исломӣ ва тарбияи нафс",
+  "devAreaFamily": "Оила",
+  "devAreaFamilyDesc": "Муносибатҳои оилавӣ ва ҳуқуқи хешовандон",
+  "devAreaLife": "Зиндагӣ ва масъулият",
+  "devAreaLifeDesc": "Кор, мол ва масъулиятҳои рӯзмарра",
+  "devGoalLearnPrayerTitle": "Омӯхтани намоз",
+  "devGoalLearnPrayerDesc": "Омӯзиши қадам ба қадами намоз мувофиқи мазҳаби ҳанафӣ.",
+  "devGoalImproveCharacterTitle": "Беҳтар намудани ахлоқ",
+  "devGoalImproveCharacterDesc": "Омӯзиши энсиклопедияи ахлоқи исломӣ.",
+  "devGoalStartRepentanceTitle": "Оғози роҳи тавба",
+  "devGoalStartRepentanceDesc": "Бозгашт ба сӯи Аллоҳ бо тавбаи самимӣ.",
+  "devGoalStartFivePrayersTitle": "Ба панҷ вақт намоз одат кардан",
+  "devGoalStartFivePrayersDesc": "Мунтазам адо намудани панҷ вақт намоз.",
+  "devGoalFixPrayerPrepTitle": "Омодагӣ ба намоз",
+  "devGoalFixPrayerPrepDesc": "Омӯхтани таҳорат, либос ва ҷои намоз.",
+  "devGoalOvercomeAngerTitle": "Ғалаба бар хашм",
+  "devGoalOvercomeAngerDesc": "Омӯзиши идора кардани хашм дар зиндагӣ.",
+  "devGoalOvercomeEnvyTitle": "Рафъи ҳасад",
+  "devGoalOvercomeEnvyDesc": "Пок намудани дил аз ҳасад.",
+  "devGoalOvercomeArroganceTitle": "Рафъи такаббур",
+  "devGoalOvercomeArroganceDesc": "Парвариши фурӯтанӣ дар назди Аллоҳ ва мардум.",
+  "devGoalBecomeSincereTitle": "Ихлосро дар худ парвариш додан",
+  "devGoalBecomeSincereDesc": "Пок намудани ният ва ихлос дар гуфтору амал.",
+  "devGoalLearnPatienceTitle": "Омӯхтани сабр",
+  "devGoalLearnPatienceDesc": "Парвариши сабр дар ҳамаи озмоишҳои зиндагӣ.",
+  "devGoalBecomeGratefulTitle": "Шукргузор шудан",
+  "devGoalBecomeGratefulDesc": "Омӯхтани қадри неъматҳои Аллоҳ ва шукргузорӣ барои онҳо.",
+  "devGoalLearnTawakkulTitle": "Омӯхтани таваккул",
+  "devGoalLearnTawakkulDesc": "Эътимод ба Аллоҳ ҳангоми анҷоми ҳамаи сабабҳо.",
+  "devGoalStrengthenFaithTitle": "Мустаҳкам намудани имон",
+  "devGoalStrengthenFaithDesc": "Омӯзиши ақида ва таҳкими имон.",
+  "devGoalImproveParentsTitle": "Муносибат бо волидон",
+  "devGoalImproveParentsDesc": "Эҳтиром, некӣ ва хизмат ба падару модар.",
+  "devGoalBetterSpouseTitle": "Ҳамсари беҳтар шудан",
+  "devGoalBetterSpouseDesc": "Риояи ҳуқуқ ва масъулиятҳои ҳамсарӣ.",
+  "devGoalBetterParentTitle": "Волиди беҳтар шудан",
+  "devGoalBetterParentDesc": "Тарбияи фарзандон тибқи таълимоти Ислом.",
+  "devGoalReadQuranTitle": "Мунтазам хондани Қуръон",
+  "devGoalReadQuranDesc": "Мустаҳкам намудани робита бо Китоби Аллоҳ.",
+  "devGoalDhikrHabitTitle": "Одати зикр",
+  "devGoalDhikrHabitDesc": "Одати ҳамешагӣ барои ёди Аллоҳ.",
+  "devGoalHonestTradeTitle": "Савдои ҳалол",
+  "devGoalHonestTradeDesc": "Ростқавлӣ ва адолат дар тиҷорат.",
+  "devGoalFixRelativesTitle": "Муносибат бо хешовандон",
+  "devGoalFixRelativesDesc": "Мустаҳкам намудани пайванди хешовандӣ.",
+  "devGoalTruthfulnessTitle": "Ростқавлӣ",
+  "devGoalTruthfulnessDesc": "Ростӣ дар гуфтор, ваъда ва амал.",
+  "devGoalGentlenessTitle": "Нармдилӣ",
+  "devGoalGentlenessDesc": "Меҳрубонӣ ва мулоимӣ дар муносибат бо мардум.",
+  "devGoalHumilityTitle": "Фурӯтанӣ",
+  "devGoalHumilityDesc": "Дурӣ аз такаббур ва худписандӣ.",
+  "devGoalFightShowingOffTitle": "Мубориза бо риё",
+  "devGoalFightShowingOffDesc": "Парвариши ихлос ва дурӣ аз риёкорӣ.",
+  "devGoalFightWorldlyTitle": "Мубориза бо дунёпарастӣ",
+  "devGoalFightWorldlyDesc": "Барқарор намудани тавозун миёни корҳои дунё ва охират.",
+  "devGoalFearHopeTitle": "Тарс ва умед ба Аллоҳ",
+  "devGoalFearHopeDesc": "Тавозуни тарс аз Аллоҳ ва умед ба раҳмати Ӯ.",
+  "devStepUnderstand": "Фаҳмидан",
+  "devStepAware": "Дарк кардан",
+  "devStepPractice": "Ба амал татбиқ кардан",
+  "devStepHabit": "Ба одат табдил додан",
+  "devStepSelfCheck": "Худро санҷидан",
+  "devStepContinue": "Идома додан",
+  "devPathLearnPrayerStep1Title": "Курси «Намоз қадам ба қадам»",
+  "devPathLearnPrayerStep1Desc": "Омӯзиши асосҳои намоз.",
+  "devPathLearnPrayerStep2Title": "Омодагӣ ба намоз",
+  "devPathLearnPrayerStep2Desc": "Шартҳо ва омодагии намозро омӯзед.",
+  "devPathLearnPrayerStep3Title": "Татбиқи дониш",
+  "devPathLearnPrayerStep3Desc": "Таҳорат ва ниятро амалан иҷро кунед.",
+  "devPathLearnPrayerStep4Title": "Мунтазамият",
+  "devPathLearnPrayerStep4Desc": "Адои мунтазами намозҳоро нигоҳ доред.",
+  "devPathLearnPrayerStep5Title": "Худсанҷӣ",
+  "devPathLearnPrayerStep5Desc": "Фаҳмиши худро санҷед.",
+  "devPathLearnPrayerStep6Title": "Хушӯъ",
+  "devPathLearnPrayerStep6Desc": "Барои беҳтар шудани хушӯъ ва ҳузури дил талош кунед.",
+  "devPathImproveCharacterStep1Title": "Энсиклопедияи хулқ",
+  "devPathImproveCharacterStep1Desc": "Китоби ахлоқи исломиро кушоед",
+  "devPathImproveCharacterStep2Title": "Огоҳии хулқ",
+  "devPathImproveCharacterStep2Desc": "Дар бораи сифатҳои лозим фикр кунед",
+  "devPathImproveCharacterStep3Title": "Хондан ва тафаккур",
+  "devPathImproveCharacterStep3Desc": "Як бобро хонед ва татбиқ кунед",
+  "devPathImproveCharacterStep4Title": "Машқи ҳаррӯза",
+  "devPathImproveCharacterStep4Desc": "Кӯшишҳои беҳбуди хулқро қайд кунед",
+  "devPathImproveCharacterStep5Title": "Худсанҷӣ",
+  "devPathImproveCharacterStep5Desc": "Тағйирот дар рафторро арзёбӣ кунед",
+  "devPathImproveCharacterStep6Title": "Боби навбатӣ",
+  "devPathImproveCharacterStep6Desc": "Омӯзиши энсиклопедияро идома диҳед",
+  "devPathRepentanceStep1Title": "Фаҳмидани тавба",
+  "devPathRepentanceStep1Desc": "Маъно ва шартҳои тавбаро омӯзед.",
+  "devPathRepentanceStep2Title": "Шинохти гуноҳ",
+  "devPathRepentanceStep2Desc": "Он чизеро, ки бояд ислоҳ шавад, эътироф кунед.",
+  "devPathRepentanceStep3Title": "Тавбаи амалӣ",
+  "devPathRepentanceStep3Desc": "Бо тавбаи самимӣ ба сӯи Аллоҳ бозгардед.",
+  "devPathRepentanceStep4Title": "Мунтазамият",
+  "devPathRepentanceStep4Desc": "Бар тавбаи худ устувор бошед.",
+  "devPathRepentanceStep5Title": "Худсанҷӣ",
+  "devPathRepentanceStep5Desc": "Ростқавлии худро дар тавба арзёбӣ кунед.",
+  "devPathRepentanceStep6Title": "Идомаи роҳ",
+  "devPathRepentanceStep6Desc": "Пайванди худро бо Аллоҳ мустаҳкам намоед.",
+  "devGoalDevelopPatienceTitle": "Сабрро дар худ парвариш додан",
+  "devGoalDevelopPatienceDesc": "Омӯзиши сабр, шинохти сабабҳои бесабрӣ ва тарбияи нафс дар ҳолатҳои душвор.",
+  "devPathPatienceStep1Title": "Омӯхтани мавзӯи «Сабр»",
+  "devPathPatienceStep1Desc": "Мавзӯи «Сабр»-ро аз Энсиклопедия омӯзед.",
+  "devPathPatienceStep2Title": "Худсанҷӣ",
+  "devPathPatienceStep2Desc": "Ба худ ростқавлона назар кунед.",
+  "devPathPatienceStep3Title": "Интихоби машқ",
+  "devPathPatienceStep3Desc": "Яке аз машқҳоро барои ҳафт рӯз интихоб кунед.",
+  "devPathPatienceStep4Title": "Иҷрои ҳаррӯза",
+  "devPathPatienceStep4Desc": "Иҷрои машқро ҳар рӯз қайд кунед.",
+  "devPathPatienceStep5Title": "Хулоса",
+  "devPathPatienceStep5Desc": "Пас аз ҳафт рӯз натиҷаҳоро арзёбӣ кунед.",
+  "devPathPatienceStep6Title": "Қадами навбатӣ",
+  "devPathPatienceStep6Desc": "Барои идомаи тарбияи нафс мавзӯи дигареро интихоб кунед.",
+  "practicePauseBeforeResponseTitle": "Пеш аз ҷавоб каме таваққуф кунед",
+  "practicePauseBeforeResponseDesc": "Ҳангоми пайдо шудани хашм ё асабоният, пеш аз ҷавоб чанд лаҳза таваққуф намоед.",
+  "practiceObserveTriggerTitle": "Сабаби бесабриро мушоҳида кунед",
+  "practiceObserveTriggerDesc": "Ҳар рӯз як маротиба қайд кунед, ки чӣ чиз боиси бесабрии шумо шуд.",
+  "practiceChooseCalmActionTitle": "Амали оромро интихоб кунед",
+  "practiceChooseCalmActionDesc": "Дар вазъияти душвор ба ҷойи вокуниши шитобкорона, ҷавоби оромро интихоб кунед.",
+  "patienceAware1": "Дар кадом ҳолатҳо ман бештар сабрамро аз даст медиҳам?",
+  "patienceAware2": "Ман бештар бо кӣ дурушт рафтор мекунам?",
+  "patienceAware3": "Ҳангоми асабонӣ шудан одатан чӣ мегӯям ё чӣ кор мекунам?",
+  "patienceAware4": "Вокуниши ман ба атрофиён чӣ таъсир мерасонад?",
+  "patienceAware5": "Пас аз асабонӣ шудан бештар аз чӣ пушаймон мешавам?",
+  "patienceAware6": "Дар ҳафтаи оянда кадом одати худро мехоҳам тағйир диҳам?",
+  "patienceDailyDay1": "Имрӯз дар кадом ҳолат нигоҳ доштани оромӣ барои ман душвортар буд?",
+  "patienceDailyDay2": "Пеш аз вокуниши шитобкорона кадом фикр аз зеҳнам гузашт?",
+  "patienceDailyDay3": "Бо кӣ барои ман бештар сабр кардан душвор аст?",
+  "patienceDailyDay4": "Чӣ ба ман кӯмак кард, ки ҳадди ақал як бор худро нигоҳ дорам?",
+  "patienceDailyDay5": "Дар кадом ҳолат хомӯшии ман фоида овард ва дар куҷо беҳтар буд бо оромӣ сухан гӯям?",
+  "patienceDailyDay6": "Аз кӣ бояд узр пурсам?",
+  "patienceDailyDay7": "Кадом рафтори хубро мехоҳам баъд аз анҷоми ин машқ низ идома диҳам?",
+  "patienceFinal1": "Дар кадом ҳолатҳо ман зудтар бесабрии худро мушоҳида кардам?",
+  "patienceFinal2": "Оё тавонистам ҳадди ақал як бор худро аз вокуниши шитобкорона боздорам?",
+  "patienceFinal3": "Чӣ бештар ба ман кӯмак кард?",
+  "patienceFinal4": "Бо кӣ бояд муносибати худро ислоҳ намоям?",
+  "patienceFinal5": "Кадом машқро мехоҳам минбаъд низ идома диҳам?",
+  "patienceFinal6": "Қадами навбатии воқеӣ барои ман кадом аст?",
+  "patienceReadFocus1": "Сабр аз беамалӣ чӣ фарқ дорад?",
+  "patienceReadFocus2": "Дар кадом ҳолатҳо сабр худ як амал аст?",
+  "patienceReadFocus3": "Чӣ ба инсон кӯмак мекунад, ки шитобкорона ҷавоб надиҳад?",
+  "patienceReadFocus4": "Сабр бо таваккул ба Аллоҳ чӣ гуна робита дорад?",
+  "patiencePathInfoBlock": "Ин роҳ имони шуморо намесанҷад. Он ба мушоҳидаи худ ва кор бар рӯи вокуниши одатӣ кӯмак мекунад.",
+  "patiencePathBenefits": "Шумо сабрро беҳтар мефаҳмед, вокунишҳои худро мушоҳида мекунед ва дар давоми 7 рӯз ҷавоби одатиро тағйир медиҳед.",
+  "patiencePathDuration": "Муддат: 7 рӯз",
+  "patienceGoalHeaderDesc": "Машқи амалии сабр дар ибодат, муносибат бо мардум ва рӯ ба рӯ шудан бо душвориҳо.",
+  "patienceGoalAreaLabel": "Соҳа: Ахлоқ",
+  "patienceGoalReadingTime": "Тақрибан 12 дақиқа барои хондан",
+  "patiencePracticeStatusNone": "Ҳанӯз ягон машқ интихоб нашудааст.",
+  "patiencePracticeStatusActive": "Машқи интихобшуда: {practice}",
+  "@patiencePracticeStatusActive": {
+    "placeholders": {
+      "practice": {
+        "type": "String"
+      }
+    }
+  },
+  "patienceWhatIsSabrTitle": "Сабр чист?",
+  "patienceWhatIsSabrBody": "Сабр дар ислом маънои нигоҳ доштани худ ва идора кардани нафсро барои ризои Аллоҳ дорад. Сабр сустӣ, нотавонӣ ё набудани эҳсосот нест. Ин аст, ки инсон ҳангоми хашм, ғам, хастагӣ ё дигар эҳсосот вокунише интихоб мекунад, ки ба шариат мухолиф набошад ва ба дигарон зарар нарасонад.\n\nСабр маънои беамалӣ надорад. Агар имкони ҳимояи ҳақ, ёрӣ расондан ба мазлум ё ислоҳи хато вуҷуд дошта бошад, мусулмон бояд онро бо оромӣ, ҳикмат ва ахлоқи нек анҷом диҳад.\n\nСабр инчунин маънои хомӯш мондан дар назди зулм ё ноинсофиро надорад. Баъзан беҳтарин намунаи сабр он аст, ки ҳақро дар вақти муносиб бо сухани нек баён кунед ё аз баҳси беҳуда дурӣ ҷӯед.\n\nСабр дар тоати Аллоҳ, худдорӣ аз гуноҳ, таҳаммули мусибатҳо ва нигоҳ доштани ахлоқи нек ҳангоми озмоишҳои зиндагӣ — ҳамаи ин аз намудҳои сабр мебошанд.\n\nИн мавзӯъ барои омӯзиши такрорӣ таҳия шудааст. Шумо метавонед ҳар вақт ба он бозгардед, онро дубора мутолиа кунед ва дар бораи мисолҳо андеша намоед, ҳатто агар ягон машқ ё қайди ҳаррӯзаро иҷро накунед.",
+  "openFullSabrChapter": "Кушодани боби пурраи «Сабр»",
+  "patienceWhyImportantTitle": "Чаро сабр муҳим аст",
+  "patienceWhyImportant1": "Ба шумо кӯмак мекунад, ки бо суханони шитобкорона дигаронро озор надиҳед.",
+  "patienceWhyImportant2": "Ба шумо кӯмак мекунад, ки дар ҳолати хашм қарорҳои дуруст қабул кунед.",
+  "patienceWhyImportant3": "Дар пойдорӣ бар ибодат ёрӣ мерасонад.",
+  "patienceWhyImportant4": "Ба шумо кӯмак мекунад, ки душвориҳоро бе ноумедӣ паси сар намоед.",
+  "patienceWhyImportant5": "Муносибатҳои оилавӣ ва иҷтимоиро мустаҳкам мекунад.",
+  "patienceWhyImportant6": "Омӯзиш медиҳад, ки ба бадӣ бо бадӣ ҷавоб надиҳед.",
+  "patienceLifeExamplesTitle": "Сабр дар зиндагӣ чӣ гуна зоҳир мешавад?",
+  "patienceLifeEx1Situation": "Вақте касе сухани шуморо мебурад.",
+  "patienceLifeEx1Response": "Каме таваққуф кунед, сухани ӯро бишнавед ва сипас оромона ҷавоб диҳед.",
+  "patienceLifeEx2Situation": "Вақте наздикон бо шумо дурушт сухан мегӯянд.",
+  "patienceLifeEx2Response": "Бо ҳамон тарзи гуфтор ҷавоб надиҳед. Бо оромӣ эҳсоси худро баён кунед.",
+  "patienceLifeEx3Situation": "Вақте корҳо суст пеш мераванд.",
+  "patienceLifeEx3Response": "Ба ҳамкорон фишор наоред; оромона қадами навбатиро иҷро кунед.",
+  "patienceLifeEx4Situation": "Вақте мунтазири натиҷа ҳастед.",
+  "patienceLifeEx4Response": "Кӯшиши худро идома диҳед ва ба Аллоҳ таваккул намоед.",
+  "patienceLifeEx5Situation": "Вақте вазифае душвор ба назар мерасад.",
+  "patienceLifeEx5Response": "Аз қадамҳои хурд оғоз кунед ва бо сабаби хастагӣ таслим нашавед.",
+  "patienceLifeEx6Situation": "Вақте мехоҳед бо дуруштӣ ҷавоб диҳед.",
+  "patienceLifeEx6Response": "Таваққуф кунед ва суханони оромтару муносибтар интихоб намоед.",
+  "patienceLifeEx7Situation": "Вақте бояд аз гуноҳ худдорӣ кунед.",
+  "patienceLifeEx7Response": "Имрӯз худро аз он нигоҳ доред ва фардо низ ҳамин тавр идома диҳед.",
+  "patienceLifeEx8Situation": "Вақте озмоиш тӯлонӣ мешавад.",
+  "patienceLifeEx8Response": "Аллоҳро маломат накунед. Аз Ӯ мадад бихоҳед ва аз одамони нек дастгирӣ ҷӯед.",
+  "patienceMistakesTitle": "Хатоҳои маъмул",
+  "patienceMistake1": "Сабрро бо беамалӣ яксон донистан.",
+  "patienceMistake1Fix": "Сабр маънои беамалиро надорад. Сабр интихоби роҳи дуруст аст.",
+  "patienceMistake2": "Дар зоҳир ором будан, вале бо сухан дигаронро озор додан.",
+  "patienceMistake2Fix": "На танҳо ба хомӯшӣ, балки ба тарзи сухан ва лаҳни худ низ аҳамият диҳед.",
+  "patienceMistake3": "Асабониятро баҳонаи дуруштӣ қарор додан.",
+  "patienceMistake3Fix": "Асабонӣ метавонад ҳолати шуморо шарҳ диҳад, аммо гуфтор ё рафтори нодурустро сафед намекунад.",
+  "patienceMistake4": "Интизори он будан, ки ахлоқ якбора тағйир ёбад.",
+  "patienceMistake4Fix": "Ахлоқи нек тадриҷан ташаккул меёбад. Бо қадамҳои хурд пеш равед ва пешрафти худро мушоҳида кунед.",
+  "patienceMistake5": "Бо баҳонаи «сабр» аз ҳал кардани мушкилот худдорӣ кардан.",
+  "patienceMistake5Fix": "Сабр маънои гурехтан аз масъулиятро надорад. Ҳангоми зарурат бо оромӣ амал кунед.",
+  "patienceMistake6": "Аз дигарон сабр талаб кардан, вале барои ислоҳи худ кӯшиш накардан.",
+  "patienceMistake6Fix": "Аввал аз ислоҳи худ оғоз кунед, баъд аз дигарон интизорӣ дошта бошед.",
+  "patiencePracticeTodayTitle": "Машқи имрӯз",
+  "patienceChangePractice": "Машқи дигарро интихоб кунед",
+  "patienceSelfAssessmentTitle": "Худсанҷӣ",
+  "patienceSelfAssessmentEmpty": "Ҳанӯз пур карда нашудааст.",
+  "patienceSelfAssessmentDraft": "Нусхаи нопурра",
+  "patienceSelfAssessmentFilled": "Пур карда шудааст.",
+  "openSelfAssessment": "Кушодани худсанҷӣ",
+  "patienceMyNotesTitle": "Қайдҳои ман",
+  "viewAllNotes": "Ҳамаи қайдҳо",
+  "patienceMyWorkTitle": "Пешрафти ман",
+  "homeOpenGoal": "Кушодани ҳадаф",
+  "homeMarkedDays": "Қайд шудааст: {count} рӯз",
+  "@homeMarkedDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "relatedChapterSabrDesc": "Сабр — худдорӣ аз вокуниши нодуруст ва устуворӣ дар роҳи Аллоҳ.",
+  "relatedMaterialsTitle": "Маводи марбут",
+  "openChapter": "Кушодани боб",
+  "practiceMarkedSuccess": "Барои имрӯз қайд шуд",
+  "patienceProgressTitle": "Пешрафти шумо",
+  "patienceProgressChapterRead": "Боб хонда шуд",
+  "patienceProgressAwarenessDone": "Худароҳбинӣ пур шуд",
+  "patienceProgressPracticeSelected": "Машқ интихоб шуд",
+  "patienceProgressFinalDone": "Ҷавобҳои ниҳоӣ нигоҳ дошта шуданд",
+  "patienceReadingWhyTitle": "Чаро ин бобро хонед",
+  "patienceReadingWhyText": "Боб ба шумо кӯмак мекунад, ки сабрро на ҳамчун сабркунии пассивӣ, балки ҳамчун амали огоҳона дар вазъиятҳои душвор бифаҳмед.",
+  "patienceReadingFocusTitle": "Ба чӣ диққат диҳед",
+  "patienceReadingTakeawayTitle": "Аз хондан чӣ бардошт кунед",
+  "patienceReadingTakeawayText": "Сабр — хомӯшӣ пеши ноинсофӣ нест, балки қобилияти интихоби вокуниши дуруст ва таваккул ба Аллоҳ аст.",
+  "chapterReadyToContinue": "Ман хондам ва омодаам идома диҳам",
+  "patienceStageUnderstand": "Фаҳмидан",
+  "patienceStageAware": "Огоҳ шудан",
+  "patienceStagePractice": "Интихоби машқ",
+  "patienceStageDaily": "Машқи ҳаррӯза",
+  "patienceStageFinal": "Худсанҷии ниҳоӣ",
+  "patienceStageContinue": "Идомаи рушд",
+  "homePathStage": "Марҳала: {stage}",
+  "@homePathStage": {
+    "placeholders": {
+      "stage": {
+        "type": "String"
+      }
+    }
+  },
+  "practiceSuitsForLabel": "Барои кӣ мувофиқ аст",
+  "practiceWhatToDoLabel": "Чӣ бояд кард",
+  "practiceDoesNotMeanLabel": "Ин маънои онро надорад",
+  "practicePauseSuitsFor": "Барои касоне, ки одатан зуд ва беандеша ҷавоб медиҳанд.",
+  "practicePauseWhatToDo": "Пеш аз ҷавоб чанд сония таваққуф кунед, аввалин сухане, ки ба забон меояд, нагӯед ва бо оромӣ ҷавоб диҳед.",
+  "practicePauseDoesNotMean": "Ин маънои хомӯш мондан дар баробари ноадолатӣ ё сарфи назар кардан аз сухани заруриро надорад.",
+  "practiceObserveSuitsFor": "Барои касоне, ки ҳанӯз намефаҳманд чаро зуд асабонӣ мешаванд.",
+  "practiceObserveWhatToDo": "Қайд кунед: чӣ воқеа рух дод, чӣ фикр ба зеҳнатон омад, чӣ эҳсос кардед, чӣ гуна посух додед ва чӣ гуна метавонистед беҳтар амал кунед.",
+  "practiceObserveDoesNotMean": "Мушоҳида кардани худ маънои сафед кардани хатоҳои худро надорад.",
+  "practiceCalmSuitsFor": "Барои касоне, ки сабаби асабонияти худро аллакай мефаҳманд ва мехоҳанд рафтори худро тағйир диҳанд.",
+  "practiceCalmWhatToDo": "Дар вазъияти душвор қасдан амали оромро интихоб кунед: бо мулоимӣ сухан гӯед, ҷавобро каме ба таъхир гузоред, аз баҳси беҳуда дурӣ ҷӯед ё хатои худро эътироф намоед.",
+  "practiceCalmDoesNotMean": "Оромӣ маънои заъф ё даст кашидан аз ҳақро надорад.",
+  "practiceDailyActionLabel": "Вазифаи имрӯз",
+  "practiceDailyReminder": "Имрӯз кӯшиш кунед, ки машқи интихобкардаатонро ҳадди ақал як бор дар амал татбиқ намоед.",
+  "skipQuestion": "Гузаштан",
+  "saveDraft": "Нусхаи нопурраро нигоҳ доред",
+  "previousQuestion": "Бозгашт",
+  "nextQuestion": "Баъдӣ",
+  "finishReflection": "Анҷом додан",
+  "questionOf": "Савол {current} аз {total}",
+  "@questionOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "draftSaved": "Нусхаи хом нигоҳ дошта шуд",
+  "skipReflection": "Аз ин қисм гузаред",
+  "reflectionQuestionOfDay": "Саволи имрӯз",
+  "relatedChapterHilmDesc": "Нармӣ, худдорӣ ва оромӣ дар муносибат бо мардум.",
+  "relatedChapterTawakkulDesc": "Таваккул ба Аллоҳ баъд аз анҷом додани сабабҳои лозим.",
+  "relatedChapterShukrDesc": "Дидани неъматҳои Аллоҳ ҳатто дар рӯзҳои душвор.",
+  "relatedChapterRizoDesc": "Қабули тақдири Аллоҳ бидуни даст кашидан аз кӯшиш.",
+  "chooseAnotherPractice": "Машқи дигарро интихоб кунед",
+  "finalReviewQuestionsTitle": "Саволҳои ниҳоӣ",
+  "pathStartedOn": "Оғоз: {date}",
+  "@pathStartedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "openPathSummary": "Хулосаро кушодан",
+  "completedPathDays": "{marked} аз {total} рӯз қайд шуд",
+  "@completedPathDays": {
+    "placeholders": {
+      "marked": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "noActiveGoalTitle": "Шумо ҳанӯз роҳи рушдро интихоб накардаед",
+  "noActiveGoalMessage": "Барои оғоз, яке аз ҳадафҳоро интихоб кунед.",
+  "noReflectionsEmptyTitle": "Ҳанӯз ягон қайд нест",
+  "noReflectionsEmptyMessage": "Пас аз иҷрои машқҳо қайдҳои шахсии шумо дар ҳамин ҷо пайдо мешаванд.",
+  "noCompletedPathsTitle": "Ҳанӯз роҳҳои анҷомёфта нест",
+  "noCompletedPathsMessage": "Роҳҳои анҷомёфта дар ин ҷо нигоҳ дошта мешаванд.",
+  "noActivePracticeTitle": "Машқ интихоб нашудааст",
+  "noActivePracticeMessage": "Аввал дар мавзӯи «Сабрро дар худ парвариш додан» як машқро интихоб кунед.",
+  "goToPracticeSelection": "Интихоби машқ",
+  "myGoalStage": "Марҳала: {stage}",
+  "@myGoalStage": {
+    "placeholders": {
+      "stage": {
+        "type": "String"
+      }
+    }
+  },
+  "myPracticeDays": "Рӯзи {current} аз {total}",
+  "@myPracticeDays": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reflectionDateLabel": "Қайд аз {date}",
+  "@reflectionDateLabel": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "relatedChapterShukr": "Шукр",
+  "relatedChapterTawakkul": "Таваккул",
+  "relatedChapterRizo": "Ризо",
+  "relatedChapterHilm": "Ҳилм",
+  "relatedChapterSabr": "Сабр",
+  "characterSubgoalsTitle": "Беҳтар кардани хулқ",
+  "characterSubgoalsSubtitle": "Яке аз роҳҳои рушди хулқро интихоб кунед.",
+  "specificPathsSection": "Роҳҳои омӯзиш",
+  "generalPathSection": "Роҳи умумии омӯзиш",
+  "fullPathBadge": "7 рӯз",
+  "patiencePracticesHint": "Хондан, машқ ва худсанҷиро дар бар мегирад",
+  "choosePractice": "Машқ интихоб кунед",
+  "choosePracticeSubtitle": "Барои ҳафт рӯзи оянда як машқро интихоб намоед.",
+  "startSevenDayPractice": "Оғози машқи ҳафтрӯза",
+  "dailyPracticeTitle": "Машқи ҳаррӯза",
+  "noActivePractice": "Машқ интихоб нашудааст",
+  "markPracticeDone": "Иҷро шуд",
+  "alreadyMarkedToday": "Имрӯз аллакай қайд шудааст",
+  "dayOf": "Рӯзи {current} аз {total}",
+  "@dayOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "daysMarked": "{marked} аз {total} рӯз иҷро шуд",
+  "@daysMarked": {
+    "placeholders": {
+      "marked": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "todayPracticeLabel": "Машқи имрӯз: {practice}",
+  "@todayPracticeLabel": {
+    "placeholders": {
+      "practice": {
+        "type": "String"
+      }
+    }
+  },
+  "selfReflectionTitle": "Қайди шахсӣ",
+  "selfReflectionSubtitle": "Ҷавобҳои шумо танҳо дар ҳамин дастгоҳ нигоҳ дошта мешаванд.",
+  "saveReflections": "Қайдҳоро нигоҳ доред",
+  "reflectionHint": "Ҷавоби худро бо суханони худ нависед...",
+  "optionalNoteLabel": "Қайди кӯтоҳ (ихтиёрӣ)",
+  "pathSummaryTitle": "Хулосаи роҳ",
+  "reflectionsCount": "{count} қайд",
+  "@reflectionsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pathCompletedLabel": "Роҳ ба анҷом расид",
+  "yourReflections": "Қайдҳои шумо",
+  "noReflectionsYet": "Ҳанӯз қайд нест",
+  "personalConclusionLabel": "Хулосаи шахсӣ",
+  "continueDevelopmentOptions": "Қадами навбатӣ",
+  "repeatPractice": "Машқро аз нав иҷро кунед",
+  "returnToSabrChapter": "Бозгашт ба боби «Сабр»",
+  "relatedMaterials": "Маводи марбут",
+  "finishPath": "Роҳро анҷом диҳед",
+  "openSabrChapter": "Боби сабрро кушодан",
+  "continueToPractice": "Ба худсанҷӣ гузариш",
+  "startSelfReflection": "Оғози худсанҷӣ",
+  "openDailyPractice": "Машқи ҳаррӯзаро кушодан",
+  "proceedToFinalReview": "Ба хулосаи ниҳоӣ гузариш",
+  "startFinalReview": "Оғози хулосаи ниҳоӣ",
+  "viewPathSummary": "Дидани хулоса",
+  "pausePath": "Танаффус",
+  "resumePath": "Идома",
+  "resetPathTitle": "Аз нав оғоз кардани роҳ",
+  "resetPathMessage": "Тамоми пешрафти ин роҳ аз ҳамин дастгоҳ нест карда мешавад. Оё мехоҳед идома диҳед?",
+  "resetPathConfirm": "Аз нав оғоз кардан",
+  "pathPausedMessage": "Роҳ дар танаффус аст. Ҳар вақт идома додан мумкин аст.",
+  "noActivePath": "Ҳоло роҳи фаъол вуҷуд надорад.",
+  "debugAdvanceDay": "Debug: рӯзи навбатӣ",
+  "myReflections": "Қайдҳои тафаккур",
+  "editReflection": "Таҳрири қайд",
+  "deleteReflection": "Нест кардани қайд",
+  "deleteReflectionMessage": "Ин қайд аз ҳамин дастгоҳ пурра нест карда мешавад.",
+  "noCompletedPaths": "Роҳҳои анҷомёфта ҳанӯз нест",
+  "completedPathsCount": "{count} роҳи анҷомёфта",
+  "@completedPathsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "prayerNameFajr": "Бомдод",
+  "prayerNameSunrise": "Баромадани офтоб",
+  "prayerNameDhuhr": "Пешин",
+  "prayerNameAsr": "Аср",
+  "prayerNameMaghrib": "Шом",
+  "prayerNameIsha": "Хуфтан",
+  "prayerCardNextPrayer": "Навбатӣ:",
+  "prayerCardCurrentPeriod": "Ҳозир вақти намоз",
+  "prayerCardStartsAt": "Оғоз",
+  "prayerCardRemaining": "Мондааст",
+  "prayerCardNextStartsAt": "Навбатӣ",
+  "prayerCardRemainingUntilNext": "То навбатӣ мондааст",
+  "prayerCardSchedule": "Ҷадвал",
+  "prayerCardNow": "Ҳозир: {prayer}",
+  "@prayerCardNow": {
+    "placeholders": {
+      "prayer": { "type": "String" }
+    }
+  },
+  "prayerRakaatFardShort": "фарз",
+  "prayerRakaatSunnahShort": "суннат",
+  "prayerRakaatWitrShort": "витр",
+  "prayerRakaatWitrWajib": "витри воҷиб",
+  "prayerCurrentStructure": "Тартиби намоз:",
+  "prayerNextStructure": "Намози навбатӣ:",
+  "locationSearchHint": "Номи шаҳр",
+  "locationSearchNoResults": "Шаҳр ёфт нашуд",
+  "locationSearchOfflineLocalOnly": "Бе интернет — шаҳрҳои Тоҷикистон дастрасанд",
+  "locationSearchLoading": "Ҷустуҷӯ…",
+  "prayerCardAboutFivePrayers": "Дар бораи панҷ намоз",
+  "prayerHanafiAsrLabel": "Асри ҳанафӣ",
+  "prayerCountdownHoursMinutes": "{hours} соат {minutes} дақ",
+  "@prayerCountdownHoursMinutes": {
+    "placeholders": {
+      "hours": { "type": "int" },
+      "minutes": { "type": "int" }
+    }
+  },
+  "prayerNoLocationTitle": "Макон муайян нест",
+  "prayerNoLocationMessage": "Барои ҳисоби вақти намоз шаҳр ё макони GPS-ро интихоб кунед.",
+  "prayerSelectCity": "Интихоби шаҳр",
+  "prayerTimesScreenTitle": "Вақти намозҳо",
+  "prayerTimesCurrentPrayer": "Ҳозир",
+  "prayerTimesNextPrayer": "Навбатӣ",
+  "prayerSourceCalculated": "Аз рӯи координатҳо ҳисоб шудааст",
+  "prayerSourceOfficial": "Тақвими расмии Маркази Исломии Ҷумҳурии Тоҷикистон",
+  "prayerSourceBlockTitleOfficial": "Тақвими расмӣ",
+  "prayerSourceBlockTitleFallback": "Ҳисоби астрономӣ",
+  "prayerSourceLabel": "Манбаъ:",
+  "prayerSourceOfficialName": "Тақвими расмии Маркази Исломии Ҷумҳурии Тоҷикистон",
+  "prayerSourceFallbackName": "Ҳисоб аз рӯи координатҳо (adhan_dart)",
+  "prayerSourceOfficialUnavailable": "Ҷадвали расмӣ муваққатан дастрас нест. Ҳисоб аз рӯи координатҳо истифода шуд.",
+  "prayerSourceOfficialDateUnavailable": "Ҷадвали расмӣ барои ин сана ҳоло дастрас нест. Ҳисоб аз рӯи координатҳо истифода шуд.",
+  "prayerSourceOfficialWithAdjustments": "Тақвими расмӣ бо танзимҳои шахсӣ",
+  "prayerOfficialTimeValue": "Вақти расмӣ: {time}",
+  "@prayerOfficialTimeValue": {"placeholders": {"time": {"type": "String"}}},
+  "prayerPersonalAdjustmentValue": "Танзими шахсӣ: {minutes} дақ",
+  "@prayerPersonalAdjustmentValue": {"placeholders": {"minutes": {"type": "int"}}},
+  "prayerFinalTimeValue": "Вақти ниҳоӣ: {time}",
+  "@prayerFinalTimeValue": {"placeholders": {"time": {"type": "String"}}},
+  "prayerBaseCityDushanbe": "Шаҳри асосӣ: Душанбе",
+  "prayerOfficialRegion": "Ноҳия: {region}",
+  "@prayerOfficialRegion": {"placeholders": {"region": {"type": "String"}}},
+  "prayerOfficialOffset": "Тасҳеҳ: {minutes} дақ",
+  "@prayerOfficialOffset": {"placeholders": {"minutes": {"type": "int"}}},
+  "prayerOfficialApproximateRegion": "Ҷадвали шаҳри наздиктарин истифода мешавад: {city}",
+  "@prayerOfficialApproximateRegion": {"placeholders": {"city": {"type": "String"}}},
+  "prayerOfficialRegionsTitle": "Ноҳияҳои расмии Тоҷикистон",
+  "prayerSelectOfficialRegion": "Интихоби шаҳри расмӣ",
+  "prayerUseAstronomicalCalculation": "Ҳисоб аз рӯи координатҳо",
+  "prayerConfirmNearestRegion": "Шаҳри наздиктарин: {city} ({distance} км)",
+  "@prayerConfirmNearestRegion": {"placeholders": {"city": {"type": "String"}, "distance": {"type": "String"}}},
+  "prayerDistanceRequiresConfirmation": "Масофа аз {km} км зиёд аст. Шаҳрро тасдиқ кунед ё ҳисоб аз рӯи координатҳо.",
+  "@prayerDistanceRequiresConfirmation": {"placeholders": {"km": {"type": "int"}}},
+  "prayerMethodMuslimWorldLeague": "Усули Muslim World League (пешфарзи барнома)",
+  "prayerMethodDefaultNote": "Ин пешфарзи барнома аст, на ягона дуруст усул.",
+  "prayerAdjustmentsApplied": "Танзимҳои дастӣ татбиқ шудаанд",
+  "prayerAdjustmentApplied": "Танзим: {minutes} дақ",
+  "@prayerAdjustmentApplied": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "prayerLocationUpdated": "Макон навсозӣ шуд: {date}",
+  "@prayerLocationUpdated": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "prayerChangeLocation": "Тағйири макон",
+  "prayerCalculationSettings": "Танзимоти ҳисоб",
+  "prayerSunriseNotPrayer": "Баромад — марзи вақт, намоз нест",
+  "prayerScheduleColumnPeriod": "Намоз ё давра",
+  "prayerScheduleColumnStart": "Оғоз",
+  "prayerScheduleColumnEnd": "Анҷом",
+  "prayerKarahaSunriseTitle": "Вақти кароҳати баромадани офтоб",
+  "prayerKarahaSunriseDescription": "Интервали ҳисобшаванда пас аз баромад (таъйиди динӣ лозим аст).",
+  "prayerKarahaZenithTitle": "Вақти завол",
+  "prayerKarahaZenithDescription": "Вақти кӯтоҳ пеш аз оғози Пешин (таъйиди динӣ лозим аст).",
+  "prayerKarahaBeforeMaghribTitle": "Вақти кароҳат пеш аз Шом",
+  "prayerKarahaBeforeMaghribDescription": "Дар ин вақт хондани намоз макруҳ аст.",
+  "prayerKarahaApproximateLabel": "Вақти тахминӣ, аз рӯи ҳисоб",
+  "prayerKarahaCalculatedLabel": "Ҳисобшаванда (ғайрирасмӣ)",
+  "prayerKarahaOfficialLabel": "Тақвими расмӣ",
+  "prayerKarahaUnavailableForAstronomical": "Дар ҳисоби астрономӣ маълумоти ин давра дастрас нест.",
+  "prayerCardEndsAt": "Анҷом",
+  "prayerLocationScreenTitle": "Макон",
+  "prayerUseGps": "Макони GPS",
+  "prayerSearchCityHint": "Номи шаҳр",
+  "prayerSearchCityButton": "Ҷустуҷӯ",
+  "prayerCityNotFound": "Шаҳр ёфт нашуд. Номро тафтиш кунед ё дубора кӯшиш кунед.",
+  "prayerRefreshLocation": "Навсозии макон",
+  "prayerLocationDenied": "Иҷозати макон дода нашуд. Шаҳрро дастӣ интихоб кунед.",
+  "prayerLocationDisabled": "Хизматрасонии макон хомӯш аст. Дар танзимоти дастгоҳ фаъол кунед ё шаҳрро дастӣ интихоб кунед.",
+  "prayerOpenSettings": "Кушодани танзимот",
+  "prayerSettingsTitle": "Танзимоти вақти намоз",
+  "prayerAdjustmentsSection": "Танзимҳои дастӣ (дақ)",
+  "prayerResetAdjustments": "Барқарор кардан",
+  "prayerResetAdjustmentsTitle": "Барқарор кардани танзимҳо?",
+  "prayerResetAdjustmentsMessage": "Ҳама танзимҳои дастӣ ба 0 бармегарданд.",
+  "prayerResetAdjustmentsConfirm": "Барқарор кардан",
+  "prayerCancel": "Бекор",
+  "prayerNotificationsSection": "Огоҳиҳо",
+  "prayerNotificationsMaster": "Огоҳиҳои намоз",
+  "prayerNotificationsMasterDesc": "Пешфарз хомӯш. Ҳар намозро алоҳида танзим кунед.",
+  "prayerNotificationTitle": "Вақти намоз",
+  "prayerNotificationDelayWarning": "Бо сабаби маҳдудиятҳои телефон, огоҳӣ метавонад бо каме таъхир расад.",
+  "prayerNotificationPermissionAllowed": "Иҷозати система: дода шуд",
+  "prayerNotificationPermissionDenied": "Иҷозати система: рад шуд",
+  "prayerNotificationOpenSettings": "Кушодани танзимоти барнома",
+  "prayerNotificationAtTime": "Дар вақти оғоз",
+  "prayerNotificationBefore5": "5 дақ пеш",
+  "prayerNotificationBefore10": "10 дақ пеш",
+  "prayerNotificationBefore15": "15 дақ пеш",
+  "prayerNotificationBodyTemplate": "Вақти намози {prayer} фаро расид.",
+  "@prayerNotificationBodyTemplate": {
+    "placeholders": {
+      "prayer": { "type": "String" }
+    }
+  },
+  "prayerUntilPrayerStart": "То оғози {prayer}: {duration}",
+  "@prayerUntilPrayerStart": {
+    "placeholders": {
+      "prayer": { "type": "String" },
+      "duration": { "type": "String" }
+    }
+  },
+  "locationPromptTitle": "Ҷойгиршавиро танзим кунед",
+  "locationPromptMessage": "Барои муайян кардани шаҳр ва вақти дақиқи намоз ба муайянкунии ҷойгиршавӣ иҷозат диҳед.",
+  "locationPromptDetect": "Муайян кардани ҷойгиршавӣ",
+  "locationPromptManual": "Шаҳрро дастӣ интихоб кунед",
+  "locationPromptLater": "Баъдтар",
+  "locationPermissionDeniedMessage": "Иҷозати дастрасӣ ба ҷойгиршавӣ дода нашуд. Шумо метавонед шаҳрро дастӣ интихоб кунед.",
+  "locationPermissionPermanentlyDeniedMessage": "Дастрасӣ ба ҷойгиршавӣ манъ аст. Барои иҷозат додан танзимотро кушоед ё шаҳрро дастӣ интихоб кунед.",
+  "locationServicesDisabledMessage": "Геолокатсия хомӯш аст. Онро фаъол кунед ё шаҳрро дастӣ интихоб кунед.",
+  "locationServicesEnable": "Фаъол кардани геолокатсия",
+  "languageSuggestionTitle": "Забонро иваз мекунед?",
+  "languageSuggestionMessage": "Кишвар муайян шуд: {country}. Мехоҳед ба {language} гузаред? Забонро ҳамеша дар танзимот иваз кардан мумкин аст.",
+  "@languageSuggestionMessage": {"placeholders": {"country": {"type": "String"}, "language": {"type": "String"}}},
+  "languageSuggestionSwitch": "Гузариш ба {language}",
+  "@languageSuggestionSwitch": {"placeholders": {"language": {"type": "String"}}},
+  "languageSuggestionKeep": "Забони ҷориро нигоҳ доред",
+  "languageChangedMessage": "Забон ба тоҷикӣ иваз шуд. Онро дар танзимот иваз кардан мумкин аст.",
+  "languageChangeFailedMessage": "Иваз кардани забон муяссар нашуд. Лутфан, боз кӯшиш кунед.",
+  "updateAvailableTitle": "Версияи нав дастрас аст",
+  "updateAvailableMessage": "Версияи нави T- Academy баромад. Барои беҳбудиҳо ва ислоҳот барномаро навсозӣ кунед.",
+  "updateRequiredTitle": "Навсозӣ зарур аст",
+  "updateRequiredMessage": "Ин версияи T- Academy дигар дастгирӣ намешавад. Лутфан, барои идома додан барномаро навсозӣ кунед.",
+  "updateNow": "Навсозӣ",
+  "updateLater": "Баъдтар"
+}

@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_quran_reading",
+  "title": "Reciting the Qur’an as Worship",
+  "subtitle": "Qur’an recitation is worship involving tongue, hearing, intellect, and heart. Allah praises those who recite His Book (Fatir 35:29) and commands measured recitation (Al-Muzzammil 73:4).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_quran_reading_1",
+      "type": "introduction",
+      "text": "Qur’an recitation is worship involving tongue, hearing, intellect, and heart. Allah praises those who recite His Book (Fatir 35:29) and commands measured recitation (Al-Muzzammil 73:4)."
+    },
+    {
+      "id": "worship_quran_reading_2",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ taught reward for every letter (Jami‘ at-Tirmidhi, no. 2910) and described the best as those who learn and teach the Qur’an (Sahih al-Bukhari, no. 5027). A meaning translation assists understanding but is not the Arabic Qur’anic text. Ritual rulings require Hanafi review."
+    }
+  ]
+}

@@ -1,0 +1,825 @@
+{
+  "lessonId": "topic_faith_strength_weakness",
+  "title": "Почему иман усиливается и ослабевает",
+  "subtitle": "Иман усиливается благодаря послушанию Аллаху и ослабевает из-за грехов и беспечности — верующий должен заботиться о состоянии своего сердца.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Anfal 8:2; At-Tawbah 9:124; Al-Fath 48:4",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim; Ibn Abu Shaybah; Ibn al-Mubarak",
+      "reference": "Muslim 2750; Muslim 49",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_strength_weakness_section_why",
+      "type": "section",
+      "title": "Почему важно изучить эту тему"
+    },
+    {
+      "id": "faith_strength_weakness_why_1",
+      "type": "introduction",
+      "text": "Представьте двух людей."
+    },
+    {
+      "id": "faith_strength_weakness_why_2",
+      "type": "introduction",
+      "text": "Оба считают себя мусульманами."
+    },
+    {
+      "id": "faith_strength_weakness_why_3",
+      "type": "introduction",
+      "text": "Оба верят в Аллаха."
+    },
+    {
+      "id": "faith_strength_weakness_why_4",
+      "type": "introduction",
+      "text": "Оба совершают намаз."
+    },
+    {
+      "id": "faith_strength_weakness_why_5",
+      "type": "introduction",
+      "text": "Оба знают, что Коран — Слово Аллаха."
+    },
+    {
+      "id": "faith_strength_weakness_why_6",
+      "type": "introduction",
+      "text": "Но первый человек думает, что иман всегда остаётся одинаковым."
+    },
+    {
+      "id": "faith_strength_weakness_why_7",
+      "type": "introduction",
+      "text": "Он не замечает, как на его сердце влияют поклонение, грехи, окружение и образ жизни."
+    },
+    {
+      "id": "faith_strength_weakness_why_8",
+      "type": "introduction",
+      "text": "Когда ему легко совершать намаз и читать Коран, он доволен собой."
+    },
+    {
+      "id": "faith_strength_weakness_why_9",
+      "type": "introduction",
+      "text": "Когда поклонение становится тяжёлым, он пугается и думает, что полностью потерял веру."
+    },
+    {
+      "id": "faith_strength_weakness_why_10",
+      "type": "introduction",
+      "text": "Иногда он продолжает совершать грехи, потому что считает, что они не влияют на его иман."
+    },
+    {
+      "id": "faith_strength_weakness_why_11",
+      "type": "introduction",
+      "text": "Иногда он полагается только на то, что однажды уверовал, и перестаёт заботиться о состоянии своего сердца."
+    },
+    {
+      "id": "faith_strength_weakness_why_12",
+      "type": "introduction",
+      "text": "Второй человек понимает, что иман может усиливаться и ослабевать."
+    },
+    {
+      "id": "faith_strength_weakness_why_13",
+      "type": "introduction",
+      "text": "Он знает, что поклонение укрепляет веру."
+    },
+    {
+      "id": "faith_strength_weakness_why_14",
+      "type": "introduction",
+      "text": "Он знает, что грехи, беспечность и постоянное следование страстям ослабляют её."
+    },
+    {
+      "id": "faith_strength_weakness_why_15",
+      "type": "introduction",
+      "text": "Когда он чувствует духовный подъём, то благодарит Аллаха и старается сохранить это состояние."
+    },
+    {
+      "id": "faith_strength_weakness_why_16",
+      "type": "introduction",
+      "text": "Когда он замечает слабость, то не отчаивается."
+    },
+    {
+      "id": "faith_strength_weakness_why_17",
+      "type": "introduction",
+      "text": "Он ищет причину."
+    },
+    {
+      "id": "faith_strength_weakness_why_18",
+      "type": "introduction",
+      "text": "Он возвращается к намазу, Корану, зикру, дуа и покаянию."
+    },
+    {
+      "id": "faith_strength_weakness_why_19",
+      "type": "introduction",
+      "text": "Он понимает, что состояние сердца не меняется без причины."
+    },
+    {
+      "id": "faith_strength_weakness_why_20",
+      "type": "introduction",
+      "text": "Кто из этих двух людей лучше понимает свою веру?"
+    },
+    {
+      "id": "faith_strength_weakness_why_21",
+      "type": "introduction",
+      "text": "Кто быстрее заметит духовную опасность?"
+    },
+    {
+      "id": "faith_strength_weakness_why_22",
+      "type": "introduction",
+      "text": "Кто правильнее отнесётся к периоду слабости?"
+    },
+    {
+      "id": "faith_strength_weakness_why_23",
+      "type": "introduction",
+      "text": "Кто будет больше заботиться о своём сердце?"
+    },
+    {
+      "id": "faith_strength_weakness_why_24",
+      "type": "introduction",
+      "text": "Ответ очевиден."
+    },
+    {
+      "id": "faith_strength_weakness_why_25",
+      "type": "introduction",
+      "text": "Иман не является неподвижным состоянием. Он усиливается благодаря вере, знанию и послушанию Аллаху и ослабевает из-за грехов, беспечности и удаления от поклонения."
+    },
+    {
+      "id": "faith_strength_weakness_why_26",
+      "type": "introduction",
+      "text": "Это понимание помогает верующему не обманывать себя."
+    },
+    {
+      "id": "faith_strength_weakness_why_27",
+      "type": "introduction",
+      "text": "Человек не должен думать, что его вера останется крепкой независимо от того, как он живёт."
+    },
+    {
+      "id": "faith_strength_weakness_why_28",
+      "type": "introduction",
+      "text": "Сердце испытывает влияние всего, что человек видит, слушает, говорит и совершает."
+    },
+    {
+      "id": "faith_strength_weakness_why_29",
+      "type": "introduction",
+      "text": "Каждый намаз оставляет след."
+    },
+    {
+      "id": "faith_strength_weakness_why_30",
+      "type": "introduction",
+      "text": "Каждый искренний зикр оставляет след."
+    },
+    {
+      "id": "faith_strength_weakness_why_31",
+      "type": "introduction",
+      "text": "Каждый прочитанный аят оставляет след."
+    },
+    {
+      "id": "faith_strength_weakness_why_32",
+      "type": "introduction",
+      "text": "Каждое доброе дело оставляет след."
+    },
+    {
+      "id": "faith_strength_weakness_why_33",
+      "type": "introduction",
+      "text": "Но и каждый грех оставляет след."
+    },
+    {
+      "id": "faith_strength_weakness_why_34",
+      "type": "introduction",
+      "text": "Беспечность оставляет след."
+    },
+    {
+      "id": "faith_strength_weakness_why_35",
+      "type": "introduction",
+      "text": "Плохое окружение оставляет след."
+    },
+    {
+      "id": "faith_strength_weakness_why_36",
+      "type": "introduction",
+      "text": "Долгое удаление от Корана и поклонения тоже оставляет след."
+    },
+    {
+      "id": "faith_strength_weakness_why_37",
+      "type": "introduction",
+      "text": "Поэтому верующий не ограничивается словами: «В моём сердце есть вера»."
+    },
+    {
+      "id": "faith_strength_weakness_why_38",
+      "type": "introduction",
+      "text": "Он спрашивает себя:"
+    },
+    {
+      "id": "faith_strength_weakness_why_39",
+      "type": "introduction",
+      "text": "В каком состоянии находится моя вера сегодня?"
+    },
+    {
+      "id": "faith_strength_weakness_why_40",
+      "type": "introduction",
+      "text": "Что укрепило её?"
+    },
+    {
+      "id": "faith_strength_weakness_why_41",
+      "type": "introduction",
+      "text": "Что ослабило её?"
+    },
+    {
+      "id": "faith_strength_weakness_why_42",
+      "type": "introduction",
+      "text": "Что приблизило меня к Аллаху?"
+    },
+    {
+      "id": "faith_strength_weakness_why_43",
+      "type": "introduction",
+      "text": "Что сделало моё сердце беспечным?"
+    },
+    {
+      "id": "faith_strength_weakness_why_44",
+      "type": "introduction",
+      "text": "Пророки عليهم السلام призывали людей не только признать истину, но и жить в соответствии с ней."
+    },
+    {
+      "id": "faith_strength_weakness_why_45",
+      "type": "introduction",
+      "text": "Посланник Аллаха ﷺ воспитывал сподвижников так, чтобы вера проявлялась в их словах, поступках, страхе перед Аллахом, надежде на Него и повиновении Ему."
+    },
+    {
+      "id": "faith_strength_weakness_why_46",
+      "type": "introduction",
+      "text": "Сподвижники не относились к иману как к простому названию."
+    },
+    {
+      "id": "faith_strength_weakness_why_47",
+      "type": "introduction",
+      "text": "Они понимали, что он нуждается в заботе, укреплении и защите."
+    },
+    {
+      "id": "faith_strength_weakness_objectives",
+      "type": "lessonObjective",
+      "title": "После изучения этой темы вы узнаете:",
+      "items": [
+        "почему иман не всегда остаётся на одном уровне;",
+        "какими доказательствами Коран и Сунна подтверждают увеличение и ослабление имана;",
+        "какие поступки укрепляют веру;",
+        "почему грехи и беспечность ослабляют сердце;",
+        "как правильно относиться к периодам духовной слабости."
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_main",
+      "type": "section",
+      "title": "Основная мысль"
+    },
+    {
+      "id": "faith_strength_weakness_main_1",
+      "type": "mainText",
+      "text": "Иман — это убеждение сердца, слова языка и дела человека. Он усиливается благодаря послушанию Аллаху, полезному знанию и праведным делам и ослабевает из-за грехов, беспечности и оставления поклонения."
+    },
+    {
+      "id": "faith_strength_weakness_section_quran",
+      "type": "section",
+      "title": "Что говорит Коран"
+    },
+    {
+      "id": "faith_strength_weakness_quran_1",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Верующими являются только те, сердца которых испытывают страх при упоминании Аллаха, вера которых усиливается, когда им читают Его аяты, и которые уповают на своего Господа».\nСура «Аль-Анфаль», 8:2."
+    },
+    {
+      "id": "faith_strength_weakness_quran_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nАллах прямо сообщил, что чтение Его аятов увеличивает иман верующих. Чем внимательнее человек слушает Коран, размышляет над ним и подчиняется ему, тем сильнее становится его вера."
+    },
+    {
+      "id": "faith_strength_weakness_quran_2",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Когда ниспосылается какая-либо сура, среди них находится тот, кто говорит: “Чья вера от этого стала сильнее?” Что касается тех, кто уверовал, то их вера от этого усиливается, и они радуются».\nСура «Ат-Тауба», 9:124."
+    },
+    {
+      "id": "faith_strength_weakness_quran_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nОдно и то же откровение по-разному воздействует на сердца. Верующий принимает слова Аллаха, радуется им и укрепляется в вере, а беспечное или больное сердце может не получить от них пользы."
+    },
+    {
+      "id": "faith_strength_weakness_quran_3",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Он — Тот, Кто ниспослал покой в сердца верующих, чтобы их вера увеличилась вместе с их прежней верой».\nСура «Аль-Фатх», 48:4."
+    },
+    {
+      "id": "faith_strength_weakness_quran_3_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nУ верующего уже был иман, но Аллах увеличил его через спокойствие, уверенность и подчинение. Этот аят ясно показывает, что вера может возрастать и становиться крепче."
+    },
+    {
+      "id": "faith_strength_weakness_section_hadith",
+      "type": "section",
+      "title": "Что сказал Посланник Аллаха ﷺ"
+    },
+    {
+      "id": "faith_strength_weakness_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Передал Ханзаля аль-Усайди رضي الله عنه\nОн рассказал, что однажды встретил Абу Бакра رضي الله عنه и пожаловался ему на изменение состояния своего сердца.\nКогда они находились рядом с Посланником Аллаха ﷺ и слушали его напоминания о Рае и Аде, им казалось, будто они видят всё это своими глазами.\nНо когда они возвращались к семьям и мирским делам, это сильное состояние ослабевало.\nПосланник Аллаха ﷺ сказал:\n«Клянусь Тем, в Чьей Руке моя душа! Если бы вы постоянно оставались в том состоянии, в котором находитесь рядом со мной и во время поминания Аллаха, ангелы пожимали бы вам руки на ваших постелях и на дорогах. Однако, Ханзаля, бывает время для этого и время для другого».\nПередал:\nИмам Муслим, «Сахих», хадис №2750."
+    },
+    {
+      "id": "faith_strength_weakness_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого хадиса?\n\nСостояние сердца может меняться. Даже сподвижники чувствовали разницу между временем сильного напоминания и повседневными занятиями. Посланник Аллаха ﷺ не призвал их к беспечности, но объяснил, что человек не всегда находится на одном духовном уровне."
+    },
+    {
+      "id": "faith_strength_weakness_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Передал Абу Саид аль-Худри رضي الله عنه\nПосланник Аллаха ﷺ сказал:\n«Кто из вас увидит порицаемое, пусть изменит это своей рукой. Если не сможет, то своим языком. Если не сможет, то своим сердцем, и это — самая слабая степень имана».\nПередал:\nИмам Муслим, «Сахих», хадис №49."
+    },
+    {
+      "id": "faith_strength_weakness_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого хадиса?\n\nПосланник Аллаха ﷺ указал, что у имана бывают разные степени силы. Чем сильнее вера человека, тем больше она побуждает его отвергать зло в пределах его возможностей и в соответствии с правилами Ислама."
+    },
+    {
+      "id": "faith_strength_weakness_section_companions",
+      "type": "section",
+      "title": "Как понимали это сподвижники"
+    },
+    {
+      "id": "faith_strength_weakness_companion_1",
+      "type": "hadithEvidence",
+      "text": "Передал Абдуллах ибн Масуд رضي الله عنه\nОн сказал:\n«Убеждённость (якин) — это весь иман, а терпение — половина имана.»\nПередал:\nИбн Абу Шайба, *«Аль-Мусаннаф»*, №34373."
+    },
+    {
+      "id": "faith_strength_weakness_companion_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого сообщения?\n\nСподвижники понимали, что иман — это не просто знание некоторых истин. Он проявляется в состоянии сердца, терпении, убеждённости и повиновении Аллаху. Когда убеждённость человека становится сильнее, усиливается и его иман."
+    },
+    {
+      "id": "faith_strength_weakness_companion_2",
+      "type": "hadithEvidence",
+      "text": "Передал Абу ад-Дарда رضي الله عنه\nОн сказал:\n«Поистине, частью понимания религии является то, что раб следит за своим иманом: увеличивается он или уменьшается.»\nПередал:\nИбн аль-Мубарак, *«Аз-Зухд»*, №10."
+    },
+    {
+      "id": "faith_strength_weakness_companion_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого сообщения?\n\nСподвижники постоянно наблюдали за состоянием своих сердец. Они не считали, что достаточно однажды уверовать. Они регулярно оценивали своё духовное состояние и стремились укреплять свою веру."
+    },
+    {
+      "id": "faith_strength_weakness_section_scholars",
+      "type": "section",
+      "title": "Как объяснили учёные"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_1",
+      "type": "mainText",
+      "text": "Имам аль-Бухари رحمه الله написал отдельную главу в своём «Сахихе»:"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_2",
+      "type": "quote",
+      "text": "«Глава о том, что иман увеличивается и уменьшается.»"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_3",
+      "type": "importantNote",
+      "text": "Источник: *«Сахих аль-Бухари», Книга об имане.*"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_4",
+      "type": "mainText",
+      "text": "Этим названием главы имам аль-Бухари показал убеждение учёных Ахлю-с-Сунна, что иман не остаётся неизменным."
+    },
+    {
+      "id": "faith_strength_weakness_scholars_5",
+      "type": "mainText",
+      "text": "Он возрастает благодаря покорности Аллаху и уменьшается вследствие ослушания."
+    },
+    {
+      "id": "faith_strength_weakness_scholars_6",
+      "type": "mainText",
+      "text": "Имам Ибн Таймия رحمه الله писал:"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_7",
+      "type": "quote",
+      "text": "«Иман увеличивается благодаря послушанию Аллаху и уменьшается вследствие грехов по единогласному мнению праведных предшественников этой общины.»"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_8",
+      "type": "importantNote",
+      "text": "Источник: *«Маджму' аль-Фатауа».*"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_9",
+      "type": "mainText",
+      "text": "Эти слова показывают, что вопрос увеличения и уменьшения имана не является мнением отдельных учёных."
+    },
+    {
+      "id": "faith_strength_weakness_scholars_10",
+      "type": "mainText",
+      "text": "Это убеждение первых поколений мусульман."
+    },
+    {
+      "id": "faith_strength_weakness_section_simple",
+      "type": "section",
+      "title": "Простое объяснение"
+    },
+    {
+      "id": "faith_strength_weakness_simple_1",
+      "type": "mainText",
+      "text": "Увеличение имана не означает, что каждый верующий получает новую религию."
+    },
+    {
+      "id": "faith_strength_weakness_simple_2",
+      "type": "mainText",
+      "text": "Это означает, что вера в его сердце становится сильнее, яснее и глубже."
+    },
+    {
+      "id": "faith_strength_weakness_simple_3",
+      "type": "mainText",
+      "text": "Человек лучше осознаёт величие Аллаха."
+    },
+    {
+      "id": "faith_strength_weakness_simple_4",
+      "type": "mainText",
+      "text": "Он сильнее любит Аллаха."
+    },
+    {
+      "id": "faith_strength_weakness_simple_5",
+      "type": "mainText",
+      "text": "Он больше надеется на Него."
+    },
+    {
+      "id": "faith_strength_weakness_simple_6",
+      "type": "mainText",
+      "text": "Он сильнее боится ослушаться Его."
+    },
+    {
+      "id": "faith_strength_weakness_simple_7",
+      "type": "mainText",
+      "text": "Ему легче совершать поклонение."
+    },
+    {
+      "id": "faith_strength_weakness_simple_8",
+      "type": "mainText",
+      "text": "Он быстрее оставляет грех."
+    },
+    {
+      "id": "faith_strength_weakness_simple_9",
+      "type": "mainText",
+      "text": "Он спокойнее переносит испытания."
+    },
+    {
+      "id": "faith_strength_weakness_simple_10",
+      "type": "mainText",
+      "text": "Он чаще вспоминает об Аллахе."
+    },
+    {
+      "id": "faith_strength_weakness_simple_11",
+      "type": "mainText",
+      "text": "Он больше доверяет Его обещаниям."
+    },
+    {
+      "id": "faith_strength_weakness_simple_12",
+      "type": "mainText",
+      "text": "Ослабление имана означает, что эти качества становятся слабее."
+    },
+    {
+      "id": "faith_strength_weakness_simple_13",
+      "type": "mainText",
+      "text": "Намаз начинает казаться тяжёлым."
+    },
+    {
+      "id": "faith_strength_weakness_simple_14",
+      "type": "mainText",
+      "text": "Чтение Корана откладывается."
+    },
+    {
+      "id": "faith_strength_weakness_simple_15",
+      "type": "mainText",
+      "text": "Зикр совершается без внимания."
+    },
+    {
+      "id": "faith_strength_weakness_simple_16",
+      "type": "mainText",
+      "text": "Сердце меньше реагирует на напоминания."
+    },
+    {
+      "id": "faith_strength_weakness_simple_17",
+      "type": "mainText",
+      "text": "Грех начинает казаться незначительным."
+    },
+    {
+      "id": "faith_strength_weakness_simple_18",
+      "type": "mainText",
+      "text": "Человек легче поддаётся гневу, зависти, страстям и беспечности."
+    },
+    {
+      "id": "faith_strength_weakness_simple_19",
+      "type": "mainText",
+      "text": "Он может продолжать называться мусульманином, но состояние его веры становится слабее."
+    },
+    {
+      "id": "faith_strength_weakness_simple_20",
+      "type": "mainText",
+      "text": "Иман усиливается благодаря:"
+    },
+    {
+      "id": "faith_strength_weakness_simple_21",
+      "type": "mainText",
+      "text": "изучению Корана и размышлению над его смыслами;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_22",
+      "type": "mainText",
+      "text": "познанию Аллаха через Его имена и качества;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_23",
+      "type": "mainText",
+      "text": "совершению обязательных и дополнительных поклонений;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_24",
+      "type": "mainText",
+      "text": "искреннему покаянию;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_25",
+      "type": "mainText",
+      "text": "зикру и дуа;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_26",
+      "type": "mainText",
+      "text": "общению с праведными людьми;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_27",
+      "type": "mainText",
+      "text": "размышлению над знамениями Аллаха;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_28",
+      "type": "mainText",
+      "text": "борьбе со своими страстями;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_29",
+      "type": "mainText",
+      "text": "оставлению грехов ради Аллаха;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_30",
+      "type": "mainText",
+      "text": "терпению во время испытаний."
+    },
+    {
+      "id": "faith_strength_weakness_simple_31",
+      "type": "mainText",
+      "text": "Иман ослабевает из-за:"
+    },
+    {
+      "id": "faith_strength_weakness_simple_32",
+      "type": "mainText",
+      "text": "постоянного совершения грехов;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_33",
+      "type": "mainText",
+      "text": "пренебрежения намазом;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_34",
+      "type": "mainText",
+      "text": "удаления от Корана;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_35",
+      "type": "mainText",
+      "text": "беспечности;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_36",
+      "type": "mainText",
+      "text": "плохого окружения;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_37",
+      "type": "mainText",
+      "text": "чрезмерной привязанности к мирской жизни;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_38",
+      "type": "mainText",
+      "text": "следования страстям;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_39",
+      "type": "mainText",
+      "text": "откладывания покаяния;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_40",
+      "type": "mainText",
+      "text": "высокомерия и самодовольства;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_41",
+      "type": "mainText",
+      "text": "длительного отсутствия полезного знания и напоминаний."
+    },
+    {
+      "id": "faith_strength_weakness_simple_42",
+      "type": "mainText",
+      "text": "Не каждый день верующий ощущает одинаковую духовную силу."
+    },
+    {
+      "id": "faith_strength_weakness_simple_43",
+      "type": "mainText",
+      "text": "Иногда сердце бывает мягким."
+    },
+    {
+      "id": "faith_strength_weakness_simple_44",
+      "type": "mainText",
+      "text": "Иногда оно становится рассеянным."
+    },
+    {
+      "id": "faith_strength_weakness_simple_45",
+      "type": "mainText",
+      "text": "Иногда поклонение приносит особую радость."
+    },
+    {
+      "id": "faith_strength_weakness_simple_46",
+      "type": "mainText",
+      "text": "Иногда человек совершает его с трудом."
+    },
+    {
+      "id": "faith_strength_weakness_simple_47",
+      "type": "mainText",
+      "text": "Само изменение чувств не означает, что человек вышел из Ислама."
+    },
+    {
+      "id": "faith_strength_weakness_simple_48",
+      "type": "mainText",
+      "text": "Но оно должно побуждать его следить за причинами, которые влияют на сердце."
+    },
+    {
+      "id": "faith_strength_weakness_simple_49",
+      "type": "mainText",
+      "text": "Главная ошибка — не в том, что человек почувствовал слабость."
+    },
+    {
+      "id": "faith_strength_weakness_simple_50",
+      "type": "mainText",
+      "text": "Главная опасность — перестать бороться с ней и привыкнуть к удалению от Аллаха."
+    },
+    {
+      "id": "faith_strength_weakness_simple_51",
+      "type": "mainText",
+      "text": "Представьте костёр."
+    },
+    {
+      "id": "faith_strength_weakness_simple_52",
+      "type": "mainText",
+      "text": "Если постоянно подкладывать в него сухие дрова, он становится ярче и сильнее."
+    },
+    {
+      "id": "faith_strength_weakness_simple_53",
+      "type": "mainText",
+      "text": "Если перестать заботиться о нём, огонь постепенно начинает слабеть."
+    },
+    {
+      "id": "faith_strength_weakness_simple_54",
+      "type": "mainText",
+      "text": "Если долго не подкладывать дрова, остаются лишь угли."
+    },
+    {
+      "id": "faith_strength_weakness_simple_55",
+      "type": "mainText",
+      "text": "Иман похож на этот огонь."
+    },
+    {
+      "id": "faith_strength_weakness_simple_56",
+      "type": "mainText",
+      "text": "Намаз, Коран, зикр, знания и благие дела постоянно питают его."
+    },
+    {
+      "id": "faith_strength_weakness_simple_57",
+      "type": "mainText",
+      "text": "Грехи, беспечность и удаление от Аллаха постепенно ослабляют его."
+    },
+    {
+      "id": "faith_strength_weakness_simple_58",
+      "type": "mainText",
+      "text": "Поэтому сердце нуждается в постоянной заботе."
+    },
+    {
+      "id": "faith_strength_weakness_section_examples",
+      "type": "section",
+      "title": "Жизненные примеры"
+    },
+    {
+      "id": "faith_strength_weakness_life_examples",
+      "type": "list",
+      "items": [
+        "Если постоянно подкладывать в него сухие дрова, он становится ярче и сильнее.",
+        "Если перестать заботиться о нём, огонь постепенно начинает слабеть.",
+        "Если долго не подкладывать дрова, остаются лишь угли."
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_mistakes",
+      "type": "section",
+      "title": "Частые ошибки"
+    },
+    {
+      "id": "faith_strength_weakness_mistake_1",
+      "type": "commonMistake",
+      "text": "Ошибка 1. «Иман всегда одинаковый и не изменяется.» Нет. Коран и достоверная Сунна ясно указывают, что иман увеличивается и уменьшается. Это убеждение разделяли сподвижники и классические учёные Ахлю-с-Сунна."
+    },
+    {
+      "id": "faith_strength_weakness_mistake_2",
+      "type": "commonMistake",
+      "text": "Ошибка 2. «Если мой иман ослабел, значит, я уже не мусульманин.» Нет. Каждый верующий переживает периоды духовной силы и слабости. Главное — не оставаться в этом состоянии, а стремиться вернуть своё сердце к Аллаху."
+    },
+    {
+      "id": "faith_strength_weakness_mistake_3",
+      "type": "commonMistake",
+      "text": "Ошибка 3. «Грехи никак не влияют на иман.» Нет. Каждый грех оставляет след в сердце. Если человек не кается и продолжает совершать грехи, его иман постепенно ослабевает."
+    },
+    {
+      "id": "faith_strength_weakness_mistake_4",
+      "type": "commonMistake",
+      "text": "Ошибка 4. «Для укрепления имана достаточно только знаний.» Нет. Полезное знание должно сопровождаться поклонением, искренностью и практическим выполнением того, что человек узнал. Именно сочетание знания и праведных дел укрепляет иман."
+    },
+    {
+      "id": "faith_strength_weakness_section_reflect",
+      "type": "section",
+      "title": "Проверь себя"
+    },
+    {
+      "id": "faith_strength_weakness_reflection",
+      "type": "questions",
+      "title": "Проверь себя",
+      "text": "Ответьте себе честно:",
+      "items": [
+        "Чувствую ли я, что мой иман сегодня сильнее, чем год назад?",
+        "Какие дела больше всего укрепляют мою веру?",
+        "Какие привычки чаще всего ослабляют моё сердце?",
+        "Что я делаю, когда замечаю духовную слабость?",
+        "Забочусь ли я о состоянии своего сердца так же, как забочусь о своих мирских делах?"
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_practice",
+      "type": "section",
+      "title": "Практика недели"
+    },
+    {
+      "id": "faith_strength_weakness_practice",
+      "type": "practice",
+      "title": "Практика недели",
+      "text": "Каждый день:",
+      "items": [
+        "После каждого обязательного намаза прочитайте хотя бы несколько аятов Корана, размышляя над их смыслом.",
+        "Каждый день оставляйте хотя бы один грех или вредную привычку ради Аллаха, даже если она кажется небольшой.",
+        "Каждый вечер записывайте в приложении, что сегодня больше всего укрепило ваш иман и что, наоборот, ослабило его."
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_summary",
+      "type": "section",
+      "title": "Краткий итог"
+    },
+    {
+      "id": "faith_strength_weakness_summary",
+      "type": "summary",
+      "title": "Краткий итог",
+      "text": "Запомните главное:",
+      "items": [
+        "Иман увеличивается благодаря послушанию Аллаху и уменьшается из-за грехов.",
+        "Коран и достоверная Сунна прямо подтверждают, что вера может усиливаться и ослабевать.",
+        "Состояние сердца постоянно меняется, поэтому верующий должен наблюдать за ним.",
+        "Любое поклонение, совершаемое искренне, укрепляет иман.",
+        "Покаяние, Коран, намаз, зикр и полезное знание являются важнейшими средствами укрепления веры.",
+        "Чем внимательнее человек заботится о своём имане, тем крепче становится его связь с Аллахом, тем чище становится его сердце и тем легче ему сохранять стойкость на прямом пути."
+      ]
+    }
+  ]
+}

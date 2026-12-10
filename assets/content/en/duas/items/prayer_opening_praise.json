@@ -1,0 +1,14 @@
+{
+  "id": "prayer_opening_praise",
+  "status": "available",
+  "source": "Hadith, al-Tirmidhi, No. 243; good",
+  "notes": "Recite after the opening takbir and before Qur’an recitation. In the Hanafi school, this formula is widely used as the opening praise of prayer.",
+  "entries": [
+    {
+      "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَى جَدُّكَ، وَلَا إِلَهَ غَيْرُكَ",
+      "transliteration": "Subhanaka Allahumma wa bihamdika, wa tabarakasmuka, wa ta‘ala jadduka, wa la ilaha ghayruk.",
+      "translation": "Glory and praise are Yours, O Allah. Blessed is Your Name, exalted is Your majesty, and none has the right to be worshipped except You."
+    }
+  ],
+  "repeat": 1
+}

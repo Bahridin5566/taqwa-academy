@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_fajr",
+  "title": "Bomdod namozi",
+  "subtitle": "Bomdod kunni farz ibodat bilan boshlaydi va haqiqiy tong kirishidan quyosh chiqishigacha davom etadi. Alloh tong tilovatini alohida zikr qildi (Isro, 17:78).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_fajr_1",
+      "type": "introduction",
+      "text": "Bomdod kunni farz ibodat bilan boshlaydi va haqiqiy tong kirishidan quyosh chiqishigacha davom etadi. Alloh tong tilovatini alohida zikr qildi (Isro, 17:78)."
+    },
+    {
+      "id": "worship_fajr_2",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ Bomdod va Asrning fazilati haqida xabar berganlar (Sahih al-Buxoriy, №574; Sahih Muslim, №635), Bomdoddan oldingi ikki rakat sunnatni dunyo va undagi narsalardan yaxshiroq deb ataganlar (Sahih Muslim, №725)."
+    },
+    {
+      "id": "worship_fajr_3",
+      "type": "mainText",
+      "text": "Bomdod kechqurun asraladi: Xuftonni vaqtida o‘qish, ekranni kamaytirish, budilnik va yetarli uyqu. Haqiqiy tong vaqti, sunnat va qazo hanafiy hamda mahalliy tekshiruvni talab qiladi."
+    }
+  ]
+}

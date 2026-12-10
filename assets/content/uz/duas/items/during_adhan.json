@@ -1,0 +1,21 @@
+{
+  "id": "during_adhan",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "يُقَالُ مِثْلُ مَا يَقُولُ الْمُؤَذِّنُ",
+      "transliteration": "YuQalu mithlu ma yaqulul-mu’adhdhin.",
+      "translation": "Muazzin aytgan so‘zlarni takrorlang.",
+      "source": "Hadis, Muslim, № 383",
+      "notes": "Azon so‘zlari muazzindan keyin takrorlanadi. Faqat «Hayya ‘alas-solah» va «Hayya ‘alal-falah» jumlalari bundan mustasno.",
+      "kind": "instruction"
+    },
+    {
+      "arabic": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+      "transliteration": "La hawla wa la quwwata illa billah.",
+      "translation": "Gunohdan qaytish uchun ham, yaxshilik qilish uchun ham Allohning yordamisiz kuch-quvvat yo‘q.",
+      "source": "Hadis, Muslim, № 385",
+      "notes": "Muazzin «Hayya ‘alas-solah» va «Hayya ‘alal-falah» deganida, uning so‘zlarini takrorlash o‘rniga shu zikr aytiladi."
+    }
+  ]
+}

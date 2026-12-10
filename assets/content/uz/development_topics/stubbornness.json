@@ -1,0 +1,595 @@
+{
+  "lessonId": "topic_character_stubbornness",
+  "title": "O‘jarlik",
+  "subtitle": "O‘jarlik — aniq dalillar bo‘lishiga qaramay haqiqatni qabul qilish yoki o‘z xatosini tan olishdan bosh tortish; mo‘min haqiqatni o‘z fikridan ko‘ra ko‘proq sevadi va xatolarini tuzatishdan uyalmaydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqara 2:206; Az-Zumar 39:17-18; Al-Isra 17:37",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim; Sunan at-Tirmidhi",
+      "reference": "Muslim 91; at-Tirmidhi 1977",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "stubbornness_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "stubbornness_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "stubbornness_why_2",
+      "type": "introduction",
+      "text": "Birinchisi juda o‘jar."
+    },
+    {
+      "id": "stubbornness_why_3",
+      "type": "introduction",
+      "text": "Hatto o‘zi xato qilganini tushunsa ham, buni tan olishni istamaydi."
+    },
+    {
+      "id": "stubbornness_why_4",
+      "type": "introduction",
+      "text": "Unga maslahatni qabul qilish, fikrini o‘zgartirish yoki uzr so‘rash juda qiyin."
+    },
+    {
+      "id": "stubbornness_why_5",
+      "type": "introduction",
+      "text": "U faqat yutqazgandek ko‘rinmaslik uchun bahsni davom ettiradi."
+    },
+    {
+      "id": "stubbornness_why_6",
+      "type": "introduction",
+      "text": "Ba'zan haqiqatni faqat uni o‘zi yoqtirmaydigan odam aytgani uchun rad etadi."
+    },
+    {
+      "id": "stubbornness_why_7",
+      "type": "introduction",
+      "text": "Natijada u bir xil xatolarni qayta-qayta takrorlaydi."
+    },
+    {
+      "id": "stubbornness_why_8",
+      "type": "introduction",
+      "text": "Ikkinchi inson ham xato qilishi mumkin."
+    },
+    {
+      "id": "stubbornness_why_9",
+      "type": "introduction",
+      "text": "Ammo unga aniq dalillar keltirilsa, u o‘z xatosini tan olishdan uyalmaydi."
+    },
+    {
+      "id": "stubbornness_why_10",
+      "type": "introduction",
+      "text": "Agar noto‘g‘ri bo‘lganini tushunsa, maslahat uchun minnatdor bo‘ladi, o‘zini tuzatadi va buni kamsitilish deb hisoblamaydi."
+    },
+    {
+      "id": "stubbornness_why_11",
+      "type": "introduction",
+      "text": "U uchun har qanday narx evaziga haq bo‘lib chiqishdan ko‘ra, haqiqatga ergashish muhimroqdir."
+    },
+    {
+      "id": "stubbornness_why_12",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "stubbornness_why_13",
+      "type": "introduction",
+      "text": "Alloh qaysi birini sevadi?"
+    },
+    {
+      "id": "stubbornness_why_14",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "stubbornness_why_15",
+      "type": "introduction",
+      "text": "Aynan haqiqat oldida kamtar bo‘lish va o‘z xatosidan voz kechishga tayyor turish kuchli xarakter va yetuk iymonning belgilaridandir."
+    },
+    {
+      "id": "stubbornness_why_16",
+      "type": "introduction",
+      "text": "Bu fazilatlar insonga doimo o‘sib borishga, odamlar bilan yaxshi munosabatlarni saqlashga va Allohning roziligiga yaqinlashishga yordam beradi."
+    },
+    {
+      "id": "stubbornness_why_17",
+      "type": "introduction",
+      "text": "O‘jarlik esa buning aksini qiladi."
+    },
+    {
+      "id": "stubbornness_why_18",
+      "type": "introduction",
+      "text": "U qalbni haqiqatni qabul qilishdan to‘sadi, munosabatlarni buzadi, insonni o‘zini tuzatish imkonidan mahrum qiladi va uni o‘z nafsi hamda g‘ururining asiriga aylantiradi."
+    },
+    {
+      "id": "stubbornness_why_19",
+      "type": "introduction",
+      "text": "Ko‘pincha o‘jarlikning sababi bilim yetishmasligi emas, balki kibr bo‘ladi."
+    },
+    {
+      "id": "stubbornness_why_20",
+      "type": "introduction",
+      "text": "Inson uchun haqiqatni tan olishdan ko‘ra, o‘z obro‘sini saqlab qolish muhimroq bo‘lib qoladi."
+    },
+    {
+      "id": "stubbornness_why_21",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar haqiqatni qabul qilganlar va odamlarni unga ergashishga chaqirganlar."
+    },
+    {
+      "id": "stubbornness_why_22",
+      "type": "introduction",
+      "text": "Ular to‘g‘ri so‘zni uni boshqa birov aytgani uchun hech qachon rad etmaganlar."
+    },
+    {
+      "id": "stubbornness_why_23",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "stubbornness_why_24",
+      "type": "introduction",
+      "text": "U zot doimo haqiqatni qabul qilganlar, samimiy nasihatlarga quloq solganlar va sahobalariga xatolarini o‘jarlik va kibrsiz tuzatishni o‘rgatganlar."
+    },
+    {
+      "id": "stubbornness_why_25",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni haqiqatni o‘z fikridan ko‘ra ko‘proq sevadigan va xatosi ayon bo‘lishi bilan undan voz kechishga tayyor bo‘ladigan shaxs qilib tarbiyalaydi."
+    },
+    {
+      "id": "stubbornness_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda o‘jarlik nima ekanini;",
+        "nima uchun u ko‘pincha kibr bilan bog‘liqligini;",
+        "o‘jarlik inson va jamiyat uchun qanday oqibatlarga olib kelishini;",
+        "haqiqatda sobit turish bilan gunoh bo‘lgan o‘jarlik o‘rtasidagi farqni;",
+        "haqiqat oldida kamtarlik va o‘z xatolarini tan olish odatini qanday rivojlantirishni."
+      ]
+    },
+    {
+      "id": "stubbornness_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "stubbornness_main_1",
+      "type": "mainText",
+      "text": "O‘jarlik — bu aniq dalillar mavjud bo‘lishiga qaramay, haqiqatni qabul qilish yoki o‘z xatosini tan olishdan bosh tortishdir. Mo‘min haqiqatni o‘z fikridan ko‘ra ko‘proq sevadi, foydali nasihatlarni qabul qiladi va Allohning roziligi uchun o‘z xatolarini tuzatishdan uyalmaydi."
+    },
+    {
+      "id": "stubbornness_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "stubbornness_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Qachon unga: «Allohdan qo‘rq», deyilsa, kibr uni gunohga yetaklaydi...\"\n\"Al-Baqara\" surasi, 2:206."
+    },
+    {
+      "id": "stubbornness_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nO‘jarlikning asosiy sabablaridan biri kibrdir. Inson nasihatni noto‘g‘ri bo‘lgani uchun emas, balki o‘z xatosini tan olishni istamagani uchun rad etadi."
+    },
+    {
+      "id": "stubbornness_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Mening shunday bandalarimga xushxabar beringki, ular so‘zni tinglaydilar va uning eng yaxshisiga ergashadilar. Ana o‘shalarni Alloh hidoyat qilgan va ana o‘shalar aql egalaridir.\"\n\"Az-Zumar\" surasi, 39:17–18."
+    },
+    {
+      "id": "stubbornness_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMo‘min nasihatlarni diqqat bilan tinglaydi va haqiqatga mos keladiganini qabul qiladi. U to‘g‘ri so‘zni faqat oldingi fikriga zid kelgani uchun rad etmaydi."
+    },
+    {
+      "id": "stubbornness_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Yer yuzida kibr bilan yurma. Sen na yerni yora olasan va na tog‘larga bo‘y yetkaza olasan.\"\n\"Al-Isro\" surasi, 17:37."
+    },
+    {
+      "id": "stubbornness_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nKibr va o‘zini ulug‘lash insonning Alloh oldidagi maqomiga mos emas. Kamtarlik haqiqatni qabul qilishga yordam beradi, kibr esa insonni o‘jar qiladi."
+    },
+    {
+      "id": "stubbornness_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "stubbornness_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kibr — bu haqiqatni rad etish va odamlarni mensimaslikdir.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №91."
+    },
+    {
+      "id": "stubbornness_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHaqiqat ayon bo‘lganidan keyin uni rad etish kibrning ko‘rinishlaridan biridir. Shuning uchun o‘jarlik ko‘pincha kibrning natijasi bo‘ladi."
+    },
+    {
+      "id": "stubbornness_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Mo‘min ko‘p bahslashadigan, la'natlaydigan, behayo so‘zlaydigan va qo‘pol odam bo‘lmaydi.\"\nRivoyat qilgan:\nImom at-Termiziy, \"Sunan\", Hadis №1977 (*hasan*)."
+    },
+    {
+      "id": "stubbornness_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nMo‘min har bir bahsda g‘olib chiqishni maqsad qilmaydi. U uchun go‘zal xulq va haqiqatga ergashish har qanday narx evaziga o‘zini haq qilib ko‘rsatishdan muhimroqdir."
+    },
+    {
+      "id": "stubbornness_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "stubbornness_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه aytganlar:\n\"Alloh mening ayblarimni menga ko‘rsatgan kishiga rahm qilsin.\"\nManba:\nBu adolatli xalifa Umar رضي الله عنهning mashhur so‘zlari bo‘lib, Islom axloqi kitoblarida keng keltirilgan."
+    },
+    {
+      "id": "stubbornness_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar o‘z xatolarini tan olishni kamsitilish deb bilmaganlar. Ular samimiy nasihatdan xursand bo‘lganlar, chunki u o‘zlarini yaxshilashga va Allohning roziligiga yaqinlashishga yordam bergan."
+    },
+    {
+      "id": "stubbornness_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Haqiqatga ergashing, hatto u o‘zingizga qarshi bo‘lsa ham.\"\nManba:\nBu ma'no Islom axloqi va solih o‘tmishdoshlarning nasihatlari haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "stubbornness_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar uchun haqiqat o‘z nafsi va g‘ururidan ustun edi. Agar haqiqat boshqa tomonda ekanini bilsalar, o‘z fikrlaridan voz kechishga tayyor edilar."
+    },
+    {
+      "id": "stubbornness_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "stubbornness_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "stubbornness_scholars_2",
+      "type": "quote",
+      "text": "\"Qachonki haqiqat insonga ravshan bo‘lsa, uni qabul qilishi va avvalgi fikridan voz kechishi vojib bo‘ladi. Dalil ayon bo‘lganidan keyin o‘jarlik qilish joiz emas.\""
+    },
+    {
+      "id": "stubbornness_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"*."
+    },
+    {
+      "id": "stubbornness_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar musulmonning fazilati har doim haq bo‘lib chiqishda emas, balki har doim haqiqatga ergashishda ekanini ko‘rsatadi."
+    },
+    {
+      "id": "stubbornness_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "stubbornness_scholars_6",
+      "type": "quote",
+      "text": "\"Qalb uchun haqiqat oldida kamtar bo‘lishdan foydaliroq narsa yo‘q. Uni rad etishga majbur qiladigan kibrdan esa zararliroq narsa yo‘q.\""
+    },
+    {
+      "id": "stubbornness_scholars_7",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb kasalliklari va nafsni poklash haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "stubbornness_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar o‘jarlik, eng avvalo, insonning o‘ziga zarar yetkazishini, chunki u uni o‘zini tuzatish imkonidan mahrum qilishini eslatadi."
+    },
+    {
+      "id": "stubbornness_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "stubbornness_simple_1",
+      "type": "mainText",
+      "text": "O‘jarlik — bu haqiqat ayon bo‘lganidan keyin ham noto‘g‘ri fikr, amal yoki qarordan ataylab voz kechmaslikdir."
+    },
+    {
+      "id": "stubbornness_simple_2",
+      "type": "mainText",
+      "text": "Ko‘pincha u kibr, o‘zini yuqori qo‘yish yoki doimo haq bo‘lish istagidan kelib chiqadi."
+    },
+    {
+      "id": "stubbornness_simple_3",
+      "type": "mainText",
+      "text": "O‘jarlikni sobitlik bilan adashtirmaslik kerak."
+    },
+    {
+      "id": "stubbornness_simple_4",
+      "type": "mainText",
+      "text": "Agar inson haqiqatda sobit tursa, hatto boshqalar unga bosim o‘tkazsa ham, bu maqtovga loyiqdir."
+    },
+    {
+      "id": "stubbornness_simple_5",
+      "type": "mainText",
+      "text": "Ammo aniq dalillar paydo bo‘lganidan keyin ham xatoda turib olsa, bu o‘jarlikdir."
+    },
+    {
+      "id": "stubbornness_simple_6",
+      "type": "mainText",
+      "text": "O‘jarlik ko‘pincha boshqa gunohlarga olib boradi:"
+    },
+    {
+      "id": "stubbornness_simple_7",
+      "type": "mainText",
+      "text": "kibr;"
+    },
+    {
+      "id": "stubbornness_simple_8",
+      "type": "mainText",
+      "text": "adolatsizlik;"
+    },
+    {
+      "id": "stubbornness_simple_9",
+      "type": "mainText",
+      "text": "tinimsiz bahslar;"
+    },
+    {
+      "id": "stubbornness_simple_10",
+      "type": "mainText",
+      "text": "nasihatni qabul qilmaslik;"
+    },
+    {
+      "id": "stubbornness_simple_11",
+      "type": "mainText",
+      "text": "o‘z xatosini tan olish o‘rniga boshqalarni ayblash;"
+    },
+    {
+      "id": "stubbornness_simple_12",
+      "type": "mainText",
+      "text": "ishonch va munosabatlarning buzilishi."
+    },
+    {
+      "id": "stubbornness_simple_13",
+      "type": "mainText",
+      "text": "O‘jarlik quyidagi ko‘rinishlarda namoyon bo‘lishi mumkin:"
+    },
+    {
+      "id": "stubbornness_simple_14",
+      "type": "mainText",
+      "text": "ravshan haqiqatlarni inkor etish;"
+    },
+    {
+      "id": "stubbornness_simple_15",
+      "type": "mainText",
+      "text": "o‘z xatosini tan olmaslik;"
+    },
+    {
+      "id": "stubbornness_simple_16",
+      "type": "mainText",
+      "text": "uzr so‘rashni istamaslik;"
+    },
+    {
+      "id": "stubbornness_simple_17",
+      "type": "mainText",
+      "text": "doimo o‘zini oqlash;"
+    },
+    {
+      "id": "stubbornness_simple_18",
+      "type": "mainText",
+      "text": "haqiqat uchun emas, g‘alaba qozonish uchun bahslashish;"
+    },
+    {
+      "id": "stubbornness_simple_19",
+      "type": "mainText",
+      "text": "foydali nasihatni uni boshqa birov aytgani uchun rad etish."
+    },
+    {
+      "id": "stubbornness_simple_20",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "stubbornness_simple_21",
+      "type": "mainText",
+      "text": "haqiqatni o‘z fikridan ko‘ra ko‘proq sevadi;"
+    },
+    {
+      "id": "stubbornness_simple_22",
+      "type": "mainText",
+      "text": "xatolarini tan ola oladi;"
+    },
+    {
+      "id": "stubbornness_simple_23",
+      "type": "mainText",
+      "text": "samimiy nasihat uchun minnatdor bo‘ladi;"
+    },
+    {
+      "id": "stubbornness_simple_24",
+      "type": "mainText",
+      "text": "kamchiliklarini tuzatadi;"
+    },
+    {
+      "id": "stubbornness_simple_25",
+      "type": "mainText",
+      "text": "xatosini tan olishni kamsitilish deb hisoblamaydi;"
+    },
+    {
+      "id": "stubbornness_simple_26",
+      "type": "mainText",
+      "text": "faqat Alloh xatodan mutlaqo pok ekanini unutmaydi."
+    },
+    {
+      "id": "stubbornness_simple_27",
+      "type": "mainText",
+      "text": "Haqiqat oldidagi kamtarlik insonni yuksaltiradi."
+    },
+    {
+      "id": "stubbornness_simple_28",
+      "type": "mainText",
+      "text": "O‘jarlik esa uni adashishda ushlab qoladi."
+    },
+    {
+      "id": "stubbornness_simple_29",
+      "type": "mainText",
+      "text": "Tasavvur qiling, bir odam yo‘ldan adashib qolgan."
+    },
+    {
+      "id": "stubbornness_simple_30",
+      "type": "mainText",
+      "text": "Unga to‘g‘ri yo‘lni ko‘rsatishadi."
+    },
+    {
+      "id": "stubbornness_simple_31",
+      "type": "mainText",
+      "text": "Lekin u shunday deydi:"
+    },
+    {
+      "id": "stubbornness_simple_32",
+      "type": "mainText",
+      "text": "\"Baribir o‘z yo‘limdan boraman, chunki xato qilganimni tan olishni istamayman.\""
+    },
+    {
+      "id": "stubbornness_simple_33",
+      "type": "mainText",
+      "text": "Natijada u manzilidan yanada uzoqlashadi."
+    },
+    {
+      "id": "stubbornness_simple_34",
+      "type": "mainText",
+      "text": "O‘jarlik ham xuddi shunday ishlaydi."
+    },
+    {
+      "id": "stubbornness_simple_35",
+      "type": "mainText",
+      "text": "U insonni to‘g‘ri yo‘l ayon bo‘lganidan keyin ham xatosiga yopishib olishga majbur qiladi."
+    },
+    {
+      "id": "stubbornness_simple_36",
+      "type": "mainText",
+      "text": "Haqiqat oldida kamtarlik esa insonning tezroq o‘zini tuzatishiga va oldinga yurishiga yordam beradi."
+    },
+    {
+      "id": "stubbornness_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "stubbornness_life_examples",
+      "type": "list",
+      "items": [
+        "\"Baribir o‘z yo‘limdan boraman, chunki xato qilganimni tan olishni istamayman.\"",
+        "U insonni to‘g‘ri yo‘l ayon bo‘lganidan keyin ham xatosiga yopishib olishga majbur qiladi.",
+        "Haqiqat oldida kamtarlik esa insonning tezroq o‘zini tuzatishiga va oldinga yurishiga yordam beradi."
+      ]
+    },
+    {
+      "id": "stubbornness_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "stubbornness_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Agar xatoimni tan olsam, odamlar meni hurmat qilmay qo‘yadi.\" Yo‘q. Odamlar o‘z xatosini halol tan olib, uni tuzatadigan insonni ko‘proq hurmat qiladilar."
+    },
+    {
+      "id": "stubbornness_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Men har doim o‘z fikrimni himoya qilishim kerak.\" Har doim emas. Agar fikringiz noto‘g‘ri ekani ma'lum bo‘lsa, uni himoya qilish endi prinsip emas, balki o‘jarlik bo‘ladi."
+    },
+    {
+      "id": "stubbornness_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Bu odam menga yoqmaydi, shuning uchun uning maslahatini qabul qilmayman.\" Haqiqat uni kim aytganiga bog‘liq emas. Mo‘min foydali maslahatni uni kim berganidan qat'i nazar qabul qiladi."
+    },
+    {
+      "id": "stubbornness_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Men allaqachon qaror qildim, endi uni o‘zgartirib bo‘lmaydi.\" Agar qaror noto‘g‘ri ekani ayon bo‘lsa, uni o‘zgartirish zaiflik emas, balki donolikdir."
+    },
+    {
+      "id": "stubbornness_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "stubbornness_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men o‘z xatoimni oson tan ola olamanmi?",
+        "Foydali tanbeh va nasihat uchun odamlarga minnatdorchilik bildiramanmi?",
+        "Kuchli dalillarni ko‘rsam, fikrimdan voz kecha olamanmi?",
+        "Ba'zan faqat g‘alaba qozonish uchun bahslashmayapmanmi?",
+        "Men haqiqatni o‘z g‘ururimdan ko‘ra ko‘proq sevamanmi?"
+      ]
+    },
+    {
+      "id": "stubbornness_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "stubbornness_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Agar kimdir xatoingizni ko‘rsatsa, darhol o‘zingizni oqlashga shoshilmang. Avval uning gaplarida haqiqat bormi-yo‘qligini xotirjam o‘ylab ko‘ring.",
+        "Hech bo‘lmaganda bir marta kichik xatoingizni ongli ravishda tan oling va uni ko‘rsatgan kishiga minnatdorchilik bildiring.",
+        "Har kuni kechqurun ilovaga o‘jarlikdan voz kecha olganingiz, foydali maslahatni qabul qilganingiz yoki aniq dalillarni ko‘rgach fikringizni o‘zgartirganingiz haqida bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "stubbornness_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "stubbornness_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "O‘jarlik — bu aniq dalillar bo‘lishiga qaramay, haqiqatni qabul qilish yoki o‘z xatosini tan olishdan bosh tortishdir.",
+        "Islom haqiqatni o‘z fikrimizdan ko‘ra ko‘proq sevishga chaqiradi.",
+        "Haqiqatda sobit turish o‘jarlikdan shunisi bilan farq qiladiki, u dalillarga asoslanadi, g‘ururga emas.",
+        "Kibr ko‘pincha o‘jarlikning sababiga aylanadi va insonning o‘zini tuzatishiga to‘sqinlik qiladi.",
+        "Rasululloh ﷺ haqiqatni rad etish kibrning alomatlaridan biri ekanini bayon qilganlar.",
+        "Inson Allohning roziligi uchun haqiqat oldida kamtar bo‘lishni, o‘z xatolarini tan olishni va samimiy nasihatlarni qabul qilishni qanchalik ko‘p o‘rgansa, shunchalik tez rivojlanadi, qalbi poklanadi va Parvardigorining hikmati, rahmati va roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

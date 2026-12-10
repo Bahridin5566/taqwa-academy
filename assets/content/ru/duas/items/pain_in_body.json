@@ -1,0 +1,22 @@
+{
+  "id": "pain_in_body",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ",
+      "transliteration": "Bismillah.",
+      "translation": "С именем Аллаха.",
+      "source": "Хадис, Муслим, № 2202",
+      "notes": "Положите руку на место боли и произнесите эти слова три раза.",
+      "repeat": 3
+    },
+    {
+      "arabic": "أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+      "transliteration": "A‘udhu billahi wa qudratihi min sharri ma ajidu wa uhadhir.",
+      "translation": "Прибегаю к защите Аллаха и Его могущества от зла того, что ощущаю и чего опасаюсь.",
+      "source": "Хадис, Муслим, № 2202",
+      "notes": "После трёхкратного «Бисмиллях» произнесите эту формулу семь раз.",
+      "repeat": 7
+    }
+  ]
+}

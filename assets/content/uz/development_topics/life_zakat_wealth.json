@@ -1,0 +1,238 @@
+{
+  "lessonId": "topic_life_zakat_wealth",
+  "title": "Mol zakoti",
+  "subtitle": "Zakot haqidagi bilim eng muhim ibodatlardan birini ado etishga, mol-mulkni poklashga va Alloh bu yordamni belgilagan kishilarni qo‘llab-quvvatlashga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_zakat_wealth_1",
+      "type": "section",
+      "title": "Mol zakoti"
+    },
+    {
+      "id": "life_zakat_wealth_2",
+      "type": "mainText",
+      "text": "Mol zakoti — Islomning ustunlaridan biri va u vojib bo‘lgan kishilar uchun majburiy ibodatdir. U mol-mulkni va qalbni poklaydi, muhtojlarga yordam beradi hamda barcha mol-mulk Allohga tegishli ekanini eslatadi. Zakot ixtiyoriy sadaqadan farq qiladi: sadaqa insonning xohishiga ko‘ra beriladi, zakot esa belgilangan shartlar bajarilganda vojib bo‘ladi. Bunday umumiy shartlarga molning nisobga yetishi, bu shart tegishli bo‘lgan mol turlari uchun bir qamariy yil o‘tishi va zakot olinadigan mol-mulkning mavjud bo‘lishi kiradi."
+    },
+    {
+      "id": "life_zakat_wealth_3",
+      "type": "mainText",
+      "text": "Muammolar inson zakotni to‘lashni kechiktirganda, uning vojibligiga e’tibor bermaganda, uni oddiy xayriya bilan aralashtirganda yoki butunlay unutganda yuzaga keladi."
+    },
+    {
+      "id": "life_zakat_wealth_4",
+      "type": "mainText",
+      "text": "Yechim zakotning umumiy qoidalarini o‘rganish, uning vojib bo‘lgan-bo‘lmaganini o‘z vaqtida tekshirib turish va uni Allohning roziligi uchun ixlos bilan to‘lashdir."
+    },
+    {
+      "id": "life_zakat_wealth_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_zakat_wealth_6",
+      "type": "introduction",
+      "text": "Zakot haqidagi bilim eng muhim ibodatlardan birini ado etishga, mol-mulkni poklashga va Alloh bu yordamni belgilagan kishilarni qo‘llab-quvvatlashga yordam beradi."
+    },
+    {
+      "id": "life_zakat_wealth_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_zakat_wealth_8",
+      "type": "mainText",
+      "text": "Mo‘min o‘z mol-mulkiga ehtiyotkorlik bilan munosabatda bo‘ladi, biroq shartlar yuzaga kelganda zakot Alloh oldidagi vojib vazifaga aylanishini yodda tutadi."
+    },
+    {
+      "id": "life_zakat_wealth_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_zakat_wealth_10",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Namozni barpo qiling va zakotni bering...»\n«Al-Baqara» surasi, 2:43.",
+      "_closed": true
+    },
+    {
+      "id": "life_zakat_wealth_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Ularning molidan sadaqa ol. Bu bilan ularni poklaysan va tozalaysan...»\n«At-Tavba» surasi, 9:103.",
+      "_closed": true
+    },
+    {
+      "id": "life_zakat_wealth_12",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Albatta, sadaqalar (zakot) faqat kambag‘allar, muhtojlar... uchundir.»\n«At-Tavba» surasi, 9:60.",
+      "_closed": true
+    },
+    {
+      "id": "life_zakat_wealth_13",
+      "type": "mainText",
+      "text": "Bu oyatlar zakotning vojibligiga, uning poklovchi ahamiyatiga va Alloh belgilagan oluvchilar toifalariga dalolat qiladi."
+    },
+    {
+      "id": "life_zakat_wealth_14",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_zakat_wealth_15",
+      "type": "hadithEvidence",
+      "text": "Ibn Umar رضي الله عنهما rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Islom besh narsa ustiga qurilgan... namozni ado etish va zakotni berish...»\nSahih al-Buxoriy (8); Sahih Muslim (16).",
+      "_closed": true
+    },
+    {
+      "id": "life_zakat_wealth_16",
+      "type": "hadithEvidence",
+      "text": "Ibn Abbos رضي الله عنهما rivoyat qilganlar: Payg‘ambar ﷺ Muoz رضي الله عنهni Yamanga yuborayotib dedilar:\n«...Ularga xabar berki, Alloh ularga boylaridan olinib, o‘z oralaridagi kambag‘allarga qaytariladigan sadaqani vojib qilgan.»\nSahih al-Buxoriy (1395); Sahih Muslim (19).",
+      "_closed": true
+    },
+    {
+      "id": "life_zakat_wealth_17",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_zakat_wealth_18",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari zakot to‘lashni Alloh belgilagan vojib haq deb bilganlar. Ular bu vazifani ado etganlar va uni Islomning boshqa ko‘rsatmalaridan ajratmaganlar."
+    },
+    {
+      "id": "life_zakat_wealth_19",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_zakat_wealth_20",
+      "type": "mainText",
+      "text": "Imom an-Navaviy zakot shartlari bajarilganda u vojib ibodat bo‘lishini tushuntirgan. Qarang: «Sharh Sahih Muslim», 16-hadis sharhi."
+    },
+    {
+      "id": "life_zakat_wealth_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy zakot vazifasini qat’iy ado etish muhimligini ta’kidlagan. Qarang: «Fath al-Bari», 1395-hadis sharhi."
+    },
+    {
+      "id": "life_zakat_wealth_22",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_zakat_wealth_23",
+      "type": "mainText",
+      "text": "Agar mol zakot olinadigan toifaga kirsa, nisobga yetsa va boshqa shartlar, jumladan talab qilinadigan joylarda bir qamariy yil o‘tishi sharti bajarilsa, zakot to‘lash vojib bo‘ladi. Bunda barcha mol-mulkka bir xil tarzda zakot solinmaydi va turli toifalar uchun qoidalar farq qilishi mumkin. Shu sababli avvalo molning zakot olinadigan turlarga kirish-kirmasligini aniqlash, so‘ng unga tegishli qoidalarni o‘rganish muhimdir."
+    },
+    {
+      "id": "life_zakat_wealth_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_zakat_wealth_25",
+      "type": "commonMistake",
+      "text": "Zakotni ixtiyoriy sadaqa bilan aralashtirish."
+    },
+    {
+      "id": "life_zakat_wealth_26",
+      "type": "commonMistake",
+      "text": "Uni uzrli sababsiz kechiktirish."
+    },
+    {
+      "id": "life_zakat_wealth_27",
+      "type": "commonMistake",
+      "text": "Zakot vojib bo‘lgan-bo‘lmaganini tekshirmaslik."
+    },
+    {
+      "id": "life_zakat_wealth_28",
+      "type": "commonMistake",
+      "text": "Zarur bilimga ega bo‘lmasdan murakkab hisob-kitoblarni mustaqil qilish."
+    },
+    {
+      "id": "life_zakat_wealth_29",
+      "type": "commonMistake",
+      "text": "Zakotni ibodat emas, mol-mulkning kamayishi deb hisoblash."
+    },
+    {
+      "id": "life_zakat_wealth_30",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_zakat_wealth_31",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_zakat_wealth_32",
+      "type": "section",
+      "title": "Zakotning vojib bo‘lishi uchun asosiy shartlarni bilamanmi?"
+    },
+    {
+      "id": "life_zakat_wealth_33",
+      "type": "section",
+      "title": "Zakot vojib bo‘lgan-bo‘lmaganini o‘z vaqtida tekshiramanmi?"
+    },
+    {
+      "id": "life_zakat_wealth_34",
+      "type": "section",
+      "title": "Zakotga faqat moliyaviy majburiyat sifatida emas, ibodat sifatida munosabatda bo‘lamanmi?"
+    },
+    {
+      "id": "life_zakat_wealth_35",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_zakat_wealth_36",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Zakotning vojib bo‘lishi uchun asosiy shartlarni o‘rganing.",
+        "Qaysi mol-mulk turlari zakotga tortilishi mumkinligini tekshiring.",
+        "Agar zakot allaqachon vojib bo‘lgan bo‘lsa, qamariy yilingiz boshlangan sanani yozib qo‘ying.",
+        "Allohdan bu vazifani ixlos bilan ado etishda sizga yordam berishini so‘rang."
+      ]
+    },
+    {
+      "id": "life_zakat_wealth_37",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_zakat_wealth_38",
+      "type": "mainText",
+      "text": "Mol zakoti — mol-mulkni poklaydigan va muhtojlarni qo‘llab-quvvatlaydigan vojib ibodatdir. Mo‘min uning umumiy qoidalarini o‘rganadi, bu vazifani o‘z vaqtida ado etadi va uni Allohning roziligi uchun bajaradi. Nisobni aniqlash, zakotni hisoblash, qarzlar, mol-mulk turlari o‘rtasidagi farqlar, tadbirkorlik faoliyati va boshqa bahsli holatlarga oid murakkab masalalarda ishonchli, ilmli olim hamda tegishli malakali mutaxassisga murojaat qilish lozim."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+# Сборка Taqwa Academy для App Store в Codemagic (https://codemagic.io).
+# Подпись и загрузка в App Store Connect — через ключ App Store Connect API,
+# добавленный в Codemagic: Teams/Personal Account → Integrations → Developer Portal,
+# под именем, указанным в integrations.app_store_connect ниже.
+workflows:
+  ios-app-store:
+    name: iOS → App Store Connect (TestFlight)
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    integrations:
+      app_store_connect: taqwa_asc
+    environment:
+      flutter: 3.29.3
+      xcode: latest
+      cocoapods: default
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.taqwaacademy.app
+      vars:
+        # ID приложения в App Store Connect («Информация о приложении» → Apple ID)
+        APP_STORE_APPLE_ID: "6845533602"
+    scripts:
+      - name: Зависимости Flutter
+        script: flutter pub get
+      - name: CocoaPods
+        script: |
+          cd ios
+          pod install --repo-update
+      - name: Профили подписи
+        script: xcode-project use-profiles
+      - name: Сборка IPA
+        script: |
+          LATEST=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" 2>/dev/null || echo 1011)
+          case "$LATEST" in ''|*[!0-9]*) LATEST=1011 ;; esac
+          flutter build ipa --release \
+            --build-number=$((LATEST + 1)) \
+            --export-options-plist=/Users/builder/export_options.plist
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: false

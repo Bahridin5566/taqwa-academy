@@ -1,0 +1,595 @@
+{
+  "lessonId": "topic_character_online",
+  "title": "Internetdagi islomiy axloq",
+  "subtitle": "Internetdagi islomiy axloq — ijtimoiy tarmoqlar, messenjerlar, saytlar va boshqa raqamli maydonlardan rostgo‘ylik, hurmat, mas'uliyat, hayo va taqvoda foydalanishdir; har bir so‘z, xabar va amal Allohga ma'lum.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Qaf 50:18; Al-Hujurat 49:6; Al-Isra 17:36",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6018; Muslim 47, 5",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; al-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "character_online_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "character_online_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "character_online_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam internetda haqiqiy hayotdagidan boshqacha muomala qilish mumkin, deb o‘ylaydi."
+    },
+    {
+      "id": "character_online_why_3",
+      "type": "introduction",
+      "text": "U bemalol qo‘pol izohlar yozadi, tekshirilmagan ma'lumotlarni tarqatadi, faqat g‘alaba qozonish uchun bahslashadi, soxta akkaunt ortidan odamlarni haqorat qiladi va yuzma-yuz hech qachon aytmaydigan gaplarini bemalol yozadi."
+    },
+    {
+      "id": "character_online_why_4",
+      "type": "introduction",
+      "text": "U hech kim uni ko‘rmayapti, demak javobgarlik ham yo‘q, deb o‘ylaydi."
+    },
+    {
+      "id": "character_online_why_5",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning qalbi qo‘pollikka o‘rganadi, tili tobora tiyilmaydigan bo‘ladi va gunohlari to‘planib boradi, holbuki o‘zi bularni ekrandagi oddiy xabarlar, xolos, deb hisoblaydi."
+    },
+    {
+      "id": "character_online_why_6",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham har kuni internetdan foydalanadi."
+    },
+    {
+      "id": "character_online_why_7",
+      "type": "introduction",
+      "text": "Ammo u Alloh uni haqiqiy hayotda ham, ekran ortida ham ko‘rib turganini unutmaydi."
+    },
+    {
+      "id": "character_online_why_8",
+      "type": "introduction",
+      "text": "U Qiyomat kuni ko‘rishdan uyaladigan narsani yozmaydi."
+    },
+    {
+      "id": "character_online_why_9",
+      "type": "introduction",
+      "text": "Xabar yuborishdan oldin, bu foyda keltiradimi yoki zarar, deb o‘ylaydi."
+    },
+    {
+      "id": "character_online_why_10",
+      "type": "introduction",
+      "text": "U mish-mishlarni tarqatmaydi, haqoratlarda qatnashmaydi, odamlarni kamsitmaydi va hatto uni hech kim tanimagan joyda ham Islomiy axloqni unutmaydi."
+    },
+    {
+      "id": "character_online_why_11",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan bunday inson hurmat, ishonch va qalbining pokligini saqlab qoladi."
+    },
+    {
+      "id": "character_online_why_12",
+      "type": "introduction",
+      "text": "Qaysi biri taqvoga yaqinroq?"
+    },
+    {
+      "id": "character_online_why_13",
+      "type": "introduction",
+      "text": "Qaysi birining so‘zlari Qiyomat kuni ezgu amallar tarozusida og‘irroq bo‘ladi?"
+    },
+    {
+      "id": "character_online_why_14",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "character_online_why_15",
+      "type": "introduction",
+      "text": "Aynan internetdagi Islomiy axloq haqiqiy hayotdagi Islomiy axloqning davomidir."
+    },
+    {
+      "id": "character_online_why_16",
+      "type": "introduction",
+      "text": "Telefon ekrani musulmonning mas'uliyatini bekor qilmaydi."
+    },
+    {
+      "id": "character_online_why_17",
+      "type": "introduction",
+      "text": "Har bir xabar, izoh, post yoki ma'lumotni ulashish ham inson javob beradigan amallardandir."
+    },
+    {
+      "id": "character_online_why_18",
+      "type": "introduction",
+      "text": "Ko‘pincha odamlar internetda yuzma-yuz hech qachon qilmaydigan gunohlarni sodir etadilar."
+    },
+    {
+      "id": "character_online_why_19",
+      "type": "introduction",
+      "text": "Muammo internetning o‘zida emas, balki inson Allohning doimiy nazoratini unutib qo‘yishidadir."
+    },
+    {
+      "id": "character_online_why_20",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar o‘z ummatlarini yolg‘iz qolganlarida ham, odamlar orasida bo‘lganlarida ham bir xil go‘zal axloqqa ega bo‘lishga tarbiyalaganlar."
+    },
+    {
+      "id": "character_online_why_21",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "character_online_why_22",
+      "type": "introduction",
+      "text": "U zot doimo rost gapirganlar, hech kimni kamsitmaganlar, yolg‘onni tarqatmaganlar va musulmonlarga har bir aytilgan so‘z uchun javob berishni o‘rgatganlar."
+    },
+    {
+      "id": "character_online_why_23",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni internetdan yaxshilik qilish, haqiqatga da'vat etish, foydali ilm olish va odamlarga yordam berish vositasi sifatida foydalanadigan qilib tarbiyalaydi, gunoh va mas'uliyatsizlik joyi sifatida emas."
+    },
+    {
+      "id": "character_online_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun Islomiy axloq hayotda ham, internetda ham bir xil majburiy ekanini;",
+        "Qur'on va Sunnat so‘zlarimiz hamda internetdagi yozuvlarimizga qanday munosabatda bo‘lishni o‘rgatishini;",
+        "musulmonlar ijtimoiy tarmoqlarda eng ko‘p yo‘l qo‘yadigan xatolar qaysilar ekanini;",
+        "qanday qilib internetdan gunoh emas, foyda keltiradigan tarzda foydalanishni;",
+        "raqamli dunyodagi xulq-atvoringiz orqali Allohning roziligiga qanday erishishni."
+      ]
+    },
+    {
+      "id": "character_online_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "character_online_main_1",
+      "type": "mainText",
+      "text": "Internetdagi Islomiy axloq — bu ijtimoiy tarmoqlar, messenjerlar, veb-saytlar va boshqa raqamli platformalardan rostgo‘ylik, hurmat, mas'uliyat, hayo va taqvo bilan foydalanish, har bir so‘z, xabar va amal Allohga ma'lum ekanini va Qiyomat kuni hisob-kitob qilinishini doimo yodda tutishdir."
+    },
+    {
+      "id": "character_online_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "character_online_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Inson biror so‘zni aytmasin, albatta uning yonida kuzatib turuvchi va yozishga tayyor farishta bor.\"\n\"Qof\" surasi, 50:18."
+    },
+    {
+      "id": "character_online_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nInsonning har bir so‘zi, u aytilgan bo‘ladimi yoki yozilgan bo‘ladimi, yozib boriladi."
+    },
+    {
+      "id": "character_online_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey imon keltirganlar! Agar bir fosiq sizlarga biror xabar keltirsa, uni tekshirib ko‘ring. Aks holda bilmagan holda bir qavmga zarar yetkazib qo‘yib, keyin qilgan ishingizdan pushaymon bo‘lib qolmang.\"\n\"Al-Hujurot\" surasi, 49:6."
+    },
+    {
+      "id": "character_online_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMusulmon tekshirilmagan ma'lumotni tarqatishga haqli emas."
+    },
+    {
+      "id": "character_online_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"O‘zing bilmagan narsaga ergashma. Albatta, quloq, ko‘z va qalb — bularning barchasi haqida so‘raladi.\"\n\"Al-Isro\" surasi, 17:36."
+    },
+    {
+      "id": "character_online_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMo‘min qabul qilgan, tarqatgan yoki qo‘llab-quvvatlagan har qanday ma'lumot uchun javobgardir."
+    },
+    {
+      "id": "character_online_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "character_online_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kim Allohga va Oxirat kuniga imon keltirgan bo‘lsa, yaxshi so‘z aytsin yoki sukut qilsin.\"\nRivoyat qilganlar:\nImom Al-Buxoriy, \"Sahih\", hadis №6018.\nImom Muslim, \"Sahih\", hadis №47."
+    },
+    {
+      "id": "character_online_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nBu qoida og‘zaki so‘zlarga ham, internetda yozilgan barcha xabar va izohlarga ham birdek taalluqlidir."
+    },
+    {
+      "id": "character_online_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Insonning yolg‘onchi bo‘lishi uchun eshitgan har bir narsani gapirishi kifoyadir.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №5."
+    },
+    {
+      "id": "character_online_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nMusulmon, ayniqsa ijtimoiy tarmoqlar va messenjerlar davrida, har qanday ma'lumotni boshqalarga yuborishdan oldin uning to‘g‘riligini tekshirishi shart."
+    },
+    {
+      "id": "character_online_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "character_online_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Mo‘min haqorat qiluvchi, la'natlovchi, fahsh so‘zlovchi va qo‘pol muomalali bo‘lmaydi.\"\nManba:\nBu tushuncha Rasululloh ﷺning ta'limotlariga asoslanadi va sahobalar tomonidan Islom axloqi masalalarida rivoyat qilingan."
+    },
+    {
+      "id": "character_online_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar go‘zal axloq har qanday vaziyatda namoyon bo‘lishi kerakligini yaxshi tushunganlar. Agar qo‘pollik yuzma-yuz suhbatda man etilgan bo‘lsa, u xabar yozishda, izohlarda va internetdagi muloqotda ham man etilgan."
+    },
+    {
+      "id": "character_online_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Xattob رضي الله عنه aytganlar:\n\"Biror so‘zni aytishdan oldin uning oqibatini o‘ylab ko‘r.\"\nManba:\nBu Umar رضي الله عنهning mashhur nasihatlaridan bo‘lib, Islom axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "character_online_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar avval o‘ylashni, keyin gapirishni o‘rgatganlar. Bugungi kunda bu qoida izohlar, postlar, xabarlar va internetda yoziladigan har qanday matnga ham to‘liq taalluqlidir."
+    },
+    {
+      "id": "character_online_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "character_online_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "character_online_scholars_2",
+      "type": "quote",
+      "text": "\"Til qalbning tarjimonidir. Qalbda nima bo‘lsa, so‘zlarda o‘sha namoyon bo‘ladi.\""
+    },
+    {
+      "id": "character_online_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Al-Fava'id\".*"
+    },
+    {
+      "id": "character_online_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar yozilgan xabarlar ham og‘zaki nutq kabi qalbning holatini aks ettirishini eslatadi."
+    },
+    {
+      "id": "character_online_scholars_5",
+      "type": "mainText",
+      "text": "Imom An-Nawaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "character_online_scholars_6",
+      "type": "quote",
+      "text": "\"Har bir oqil inson foyda keltirmaydigan barcha so‘zlardan tilini tiyishi lozim.\""
+    },
+    {
+      "id": "character_online_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Al-Azkar\".*"
+    },
+    {
+      "id": "character_online_scholars_8",
+      "type": "mainText",
+      "text": "Bugungi kunda bu qoida faqat og‘zaki nutqqa emas, balki internetdagi barcha postlar, izohlar va xabarlarga ham tegishlidir."
+    },
+    {
+      "id": "character_online_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "character_online_simple_1",
+      "type": "mainText",
+      "text": "Islomda insonning haqiqiy hayotdagi xulqi bilan internetdagi xulqi o‘rtasida farq yo‘q."
+    },
+    {
+      "id": "character_online_simple_2",
+      "type": "mainText",
+      "text": "Internetdan tashqarida halol yoki harom bo‘lgan amal, internetda ham xuddi shunday hukmga ega."
+    },
+    {
+      "id": "character_online_simple_3",
+      "type": "mainText",
+      "text": "Mo‘min telefon ekrani uni Allohdan yashira olmasligini yaxshi biladi."
+    },
+    {
+      "id": "character_online_simple_4",
+      "type": "mainText",
+      "text": "Har bir izoh, xabar, post, surat, video va ulashilgan ma'lumot uning amallari qatoriga yoziladi."
+    },
+    {
+      "id": "character_online_simple_5",
+      "type": "mainText",
+      "text": "Shuning uchun u nafaqat aytayotgan gaplariga, balki yozayotgan har bir so‘ziga ham e'tibor beradi."
+    },
+    {
+      "id": "character_online_simple_6",
+      "type": "mainText",
+      "text": "Biror narsani joylashtirishdan oldin o‘zidan so‘raydi:"
+    },
+    {
+      "id": "character_online_simple_7",
+      "type": "mainText",
+      "text": "\"Alloh bundan rozi bo‘ladimi?\""
+    },
+    {
+      "id": "character_online_simple_8",
+      "type": "mainText",
+      "text": "Agar javobiga shubha qilsa, yozmaslikni afzal ko‘radi."
+    },
+    {
+      "id": "character_online_simple_9",
+      "type": "mainText",
+      "text": "Internetdagi to‘g‘ri xulq quyidagilarni o‘z ichiga oladi:"
+    },
+    {
+      "id": "character_online_simple_10",
+      "type": "mainText",
+      "text": "rostgo‘ylik;"
+    },
+    {
+      "id": "character_online_simple_11",
+      "type": "mainText",
+      "text": "hurmat bilan muomala qilish;"
+    },
+    {
+      "id": "character_online_simple_12",
+      "type": "mainText",
+      "text": "ma'lumotni tarqatishdan oldin tekshirish;"
+    },
+    {
+      "id": "character_online_simple_13",
+      "type": "mainText",
+      "text": "hayo;"
+    },
+    {
+      "id": "character_online_simple_14",
+      "type": "mainText",
+      "text": "o‘z so‘zlari uchun mas'uliyat;"
+    },
+    {
+      "id": "character_online_simple_15",
+      "type": "mainText",
+      "text": "odamlarning obro‘si va qadr-qimmatini hurmat qilish;"
+    },
+    {
+      "id": "character_online_simple_16",
+      "type": "mainText",
+      "text": "internetdan foydali maqsadlarda foydalanish."
+    },
+    {
+      "id": "character_online_simple_17",
+      "type": "mainText",
+      "text": "Noto‘g‘ri xulq quyidagi ko‘rinishlarda namoyon bo‘ladi:"
+    },
+    {
+      "id": "character_online_simple_18",
+      "type": "mainText",
+      "text": "yolg‘on ma'lumot tarqatish;"
+    },
+    {
+      "id": "character_online_simple_19",
+      "type": "mainText",
+      "text": "g‘iybat va tuhmatda qatnashish;"
+    },
+    {
+      "id": "character_online_simple_20",
+      "type": "mainText",
+      "text": "haqorat va masxara qilish;"
+    },
+    {
+      "id": "character_online_simple_21",
+      "type": "mainText",
+      "text": "izohlarda odamlarni kamsitish;"
+    },
+    {
+      "id": "character_online_simple_22",
+      "type": "mainText",
+      "text": "harom narsalarni tarqatish;"
+    },
+    {
+      "id": "character_online_simple_23",
+      "type": "mainText",
+      "text": "foydasiz bahslar;"
+    },
+    {
+      "id": "character_online_simple_24",
+      "type": "mainText",
+      "text": "boshqalarning sirlarini oshkor qilish;"
+    },
+    {
+      "id": "character_online_simple_25",
+      "type": "mainText",
+      "text": "anonim akkaunt orqali haqorat qilish."
+    },
+    {
+      "id": "character_online_simple_26",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "character_online_simple_27",
+      "type": "mainText",
+      "text": "faqat Alloh huzurida uyalmaydigan narsani yozadi;"
+    },
+    {
+      "id": "character_online_simple_28",
+      "type": "mainText",
+      "text": "ma'lumotni ulashishdan oldin tekshiradi;"
+    },
+    {
+      "id": "character_online_simple_29",
+      "type": "mainText",
+      "text": "foydasiz bahslardan uzoq turadi;"
+    },
+    {
+      "id": "character_online_simple_30",
+      "type": "mainText",
+      "text": "boshqalarni kamsitishda qatnashmaydi;"
+    },
+    {
+      "id": "character_online_simple_31",
+      "type": "mainText",
+      "text": "internetdan ilm olish, yaxshilikka da'vat qilish va odamlarga yordam berish uchun foydalanadi;"
+    },
+    {
+      "id": "character_online_simple_32",
+      "type": "mainText",
+      "text": "keyinchalik xabarni o‘chirib yuborsa ham, Alloh yozgan har bir so‘zini bilishini unutmaydi."
+    },
+    {
+      "id": "character_online_simple_33",
+      "type": "mainText",
+      "text": "Internet odamlarning muloqot usulini o‘zgartirishi mumkin, ammo Islomiy axloq me'yorlarini o‘zgartira olmaydi."
+    },
+    {
+      "id": "character_online_simple_34",
+      "type": "mainText",
+      "text": "Tasavvur qiling, siz yuborgan har bir xabar hech qachon yo‘qolmaydi."
+    },
+    {
+      "id": "character_online_simple_35",
+      "type": "mainText",
+      "text": "U sizning amallar daftaringizga yozib boriladi."
+    },
+    {
+      "id": "character_online_simple_36",
+      "type": "mainText",
+      "text": "Agar uni keyinchalik telefoningizdan o‘chirib tashlasangiz ham, Alloh huzuridagi yozuv saqlanib qoladi."
+    },
+    {
+      "id": "character_online_simple_37",
+      "type": "mainText",
+      "text": "Shuning uchun \"Yuborish\" tugmasini bosishdan oldin o‘zingizdan so‘rang:"
+    },
+    {
+      "id": "character_online_simple_38",
+      "type": "mainText",
+      "text": "\"Qiyomat kuni bu so‘zlarni ko‘rganimda xursand bo‘lamanmi?\""
+    },
+    {
+      "id": "character_online_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "character_online_life_examples",
+      "type": "list",
+      "items": [
+        "Agar uni keyinchalik telefoningizdan o‘chirib tashlasangiz ham, Alloh huzuridagi yozuv saqlanib qoladi.",
+        "Shuning uchun \"Yuborish\" tugmasini bosishdan oldin o‘zingizdan so‘rang:",
+        "\"Qiyomat kuni bu so‘zlarni ko‘rganimda xursand bo‘lamanmi?\""
+      ]
+    },
+    {
+      "id": "character_online_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "character_online_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Bu internetdagi oddiy izoh, xolos.\" Alloh huzurida og‘zaki aytilgan so‘z bilan ekranga yozilgan so‘z o‘rtasida farq yo‘q."
+    },
+    {
+      "id": "character_online_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Men faqat xabarni ulashdim, javobgarlik menda emas.\" Yolg‘on yoki tekshirilmagan ma'lumotni tarqatgan odam uni tarqatgani uchun ham javob beradi."
+    },
+    {
+      "id": "character_online_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Anonim akkaunt ostida istagan narsani yozish mumkin.\" Odamlardan yashirinish mumkin. Ammo Allohdan yashirinish mumkin emas."
+    },
+    {
+      "id": "character_online_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Keyinroq xabarni o‘chirib tashlasam, gunoh ham yo‘q bo‘ladi.\" Xabarni o‘chirish amalning yozuvini o‘chirmaydi. Buning uchun chin tavba qilish, agar odamlarning haqqi buzilgan bo‘lsa, uni tiklash zarur."
+    },
+    {
+      "id": "character_online_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "character_online_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Ma'lumotni boshqalarga yuborishdan oldin uning to‘g‘riligini tekshiramanmi?",
+        "Foydasiz bahslar va haqoratlarda qatnashmaymanmi?",
+        "Yuzma-yuz aytishga uyaladigan narsani internetda yozmaymanmi?",
+        "Internetdan foydali ilm olish va yaxshilik tarqatish uchun foydalanamanmi?",
+        "Alloh yozayotgan har bir so‘zimni bilishini doimo eslaymanmi?"
+      ]
+    },
+    {
+      "id": "character_online_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "character_online_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Har qanday muhim xabarni yuborishdan oldin bir necha soniya to‘xtang va o‘zingizdan so‘rang: \"Bu foyda keltiradimi va Alloh bundan rozi bo‘ladimi?\"",
+        "To‘g‘riligiga va uni tarqatish joizligiga ishonch hosil qilmaguningizcha, hech qanday yangilik, surat yoki videoni boshqalarga yubormang.",
+        "Har kuni kechqurun ilovaga foydasiz izoh yozishdan tiyilganingiz, behuda bahsda qatnashmaganingiz yoki internetdan biror yaxshi ish uchun foydalanganingiz haqidagi bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "character_online_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "character_online_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Internetdagi Islomiy axloq haqiqiy hayotdagi Islomiy axloqdan farq qilmaydi.",
+        "Har bir yozilgan so‘z, xabar, izoh va post yozib boriladi va Qiyomat kuni insonning oldiga qo‘yiladi.",
+        "Mo‘min faqat foyda keltiradigan va boshqalarning huquqlarini buzmaydigan narsani gapiradi va yozadi.",
+        "Musulmon ma'lumotni tekshiradi, yolg‘on, g‘iybat, haqorat va foydasiz bahslardan uzoq turadi.",
+        "Rasululloh ﷺ yaxshilikni gapirishni yoki sukut saqlashni o‘rgatganlar va bu qoida internetdagi muloqotga ham to‘liq taalluqlidir.",
+        "Inson Allohning roziligi uchun internetdagi muomalasini qanchalik poklasa, undan ilm olish, yaxshilikka da'vat qilish va odamlarga foyda yetkazish uchun foydalansa, gunohli postlardan o‘zini tiyib, Alloh uning har bir yozgan so‘zini ko‘rib turganini unutmasa, uning qalbi shunchalik poklanadi, odamlarga foydasi ortadi va u Allohning rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

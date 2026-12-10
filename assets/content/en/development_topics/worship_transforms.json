@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_transforms",
+  "title": "Why Worship Transforms a Person",
+  "subtitle": "Worship cultivates awareness of Allah, discipline, gratitude, and responsibility. Salah restrains indecency and wrongdoing (Al-‘Ankabut 29:45), fasting is prescribed for taqwa (Al-Baqarah 2:183), and zakat purifies and nurtures (At-Tawbah 9:103; meaning-based translations).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_transforms_1",
+      "type": "introduction",
+      "text": "Worship cultivates awareness of Allah, discipline, gratitude, and responsibility. Salah restrains indecency and wrongdoing (Al-‘Ankabut 29:45), fasting is prescribed for taqwa (Al-Baqarah 2:183), and zakat purifies and nurtures (At-Tawbah 9:103; meaning-based translations)."
+    },
+    {
+      "id": "worship_transforms_2",
+      "type": "mainText",
+      "text": "Transformation is not automatic from outward movement. It involves sincerity, sound practice, understanding, consistency, and repentance. Signs of benefit include greater honesty after prayer, less harmful speech after fasting, generosity after zakat, humility after learning, and restoring rights after repentance. Final acceptance belongs to Allah alone."
+    }
+  ]
+}

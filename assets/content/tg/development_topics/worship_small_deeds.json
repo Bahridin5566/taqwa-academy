@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_small_deeds",
+  "title": "Пойдорӣ дар амалҳои неки хурд",
+  "subtitle": "Пойдорӣ нигоҳ доштани кори неки аз уҳда баромада бе ҷаҳишҳои нодир ва танаффусҳои дароз аст. Амали хурд ҷойи фарзро намегирад, вале ибодати иловагии доимӣ қалб ва тартиби зиндагиро тарбия мекунад.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_small_deeds_1",
+      "type": "introduction",
+      "text": "Пойдорӣ нигоҳ доштани кори неки аз уҳда баромада бе ҷаҳишҳои нодир ва танаффусҳои дароз аст. Амали хурд ҷойи фарзро намегирад, вале ибодати иловагии доимӣ қалб ва тартиби зиндагиро тарбия мекунад."
+    },
+    {
+      "id": "worship_small_deeds_2",
+      "type": "hadithEvidence",
+      "text": "Расули Худо ﷺ хабар доданд, ки дӯстдоштатарин амалҳо назди Аллоҳ амалҳои доимиянд, ҳарчанд кам бошанд (Саҳеҳ Бухорӣ, №6464; Саҳеҳ Муслим, №783). Аввал фарзҳо нигоҳ дошта мешаванд, сипас як амали хурди воқеӣ интихоб мегардад. Пас аз танаффус бо як қадами наздик баргаштан лозим аст."
+    }
+  ]
+}

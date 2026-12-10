@@ -1,0 +1,480 @@
+{
+  "lessonId": "topic_character_rahma",
+  "title": "Rahmdillik",
+  "subtitle": "Rahmdillik — Allohning maxluqlariga g‘amxo‘rlik ko‘rsatishga undaydigan qalbning oliy fazilati.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Anbiya 21:107; Aal 'Imran 3:159; Al-A'raf 7:56",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Sunan at-Tirmidhi; Sunan Abu Dawud",
+      "reference": "At-Tirmidhi 1924; Abu Dawud 4941; Al-Bukhari 7376; Muslim 2319",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "rahma_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "rahma_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "rahma_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri boshqalarning dardiga befarq o‘tib ketadi."
+    },
+    {
+      "id": "rahma_why_3",
+      "type": "introduction",
+      "text": "U zaiflarni payqamaydi, muhtojlarga yordam bermaydi va faqat o‘zi haqida o‘ylaydi."
+    },
+    {
+      "id": "rahma_why_4",
+      "type": "introduction",
+      "text": "Ikkinchisi esa odamlarning dardini ko‘radi, ularga hamdard bo‘ladi, imkoni yetganicha yordam beradi va har bir inson uchun yaxshilikni istaydi."
+    },
+    {
+      "id": "rahma_why_5",
+      "type": "introduction",
+      "text": "Qaysi biri Allohga yaqinroq?"
+    },
+    {
+      "id": "rahma_why_6",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini ko‘proq yaxshi ko‘radilar?"
+    },
+    {
+      "id": "rahma_why_7",
+      "type": "introduction",
+      "text": "Alloh qaysi biriga O‘z rahmatini ato etadi?"
+    },
+    {
+      "id": "rahma_why_8",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "rahma_why_9",
+      "type": "introduction",
+      "text": "Aynan rahm-shafqat Islom inson qalbida tarbiyalaydigan eng ulug‘ fazilatlardan biridir."
+    },
+    {
+      "id": "rahma_why_10",
+      "type": "introduction",
+      "text": "Rahm-shafqat shunchaki achinish hissi emas."
+    },
+    {
+      "id": "rahma_why_11",
+      "type": "introduction",
+      "text": "U boshqalarga yaxshilik qilish, ularning dardini yengillashtirish va ularga zarar yetkazishdan tiyilish istagidir."
+    },
+    {
+      "id": "rahma_why_12",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar aynan shu sifat bilan ajralib turganlar."
+    },
+    {
+      "id": "rahma_why_13",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yorqin namoyon bo‘lgan."
+    },
+    {
+      "id": "rahma_why_14",
+      "type": "introduction",
+      "text": "U zot bolalarga ham, kattalarga ham, kambag‘allarga ham, boylarga ham, bemorlarga ham, zaiflarga ham, hayvonlarga ham va hatto dushmanlariga ham rahm-shafqat ko‘rsatganlar."
+    },
+    {
+      "id": "rahma_why_15",
+      "type": "introduction",
+      "text": "Shuning uchun Islom haqiqiy mo‘min faqat o‘zi uchun yashamasligini o‘rgatadi."
+    },
+    {
+      "id": "rahma_why_16",
+      "type": "introduction",
+      "text": "U Allohning barcha maxluqlariga mehribon bo‘ladi, chunki u Parvardigorining rahmatidan umid qiladi."
+    },
+    {
+      "id": "rahma_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda rahm-shafqat nimani anglatishini;",
+        "nima uchun rahm-shafqat Allohning eng sevimli fazilatlaridan biri ekanini;",
+        "rahm-shafqat odamlar va hayvonlarga nisbatan qanday namoyon bo‘lishini;",
+        "nima uchun shafqatsizlik qalbni buzishini;",
+        "o‘zingizda haqiqiy rahm-shafqatni qanday tarbiyalashni."
+      ]
+    },
+    {
+      "id": "rahma_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "rahma_main_1",
+      "type": "mainText",
+      "text": "Rahm-shafqat — bu insonni Allohning maxluqlariga mehribonlik, hamdardlik va g‘amxo‘rlik ko‘rsatishga undaydigan oliyjanob fazilatdir. Rahm-shafqatli inson Allohning rahmatidan umid qiladi, odamlarga foyda keltiradi, zarar yetkazishdan tiyiladi va boshqalarning dardini yengillashtirishga intiladi."
+    },
+    {
+      "id": "rahma_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "rahma_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Biz seni faqat olamlar uchun rahmat qilib yubordik.\"\n\"Al-Anbiyo\" surasi, 21:107."
+    },
+    {
+      "id": "rahma_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nRasululloh ﷺ faqat bir guruh insonlar uchun yuborilmaganlar. U zot butun insoniyat va Allohning barcha maxluqlari uchun rahmat bo‘lganlar. Shuning uchun musulmon u zotning rahm-shafqatlariga ergashishga intilishi kerak."
+    },
+    {
+      "id": "rahma_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Allohning rahmati sababli sen ularga muloyim bo‘lding. Agar qo‘pol va bag‘ri tosh bo‘lganingda, ular albatta atrofingdan tarqalib ketgan bo‘lar edilar.\"\n\"Oli Imron\" surasi, 3:159."
+    },
+    {
+      "id": "rahma_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nRahm-shafqat insonlarning qalblarini bir-biriga yaqinlashtiradi. Shafqatsizlik esa munosabatlarni buzadi va hatto odamlarni haqiqatdan uzoqlashtiradi."
+    },
+    {
+      "id": "rahma_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, Allohning rahmati yaxshilik qiluvchilarga yaqindir.\"\n\"Al-A'rof\" surasi, 7:56."
+    },
+    {
+      "id": "rahma_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nBoshqalarga yaxshilik va rahm-shafqat ko‘rsatadigan inson Allohning rahmatiga alohida umid qilishi mumkin. Shuning uchun har bir ezgu amal insonni Parvardigoriga yanada yaqinlashtiradi."
+    },
+    {
+      "id": "rahma_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "rahma_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Amr رضي الله عنهما rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Rahm-shafqat qiluvchilarga Rahmon rahm qiladi. Yer yuzidagilarga rahm qiling, osmondagi Zot sizlarga rahm qiladi.\"\nRivoyat qilgan:\nImom at-Termiziy, \"Sunan\", Hadis №1924.\nImom Abu Dovud, \"Sunan\", Hadis №4941."
+    },
+    {
+      "id": "rahma_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nAllohning rahmatiga erishish insonning boshqalarga qanday munosabatda bo‘lishi bilan chambarchas bog‘liq. Kim Allohning maxluqlariga rahm-shafqat ko‘rsatsa, Allohning rahmatiga sazovor bo‘ladi."
+    },
+    {
+      "id": "rahma_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Jarir ibn Abdulloh رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Odamlarga rahm qilmaydigan kishiga rahm qilinmaydi.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №7376.\nImom Muslim, \"Sahih\", Hadis №2319."
+    },
+    {
+      "id": "rahma_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nShafqatsizlik va bag‘ritoshlik insonni ulkan ne'matdan mahrum qiladi. Mo‘min boshqalarga foyda yetkazishga, ularga hamdard bo‘lishga va g‘amxo‘rlik qilishga odatlanishi kerak, chunki u Allohning rahmatidan umid qiladi."
+    },
+    {
+      "id": "rahma_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "rahma_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه aytganlar:\n\"Rahm qilmaydigan kishiga rahm qilinmaydi.\"\nBu nasihat Rasululloh ﷺning so‘zlari ma'nosini aks ettiradi va sahobalar uni go‘zal axloqni tarbiyalashda ko‘p eslatganlar."
+    },
+    {
+      "id": "rahma_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar Allohning rahmati insonning boshqalarga bo‘lgan munosabati bilan chambarchas bog‘liq ekanini yaxshi tushunganlar. Kim Allohning maxluqlariga rahm-shafqat ko‘rsatmasa, Allohning rahmatiga sazovor bo‘lishni kutmasligi kerak."
+    },
+    {
+      "id": "rahma_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Qalbida rahm-shafqat bo‘lmagan inson har qanday yaxshilikdan uzoqdir.\"\nManba:\nBu Ibn Mas'ud رضي الله عنهning mashhur hikmatli so‘zi bo‘lib, ilk asarlar to‘plamlarida va Islom axloqiga oid kitoblarda keltirilgan."
+    },
+    {
+      "id": "rahma_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nInson boshqalarga hamdard bo‘lishni yo‘qotgan sari uning qalbi asta-sekin qotib boradi. Bunday qalb yaxshilik qilishga, nasihatni qabul qilishga va Allohning ne'matlari uchun shukr qilishga tobora qiyinroq javob beradi."
+    },
+    {
+      "id": "rahma_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "rahma_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "rahma_scholars_2",
+      "type": "quote",
+      "text": "\"Rahm-shafqat — bu insonni Allohning maxluqlariga foyda yetkazishga va ularga zarar berishdan tiyilishga undaydigan hamdardlikdir.\""
+    },
+    {
+      "id": "rahma_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* (rahm-shafqat haqidagi hadislarga sharhlari)."
+    },
+    {
+      "id": "rahma_scholars_4",
+      "type": "mainText",
+      "text": "Bu shuni anglatadiki, rahm-shafqat shunchaki ichki tuyg‘u emas."
+    },
+    {
+      "id": "rahma_scholars_5",
+      "type": "mainText",
+      "text": "U albatta yaxshi so‘zlar, yordam va g‘amxo‘rlik orqali namoyon bo‘lishi kerak."
+    },
+    {
+      "id": "rahma_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "rahma_scholars_7",
+      "type": "quote",
+      "text": "\"Rahm-shafqat tirik qalbning mevasidir. Qalb qanchalik tirik bo‘lsa, undagi Allohning maxluqlariga bo‘lgan rahm-shafqat ham shunchalik ko‘p bo‘ladi.\""
+    },
+    {
+      "id": "rahma_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb tarbiyasi va nafsni poklash haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "rahma_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar shuni ko‘rsatadiki, shafqatsizlik qalb kasalligining belgisi, rahm-shafqat esa uning tirikligining alomatidir."
+    },
+    {
+      "id": "rahma_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "rahma_simple_1",
+      "type": "mainText",
+      "text": "Rahm-shafqat (rahma, الرحمة) — bu qalbning shunday sifati-ki, u insonni boshqalarga hamdard bo‘lishga, ularga yaxshilik tilashga va Allohning roziligi uchun yordam berishga undaydi."
+    },
+    {
+      "id": "rahma_simple_2",
+      "type": "mainText",
+      "text": "Rahm-shafqat faqat tuyg‘u bilan cheklanmaydi."
+    },
+    {
+      "id": "rahma_simple_3",
+      "type": "mainText",
+      "text": "U amallarda namoyon bo‘ladi."
+    },
+    {
+      "id": "rahma_simple_4",
+      "type": "mainText",
+      "text": "Rahm-shafqatli inson:"
+    },
+    {
+      "id": "rahma_simple_5",
+      "type": "mainText",
+      "text": "qiyinchilikka duch kelgan odamlarga hamdard bo‘ladi;"
+    },
+    {
+      "id": "rahma_simple_6",
+      "type": "mainText",
+      "text": "zaiflar va muhtojlarga yordam beradi;"
+    },
+    {
+      "id": "rahma_simple_7",
+      "type": "mainText",
+      "text": "ota-onasi, farzandlari va qarindoshlariga g‘amxo‘rlik qiladi;"
+    },
+    {
+      "id": "rahma_simple_8",
+      "type": "mainText",
+      "text": "o‘rinli bo‘lgan joyda kechiradi;"
+    },
+    {
+      "id": "rahma_simple_9",
+      "type": "mainText",
+      "text": "odamlarga va hayvonlarga zarar yetkazmaydi;"
+    },
+    {
+      "id": "rahma_simple_10",
+      "type": "mainText",
+      "text": "boshqalarga ham o‘zi uchun istagan yaxshilikni tilaydi."
+    },
+    {
+      "id": "rahma_simple_11",
+      "type": "mainText",
+      "text": "Haqiqiy rahm-shafqat kuchli iymondan tug‘iladi."
+    },
+    {
+      "id": "rahma_simple_12",
+      "type": "mainText",
+      "text": "Inson Allohning o‘ziga bo‘lgan rahmatini qanchalik chuqur anglasa, boshqalarga shunchalik ko‘proq rahm-shafqat ko‘rsatadi."
+    },
+    {
+      "id": "rahma_simple_13",
+      "type": "mainText",
+      "text": "Bog‘bonni tasavvur qiling."
+    },
+    {
+      "id": "rahma_simple_14",
+      "type": "mainText",
+      "text": "U har kuni daraxtlarni sug‘oradi, parvarish qiladi va ularni zarardan himoya qiladi."
+    },
+    {
+      "id": "rahma_simple_15",
+      "type": "mainText",
+      "text": "Vaqt o‘tishi bilan bog‘ go‘zal va serhosil bo‘ladi."
+    },
+    {
+      "id": "rahma_simple_16",
+      "type": "mainText",
+      "text": "Agar u bog‘ni qarovsiz qoldirsa, daraxtlar quriy boshlaydi."
+    },
+    {
+      "id": "rahma_simple_17",
+      "type": "mainText",
+      "text": "Inson qalbi ham xuddi shunday."
+    },
+    {
+      "id": "rahma_simple_18",
+      "type": "mainText",
+      "text": "Har bir yaxshi amal va har bir rahm-shafqat ko‘rsatish qalbni yanada tiriltiradi."
+    },
+    {
+      "id": "rahma_simple_19",
+      "type": "mainText",
+      "text": "Shafqatsizlik, befarqlik va xudbinlik esa uni asta-sekin quritadi."
+    },
+    {
+      "id": "rahma_simple_20",
+      "type": "mainText",
+      "text": "Rahm-shafqat faqat yordam olgan kishiga foyda keltirmaydi."
+    },
+    {
+      "id": "rahma_simple_21",
+      "type": "mainText",
+      "text": "U avvalo uni ko‘rsatgan insonning o‘z qalbini poklaydi."
+    },
+    {
+      "id": "rahma_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "rahma_life_examples",
+      "type": "list",
+      "items": [
+        "U har kuni daraxtlarni sug‘oradi, parvarish qiladi va ularni zarardan himoya qiladi.",
+        "Vaqt o‘tishi bilan bog‘ go‘zal va serhosil bo‘ladi.",
+        "Agar u bog‘ni qarovsiz qoldirsa, daraxtlar quriy boshlaydi."
+      ]
+    },
+    {
+      "id": "rahma_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "rahma_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Rahm-shafqat zaiflik belgisidir.\" Yo‘q. Ko‘pincha rahm-shafqat ko‘rsatish qo‘pollik yoki qasos olishdan ko‘ra ko‘proq kuch talab qiladi."
+    },
+    {
+      "id": "rahma_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Rahm-shafqat har qanday yomonlikka ko‘z yumishni anglatadi.\" Yo‘q. Islom rahm-shafqatga chaqiradi, ammo adolatni bekor qilmaydi. Ba'zan haqiqiy rahm-shafqat yomonlikni adolatli yo‘l bilan to‘xtatishdir."
+    },
+    {
+      "id": "rahma_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Odamlarga achinishning o‘zi kifoya.\" Yo‘q. Haqiqiy rahm-shafqat amalda namoyon bo‘ladi. Agar inson yordam bera olsa-yu, uzrsiz yordam bermasa, faqat achinishning o‘zi yetarli emas."
+    },
+    {
+      "id": "rahma_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Rahm-shafqat faqat musulmonlarga ko‘rsatiladi.\" Yo‘q. Rasululloh ﷺ bolalarga, qo‘shnilarga, kambag‘allarga, musofirlarga, hayvonlarga va hatto dushmanlariga ham rahm-shafqat ko‘rsatganlar. Rahm-shafqat musulmonning barcha Alloh maxluqlariga, shariat doirasida, ko‘rsatadigan go‘zal fazilatidir."
+    },
+    {
+      "id": "rahma_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "rahma_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men yordamga muhtoj insonlarni payqaymanmi?",
+        "Foydali bo‘lgan joyda kechirish men uchun osonmi?",
+        "Ota-onamga, turmush o‘rtog‘imga, farzandlarimga va qarindoshlarimga rahm-shafqat ko‘rsatamanmi?",
+        "Hayvonlarga mehribon va ehtiyotkor munosabatda bo‘lamanmi?",
+        "Men Allohning menga xuddi o‘zim odamlarga munosabatda bo‘lganimdek munosabatda bo‘lishini istarmidim?"
+      ]
+    },
+    {
+      "id": "rahma_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "rahma_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Allohning roziligi uchun hech bo‘lmaganda bitta yaxshi amalni hech qanday minnatdorchilik yoki maqtovni kutmasdan bajaring.",
+        "Yordamga muhtoj bo‘lgan insonga so‘z, amal yoki qo‘llab-quvvatlash bilan yordam berishga harakat qiling.",
+        "Har kuni kechqurun ilovaga rahm-shafqat ko‘rsatganingiz yoki Allohning sizga bo‘lgan rahmatini his qilganingiz haqidagi bitta voqeani yozib boring."
+      ]
+    },
+    {
+      "id": "rahma_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "rahma_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Rahm-shafqat Alloh eng yaxshi ko‘radigan fazilatlardan biridir.",
+        "U qalbdan boshlanadi va albatta amallarda namoyon bo‘ladi.",
+        "Rahm-shafqat Allohning rahmatiga eltuvchi eshiklarni ochadi.",
+        "Shafqatsizlik qalbni qotiradi va insonni yaxshilikdan uzoqlashtiradi.",
+        "Rasululloh ﷺ barcha Alloh maxluqlariga rahm-shafqat ko‘rsatishda eng go‘zal namuna edilar.",
+        "Inson Alloh uchun boshqalarga qanchalik ko‘p rahm-shafqat ko‘rsatsa, Parvardigorining rahmatidan shunchalik ko‘p umid qilishga haqli bo‘ladi."
+      ]
+    }
+  ]
+}

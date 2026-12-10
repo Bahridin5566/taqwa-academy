@@ -1,0 +1,635 @@
+{
+  "lessonId": "topic_character_admitting_mistakes",
+  "title": "Как признавать ошибки",
+  "subtitle": "Признавать ошибки — значит честно видеть свои недостатки, не оправдывать себя и стремиться исправить причинённый вред; верующий возвращается к истине ради довольства Аллаха.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al Imran 3:135; Al-A'raf 7:23; Al-Baqarah 2:222",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sunan at-Tirmidhi; Sahih Muslim",
+      "reference": "At-Tirmidhi 2499; Muslim 2749",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; al-Ghazali",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "admitting_mistakes_section_why",
+      "type": "section",
+      "title": "Почему важно изучить эту тему"
+    },
+    {
+      "id": "admitting_mistakes_why_1",
+      "type": "introduction",
+      "text": "Представьте двух людей."
+    },
+    {
+      "id": "admitting_mistakes_why_2",
+      "type": "introduction",
+      "text": "Первый человек никогда не признаёт своих ошибок."
+    },
+    {
+      "id": "admitting_mistakes_why_3",
+      "type": "introduction",
+      "text": "Даже когда его вина очевидна, он ищет оправдания."
+    },
+    {
+      "id": "admitting_mistakes_why_4",
+      "type": "introduction",
+      "text": "Он обвиняет обстоятельства, других людей или говорит, что его неправильно поняли."
+    },
+    {
+      "id": "admitting_mistakes_why_5",
+      "type": "introduction",
+      "text": "Ему кажется, что признание ошибки сделает его слабым и унизит его достоинство."
+    },
+    {
+      "id": "admitting_mistakes_why_6",
+      "type": "introduction",
+      "text": "В результате окружающие перестают ему доверять."
+    },
+    {
+      "id": "admitting_mistakes_why_7",
+      "type": "introduction",
+      "text": "Он не развивается, потому что снова и снова повторяет одни и те же ошибки."
+    },
+    {
+      "id": "admitting_mistakes_why_8",
+      "type": "introduction",
+      "text": "Другой человек тоже ошибается."
+    },
+    {
+      "id": "admitting_mistakes_why_9",
+      "type": "introduction",
+      "text": "Но когда он понимает свою ошибку, ему хватает мужества признать её."
+    },
+    {
+      "id": "admitting_mistakes_why_10",
+      "type": "introduction",
+      "text": "Он не ищет оправданий."
+    },
+    {
+      "id": "admitting_mistakes_why_11",
+      "type": "introduction",
+      "text": "Если он причинил кому-то вред, просит прощения."
+    },
+    {
+      "id": "admitting_mistakes_why_12",
+      "type": "introduction",
+      "text": "Если нарушил право другого человека, старается его восстановить."
+    },
+    {
+      "id": "admitting_mistakes_why_13",
+      "type": "introduction",
+      "text": "Если согрешил перед Аллахом, искренне кается и исправляет своё поведение."
+    },
+    {
+      "id": "admitting_mistakes_why_14",
+      "type": "introduction",
+      "text": "Со временем такой человек становится честнее, мудрее и сильнее духом."
+    },
+    {
+      "id": "admitting_mistakes_why_15",
+      "type": "introduction",
+      "text": "Кому будут больше доверять люди?"
+    },
+    {
+      "id": "admitting_mistakes_why_16",
+      "type": "introduction",
+      "text": "Кого Аллах быстрее поведёт к исправлению?"
+    },
+    {
+      "id": "admitting_mistakes_why_17",
+      "type": "introduction",
+      "text": "Ответ очевиден."
+    },
+    {
+      "id": "admitting_mistakes_why_18",
+      "type": "introduction",
+      "text": "Именно умение признавать свои ошибки является одним из признаков искренности, смирения и благородного исламского характера."
+    },
+    {
+      "id": "admitting_mistakes_why_19",
+      "type": "introduction",
+      "text": "Признание ошибки очищает сердце, укрепляет доверие между людьми и помогает человеку становиться лучше."
+    },
+    {
+      "id": "admitting_mistakes_why_20",
+      "type": "introduction",
+      "text": "Отказ признавать свои ошибки приносит противоположный результат."
+    },
+    {
+      "id": "admitting_mistakes_why_21",
+      "type": "introduction",
+      "text": "Он рождает высокомерие, самообман и закрывает путь к исправлению."
+    },
+    {
+      "id": "admitting_mistakes_why_22",
+      "type": "introduction",
+      "text": "Очень часто проблема заключается не в самой ошибке, а в нежелании её признать."
+    },
+    {
+      "id": "admitting_mistakes_why_23",
+      "type": "introduction",
+      "text": "Любой человек ошибается."
+    },
+    {
+      "id": "admitting_mistakes_why_24",
+      "type": "introduction",
+      "text": "Но благородный человек отличается не отсутствием ошибок, а тем, что умеет честно признавать их и исправляться."
+    },
+    {
+      "id": "admitting_mistakes_why_25",
+      "type": "introduction",
+      "text": "Все пророки учили своих последователей каяться перед Аллахом, признавать свои ошибки и не оправдывать свои грехи."
+    },
+    {
+      "id": "admitting_mistakes_why_26",
+      "type": "introduction",
+      "text": "Особенно ярко это проявилось в жизни Посланника Аллаха ﷺ."
+    },
+    {
+      "id": "admitting_mistakes_why_27",
+      "type": "introduction",
+      "text": "Он учил мусульман быть честными перед Аллахом и перед людьми, не скрывать свои ошибки за ложными оправданиями и спешить к покаянию и исправлению."
+    },
+    {
+      "id": "admitting_mistakes_why_28",
+      "type": "introduction",
+      "text": "Поэтому Ислам воспитывает человека, который не боится признать свою ошибку, потому что знает, что настоящее достоинство заключается не в безошибочности, а в искреннем возвращении к истине."
+    },
+    {
+      "id": "admitting_mistakes_objectives",
+      "type": "lessonObjective",
+      "title": "После изучения этой темы вы узнаете:",
+      "items": [
+        "почему признание ошибок является признаком силы, а не слабости;",
+        "как Коран и Сунна учат относиться к собственным ошибкам;",
+        "какие препятствия мешают человеку признать свою неправоту;",
+        "почему признание ошибок укрепляет доверие между людьми;",
+        "как признавать свои ошибки так, чтобы это приближало к довольству Аллаха."
+      ]
+    },
+    {
+      "id": "admitting_mistakes_section_main",
+      "type": "section",
+      "title": "Основная мысль"
+    },
+    {
+      "id": "admitting_mistakes_main_1",
+      "type": "mainText",
+      "text": "Признавать свои ошибки — значит честно видеть свои недостатки, не оправдывать себя ложью, принимать ответственность за свои поступки, стремиться исправить причинённый вред и искренне возвращаться к истине ради довольства Аллаха."
+    },
+    {
+      "id": "admitting_mistakes_section_quran",
+      "type": "section",
+      "title": "Что говорит Коран"
+    },
+    {
+      "id": "admitting_mistakes_quran_1",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«А те, которые, совершив мерзкий поступок или поступив несправедливо по отношению к самим себе, вспоминают Аллаха, просят прощения за свои грехи — а кто прощает грехи, кроме Аллаха? — и не упорствуют сознательно в том, что совершили.»\nСура «Аль Имран», 3:135."
+    },
+    {
+      "id": "admitting_mistakes_quran_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nВерующий не упорствует в своей ошибке. Он признаёт её, просит прощения у Аллаха и стремится исправиться."
+    },
+    {
+      "id": "admitting_mistakes_quran_2",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Господь наш! Мы поступили несправедливо по отношению к самим себе. Если Ты не простишь нас и не помилуешь, мы непременно окажемся среди потерпевших убыток.»\nСура «Аль-А'раф», 7:23."
+    },
+    {
+      "id": "admitting_mistakes_quran_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nЭто покаяние Адама и Хаввы عليهما السلام. Они не оправдывали себя, а сразу признали свою ошибку и обратились к Аллаху с покаянием."
+    },
+    {
+      "id": "admitting_mistakes_quran_3",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Воистину, Аллах любит кающихся и любит очищающихся.»\nСура «Аль-Бакара», 2:222."
+    },
+    {
+      "id": "admitting_mistakes_quran_3_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nАллах любит людей, которые признают свои ошибки, искренне каются и очищают себя от грехов."
+    },
+    {
+      "id": "admitting_mistakes_section_hadith",
+      "type": "section",
+      "title": "Что сказал Посланник Аллаха ﷺ"
+    },
+    {
+      "id": "admitting_mistakes_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Передал Анас ибн Малик رضي الله عنه\nПосланник Аллаха ﷺ сказал:\n«Все сыновья Адама ошибаются, а лучшие из ошибающихся — кающиеся.»\nПередал:\nИмам ат-Тирмизи, «Сунан», хадис №2499."
+    },
+    {
+      "id": "admitting_mistakes_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого хадиса?\n\nОшибаться свойственно каждому человеку. Достоинство верующего заключается не в отсутствии ошибок, а в искреннем покаянии и исправлении."
+    },
+    {
+      "id": "admitting_mistakes_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Передал Абу Хурайра رضي الله عنه\nПосланник Аллаха ﷺ сказал:\n«Клянусь Тем, в Чьей Руке моя душа! Если бы вы не совершали грехов, Аллах заменил бы вас людьми, которые совершают грехи, затем просят у Аллаха прощения, и Он прощает их.»\nПередал:\nИмам Муслим, «Сахих», хадис №2749."
+    },
+    {
+      "id": "admitting_mistakes_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого хадиса?\n\nАллах открыл людям дверь покаяния. Главное — не упорствовать в ошибке, а искренне признать её, попросить прощения и исправиться."
+    },
+    {
+      "id": "admitting_mistakes_section_companions",
+      "type": "section",
+      "title": "Как понимали это сподвижники"
+    },
+    {
+      "id": "admitting_mistakes_companion_1",
+      "type": "hadithEvidence",
+      "text": "Передал Абу Бакр ас-Сиддик رضي الله عنه\nОн сказал:\n«Нет человека, которому после совершения греха Аллах не дал бы возможность покаяться, если он искренне обратится к Нему.»\nИсточник:\nЭто значение передаётся в книгах по исламскому вероучению и нравственности, основанных на понимании сподвижников относительно покаяния."
+    },
+    {
+      "id": "admitting_mistakes_companion_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого сообщения?\n\nСподвижники не считали признание ошибок унижением. Они понимали, что искреннее покаяние и признание своей неправоты являются путём к милости Аллаха."
+    },
+    {
+      "id": "admitting_mistakes_companion_2",
+      "type": "hadithEvidence",
+      "text": "Передал Умар ибн аль-Хаттаб رضي الله عنه\nОн сказал:\n«Воздавайте себе отчёт прежде, чем с вас будет спрошено, и оценивайте свои дела прежде, чем они будут взвешены.»\nИсточник:\nЭто известное изречение Умара رضي الله عنه, приводимое в книгах по исламской нравственности."
+    },
+    {
+      "id": "admitting_mistakes_companion_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого сообщения?\n\nСахабы постоянно анализировали свои поступки. Человек, который регулярно оценивает себя, быстрее замечает свои ошибки и легче признаёт их."
+    },
+    {
+      "id": "admitting_mistakes_section_scholars",
+      "type": "section",
+      "title": "Как объяснили учёные"
+    },
+    {
+      "id": "admitting_mistakes_scholars_1",
+      "type": "mainText",
+      "text": "Имам Ибн аль-Каййим رحمه الله писал:"
+    },
+    {
+      "id": "admitting_mistakes_scholars_2",
+      "type": "quote",
+      "text": "«Признание греха и собственной беспомощности перед Аллахом является началом покаяния.»"
+    },
+    {
+      "id": "admitting_mistakes_scholars_3",
+      "type": "importantNote",
+      "text": "Источник: *«Мадаридж ас-Саликин».*"
+    },
+    {
+      "id": "admitting_mistakes_scholars_4",
+      "type": "mainText",
+      "text": "Эти слова показывают, что путь к исправлению начинается с честного признания своей ошибки."
+    },
+    {
+      "id": "admitting_mistakes_scholars_5",
+      "type": "mainText",
+      "text": "Имам аль-Газали رحمه الله писал:"
+    },
+    {
+      "id": "admitting_mistakes_scholars_6",
+      "type": "quote",
+      "text": "«Кто не видит своих недостатков, тот не сможет их исправить.»"
+    },
+    {
+      "id": "admitting_mistakes_scholars_7",
+      "type": "importantNote",
+      "text": "Источник: *«Ихья 'Улюм ад-Дин».*"
+    },
+    {
+      "id": "admitting_mistakes_scholars_8",
+      "type": "mainText",
+      "text": "Эти слова напоминают, что духовный рост невозможен без честного взгляда на самого себя."
+    },
+    {
+      "id": "admitting_mistakes_section_simple",
+      "type": "section",
+      "title": "Простое объяснение"
+    },
+    {
+      "id": "admitting_mistakes_simple_1",
+      "type": "mainText",
+      "text": "В Исламе признание ошибок начинается с честности перед самим собой и перед Аллахом."
+    },
+    {
+      "id": "admitting_mistakes_simple_2",
+      "type": "mainText",
+      "text": "Верующий понимает, что совершенство принадлежит только Аллаху."
+    },
+    {
+      "id": "admitting_mistakes_simple_3",
+      "type": "mainText",
+      "text": "Каждый человек может ошибиться."
+    },
+    {
+      "id": "admitting_mistakes_simple_4",
+      "type": "mainText",
+      "text": "Поэтому признание своей ошибки не унижает человека."
+    },
+    {
+      "id": "admitting_mistakes_simple_5",
+      "type": "mainText",
+      "text": "Наоборот, оно возвышает его перед Аллахом и людьми."
+    },
+    {
+      "id": "admitting_mistakes_simple_6",
+      "type": "mainText",
+      "text": "Признать ошибку — это не просто сказать: «Я был неправ.»"
+    },
+    {
+      "id": "admitting_mistakes_simple_7",
+      "type": "mainText",
+      "text": "Настоящее признание включает желание исправить последствия ошибки и сделать всё возможное, чтобы не повторить её снова."
+    },
+    {
+      "id": "admitting_mistakes_simple_8",
+      "type": "mainText",
+      "text": "Если ошибка была совершена перед Аллахом, человек приносит искреннее покаяние (тауба)."
+    },
+    {
+      "id": "admitting_mistakes_simple_9",
+      "type": "mainText",
+      "text": "Если ошибка затронула другого человека, он старается восстановить нарушенное право и попросить прощения."
+    },
+    {
+      "id": "admitting_mistakes_simple_10",
+      "type": "mainText",
+      "text": "Именно поэтому признание ошибки всегда связано с ответственностью."
+    },
+    {
+      "id": "admitting_mistakes_simple_11",
+      "type": "mainText",
+      "text": "Правильное отношение к своим ошибкам включает:"
+    },
+    {
+      "id": "admitting_mistakes_simple_12",
+      "type": "mainText",
+      "text": "честность;"
+    },
+    {
+      "id": "admitting_mistakes_simple_13",
+      "type": "mainText",
+      "text": "смирение;"
+    },
+    {
+      "id": "admitting_mistakes_simple_14",
+      "type": "mainText",
+      "text": "ответственность;"
+    },
+    {
+      "id": "admitting_mistakes_simple_15",
+      "type": "mainText",
+      "text": "искреннее покаяние;"
+    },
+    {
+      "id": "admitting_mistakes_simple_16",
+      "type": "mainText",
+      "text": "желание исправиться;"
+    },
+    {
+      "id": "admitting_mistakes_simple_17",
+      "type": "mainText",
+      "text": "готовность просить прощения;"
+    },
+    {
+      "id": "admitting_mistakes_simple_18",
+      "type": "mainText",
+      "text": "стремление не повторять ошибку."
+    },
+    {
+      "id": "admitting_mistakes_simple_19",
+      "type": "mainText",
+      "text": "Неправильное отношение проявляется по-разному:"
+    },
+    {
+      "id": "admitting_mistakes_simple_20",
+      "type": "mainText",
+      "text": "отрицание своей вины;"
+    },
+    {
+      "id": "admitting_mistakes_simple_21",
+      "type": "mainText",
+      "text": "постоянные оправдания;"
+    },
+    {
+      "id": "admitting_mistakes_simple_22",
+      "type": "mainText",
+      "text": "обвинение других;"
+    },
+    {
+      "id": "admitting_mistakes_simple_23",
+      "type": "mainText",
+      "text": "упрямство;"
+    },
+    {
+      "id": "admitting_mistakes_simple_24",
+      "type": "mainText",
+      "text": "сокрытие очевидной истины;"
+    },
+    {
+      "id": "admitting_mistakes_simple_25",
+      "type": "mainText",
+      "text": "перекладывание ответственности;"
+    },
+    {
+      "id": "admitting_mistakes_simple_26",
+      "type": "mainText",
+      "text": "повторение одной и той же ошибки без желания исправиться."
+    },
+    {
+      "id": "admitting_mistakes_simple_27",
+      "type": "mainText",
+      "text": "Верующий:"
+    },
+    {
+      "id": "admitting_mistakes_simple_28",
+      "type": "mainText",
+      "text": "честно признаёт свои ошибки;"
+    },
+    {
+      "id": "admitting_mistakes_simple_29",
+      "type": "mainText",
+      "text": "не оправдывает себя ложью;"
+    },
+    {
+      "id": "admitting_mistakes_simple_30",
+      "type": "mainText",
+      "text": "берёт ответственность за свои поступки;"
+    },
+    {
+      "id": "admitting_mistakes_simple_31",
+      "type": "mainText",
+      "text": "просит прощения, если причинил вред;"
+    },
+    {
+      "id": "admitting_mistakes_simple_32",
+      "type": "mainText",
+      "text": "исправляет свои ошибки;"
+    },
+    {
+      "id": "admitting_mistakes_simple_33",
+      "type": "mainText",
+      "text": "благодарит Аллаха за возможность покаяться и измениться."
+    },
+    {
+      "id": "admitting_mistakes_simple_34",
+      "type": "mainText",
+      "text": "Честное признание ошибки очищает сердце."
+    },
+    {
+      "id": "admitting_mistakes_simple_35",
+      "type": "mainText",
+      "text": "Упрямое отрицание делает сердце всё более жёстким."
+    },
+    {
+      "id": "admitting_mistakes_simple_36",
+      "type": "mainText",
+      "text": "Представьте человека, который заболел."
+    },
+    {
+      "id": "admitting_mistakes_simple_37",
+      "type": "mainText",
+      "text": "Если он отказывается признать болезнь, он не станет обращаться к врачу и не начнёт лечение."
+    },
+    {
+      "id": "admitting_mistakes_simple_38",
+      "type": "mainText",
+      "text": "Но если честно признает проблему, он сможет начать выздоравливать."
+    },
+    {
+      "id": "admitting_mistakes_simple_39",
+      "type": "mainText",
+      "text": "С ошибками происходит то же самое."
+    },
+    {
+      "id": "admitting_mistakes_simple_40",
+      "type": "mainText",
+      "text": "Пока человек оправдывает себя, он остаётся на месте."
+    },
+    {
+      "id": "admitting_mistakes_simple_41",
+      "type": "mainText",
+      "text": "Когда же он честно признаёт ошибку, начинается путь к исправлению."
+    },
+    {
+      "id": "admitting_mistakes_section_examples",
+      "type": "section",
+      "title": "Жизненные примеры"
+    },
+    {
+      "id": "admitting_mistakes_life_examples",
+      "type": "list",
+      "items": [
+        "Если он отказывается признать болезнь, он не станет обращаться к врачу и не начнёт лечение.",
+        "Но если честно признает проблему, он сможет начать выздоравливать.",
+        "Пока человек оправдывает себя, он остаётся на месте."
+      ]
+    },
+    {
+      "id": "admitting_mistakes_section_mistakes",
+      "type": "section",
+      "title": "Частые ошибки"
+    },
+    {
+      "id": "admitting_mistakes_mistake_1",
+      "type": "commonMistake",
+      "text": "Ошибка 1. «Если я признаю ошибку, люди будут считать меня слабым.» На самом деле признание своей неправоты требует гораздо большей силы, чем постоянные оправдания."
+    },
+    {
+      "id": "admitting_mistakes_mistake_2",
+      "type": "commonMistake",
+      "text": "Ошибка 2. «Во всём виноваты обстоятельства.» Иногда обстоятельства действительно влияют на человека. Но они не освобождают его от ответственности за собственные поступки."
+    },
+    {
+      "id": "admitting_mistakes_mistake_3",
+      "type": "commonMistake",
+      "text": "Ошибка 3. «Я уже совершил ошибку, теперь ничего не изменить.» Покаяние, исправление вреда и изменение поведения способны изменить будущее человека. Поэтому нельзя отчаиваться."
+    },
+    {
+      "id": "admitting_mistakes_mistake_4",
+      "type": "commonMistake",
+      "text": "Ошибка 4. «Я признаю ошибку только перед Аллахом, перед людьми извиняться не нужно.» Если ошибка нарушила права другого человека, Ислам учит не только каяться перед Аллахом, но и просить прощения у того, кого обидели, а также по возможности возместить причинённый вред."
+    },
+    {
+      "id": "admitting_mistakes_section_reflect",
+      "type": "section",
+      "title": "Проверь себя"
+    },
+    {
+      "id": "admitting_mistakes_reflection",
+      "type": "questions",
+      "title": "Проверь себя",
+      "text": "Подумайте честно:",
+      "items": [
+        "Легко ли мне признавать свои ошибки?",
+        "Не ищу ли я оправдания вместо того, чтобы взять ответственность?",
+        "Прошу ли я прощения, если причинил человеку вред?",
+        "Исправляю ли я последствия своих ошибок?",
+        "Повторяю ли я одни и те же ошибки снова и снова?"
+      ]
+    },
+    {
+      "id": "admitting_mistakes_section_practice",
+      "type": "section",
+      "title": "Практика недели"
+    },
+    {
+      "id": "admitting_mistakes_practice",
+      "type": "practice",
+      "title": "Практика недели",
+      "text": "Каждый день:",
+      "items": [
+        "Если заметите свою ошибку, не оправдывайте себя сразу, а честно признайте её перед собой и перед Аллахом.",
+        "Если из-за вашей ошибки пострадал человек, постарайтесь попросить у него прощения и, если возможно, исправить причинённый вред.",
+        "Каждый вечер записывайте в приложении один случай, когда вы смогли честно признать свою ошибку, сделать вывод и изменить своё поведение."
+      ]
+    },
+    {
+      "id": "admitting_mistakes_section_summary",
+      "type": "section",
+      "title": "Краткий итог"
+    },
+    {
+      "id": "admitting_mistakes_summary",
+      "type": "summary",
+      "title": "Краткий итог",
+      "text": "Запомните главное:",
+      "items": [
+        "Признавать свои ошибки — значит честно принимать ответственность за свои поступки и стремиться их исправить.",
+        "Ислам учит не оправдывать себя ложью, а возвращаться к истине через искреннее покаяние и исправление.",
+        "Признание ошибок укрепляет доверие людей и очищает сердце.",
+        "Верующий не боится сказать: «Я ошибся», потому что знает, что это путь к духовному росту.",
+        "Посланник Аллаха ﷺ научил, что лучшими среди ошибающихся являются те, кто искренне кается и исправляется.",
+        "Чем больше человек ради довольства Аллаха избавляется от самооправдания, честно признаёт свои ошибки, восстанавливает нарушенные права людей и искренне возвращается к своему Господу, тем чище становится его сердце, крепче его нрав и ближе он оказывается к милости и довольству Аллаха."
+      ]
+    }
+  ]
+}

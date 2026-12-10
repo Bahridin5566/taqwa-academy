@@ -1,0 +1,231 @@
+{
+  "lessonId": "topic_life_wealth_attitude",
+  "title": "Attitude Toward Wealth",
+  "subtitle": "A proper attitude toward wealth helps preserve faith, avoid envy, and manage what Allah has entrusted to us responsibly.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_wealth_attitude_1",
+      "type": "section",
+      "title": "Attitude Toward Wealth"
+    },
+    {
+      "id": "life_wealth_attitude_2",
+      "type": "mainText",
+      "text": "Islam does not condemn wealth in itself, nor does it regard poverty as a virtue in itself. Wealth is a means and a test, not proof of Allah's love or His displeasure. One person is tested through abundance, while another is tested through hardship. What matters is how a person views their wealth and how they use it."
+    },
+    {
+      "id": "life_wealth_attitude_3",
+      "type": "mainText",
+      "text": "The problem arises when wealth becomes the goal of life, leading to arrogance, greed, envy, or heedlessness toward Allah. Others, on the contrary, begin to believe that every wealthy person is necessarily worse than a poor person, or that poverty itself brings a person closer to Allah."
+    },
+    {
+      "id": "life_wealth_attitude_4",
+      "type": "mainText",
+      "text": "The solution is to be grateful to Allah, acquire wealth honestly, spend it wisely, help those in need, and understand that all wealth is a trust from Allah. Gratitude does not contradict moderate asceticism, and asceticism does not mean abandoning what is lawful."
+    },
+    {
+      "id": "life_wealth_attitude_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_wealth_attitude_6",
+      "type": "introduction",
+      "text": "A proper attitude toward wealth helps preserve faith, avoid envy, and manage what Allah has entrusted to us responsibly."
+    },
+    {
+      "id": "life_wealth_attitude_7",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_wealth_attitude_8",
+      "type": "mainText",
+      "text": "Wealth is a means of worship and a test of responsibility, not a measure of a person's worth before Allah."
+    },
+    {
+      "id": "life_wealth_attitude_9",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_wealth_attitude_10",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“Your wealth and your children are only a trial...”\nSurah At-Taghabun, 64:15.",
+      "_closed": true
+    },
+    {
+      "id": "life_wealth_attitude_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“As for man, when his Lord tests him by honoring him and blessing him, he says, ‘My Lord has honored me.’ But when He tests him by restricting his provision, he says, ‘My Lord has humiliated me.’ No!”\nSurah Al-Fajr, 89:15–17.",
+      "_closed": true
+    },
+    {
+      "id": "life_wealth_attitude_12",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“…Eat from what Allah has provided for you, lawful and good, and be grateful to Allah...”\nSurah An-Nahl, 16:114.",
+      "_closed": true
+    },
+    {
+      "id": "life_wealth_attitude_13",
+      "type": "mainText",
+      "text": "These verses show that both wealth and poverty are tests, not signs of a person's standing before Allah."
+    },
+    {
+      "id": "life_wealth_attitude_14",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_wealth_attitude_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Amr ibn Awf رضي الله عنه that the Messenger of Allah ﷺ said:\n“...By Allah, it is not poverty that I fear for you. Rather, I fear that the worldly riches will be bestowed upon you in abundance... and that they will destroy you just as they destroyed those before you.”\nSahih al-Bukhari (3158); Sahih Muslim (2961).",
+      "_closed": true
+    },
+    {
+      "id": "life_wealth_attitude_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_wealth_attitude_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ differed in their financial circumstances. Among them were wealthy people who generously spent their wealth for the sake of Allah, as well as poor people who showed patience. They understood that a person's true worth is determined by taqwa, not by the amount of wealth they possess."
+    },
+    {
+      "id": "life_wealth_attitude_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_wealth_attitude_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadiths about wealth and worldly life, explained that wealth itself is not blameworthy if it is acquired through lawful means and used in lawful ways. See: Sharh Sahih Muslim, commentary on Hadith no. 2961."
+    },
+    {
+      "id": "life_wealth_attitude_20",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, in Fath al-Bari, commenting on Hadith no. 3158, explained that the danger lies not in wealth itself, but in becoming excessively attached to it and competing over worldly possessions."
+    },
+    {
+      "id": "life_wealth_attitude_21",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_wealth_attitude_22",
+      "type": "mainText",
+      "text": "One person earns an honest living, helps relatives, pays zakat, and thanks Allah. Another person, despite having less wealth, constantly envies what others possess and neglects their own responsibilities. The first uses wealth correctly as a means, while the second allows envy to corrupt their heart."
+    },
+    {
+      "id": "life_wealth_attitude_23",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_wealth_attitude_24",
+      "type": "commonMistake",
+      "text": "Believing that wealth is proof of Allah's love."
+    },
+    {
+      "id": "life_wealth_attitude_25",
+      "type": "commonMistake",
+      "text": "Believing that poverty guarantees righteousness."
+    },
+    {
+      "id": "life_wealth_attitude_26",
+      "type": "commonMistake",
+      "text": "Envying the wealth of others."
+    },
+    {
+      "id": "life_wealth_attitude_27",
+      "type": "commonMistake",
+      "text": "Becoming arrogant because of wealth."
+    },
+    {
+      "id": "life_wealth_attitude_28",
+      "type": "commonMistake",
+      "text": "Using wealth without a sense of responsibility."
+    },
+    {
+      "id": "life_wealth_attitude_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_wealth_attitude_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I thank Allah for what I have?",
+        "Do I avoid envying the wealth of others?",
+        "Do I use my wealth for good?",
+        "Do I remember that wealth is a test?"
+      ]
+    },
+    {
+      "id": "life_wealth_attitude_31",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_wealth_attitude_32",
+      "type": "mainText",
+      "text": "✔ Thank Allah for the blessings you have."
+    },
+    {
+      "id": "life_wealth_attitude_33",
+      "type": "mainText",
+      "text": "✔ Give a voluntary charitable donation."
+    },
+    {
+      "id": "life_wealth_attitude_34",
+      "type": "mainText",
+      "text": "✔ Review your spending and avoid wastefulness."
+    },
+    {
+      "id": "life_wealth_attitude_35",
+      "type": "mainText",
+      "text": "✔ Help someone who is genuinely in need."
+    },
+    {
+      "id": "life_wealth_attitude_36",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_wealth_attitude_37",
+      "type": "mainText",
+      "text": "Islam teaches us to see wealth not as the purpose of life, but as a means of worship and a test of responsibility. Gratitude, moderation, generosity, and the proper use of wealth bring a person closer to Allah, whereas envy, arrogance, and excessive attachment to worldly things can cause spiritual harm. Complex issues involving major charitable donations, property obligations, family finances, inheritance, and other legal matters require consultation with a trustworthy and knowledgeable scholar as well as an appropriately qualified specialist."
+    }
+  ]
+}

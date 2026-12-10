@@ -1,0 +1,475 @@
+{
+  "lessonId": "topic_character_tawadu",
+  "title": "Humility",
+  "subtitle": "Khushu' is a heart filled with awareness of Allah's greatness and sincerity in worship.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Mu'minun 23:1-2; Al-Hadid 57:16; Al-Hajj 22:34-35",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim",
+      "reference": "Muslim 2564, 228",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; an-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "tawadu_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "tawadu_why_1",
+      "type": "introduction",
+      "text": "Imagine two people performing the same prayer."
+    },
+    {
+      "id": "tawadu_why_2",
+      "type": "introduction",
+      "text": "They stand side by side."
+    },
+    {
+      "id": "tawadu_why_3",
+      "type": "introduction",
+      "text": "They recite the same verses."
+    },
+    {
+      "id": "tawadu_why_4",
+      "type": "introduction",
+      "text": "They perform the same movements."
+    },
+    {
+      "id": "tawadu_why_5",
+      "type": "introduction",
+      "text": "Yet after the prayer, one of them becomes closer to Allah, while the other gains almost nothing."
+    },
+    {
+      "id": "tawadu_why_6",
+      "type": "introduction",
+      "text": "Why?"
+    },
+    {
+      "id": "tawadu_why_7",
+      "type": "introduction",
+      "text": "Because their hearts were different."
+    },
+    {
+      "id": "tawadu_why_8",
+      "type": "introduction",
+      "text": "One heart was filled with khushu', fear of Allah, hope in His mercy, and awareness of His greatness."
+    },
+    {
+      "id": "tawadu_why_9",
+      "type": "introduction",
+      "text": "The other was occupied with worldly thoughts."
+    },
+    {
+      "id": "tawadu_why_10",
+      "type": "introduction",
+      "text": "His tongue recited the words of the prayer, but his heart was barely present in worship."
+    },
+    {
+      "id": "tawadu_why_11",
+      "type": "introduction",
+      "text": "That is why Islam places great importance not only on a person's outward actions but also on the condition of the heart."
+    },
+    {
+      "id": "tawadu_why_12",
+      "type": "introduction",
+      "text": "Khushu' brings worship to life."
+    },
+    {
+      "id": "tawadu_why_13",
+      "type": "introduction",
+      "text": "Without it, even correctly performed acts of worship can lose much of their spiritual value."
+    },
+    {
+      "id": "tawadu_why_14",
+      "type": "introduction",
+      "text": "For this reason, the righteous predecessors were more concerned about the condition of their hearts than about the outward appearance of their deeds."
+    },
+    {
+      "id": "tawadu_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what khushu' means in Islam;",
+        "why khushu' is one of the believer's most important qualities;",
+        "how khushu' appears in prayer and everyday life;",
+        "what prevents the heart from attaining khushu';",
+        "how to develop true khushu' before Allah."
+      ]
+    },
+    {
+      "id": "tawadu_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "tawadu_main_1",
+      "type": "mainText",
+      "text": "Khushu' is the state of a heart filled with awareness of Allah's greatness, submission to Him, fear of Him, hope in His mercy, and sincerity in worship. It is khushu' that gives life to every act of worship and draws a person closer to Allah."
+    },
+    {
+      "id": "tawadu_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "tawadu_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Successful indeed are the believers—those who are humble and fully attentive in their prayers.\"\nSurah Al-Mu'minun, 23:1–2."
+    },
+    {
+      "id": "tawadu_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe very first quality Allah mentions about successful believers is not wealth, knowledge, or strength. He begins with khushu' in prayer. This shows the tremendous importance of khushu' in the life of every Muslim."
+    },
+    {
+      "id": "tawadu_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Has the time not come for those who believe that their hearts should become humble at the remembrance of Allah and at the truth that has been revealed?\"\nSurah Al-Hadid, 57:16."
+    },
+    {
+      "id": "tawadu_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nTrue khushu' is first and foremost a matter of the heart. The more a person reflects upon the words of Allah, the softer his heart becomes and the stronger his faith grows."
+    },
+    {
+      "id": "tawadu_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Give glad tidings to those who possess khushu'—those whose hearts tremble when Allah is mentioned, who patiently endure whatever befalls them, establish prayer, and spend from what We have provided them.\"\nSurah Al-Hajj, 22:34–35."
+    },
+    {
+      "id": "tawadu_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nKhushu' is not merely an inner feeling. It is reflected in a person's actions. A heart filled with khushu' leads a person to patience, consistent worship, and generosity."
+    },
+    {
+      "id": "tawadu_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "tawadu_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Indeed, Allah does not look at your bodies or your appearance, but He looks at your hearts and your deeds.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2564."
+    },
+    {
+      "id": "tawadu_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nA person's true value before Allah is not found in his outward appearance. Allah looks at the condition of the heart, the sincerity of one's intentions, and the righteousness of one's deeds. For this reason, the humility and devotion of the heart are more important than outward appearances."
+    },
+    {
+      "id": "tawadu_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Uthman ibn Affan رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Whenever the time for an obligatory prayer comes, and a Muslim performs his ablution well, observes khushu' in his prayer, and performs its bowing and prostration properly, it becomes an expiation for his previous sins, provided he has not committed major sins. And this remains true throughout his life.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 228."
+    },
+    {
+      "id": "tawadu_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nOne of the conditions for prayer to erase sins is the presence of khushu'. Therefore, a believer should be concerned not only with performing the movements of prayer correctly, but also with the condition of his heart while standing before Allah."
+    },
+    {
+      "id": "tawadu_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "tawadu_companion_1",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abi Talib رضي الله عنه said:\n\"Khushu' of the heart is when a person turns completely toward Allah and is not distracted from Him.\"\nThis statement reflects the Companions' understanding of the essence of khushu' and is mentioned in books of Qur'anic commentary and Islamic ethics."
+    },
+    {
+      "id": "tawadu_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that true khushu' does not begin with outward movements. It begins with a heart that is completely focused on its Lord. When the heart is present in worship, the body naturally follows."
+    },
+    {
+      "id": "tawadu_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"Khushu' is not merely lowering the head. True khushu' is found in the heart.\"\nSource:\nThis well-known statement of Ibn Mas'ud رضي الله عنه is recorded in early collections of narrations from the Companions and in books on Islamic ethics."
+    },
+    {
+      "id": "tawadu_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nA person may appear humble on the outside. But if his heart is filled with arrogance, heedlessness, or showing off, then he does not possess true khushu'. Allah looks first and foremost at the heart."
+    },
+    {
+      "id": "tawadu_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "tawadu_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "tawadu_scholars_2",
+      "type": "quote",
+      "text": "\"Khushu' is the state of the heart that is reflected in tranquility, humility, reverence, and complete submission to Allah.\""
+    },
+    {
+      "id": "tawadu_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Madarij As-Salikin.*"
+    },
+    {
+      "id": "tawadu_scholars_4",
+      "type": "mainText",
+      "text": "These words show that khushu' is primarily an inner condition that is later reflected in a person's speech, gaze, and actions."
+    },
+    {
+      "id": "tawadu_scholars_5",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "tawadu_scholars_6",
+      "type": "quote",
+      "text": "\"The foundation of khushu' is the heart's presence before Allah and complete concentration during worship.\""
+    },
+    {
+      "id": "tawadu_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim* (his commentary on the hadiths concerning prayer)."
+    },
+    {
+      "id": "tawadu_scholars_8",
+      "type": "mainText",
+      "text": "This means that a person should not only perform acts of worship correctly outwardly, but should also strive with all his effort to keep his heart fully attentive before Allah."
+    },
+    {
+      "id": "tawadu_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "tawadu_simple_1",
+      "type": "mainText",
+      "text": "Khushu' (الخشوع) is the inner state of the heart in which a person deeply recognizes the greatness of Allah, realizes his complete need for Him, and worships Him with sincerity, attentiveness, and reverence."
+    },
+    {
+      "id": "tawadu_simple_2",
+      "type": "mainText",
+      "text": "Khushu' does not begin with the body."
+    },
+    {
+      "id": "tawadu_simple_3",
+      "type": "mainText",
+      "text": "It begins with the heart."
+    },
+    {
+      "id": "tawadu_simple_4",
+      "type": "mainText",
+      "text": "When the heart is filled with khushu', it becomes visible throughout the person's behavior."
+    },
+    {
+      "id": "tawadu_simple_5",
+      "type": "mainText",
+      "text": "A person who possesses khushu':"
+    },
+    {
+      "id": "tawadu_simple_6",
+      "type": "mainText",
+      "text": "worships Allah with sincerity;"
+    },
+    {
+      "id": "tawadu_simple_7",
+      "type": "mainText",
+      "text": "performs prayer with full attention and presence of heart;"
+    },
+    {
+      "id": "tawadu_simple_8",
+      "type": "mainText",
+      "text": "stays away from arrogance and self-admiration;"
+    },
+    {
+      "id": "tawadu_simple_9",
+      "type": "mainText",
+      "text": "accepts the truth willingly;"
+    },
+    {
+      "id": "tawadu_simple_10",
+      "type": "mainText",
+      "text": "recognizes his complete dependence upon Allah;"
+    },
+    {
+      "id": "tawadu_simple_11",
+      "type": "mainText",
+      "text": "seeks Allah's pleasure more than the approval of people."
+    },
+    {
+      "id": "tawadu_simple_12",
+      "type": "mainText",
+      "text": "True khushu' is not weakness."
+    },
+    {
+      "id": "tawadu_simple_13",
+      "type": "mainText",
+      "text": "It is complete submission to one's Lord."
+    },
+    {
+      "id": "tawadu_simple_14",
+      "type": "mainText",
+      "text": "Imagine a person speaking to a great king."
+    },
+    {
+      "id": "tawadu_simple_15",
+      "type": "mainText",
+      "text": "He listens carefully to every word."
+    },
+    {
+      "id": "tawadu_simple_16",
+      "type": "mainText",
+      "text": "He is not distracted."
+    },
+    {
+      "id": "tawadu_simple_17",
+      "type": "mainText",
+      "text": "He does not look around."
+    },
+    {
+      "id": "tawadu_simple_18",
+      "type": "mainText",
+      "text": "He does not think about other matters."
+    },
+    {
+      "id": "tawadu_simple_19",
+      "type": "mainText",
+      "text": "Because he knows before whom he is standing."
+    },
+    {
+      "id": "tawadu_simple_20",
+      "type": "mainText",
+      "text": "During prayer, a believer stands before the Lord of all the worlds."
+    },
+    {
+      "id": "tawadu_simple_21",
+      "type": "mainText",
+      "text": "When a person realizes this with his whole heart, khushu' naturally appears."
+    },
+    {
+      "id": "tawadu_simple_22",
+      "type": "mainText",
+      "text": "That is why khushu' is not merely a posture of the body."
+    },
+    {
+      "id": "tawadu_simple_23",
+      "type": "mainText",
+      "text": "It is the condition of a heart that truly knows before Whom it stands."
+    },
+    {
+      "id": "tawadu_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "tawadu_life_examples",
+      "type": "list",
+      "items": [
+        "During prayer, a believer stands before the Lord of all the worlds.",
+        "When a person realizes this with his whole heart, khushu' naturally appears.",
+        "That is why khushu' is not merely a posture of the body."
+      ]
+    },
+    {
+      "id": "tawadu_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "tawadu_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"Khushu' simply means lowering the head and speaking softly.\" No. Outward humility is beneficial, but true khushu' begins in the heart."
+    },
+    {
+      "id": "tawadu_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"If distracting thoughts come during prayer, then my prayer is invalid.\" No. Every person experiences distracting thoughts. What matters is not following them and making the effort to return your attention to worship."
+    },
+    {
+      "id": "tawadu_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"Khushu' exists only during prayer.\" No. Khushu' should continue after prayer in a person's relationship with Allah, with people, and with himself."
+    },
+    {
+      "id": "tawadu_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Khushu' cannot be developed.\" No. Khushu' grows through knowing Allah, reflecting upon the Qur'an, remembering Allah frequently, sincere repentance, and consistently practicing mindful worship."
+    },
+    {
+      "id": "tawadu_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "tawadu_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "What does my heart think about most during prayer?",
+        "Do I truly feel that I am standing before Allah?",
+        "Do I rush to finish my prayer, or do I perform it calmly and attentively?",
+        "Do I reflect on the meanings of the verses and supplications that I recite?",
+        "Do I strive to educate and purify my heart as seriously as I care about the outward correctness of my worship?"
+      ]
+    },
+    {
+      "id": "tawadu_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "tawadu_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Before beginning each prayer, pause for a few seconds and remind yourself: \"At this moment, I am standing before Allah.\"",
+        "During every prayer, consciously reflect on the meaning of at least one surah or one remembrance (dhikr) that you recite.",
+        "Every evening, write in the app one moment during which you experienced greater khushu', presence of heart, or concentration in your worship."
+      ]
+    },
+    {
+      "id": "tawadu_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "tawadu_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Khushu' begins in the heart and is then reflected throughout a person's entire being.",
+        "Khushu' is one of the most important qualities of a successful believer.",
+        "True worship cannot be complete without the presence of the heart.",
+        "The more a person knows Allah, the deeper his khushu' becomes.",
+        "Khushu' purifies worship, strengthens faith, and brings a person closer to Allah.",
+        "Every believer should continuously cultivate his heart so that every act of worship is performed with sincerity, attentiveness, and genuine humble devotion before his Lord."
+      ]
+    }
+  ]
+}

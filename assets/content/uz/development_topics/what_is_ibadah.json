@@ -1,0 +1,475 @@
+{
+  "lessonId": "topic_worship_what_is_ibadah",
+  "title": "Ibodat nima?",
+  "subtitle": "Ibodat — musulmon hayotining maqsadi va Allohning roziligi uchun qilingan har bir amalda namoyon bo‘ladi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Adh-Dhariyat 51:56; Al-An'am 6:162; Al-Baqarah 2:21",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari, Sahih Muslim, Sunan at-Tirmidhi",
+      "reference": "Al-Bukhari 1, 7372; Muslim 19, 1907, 1006; At-Tirmidhi 2516",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; An-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "ibadah_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "ibadah_why_1",
+      "type": "introduction",
+      "text": "Har bir inson hayotini nimagadir bag‘ishlaydi."
+    },
+    {
+      "id": "ibadah_why_2",
+      "type": "introduction",
+      "text": "Kimdir boylik orttirish uchun yashaydi."
+    },
+    {
+      "id": "ibadah_why_3",
+      "type": "introduction",
+      "text": "Kimdir mansab va hokimiyat uchun."
+    },
+    {
+      "id": "ibadah_why_4",
+      "type": "introduction",
+      "text": "Boshqalar esa butun umrini oila, dunyo lazzatlari yoki odamlarning maqtoviga erishish uchun sarflaydi."
+    },
+    {
+      "id": "ibadah_why_5",
+      "type": "introduction",
+      "text": "Ammo musulmon biladiki, uning yaratilishidagi asl maqsad Allohga ibodat qilishdir."
+    },
+    {
+      "id": "ibadah_why_6",
+      "type": "introduction",
+      "text": "Agar inson ibodatning haqiqiy ma'nosini to‘g‘ri tushunsa, uning butun hayoti ibodatga aylanishi mumkin. Mehnat, oilaviy hayot, dam olish, odamlarga yordam berish, ilm izlash va hatto uyqu ham savob sababiga aylanishi mumkin."
+    },
+    {
+      "id": "ibadah_why_7",
+      "type": "introduction",
+      "text": "Agar inson ibodatni faqat namoz va ro‘za deb tushunsa, Alloh mo‘minlarga ato etgan ulkan yaxshiliklarning katta qismidan o‘zini mahrum qiladi."
+    },
+    {
+      "id": "ibadah_why_8",
+      "type": "introduction",
+      "text": "Shuning uchun ibodatni to‘g‘ri tushunish insonning butun hayotini o‘zgartiradi."
+    },
+    {
+      "id": "ibadah_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rgangach, siz quyidagilarni bilib olasiz:",
+      "items": [
+        "ibodat so‘zi nimani anglatishini;",
+        "Alloh insonlarni nima uchun yaratganini;",
+        "qaysi amallar ibodat hisoblanishini;",
+        "nega ibodat faqat namoz va ro‘za bilan cheklanmasligini;",
+        "kundalik odatiy ishlarni qanday qilib Alloh uchun ibodatga aylantirish mumkinligini."
+      ]
+    },
+    {
+      "id": "ibadah_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "ibadah_main_1",
+      "type": "mainText",
+      "text": "Ibodat — bu Alloh yaxshi ko‘radigan va rozi bo‘ladigan barcha ichki va tashqi so‘zlar hamda amallardir. Ular faqat Allohning roziligi uchun va Rasululloh ﷺ sunnatlariga muvofiq bajarilgandagina haqiqiy ibodat bo‘ladi."
+    },
+    {
+      "id": "ibadah_main_2",
+      "type": "mainText",
+      "text": "Bu haqiqat Qur'oni Karim, sahih Sunnat va Ahli sunna ulamolarining tushunchasi bilan tasdiqlangan."
+    },
+    {
+      "id": "ibadah_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "ibadah_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Men jinlar va insonlarni faqat Menga ibodat qilishlari uchun yaratdim.\"\n\"Az-Zoriyot\" surasi, 56-oyat."
+    },
+    {
+      "id": "ibadah_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nBu insonning yaratilish maqsadini bayon qiluvchi eng muhim oyatlardan biridir. Alloh ochiq aytadiki, inson hayotining asosiy maqsadi — Unga ibodat qilishdir. Bu inson doimo masjidda bo‘lishi kerak degani emas. Balki uning butun hayoti Allohning roziligiga bag‘ishlanishi kerakligini anglatadi."
+    },
+    {
+      "id": "ibadah_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ayting: \"Albatta, mening namozim, qurbonligim, hayotim va o‘limim olamlar Parvardigori Alloh uchundir.\"\n\"Al-An'om\" surasi, 162-oyat."
+    },
+    {
+      "id": "ibadah_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh inson hayotini \"diniy\" va \"dunyoviy\" qismlarga ajratmaydi. Haqiqiy musulmon nafaqat namozini, balki butun hayotini Alloh uchun bag‘ishlaydi. Shuning uchun mehnat, oilaviy hayot, farzand tarbiyasi, savdo-sotiq va hatto dam olish ham Allohning roziligi uchun bajarilsa, ibodatga aylanadi."
+    },
+    {
+      "id": "ibadah_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey insonlar! Sizlarni va sizlardan avval o‘tganlarni yaratgan Parvardigoringizga ibodat qiling. Shoyad taqvodor bo‘lsangiz.\"\n\"Al-Baqara\" surasi, 21-oyat."
+    },
+    {
+      "id": "ibadah_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nQur'onning butun insoniyatga qilgan birinchi da'vati — yolg‘iz Allohga ibodat qilishdir. Aynan ibodat insonni taqvoga olib boradi. Taqvo esa bu dunyodagi baxtning va oxiratdagi najotning asosidir."
+    },
+    {
+      "id": "ibadah_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "ibadah_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Albatta, amallar niyatlarga bog‘liqdir. Har bir kishiga faqat niyat qilgan narsasi beriladi...\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", №1.\nImom Muslim, \"Sahih\", №1907."
+    },
+    {
+      "id": "ibadah_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nBir xil amal ibodat ham, oddiy ish ham bo‘lishi mumkin. Agar inson oilasini halol rizq bilan ta'minlash uchun ishlab, buning evaziga Allohdan savob umid qilsa, uning mehnati ibodatga aylanadi. Ammo agar niyat faqat dunyoviy manfaat bo‘lsa, Alloh huzuridagi savobi kamayadi yoki umuman bo‘lmaydi."
+    },
+    {
+      "id": "ibadah_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Zarr رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Sizlarning o‘z juftingiz bilan yaqinlik qilishingiz ham sadaqadir.\"\nSahobalar so‘radilar:\n\"Ey Allohning Rasuli! Kishi o‘z shahvatini qondirsa ham savob oladimi?\"\nU zot ﷺ dedilar:\n\"Agar u buni harom yo‘l bilan qilganida gunoh bo‘larmidi? Xuddi shuningdek, halol yo‘l bilan qilsa, unga savob yoziladi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", №1006."
+    },
+    {
+      "id": "ibadah_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nBu hadis ibodat tushunchasi naqadar keng ekanini ko‘rsatadi. Hatto insonning tabiiy ehtiyojlari ham halol yo‘l bilan va Allohning roziligi uchun bajarilsa, ibodatga aylanadi."
+    },
+    {
+      "id": "ibadah_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "ibadah_companion_1",
+      "type": "hadithEvidence",
+      "text": "Muoz ibn Jabal رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ uni Yamanga yuborayotganlarida dedilar:\n\"Ularni da'vat qiladigan birinchi narsang — faqat Allohga ibodat qilish bo‘lsin...\"\nBoshqa rivoyatda:\n\"...birinchi bo‘lib ularni 'Allohdan boshqa haq iloh yo‘q' deb guvohlik berishga chaqirgin.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", №7372.\nImom Muslim, \"Sahih\", №19."
+    },
+    {
+      "id": "ibadah_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nRasululloh ﷺ da'vatni namoz, zakot yoki boshqa farzlardan boshlamadilar. Avvalo odamlarni yolg‘iz Allohga to‘g‘ri ibodat qilishga chaqirdilar. Bu shuni ko‘rsatadiki, har qanday ibodat faqat to‘g‘ri e'tiqod va tavhid mavjud bo‘lgandagina qabul qilinadi."
+    },
+    {
+      "id": "ibadah_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنهما rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Allohning (dinini) asra, shunda U seni asraydi. Allohning (dinini) asra, shunda Uni doimo o‘zing bilan topasan...\"\nRivoyat qilgan:\nImom at-Termiziy, \"Sunan\", №2516.\nHadis sahih."
+    },
+    {
+      "id": "ibadah_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\n\"Allohni asra\" degani Allohni himoya qilish degani emas. Bu Uning buyruqlariga amal qilish, farzlarini ado etish va haromlaridan tiyilish deganidir. Demak, ibodat faqat ayrim marosimlar emas, balki hayotning barcha holatlarida Allohga doimiy itoat qilishdir."
+    },
+    {
+      "id": "ibadah_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "ibadah_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn Taymiyya رحمه الله ibodatning eng mashhur ta'riflaridan birini bergan."
+    },
+    {
+      "id": "ibadah_scholars_2",
+      "type": "mainText",
+      "text": "U kishi yozadi:"
+    },
+    {
+      "id": "ibadah_scholars_3",
+      "type": "quote",
+      "text": "\"Ibodat — bu Alloh yaxshi ko‘radigan va rozi bo‘ladigan barcha oshkora va yashirin so‘zlar hamda amallarni o‘z ichiga oluvchi umumiy tushunchadir.\""
+    },
+    {
+      "id": "ibadah_scholars_4",
+      "type": "mainText",
+      "text": "Manba: Al-'Ubudiyyah."
+    },
+    {
+      "id": "ibadah_scholars_5",
+      "type": "mainText",
+      "text": "Bu ta'rif Ahli sunna ulamolari tomonidan keng qabul qilingan bo‘lib, ibodatning eng mukammal ta'riflaridan biri hisoblanadi."
+    },
+    {
+      "id": "ibadah_scholars_6",
+      "type": "mainText",
+      "text": "Bu ta'rifdan ma'lum bo‘ladiki, ibodat quyidagilarni o‘z ichiga oladi:"
+    },
+    {
+      "id": "ibadah_scholars_7",
+      "type": "mainText",
+      "text": "qalb amallari (Allohni sevish, Undan qo‘rqish, Unga umid qilish, ixlos, tavakkul va boshqalar);"
+    },
+    {
+      "id": "ibadah_scholars_8",
+      "type": "mainText",
+      "text": "til amallari (zikr, Qur'on tilovati, duo, yaxshilikka da'vat qilish);"
+    },
+    {
+      "id": "ibadah_scholars_9",
+      "type": "mainText",
+      "text": "tana amallari (namoz, ro‘za, zakot, haj, odamlarga yordam berish, ota-onaga yaxshilik qilish va boshqa ezgu ishlar)."
+    },
+    {
+      "id": "ibadah_scholars_10",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "ibadah_scholars_11",
+      "type": "mainText",
+      "text": "To‘g‘ri niyat odatiy halol ishlarni ham ibodatga aylantirishi mumkin, agar inson ularni Allohning roziligi uchun bajarsa."
+    },
+    {
+      "id": "ibadah_scholars_12",
+      "type": "mainText",
+      "text": "Masalan:"
+    },
+    {
+      "id": "ibadah_scholars_13",
+      "type": "mainText",
+      "text": "oilani halol rizq bilan ta'minlash uchun mehnat qilish;"
+    },
+    {
+      "id": "ibadah_scholars_14",
+      "type": "mainText",
+      "text": "ibodatga kuch yig‘ish uchun dam olish;"
+    },
+    {
+      "id": "ibadah_scholars_15",
+      "type": "mainText",
+      "text": "Bomdod namoziga oson turish niyatida uxlash;"
+    },
+    {
+      "id": "ibadah_scholars_16",
+      "type": "mainText",
+      "text": "foydali ilmni o‘rganish."
+    },
+    {
+      "id": "ibadah_scholars_17",
+      "type": "mainText",
+      "text": "To‘g‘ri niyat bilan bu ishlarning barchasi ibodatga aylanishi mumkin."
+    },
+    {
+      "id": "ibadah_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "ibadah_simple_1",
+      "type": "mainText",
+      "text": "Ibodat (العبادة) so‘zi arab tilidagi ع ب د ildizidan olingan bo‘lib, qullik, itoat, bo‘ysunish va kamtarlik ma'nolarini anglatadi."
+    },
+    {
+      "id": "ibadah_simple_2",
+      "type": "mainText",
+      "text": "Shuning uchun ibodat faqat diniy marosimlarni bajarish emas."
+    },
+    {
+      "id": "ibadah_simple_3",
+      "type": "mainText",
+      "text": "Faqat namoz emas."
+    },
+    {
+      "id": "ibadah_simple_4",
+      "type": "mainText",
+      "text": "Faqat ro‘za emas."
+    },
+    {
+      "id": "ibadah_simple_5",
+      "type": "mainText",
+      "text": "Faqat Qur'on tilovati ham emas."
+    },
+    {
+      "id": "ibadah_simple_6",
+      "type": "mainText",
+      "text": "Ibodat — bu insonning butun hayotini Allohga itoat qilishga bag‘ishlashidir."
+    },
+    {
+      "id": "ibadah_simple_7",
+      "type": "mainText",
+      "text": "Inson Parvardigoriga ixlos bilan ibodat qilganida, Alloh yaxshi ko‘rgan barcha ishlarni bajarishga va U qaytargan narsalardan uzoq bo‘lishga intiladi."
+    },
+    {
+      "id": "ibadah_simple_8",
+      "type": "mainText",
+      "text": "Shu sababli ibodat faqat masjidda emas, balki uyda, ish joyida, safarda, oilada va odamlar bilan bo‘lgan munosabatlarda ham namoyon bo‘ladi."
+    },
+    {
+      "id": "ibadah_simple_9",
+      "type": "mainText",
+      "text": "Bir daraxtni tasavvur qiling."
+    },
+    {
+      "id": "ibadah_simple_10",
+      "type": "mainText",
+      "text": "Uning ildizlari yer ostida yashiringan."
+    },
+    {
+      "id": "ibadah_simple_11",
+      "type": "mainText",
+      "text": "Ularni hech kim ko‘rmaydi."
+    },
+    {
+      "id": "ibadah_simple_12",
+      "type": "mainText",
+      "text": "Ammo aynan shu ildizlar butun daraxtni oziqlantiradi."
+    },
+    {
+      "id": "ibadah_simple_13",
+      "type": "mainText",
+      "text": "Agar ildizlar sog‘lom bo‘lsa, daraxt o‘sadi."
+    },
+    {
+      "id": "ibadah_simple_14",
+      "type": "mainText",
+      "text": "Agar ular qurib qolsa, daraxt tashqaridan hali yashil ko‘rinsa ham nobud bo‘ladi."
+    },
+    {
+      "id": "ibadah_simple_15",
+      "type": "mainText",
+      "text": "Ibodat ham xuddi shunga o‘xshaydi."
+    },
+    {
+      "id": "ibadah_simple_16",
+      "type": "mainText",
+      "text": "Namoz, ro‘za, zakot, sadaqa va boshqa yaxshi amallar daraxtning mevalaridir."
+    },
+    {
+      "id": "ibadah_simple_17",
+      "type": "mainText",
+      "text": "Ammo ularning barchasi Allohga bo‘lgan muhabbat, ixlos va itoat ildizidan oziqlanadi."
+    },
+    {
+      "id": "ibadah_simple_18",
+      "type": "mainText",
+      "text": "Insonning ibodati qanchalik samimiy bo‘lsa, uning hayoti shunchalik barakali bo‘ladi."
+    },
+    {
+      "id": "ibadah_simple_19",
+      "type": "mainText",
+      "text": "Shuning uchun Alloh avvalo insonning qalbini, keyin esa amallarini isloh qiladi."
+    },
+    {
+      "id": "ibadah_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "ibadah_life_examples",
+      "type": "list",
+      "items": [
+        "Inson oilasini halol rizq bilan ta'minlash uchun ishlaydi va buni Allohning roziligi uchun qiladi. Bunday oddiy ish ibodatga aylanadi.",
+        "Inson namoz va boshqa diniy vazifalar uchun kuch yig‘ish maqsadida dam oladi. To‘g‘ri niyat bilan hatto dam olish ham ibodat bo‘lishi mumkin.",
+        "Muhim ishni boshlashdan oldin inson niyatini yangilaydi va ichida shunday deydi: «Bu ishni Allohning roziligi uchun qilaman». Shu tariqa kundalik hayot ibodatga aylanadi."
+      ]
+    },
+    {
+      "id": "ibadah_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "ibadah_mistake_1",
+      "type": "commonMistake",
+      "text": "1-xato. \"Ibodat faqat namozdir.\" Yo‘q. Namoz ibodatning ko‘plab turlaridan faqat bittasidir."
+    },
+    {
+      "id": "ibadah_mistake_2",
+      "type": "commonMistake",
+      "text": "2-xato. \"Mehnat va oila ibodatga kirmaydi.\" Yo‘q. Agar inson halol mehnat qilsa, oilasini Alloh uchun ta'minlasa, farzandlarini tarbiyalasa va vazifalarini Allohning roziligi uchun bajarsa, bularning barchasi ibodat bo‘ladi."
+    },
+    {
+      "id": "ibadah_mistake_3",
+      "type": "commonMistake",
+      "text": "3-xato. \"Asosiysi ixlos, Sunnatga amal qilish shart emas.\" Yo‘q. Har qanday ibodat faqat ikki shart bilan qabul qilinadi: Alloh uchun sof ixlos; Rasululloh ﷺ sunnatlariga muvofiq bo‘lish."
+    },
+    {
+      "id": "ibadah_mistake_4",
+      "type": "commonMistake",
+      "text": "4-xato. \"Ibodat faqat masjidda bo‘ladi.\" Yo‘q. Musulmon Allohga har joyda ibodat qiladi: uyda, ish joyida, safarda, oilasi orasida, jamiyatda, agar barcha ishlari Allohning roziligi uchun va halol doirasida bajarilayotgan bo‘lsa."
+    },
+    {
+      "id": "ibadah_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "ibadah_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "Halol va samimiy o‘ylab ko‘ring:",
+      "items": [
+        "Men nima uchun yashayapman?",
+        "Kundalik ishlarimdan qaysilari allaqachon ibodat hisoblanadi?",
+        "Niyatimni to‘g‘rilasam, qaysi oddiy ishlarim ibodatga aylanishi mumkin?",
+        "Alloh oldidagi vazifalarimni odat uchun bajarayapmanmi yoki ongli ravishda?",
+        "Bugun meni yaxshiroq ibodat qilishdan nima to‘smoqda?"
+      ]
+    },
+    {
+      "id": "ibadah_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "ibadah_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Har bir muhim ishni boshlashdan oldin niyatingizni yangilang va ichingizda shunday deng: \"Bu ishni Allohning roziligi uchun qilaman.\"",
+        "Kamida uchta oddiy kundalik ishingizni (mehnat, oilaga yordam, o‘qish yoki dam olish) to‘g‘ri niyat orqali ibodatga aylantirishga harakat qiling.",
+        "Har kuni kechqurun ilovaga bugun to‘g‘ri niyat sabab ibodatga aylangan bitta amalingizni yozib qo‘ying."
+      ]
+    },
+    {
+      "id": "ibadah_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "ibadah_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Asosiy fikrlarni yodda tuting:",
+      "items": [
+        "Ibodat — inson yaratilishining asosiy maqsadidir.",
+        "Ibodat Alloh yaxshi ko‘radigan barcha so‘z va amallarni o‘z ichiga oladi.",
+        "Namoz, ro‘za va zakot ibodatning faqat bir qismidir.",
+        "Sof niyat ko‘plab halol ishlarni ibodatga aylantiradi.",
+        "Ibodat faqat ixlos va Sunnatga muvofiq bo‘lsa qabul qilinadi.",
+        "Haqiqiy musulmon Allohga faqat masjidda emas, balki butun hayoti bilan ibodat qiladi."
+      ]
+    }
+  ]
+}

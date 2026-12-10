@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_jumuah",
+  "title": "Juma namozi",
+  "subtitle": "Alloh juma kuni namozga chaqirilganda savdoni qo‘yib, Uning zikriga shoshishni buyurdi (Juma, 62:9). Juma xutba, jamoat namozi va haftalik eslatmani birlashtiradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_jumuah_1",
+      "type": "introduction",
+      "text": "Alloh juma kuni namozga chaqirilganda savdoni qo‘yib, Uning zikriga shoshishni buyurdi (Juma, 62:9). Juma xutba, jamoat namozi va haftalik eslatmani birlashtiradi."
+    },
+    {
+      "id": "worship_jumuah_2",
+      "type": "hadithEvidence",
+      "text": "G‘usl, toza kiyim, erta kelish va xutbani tinglash odoblardandir. G‘uslning hukmi, jumaning vojib bo‘lish shartlari va uzrlar hanafiy mazhabi bo‘yicha tekshiriladi (Sahih al-Buxoriy, №877, 934; Sahih Muslim, №846, 851)."
+    }
+  ]
+}

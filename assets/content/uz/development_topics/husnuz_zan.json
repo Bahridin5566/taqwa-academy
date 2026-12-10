@@ -1,0 +1,620 @@
+{
+  "lessonId": "topic_character_husnuz_zan",
+  "title": "Odamlar haqida yaxshi gumonda bo‘lish",
+  "subtitle": "Odamlar haqida yaxshi gumonda bo‘lish — so‘z va amallarni aniq dalil bo‘lmaguncha eng yaxshi ma'noda tushunishga intilishdir; mo‘min asossiz gumonlardan qochadi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Hujurat 49:12; An-Nur 24:12; Al-Isra 17:36",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6064; Muslim 2563, 2564",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; al-Ghazali",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "husnuz_zan_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "husnuz_zan_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "husnuz_zan_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam atrofdagilar haqida doimo yomon gumon qiladi."
+    },
+    {
+      "id": "husnuz_zan_why_3",
+      "type": "introduction",
+      "text": "Agar kimdir unga salom bermasa, darhol uni ataylab mensimadi, deb o‘ylaydi."
+    },
+    {
+      "id": "husnuz_zan_why_4",
+      "type": "introduction",
+      "text": "Agar biror kishi kechiksa, uni mas'uliyatsiz deb hisoblaydi."
+    },
+    {
+      "id": "husnuz_zan_why_5",
+      "type": "introduction",
+      "text": "Biror gap eshitsa, darhol uning eng yomon ma'nosini tanlaydi."
+    },
+    {
+      "id": "husnuz_zan_why_6",
+      "type": "introduction",
+      "text": "Hech qanday dalilsiz odamlar haqida yomon fikr yuritadi, o‘z gumonlarini boshqalarga ham tarqatadi va asta-sekin qalbining xotirjamligini yo‘qotadi."
+    },
+    {
+      "id": "husnuz_zan_why_7",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan bunday inson ishonchsiz, jahldor va yolg‘iz bo‘lib qoladi."
+    },
+    {
+      "id": "husnuz_zan_why_8",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham boshqalarning kamchiliklarini ko‘radi."
+    },
+    {
+      "id": "husnuz_zan_why_9",
+      "type": "introduction",
+      "text": "Ammo u shoshilib hukm chiqarmaydi."
+    },
+    {
+      "id": "husnuz_zan_why_10",
+      "type": "introduction",
+      "text": "Agar biror ishni yaxshi tomondan tushuntirish mumkin bo‘lsa, aynan shu izohni tanlaydi."
+    },
+    {
+      "id": "husnuz_zan_why_11",
+      "type": "introduction",
+      "text": "U dalilsiz odamlarni ayblamaydi, taxminlarga asoslanib hukm qilmaydi va qalbining pokligini saqlashga harakat qiladi."
+    },
+    {
+      "id": "husnuz_zan_why_12",
+      "type": "introduction",
+      "text": "Agar haqiqat aniq bo‘lsa, uni qabul qiladi."
+    },
+    {
+      "id": "husnuz_zan_why_13",
+      "type": "introduction",
+      "text": "Ammo aniq dalillar bo‘lmaguncha, odamlar haqida yaxshi gumonda bo‘lishni afzal ko‘radi."
+    },
+    {
+      "id": "husnuz_zan_why_14",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan bunday inson ichki xotirjamlikka, odamlarning hurmatiga va mustahkam munosabatlarga erishadi."
+    },
+    {
+      "id": "husnuz_zan_why_15",
+      "type": "introduction",
+      "text": "Qaysi biri xotirjamroq hayot kechiradi?"
+    },
+    {
+      "id": "husnuz_zan_why_16",
+      "type": "introduction",
+      "text": "Qaysi biri Islom o‘rgatgan axloqqa yaqinroq?"
+    },
+    {
+      "id": "husnuz_zan_why_17",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "husnuz_zan_why_18",
+      "type": "introduction",
+      "text": "Aynan odamlar haqida yaxshi gumonda bo‘lish pok qalb, go‘zal axloq va mustahkam imonning muhim belgilaridan biridir."
+    },
+    {
+      "id": "husnuz_zan_why_19",
+      "type": "introduction",
+      "text": "Yaxshi gumon odamlar o‘rtasidagi ishonchni mustahkamlaydi, nizolarni kamaytiradi va qalbni shubha hamda hasaddan himoya qiladi."
+    },
+    {
+      "id": "husnuz_zan_why_20",
+      "type": "introduction",
+      "text": "Dalilsiz yomon gumon esa munosabatlarni buzadi, adovatni keltirib chiqaradi va ko‘plab adolatsizliklarga sabab bo‘ladi."
+    },
+    {
+      "id": "husnuz_zan_why_21",
+      "type": "introduction",
+      "text": "Ko‘pincha muammo odamlarning amallarida emas, balki insonning shoshma-shosharlik bilan chiqargan xulosalaridadir."
+    },
+    {
+      "id": "husnuz_zan_why_22",
+      "type": "introduction",
+      "text": "Har bir tushunarsiz harakat yomon niyatni anglatmaydi."
+    },
+    {
+      "id": "husnuz_zan_why_23",
+      "type": "introduction",
+      "text": "Ko‘plab tushunmovchiliklar inson avval ayblashga emas, tushunishga harakat qilsa, o‘z-o‘zidan yo‘qoladi."
+    },
+    {
+      "id": "husnuz_zan_why_24",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar o‘z ummatlarini qalb pokligi, adolat va asossiz gumonlardan uzoq bo‘lishga chaqirganlar."
+    },
+    {
+      "id": "husnuz_zan_why_25",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "husnuz_zan_why_26",
+      "type": "introduction",
+      "text": "U zot musulmonlarga dalilsiz ayblamaslikni, birodarlariga uzr izlashni va haqiqat ayon bo‘lmaguncha ular haqida yaxshi gumonda bo‘lishni o‘rgatganlar."
+    },
+    {
+      "id": "husnuz_zan_why_27",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni shubhalarning qalbini boshqarishiga yo‘l qo‘ymaydigan, balki Allohning roziligi uchun odamlarni adolat va rahm-shafqat bilan baholaydigan qilib tarbiyalaydi."
+    },
+    {
+      "id": "husnuz_zan_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun odamlar haqida yaxshi gumonda bo‘lish kuchli imonning belgisi ekanini;",
+        "Qur'on va Sunnat boshqalarning xatti-harakatlariga qanday munosabatda bo‘lishni o‘rgatishini;",
+        "qaysi xatolar ko‘pincha shubha va adolatsiz xulosalarga olib kelishini;",
+        "qanday qilib oqilona ehtiyotkorlikni asossiz gumonlardan ajratishni;",
+        "qanday qilib odamlar haqida Allohning roziligiga olib boradigan tarzda yaxshi gumonda bo‘lishni."
+      ]
+    },
+    {
+      "id": "husnuz_zan_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "husnuz_zan_main_1",
+      "type": "mainText",
+      "text": "Odamlar haqida yaxshi gumonda bo‘lish — bu ularning so‘zlari va amallarini, aksini ko‘rsatuvchi aniq dalil bo‘lmaguncha, eng yaxshi ma'noda talqin qilishga intilish, asossiz gumonlardan saqlanish, baholashda adolatli bo‘lish va Allohning roziligi uchun qalb pokligini saqlashdir."
+    },
+    {
+      "id": "husnuz_zan_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "husnuz_zan_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey imon keltirganlar! Ko‘p gumonlardan saqlaninglar. Chunki ayrim gumonlar gunohdir...\"\n\"Al-Hujurot\" surasi, 49:12."
+    },
+    {
+      "id": "husnuz_zan_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMo‘min odamlar haqidagi fikrini asossiz gumonlar ustiga qurmasligi kerak."
+    },
+    {
+      "id": "husnuz_zan_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Buni eshitgan paytingizda nega mo‘min erkaklar va mo‘min ayollar bir-birlari haqida yaxshi gumon qilmadilar va: «Bu ochiq tuhmatdir», demadilar?\"\n\"An-Nur\" surasi, 24:12."
+    },
+    {
+      "id": "husnuz_zan_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nDalilsiz ayblovlarni eshitgan musulmon, avvalo, o‘z birodarlari va opa-singillari haqida yaxshi gumonda bo‘lishi kerak."
+    },
+    {
+      "id": "husnuz_zan_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"O‘zing bilmagan narsaga ergashma. Albatta, quloq, ko‘z va qalb — bularning barchasi haqida so‘raladi.\"\n\"Al-Isro\" surasi, 17:36."
+    },
+    {
+      "id": "husnuz_zan_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nIslom ishonchli ilm bo‘lmasdan turib hukm chiqarishni man qiladi va insonni so‘zlari hamda xulosalari uchun mas'ul deb biladi."
+    },
+    {
+      "id": "husnuz_zan_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "husnuz_zan_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Gumonlardan saqlaninglar, chunki gumon eng yolg‘on so‘zdir.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", hadis №6064.\nImom Muslim, \"Sahih\", hadis №2563."
+    },
+    {
+      "id": "husnuz_zan_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nAsossiz gumonlar ko‘pincha adolatsizlik, nizolar va munosabatlarning buzilishiga sabab bo‘ladi."
+    },
+    {
+      "id": "husnuz_zan_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Bir-biringizga hasad qilmanglar, narxlarni bir-biringizga qarshi sun'iy oshirmanglar, bir-biringizga nafrat qilmanglar, bir-biringizdan yuz o‘girmanglar... va ey Allohning bandalari, birodarlar bo‘linglar.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №2564."
+    },
+    {
+      "id": "husnuz_zan_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHaqiqiy musulmon birodarligi o‘zaro ishonch, yaxshi munosabat va yaxshi gumonsiz mavjud bo‘la olmaydi."
+    },
+    {
+      "id": "husnuz_zan_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "husnuz_zan_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Xattob رضي الله عنه aytganlar:\n\"Musulmon birodaring aytgan biror so‘z haqida, unga yaxshi ma'no topish imkoni bor ekan, yomon gumon qilma.\"\nManba:\nBu Umar رضي الله عنهning mashhur nasihatlaridan bo‘lib, Islom axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "husnuz_zan_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar musulmonlarning so‘zlari va amallariga imkon qadar eng yaxshi izoh berishga harakat qilganlar. Ular shoshma-shosharlik bilan qilingan gumonlar birodarlikni buzishini va qalbni qattiqlashtirishini yaxshi tushunganlar."
+    },
+    {
+      "id": "husnuz_zan_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Agar birodaring haqida senga yoqmaydigan biror narsa eshitsang, unga uzr izla. Agar uzr topa olmasang, o‘zingga: \"Ehtimol, uning men bilmaydigan uzri bordir\", deb ayt.\"\nManba:\nBu mashhur nasihat Islom axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "husnuz_zan_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar avvalo musulmon birodariga uzr izlashni, keyin esa hukm chiqarishni o‘rgatganlar. Bu qalb pokligini saqlashga va musulmonlar birligini mustahkamlashga yordam bergan."
+    },
+    {
+      "id": "husnuz_zan_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "husnuz_zan_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "husnuz_zan_scholars_2",
+      "type": "quote",
+      "text": "\"Pok qalb doimo mo‘min uchun uzr izlaydi, kasal qalb esa uning ayblarini qidiradi.\""
+    },
+    {
+      "id": "husnuz_zan_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Madarij as-Salikin\".*"
+    },
+    {
+      "id": "husnuz_zan_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar odamlar haqidagi munosabat insonning o‘z qalbi qanday ekanini ko‘rsatishini eslatadi."
+    },
+    {
+      "id": "husnuz_zan_scholars_5",
+      "type": "mainText",
+      "text": "Imom Al-G‘azzoliy رحمه الله yozganlar:"
+    },
+    {
+      "id": "husnuz_zan_scholars_6",
+      "type": "quote",
+      "text": "\"Kim odamlardan dalilsiz shubhalansa, eng avvalo o‘ziga zarar yetkazadi.\""
+    },
+    {
+      "id": "husnuz_zan_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Ihyo Ulum ad-Din\".*"
+    },
+    {
+      "id": "husnuz_zan_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar asossiz gumon insonning ichki xotirjamligini yo‘qotishi va odamlar bilan munosabatlarini buzishini ko‘rsatadi."
+    },
+    {
+      "id": "husnuz_zan_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "husnuz_zan_simple_1",
+      "type": "mainText",
+      "text": "Islomda odamlar haqida yaxshi gumonda bo‘lish go‘zal axloqning belgilaridan biri hisoblanadi."
+    },
+    {
+      "id": "husnuz_zan_simple_2",
+      "type": "mainText",
+      "text": "Bu sodda bo‘lish yoki ochiq-oydin yomonlikni ko‘rmaslik degani emas."
+    },
+    {
+      "id": "husnuz_zan_simple_3",
+      "type": "mainText",
+      "text": "Musulmon oqil va ehtiyotkor bo‘lishi kerak."
+    },
+    {
+      "id": "husnuz_zan_simple_4",
+      "type": "mainText",
+      "text": "Lekin ehtiyotkorlik shubhaparastlikka aylanmasligi lozim."
+    },
+    {
+      "id": "husnuz_zan_simple_5",
+      "type": "mainText",
+      "text": "Agar biror yomon ishning aniq dalili bo‘lmasa, mo‘min faqat o‘z taxminlariga asoslanib hech kimni ayblashga haqli emas."
+    },
+    {
+      "id": "husnuz_zan_simple_6",
+      "type": "mainText",
+      "text": "U birodari uchun uzr izlashga, insoniy zaifliklarni yodda tutishga va hukm chiqarishga shoshilmaslikka harakat qiladi."
+    },
+    {
+      "id": "husnuz_zan_simple_7",
+      "type": "mainText",
+      "text": "Hatto biror ish g‘alati ko‘rinsa ham, avval unga yaxshi izoh topishga intiladi."
+    },
+    {
+      "id": "husnuz_zan_simple_8",
+      "type": "mainText",
+      "text": "Faqat ishonchli dalillar paydo bo‘lgandan keyingina xulosa chiqaradi."
+    },
+    {
+      "id": "husnuz_zan_simple_9",
+      "type": "mainText",
+      "text": "Odamlarga nisbatan to‘g‘ri munosabat quyidagilarni o‘z ichiga oladi:"
+    },
+    {
+      "id": "husnuz_zan_simple_10",
+      "type": "mainText",
+      "text": "yaxshi gumon;"
+    },
+    {
+      "id": "husnuz_zan_simple_11",
+      "type": "mainText",
+      "text": "adolat;"
+    },
+    {
+      "id": "husnuz_zan_simple_12",
+      "type": "mainText",
+      "text": "shoshma-shosharlik bilan xulosa chiqarmaslik;"
+    },
+    {
+      "id": "husnuz_zan_simple_13",
+      "type": "mainText",
+      "text": "uzr izlashga intilish;"
+    },
+    {
+      "id": "husnuz_zan_simple_14",
+      "type": "mainText",
+      "text": "ma'lumotni tekshirish;"
+    },
+    {
+      "id": "husnuz_zan_simple_15",
+      "type": "mainText",
+      "text": "qalb pokligi;"
+    },
+    {
+      "id": "husnuz_zan_simple_16",
+      "type": "mainText",
+      "text": "boshqalarning obro‘si va qadr-qimmatini hurmat qilish."
+    },
+    {
+      "id": "husnuz_zan_simple_17",
+      "type": "mainText",
+      "text": "Noto‘g‘ri munosabat quyidagi ko‘rinishlarda namoyon bo‘ladi:"
+    },
+    {
+      "id": "husnuz_zan_simple_18",
+      "type": "mainText",
+      "text": "asossiz gumonlar;"
+    },
+    {
+      "id": "husnuz_zan_simple_19",
+      "type": "mainText",
+      "text": "shoshilinch ayblovlar;"
+    },
+    {
+      "id": "husnuz_zan_simple_20",
+      "type": "mainText",
+      "text": "faqat yomon ma'nolarni izlash;"
+    },
+    {
+      "id": "husnuz_zan_simple_21",
+      "type": "mainText",
+      "text": "mish-mishlarni tarqatish;"
+    },
+    {
+      "id": "husnuz_zan_simple_22",
+      "type": "mainText",
+      "text": "dalilsiz hukm chiqarish;"
+    },
+    {
+      "id": "husnuz_zan_simple_23",
+      "type": "mainText",
+      "text": "hammaga ishonmaslik;"
+    },
+    {
+      "id": "husnuz_zan_simple_24",
+      "type": "mainText",
+      "text": "doimo yomonlik kutish."
+    },
+    {
+      "id": "husnuz_zan_simple_25",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "husnuz_zan_simple_26",
+      "type": "mainText",
+      "text": "dalilsiz hech kimni ayblamaydi;"
+    },
+    {
+      "id": "husnuz_zan_simple_27",
+      "type": "mainText",
+      "text": "odamlarni tushunishga harakat qiladi;"
+    },
+    {
+      "id": "husnuz_zan_simple_28",
+      "type": "mainText",
+      "text": "xulosa chiqarishdan oldin ma'lumotni tekshiradi;"
+    },
+    {
+      "id": "husnuz_zan_simple_29",
+      "type": "mainText",
+      "text": "shubhalarning qalbini boshqarishiga yo‘l qo‘ymaydi;"
+    },
+    {
+      "id": "husnuz_zan_simple_30",
+      "type": "mainText",
+      "text": "birodarlari va opa-singillarining obro‘sini himoya qiladi;"
+    },
+    {
+      "id": "husnuz_zan_simple_31",
+      "type": "mainText",
+      "text": "Allohdan qalbini nohaq gumonlardan poklashini so‘raydi."
+    },
+    {
+      "id": "husnuz_zan_simple_32",
+      "type": "mainText",
+      "text": "Odamlar haqida yaxshi gumonda bo‘lish qalbni poklaydi va birodarlikni mustahkamlaydi."
+    },
+    {
+      "id": "husnuz_zan_simple_33",
+      "type": "mainText",
+      "text": "Doimiy shubhaparastlik esa, avvalo, insonning o‘z qalbini buzadi."
+    },
+    {
+      "id": "husnuz_zan_simple_34",
+      "type": "mainText",
+      "text": "Derazani tasavvur qiling."
+    },
+    {
+      "id": "husnuz_zan_simple_35",
+      "type": "mainText",
+      "text": "Agar oynasi toza bo‘lsa, tashqaridagi hamma narsa aniq ko‘rinadi."
+    },
+    {
+      "id": "husnuz_zan_simple_36",
+      "type": "mainText",
+      "text": "Ammo oyna chang bilan qoplangan bo‘lsa, hatto yaxshi inson ham shubhali ko‘rinishi mumkin."
+    },
+    {
+      "id": "husnuz_zan_simple_37",
+      "type": "mainText",
+      "text": "Qalbimiz ham xuddi shunday."
+    },
+    {
+      "id": "husnuz_zan_simple_38",
+      "type": "mainText",
+      "text": "Qalb shubhalardan pok bo‘lsa, biz odamlardagi yaxshilikni ko‘rishga harakat qilamiz."
+    },
+    {
+      "id": "husnuz_zan_simple_39",
+      "type": "mainText",
+      "text": "Agar qalb ishonchsizlik bilan to‘lsa, yaxshilik bor joyda ham yomonlikni ko‘ra boshlaymiz."
+    },
+    {
+      "id": "husnuz_zan_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "husnuz_zan_life_examples",
+      "type": "list",
+      "items": [
+        "Agar oynasi toza bo‘lsa, tashqaridagi hamma narsa aniq ko‘rinadi.",
+        "Ammo oyna chang bilan qoplangan bo‘lsa, hatto yaxshi inson ham shubhali ko‘rinishi mumkin.",
+        "Qalb shubhalardan pok bo‘lsa, biz odamlardagi yaxshilikni ko‘rishga harakat qilamiz."
+      ]
+    },
+    {
+      "id": "husnuz_zan_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "husnuz_zan_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Odamlar haqida darrov yomon o‘ylash xavfsizroq.\" Doimiy shubhaparastlik insonni himoya qilmaydi. Aksincha, u ishonchni buzadi va qalbni qattiqlashtiradi."
+    },
+    {
+      "id": "husnuz_zan_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Agar inson bir marta xato qilgan bo‘lsa, endi unga ishonib bo‘lmaydi.\" Har bir inson tavba qilishi, o‘zini tuzatishi va o‘zgarishi mumkin. Islom odamlarni o‘tmishdagi bitta xatosi bilan emas, adolat bilan baholashni o‘rgatadi."
+    },
+    {
+      "id": "husnuz_zan_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Har qanday mish-mish rost bo‘lishi mumkin.\" Mo‘min biror xabarga ishonishdan yoki uni boshqalarga yetkazishdan oldin uning to‘g‘riligini tekshirishi shart."
+    },
+    {
+      "id": "husnuz_zan_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Agar odamlarni ayblamasam, demak juda soddaman.\" Yaxshi gumon sodda bo‘lish degani emas. Islom bir vaqtning o‘zida oqilona, ehtiyotkor va adolatli bo‘lishni o‘rgatadi."
+    },
+    {
+      "id": "husnuz_zan_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "husnuz_zan_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men odamlar haqida shoshilib xulosa chiqarmaymanmi?",
+        "Ularning xatti-harakatlariga yaxshi izoh topishga harakat qilamanmi?",
+        "Biror xabarga ishonishdan oldin uni tekshiramanmi?",
+        "Mish-mish yoki asossiz gumonlarni tarqatmaymanmi?",
+        "Boshqalarga nisbatan qalbimni pok saqlashga intilamanmi?"
+      ]
+    },
+    {
+      "id": "husnuz_zan_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "husnuz_zan_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Agar biror kishining xatti-harakati sizga g‘alati tuyulsa, hukm chiqarishdan oldin hech bo‘lmaganda bitta yaxshi izoh topishga harakat qiling.",
+        "Biror inson haqida salbiy ma'lumotni uning to‘g‘riligiga ishonch hosil qilmaguningizcha boshqalarga aytmang.",
+        "Har kuni kechqurun ilovaga shoshma-shosharlik bilan hukm chiqarishdan tiyilganingiz, biror inson haqida yaxshi gumonda bo‘lganingiz yoki boshqa musulmonning obro‘sini himoya qilganingiz haqidagi bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "husnuz_zan_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "husnuz_zan_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Odamlar haqida yaxshi gumonda bo‘lish — bu ularning so‘zlari va amallarini, aksini ko‘rsatuvchi aniq dalil bo‘lmaguncha, eng yaxshi ma'noda tushunishga intilishdir.",
+        "Islom asossiz gumonlar va shoshilinch ayblovlar asosida munosabat qurishni man qiladi.",
+        "Yaxshi gumon o‘zaro ishonchni, birodarlikni va qalb xotirjamligini mustahkamlaydi.",
+        "Mo‘min ma'lumotni tekshiradi, mish-mishlardan uzoq turadi va birodarlari hamda opa-singillarining obro‘sini himoya qiladi.",
+        "Rasululloh ﷺ asossiz gumonlardan ogohlantirganlar, chunki ular adolatsizlik va munosabatlarning buzilishiga sabab bo‘ladi.",
+        "Inson Allohning roziligi uchun qalbini asossiz gumonlardan qanchalik poklasa, odamlar uchun yaxshi izoh izlashga odatlansa, adolatni saqlasa va tilini dalilsiz ayblovlardan tiyib yursa, uning qalbi shunchalik poklanadi, odamlar bilan munosabatlari mustahkamlanadi va u Allohning rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

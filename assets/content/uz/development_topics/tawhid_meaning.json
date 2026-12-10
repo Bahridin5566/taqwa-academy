@@ -1,0 +1,550 @@
+{
+  "lessonId": "topic_faith_tawhid_meaning",
+  "title": "Tavhid va uning ahamiyati",
+  "subtitle": "Tavhid — Islomning asosi va Allohning bandalariga nisbatan eng buyuk huquqi: faqat Unga ibodat qilish, Unga sherik qo‘shmasdan.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Anbiya 21:25; An-Nisa 4:48, 4:36",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 2856, 4477, 4497; Muslim 30, 86, 92",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "tawhid_meaning_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "tawhid_meaning_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "tawhid_meaning_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam yaxshi amallar qilishga harakat qiladi."
+    },
+    {
+      "id": "tawhid_meaning_why_3",
+      "type": "introduction",
+      "text": "U odamlarga yordam beradi, namoz o‘qiydi, ro‘za tutadi, sadaqa beradi va yaxshi hayot kechirishga intiladi."
+    },
+    {
+      "id": "tawhid_meaning_why_4",
+      "type": "introduction",
+      "text": "Ammo u kimga ibodat qilayotganini to‘liq anglamaydi, tavhidning haqiqiy ma'nosini bilmaydi va ba'zan imonining pokligiga zid bo‘lgan ishlarni qiladi."
+    },
+    {
+      "id": "tawhid_meaning_why_5",
+      "type": "introduction",
+      "text": "U yaxshi inson bo‘lishning o‘zi kifoya, deb o‘ylaydi."
+    },
+    {
+      "id": "tawhid_meaning_why_6",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning ibodati o‘z poydevorini yo‘qota boshlaydi va ayrim yaxshi amallari Alloh huzurida haqiqiy qiymatini yo‘qotishi mumkin."
+    },
+    {
+      "id": "tawhid_meaning_why_7",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham yaxshi amallar qiladi."
+    },
+    {
+      "id": "tawhid_meaning_why_8",
+      "type": "introduction",
+      "text": "Lekin eng avvalo u Parvardigorini to‘g‘ri tanishga harakat qiladi."
+    },
+    {
+      "id": "tawhid_meaning_why_9",
+      "type": "introduction",
+      "text": "U faqat Alloh butun borliqning Yaratguvchisi, Parvardigori va Hukmdori ekanini hamda faqat U ibodatga loyiq Zot ekanini biladi."
+    },
+    {
+      "id": "tawhid_meaning_why_10",
+      "type": "introduction",
+      "text": "U barcha namozlarini, duolarini, umidini, qo‘rquvini, muhabbatini, tavakkulini va iltijolarini faqat Allohga bag‘ishlaydi."
+    },
+    {
+      "id": "tawhid_meaning_why_11",
+      "type": "introduction",
+      "text": "U tavhid butun dinning poydevori ekanini tushunadi."
+    },
+    {
+      "id": "tawhid_meaning_why_12",
+      "type": "introduction",
+      "text": "Shuning uchun uning har bir ibodati ixlos va ong bilan bajariladi."
+    },
+    {
+      "id": "tawhid_meaning_why_13",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning imoni mustahkamlanadi, qalbi xotirjamlik topadi va ibodatlari haqiqiy qadr-qimmatga ega bo‘ladi."
+    },
+    {
+      "id": "tawhid_meaning_why_14",
+      "type": "introduction",
+      "text": "Bu ikki kishidan qaysi biri mustahkamroq asos ustida turibdi?"
+    },
+    {
+      "id": "tawhid_meaning_why_15",
+      "type": "introduction",
+      "text": "Qaysi birining amallari Allohga ko‘proq mahbub?"
+    },
+    {
+      "id": "tawhid_meaning_why_16",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "tawhid_meaning_why_17",
+      "type": "introduction",
+      "text": "Aynan tavhid Islomning asosi, imonning poydevori va Allohning bandalari ustidagi eng buyuk haqqidir."
+    },
+    {
+      "id": "tawhid_meaning_why_18",
+      "type": "introduction",
+      "text": "To‘g‘ri tavhidsiz hech bir din mavjud bo‘la olmaydi."
+    },
+    {
+      "id": "tawhid_meaning_why_19",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar o‘z da'vatlarini aynan tavhiddan boshlaganlar."
+    },
+    {
+      "id": "tawhid_meaning_why_20",
+      "type": "introduction",
+      "text": "Namoz, ro‘za, zakot va boshqa ibodatlardan oldin ular odamlarni faqat Allohga ibodat qilishga va har qanday shirkdan voz kechishga da'vat qilganlar."
+    },
+    {
+      "id": "tawhid_meaning_why_21",
+      "type": "introduction",
+      "text": "Shuning uchun har bir musulmon uchun eng muhim ilm — tavhid ilmidir."
+    },
+    {
+      "id": "tawhid_meaning_why_22",
+      "type": "introduction",
+      "text": "Aynan u inson hayotining ma'nosini belgilaydi."
+    },
+    {
+      "id": "tawhid_meaning_why_23",
+      "type": "introduction",
+      "text": "Bu haqiqat barcha payg‘ambarlarning hayotida yaqqol ko‘rinadi."
+    },
+    {
+      "id": "tawhid_meaning_why_24",
+      "type": "introduction",
+      "text": "Ularning har biri o‘z qavmiga bir xil asosiy da'vat bilan murojaat qilgan:"
+    },
+    {
+      "id": "tawhid_meaning_why_25",
+      "type": "introduction",
+      "text": "\"Faqat Allohga ibodat qiling. Sizlar uchun Undan boshqa haq ma'bud yo‘q.\""
+    },
+    {
+      "id": "tawhid_meaning_why_26",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni barcha ibodatlarini, umidini, qo‘rquvini, muhabbatini, tavakkulini, qurbonligini, duolarini va butun hayotini faqat Allohga bag‘ishlaydigan hamda Unga hech qanday sherik qo‘shmaydigan qilib tarbiyalaydi."
+    },
+    {
+      "id": "tawhid_meaning_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "tavhid nima ekanini va nima uchun u Islomning asosi ekanini;",
+        "nima uchun barcha payg‘ambarlar da'vatlarini tavhiddan boshlaganlarini;",
+        "tavhidning qanday turlari mavjudligini;",
+        "nima uchun Alloh tavhidsiz ibodatni qabul qilmasligini;",
+        "qanday qilib Allohning roziligi uchun tavhidingizni mustahkamlashni."
+      ]
+    },
+    {
+      "id": "tawhid_meaning_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "tawhid_meaning_main_1",
+      "type": "mainText",
+      "text": "Tavhid — bu faqat Alloh yagona Parvardigor, Yaratguvchi, Hukmdor va barcha ibodatlar, muhabbat, umid, qo‘rquv, tavakkul va itoat faqat Unga xos ekaniga qat'iy ishonish hamda Unga hech qanday sherik qo‘shmaslikdir."
+    },
+    {
+      "id": "tawhid_meaning_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "tawhid_meaning_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Sizdan oldin yuborgan har bir payg‘ambarga: \"Mendan boshqa haq ma'bud yo‘q. Bas, Menga ibodat qilinglar\", deb vahiy qilganmiz.\"\n\"Al-Anbiyo\" surasi, 21:25."
+    },
+    {
+      "id": "tawhid_meaning_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nBarcha payg‘ambarlarning asosiy da'vati faqat Allohga ibodat qilish bo‘lgan."
+    },
+    {
+      "id": "tawhid_meaning_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, Alloh O‘ziga shirk keltirilishini kechirmaydi, bundan boshqa gunohlarni esa O‘zi xohlagan kishiga kechiradi.\"\n\"An-Niso\" surasi, 4:48."
+    },
+    {
+      "id": "tawhid_meaning_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAgar inson tavba qilmay shirk ustida vafot etsa, shirk eng katta gunoh hisoblanadi."
+    },
+    {
+      "id": "tawhid_meaning_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Allohga ibodat qilinglar va Unga hech narsani sherik qilmanglar.\"\n\"An-Niso\" surasi, 4:36."
+    },
+    {
+      "id": "tawhid_meaning_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nFaqat Allohga ixlos bilan ibodat qilish har bir insonning eng asosiy burchidir."
+    },
+    {
+      "id": "tawhid_meaning_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "tawhid_meaning_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Muoz ibn Jabal رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Allohning bandalari ustidagi haqqi nima ekanini va bandalarning Alloh oldidagi haqqi nima ekanini bilasanmi?\"\nSo‘ng dedilar:\n\"Allohning bandalari ustidagi haqqi — faqat Unga ibodat qilishlari va Unga hech narsani sherik qilmasliklaridir. Bandalarning Alloh oldidagi haqqi esa — Unga shirk keltirmagan kishilarni azoblamasligidir.\"\nRivoyat qilganlar:\nImom Al-Buxoriy, \"Sahih\", hadis №2856.\nImom Muslim, \"Sahih\", hadis №30."
+    },
+    {
+      "id": "tawhid_meaning_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nAllohning inson ustidagi eng buyuk haqqi — faqat Unga ibodat qilish va Unga hech qanday sherik qo‘shmaslikdir."
+    },
+    {
+      "id": "tawhid_meaning_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه rivoyat qiladilar:\nU zot so‘radilar:\n\"Ey Allohning Rasuli! Alloh huzurida eng katta gunoh qaysi?\"\nRasululloh ﷺ javob berdilar:\n\"Seni yaratgan Zotga tengdosh qo‘shishing.\"\nRivoyat qilganlar:\nImom Al-Buxoriy, \"Sahih\", hadis №4477.\nImom Muslim, \"Sahih\", hadis №86."
+    },
+    {
+      "id": "tawhid_meaning_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nAlloh huzuridagi eng og‘ir gunoh — ibodatda Unga sherik qo‘shishdir."
+    },
+    {
+      "id": "tawhid_meaning_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "tawhid_meaning_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنه aytganlar:\n\"Faqat Allohga ibodat qiling va Unga hech kimni sherik qilmang.\"\nManba:\nBu barcha payg‘ambarlarning da'vati ma'nosiga berilgan sharh bo‘lib, Ibn Abbos رضي الله عنهning tafsirlarida keltirilgan."
+    },
+    {
+      "id": "tawhid_meaning_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar barcha ibodat turlari faqat Alloh uchun bo‘lishi kerakligini yaxshi tushunganlar. Allohdan boshqasiga qilingan har qanday ibodat tavhidga zid hisoblanadi."
+    },
+    {
+      "id": "tawhid_meaning_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه rivoyat qiladilar:\nU zot aytdilar:\n\"Kim Allohga Unga hech narsani sherik qilmagan holda yo‘liqsa, Jannatga kiradi. Kim Unga sherik qilgan holda yo‘liqsa, Do‘zaxga kiradi.\"\nRivoyat qilganlar:\nImom Al-Buxoriy, \"Sahih\", hadis №4497.\nImom Muslim, \"Sahih\", hadis №92."
+    },
+    {
+      "id": "tawhid_meaning_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nSof tavhid inson najotining eng buyuk sababidir. Shirk esa halokatning eng buyuk sababidir."
+    },
+    {
+      "id": "tawhid_meaning_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "tawhid_meaning_scholars_1",
+      "type": "mainText",
+      "text": "Shayxul Islom Ibn Taymiyya رحمه الله yozganlar:"
+    },
+    {
+      "id": "tawhid_meaning_scholars_2",
+      "type": "quote",
+      "text": "\"Tavhid dinning boshi ham, oxiri ham, uning zohiri ham, mohiyati hamdir.\""
+    },
+    {
+      "id": "tawhid_meaning_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Majmu' al-Fatawa\".*"
+    },
+    {
+      "id": "tawhid_meaning_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar butun din faqat Allohga ibodat qilish asosiga qurilganini ko‘rsatadi."
+    },
+    {
+      "id": "tawhid_meaning_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "tawhid_meaning_scholars_6",
+      "type": "quote",
+      "text": "\"Qalb uchun faqat Allohga ibodat qilishdan ko‘ra buyukroq baxt, farovonlik va xotirjamlik yo‘q.\""
+    },
+    {
+      "id": "tawhid_meaning_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Madarij As-Salikin\".*"
+    },
+    {
+      "id": "tawhid_meaning_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar qalbning haqiqiy osoyishtaligi faqat sof tavhid bilan bo‘lishini eslatadi."
+    },
+    {
+      "id": "tawhid_meaning_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "tawhid_meaning_simple_1",
+      "type": "mainText",
+      "text": "\"Tavhid\" so‘zi Allohni faqat O‘ziga xos bo‘lgan barcha narsada Yagona deb e'tiqod qilishni anglatadi."
+    },
+    {
+      "id": "tawhid_meaning_simple_2",
+      "type": "mainText",
+      "text": "Bu shunchaki Allohning mavjudligiga ishonish emas."
+    },
+    {
+      "id": "tawhid_meaning_simple_3",
+      "type": "mainText",
+      "text": "Hatto ko‘plab mushriklar ham Yaratguvchining mavjudligini tan olganlar."
+    },
+    {
+      "id": "tawhid_meaning_simple_4",
+      "type": "mainText",
+      "text": "Haqiqiy tavhid — faqat Allohga ibodat qilish va ibodatning hech bir turini Undan boshqasiga bag‘ishlamaslikdir."
+    },
+    {
+      "id": "tawhid_meaning_simple_5",
+      "type": "mainText",
+      "text": "Barcha ibodat turlari faqat Allohga xosdir."
+    },
+    {
+      "id": "tawhid_meaning_simple_6",
+      "type": "mainText",
+      "text": "Bunga namoz, duo, qurbonlik, tavakkul, umid, qo‘rquv, muhabbat, nazr va boshqa barcha ibodatlar kiradi."
+    },
+    {
+      "id": "tawhid_meaning_simple_7",
+      "type": "mainText",
+      "text": "Tavhid uchta buyuk bo‘limni o‘z ichiga oladi:"
+    },
+    {
+      "id": "tawhid_meaning_simple_8",
+      "type": "mainText",
+      "text": "Allohni butun borliqning yagona Parvardigori va Yaratguvchisi deb e'tirof etish;"
+    },
+    {
+      "id": "tawhid_meaning_simple_9",
+      "type": "mainText",
+      "text": "faqat Alloh ibodatga loyiq Zot ekanini e'tirof etish;"
+    },
+    {
+      "id": "tawhid_meaning_simple_10",
+      "type": "mainText",
+      "text": "Allohning go‘zal ismlari va mukammal sifatlarini Qur'on va sahih Sunnatda qanday kelgan bo‘lsa, shunday tasdiqlash, ularni o‘zgartirmaslik, inkor qilmaslik, maxluqotga o‘xshatmaslik va ularning qandayligini tasavvur qilishga urinmaslik."
+    },
+    {
+      "id": "tawhid_meaning_simple_11",
+      "type": "mainText",
+      "text": "Tavhidning aksi shirkdir — ya'ni Allohga sherik qo‘shish."
+    },
+    {
+      "id": "tawhid_meaning_simple_12",
+      "type": "mainText",
+      "text": "Shirk eng katta gunohdir."
+    },
+    {
+      "id": "tawhid_meaning_simple_13",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "tawhid_meaning_simple_14",
+      "type": "mainText",
+      "text": "faqat Allohga ibodat qiladi;"
+    },
+    {
+      "id": "tawhid_meaning_simple_15",
+      "type": "mainText",
+      "text": "eng avvalo faqat Allohdan yordam so‘raydi;"
+    },
+    {
+      "id": "tawhid_meaning_simple_16",
+      "type": "mainText",
+      "text": "faqat Allohga tavakkul qiladi;"
+    },
+    {
+      "id": "tawhid_meaning_simple_17",
+      "type": "mainText",
+      "text": "eng ko‘p Allohdan qo‘rqadi;"
+    },
+    {
+      "id": "tawhid_meaning_simple_18",
+      "type": "mainText",
+      "text": "eng ko‘p Allohni sevadi;"
+    },
+    {
+      "id": "tawhid_meaning_simple_19",
+      "type": "mainText",
+      "text": "imonining pokligini saqlashga harakat qiladi."
+    },
+    {
+      "id": "tawhid_meaning_simple_20",
+      "type": "mainText",
+      "text": "Boshqa barcha ibodatlar faqat ixlosli tavhid asosida bo‘lgandagina haqiqiy qiymatga ega bo‘ladi."
+    },
+    {
+      "id": "tawhid_meaning_simple_21",
+      "type": "mainText",
+      "text": "Katta bir daraxtni tasavvur qiling."
+    },
+    {
+      "id": "tawhid_meaning_simple_22",
+      "type": "mainText",
+      "text": "Agar uning ildizi mustahkam bo‘lsa, daraxt o‘sadi, meva beradi va kuchli shamollarga bardosh beradi."
+    },
+    {
+      "id": "tawhid_meaning_simple_23",
+      "type": "mainText",
+      "text": "Ammo ildizi chirigan bo‘lsa, eng chiroyli barglar ham uni saqlab qola olmaydi."
+    },
+    {
+      "id": "tawhid_meaning_simple_24",
+      "type": "mainText",
+      "text": "Tavhid xuddi shu ildizga o‘xshaydi."
+    },
+    {
+      "id": "tawhid_meaning_simple_25",
+      "type": "mainText",
+      "text": "Insonning barcha yaxshi amallari esa uning shoxlari va mevalaridir."
+    },
+    {
+      "id": "tawhid_meaning_simple_26",
+      "type": "mainText",
+      "text": "Tavhid qanchalik mustahkam bo‘lsa, musulmonning butun hayoti ham shunchalik mustahkam bo‘ladi."
+    },
+    {
+      "id": "tawhid_meaning_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "tawhid_meaning_life_examples",
+      "type": "list",
+      "items": [
+        "Agar uning ildizi mustahkam bo‘lsa, daraxt o‘sadi, meva beradi va kuchli shamollarga bardosh beradi.",
+        "Ammo ildizi chirigan bo‘lsa, eng chiroyli barglar ham uni saqlab qola olmaydi.",
+        "Insonning barcha yaxshi amallari esa uning shoxlari va mevalaridir."
+      ]
+    },
+    {
+      "id": "tawhid_meaning_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "tawhid_meaning_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Asosiysi yaxshi inson bo‘lish, tavhid ilmi unchalik muhim emas.\" Barcha payg‘ambarlar da'vatlarini aynan tavhiddan boshlaganlar. To‘g‘ri e'tiqodsiz hatto eng katta yaxshi amallar ham o‘z poydevorini yo‘qotadi."
+    },
+    {
+      "id": "tawhid_meaning_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Allohning borligini tan olishning o‘zi kifoya.\" Rasululloh ﷺ zamonidagi mushriklar ham Alloh Yaratguvchi ekanini tan olganlar. Haqiqiy tavhid faqat Allohning borligini tan olish emas, balki faqat Unga ibodat qilishdir."
+    },
+    {
+      "id": "tawhid_meaning_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Niyat yaxshi bo‘lsa, Allohdan boshqasiga ham duo qilish mumkin.\" Barcha ibodat turlari, jumladan duo ham, faqat Allohga xosdir. Yaxshi niyat tavhidga zid bo‘lgan amalni joiz qilib qo‘ymaydi."
+    },
+    {
+      "id": "tawhid_meaning_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Tavhid faqat olimlar uchun kerak.\" Har bir musulmon tavhidning asoslarini bilishi shart. Chunki uning butun imoni va ibodati aynan shu asosga quriladi."
+    },
+    {
+      "id": "tawhid_meaning_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "tawhid_meaning_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men faqat Allohga ibodat qilamanmi?",
+        "Duo, umid, qo‘rquv va tavakkulimni faqat Allohga bog‘laymanmi?",
+        "Imonimni mustahkamlash uchun tavhidni o‘rganamanmi?",
+        "Shirkka olib boradigan barcha narsalardan uzoq turamanmi?",
+        "Tavhid barcha yaxshi amallarimning asosi ekanini anglaymanmi?"
+      ]
+    },
+    {
+      "id": "tawhid_meaning_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "tawhid_meaning_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "\"La ilaha illalloh\" kalimasini ma'nosini chuqur tafakkur qilgan holda takrorlang.",
+        "Barcha duolaringizda, iltijolaringizda va tavakkulingizda ongli ravishda faqat Allohga yuzlaning.",
+        "Har kuni kechqurun ilovaga Allohga bo‘lgan tavakkulingizni mustahkamlagan, faqat Uning uchun biror ibodat qilgan yoki tavhid haqida yangi bilim olgan bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "tawhid_meaning_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "tawhid_meaning_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Tavhid Islomning asosi va Allohning bandalari ustidagi eng buyuk haqqidir.",
+        "Barcha payg‘ambarlar da'vatlarini faqat Allohga ibodat qilish va har qanday shirkni tark etishdan boshlaganlar.",
+        "Barcha ibodat turlari faqat Allohga xosdir.",
+        "Sof tavhid barcha boshqa ibodatlarning qabul qilinish shartidir.",
+        "Rasululloh ﷺ faqat Allohga ibodat qilish va Unga hech narsani sherik qilmaslik Allohning inson ustidagi eng buyuk haqqi ekanini bayon qilganlar.",
+        "Inson Parvardigorini qanchalik chuqurroq tanisa, tavhidini pok saqlasa, barcha ibodatini, muhabbatini, umidini, qo‘rquvini va tavakkulini faqat Allohga bag‘ishlasa hamda imonini har qanday shirkdan asrasa, uning imoni shunchalik mustahkam bo‘ladi, yaxshi amallari shunchalik qadrli bo‘ladi va u Allohning rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

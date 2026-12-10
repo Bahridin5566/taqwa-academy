@@ -1,0 +1,15 @@
+{
+  "id": "straighten_rows",
+  "status": "available",
+  "source": "Сахих Муслим, хадис о выравнивании рядов",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "سَوُّوا صُفُوفَكُمْ، فَإِنَّ تَسْوِيَةَ الصُّفُوفِ مِنْ تَمَامِ الصَّلَاةِ",
+      "transliteration": "Sawwū ṣufūfakum, fa-inna taswiyataṣ-ṣufūfi min tamāmiṣ-ṣalāh.",
+      "translation": "Выравнивайте ваши ряды, ведь выравнивание рядов относится к полноте намаза.",
+      "kind": "instruction"
+    }
+  ],
+  "notes": "Наставление перед коллективным намазом, а не отдельная мольба."
+}

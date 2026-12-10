@@ -1,0 +1,655 @@
+{
+  "lessonId": "topic_faith_signs_contemplation",
+  "title": "Reflecting on the Signs of Allah",
+  "subtitle": "Reflecting on the signs of Allah is careful observation of His creation and actions, which leads a person to recognize Allah's greatness, strengthen faith, and grow in gratitude.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Ali 'Imran 3:190; Adh-Dhariyat 51:20-21",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 183, 1042; Muslim 763",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; Ibn Kathir",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_signs_contemplation_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "faith_signs_contemplation_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "faith_signs_contemplation_why_2",
+      "type": "introduction",
+      "text": "Both of them see the sky, the sun, the rain, the mountains, and the changing seasons."
+    },
+    {
+      "id": "faith_signs_contemplation_why_3",
+      "type": "introduction",
+      "text": "Both observe the structure of their own bodies and the events of their lives."
+    },
+    {
+      "id": "faith_signs_contemplation_why_4",
+      "type": "introduction",
+      "text": "However, the first person regards all of this as ordinary."
+    },
+    {
+      "id": "faith_signs_contemplation_why_5",
+      "type": "introduction",
+      "text": "He sees created things but rarely remembers the Creator."
+    },
+    {
+      "id": "faith_signs_contemplation_why_6",
+      "type": "introduction",
+      "text": "He benefits from blessings but does not think about who granted them."
+    },
+    {
+      "id": "faith_signs_contemplation_why_7",
+      "type": "introduction",
+      "text": "As a result, what he sees has little effect on his heart."
+    },
+    {
+      "id": "faith_signs_contemplation_why_8",
+      "type": "introduction",
+      "text": "The second person looks at the world attentively."
+    },
+    {
+      "id": "faith_signs_contemplation_why_9",
+      "type": "introduction",
+      "text": "The order of the heavens reminds him of the power of Allah."
+    },
+    {
+      "id": "faith_signs_contemplation_why_10",
+      "type": "introduction",
+      "text": "Rain reminds him of the mercy of Allah."
+    },
+    {
+      "id": "faith_signs_contemplation_why_11",
+      "type": "introduction",
+      "text": "His own weakness makes him realize how greatly he needs his Lord."
+    },
+    {
+      "id": "faith_signs_contemplation_why_12",
+      "type": "introduction",
+      "text": "Every sign increases his gratitude, humility, and faith."
+    },
+    {
+      "id": "faith_signs_contemplation_why_13",
+      "type": "introduction",
+      "text": "Which of these two people knows his Lord better?"
+    },
+    {
+      "id": "faith_signs_contemplation_why_14",
+      "type": "introduction",
+      "text": "Which one is more grateful to Allah?"
+    },
+    {
+      "id": "faith_signs_contemplation_why_15",
+      "type": "introduction",
+      "text": "Which one finds guidance for his heart in the world around him?"
+    },
+    {
+      "id": "faith_signs_contemplation_why_16",
+      "type": "introduction",
+      "text": "The answer is clear."
+    },
+    {
+      "id": "faith_signs_contemplation_why_17",
+      "type": "introduction",
+      "text": "Reflecting on the signs of Allah means carefully observing His creation and His actions in a way that leads a person to recognize the greatness of Allah, strengthen faith, and become grateful to Him."
+    },
+    {
+      "id": "faith_signs_contemplation_why_18",
+      "type": "introduction",
+      "text": "Allah did not create the universe without purpose."
+    },
+    {
+      "id": "faith_signs_contemplation_why_19",
+      "type": "introduction",
+      "text": "The heavens and the earth are filled with His signs."
+    },
+    {
+      "id": "faith_signs_contemplation_why_20",
+      "type": "introduction",
+      "text": "They point to the wisdom, power, knowledge, and mercy of the Creator."
+    },
+    {
+      "id": "faith_signs_contemplation_why_21",
+      "type": "introduction",
+      "text": "However, merely seeing a sign with the eyes is not enough."
+    },
+    {
+      "id": "faith_signs_contemplation_why_22",
+      "type": "introduction",
+      "text": "A person should try to understand what that sign points to."
+    },
+    {
+      "id": "faith_signs_contemplation_why_23",
+      "type": "introduction",
+      "text": "A believer does not reflect out of empty curiosity."
+    },
+    {
+      "id": "faith_signs_contemplation_why_24",
+      "type": "introduction",
+      "text": "He reflects in order to know Allah better."
+    },
+    {
+      "id": "faith_signs_contemplation_why_25",
+      "type": "introduction",
+      "text": "To recognize His mercy."
+    },
+    {
+      "id": "faith_signs_contemplation_why_26",
+      "type": "introduction",
+      "text": "To strengthen certainty."
+    },
+    {
+      "id": "faith_signs_contemplation_why_27",
+      "type": "introduction",
+      "text": "To improve his life."
+    },
+    {
+      "id": "faith_signs_contemplation_why_28",
+      "type": "introduction",
+      "text": "The Messenger of Allah ﷺ taught people to see the signs of Allah in natural events and not to connect them with superstition."
+    },
+    {
+      "id": "faith_signs_contemplation_why_29",
+      "type": "introduction",
+      "text": "The prophets عليهم السلام drew people’s attention to the heavens, the earth, the human being, and the history of earlier nations."
+    },
+    {
+      "id": "faith_signs_contemplation_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this lesson, you will understand:",
+      "items": [
+        "what it means to reflect on the signs of Allah;",
+        "which signs surround a person every day;",
+        "how reflection strengthens faith;",
+        "how beneficial reflection differs from careless observation;",
+        "how ordinary events can become reminders of Allah."
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "faith_signs_contemplation_main_1",
+      "type": "mainText",
+      "text": "Reflecting on the signs of Allah is a path that leads a person from observing creation to recognizing the Creator. It strengthens belief in the wisdom, power, and mercy of Allah and encourages conscious worship."
+    },
+    {
+      "id": "faith_signs_contemplation_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "faith_signs_contemplation_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for people of understanding.”\nSurah Ali ‘Imran, 3:190."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_1_explanation",
+      "type": "mainText",
+      "text": "What Do We Learn from This Verse?\n\nAllah calls people of understanding not merely to look at the world around them, but to reflect on its creation and order. The perfect system of creation points to the greatness, wisdom, and power of the Creator."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“And on the earth are signs for those of sure faith.”\nSurah Adh-Dhariyat, 51:20."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_2_explanation",
+      "type": "mainText",
+      "text": "What Do We Learn from This Verse?\n\nThe signs of Allah are not found only in the distant heavens. The earth upon which a person walks every day is also filled with signs of the wisdom and mercy of Allah."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“And also in yourselves. Will you not then see?”\nSurah Adh-Dhariyat, 51:21."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_3_explanation",
+      "type": "mainText",
+      "text": "What Do We Learn from This Verse?\n\nThe human being himself is one of the greatest signs of Allah. The structure of the body, the mind, emotions, and life should lead a person to recognize the power of the Creator and become grateful to Him."
+    },
+    {
+      "id": "faith_signs_contemplation_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Abbas رضي الله عنهما\nHe reported that the Messenger of Allah ﷺ woke during the night, looked toward the sky, and recited the final verses of Surah Ali ‘Imran, beginning with the words:\n“Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for people of understanding.”\nThen he performed ablution and stood for the night prayer.\nNarrated by:\nImam al-Bukhari, Sahih, hadith no. 183;\nImam Muslim, Sahih, hadith no. 763."
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What Do We Learn from This Hadith?\n\nThe Messenger of Allah ﷺ connected reflection on creation with recitation of the Qur’an and worship. True reflection does not end with thought alone. It brings a person closer to Allah and encourages worship."
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Umar رضي الله عنهما\nThe Messenger of Allah ﷺ said:\n“The sun and the moon are two signs among the signs of Allah. They do not eclipse because of the death or birth of anyone. When you see this, perform the prayer.”\nNarrated by:\nImam al-Bukhari, Sahih, hadith no. 1042."
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What Do We Learn from This Hadith?\n\nThe Messenger of Allah ﷺ rejected superstitious explanations of natural events. He ﷺ taught Muslims to see such events as signs of Allah, remember their Lord, and turn to Him through worship."
+    },
+    {
+      "id": "faith_signs_contemplation_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "faith_signs_contemplation_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Abbas رضي الله عنهما\nHe said:\n“Whoever reflects upon the creation of Allah will come to recognize His greatness.”\nStatements carrying this meaning have been mentioned in books of tafsir and reports from the early generations."
+    },
+    {
+      "id": "faith_signs_contemplation_companion_1_explanation",
+      "type": "mainText",
+      "text": "What Do We Learn from This?\n\nThe Companions of the Messenger of Allah ﷺ did not view the world around them as a collection of meaningless or accidental events. Created things led them to know Allah better and strengthened their faith in Him."
+    },
+    {
+      "id": "faith_signs_contemplation_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas‘ud رضي الله عنه\nHe said:\n“There is no complete benefit in reciting the Qur’an without reflection, just as there is no complete benefit in worship without understanding.”\nStatements carrying this meaning have been transmitted in the works of early Muslim scholars."
+    },
+    {
+      "id": "faith_signs_contemplation_companion_2_explanation",
+      "type": "mainText",
+      "text": "What Do We Learn from This?\n\nReflection held an important place in the life of a Muslim. A person should reflect upon both the verses of the Qur’an and the signs of Allah found in creation. This reflection transforms knowledge into living faith and allows it to affect the heart."
+    },
+    {
+      "id": "faith_signs_contemplation_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn al-Qayyim رحمه الله explained that reflection is among the means through which the heart comes to life."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_2",
+      "type": "mainText",
+      "text": "By reflecting on creation, a person recognizes the wisdom of Allah and grows in love for Him."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Miftah Dar as-Sa‘adah.*"
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_4",
+      "type": "mainText",
+      "text": "This explanation shows that reflection is not merely an activity of the mind."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_5",
+      "type": "mainText",
+      "text": "It is an act of worship performed by the heart that strengthens faith and increases love for Allah."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_6",
+      "type": "mainText",
+      "text": "When explaining the verse about the creation of the heavens and the earth, Imam Ibn Kathir رحمه الله stated that these verses encourage people to reflect upon what Allah has created."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_7",
+      "type": "mainText",
+      "text": "Creation contains clear evidence of His power, wisdom, and oneness."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_8",
+      "type": "importantNote",
+      "text": "Source: *Tafsir Ibn Kathir*, commentary on Surah Ali ‘Imran, verse 190."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_9",
+      "type": "mainText",
+      "text": "True reflection leads a person to acknowledge the greatness of Allah."
+    },
+    {
+      "id": "faith_signs_contemplation_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_1",
+      "type": "mainText",
+      "text": "The word “sign” refers to something that guides a person toward understanding a greater truth."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_2",
+      "type": "mainText",
+      "text": "The signs of Allah are of two kinds."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_3",
+      "type": "mainText",
+      "text": "The first kind is the verses of the Qur’an."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_4",
+      "type": "mainText",
+      "text": "They are the words of Allah that guide people and explain the truth."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_5",
+      "type": "mainText",
+      "text": "The second kind is the signs found in creation."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_6",
+      "type": "mainText",
+      "text": "These include:"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_7",
+      "type": "mainText",
+      "text": "the heavens and the earth;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_8",
+      "type": "mainText",
+      "text": "the sun, the moon, and the stars;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_9",
+      "type": "mainText",
+      "text": "the alternation of night and day;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_10",
+      "type": "mainText",
+      "text": "rain and the revival of dead land;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_11",
+      "type": "mainText",
+      "text": "mountains, seas, plants, and animals;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_12",
+      "type": "mainText",
+      "text": "the structure of the human body;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_13",
+      "type": "mainText",
+      "text": "birth, life, old age, and death;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_14",
+      "type": "mainText",
+      "text": "events of history;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_15",
+      "type": "mainText",
+      "text": "blessings and trials in a person’s life."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_16",
+      "type": "mainText",
+      "text": "Beneficial reflection is not limited to being amazed."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_17",
+      "type": "mainText",
+      "text": "A person asks himself:"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_18",
+      "type": "mainText",
+      "text": "Who created this?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_19",
+      "type": "mainText",
+      "text": "What wisdom does this point to?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_20",
+      "type": "mainText",
+      "text": "What mercy of Allah can I see here?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_21",
+      "type": "mainText",
+      "text": "What lesson should this teach me?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_22",
+      "type": "mainText",
+      "text": "For example, the order of the universe points to the perfect knowledge of Allah."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_23",
+      "type": "mainText",
+      "text": "The revival of dry land reminds a person of resurrection after death."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_24",
+      "type": "mainText",
+      "text": "The weakness of the human body shows how much a person needs his Lord."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_25",
+      "type": "mainText",
+      "text": "The variety of creation points to the limitless wisdom of Allah."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_26",
+      "type": "mainText",
+      "text": "Such reflection:"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_27",
+      "type": "mainText",
+      "text": "strengthens certainty;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_28",
+      "type": "mainText",
+      "text": "increases gratitude;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_29",
+      "type": "mainText",
+      "text": "develops humility;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_30",
+      "type": "mainText",
+      "text": "helps a person endure trials;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_31",
+      "type": "mainText",
+      "text": "protects a person from heedlessness;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_32",
+      "type": "mainText",
+      "text": "encourages worship."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_33",
+      "type": "mainText",
+      "text": "Imagine that you see a watch."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_34",
+      "type": "mainText",
+      "text": "As soon as you observe its complex mechanism, you understand that it was made by a skilled craftsman."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_35",
+      "type": "mainText",
+      "text": "No reasonable person would claim that the watch appeared by itself."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_36",
+      "type": "mainText",
+      "text": "Now consider the human eye."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_37",
+      "type": "mainText",
+      "text": "It is far more complex than any watch."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_38",
+      "type": "mainText",
+      "text": "Consider the heart."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_39",
+      "type": "mainText",
+      "text": "Consider the brain."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_40",
+      "type": "mainText",
+      "text": "Consider the alternation of night and day."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_41",
+      "type": "mainText",
+      "text": "Consider the millions of stars."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_42",
+      "type": "mainText",
+      "text": "Could all of this have appeared by itself without a Creator?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_43",
+      "type": "mainText",
+      "text": "The more a believer reflects upon the creation of Allah, the stronger his certainty in the existence, power, and wisdom of Allah becomes."
+    },
+    {
+      "id": "faith_signs_contemplation_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "faith_signs_contemplation_life_examples",
+      "type": "list",
+      "items": [
+        "As soon as you observe its complex mechanism, you understand that it was made by a skilled craftsman.",
+        "No reasonable person would claim that the watch appeared by itself.",
+        "The more a believer reflects upon the creation of Allah, the stronger his certainty in the existence, power, and wisdom of Allah becomes."
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: “Reflection is only for scholars.” No. Allah calls all people to reflect. Every Muslim can think about the sky, rain, mountains, the human body, and the blessings of Allah."
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: “It is enough simply to enjoy nature.” No. Observing nature becomes an act of worship when it leads a person to remember Allah and become grateful to Him."
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: “Everything happens by chance.” No. A believer knows that everything occurs by the decree and wisdom of Allah. Even trials contain lessons and benefits that a person may not immediately recognize."
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: “Reflection has no connection to worship.” No. True reflection strengthens worship. It encourages a person to pray, make du‘a, remember Allah, express gratitude, and stay away from sin."
+    },
+    {
+      "id": "faith_signs_contemplation_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "faith_signs_contemplation_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Answer these questions honestly:",
+      "items": [
+        "Do I notice the signs of Allah around me?",
+        "Do I regularly reflect upon the things I see every day?",
+        "Do the events of my life bring me closer to Allah?",
+        "Do I become more grateful when I recognize the blessings of Allah?",
+        "Has reflection contributed to the strengthening of my faith?"
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "faith_signs_contemplation_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Complete these three actions every day:",
+      "items": [
+        "Choose one sign of Allah around you, such as the sky, a tree, rain, your body, or the rising sun. Spend a few minutes reflecting on how it points to the power, wisdom, or mercy of Allah.",
+        "Read one verse of the Qur’an about the creation of Allah. Think about how it relates to something you observed that day.",
+        "Each evening, write in the application one sign of Allah that you noticed during the day and the lesson you learned from it."
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "faith_signs_contemplation_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember the main points:",
+      "items": [
+        "The entire world around us is filled with the signs of Allah.",
+        "Reflecting upon these signs strengthens faith and brings a person closer to his Lord.",
+        "True reflection leads to gratitude, humility, and worship.",
+        "The prophets عليهم السلام, the Companions of the Messenger of Allah ﷺ, and the scholars encouraged people to reflect upon the creation of Allah.",
+        "A believer sees the signs of Allah not only in nature but also in the events of his own life.",
+        "The more sincerely a person reflects upon the signs of Allah, the stronger his faith becomes, the greater his love for Allah grows, and the more conscious his worship becomes."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_spiritual_laziness",
+  "title": "Ibodatdagi sustlikni qanday yengish kerak",
+  "subtitle": "Quvvat pasayishi tartibsizlik, gunoh, ortiqcha yuk, kasallik yoki tushkunlikdan kelishi mumkin. Har bir charchagan insonni munofiq deb bo‘lmaydi. Rasululloh ﷺ ojizlik va dangasalikdan Allohga panoh so‘raganlar (Sahih al-Buxoriy, №6369).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_spiritual_laziness_1",
+      "type": "introduction",
+      "text": "Quvvat pasayishi tartibsizlik, gunoh, ortiqcha yuk, kasallik yoki tushkunlikdan kelishi mumkin. Har bir charchagan insonni munofiq deb bo‘lmaydi. Rasululloh ﷺ ojizlik va dangasalikdan Allohga panoh so‘raganlar (Sahih al-Buxoriy, №6369)."
+    },
+    {
+      "id": "worship_spiritual_laziness_2",
+      "type": "mainText",
+      "text": "Farzlar, uyqu va sog‘liqdan boshlang; bitta chalg‘ituvchi omilni kamaytiring; ibodatni barqaror vaqtga bog‘lang. Uzoq davom etadigan ruhiy alomatlarni mutaxassis bilan muhokama qiling."
+    }
+  ]
+}

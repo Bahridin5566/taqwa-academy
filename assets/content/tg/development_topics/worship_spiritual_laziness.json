@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_spiritual_laziness",
+  "title": "Бо сустӣ дар ибодат чӣ гуна мубориза барем",
+  "subtitle": "Кам шудани нерӯ метавонад аз бетартибӣ, гуноҳ, бори зиёдатӣ, беморӣ ё афсурдагӣ бошад. Ҳар шахси хастаро мунофиқ номидан мумкин нест. Расули Худо ﷺ аз нотавонӣ ва танбалӣ ба Аллоҳ паноҳ мебурданд (Саҳеҳ Бухорӣ, №6369).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_spiritual_laziness_1",
+      "type": "introduction",
+      "text": "Кам шудани нерӯ метавонад аз бетартибӣ, гуноҳ, бори зиёдатӣ, беморӣ ё афсурдагӣ бошад. Ҳар шахси хастаро мунофиқ номидан мумкин нест. Расули Худо ﷺ аз нотавонӣ ва танбалӣ ба Аллоҳ паноҳ мебурданд (Саҳеҳ Бухорӣ, №6369)."
+    },
+    {
+      "id": "worship_spiritual_laziness_2",
+      "type": "mainText",
+      "text": "Аз фарз, хоб ва саломатӣ оғоз кунед; як омили парешонкунандаро кам намоед; ибодатро ба вақти устувор пайвандед. Нишонаҳои давомдори равониро бо мутахассис баррасӣ кунед."
+    }
+  ]
+}

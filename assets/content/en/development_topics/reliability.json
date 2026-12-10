@@ -1,0 +1,520 @@
+{
+  "lessonId": "topic_character_reliability",
+  "title": "Trustworthiness",
+  "subtitle": "Trustworthiness means faithfully guarding everything entrusted by Allah and people.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Nisa 4:58; Al-Anfal 8:27; Al-Ahzab 33:72",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sunan Abu Dawud; Sunan at-Tirmidhi; Musnad Ahmad; Shu'ab al-Iman",
+      "reference": "Abu Dawud 3534; At-Tirmidhi 1264; Ahmad 12383",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "reliability_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "reliability_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "reliability_why_2",
+      "type": "introduction",
+      "text": "One can be trusted with money, important documents, a valuable responsibility, or even a family secret."
+    },
+    {
+      "id": "reliability_why_3",
+      "type": "introduction",
+      "text": "He never deceives, never misuses what belongs to others, and never betrays the trust placed in him."
+    },
+    {
+      "id": "reliability_why_4",
+      "type": "introduction",
+      "text": "The other person frequently breaks people's trust."
+    },
+    {
+      "id": "reliability_why_5",
+      "type": "introduction",
+      "text": "Even a small responsibility is difficult to entrust to him because no one is confident that he will carry it out honestly."
+    },
+    {
+      "id": "reliability_why_6",
+      "type": "introduction",
+      "text": "Which one will people trust?"
+    },
+    {
+      "id": "reliability_why_7",
+      "type": "introduction",
+      "text": "Which one is beloved to Allah?"
+    },
+    {
+      "id": "reliability_why_8",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "reliability_why_9",
+      "type": "introduction",
+      "text": "Trustworthiness is one of the most important qualities of a Muslim."
+    },
+    {
+      "id": "reliability_why_10",
+      "type": "introduction",
+      "text": "Trust between people, strong families, successful businesses, and healthy societies are all built upon it."
+    },
+    {
+      "id": "reliability_why_11",
+      "type": "introduction",
+      "text": "Without trustworthiness, friendship, cooperation, and mutual respect cannot survive."
+    },
+    {
+      "id": "reliability_why_12",
+      "type": "introduction",
+      "text": "All of the Prophets were known for their perfect trustworthiness."
+    },
+    {
+      "id": "reliability_why_13",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "reliability_why_14",
+      "type": "introduction",
+      "text": "Even before Prophethood, the people of Makkah called him Al-Amin — \"The Trustworthy.\""
+    },
+    {
+      "id": "reliability_why_15",
+      "type": "introduction",
+      "text": "Even his enemies entrusted him with their valuables because they knew he would never betray anything placed in his care."
+    },
+    {
+      "id": "reliability_why_16",
+      "type": "introduction",
+      "text": "That is why Islam teaches that trustworthiness is not merely a good character trait."
+    },
+    {
+      "id": "reliability_why_17",
+      "type": "introduction",
+      "text": "It is a responsibility before Allah."
+    },
+    {
+      "id": "reliability_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what trustworthiness means in Islam;",
+        "why safeguarding what has been entrusted to us is an obligation upon every Muslim;",
+        "the different forms of amanah (trust);",
+        "why betraying trust is considered one of the gravest sins;",
+        "how to develop the quality of true trustworthiness."
+      ]
+    },
+    {
+      "id": "reliability_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "reliability_main_1",
+      "type": "mainText",
+      "text": "Trustworthiness is the quality of faithfully safeguarding everything entrusted to a person by Allah and by people, fulfilling one's responsibilities with honesty, and never knowingly betraying the trust placed in him. Trustworthiness is one of the greatest signs of true faith and noble character."
+    },
+    {
+      "id": "reliability_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "reliability_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, Allah commands you to return trusts to their rightful owners...\"\nSurah An-Nisa', 4:58."
+    },
+    {
+      "id": "reliability_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah commands us to faithfully return everything entrusted to us. This includes property, responsibilities, positions of authority, and every other form of amanah."
+    },
+    {
+      "id": "reliability_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! Do not betray Allah and the Messenger, nor knowingly betray the trusts entrusted to you.\"\nSurah Al-Anfal, 8:27."
+    },
+    {
+      "id": "reliability_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nBetraying a trust is a serious sin. A believer must carefully avoid every form of betrayal."
+    },
+    {
+      "id": "reliability_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, We offered the Trust to the heavens, the earth, and the mountains, but they refused to bear it and feared it. Yet man undertook it...\"\nSurah Al-Ahzab, 33:72."
+    },
+    {
+      "id": "reliability_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah illustrates the immense responsibility that has been placed upon humanity. Every person is accountable for everything that Allah has entrusted to him."
+    },
+    {
+      "id": "reliability_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "reliability_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Return the trust to the one who entrusted it to you, and do not betray the one who betrayed you.\"\nNarrated by:\nImam Abu Dawud, Sunan, Hadith No. 3534.\nImam At-Tirmidhi, Sunan, Hadith No. 1264."
+    },
+    {
+      "id": "reliability_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nA Muslim must remain honest and trustworthy regardless of how others behave. Even if someone has betrayed us, we are never permitted to respond by betraying a trust ourselves."
+    },
+    {
+      "id": "reliability_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Anas ibn Malik رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"The one who is not trustworthy does not possess complete faith, and the one who does not honor his covenants does not possess complete religion.\"\nNarrated by:\nImam Ahmad, Musnad, Hadith No. 12383.\nAl-Bayhaqi, Shu'ab Al-Iman."
+    },
+    {
+      "id": "reliability_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nTrustworthiness is so important that the Messenger of Allah ﷺ directly connected it to the completeness of a person's faith. The more trustworthy a person becomes, the stronger his faith is reflected, and the greater the confidence that people place in him."
+    },
+    {
+      "id": "reliability_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "reliability_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Khattab رضي الله عنه said:\n\"When a person is trustworthy, his faith becomes stronger. But when he betrays a trust, he weakens his religion.\"\nSource:\nThis well-known statement of Umar رضي الله عنه is recorded in books on Islamic ethics and early collections of narrations from the Companions."
+    },
+    {
+      "id": "reliability_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that trustworthiness is not merely a good moral quality. It is a sign of the strength of a person's faith and his consciousness of Allah."
+    },
+    {
+      "id": "reliability_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"Amanah is not limited to wealth alone. Every person is responsible for everything that has been entrusted to him.\"\nSource:\nThis well-known statement of Ibn Mas'ud رضي الله عنه is recorded in early collections of narrations from the Companions and in books on Islamic ethics."
+    },
+    {
+      "id": "reliability_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood the concept of amanah in a very broad sense. It includes wealth, family, responsibilities, knowledge, positions of authority, and every right that Allah has entrusted to a person."
+    },
+    {
+      "id": "reliability_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "reliability_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "reliability_scholars_2",
+      "type": "quote",
+      "text": "\"Amanah includes all the rights of Allah and all the rights of people that a person is obligated to safeguard and fulfill properly.\""
+    },
+    {
+      "id": "reliability_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim* (his commentary on the hadiths concerning amanah and trust)."
+    },
+    {
+      "id": "reliability_scholars_4",
+      "type": "mainText",
+      "text": "These words show that trustworthiness is not limited to protecting property."
+    },
+    {
+      "id": "reliability_scholars_5",
+      "type": "mainText",
+      "text": "It encompasses the entire life of a Muslim and all of his responsibilities."
+    },
+    {
+      "id": "reliability_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "reliability_scholars_7",
+      "type": "quote",
+      "text": "\"Trustworthiness is one of the greatest foundations of the religion, while the loss of trustworthiness is one of the signs of moral corruption.\""
+    },
+    {
+      "id": "reliability_scholars_8",
+      "type": "mainText",
+      "text": "This meaning is based on his writings concerning purification of the heart and Islamic character."
+    },
+    {
+      "id": "reliability_scholars_9",
+      "type": "mainText",
+      "text": "These words remind us that safeguarding trust is one of the greatest duties of every believer."
+    },
+    {
+      "id": "reliability_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "reliability_simple_1",
+      "type": "mainText",
+      "text": "Trustworthiness (amanah, الأمانة) means honestly safeguarding everything entrusted to a person and faithfully carrying out every responsibility placed upon him."
+    },
+    {
+      "id": "reliability_simple_2",
+      "type": "mainText",
+      "text": "Amanah is not limited to other people's property."
+    },
+    {
+      "id": "reliability_simple_3",
+      "type": "mainText",
+      "text": "It also includes:"
+    },
+    {
+      "id": "reliability_simple_4",
+      "type": "mainText",
+      "text": "other people's wealth and possessions;"
+    },
+    {
+      "id": "reliability_simple_5",
+      "type": "mainText",
+      "text": "confidential information and personal secrets;"
+    },
+    {
+      "id": "reliability_simple_6",
+      "type": "mainText",
+      "text": "positions of authority and responsibility;"
+    },
+    {
+      "id": "reliability_simple_7",
+      "type": "mainText",
+      "text": "knowledge;"
+    },
+    {
+      "id": "reliability_simple_8",
+      "type": "mainText",
+      "text": "one's family and children;"
+    },
+    {
+      "id": "reliability_simple_9",
+      "type": "mainText",
+      "text": "work responsibilities;"
+    },
+    {
+      "id": "reliability_simple_10",
+      "type": "mainText",
+      "text": "time;"
+    },
+    {
+      "id": "reliability_simple_11",
+      "type": "mainText",
+      "text": "health;"
+    },
+    {
+      "id": "reliability_simple_12",
+      "type": "mainText",
+      "text": "every blessing that Allah has entrusted to a person."
+    },
+    {
+      "id": "reliability_simple_13",
+      "type": "mainText",
+      "text": "A trustworthy person:"
+    },
+    {
+      "id": "reliability_simple_14",
+      "type": "mainText",
+      "text": "never takes what belongs to others;"
+    },
+    {
+      "id": "reliability_simple_15",
+      "type": "mainText",
+      "text": "never reveals confidential information entrusted to him;"
+    },
+    {
+      "id": "reliability_simple_16",
+      "type": "mainText",
+      "text": "performs his work honestly and conscientiously;"
+    },
+    {
+      "id": "reliability_simple_17",
+      "type": "mainText",
+      "text": "never abuses his position or authority;"
+    },
+    {
+      "id": "reliability_simple_18",
+      "type": "mainText",
+      "text": "carefully protects everything entrusted to him;"
+    },
+    {
+      "id": "reliability_simple_19",
+      "type": "mainText",
+      "text": "remembers that he is accountable first and foremost to Allah."
+    },
+    {
+      "id": "reliability_simple_20",
+      "type": "mainText",
+      "text": "True trustworthiness becomes apparent when no one is watching."
+    },
+    {
+      "id": "reliability_simple_21",
+      "type": "mainText",
+      "text": "Those are the moments that reveal whether a person fears Allah or only fears people."
+    },
+    {
+      "id": "reliability_simple_22",
+      "type": "mainText",
+      "text": "Imagine a safe."
+    },
+    {
+      "id": "reliability_simple_23",
+      "type": "mainText",
+      "text": "People keep their most valuable possessions inside it because they trust it to protect them."
+    },
+    {
+      "id": "reliability_simple_24",
+      "type": "mainText",
+      "text": "If the safe could no longer safeguard what had been entrusted to it, no one would use it again."
+    },
+    {
+      "id": "reliability_simple_25",
+      "type": "mainText",
+      "text": "The same is true of a person."
+    },
+    {
+      "id": "reliability_simple_26",
+      "type": "mainText",
+      "text": "If he faithfully protects everything entrusted to him, people place complete confidence in him."
+    },
+    {
+      "id": "reliability_simple_27",
+      "type": "mainText",
+      "text": "But if he knowingly betrays that trust even once, rebuilding his reputation becomes extremely difficult."
+    },
+    {
+      "id": "reliability_simple_28",
+      "type": "mainText",
+      "text": "That is why trustworthiness is one of the most valuable qualities a person can possess."
+    },
+    {
+      "id": "reliability_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "reliability_life_examples",
+      "type": "list",
+      "items": [
+        "People keep their most valuable possessions inside it because they trust it to protect them.",
+        "If the safe could no longer safeguard what had been entrusted to it, no one would use it again.",
+        "If he faithfully protects everything entrusted to him, people place complete confidence in him."
+      ]
+    },
+    {
+      "id": "reliability_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "reliability_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"Amanah only refers to money or other people's property.\" No. Amanah also includes time, responsibilities, knowledge, positions of authority, family, children, confidential information, and every blessing that Allah has entrusted to us."
+    },
+    {
+      "id": "reliability_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"If someone betrays me, I may betray him in return.\" No. Islam forbids responding to betrayal with betrayal. A Muslim must remain honest and trustworthy regardless of how others behave."
+    },
+    {
+      "id": "reliability_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"No one will notice if I make a small personal use of something entrusted to me.\" No. Even if people never find out, Allah knows everything. True trustworthiness is demonstrated precisely when no one is watching."
+    },
+    {
+      "id": "reliability_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"As long as I don't steal, I am trustworthy.\" No. A person may never steal, yet still neglect his work, reveal confidential information, abuse his authority, or treat his responsibilities carelessly. All of these are forms of betraying the trust."
+    },
+    {
+      "id": "reliability_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "reliability_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Can people confidently trust me with money, documents, or important responsibilities?",
+        "Do I faithfully protect other people's confidential information?",
+        "Do I carry out my work and responsibilities conscientiously?",
+        "Do I ever misuse the trust or authority that has been given to me?",
+        "Do I remember that my knowledge, time, health, and every blessing I possess are trusts from Allah?"
+      ]
+    },
+    {
+      "id": "reliability_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "reliability_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Give special attention to one trust that Allah has placed in your care—your work, your family, your time, your health, or your property.",
+        "If you are holding someone else's property, owe a debt, or have an unfulfilled responsibility, make every effort to return or fulfill it as soon as possible.",
+        "Every evening, write in the app one situation in which you successfully protected someone's trust, fulfilled a responsibility, or faithfully carried out a duty entrusted to you."
+      ]
+    },
+    {
+      "id": "reliability_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "reliability_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Trustworthiness is one of the greatest signs of true faith.",
+        "Amanah includes everything that Allah and people have entrusted to you.",
+        "Betraying trust is among the gravest sins.",
+        "Allah loves those who are honest and trustworthy.",
+        "The Messenger of Allah ﷺ was known as Al-Amin — \"The Trustworthy\" — because of his perfect honesty and reliability.",
+        "The more carefully a person safeguards every trust, the stronger his faith becomes, the greater the confidence people place in him, and the closer he comes to earning the pleasure of Allah."
+      ]
+    }
+  ]
+}

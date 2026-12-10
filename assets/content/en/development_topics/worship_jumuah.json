@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_jumuah",
+  "title": "Friday Prayer",
+  "subtitle": "Allah commands believers to leave trade and proceed to His remembrance when the Friday call is made (Al-Jumu‘ah 62:9). Jumu‘ah joins the sermon, congregational prayer, and weekly communal reminder.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_jumuah_1",
+      "type": "introduction",
+      "text": "Allah commands believers to leave trade and proceed to His remembrance when the Friday call is made (Al-Jumu‘ah 62:9). Jumu‘ah joins the sermon, congregational prayer, and weekly communal reminder."
+    },
+    {
+      "id": "worship_jumuah_2",
+      "type": "hadithEvidence",
+      "text": "Ghusl, clean clothing, early arrival, and attentive listening are among its teachings. The legal category of ghusl, conditions of obligation, excuses, and the Dhuhr alternative require Hanafi review (Sahih al-Bukhari, nos. 877, 934; Sahih Muslim, nos. 846, 851)."
+    }
+  ]
+}

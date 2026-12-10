@@ -1,0 +1,585 @@
+{
+  "lessonId": "topic_faith_strengthening",
+  "title": "Iymonni qanday mustahkamlash mumkin",
+  "subtitle": "Iymonni mustahkamlash — ibodat, ilm, zikr va gunohlardan qochish orqali qalbga har kuni g‘amxo‘rlik, chunki iymon kuchayadi ham, zaiflashadi ham.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Anfal 8:2; Ar-Ra'd 13:28",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Sunan at-Tirmidhi; Al-Tabarani",
+      "reference": "Al-Bukhari 9, 6308; Muslim 35; At-Tirmidhi 2140",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_strengthening_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "faith_strengthening_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "faith_strengthening_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam Allohga imon keltirgan, namoz o‘qiydi va o‘zini musulmon deb biladi."
+    },
+    {
+      "id": "faith_strengthening_why_3",
+      "type": "introduction",
+      "text": "Ammo u iymon doimo bir xil holatda qoladi, deb o‘ylaydi."
+    },
+    {
+      "id": "faith_strengthening_why_4",
+      "type": "introduction",
+      "text": "U Qur'onni kam o‘qiydi, Allohni kam zikr qiladi, ilm olishga intilmaydi va qalbining holatiga e'tibor bermaydi."
+    },
+    {
+      "id": "faith_strengthening_why_5",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning ibodati odatga aylanadi."
+    },
+    {
+      "id": "faith_strengthening_why_6",
+      "type": "introduction",
+      "text": "Sinovlar kelganda sabri tez tugaydi."
+    },
+    {
+      "id": "faith_strengthening_why_7",
+      "type": "introduction",
+      "text": "Nafs va vasvasalarga qarshi turish unga qiyinlashadi."
+    },
+    {
+      "id": "faith_strengthening_why_8",
+      "type": "introduction",
+      "text": "Bir muddatdan so‘ng u ibodatning lazzatini yo‘qotganini va qalbi qattiqlashganini sezadi."
+    },
+    {
+      "id": "faith_strengthening_why_9",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham Allohga ibodat qiladi."
+    },
+    {
+      "id": "faith_strengthening_why_10",
+      "type": "introduction",
+      "text": "Ammo u iymon kuchayishi ham, zaiflashishi ham mumkinligini biladi."
+    },
+    {
+      "id": "faith_strengthening_why_11",
+      "type": "introduction",
+      "text": "Shuning uchun u doimo qalbiga g‘amxo‘rlik qiladi."
+    },
+    {
+      "id": "faith_strengthening_why_12",
+      "type": "introduction",
+      "text": "U muntazam Qur'on o‘qiydi, uning ma'nolari haqida tafakkur qiladi, zikr aytadi, duo qiladi, ilm majlislarida qatnashadi va ko‘proq yaxshi amallar qilishga harakat qiladi."
+    },
+    {
+      "id": "faith_strengthening_why_13",
+      "type": "introduction",
+      "text": "Qachonki iymoni zaiflashayotganini sezsa, bunga befarq bo‘lib qolmaydi."
+    },
+    {
+      "id": "faith_strengthening_why_14",
+      "type": "introduction",
+      "text": "U o‘zini Allohga yaqinlashtiradigan sabablarni izlaydi."
+    },
+    {
+      "id": "faith_strengthening_why_15",
+      "type": "introduction",
+      "text": "Sinovlar vaqtida uning qalbi xotirjamroq bo‘ladi."
+    },
+    {
+      "id": "faith_strengthening_why_16",
+      "type": "introduction",
+      "text": "Ibodat paytida esa ko‘proq ixlosni his qiladi."
+    },
+    {
+      "id": "faith_strengthening_why_17",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning Allohga bo‘lgan muhabbati ortadi va iymoni yanada mustahkamlanadi."
+    },
+    {
+      "id": "faith_strengthening_why_18",
+      "type": "introduction",
+      "text": "Bu ikki kishidan qaysi biri umrining oxirigacha o‘z iymonini saqlab qola oladi?"
+    },
+    {
+      "id": "faith_strengthening_why_19",
+      "type": "introduction",
+      "text": "Qaysi birining iymoni mustahkamroq bo‘ladi?"
+    },
+    {
+      "id": "faith_strengthening_why_20",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "faith_strengthening_why_21",
+      "type": "introduction",
+      "text": "Iymon bir xil holatda qolmaydi. U Allohga itoat qilish bilan kuchayadi, gunoh va beparvolik sababli esa zaiflashadi. Shuning uchun har bir musulmon o‘z iymonini mustahkamlashga doimo e'tibor berishi kerak."
+    },
+    {
+      "id": "faith_strengthening_why_22",
+      "type": "introduction",
+      "text": "Alloh qalblarni o‘zgaruvchan qilib yaratgan."
+    },
+    {
+      "id": "faith_strengthening_why_23",
+      "type": "introduction",
+      "text": "Shuning uchun mo‘min bugungi holati umr bo‘yi yetarli bo‘ladi, deb o‘ylamasligi kerak."
+    },
+    {
+      "id": "faith_strengthening_why_24",
+      "type": "introduction",
+      "text": "U doimo Allohdan qalbini sobit qilishini so‘raydi."
+    },
+    {
+      "id": "faith_strengthening_why_25",
+      "type": "introduction",
+      "text": "U hatto eng afzal insonlar ham Allohdan qalblarini mustahkam qilishni so‘raganlarini biladi."
+    },
+    {
+      "id": "faith_strengthening_why_26",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar iymonni mustahkamlashga katta ahamiyat berganlar."
+    },
+    {
+      "id": "faith_strengthening_why_27",
+      "type": "introduction",
+      "text": "Ular doimo Allohni zikr qilganlar, Unga duo qilganlar, sinovlarda sabr qilganlar va ibodatni hech qachon tark etmaganlar."
+    },
+    {
+      "id": "faith_strengthening_why_28",
+      "type": "introduction",
+      "text": "Bu ayniqsa Rasululloh ﷺning hayotlarida yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "faith_strengthening_why_29",
+      "type": "introduction",
+      "text": "U zot insonlarning eng afzali bo‘lishlariga qaramay, ko‘p ibodat qilganlar, qalblarini sobit qilishni Allohdan tez-tez so‘raganlar va sahobalarni iymonlarini doimo yangilab turishga undaganlar."
+    },
+    {
+      "id": "faith_strengthening_why_30",
+      "type": "introduction",
+      "text": "Shuning uchun Islom har kuni qalbining holatiga e'tibor beradigan va iymonini yanada mustahkamlashga intiladigan insonni tarbiyalaydi."
+    },
+    {
+      "id": "faith_strengthening_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun iymon kuchayishi va zaiflashishi mumkinligini;",
+        "qaysi amallar iymonni eng ko‘p mustahkamlashini;",
+        "Qur'on va Sunnat iymonning ortishi haqida nima deyishini;",
+        "qaysi sabablar qalbni zaiflashtirishini;",
+        "Alloh bilan aloqani har kuni qanday mustahkamlashni."
+      ]
+    },
+    {
+      "id": "faith_strengthening_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_strengthening_main_1",
+      "type": "mainText",
+      "text": "Iymonni mustahkamlash — bu Allohga ibodat qilish, Uning dinini o‘rganish, farz va nafl ibodatlarni ado etish, gunohlardan uzoq bo‘lish hamda har kuni Allohga yanada yaqinlashishga intilish orqali qalbga doimiy g‘amxo‘rlik qilishdir."
+    },
+    {
+      "id": "faith_strengthening_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "faith_strengthening_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Uning oyatlari tilovat qilinganda, bu ularning iymonini ziyoda qiladi...\"\n\"Al-Anfol\" surasi, 8:2."
+    },
+    {
+      "id": "faith_strengthening_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nQur'onni o‘qish va uning ma'nolari haqida tafakkur qilish mo‘minning iymonini kuchaytiradi."
+    },
+    {
+      "id": "faith_strengthening_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Mo‘minlar faqat Alloh zikr qilinganda qalblari titraydigan kishilardir...\"\n\"Al-Anfol\" surasi, 8:2."
+    },
+    {
+      "id": "faith_strengthening_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAllohni zikr qilish qalbni tiriltiradi va iymonni mustahkamlaydi."
+    },
+    {
+      "id": "faith_strengthening_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ogoh bo‘ling! Qalblar faqat Allohni zikr qilish bilan orom topadi.\"\n\"Ar-Ra'd\" surasi, 13:28."
+    },
+    {
+      "id": "faith_strengthening_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nQalbning haqiqiy xotirjamligi doimiy zikr va Allohga yaqinlik orqali hosil bo‘ladi."
+    },
+    {
+      "id": "faith_strengthening_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "faith_strengthening_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Iymon yetmishdan ortiq (yoki oltmishdan ortiq) bo‘limdan iboratdir. Eng ulug‘i: 'Allohdan o‘zga iloh yo‘q', deyishdir. Eng quyi darajasi esa odamlarga ozor beradigan narsani yo‘ldan olib tashlashdir. Hayo ham iymonning bir bo‘lagidir.\"\nRivoyat qilganlar:\nImom Al-Buxoriy, \"Sahih\", hadis №9.\nImom Muslim, \"Sahih\", hadis №35."
+    },
+    {
+      "id": "faith_strengthening_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nIymon insonning ko‘plab so‘zlari, amallari va fazilatlarida namoyon bo‘ladi. Har bir yaxshi amal iymonni mustahkamlashga xizmat qiladi."
+    },
+    {
+      "id": "faith_strengthening_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Molik رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ ko‘pincha shunday duo qilardilar:\n\"Ey qalblarni O‘zgartiruvchi Zot, qalbimni diningda sobit qilgin.\"\nRivoyat qilgan:\nImom At-Termiziy, \"Sunan\", hadis №2140.\nUshbu hadisni bir qator ulamolar sahih deb baholaganlar."
+    },
+    {
+      "id": "faith_strengthening_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHatto Rasululloh ﷺ ham doimo Allohdan qalblarini sobit qilishni so‘raganlar. Bu har bir musulmon o‘z iymonining holatiga doimo g‘amxo‘rlik qilishi kerakligini ko‘rsatadi."
+    },
+    {
+      "id": "faith_strengthening_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "faith_strengthening_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Mo‘min o‘z gunohlarini xuddi tepasiga qulab tushishidan qo‘rqayotgan tog‘ ostida o‘tirgandek ko‘radi.\"\nRivoyat qilgan:\nImom Al-Buxoriy, \"Sahih\", hadis №6308."
+    },
+    {
+      "id": "faith_strengthening_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu rivoyatdan nimani tushunamiz?\n\nSahobalar doimo qalblarining holatini kuzatib borganlar. Iymonlari qanchalik kuchaysa, Allohga osiy bo‘lishdan shunchalik ko‘proq qo‘rqqanlar va tavba qilishga shoshilganlar."
+    },
+    {
+      "id": "faith_strengthening_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Albatta, iymon qalbda xuddi kiyim eskirgani kabi eskiradi. Shuning uchun Allohdan qalblaringizdagi iymonni yangilashini so‘rang.\"\nRivoyat qilgan:\nAt-Tabaroniy *\"Al-Mu'jam Al-Avsat\"* asarida.\nUshbu hadisni bir qator zamonaviy ulamolar hasan deb baholaganlar."
+    },
+    {
+      "id": "faith_strengthening_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nSahobalar iymon doimo yangilanib turishga muhtoj ekanini yaxshi bilganlar. Shuning uchun ular muntazam ibodat qilganlar, Qur'on o‘qiganlar, Allohni zikr qilganlar va U Zotdan iymonlarini mustahkamlashni so‘raganlar."
+    },
+    {
+      "id": "faith_strengthening_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "faith_strengthening_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn Taymiyya رحمه الله yozganlar:"
+    },
+    {
+      "id": "faith_strengthening_scholars_2",
+      "type": "quote",
+      "text": "\"Iymon Allohga itoat qilish bilan ortadi va gunoh qilish bilan kamayadi.\""
+    },
+    {
+      "id": "faith_strengthening_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Majmu' al-Fatava\".*"
+    },
+    {
+      "id": "faith_strengthening_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar Ahli Sunnat val Jamoa ulamolarining iymon doimo bir xil holatda qolmasligi haqidagi aqidasini ifodalaydi."
+    },
+    {
+      "id": "faith_strengthening_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "faith_strengthening_scholars_6",
+      "type": "quote",
+      "text": "\"Qalb uchun eng foydali narsa — Qur'onni tafakkur bilan muntazam o‘qish, Allohni zikr qilish, samimiy tavba va gunohlardan uzoq bo‘lishdir.\""
+    },
+    {
+      "id": "faith_strengthening_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Al-Favoid\".*"
+    },
+    {
+      "id": "faith_strengthening_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar iymonni mustahkamlash doimiy ruhiy tarbiya va o‘z ustida ishlashni talab qilishini ko‘rsatadi."
+    },
+    {
+      "id": "faith_strengthening_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "faith_strengthening_simple_1",
+      "type": "mainText",
+      "text": "Iymon doimo bir xil holatda qolmaydi."
+    },
+    {
+      "id": "faith_strengthening_simple_2",
+      "type": "mainText",
+      "text": "U Allohga itoat qilish bilan kuchayadi, gunoh qilish bilan esa zaiflashadi."
+    },
+    {
+      "id": "faith_strengthening_simple_3",
+      "type": "mainText",
+      "text": "Inson Allohni qanchalik ko‘p zikr qilsa, Qur'on o‘qisa, yaxshi amallar qilsa va gunohlardan saqlansa, uning iymoni shunchalik mustahkam bo‘ladi."
+    },
+    {
+      "id": "faith_strengthening_simple_4",
+      "type": "mainText",
+      "text": "Iymonni mustahkamlovchi eng muhim sabablar:"
+    },
+    {
+      "id": "faith_strengthening_simple_5",
+      "type": "mainText",
+      "text": "Qur'onni o‘qish va uning ma'nolari haqida tafakkur qilish;"
+    },
+    {
+      "id": "faith_strengthening_simple_6",
+      "type": "mainText",
+      "text": "farz namozlarni o‘z vaqtida ado etish;"
+    },
+    {
+      "id": "faith_strengthening_simple_7",
+      "type": "mainText",
+      "text": "nafl ibodatlarni bajarish;"
+    },
+    {
+      "id": "faith_strengthening_simple_8",
+      "type": "mainText",
+      "text": "ko‘p zikr qilish va duo qilish;"
+    },
+    {
+      "id": "faith_strengthening_simple_9",
+      "type": "mainText",
+      "text": "foydali islomiy ilm olish;"
+    },
+    {
+      "id": "faith_strengthening_simple_10",
+      "type": "mainText",
+      "text": "solih insonlar bilan birga bo‘lish;"
+    },
+    {
+      "id": "faith_strengthening_simple_11",
+      "type": "mainText",
+      "text": "Allohning yaratgan mavjudotlari haqida tafakkur qilish;"
+    },
+    {
+      "id": "faith_strengthening_simple_12",
+      "type": "mainText",
+      "text": "har bir gunohdan keyin tavba qilish."
+    },
+    {
+      "id": "faith_strengthening_simple_13",
+      "type": "mainText",
+      "text": "Shu bilan birga, iymonni zaiflashtiradigan sabablar ham mavjud:"
+    },
+    {
+      "id": "faith_strengthening_simple_14",
+      "type": "mainText",
+      "text": "gunohlarni davom ettirish;"
+    },
+    {
+      "id": "faith_strengthening_simple_15",
+      "type": "mainText",
+      "text": "namozga beparvo bo‘lish;"
+    },
+    {
+      "id": "faith_strengthening_simple_16",
+      "type": "mainText",
+      "text": "dunyoga haddan tashqari bog‘lanish;"
+    },
+    {
+      "id": "faith_strengthening_simple_17",
+      "type": "mainText",
+      "text": "behuda mashg‘ulotlar;"
+    },
+    {
+      "id": "faith_strengthening_simple_18",
+      "type": "mainText",
+      "text": "yomon muhit;"
+    },
+    {
+      "id": "faith_strengthening_simple_19",
+      "type": "mainText",
+      "text": "Allohni zikr qilishni unutish."
+    },
+    {
+      "id": "faith_strengthening_simple_20",
+      "type": "mainText",
+      "text": "Mo‘min doimo qalbining holatini kuzatib boradi."
+    },
+    {
+      "id": "faith_strengthening_simple_21",
+      "type": "mainText",
+      "text": "Agar iymoni zaiflashayotganini sezsa, uni tuzatishni kechiktirmaydi."
+    },
+    {
+      "id": "faith_strengthening_simple_22",
+      "type": "mainText",
+      "text": "U yana Qur'onga, ibodatga va tavbaga qaytadi."
+    },
+    {
+      "id": "faith_strengthening_simple_23",
+      "type": "mainText",
+      "text": "Bir gulxanni tasavvur qiling."
+    },
+    {
+      "id": "faith_strengthening_simple_24",
+      "type": "mainText",
+      "text": "Agar unga doimo o‘tin tashlab turilsa, u yorqin va kuchli yonadi."
+    },
+    {
+      "id": "faith_strengthening_simple_25",
+      "type": "mainText",
+      "text": "Ammo unga e'tibor berilmasa, olov asta-sekin pasayadi va oxir-oqibat o‘chadi."
+    },
+    {
+      "id": "faith_strengthening_simple_26",
+      "type": "mainText",
+      "text": "Iymon ham xuddi shunday."
+    },
+    {
+      "id": "faith_strengthening_simple_27",
+      "type": "mainText",
+      "text": "Yaxshi amallar, Qur'on o‘qish, zikr, ilm va ibodat qalbni doimo oziqlantirib turadi."
+    },
+    {
+      "id": "faith_strengthening_simple_28",
+      "type": "mainText",
+      "text": "Gunohlar, g‘aflat va dunyoga haddan tashqari berilish esa iymonni asta-sekin zaiflashtiradi."
+    },
+    {
+      "id": "faith_strengthening_simple_29",
+      "type": "mainText",
+      "text": "Shuning uchun iymon har kuni parvarishga muhtoj."
+    },
+    {
+      "id": "faith_strengthening_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "faith_strengthening_life_examples",
+      "type": "list",
+      "items": [
+        "Agar unga doimo o‘tin tashlab turilsa, u yorqin va kuchli yonadi.",
+        "Ammo unga e'tibor berilmasa, olov asta-sekin pasayadi va oxir-oqibat o‘chadi.",
+        "Yaxshi amallar, Qur'on o‘qish, zikr, ilm va ibodat qalbni doimo oziqlantirib turadi."
+      ]
+    },
+    {
+      "id": "faith_strengthening_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "faith_strengthening_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Men allaqachon imon keltirganman, demak iymonim doimo kuchli bo‘lib qoladi.\" Iymon ortadi va kamayadi. Shuning uchun uni doimo mustahkamlab borish kerak."
+    },
+    {
+      "id": "faith_strengthening_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Iymonni mustahkamlash uchun faqat ilmning o‘zi kifoya qiladi.\" Ilm juda muhim. Ammo haqiqiy iymon ilm ibodat, yaxshi amallar va ixlos bilan birlashgandagina mustahkamlanadi."
+    },
+    {
+      "id": "faith_strengthening_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Bir nechta kichik gunohlar iymonimga ta'sir qilmaydi.\" Har bir gunoh qalbda iz qoldiradi. Agar inson tavba qilmasa, qalbi asta-sekin haqiqatni qabul qilishga nisbatan zaiflashadi."
+    },
+    {
+      "id": "faith_strengthening_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Ilhom kelganda ibodat bilan shug‘ullanaman.\" Iymonni mustahkamlash davomiylikni talab qiladi. Allohga eng sevimli amallar oz bo‘lsa ham muntazam bajariladigan amallardir."
+    },
+    {
+      "id": "faith_strengthening_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "faith_strengthening_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men har kuni iymonimni mustahkamlashga harakat qilamanmi?",
+        "Qur'onni tafakkur bilan o‘qiymanmi?",
+        "Har kuni zikr qilamanmi?",
+        "Qaysi gunohlar qalbimni eng ko‘p zaiflashtirmoqda?",
+        "Bugunoq Allohga yaqinroq bo‘lish uchun nimani o‘zgartirishim mumkin?"
+      ]
+    },
+    {
+      "id": "faith_strengthening_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_strengthening_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Hech bo‘lmaganda bir necha oyatni tarjimasi bilan o‘qing va ularning ma'nosi haqida tafakkur qiling.",
+        "Har kuni zikr va iymoningizni mustahkamlashni so‘rab chin dildan duo qilish uchun alohida vaqt ajrating.",
+        "Har kuni kechqurun ilovaga bugun iymoningizni mustahkamlagan bitta amalni va Allohning roziligi uchun tark etishga qaror qilgan bitta odatni yozib boring."
+      ]
+    },
+    {
+      "id": "faith_strengthening_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_strengthening_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Iymon Allohga itoat qilish bilan ortadi va gunohlar sabab kamayadi.",
+        "Qur'on o‘qish, zikr, namoz, ilm, tavba va yaxshi amallar iymonni mustahkamlashning eng muhim vositalaridir.",
+        "Gunohlar, g‘aflat, dunyoga haddan tashqari bog‘lanish va yomon muhit qalbni zaiflashtiradi.",
+        "Hatto Rasululloh ﷺ ham Allohdan qalblarini sobit qilishni doimo so‘raganlar.",
+        "Iymonga g‘amxo‘rlik qilish har bir musulmonning kundalik vazifasi bo‘lishi kerak.",
+        "Inson Allohga qanchalik ko‘p murojaat qilsa, Qur'onni o‘qisa, yaxshi amallarni ko‘paytirsa, qalbini gunohlardan poklasa va o‘z ustida muntazam ishlasa, uning iymoni shunchalik mustahkam, ibodati ixlosli, qalbi pok va Alloh taoloning rahmati hamda roziligiga shunchalik yaqin bo‘ladi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "lessonId": "topic_life_keeping_promises",
+  "title": "Va‘dalarni bajarish",
+  "subtitle": "Ishonch yillar davomida quriladi, ammo ataylab buzilgan bitta va‘da bilan yemirilishi mumkin. So‘zga vafo munosabatlarni mustahkamlaydi va barakah keltiradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_keeping_promises_1",
+      "type": "section",
+      "title": "Va‘dalarni bajarish"
+    },
+    {
+      "id": "life_keeping_promises_2",
+      "type": "mainText",
+      "text": "Islom mo‘minni o‘z so‘zida turadigan inson bo‘lishga chaqiradi. Va‘dalarni bajarish oilada, jamiyatda va ish munosabatlarida ishonchni mustahkamlaydi. Biroq va‘da, shartnoma, yaxshi niyat hamda bajarish obyektiv ravishda imkonsiz bo‘lib qolgan holatni bir-biridan farqlash muhim. Har bir bajarilmagan va‘da munofiqlikni anglatmaydi, ayniqsa inson uni chin dildan bajarishni niyat qilgan, ammo yengib bo‘lmaydigan sharoitlarga duch kelgan bo‘lsa."
+    },
+    {
+      "id": "life_keeping_promises_3",
+      "type": "mainText",
+      "text": "Muammo va‘dalar yengil-elpi berilganda, ularni bajarish niyati bo‘lmaganda, olingan majburiyatlar unutilganda yoki shaxsiy manfaat uchun kelishuvlar ongli ravishda buzilganda yuzaga keladi."
+    },
+    {
+      "id": "life_keeping_promises_4",
+      "type": "mainText",
+      "text": "Yechim faqat haqiqatan ham bajarish mumkin bo‘lgan narsani va‘da qilish, yuzaga kelgan to‘siqlar haqida oldindan halol xabar berish, ayb o‘zida bo‘lsa kechirim so‘rash va oddiy va‘da bilan majburiy shartnomani farqlashdan iborat."
+    },
+    {
+      "id": "life_keeping_promises_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_keeping_promises_6",
+      "type": "introduction",
+      "text": "Ishonch yillar davomida quriladi, ammo ataylab buzilgan bitta va‘da bilan yemirilishi mumkin. So‘zga vafo munosabatlarni mustahkamlaydi va barakah keltiradi."
+    },
+    {
+      "id": "life_keeping_promises_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_keeping_promises_8",
+      "type": "mainText",
+      "text": "Mo‘min so‘zlarida rostgo‘y, majburiyatlarida esa mas’uliyatli bo‘lishga intiladi."
+    },
+    {
+      "id": "life_keeping_promises_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_keeping_promises_10",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Va ahdga vafo qilinglar. Albatta, ahd haqida so‘raladi.»\n«Al-Isro» surasi, 17:34.",
+      "_closed": true
+    },
+    {
+      "id": "life_keeping_promises_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Ey iymon keltirganlar! Ahdnomalarni bajaringlar.»\n«Al-Moida» surasi, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_keeping_promises_12",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Ular o‘zlariga ishonib topshirilgan omonatlarga va ahdlariga rioya qiladilar.»\n«Al-Mu’minun» surasi, 23:8.",
+      "_closed": true
+    },
+    {
+      "id": "life_keeping_promises_13",
+      "type": "mainText",
+      "text": "Bu oyatlar va‘dalarga vafo qilishga, majburiyatlarni bajarishga va ishonchni asrashga chaqiradi."
+    },
+    {
+      "id": "life_keeping_promises_14",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_keeping_promises_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Payg‘ambar ﷺ dedilar:\n«Munofiqning alomati uchtadir: gapirsa — yolg‘on gapiradi, va‘da bersa — va‘dasini buzadi, unga ishonib topshirilsa — xiyonat qiladi.»\nSahih al-Buxoriy (33); Sahih Muslim (59).",
+      "_closed": true
+    },
+    {
+      "id": "life_keeping_promises_16",
+      "type": "mainText",
+      "text": "Bu hadis va‘dani ongli ravishda buzishni munofiqona xulqning alomati sifatida qoralaydi. Ammo bu uzrli sabab tufayli bir marta va‘dasini bajara olmagan har bir inson munofiq bo‘lib qoladi, degani emas."
+    },
+    {
+      "id": "life_keeping_promises_17",
+      "type": "section",
+      "title": "Buni sahobalar qanday tushunganlar"
+    },
+    {
+      "id": "life_keeping_promises_18",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari so‘zga vafo qilishni taqvoning bir qismi deb bilganlar. Ular bajara olmaydigan narsani va‘da qilmaslikka harakat qilganlar va o‘z majburiyatlariga jiddiy munosabatda bo‘lganlar."
+    },
+    {
+      "id": "life_keeping_promises_19",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_keeping_promises_20",
+      "type": "mainText",
+      "text": "Imom an-Navaviy munofiqning alomatlari haqidagi hadisni sharhlar ekan, bu yerda bunday sifatlarni ongli ravishda va doimiy tarzda namoyon qiladigan inson nazarda tutilganini tushuntirgan. Qarang: «Sharh Sahih Muslim», 59-hadis sharhi."
+    },
+    {
+      "id": "life_keeping_promises_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy «Fath al-Bari»da 33-hadisni sharhlar ekan, uzrli sabab tufayli bir marta va‘dani buzish insonni munofiq qilmasligini, biroq va‘dalarni ongli ravishda buzish qattiq qoralanadigan amallardan ekanini ta’kidlagan."
+    },
+    {
+      "id": "life_keeping_promises_22",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_keeping_promises_23",
+      "type": "mainText",
+      "text": "Bir inson qarzini muayyan kunda qaytarishni va‘da qildi, ammo kutilmagan holatlar sababli buni bajara olmadi. U bu haqda oldindan xabar berdi, muddat so‘radi va keyinroq va‘dasini bajardi. Boshqa bir inson esa boshidanoq va‘da qilgan narsasini bajarishni niyat qilmagan va yolg‘on va‘dalardan shaxsiy manfaati uchun foydalangan."
+    },
+    {
+      "id": "life_keeping_promises_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_keeping_promises_25",
+      "type": "commonMistake",
+      "text": "Jiddiy niyatsiz va‘da berish."
+    },
+    {
+      "id": "life_keeping_promises_26",
+      "type": "commonMistake",
+      "text": "Va‘dani majburiy shartnoma bilan aralashtirish."
+    },
+    {
+      "id": "life_keeping_promises_27",
+      "type": "commonMistake",
+      "text": "Bajarish imkonsiz bo‘lib qolsa, sukut saqlash."
+    },
+    {
+      "id": "life_keeping_promises_28",
+      "type": "commonMistake",
+      "text": "Va‘dani ongli ravishda buzganda o‘z aybini tan olmaslik."
+    },
+    {
+      "id": "life_keeping_promises_29",
+      "type": "commonMistake",
+      "text": "Bir marta va‘dasini buzgan har bir insonni munofiq deb atash."
+    },
+    {
+      "id": "life_keeping_promises_30",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_keeping_promises_31",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_keeping_promises_32",
+      "type": "section",
+      "title": "Faqat bajara oladigan narsamni va‘da qilamanmi?"
+    },
+    {
+      "id": "life_keeping_promises_33",
+      "type": "section",
+      "title": "Yuzaga kelgan qiyinchiliklar haqida halol xabar beramanmi?"
+    },
+    {
+      "id": "life_keeping_promises_34",
+      "type": "section",
+      "title": "O‘z majburiyatlarimni bajaramanmi?"
+    },
+    {
+      "id": "life_keeping_promises_35",
+      "type": "section",
+      "title": "Odamlarning ishonchini qadrlaymanmi?"
+    },
+    {
+      "id": "life_keeping_promises_36",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_keeping_promises_37",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Bergan va‘dalaringizni qayta ko‘rib chiqing.",
+        "Hozir bajarishingiz mumkin bo‘lgan barcha va‘dalarni bajaring.",
+        "Obyektiv to‘siqlar yuzaga kelgan bo‘lsa, bu haqda o‘z vaqtida xabar bering.",
+        "Avval o‘ylab, keyin va‘da berishga odatlaning."
+      ]
+    },
+    {
+      "id": "life_keeping_promises_38",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_keeping_promises_39",
+      "type": "mainText",
+      "text": "Islom so‘zga vafo, halollik va mas’uliyatni tarbiyalaydi. Va‘dani bajarish lozim, obyektiv ravishda imkonsiz bo‘lib qolganida esa vaziyatni halol tushuntirish va imkon bo‘lsa, uni keyinroq bajarishga intilish kerak. Huquqiy jihatdan majburiy shartnomalar, moliyaviy majburiyatlar, zararni qoplash va shartnoma shartlari bilan bog‘liq murakkab masalalarda ishonchli va bilimli olimga hamda malakali yuristga murojaat qilish talab etiladi."
+    }
+  ]
+}

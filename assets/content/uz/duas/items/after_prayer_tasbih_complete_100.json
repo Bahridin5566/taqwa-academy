@@ -1,0 +1,38 @@
+{
+  "id": "after_prayer_tasbih_complete_100",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "سُبْحَانَ اللَّهِ",
+      "transliteration": "Subhanallah.",
+      "translation": "Alloh barcha nuqsonlardan pokdir.",
+      "source": "Abu Hurayrah رضي الله عنه hadisi, Muslim, № 597",
+      "notes": "Zikrning birinchi qismi.",
+      "repeat": 33
+    },
+    {
+      "arabic": "الْحَمْدُ لِلَّهِ",
+      "transliteration": "Alhamdulillah.",
+      "translation": "Barcha hamd Allohnikidir.",
+      "source": "Abu Hurayrah رضي الله عنه hadisi, Muslim, № 597",
+      "notes": "Zikrning ikkinchi qismi.",
+      "repeat": 33
+    },
+    {
+      "arabic": "اللَّهُ أَكْبَرُ",
+      "transliteration": "Allahu Akbar.",
+      "translation": "Alloh barcha narsadan buyukdir.",
+      "source": "Abu Hurayrah رضي الله عنه hadisi, Muslim, № 597",
+      "notes": "Zikrning uchinchi qismi.",
+      "repeat": 33
+    },
+    {
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "transliteration": "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ‘ala kulli shay’in qadir.",
+      "translation": "Yagona va sherigi bo‘lmagan Allohdan boshqa ibodatga loyiq zot yo‘q. Hukmronlik ham, hamd ham Unikidir va U har bir narsaga qodirdir.",
+      "source": "Abu Hurayrah رضي الله عنه hadisi, Muslim, № 597",
+      "notes": "Umumiy zikrlar sonini yuztaga to‘ldiradigan yakuniy qism.",
+      "repeat": 1
+    }
+  ]
+}

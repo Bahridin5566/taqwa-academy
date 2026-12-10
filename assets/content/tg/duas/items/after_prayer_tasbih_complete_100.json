@@ -1,0 +1,38 @@
+{
+  "id": "after_prayer_tasbih_complete_100",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "سُبْحَانَ اللَّهِ",
+      "transliteration": "Subhanallah.",
+      "translation": "Аллоҳ аз ҳамаи камбудиҳо пок аст.",
+      "source": "Ҳадиси Абу Ҳурайра رضي الله عنه, Муслим, № 597",
+      "notes": "Қисми аввали зикр.",
+      "repeat": 33
+    },
+    {
+      "arabic": "الْحَمْدُ لِلَّهِ",
+      "transliteration": "Alhamdulillah.",
+      "translation": "Тамоми ситоиш аз они Аллоҳ аст.",
+      "source": "Ҳадиси Абу Ҳурайра رضي الله عنه, Муслим, № 597",
+      "notes": "Қисми дуюми зикр.",
+      "repeat": 33
+    },
+    {
+      "arabic": "اللَّهُ أَكْبَرُ",
+      "transliteration": "Allahu Akbar.",
+      "translation": "Аллоҳ аз ҳама бузургтар аст.",
+      "source": "Ҳадиси Абу Ҳурайра رضي الله عنه, Муслим, № 597",
+      "notes": "Қисми сеюми зикр.",
+      "repeat": 33
+    },
+    {
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "transliteration": "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ‘ala kulli shay’in qadir.",
+      "translation": "Ҳеҷ маъбуде барҳақ ҷуз Аллоҳи ягона нест, ки шарике надорад. Ҳокимият ва ситоиш аз они Ӯст ва Ӯ бар ҳар чиз тавоност.",
+      "source": "Ҳадиси Абу Ҳурайра رضي الله عنه, Муслим, № 597",
+      "notes": "Қисми анҷомӣ, ки шумораи умумии зикрҳоро ба сад мерасонад.",
+      "repeat": 1
+    }
+  ]
+}

@@ -1,0 +1,1598 @@
+{
+  "version": 1,
+  "duaOfDayPriority": [
+    {
+      "slot": "after_prayer",
+      "itemId": "istighfar_3"
+    },
+    {
+      "slot": "evening",
+      "itemId": "evening_adhkar"
+    },
+    {
+      "slot": "night",
+      "itemId": "before_sleep_dua"
+    },
+    {
+      "slot": "morning",
+      "itemId": "morning_adhkar"
+    },
+    {
+      "slot": "after_waking",
+      "itemId": "after_sleep_dua"
+    },
+    {
+      "slot": "travel",
+      "itemId": "traveler_dua"
+    },
+    {
+      "slot": "mosque",
+      "itemId": "entering_mosque"
+    }
+  ],
+  "sections": [
+    {
+      "id": "favorites",
+      "emoji": "⭐",
+      "title": "Tanlanganlar",
+      "kind": "favorites",
+      "items": []
+    },
+    {
+      "id": "morning_evening",
+      "emoji": "🌅",
+      "title": "Ertalabki va kechki zikrlar",
+      "items": [
+        {
+          "id": "morning_by_allah",
+          "title": "Tongda: «Sening irodang bilan tong ottirdik»",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_by_allah",
+          "title": "Kechqurun: «Sening irodang bilan kechga yetdik»",
+          "timeSlots": []
+        },
+        {
+          "id": "sayyidul_istighfar",
+          "title": "Istig‘forlarning eng ulug‘i",
+          "timeSlots": []
+        },
+        {
+          "id": "raditu_billahi",
+          "title": "Alloh, Islom va Payg‘ambar ﷺ bilan rozi bo‘lish",
+          "timeSlots": []
+        },
+        {
+          "id": "bismillah_protection",
+          "title": "Allohning nomi bilan himoya",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_evening_afiyah",
+          "title": "Mag‘firat va ofiyat so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "seeking_refuge_from_self",
+          "title": "Nafs va shayton yomonligidan panoh",
+          "timeSlots": []
+        },
+        {
+          "id": "subhanallah_wa_bihamdihi_100",
+          "title": "«Alloh pokdir va Unga hamd bo‘lsin» — 100 marta",
+          "timeSlots": []
+        },
+        {
+          "id": "tahlil_100",
+          "title": "Tavhid kalimasi — 100 marta",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_beneficial_knowledge",
+          "title": "Tonggi namozdan keyin: foydali ilm va pok rizq",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_by_your_power",
+          "title": "Tong Allohning irodasi bilan kirdi",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_dominion_full",
+          "title": "Tongda Allohning hukmronligini e’tirof etish",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_blessings_acknowledgment",
+          "title": "Tongda Allohning ne’matlarini e’tirof etish",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_three_surahs",
+          "title": "Tongda uch himoya surasi",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_creation_praise",
+          "title": "Tongda yaratilganlar sonicha tasbeh",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_adhkar",
+          "title": "Ertalabki zikrlar",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_by_your_power",
+          "title": "Kech Allohning irodasi bilan kirdi",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_dominion_full",
+          "title": "Kechda Allohning hukmronligini e’tirof etish",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_blessings_acknowledgment",
+          "title": "Kechda Allohning ne’matlarini e’tirof etish",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_three_surahs",
+          "title": "Kechda uch himoya surasi",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_creation_protection",
+          "title": "Kechda Allohning mukammal kalimalari bilan panoh",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_adhkar",
+          "title": "Kechki zikrlar",
+          "timeSlots": []
+        },
+        {
+          "id": "ayat_al_kursi",
+          "title": "Oyatul Kursiy",
+          "timeSlots": []
+        },
+        {
+          "id": "three_quls",
+          "title": "Qur'onning oxirgi uch surasi",
+          "timeSlots": []
+        },
+        {
+          "id": "last_two_ayahs_baqarah",
+          "title": "«Baqara» surasining oxirgi ikki oyati",
+          "timeSlots": []
+        },
+        {
+          "id": "daily_essential_duas",
+          "title": "Asosiy kundalik duolar",
+          "timeSlots": []
+        },
+        {
+          "id": "general_world_hereafter_good",
+          "title": "Dunyo va oxirat yaxshiligi",
+          "timeSlots": []
+        },
+        {
+          "id": "ask_for_paradise",
+          "title": "Jannatni so‘rash va do‘zaxdan panoh",
+          "timeSlots": []
+        },
+        {
+          "id": "religion_world_hereafter",
+          "title": "Din, hayot va oxiratni isloh qilish",
+          "timeSlots": []
+        },
+        {
+          "id": "good_ending",
+          "title": "Yaxshi oqibatni so‘rash",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "after_prayer",
+      "emoji": "🤲",
+      "title": "Namozdan keyin",
+      "items": [
+        {
+          "id": "after_prayer_istighfar",
+          "title": "Namozdan keyin uch marta mag‘firat so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tahlil_no_preventer",
+          "title": "Namozdan keyin tavhid va Alloh hukmronligini e’tirof etish",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tahlil_full_praise",
+          "title": "Namozdan keyingi to‘liq tavhid zikri",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tasbih_33_33_34",
+          "title": "Namozdan keyingi tasbeh: 33, 33 va 34",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tasbih_complete_100",
+          "title": "Namozdan keyingi yuztaga to‘ldiriladigan tasbeh",
+          "timeSlots": []
+        },
+        {
+          "id": "ayat_al_kursi_after_prayer",
+          "title": "Farz namozidan keyin Oyatul Kursiy",
+          "timeSlots": []
+        },
+        {
+          "id": "protective_surahs_after_prayer",
+          "title": "Farz namozidan keyingi himoya suralari",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_refuge_disbelief_poverty_grave",
+          "title": "Kufr, kambag‘allik va qabr azobidan panoh",
+          "timeSlots": []
+        },
+        {
+          "id": "fajr_tahlil_ten",
+          "title": "Bomdoddan keyingi o‘n martalik tahlil",
+          "timeSlots": []
+        },
+        {
+          "id": "maghrib_tahlil_ten",
+          "title": "Shom namozidan keyingi o‘n martalik tahlil",
+          "timeSlots": []
+        },
+        {
+          "id": "fajr_beneficial_knowledge_provision_deeds",
+          "title": "Foydali ilm, pok rizq va qabul qilingan amal",
+          "timeSlots": []
+        },
+        {
+          "id": "istighfar_3",
+          "title": "Istig‘for (3 marta)",
+          "timeSlots": []
+        },
+        {
+          "id": "allahumma_antas_salam",
+          "title": "Allohumma antas-Salom",
+          "timeSlots": []
+        },
+        {
+          "id": "subhanallah_33",
+          "title": "Subhanalloh (33 marta)",
+          "timeSlots": []
+        },
+        {
+          "id": "alhamdulillah_33",
+          "title": "Alhamdulillah (33 marta)",
+          "timeSlots": []
+        },
+        {
+          "id": "allahu_akbar_34",
+          "title": "Allohu akbar (34 marta)",
+          "timeSlots": []
+        },
+        {
+          "id": "la_ilaha_illallah_wahdahu",
+          "title": "La ilaha illallohu vahdahu",
+          "timeSlots": []
+        },
+        {
+          "id": "help_in_worship",
+          "title": "Zikr va ibodatda yordam",
+          "timeSlots": []
+        },
+        {
+          "id": "forgiveness_in_prayer",
+          "title": "Gunohni tan olish va mag‘firat so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "other_after_prayer_adhkar",
+          "title": "Namozdan keyingi boshqa zikrlar",
+          "timeSlots": []
+        },
+        {
+          "id": "accept_our_deeds",
+          "title": "Ibodatni qabul qilishni so‘rash",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "faith_steadfastness",
+      "emoji": "🕋",
+      "title": "Iymon va sobitlik",
+      "items": [
+        {
+          "id": "fear_of_shirk",
+          "title": "Oshkora va yashirin shirkdan panoh",
+          "timeSlots": []
+        },
+        {
+          "id": "guidance_piety_chastity",
+          "title": "Hidoyat, taqvo va qanoat",
+          "timeSlots": []
+        },
+        {
+          "id": "purification_of_soul",
+          "title": "Nafsni poklash",
+          "timeSlots": []
+        },
+        {
+          "id": "steadfast_heart",
+          "title": "Qalbning dinda sobitligi",
+          "timeSlots": []
+        },
+        {
+          "id": "ask_for_allahs_love",
+          "title": "Allohning muhabbatini so‘rash",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "character_heart",
+      "emoji": "💚",
+      "title": "Axloq va qalb",
+      "items": [
+        {
+          "id": "evil_character_actions_desires",
+          "title": "Yomon xulq, amal va istaklardan panoh",
+          "timeSlots": []
+        },
+        {
+          "id": "evil_senses_heart_desire",
+          "title": "Eshitish, ko‘rish, til va qalb yomonligidan panoh",
+          "timeSlots": []
+        },
+        {
+          "id": "hunger_and_treachery",
+          "title": "Ochlik va xiyonatdan panoh",
+          "timeSlots": []
+        },
+        {
+          "id": "evil_of_deeds",
+          "title": "O‘tgan va kelajak amallar yomonligidan panoh",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "before_sleep",
+      "emoji": "🌙",
+      "title": "Uxlashdan oldin",
+      "items": [
+        {
+          "id": "before_sleep_dua",
+          "title": "Uyqudan oldingi duo",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "sleep_ayat_al_kursi",
+          "title": "Uyqudan oldin Oyatul Kursiy",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "sleep_three_quls",
+          "title": "Uyqudan oldin oxirgi uch sura",
+          "timeSlots": []
+        },
+        {
+          "id": "sleep_last_ayahs_baqarah",
+          "title": "Uyqudan oldin «Baqara» surasining oxirgi oyatlari",
+          "timeSlots": []
+        },
+        {
+          "id": "waking_at_night_dua",
+          "title": "Kechasi uyg‘ongandagi duo",
+          "timeSlots": []
+        },
+        {
+          "id": "before_sleep",
+          "title": "Uxlashdan oldin",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "sleep_surrender",
+          "title": "Uxlashdan oldin o‘zini Allohga topshirish",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "after_bad_dream",
+          "title": "Yomon tushdan keyin",
+          "timeSlots": [
+            "night"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after_waking",
+      "emoji": "☀",
+      "title": "Uyg'ongandan keyin",
+      "items": [
+        {
+          "id": "after_sleep_dua",
+          "title": "Uyqudan uyg‘ongandan keyingi duo",
+          "timeSlots": [
+            "after_waking"
+          ]
+        },
+        {
+          "id": "gratitude_new_life",
+          "title": "Yangi hayot uchun shukr",
+          "timeSlots": []
+        },
+        {
+          "id": "after_waking_adhkar",
+          "title": "Uyg‘ongandan keyingi zikrlar",
+          "timeSlots": []
+        },
+        {
+          "id": "waking_up",
+          "title": "Uyqudan uyg‘onganda",
+          "timeSlots": [
+            "after_waking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prayer_mosque",
+      "emoji": "🕌",
+      "title": "Namoz va masjid",
+      "items": [
+        {
+          "id": "after_wudu",
+          "title": "Tahoratdan keyin",
+          "timeSlots": []
+        },
+        {
+          "id": "entering_mosque",
+          "title": "Masjidga kirishda",
+          "timeSlots": []
+        },
+        {
+          "id": "leaving_mosque",
+          "title": "Masjiddan chiqishda",
+          "timeSlots": []
+        },
+        {
+          "id": "adhan_response",
+          "title": "Muazzinga javob",
+          "timeSlots": []
+        },
+        {
+          "id": "after_adhan",
+          "title": "Azondan keyin",
+          "timeSlots": []
+        },
+        {
+          "id": "between_adhan_iqamah",
+          "title": "Azon va iqomat orasida",
+          "timeSlots": []
+        },
+        {
+          "id": "iqamah_started",
+          "title": "Iqomat boshlanganda",
+          "timeSlots": []
+        },
+        {
+          "id": "straighten_rows",
+          "title": "Saf tortish",
+          "timeSlots": []
+        },
+        {
+          "id": "opening_takbir",
+          "title": "Namoz ochilish takbiri",
+          "timeSlots": []
+        },
+        {
+          "id": "opening_supplication",
+          "title": "Namoz boshidagi duo",
+          "timeSlots": []
+        },
+        {
+          "id": "before_wudu",
+          "title": "Tahoratdan oldin",
+          "timeSlots": []
+        },
+        {
+          "id": "going_to_prayer",
+          "title": "Namozga chiqishda",
+          "timeSlots": []
+        },
+        {
+          "id": "during_adhan",
+          "title": "Azon aytilayotganda",
+          "timeSlots": []
+        },
+        {
+          "id": "prayer_opening_praise",
+          "title": "Namozning boshlanish duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "prayer_opening_purification",
+          "title": "Gunohlardan poklanish uchun namoz boshlanish duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_basic_glorification",
+          "title": "Ruku’dagi asosiy zikr",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_forgiveness",
+          "title": "Ruku’ va sajdada tasbeh hamda mag‘firat",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_holy_lord",
+          "title": "Farishtalar va Ruhning Muqaddas Parvardigori",
+          "timeSlots": []
+        },
+        {
+          "id": "rising_from_ruku",
+          "title": "Ruku’dan ko‘tarilganda",
+          "timeSlots": []
+        },
+        {
+          "id": "standing_abundant_praise",
+          "title": "Ruku’dan keyingi ko‘p hamd",
+          "timeSlots": []
+        },
+        {
+          "id": "sujud_basic_glorification",
+          "title": "Sajdadagi asosiy zikr",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_forgiveness",
+          "title": "Ruku’ va sajdada tasbeh hamda mag‘firat",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_holy_lord",
+          "title": "Farishtalar va Ruhning Muqaddas Parvardigori",
+          "timeSlots": []
+        },
+        {
+          "id": "sujud_complete_forgiveness",
+          "title": "Sajdada to‘liq mag‘firat so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "between_prostrations_full",
+          "title": "Ikki sajda orasidagi duo",
+          "timeSlots": []
+        },
+        {
+          "id": "tashahhud_ibn_masud",
+          "title": "Ibn Mas’ud tashahhudi",
+          "timeSlots": []
+        },
+        {
+          "id": "salawat_ibrahimiyya",
+          "title": "Salavoti Ibrohimiyya",
+          "timeSlots": []
+        },
+        {
+          "id": "salawat_abu_humayd",
+          "title": "Abu Humayd rivoyatidagi salovat",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_sin_and_debt",
+          "title": "Gunoh va qarz og‘irligidan panoh",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_tawhid_forgiveness",
+          "title": "Tavhid guvohligi bilan mag‘firat",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_greatest_name",
+          "title": "Allohning buyuk ismi bilan duo",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_mannan_paradise",
+          "title": "Allohning ismlari bilan jannatni so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "witr_qunut_hasan",
+          "title": "Hasan rivoyatidagi vitr qunuti",
+          "timeSlots": []
+        },
+        {
+          "id": "witr_qunut_hanafi",
+          "title": "Hanafiy mazhabidagi vitr qunuti",
+          "timeSlots": []
+        },
+        {
+          "id": "after_witr_subhanal_malikil_quddus",
+          "title": "Vitr namozidan keyin",
+          "timeSlots": []
+        },
+        {
+          "id": "four_trials_after_tashahhud",
+          "title": "To‘rt buyuk sinovdan panoh",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "food_drink",
+      "emoji": "🍽",
+      "title": "Ovqat va ichimlik",
+      "items": [
+        {
+          "id": "before_eating",
+          "title": "Ovqatdan oldin",
+          "timeSlots": []
+        },
+        {
+          "id": "after_eating_provision",
+          "title": "Ovqatdan keyin: berilgan rizq uchun shukr",
+          "timeSlots": []
+        },
+        {
+          "id": "after_eating_abundant_praise",
+          "title": "Ovqatdan keyin: ko‘p va barakali hamd",
+          "timeSlots": []
+        },
+        {
+          "id": "after_drinking",
+          "title": "Ichimlikdan keyin",
+          "timeSlots": []
+        },
+        {
+          "id": "after_eating",
+          "title": "Ovqatdan keyin",
+          "timeSlots": []
+        },
+        {
+          "id": "forgot_bismillah",
+          "title": "«Bismillah» aytish unutilsa",
+          "timeSlots": []
+        },
+        {
+          "id": "breaking_fast",
+          "title": "Iftor paytida",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_guests",
+          "title": "Mehmonning mezbonlar uchun duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "after_meal_treat",
+          "title": "Taom va ichimlik bergan kishi uchun",
+          "timeSlots": []
+        },
+        {
+          "id": "iftar_at_host",
+          "title": "Ziyofatdan keyin mezbonlar uchun duo",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "daily_purity",
+      "emoji": "🚿",
+      "title": "Kundalik hayot va tozalik",
+      "items": [
+        {
+          "id": "entering_toilet",
+          "title": "Hojatxonaga kirishdan oldin",
+          "timeSlots": []
+        },
+        {
+          "id": "leaving_toilet",
+          "title": "Hojatxonadan chiqqanda",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "daily_etiquette",
+      "emoji": "🤝",
+      "title": "Kundalik odob",
+      "items": [
+        {
+          "id": "sneezing_etiquette",
+          "title": "Aksirganda nima aytiladi",
+          "timeSlots": []
+        },
+        {
+          "id": "anger_refuge",
+          "title": "G‘azab paytida",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "communication_gatherings",
+      "emoji": "💬",
+      "title": "Suhbat va majlislar",
+      "items": [
+        {
+          "id": "gathering_expiation",
+          "title": "Majlis xatolarining kafforati",
+          "timeSlots": []
+        },
+        {
+          "id": "love_for_allah_response",
+          "title": "Alloh uchun sevgan kishiga javob",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "daily_states",
+      "emoji": "🌿",
+      "title": "Kundalik holatlar",
+      "items": [
+        {
+          "id": "hearing_rooster",
+          "title": "Xo‘roz qichqirig‘ini eshitganda",
+          "timeSlots": []
+        },
+        {
+          "id": "hearing_donkey",
+          "title": "Eshak hangraganini eshitganda",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "emoji": "👕",
+      "title": "Kiyim",
+      "items": [
+        {
+          "id": "new_clothes",
+          "title": "Yangi kiyim kiyganda",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_for_new_clothes",
+          "title": "Yangi kiyim kiygan kishiga duo",
+          "timeSlots": []
+        },
+        {
+          "id": "wearing_clothes",
+          "title": "Kiyim kiyganda",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "home_travel",
+      "emoji": "🚶",
+      "title": "Uy va safar",
+      "items": [
+        {
+          "id": "leaving_home",
+          "title": "Uydan chiqishda",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "entering_home",
+          "title": "Uyga kirishda",
+          "timeSlots": []
+        },
+        {
+          "id": "before_travel",
+          "title": "Safardan oldin",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "travel_dua",
+          "title": "Safar duosi",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "return_from_travel",
+          "title": "Safardan qaytishda",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "stopping_place",
+          "title": "Yangi joyda to‘xtaganda",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "entering_town",
+          "title": "Shahar yoki qishloqqa kirishda",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "travel_uphill_downhill",
+          "title": "Safarda ko‘tarilish va tushishda",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "traveler_dua",
+          "title": "Musofirning duosi",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "returning_home",
+          "title": "Uyga qaytishda",
+          "timeSlots": []
+        },
+        {
+          "id": "new_home",
+          "title": "Yangi joyga joylashganda",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "emoji": "👨‍👩‍👧",
+      "title": "Oila",
+      "items": [
+        {
+          "id": "newlywed_blessing",
+          "title": "Yangi turmush qurganlarni tabriklash",
+          "timeSlots": []
+        },
+        {
+          "id": "spouse_goodness_and_protection",
+          "title": "Turmush o‘rtog‘ining yaxshiligini so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "before_intimacy",
+          "title": "Er-xotin yaqinligidan oldin",
+          "timeSlots": []
+        },
+        {
+          "id": "family_comfort_and_leadership",
+          "title": "Solih oila va taqvodorlarga namuna",
+          "timeSlots": []
+        },
+        {
+          "id": "prayer_for_self_and_offspring",
+          "title": "O‘zi va zurriyoti uchun namozda sobitlik",
+          "timeSlots": []
+        },
+        {
+          "id": "gratitude_and_offspring_righteousness",
+          "title": "Allohga shukr va zurriyotni isloh qilish",
+          "timeSlots": []
+        },
+        {
+          "id": "submission_and_righteous_descendants",
+          "title": "Allohga taslimlik va solih zurriyot",
+          "timeSlots": []
+        },
+        {
+          "id": "righteous_offspring_zakariyya",
+          "title": "Zakariyoning yaxshi zurriyot so‘rashi",
+          "timeSlots": []
+        },
+        {
+          "id": "not_left_childless",
+          "title": "Zurriyotsiz qoldirmaslikni so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "righteous_child_ibrahim",
+          "title": "Ibrohimning solih farzand so‘rashi",
+          "timeSlots": []
+        },
+        {
+          "id": "children_protection_ibrahim",
+          "title": "Bolalarni Allohning mukammal kalimalari bilan himoyalash",
+          "timeSlots": []
+        },
+        {
+          "id": "for_parents",
+          "title": "Ota-ona uchun duo",
+          "timeSlots": []
+        },
+        {
+          "id": "for_children",
+          "title": "Farzandlar uchun duo",
+          "timeSlots": []
+        },
+        {
+          "id": "for_spouse",
+          "title": "Er-xotin uchun duo",
+          "timeSlots": []
+        },
+        {
+          "id": "newborn",
+          "title": "Chaqaloq tug‘ilganda",
+          "timeSlots": []
+        },
+        {
+          "id": "for_family",
+          "title": "Oila uchun duo",
+          "timeSlots": []
+        },
+        {
+          "id": "for_relatives",
+          "title": "Qarindoshlar uchun duo",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "work_study",
+      "emoji": "💼",
+      "title": "Ish va o'qish",
+      "items": [
+        {
+          "id": "increase_in_knowledge",
+          "title": "Ilmni ziyoda qilishni so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "fajr_beneficial_knowledge_provision_deeds",
+          "title": "Foydali ilm, pok rizq va qabul qilingan amal",
+          "timeSlots": []
+        },
+        {
+          "id": "refuge_from_useless_knowledge_four",
+          "title": "To‘rt ma’naviy ofatdan panoh",
+          "timeSlots": []
+        },
+        {
+          "id": "wisdom_and_righteous_company",
+          "title": "Hikmat va solihlar qatoriga qo‘shilish",
+          "timeSlots": []
+        },
+        {
+          "id": "musa_ease_and_eloquence",
+          "title": "Ishni yengillashtirish va nutq ravshanligi",
+          "timeSlots": []
+        },
+        {
+          "id": "truthful_entrance_and_exit",
+          "title": "Yaxshi kirish, yaxshi chiqish va yordam",
+          "timeSlots": []
+        },
+        {
+          "id": "make_difficulty_easy",
+          "title": "Qiyin ishni yengillashtirish",
+          "timeSlots": []
+        },
+        {
+          "id": "before_work",
+          "title": "Ishdan oldin",
+          "timeSlots": []
+        },
+        {
+          "id": "before_exam",
+          "title": "Imtihondan oldin",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbi_zidni_ilma",
+          "title": "Ilmni ziyoda qilishni so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "useful_knowledge",
+          "title": "Foydali ilm so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "refuge_from_useless_knowledge",
+          "title": "Foydasiz ilmdan panoh",
+          "timeSlots": []
+        },
+        {
+          "id": "halal_rizq_work",
+          "title": "Halol rizq so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "ease_in_affairs",
+          "title": "Ishlarni yengillashtirishni so‘rash",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "illness_healing",
+      "emoji": "🩺",
+      "title": "Kasallik va shifo",
+      "items": [
+        {
+          "id": "ayyub_affliction_mercy",
+          "title": "Ayyubning kasallik sinovidagi duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "calamity_dua",
+          "title": "Musibat yoki yo‘qotish paytida",
+          "timeSlots": []
+        },
+        {
+          "id": "healing_lord_of_mankind",
+          "title": "Odamlar Parvardigoridan shifo",
+          "timeSlots": []
+        },
+        {
+          "id": "ruqyah_in_name_of_allah",
+          "title": "Allohning nomi bilan ruqya",
+          "timeSlots": []
+        },
+        {
+          "id": "body_pain_three_and_seven",
+          "title": "Tanadagi og‘riq paytidagi duo",
+          "timeSlots": []
+        },
+        {
+          "id": "visit_sick_healing_seven",
+          "title": "Bemorni ko‘rganda yetti martalik duo",
+          "timeSlots": []
+        },
+        {
+          "id": "visit_sick_no_harm_purification",
+          "title": "Bemorga tasalli va poklanish umidi",
+          "timeSlots": []
+        },
+        {
+          "id": "healing_with_soil_and_saliva",
+          "title": "Tuproq bilan rivoyat qilingan ruqya",
+          "timeSlots": []
+        },
+        {
+          "id": "refuge_from_severe_diseases",
+          "title": "Og‘ir kasalliklardan panoh",
+          "timeSlots": []
+        },
+        {
+          "id": "fever_cooling_supplication",
+          "title": "Isitma paytida Allohga murojaat",
+          "timeSlots": []
+        },
+        {
+          "id": "pain_in_body",
+          "title": "Tanadagi og‘riq paytida",
+          "timeSlots": []
+        },
+        {
+          "id": "healing_sick",
+          "title": "Bemorning shifosi uchun duo",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_sick_seven_times",
+          "title": "Bemor uchun yetti martalik duo",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_sick_encouragement",
+          "title": "Bemorga tasalli so‘zlari",
+          "timeSlots": []
+        },
+        {
+          "id": "ruqyah_for_illness",
+          "title": "Kasallik va yomon ko‘zdan ruqya",
+          "timeSlots": []
+        }
+      ],
+      "disclaimer": "Duo va joiz ruqya Allohga ibodat va murojaat shakllaridir. Ular tibbiy tekshiruvning o‘rnini bosmaydi, belgilangan davolanishni bekor qilmaydi va shoshilinch yordamni kechiktirish uchun asos bo‘lmaydi."
+    },
+    {
+      "id": "funeral_janaza",
+      "emoji": "🕯",
+      "title": "Janoza va dafn",
+      "items": [
+        {
+          "id": "dying_person_shahada",
+          "title": "O‘lim oldidagi kishiga shahodatni eslatish",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_living_and_dead",
+          "title": "Janoza namozining umumiy duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_deceased_full",
+          "title": "Janoza namozida marhum uchun to‘liq duo",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_deceased_protection",
+          "title": "Marhumni himoya qilish duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_child_supplication",
+          "title": "Bola uchun janoza namozi duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "placing_deceased_in_grave",
+          "title": "Marhumni qabrga qo‘yishda",
+          "timeSlots": []
+        },
+        {
+          "id": "after_burial_steadfastness",
+          "title": "Dafndan keyin mag‘firat va sobitlik so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_graves",
+          "title": "Qabristonni ziyorat qilish duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "prophetic_condolence",
+          "title": "Payg‘ambarona ta’ziya so‘zlari",
+          "timeSlots": []
+        },
+        {
+          "id": "general_condolence_prayer",
+          "title": "Qisqa ta’ziya duosi",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "trials",
+      "emoji": "❤️",
+      "title": "Sinovlar",
+      "items": [
+        {
+          "id": "distress_dua",
+          "title": "Kuchli tashvish va musibat paytida",
+          "timeSlots": []
+        },
+        {
+          "id": "anxiety_and_debt",
+          "title": "Tashvish, ojizlik va qarzdan",
+          "timeSlots": []
+        },
+        {
+          "id": "calamity_dua",
+          "title": "Musibatdagi ajr va yaxshiroq o‘rinbosar",
+          "timeSlots": []
+        },
+        {
+          "id": "condolence_words",
+          "title": "Ta’ziya so‘zlari",
+          "timeSlots": []
+        },
+        {
+          "id": "anxiety",
+          "title": "Xavotir paytida",
+          "timeSlots": []
+        },
+        {
+          "id": "grief",
+          "title": "G‘am-qayg‘u paytida",
+          "timeSlots": []
+        },
+        {
+          "id": "fear",
+          "title": "Qo‘rquv paytida",
+          "timeSlots": []
+        },
+        {
+          "id": "illness",
+          "title": "Kasallik paytida",
+          "timeSlots": []
+        },
+        {
+          "id": "distress",
+          "title": "Kuchli tanglik paytida",
+          "timeSlots": []
+        },
+        {
+          "id": "poverty",
+          "title": "Kambag‘allik va ehtiyoj paytida",
+          "timeSlots": []
+        },
+        {
+          "id": "debts",
+          "title": "Qarzdorlik paytida",
+          "timeSlots": []
+        },
+        {
+          "id": "misfortune",
+          "title": "Musibat paytida",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "emoji": "🌧",
+      "title": "Tabiiy hodisalar",
+      "items": [
+        {
+          "id": "during_rain",
+          "title": "Yomg‘ir paytida",
+          "timeSlots": []
+        },
+        {
+          "id": "when_raining",
+          "title": "Yomg‘ir yog‘ayotganda",
+          "timeSlots": []
+        },
+        {
+          "id": "after_rain",
+          "title": "Yomg‘irdan keyin",
+          "timeSlots": []
+        },
+        {
+          "id": "strong_wind",
+          "title": "Kuchli shamol paytida",
+          "timeSlots": []
+        },
+        {
+          "id": "thunder_lightning",
+          "title": "Momaqaldiroq va chaqmoq paytida",
+          "timeSlots": []
+        },
+        {
+          "id": "new_moon",
+          "title": "Yangi oy ko‘ringanda",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "protection",
+      "emoji": "🛡",
+      "title": "Himoya",
+      "items": [
+        {
+          "id": "from_shaytan",
+          "title": "Shaytondan himoyalanish",
+          "timeSlots": []
+        },
+        {
+          "id": "from_evil_eye",
+          "title": "Ko‘z tegishidan himoyalanish",
+          "timeSlots": []
+        },
+        {
+          "id": "from_sorcery",
+          "title": "Sehr-jodudan himoyalanish",
+          "timeSlots": []
+        },
+        {
+          "id": "from_harm",
+          "title": "Zarardan himoyalanish",
+          "timeSlots": []
+        },
+        {
+          "id": "protect_children",
+          "title": "Bolalarni himoya qilish",
+          "timeSlots": []
+        },
+        {
+          "id": "protect_property",
+          "title": "Mol-mulkni himoya qilish",
+          "timeSlots": []
+        },
+        {
+          "id": "loss_of_blessings",
+          "title": "Ne’mat va ofiyatning ketishidan panoh",
+          "timeSlots": []
+        },
+        {
+          "id": "severe_trials_bad_fate",
+          "title": "Og‘ir sinov va yomon oqibatdan panoh",
+          "timeSlots": []
+        },
+        {
+          "id": "laziness_old_age_dajjal_grave",
+          "title": "Dangasalik, qarilik ojizligi va buyuk sinovlardan",
+          "timeSlots": []
+        },
+        {
+          "id": "debt_enemy_rejoicing",
+          "title": "Qarz og‘irligi va dushmanlar masxarasidan",
+          "timeSlots": []
+        },
+        {
+          "id": "four_trials_after_tashahhud",
+          "title": "To‘rt buyuk sinovdan panoh",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "repentance",
+      "emoji": "🤲",
+      "title": "Tavba",
+      "items": [
+        {
+          "id": "istighfar",
+          "title": "Istig‘for",
+          "timeSlots": []
+        },
+        {
+          "id": "yunus_dua",
+          "title": "Yunus payg‘ambarning duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "forgiveness_sins",
+          "title": "Gunohlarni mag‘firat qilishni so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "repentance_after_mistake",
+          "title": "Xatodan keyingi tavba",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "rizq",
+      "emoji": "💰",
+      "title": "Rizq va baraka",
+      "items": [
+        {
+          "id": "need_for_allah_goodness",
+          "title": "Allohning yaxshiligiga muhtojlikni tan olish",
+          "timeSlots": []
+        },
+        {
+          "id": "lawful_sufficiency_and_grace",
+          "title": "Halol bilan kifoyalanish va haromdan behojatlik",
+          "timeSlots": []
+        },
+        {
+          "id": "halal_rizq",
+          "title": "Halol rizq so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "barakah",
+          "title": "Baraka so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "ease_debts",
+          "title": "Qarzni yengil to‘lashni so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "success_trade",
+          "title": "Savdoda muvaffaqiyat so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "blessing_work",
+          "title": "Ishda baraka so‘rash",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "quranic_duas",
+      "emoji": "📖",
+      "title": "Qur'ondan duolar",
+      "items": [
+        {
+          "id": "parents_mercy",
+          "title": "Ota-onaga rahmat so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "parents_and_believers_forgiveness",
+          "title": "O‘zi, ota-onasi va mo‘minlar uchun mag‘firat",
+          "timeSlots": []
+        },
+        {
+          "id": "noah_parents_home_believers",
+          "title": "Nuhning ota-onasi va mo‘minlar uchun duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "noah_help_against_denial",
+          "title": "Nuhning rad etilishga qarshi yordam duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "noah_blessed_landing",
+          "title": "Nuhning barakali joyga tushirish duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "solomon_gratitude_parents",
+          "title": "O‘zi va ota-onasiga berilgan ne’matlarga shukr",
+          "timeSlots": []
+        },
+        {
+          "id": "believers_no_rancor",
+          "title": "Mo‘minlarni mag‘firat qilish va qalbni poklash",
+          "timeSlots": []
+        },
+        {
+          "id": "hearts_not_deviate",
+          "title": "Hidoyatdan keyin qalbni saqlash",
+          "timeSlots": []
+        },
+        {
+          "id": "believers_forgiveness_mercy",
+          "title": "Imon, mag‘firat va rahmat",
+          "timeSlots": []
+        },
+        {
+          "id": "steadfastness_and_victory",
+          "title": "Mag‘firat, sobitlik va yordam",
+          "timeSlots": []
+        },
+        {
+          "id": "reconcile_hearts_and_peace",
+          "title": "Qalblarni yarashtirish va tinchlik yo‘llari",
+          "timeSlots": []
+        },
+        {
+          "id": "guidance_piety_chastity_contentment",
+          "title": "Hidoyat, taqvo, iffatlilik va qanoat",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_atina",
+          "title": "«Robbimiz, bizga yaxshilik ato et»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_ghfir_lana",
+          "title": "«Robbimiz, bizni mag‘firat qil»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbi_zidni_ilma_quran",
+          "title": "Ilmni ziyoda qilish haqidagi Qur’on duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "prophet_refuge_from_devils",
+          "title": "Shaytonlarning vasvasasidan panoh",
+          "timeSlots": []
+        },
+        {
+          "id": "prophet_judge_with_truth",
+          "title": "Haq bilan hukm",
+          "timeSlots": []
+        },
+        {
+          "id": "isa_table_spread",
+          "title": "Osmondan dasturxon so‘rash",
+          "timeSlots": []
+        },
+        {
+          "id": "isa_servants_forgiveness",
+          "title": "Bandalar uchun mag‘firat",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbighfir_li",
+          "title": "«Robbim, mag‘firat qil va rahm et»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbishrahli_sadri",
+          "title": "«Robbim, ko‘ksimni keng qil»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbi_inni_lima_anzalta",
+          "title": "«Robbim, Sen tushiradigan yaxshilikka muhtojman»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_la_tuzigh",
+          "title": "«Robbimiz, qalblarimizni og‘dirma»",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_hablana",
+          "title": "«Robbimiz, juftlarimiz va farzandlarimizdan ko‘z quvonchi ato et»",
+          "timeSlots": []
+        },
+        {
+          "id": "other_quranic_duas",
+          "title": "Qur’ondagi boshqa duolar",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "prophets_duas",
+      "emoji": "👤",
+      "title": "Payg'ambarlar duolari",
+      "items": [
+        {
+          "id": "dua_adam",
+          "title": "Odam عليه السلام duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_nuh",
+          "title": "Nuh عليه السلام duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_ibrahim",
+          "title": "Ibrohim عليه السلام duolari",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_musa",
+          "title": "Muso عليه السلام duolari",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_yunus",
+          "title": "Yunus عليه السلام duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_ayyub",
+          "title": "Ayyub عليه السلام duosi",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_zakariya",
+          "title": "Zakariyo عليه السلام duolari",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_isa",
+          "title": "Iso عليه السلام duolari",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_muhammad",
+          "title": "Muhammad ﷺ duolari",
+          "timeSlots": []
+        }
+      ]
+    }
+  ]
+}

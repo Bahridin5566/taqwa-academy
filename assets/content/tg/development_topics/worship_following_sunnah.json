@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_following_sunnah",
+  "title": "Пайравӣ аз Суннат дар ибодат",
+  "subtitle": "Ибодат бо писанд омадани шаклаш қабул намешавад; он бояд барои Аллоҳ ва мувофиқи роҳнамоии саҳеҳи Расули Худо ﷺ бошад. Пайравӣ аз Суннат омӯзиши шакли собитшудаи ибодат ва худдорӣ аз сохтани маросими динӣ аз пеши худ мебошад.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_following_sunnah_1",
+      "type": "introduction",
+      "text": "Ибодат бо писанд омадани шаклаш қабул намешавад; он бояд барои Аллоҳ ва мувофиқи роҳнамоии саҳеҳи Расули Худо ﷺ бошад. Пайравӣ аз Суннат омӯзиши шакли собитшудаи ибодат ва худдорӣ аз сохтани маросими динӣ аз пеши худ мебошад."
+    },
+    {
+      "id": "worship_following_sunnah_2",
+      "type": "hadithEvidence",
+      "text": "Аллоҳ Расул ﷺ-ро намунаи нек номид (Ал-Аҳзоб, 33:21) ва итоат ба ӯро бо итоат ба Аллоҳ пайваст (Ан-Нисо, 4:80). Расули Худо ﷺ фармуданд, ки амали ба дин воридшудаи бе асос рад мегардад (Саҳеҳ Бухорӣ, №2697; Саҳеҳ Муслим, №1718). Дар намоз низ ба тарзи намози ӯ пайравӣ карда мешавад (Саҳеҳ Бухорӣ, №631)."
+    },
+    {
+      "id": "worship_following_sunnah_3",
+      "type": "mainText",
+      "text": "Воситаи нави техникӣ худ аз худ бидъати динӣ нест. Дар масъалаҳои ихтилофии мазҳабӣ бояд дониш, адаб ва эҳтиром нигоҳ дошта шавад. Тафсилоти ҳанафиро олими соҳибсалоҳият месанҷад."
+    }
+  ]
+}

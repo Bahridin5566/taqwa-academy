@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_fajr",
+  "title": "Fajr Prayer",
+  "subtitle": "Fajr opens the day with obligatory worship and runs from true dawn until sunrise. Allah specifically mentions the witnessed recitation at dawn (Al-Isra 17:78).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_fajr_1",
+      "type": "introduction",
+      "text": "Fajr opens the day with obligatory worship and runs from true dawn until sunrise. Allah specifically mentions the witnessed recitation at dawn (Al-Isra 17:78)."
+    },
+    {
+      "id": "worship_fajr_2",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ taught the virtue of the two cool prayers, Fajr and ‘Asr (Sahih al-Bukhari, no. 574; Sahih Muslim, no. 635), and described the two Sunnah rak‘ahs before Fajr as better than the world and all it contains (Sahih Muslim, no. 725)."
+    },
+    {
+      "id": "worship_fajr_3",
+      "type": "mainText",
+      "text": "Fajr is protected the night before through timely ‘Isha, reduced screen use, alarms, and sufficient sleep. True-dawn calculation, local angles, Sunnah, and make-up details require Hanafi and local astronomical review."
+    }
+  ]
+}

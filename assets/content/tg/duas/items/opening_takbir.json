@@ -1,0 +1,14 @@
+{
+  "id": "opening_takbir",
+  "status": "available",
+  "source": "Такбири таҳрима ҳангоми оғози намоз; ҳадисҳои саҳеҳ дар бораи оғози намоз",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "اللَّهُ أَكْبَرُ",
+      "transliteration": "Allahu akbar.",
+      "translation": "Аллоҳ бузургтар аст."
+    }
+  ],
+  "notes": "Ин такбир ҳангоми ворид шудан ба намоз гуфта мешавад."
+}

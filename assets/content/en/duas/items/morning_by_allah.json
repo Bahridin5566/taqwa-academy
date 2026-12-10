@@ -1,0 +1,14 @@
+{
+  "id": "morning_by_allah",
+  "status": "available",
+  "source": "Hadith of Abu Hurayrah رضي الله عنه, Abu Dawud, no. 5068; sahih",
+  "notes": "Recite once in the morning. This is Abu Dawud’s wording, ending with «وَإِلَيْكَ النُّشُورُ».",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ",
+      "transliteration": "Allahumma bika asbahna, wa bika amsayna, wa bika nahya, wa bika namutu, wa ilaykan-nushur.",
+      "translation": "O Allah, by You we enter the morning, by You we enter the evening, by You we live and by You we die, and to You is the resurrection."
+    }
+  ]
+}

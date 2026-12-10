@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_salah_preparation",
+  "title": "Подготовка к намазу",
+  "subtitle": "Подготовка включает знание времени, очищение, чистоту места и одежды, покрытие аурата, направление к кыбле и намерение согласно применимым правилам. Аллах разъяснил омовение в аяте Аль-Маида 5:6 и повелел украшаться у каждого места поклонения (Аль-Араф, 7:31; смысловой перевод).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_salah_preparation_1",
+      "type": "introduction",
+      "text": "Подготовка включает знание времени, очищение, чистоту места и одежды, покрытие аурата, направление к кыбле и намерение согласно применимым правилам. Аллах разъяснил омовение в аяте Аль-Маида 5:6 и повелел украшаться у каждого места поклонения (Аль-Араф, 7:31; смысловой перевод)."
+    },
+    {
+      "id": "worship_salah_preparation_2",
+      "type": "hadithEvidence",
+      "text": "Посланник Аллаха ﷺ сообщил, что намаз без очищения не принимается (Сахих Муслим, №224; перевод и правовой смысл проверить). Он учил приходить к намазу спокойно, совершая то, что застали, и восполняя пропущенную часть (Сахих аль-Бухари, №636; Сахих Муслим, №602)."
+    },
+    {
+      "id": "worship_salah_preparation_3",
+      "type": "mainText",
+      "text": "Практически полезно заранее проверить время, совершить вуду без расточительства воды, убрать отвлекающее, отключить звук телефона и прийти без спешки. Однако полезная подготовка не становится новым обязательным ритуалом. Подробности нарушителей вуду, аурата, нечистоты, кыблы и намерения должны соответствовать ханафитскому мазхабу."
+    }
+  ]
+}

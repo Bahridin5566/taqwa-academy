@@ -1,0 +1,14 @@
+{
+  "id": "evening_by_allah",
+  "status": "available",
+  "source": "Hadith of Abu Hurayrah رضي الله عنه, Ibn Majah, no. 3868; sahih",
+  "notes": "Recite once in the evening. This is Ibn Majah’s wording, ending with «وَإِلَيْكَ الْمَصِيرُ».",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ",
+      "transliteration": "Allahumma bika amsayna, wa bika asbahna, wa bika nahya, wa bika namutu, wa ilaykal-masir.",
+      "translation": "O Allah, by You we enter the evening, by You we enter the morning, by You we live and by You we die, and to You is the final return."
+    }
+  ]
+}

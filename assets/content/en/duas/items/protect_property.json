@@ -1,0 +1,13 @@
+{
+  "id": "protect_property",
+  "type": "collection",
+  "status": "available",
+  "item_ids": [
+    "entering_home",
+    "leaving_home",
+    "stopping_place",
+    "new_home",
+    "from_harm"
+  ],
+  "notes": "Supplication does not remove the need to secure property, observe fire safety, follow storage requirements and use lawful protective measures."
+}

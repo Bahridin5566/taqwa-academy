@@ -1,0 +1,14 @@
+{
+  "id": "opening_takbir",
+  "status": "available",
+  "source": "The opening takbir of prayer; authentic hadiths on beginning the prayer",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "اللَّهُ أَكْبَرُ",
+      "transliteration": "Allahu akbar.",
+      "translation": "Allah is the Greatest."
+    }
+  ],
+  "notes": "This takbir is pronounced when entering the prayer."
+}

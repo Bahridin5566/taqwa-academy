@@ -1,0 +1,226 @@
+{
+  "lessonId": "topic_life_balance",
+  "title": "Balancing Family, Work, and Religion",
+  "subtitle": "Many people feel that they cannot give enough attention to worship, family, and work at the same time. Some become completely absorbed in their work and neglect their loved ones. Others neglect their responsibilities for the sake of secondary matters. Still others deprive themselves of necessary rest, believing that this is a sign of diligence. Islam teaches us to maintain a just balance by giving every right its proper place.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_balance_1",
+      "type": "introduction",
+      "text": "Many people feel that they cannot give enough attention to worship, family, and work at the same time. Some become completely absorbed in their work and neglect their loved ones. Others neglect their responsibilities for the sake of secondary matters. Still others deprive themselves of necessary rest, believing that this is a sign of diligence. Islam teaches us to maintain a just balance by giving every right its proper place."
+    },
+    {
+      "id": "life_balance_2",
+      "type": "introduction",
+      "text": "The solution is to fulfill one's obligations toward Allah first, then faithfully carry out responsibilities toward other people, work wisely, and leave time for rest, which helps preserve the strength needed for worship and beneficial deeds."
+    },
+    {
+      "id": "life_balance_3",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_balance_4",
+      "type": "introduction",
+      "text": "A proper balance helps a person remain consistent in worship, strengthen family relationships, work honestly, avoid burnout, and fulfill responsibilities more conscientiously."
+    },
+    {
+      "id": "life_balance_5",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_balance_6",
+      "type": "mainText",
+      "text": "A believer strives to fulfill both the rights of Allah and the rights of people, not setting them against one another, but managing time and energy with wisdom while placing trust in Allah."
+    },
+    {
+      "id": "life_balance_7",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_balance_8",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Worship Allah and associate nothing with Him, and show kindness to parents and relatives...\"\nSurah An-Nisa', 4:36.",
+      "_closed": true
+    },
+    {
+      "id": "life_balance_9",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...Seek, through what Allah has given you, the Home of the Hereafter, but do not forget your share of this world...\"\nSurah Al-Qasas, 28:77.",
+      "_closed": true
+    },
+    {
+      "id": "life_balance_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Indeed, Allah commands justice...\"\nSurah An-Nahl, 16:90.",
+      "_closed": true
+    },
+    {
+      "id": "life_balance_11",
+      "type": "mainText",
+      "text": "These verses remind us to worship Allah, treat people with kindness, uphold justice, and maintain a proper attitude toward worldly life."
+    },
+    {
+      "id": "life_balance_12",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_balance_13",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abdullah ibn Amr رضي الله عنهما that the Messenger of Allah ﷺ said:\n\"Indeed, your Lord has a right over you, your own self has a right over you, and your family has a right over you. So give each one who has a right their due.\"\nSahih al-Bukhari (5199).",
+      "_closed": true
+    },
+    {
+      "id": "life_balance_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"The believer who mixes with people and patiently endures the harm they cause is better than the one who does not mix with people and does not patiently endure their harm.\"\nSunan Ibn Majah (4032). Authentic hadith.",
+      "_closed": true
+    },
+    {
+      "id": "life_balance_15",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_balance_16",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ strove to fulfill their duties toward Allah and toward people without neglecting worship, family, or honest work, understanding that every right must be observed."
+    },
+    {
+      "id": "life_balance_17",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_balance_18",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained that the rights of Allah, the rights of the individual, and the rights of others should not be violated in favor of one at the expense of another. Ibn Hajar al-Asqalani, commenting on the hadith about rights, emphasized the importance of moderation and maintaining balance. See: Fath al-Bari, commentary on Hadith no. 5199."
+    },
+    {
+      "id": "life_balance_19",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_balance_20",
+      "type": "mainText",
+      "text": "The obligatory prayers must not be neglected because of work. At the same time, work, providing for one's family, keeping promises, and getting sufficient rest are also important parts of a responsible life. It is beneficial to plan one's time in advance while recognizing that circumstances may sometimes require changing those plans without falling into despair."
+    },
+    {
+      "id": "life_balance_21",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_balance_22",
+      "type": "mainText",
+      "text": "An employee plans the day so that the obligatory prayers are performed on time. Parents make time every day to talk with their children. A student balances study, worship, and rest. A manager does not keep employees longer than necessary and also gives proper attention to family."
+    },
+    {
+      "id": "life_balance_23",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_balance_24",
+      "type": "commonMistake",
+      "text": "Neglecting obligatory worship because of work."
+    },
+    {
+      "id": "life_balance_25",
+      "type": "commonMistake",
+      "text": "Excusing irresponsibility by claiming to be busy."
+    },
+    {
+      "id": "life_balance_26",
+      "type": "commonMistake",
+      "text": "Depriving yourself of necessary rest."
+    },
+    {
+      "id": "life_balance_27",
+      "type": "commonMistake",
+      "text": "Assuming that one responsibility completely cancels another."
+    },
+    {
+      "id": "life_balance_28",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_balance_29",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Am I fulfilling my obligatory duties toward Allah?",
+        "Do I devote enough time to my family?",
+        "Am I carrying out my work responsibilities conscientiously?"
+      ]
+    },
+    {
+      "id": "life_balance_30",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_balance_31",
+      "type": "mainText",
+      "text": "✔ Prepare a simple weekly plan, beginning with the obligatory prayers."
+    },
+    {
+      "id": "life_balance_32",
+      "type": "mainText",
+      "text": "✔ Set aside time every day for your family and for beneficial rest."
+    },
+    {
+      "id": "life_balance_33",
+      "type": "mainText",
+      "text": "✔ Carry out your work responsibilities conscientiously without violating the rights of others."
+    },
+    {
+      "id": "life_balance_34",
+      "type": "mainText",
+      "text": "✔ If difficult questions arise regarding conflicting responsibilities, consult a trustworthy and knowledgeable scholar."
+    },
+    {
+      "id": "life_balance_35",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_balance_36",
+      "type": "mainText",
+      "text": "Balancing family, work, and religion is built upon fulfilling the obligatory rights of Allah and the rights of people. A believer strives to live justly by combining worship, care for family, honest work, and necessary rest, using time wisely while relying upon Allah's help."
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "lessonId": "topic_life_debt_responsibility",
+  "title": "Qarz va qarzdorning mas‘uliyati",
+  "subtitle": "Qarzlarga mas’uliyat bilan munosabatda bo‘lish odamlar o‘rtasidagi ishonchni saqlaydi, har ikki tomonning huquqlarini himoya qiladi va adolatsizlikning oldini olishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_debt_responsibility_1",
+      "type": "section",
+      "title": "Qarz va qarzdorning mas‘uliyati"
+    },
+    {
+      "id": "life_debt_responsibility_2",
+      "type": "mainText",
+      "text": "Islom zarurat tug‘ilganda insonning qarz olishini joiz qiladi, ammo bunga katta mas’uliyat bilan yondashishni talab etadi. Qarz shunchaki moliyaviy masala emas, balki insonlar va Alloh oldidagi majburiyatdir. Agar inson og‘ir ahvolga tushib qolsa, buning o‘zi gunoh hisoblanmaydi. Ammo qarzni ataylab qaytarmaslik, yolg‘on va’dalar berish va ishonchni suiiste’mol qilish og‘ir gunohlardandir."
+    },
+    {
+      "id": "life_debt_responsibility_3",
+      "type": "mainText",
+      "text": "Muammo inson qarzni qaytarish niyatisiz olsa, qarz bergan kishidan yashirinsa, to‘lash imkoniyati bo‘la turib to‘lovni doimiy ravishda kechiktirsa yoki o‘zidan keyin qarzlari haqida hech qanday ma’lumot qoldirmasa yuzaga keladi. Shu bilan birga, qarzni o‘z vaqtida to‘lay olmagan har bir kishini insofsizlikda ayblash ham to‘g‘ri emas, agar u haqiqatan ham bunga qodir bo‘lmagan bo‘lsa."
+    },
+    {
+      "id": "life_debt_responsibility_4",
+      "type": "mainText",
+      "text": "Yechim shundan iboratki, faqat zarurat bo‘lgandagina qarz olish, qarz va kelishilgan muddatni yozib qo‘yish, qarz bergan kishi bilan aloqani saqlash, yuzaga kelgan qiyinchiliklar haqida o‘z vaqtida xabar berish, imkon qadar hech bo‘lmasa qisman to‘lov qilib borish hamda agar qarzni to‘liq uzishga ulgurmaslik xavfi bo‘lsa, oila a’zolari yoki merosxo‘rlarga mavjud qarzlar haqida ma’lum qilish lozim."
+    },
+    {
+      "id": "life_debt_responsibility_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_debt_responsibility_6",
+      "type": "introduction",
+      "text": "Qarzlarga mas’uliyat bilan munosabatda bo‘lish odamlar o‘rtasidagi ishonchni saqlaydi, har ikki tomonning huquqlarini himoya qiladi va adolatsizlikning oldini olishga yordam beradi."
+    },
+    {
+      "id": "life_debt_responsibility_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_debt_responsibility_8",
+      "type": "mainText",
+      "text": "Mo‘min o‘zining qarz majburiyatlarini halollik bilan bajarishga intiladi. Agar bunga haqiqatan ham imkoni bo‘lmasa, vaziyatni ochiq tushuntiradi va qarzni qaytarish uchun qo‘lidan kelgan barcha ishni qiladi."
+    },
+    {
+      "id": "life_debt_responsibility_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_debt_responsibility_10",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Ey imon keltirganlar! Agar ma’lum muddatga qarzlashsangiz, uni yozib qo‘ying.»\n«Al-Baqara» surasi, 2:282.",
+      "_closed": true
+    },
+    {
+      "id": "life_debt_responsibility_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Agar qarzdor tang ahvolda bo‘lsa, unga ahvoli yengillashguncha muhlat bering...»\n«Al-Baqara» surasi, 2:280.",
+      "_closed": true
+    },
+    {
+      "id": "life_debt_responsibility_12",
+      "type": "mainText",
+      "text": "Bu oyatlar qarzlarni yozib qo‘yish, har ikki tomonning huquqlariga rioya qilish va haqiqatan ham og‘ir ahvolga tushgan kishiga mehribonlik ko‘rsatishni o‘rgatadi."
+    },
+    {
+      "id": "life_debt_responsibility_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_debt_responsibility_14",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Boy odamning qarzni kechiktirib to‘lashi zulmdir.»\nSahih al-Buxoriy (2400); Sahih Muslim (1564).",
+      "_closed": true
+    },
+    {
+      "id": "life_debt_responsibility_15",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Kim odamlarning molini uni qaytarish niyati bilan olsa, Alloh unga uni qaytarishga yordam beradi. Kim uni o‘zlashtirish niyati bilan olsa, Alloh uni halok qiladi.»\nSahih al-Buxoriy (2387).",
+      "_closed": true
+    },
+    {
+      "id": "life_debt_responsibility_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_debt_responsibility_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari qarz majburiyatlariga juda jiddiy munosabatda bo‘lganlar. Ular qarzlarini o‘z vaqtida qaytarishga, odamlarning ishonchini asrashga harakat qilganlar va qarz olishga yengil qaramaganlar."
+    },
+    {
+      "id": "life_debt_responsibility_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_debt_responsibility_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy qarz haqidagi hadislarni sharhlar ekan, to‘lash imkoniyati bo‘la turib qarzni ataylab qaytarmaslik zulm ekanini, haqiqatan ham to‘lashga qodir bo‘lmagan kishiga esa muhlat berilishi lozimligini tushuntirgan. Qarang: «Sharh Sahih Muslim», 1564-hadis sharhi."
+    },
+    {
+      "id": "life_debt_responsibility_20",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy «Fath al-Bari»da qarz haqidagi hadislarni sharhlar ekan, qarzni qaytarishga bo‘lgan samimiy niyat halollik belgilaridan ekanini, aldash va boshqalarning molini qasddan o‘zlashtirish esa og‘ir gunohlardan ekanini ta’kidlagan."
+    },
+    {
+      "id": "life_debt_responsibility_21",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_debt_responsibility_22",
+      "type": "mainText",
+      "text": "Bir inson ishidan ayrildi, darhol qarz bergan kishiga qiyinchiliklari haqida xabar berdi, yangi muddatga kelishib oldi va muntazam ravishda hech bo‘lmasa qarzning bir qismini qaytarib bordi. Boshqa bir inson esa to‘lash imkoniyati bo‘la turib yashirinib yurdi, bahonalar o‘ylab topdi va pulini zarur bo‘lmagan xarajatlarga sarfladi. Birinchisi o‘z majburiyatini bajarishga intiladi, ikkinchisi esa boshqalarning huquqlarini ongli ravishda buzadi."
+    },
+    {
+      "id": "life_debt_responsibility_23",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_debt_responsibility_24",
+      "type": "commonMistake",
+      "text": "Qaytarish niyatisiz qarz olish."
+    },
+    {
+      "id": "life_debt_responsibility_25",
+      "type": "commonMistake",
+      "text": "Qarz va kelishilgan muddatni yozib qo‘ymaslik."
+    },
+    {
+      "id": "life_debt_responsibility_26",
+      "type": "commonMistake",
+      "text": "Qarz bergan kishi bilan aloqani uzish."
+    },
+    {
+      "id": "life_debt_responsibility_27",
+      "type": "commonMistake",
+      "text": "Oila a’zolari yoki merosxo‘rlarga mavjud qarzlar haqida ma’lum qilmaslik."
+    },
+    {
+      "id": "life_debt_responsibility_28",
+      "type": "commonMistake",
+      "text": "Haqiqatan ham og‘ir ahvolga tushgan qarzdorni kamsitish."
+    },
+    {
+      "id": "life_debt_responsibility_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_debt_responsibility_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_debt_responsibility_31",
+      "type": "section",
+      "title": "Qarz majburiyatlarimni o‘z vaqtida bajarayapmanmi?"
+    },
+    {
+      "id": "life_debt_responsibility_32",
+      "type": "section",
+      "title": "Qiyinchilik yuzaga kelganda bu haqda halol xabar berayapmanmi?"
+    },
+    {
+      "id": "life_debt_responsibility_33",
+      "type": "section",
+      "title": "Qarz majburiyatlarim yozib qo‘yilganmi?"
+    },
+    {
+      "id": "life_debt_responsibility_34",
+      "type": "section",
+      "title": "Zarurat bo‘lsa, yaqinlarim mening qarzlarim haqida bilishadimi?"
+    },
+    {
+      "id": "life_debt_responsibility_35",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_debt_responsibility_36",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Muddati o‘tgan qarzlaringiz bor-yo‘qligini tekshiring.",
+        "Zarurat bo‘lsa, muddatlarni muhokama qilish uchun qarz bergan kishi bilan bog‘laning.",
+        "Imkon qadar hech bo‘lmasa qarzning bir qismini to‘lang.",
+        "Qarz majburiyatlaringizni yozib qo‘ying va bu ma’lumotlarni saqlang."
+      ]
+    },
+    {
+      "id": "life_debt_responsibility_37",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_debt_responsibility_38",
+      "type": "mainText",
+      "text": "Islom halollikni, mas’uliyatni va insonlarning huquqlariga hurmatni tarbiyalaydi. Qarzni ataylab qaytarmaslik taqiqlangan. Ammo haqiqatan ham og‘ir ahvolga tushgan kishiga majburiyatlarini kamsitish va adolatsiz bosimsiz bajarish imkonini berish lozim. Qarz shartnomalari, majburiyatlarni ta’minlash, bankrotlik, meros, sud nizolari va qonunchilik bilan bog‘liq murakkab masalalarda ishonchli, ilmli olim hamda tegishli malakali mutaxassisga murojaat qilish lozim."
+    }
+  ]
+}

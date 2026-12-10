@@ -1,0 +1,479 @@
+{
+  "lessonId": "topic_life_halal_income",
+  "title": "Halal Earnings",
+  "subtitle": "A great deal depends on the source of one's income. With the money a person earns, he buys food and clothing, pays for housing, raises his children, helps relatives, and spends on righteous causes. If a person pays no attention to whether his income is lawful, the problem affects not only himself but his entire family.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_halal_income_1",
+      "type": "section",
+      "title": "Halal Earnings"
+    },
+    {
+      "id": "life_halal_income_2",
+      "type": "mainText",
+      "text": "Every person needs the means to live. We work to provide for ourselves, our parents, our spouses, our children, to help those in need, and to avoid depending on other people. However, Islam pays attention not only to how much a person earns, but also to the way in which that wealth is acquired."
+    },
+    {
+      "id": "life_halal_income_3",
+      "type": "mainText",
+      "text": "Sometimes a person thinks that the most important thing is a high income. Another believes that if his intentions are good, then the source of the money is no longer so important. Someone else convinces himself that “in our time, there is no other way.” All of this gradually dulls a person's sense of responsibility before Allah and causes him to focus only on the outcome while forgetting the path by which it was achieved."
+    },
+    {
+      "id": "life_halal_income_4",
+      "type": "mainText",
+      "text": "For this reason, it is beneficial for every Muslim to understand what halal earnings are, why lawful income is part of worshipping Allah, and how to preserve the purity of one's wealth."
+    },
+    {
+      "id": "life_halal_income_5",
+      "type": "section",
+      "title": "Why Study This Topic?"
+    },
+    {
+      "id": "life_halal_income_6",
+      "type": "introduction",
+      "text": "A great deal depends on the source of one's income. With the money a person earns, he buys food and clothing, pays for housing, raises his children, helps relatives, and spends on righteous causes. If a person pays no attention to whether his income is lawful, the problem affects not only himself but his entire family."
+    },
+    {
+      "id": "life_halal_income_7",
+      "type": "introduction",
+      "text": "Studying this topic helps not only to avoid what is clearly forbidden, but also to develop honesty, responsibility, people's trust, respect for the rights of others, and an awareness that Allah observes every one of our actions."
+    },
+    {
+      "id": "life_halal_income_8",
+      "type": "introduction",
+      "text": "This knowledge also helps distinguish what is truly forbidden from things that people sometimes declare forbidden merely on the basis of rumors, personal opinions, or cultural traditions."
+    },
+    {
+      "id": "life_halal_income_9",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "life_halal_income_10",
+      "type": "mainText",
+      "text": "Halal earnings are wealth acquired through a means permitted by Islam, without violating the rights of others and without committing what Allah has forbidden."
+    },
+    {
+      "id": "life_halal_income_11",
+      "type": "mainText",
+      "text": "It is not enough simply to choose a profession with a good reputation. It is equally important that the method of earning one's income is honest and in accordance with the rulings of the Shariah."
+    },
+    {
+      "id": "life_halal_income_12",
+      "type": "mainText",
+      "text": "Sometimes the profession itself is lawful, but certain actions within it become the cause of sin."
+    },
+    {
+      "id": "life_halal_income_13",
+      "type": "mainText",
+      "text": "For example, trade is lawful in itself. However, lying to a customer, concealing defects in merchandise, committing fraud, violating an agreement, cheating in weights and measures, or taking another person's money unlawfully turns individual transactions into forbidden ones."
+    },
+    {
+      "id": "life_halal_income_14",
+      "type": "mainText",
+      "text": "On the other hand, some types of work are inherently based on what Islam has prohibited. In such cases, the problem lies not only in the person's conduct, but in the very source of the income itself."
+    },
+    {
+      "id": "life_halal_income_15",
+      "type": "mainText",
+      "text": "Therefore, it is useful to distinguish between three things."
+    },
+    {
+      "id": "life_halal_income_16",
+      "type": "mainText",
+      "text": "The first is the profession or type of activity itself."
+    },
+    {
+      "id": "life_halal_income_17",
+      "type": "mainText",
+      "text": "The second is the method by which a person earns money within that activity."
+    },
+    {
+      "id": "life_halal_income_18",
+      "type": "mainText",
+      "text": "The third is specific prohibited actions that may be committed even in otherwise lawful work."
+    },
+    {
+      "id": "life_halal_income_19",
+      "type": "mainText",
+      "text": "Making this distinction helps us view situations fairly—without declaring what is lawful to be forbidden and without excusing obvious wrongdoing by saying, “Everyone does it.”"
+    },
+    {
+      "id": "life_halal_income_20",
+      "type": "mainText",
+      "text": "Honest work holds an honorable place in Islam regardless of its type, as long as it is lawful and benefits people. It is not the status of a profession that elevates a person before Allah, but rather piety, honesty, and observing His limits."
+    },
+    {
+      "id": "life_halal_income_21",
+      "type": "section",
+      "title": "What Does the Qur'an Say?"
+    },
+    {
+      "id": "life_halal_income_22",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“O mankind! Eat from whatever is on the earth that is lawful and good, and do not follow the footsteps of Satan. Indeed, he is to you a clear enemy.”\nSurah Al-Baqarah, 2:168.",
+      "_closed": true
+    },
+    {
+      "id": "life_halal_income_23",
+      "type": "mainText",
+      "text": "This verse reminds Muslims to pay attention not only to what they consume, but also to whether the means by which it was acquired are lawful."
+    },
+    {
+      "id": "life_halal_income_24",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“O you who believe! Do not consume one another's wealth unlawfully, but only through trade conducted by mutual consent among you.”\nSurah An-Nisa, 4:29.",
+      "_closed": true
+    },
+    {
+      "id": "life_halal_income_25",
+      "type": "mainText",
+      "text": "The Most High has established a general principle for financial dealings: people's property is inviolable, and it must be acquired through fair and lawful means."
+    },
+    {
+      "id": "life_halal_income_26",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“Then, when the prayer has concluded, disperse throughout the land and seek the bounty of Allah, and remember Allah often so that you may succeed.”\nSurah Al-Jumu'ah, 62:10.",
+      "_closed": true
+    },
+    {
+      "id": "life_halal_income_27",
+      "type": "mainText",
+      "text": "Islam does not place worship and work in opposition to one another. After fulfilling one's duty to Allah, a person is permitted to seek provision while maintaining his connection with his Lord and not neglecting worship."
+    },
+    {
+      "id": "life_halal_income_28",
+      "type": "section",
+      "title": "What Does the Authentic Sunnah Say?"
+    },
+    {
+      "id": "life_halal_income_29",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ said:\n“Indeed, Allah is Good and accepts only that which is good.”\nSahih Muslim (1015).",
+      "_closed": true
+    },
+    {
+      "id": "life_halal_income_30",
+      "type": "mainText",
+      "text": "This hadith reminds us that the purity of one's income is connected not only to worldly life but also to worshipping Allah."
+    },
+    {
+      "id": "life_halal_income_31",
+      "type": "hadithEvidence",
+      "text": "The Prophet ﷺ also said:\n“No one has ever eaten food better than that which he earned through the labor of his own hands. And the Prophet of Allah, Dawud (peace be upon him), used to eat from what he earned with his own hands.”\nSahih al-Bukhari (2072).",
+      "_closed": true
+    },
+    {
+      "id": "life_halal_income_32",
+      "type": "mainText",
+      "text": "This hadith demonstrates the great virtue of honest labor. Regardless of one's profession, if it is lawful and a person works conscientiously, such earnings are honorable."
+    },
+    {
+      "id": "life_halal_income_33",
+      "type": "hadithEvidence",
+      "text": "In another authentic hadith, the Messenger of Allah ﷺ said:\n“The seller and the buyer retain the right of choice until they separate. If they are truthful and make everything clear, their transaction will be blessed. But if they conceal the truth and lie, the blessing of their transaction will be erased.”\nSahih al-Bukhari (2079); Sahih Muslim (1532).",
+      "_closed": true
+    },
+    {
+      "id": "life_halal_income_34",
+      "type": "mainText",
+      "text": "Thus, Islam links halal earnings not only to the type of work a person does, but also to truthfulness, transparency, and respect for the rights of others."
+    },
+    {
+      "id": "life_halal_income_35",
+      "type": "mainText",
+      "text": "If complex questions arise concerning modern contracts, investments, finance, corporate activities, taxation, or legal obligations, one should consult a trustworthy and knowledgeable scholar as well as an appropriately qualified specialist."
+    },
+    {
+      "id": "life_halal_income_36",
+      "type": "section",
+      "title": "How the Companions Understood This"
+    },
+    {
+      "id": "life_halal_income_37",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ paid great attention to ensuring that their wealth and earnings were pure. They understood that lawful provision affects worship, the upbringing of one's family, and the condition of the heart."
+    },
+    {
+      "id": "life_halal_income_38",
+      "type": "mainText",
+      "text": "It is narrated that Abu Bakr رضي الله عنه once learned that he had eaten food whose origin caused him concern. Fearing that something which should never have entered his body might remain within him, he made every effort to rid himself of it. This well-known report is recorded in Imam al-Bukhari's Sahih. It does not teach that a person must take matters to extremes; rather, it demonstrates the profound level of piety the Companions had regarding what was lawful."
+    },
+    {
+      "id": "life_halal_income_39",
+      "type": "mainText",
+      "text": "Abdullah ibn Umar رضي الله عنه was also known for his caution in financial matters and his determination to avoid doubtful things. The Companions understood that preserving one's religion sometimes requires refraining even from matters that are not clearly forbidden, if there are serious grounds to fear falling into sin."
+    },
+    {
+      "id": "life_halal_income_40",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "life_halal_income_41",
+      "type": "mainText",
+      "text": "Scholars of different generations explained that halal earnings consist not only of having a lawful profession but also of earning one's income through lawful means."
+    },
+    {
+      "id": "life_halal_income_42",
+      "type": "mainText",
+      "text": "They emphasized several important principles:"
+    },
+    {
+      "id": "life_halal_income_43",
+      "type": "mainText",
+      "text": "— a lawful objective does not justify forbidden means;"
+    },
+    {
+      "id": "life_halal_income_44",
+      "type": "mainText",
+      "text": "— honesty is an essential part of trade, employment, manufacturing, and every other type of activity;"
+    },
+    {
+      "id": "life_halal_income_45",
+      "type": "mainText",
+      "text": "— a person is accountable before Allah for his wealth just as he is accountable for his words and actions;"
+    },
+    {
+      "id": "life_halal_income_46",
+      "type": "mainText",
+      "text": "— if a matter involves complex modern contracts, investments, banking products, taxation, corporate relationships, or legislation, one should consult a trustworthy and knowledgeable scholar as well as an appropriately qualified specialist."
+    },
+    {
+      "id": "life_halal_income_47",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "life_halal_income_48",
+      "type": "section",
+      "title": "Many people think that halal earnings simply mean choosing the \"right profession.\""
+    },
+    {
+      "id": "life_halal_income_49",
+      "type": "mainText",
+      "text": "In reality, the issue is broader than that."
+    },
+    {
+      "id": "life_halal_income_50",
+      "type": "mainText",
+      "text": "Imagine two merchants."
+    },
+    {
+      "id": "life_halal_income_51",
+      "type": "mainText",
+      "text": "Both sell the same lawful product."
+    },
+    {
+      "id": "life_halal_income_52",
+      "type": "mainText",
+      "text": "The first honestly discloses the product's defects, does not deceive the customer, and fulfills his promises."
+    },
+    {
+      "id": "life_halal_income_53",
+      "type": "mainText",
+      "text": "The second conceals defects, exaggerates the product's qualities, and misleads people."
+    },
+    {
+      "id": "life_halal_income_54",
+      "type": "mainText",
+      "text": "They have the same profession, but their methods of earning are different."
+    },
+    {
+      "id": "life_halal_income_55",
+      "type": "mainText",
+      "text": "Or imagine two employees."
+    },
+    {
+      "id": "life_halal_income_56",
+      "type": "mainText",
+      "text": "Both receive a salary."
+    },
+    {
+      "id": "life_halal_income_57",
+      "type": "mainText",
+      "text": "The first conscientiously fulfills his duties during working hours."
+    },
+    {
+      "id": "life_halal_income_58",
+      "type": "mainText",
+      "text": "The second regularly uses work time for personal matters without permission, falsifies reports, or accepts payment for work he did not perform."
+    },
+    {
+      "id": "life_halal_income_59",
+      "type": "mainText",
+      "text": "Outwardly, both receive the same salary, but before Allah their situations are different."
+    },
+    {
+      "id": "life_halal_income_60",
+      "type": "mainText",
+      "text": "Halal earnings begin with one question:"
+    },
+    {
+      "id": "life_halal_income_61",
+      "type": "mainText",
+      "text": "\"Am I earning this money honestly?\""
+    },
+    {
+      "id": "life_halal_income_62",
+      "type": "mainText",
+      "text": "A believer understands that barakah is not measured solely by the amount of income."
+    },
+    {
+      "id": "life_halal_income_63",
+      "type": "mainText",
+      "text": "Sometimes a small but lawful income brings peace to a family, while a large income acquired through forbidden means or deception becomes the cause of constant problems and the absence of inner peace."
+    },
+    {
+      "id": "life_halal_income_64",
+      "type": "mainText",
+      "text": "This does not mean that every hardship is a punishment or that every material blessing is a sign of Allah's pleasure. However, a Muslim strives first and foremost for the purity of his wealth and his conscience."
+    },
+    {
+      "id": "life_halal_income_65",
+      "type": "section",
+      "title": "Real-Life Examples"
+    },
+    {
+      "id": "life_halal_income_66",
+      "type": "mainText",
+      "text": "An employee notices that his manager has mistakenly paid him a higher salary than he was entitled to. No one else has noticed the mistake. He reports the error and returns the excess payment, understanding that honesty is more valuable than an unexpected gain."
+    },
+    {
+      "id": "life_halal_income_67",
+      "type": "mainText",
+      "text": "An entrepreneur is offered a way to increase his profits by concealing part of the information about a product. He refuses to deceive customers, even if it means losing some of them, because he knows that Allah's pleasure is more important than temporary profit."
+    },
+    {
+      "id": "life_halal_income_68",
+      "type": "mainText",
+      "text": "A person earns income online by selling digital services or working in programming, design, or education. If the activity itself is lawful, the terms of cooperation are honest, and the rights of others are not violated, such income may be just as lawful as income from conventional employment."
+    },
+    {
+      "id": "life_halal_income_69",
+      "type": "mainText",
+      "text": "Another person is offered a profitable business deal, but the contract is complex, contains unclear financial obligations, or raises serious concerns. Instead of agreeing hastily, he gathers information and seeks clarification from a trustworthy and knowledgeable scholar as well as an appropriately qualified specialist."
+    },
+    {
+      "id": "life_halal_income_70",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "life_halal_income_71",
+      "type": "commonMistake",
+      "text": "Assuming that if a profession is lawful, then every way of earning within that profession is automatically lawful."
+    },
+    {
+      "id": "life_halal_income_72",
+      "type": "commonMistake",
+      "text": "Thinking that a small lie in business or at work is insignificant."
+    },
+    {
+      "id": "life_halal_income_73",
+      "type": "commonMistake",
+      "text": "Justifying forbidden methods of earning by saying, \"Everyone does it.\""
+    },
+    {
+      "id": "life_halal_income_74",
+      "type": "commonMistake",
+      "text": "Treating the size of one's income as the primary measure of success."
+    },
+    {
+      "id": "life_halal_income_75",
+      "type": "commonMistake",
+      "text": "Giving definitive religious rulings on complex financial contracts without sufficient knowledge."
+    },
+    {
+      "id": "life_halal_income_76",
+      "type": "commonMistake",
+      "text": "Condemning specific individuals without knowing all the circumstances of their work and activities."
+    },
+    {
+      "id": "life_halal_income_77",
+      "type": "section",
+      "title": "Examine Yourself"
+    },
+    {
+      "id": "life_halal_income_78",
+      "type": "questions",
+      "title": "Examine Yourself",
+      "text": "Reflect on the following questions.",
+      "items": [
+        "Do I earn my income through honest means?",
+        "Do I violate the rights of my employer, client, business partner, or customer?",
+        "Do I deliberately conceal important information in order to increase my profit?",
+        "Am I willing to give up doubtful income for the sake of Allah's pleasure?",
+        "Do I strive to learn the religious rulings related to my work?",
+        "Do I consult knowledgeable people when I encounter complex financial issues?",
+        "Do I ask Allah to grant me lawful and blessed provision?"
+      ]
+    },
+    {
+      "id": "life_halal_income_79",
+      "type": "section",
+      "title": "One-Week Practice"
+    },
+    {
+      "id": "life_halal_income_80",
+      "type": "practice",
+      "title": "One-Week Practice",
+      "text": "Throughout this week, try to do the following.",
+      "items": [
+        "Each day, examine one source of your income and ask yourself whether it meets the standards of honesty and lawfulness.",
+        "If you discover an error in calculations, debts, or obligations, make every effort to correct it as soon as possible.",
+        "Give up at least one doubtful transaction or practice if you do not have clear confidence that it is lawful.",
+        "Before beginning your work, renew your intention to earn honestly for the sake of Allah's pleasure and for the benefit of others.",
+        "Every evening, thank Allah for every lawful provision He has granted you, no matter how great or small."
+      ]
+    },
+    {
+      "id": "life_halal_income_81",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "life_halal_income_82",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember:",
+      "items": [
+        "Halal earnings are income from a lawful source, acquired through lawful means.",
+        "Honesty is an essential part of every form of work and business.",
+        "Good intentions do not justify forbidden means.",
+        "The purity of one's wealth affects the heart, worship, and the life of a Muslim.",
+        "Complex financial matters require consulting a trustworthy and knowledgeable scholar as well as an appropriately qualified specialist.",
+        "A believer strives not only to increase his income but, above all, to ensure that it is lawful and blessed."
+      ]
+    }
+  ]
+}

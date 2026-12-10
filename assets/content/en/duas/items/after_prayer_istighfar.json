@@ -1,0 +1,14 @@
+{
+  "id": "after_prayer_istighfar",
+  "status": "available",
+  "source": "Hadith of Thawban رضي الله عنه, Muslim, no. 591",
+  "notes": "Recite three times immediately after completing an obligatory prayer. It is followed by the established formula «اللَّهُمَّ أَنْتَ السَّلَامُ...», which already exists as a separate card.",
+  "repeat": 3,
+  "entries": [
+    {
+      "arabic": "أَسْتَغْفِرُ اللَّهَ",
+      "transliteration": "Astaghfirullah.",
+      "translation": "I seek Allah’s forgiveness."
+    }
+  ]
+}

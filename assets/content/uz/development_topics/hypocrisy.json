@@ -1,0 +1,610 @@
+{
+  "lessonId": "topic_character_hypocrisy",
+  "title": "Ikkiyuzlamachilik",
+  "subtitle": "Ikkiyuzlamachilik — turli odamlarga qarama-qarshi yuzlar ko‘rsatish odatidir; mo‘min odamlar bilan samimiy, halol va adolatli bo‘ladi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "At-Tawba 9:119; As-Saff 61:2-3; Al-Baqara 2:14",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6058, 34; Muslim 2526, 58",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn Hajar al-Asqalani",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "hypocrisy_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "hypocrisy_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "hypocrisy_why_2",
+      "type": "introduction",
+      "text": "Birinchisi kim bilan gaplashayotganiga qarab o‘zini o‘zgartiradi."
+    },
+    {
+      "id": "hypocrisy_why_3",
+      "type": "introduction",
+      "text": "Bir kishiga shunday deydi:"
+    },
+    {
+      "id": "hypocrisy_why_4",
+      "type": "introduction",
+      "text": "\"Men butunlay sen tomondaman.\""
+    },
+    {
+      "id": "hypocrisy_why_5",
+      "type": "introduction",
+      "text": "Keyin uning raqibi oldiga borib, unga ham xuddi shu gapni aytadi."
+    },
+    {
+      "id": "hypocrisy_why_6",
+      "type": "introduction",
+      "text": "Odamning yuziga qarab uni maqtaydi, kulimsiraydi va o‘zini do‘stdek tutadi."
+    },
+    {
+      "id": "hypocrisy_why_7",
+      "type": "introduction",
+      "text": "Ammo u ketishi bilan uni masxara qiladi, kamchiliklarini oshkor etadi va yuziga aytishga jur'at qilolmaydigan gaplarni ortidan gapiradi."
+    },
+    {
+      "id": "hypocrisy_why_8",
+      "type": "introduction",
+      "text": "U bir tomondan ikkinchi tomonga gap tashiydi, kelishmovchiliklarni kuchaytiradi va har qanday vaziyatda o‘zi uchun foyda olishga harakat qiladi."
+    },
+    {
+      "id": "hypocrisy_why_9",
+      "type": "introduction",
+      "text": "Tashqi tomondan u hammaga do‘stdek ko‘rinadi, ammo aslida hech kim unga ishonmaydi."
+    },
+    {
+      "id": "hypocrisy_why_10",
+      "type": "introduction",
+      "text": "Ikkinchi inson esa hamma bilan bir xil muomala qiladi."
+    },
+    {
+      "id": "hypocrisy_why_11",
+      "type": "introduction",
+      "text": "U odamni yuziga maqtab, keyin ortidan yomonlamaydi."
+    },
+    {
+      "id": "hypocrisy_why_12",
+      "type": "introduction",
+      "text": "Agar kimnidir qo‘llab-quvvatlasa, buni samimiy qiladi."
+    },
+    {
+      "id": "hypocrisy_why_13",
+      "type": "introduction",
+      "text": "Agar rozi bo‘lmasa, fikrini halol, adolatli va hurmat bilan bildiradi."
+    },
+    {
+      "id": "hypocrisy_why_14",
+      "type": "introduction",
+      "text": "U hammaning roziligini olish uchun haqiqatni va o‘zining qadr-qimmatini qurbon qilmaydi."
+    },
+    {
+      "id": "hypocrisy_why_15",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "hypocrisy_why_16",
+      "type": "introduction",
+      "text": "Qaysi biriga ishonishlari mumkin?"
+    },
+    {
+      "id": "hypocrisy_why_17",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "hypocrisy_why_18",
+      "type": "introduction",
+      "text": "Aynan samimiylik, halollik va odamlar bilan munosabatda bir xil bo‘lish olijanob axloq va yetuk iymon belgilaridandir."
+    },
+    {
+      "id": "hypocrisy_why_19",
+      "type": "introduction",
+      "text": "Bu fazilatlar ishonchni mustahkamlaydi, do‘stlikni saqlaydi, jamiyatni adovatdan himoya qiladi va insonga ichki xotirjamlik beradi."
+    },
+    {
+      "id": "hypocrisy_why_20",
+      "type": "introduction",
+      "text": "Ikkiyuzlamachilik esa buning aksini qiladi."
+    },
+    {
+      "id": "hypocrisy_why_21",
+      "type": "introduction",
+      "text": "U ishonchni buzadi, nizolarni kuchaytiradi, do‘stlikni soxtalikka aylantiradi va insonni doimo haqiqiy so‘zlari hamda niyatlarini yashirishga majbur qiladi."
+    },
+    {
+      "id": "hypocrisy_why_22",
+      "type": "introduction",
+      "text": "Ikkiyuzlamachi odam kimga nima deganini doimo eslab yurishga majbur bo‘ladi."
+    },
+    {
+      "id": "hypocrisy_why_23",
+      "type": "introduction",
+      "text": "U fosh bo‘lishdan qo‘rqadi va doimiy ichki bezovtalik bilan yashaydi."
+    },
+    {
+      "id": "hypocrisy_why_24",
+      "type": "introduction",
+      "text": "Ertami-kechmi uning qarama-qarshi gaplari oshkor bo‘ladi va u har ikki tomonning hurmatini yo‘qotadi."
+    },
+    {
+      "id": "hypocrisy_why_25",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar samimiylik va rostgo‘ylik bilan ajralib turganlar."
+    },
+    {
+      "id": "hypocrisy_why_26",
+      "type": "introduction",
+      "text": "Ularning odamlarga aytgan so‘zlari qalblaridagi haqiqatga mos kelgan."
+    },
+    {
+      "id": "hypocrisy_why_27",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "hypocrisy_why_28",
+      "type": "introduction",
+      "text": "U zot do‘stlariga nisbatan halol, dushmanlariga nisbatan esa adolatli bo‘lganlar."
+    },
+    {
+      "id": "hypocrisy_why_29",
+      "type": "introduction",
+      "text": "U zot har bir tomonga ular eshitishni istagan narsani aytmaganlar, balki foyda yoki odamlarning munosabatidan qat'i nazar, haqiqatda sobit turganlar."
+    },
+    {
+      "id": "hypocrisy_why_30",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni bitta yuzga, bitta axloqqa va bitta axloqiy tamoyilga ega bo‘lgan shaxs qilib tarbiyalaydi — odamlar oldida ham, ular yo‘qligida ham."
+    },
+    {
+      "id": "hypocrisy_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda ikkiyuzlamachilik nima ekanini;",
+        "uning xushmuomalalik, hikmat va odamlarni yarashtirishdan qanday farq qilishini;",
+        "nima uchun ikkiyuzlamachilik yolg‘on va ishonchga xiyonat bilan bog‘liqligini;",
+        "u inson va jamiyat uchun qanday oqibatlarga olib kelishini;",
+        "samimiylik, halollik va fe'l-atvor barqarorligini qanday rivojlantirishni."
+      ]
+    },
+    {
+      "id": "hypocrisy_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "hypocrisy_main_1",
+      "type": "mainText",
+      "text": "Ikkiyuzlamachilik — bu turli odamlarga turlicha yuz ko‘rsatish, har bir tomonga uning ko‘ngliga yoqadigan gapni aytish va shaxsiy manfaat uchun haqiqiy munosabatini yashirish odatidir. Mo‘min odamlar bilan samimiy, halol va adolatli bo‘ladi, ularning yuziga laganbardorlik qilmaydi va ortidan xiyonat qilmaydi."
+    },
+    {
+      "id": "hypocrisy_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "hypocrisy_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey iymon keltirganlar! Allohdan qo‘rqing va rostgo‘ylar bilan birga bo‘ling.\"\n\"At-Tavba\" surasi, 9:119."
+    },
+    {
+      "id": "hypocrisy_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMo‘min nafaqat ayrim so‘zlarida, balki butun xulq-atvorida ham rostgo‘y bo‘lishi kerak. Odamlar oldida aytgan so‘zlari ularning ortidan aytadigan gaplariga zid bo‘lmasligi lozim."
+    },
+    {
+      "id": "hypocrisy_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey iymon keltirganlar! Nima uchun o‘zingiz qilmaydigan narsani gapirasiz? O‘zingiz qilmaydigan narsani gapirishingiz Alloh nazdida juda yomon ko‘riladigan ishdir.\"\n\"As-Saff\" surasi, 61:2–3."
+    },
+    {
+      "id": "hypocrisy_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh so‘z bilan amalning bir-biriga mos kelmasligini qoralaydi. Inson odamlarga o‘zining haqiqiy xulqiga zid bo‘lgan soxta qiyofani ko‘rsatmasligi kerak."
+    },
+    {
+      "id": "hypocrisy_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ular mo‘minlar bilan uchrashganlarida: «Iymon keltirdik», deydilar. O‘z shaytonlari bilan yolg‘iz qolganlarida esa: «Albatta, biz sizlar bilanmiz. Biz faqat ularni masxara qilayotgan edik», deydilar.\"\n\"Al-Baqara\" surasi, 2:14."
+    },
+    {
+      "id": "hypocrisy_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMunofiqlarning belgilaridan biri turli odamlar oldida turlicha yuz ko‘rsatish edi. Mo‘minlar oldida bir gapni, boshqa muhitda esa mutlaqo teskarisini aytardilar. Ammo shuni tushunish kerakki, ikkiyuzlamachilikning har bir alohida ko‘rinishi insonni avtomatik ravishda Islomdan chiqarmaydi. Bu musulmon o‘zidan tozalashi kerak bo‘lgan og‘ir axloqiy illat va amaliy nifoq belgilaridan biridir."
+    },
+    {
+      "id": "hypocrisy_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "hypocrisy_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Siz odamlarning eng yomonini ikkiyuzlamachi kishi ekanini ko‘rasiz. U bir guruhning oldiga bir yuz bilan, boshqa guruhning oldiga esa boshqa yuz bilan boradi.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", hadis №6058.\nImom Muslim, \"Sahih\", hadis №2526."
+    },
+    {
+      "id": "hypocrisy_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nIkkiyuzlamachilik eng xavfli axloqiy illatlardan biridir. Bunday inson har ikki tomonni aldaydi va odamlarning ishonchidan shaxsiy manfaat uchun foydalanadi."
+    },
+    {
+      "id": "hypocrisy_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Amr رضي الله عنهما rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kimda to‘rtta sifat bo‘lsa, u haqiqiy munofiqdir. Kimda ulardan bittasi bo‘lsa, uni tark etmagunicha unda nifoqning bir sifati bo‘ladi: unga omonat topshirilsa, xiyonat qiladi; gapirsa, yolg‘on gapiradi; ahd qilsa, buzadi; tortishsa, chegaradan oshadi.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", hadis №34.\nImom Muslim, \"Sahih\", hadis №58."
+    },
+    {
+      "id": "hypocrisy_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nIkkiyuzlamachilik ko‘pincha yolg‘on, ishonchga xiyonat, va'dani buzish va adolatsizlik bilan birga bo‘ladi. Agar inson o‘zida bunday sifatlarni topsa, ularni oqlamasligi, balki chin dildan tavba qilib, o‘z xulq-atvorini tuzatishi lozim."
+    },
+    {
+      "id": "hypocrisy_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "hypocrisy_companion_1",
+      "type": "hadithEvidence",
+      "text": "Ammor ibn Yosir رضي الله عنه aytganlar:\n\"Mo‘min sodda, samimiy va ochiqko‘ngil bo‘ladi, munofiq esa ikkiyuzlamachi va makkor bo‘ladi.\"\nManba:\nBu ma'no Islom axloqi kitoblarida hamda mo‘minlar va munofiqlarning sifatlari haqida yozilgan asarlarda keltirilgan."
+    },
+    {
+      "id": "hypocrisy_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar samimiylik, halollik va ochiqko‘ngillikni haqiqiy mo‘minning belgilaridan deb bilganlar. Ikkiyuzlamachilikni esa olijanob axloqqa mutlaqo zid sifat deb hisoblaganlar."
+    },
+    {
+      "id": "hypocrisy_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Eng rostgo‘y inson — tashqi ko‘rinishi ichki holatiga mos keladigan kishidir.\"\nManba:\nBu ma'no Islom tarbiyasi va solih o‘tmishdoshlarning nasihatlari haqida yozilgan kitoblarda keltirilgan."
+    },
+    {
+      "id": "hypocrisy_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nMo‘min ikki xil hayot kechirmasligi kerak. Odamlar oldida aytgan so‘zlari qalbidagi haqiqatga mos bo‘lishi lozim."
+    },
+    {
+      "id": "hypocrisy_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "hypocrisy_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "hypocrisy_scholars_2",
+      "type": "quote",
+      "text": "\"Ikkiyuzlamachi — har bir guruh oldiga ularga yoqadigan yuz bilan boradigan, odamlar o‘rtasidagi munosabatlarni buzishni yoki shaxsiy manfaatga erishishni istaydigan kishidir. Bu harom xulqlarning eng jirkanch turlaridan biridir.\""
+    },
+    {
+      "id": "hypocrisy_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* (ikkiyuzlamachi haqidagi hadis sharhida)."
+    },
+    {
+      "id": "hypocrisy_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar Islom odamlarning roziligini olish uchun o‘z qarashlari va so‘zlarini o‘zgartirishni taqiqlashini ko‘rsatadi."
+    },
+    {
+      "id": "hypocrisy_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn Hajar al-Asqaloniy رحمه الله yozganlar:"
+    },
+    {
+      "id": "hypocrisy_scholars_6",
+      "type": "quote",
+      "text": "\"Qoralangan ikkiyuzlamachilik — insonning har bir tomonga ularga yoqadigan gapni aytishi, ayniqsa bu bilan odamlar orasiga adovat solsa yoki yolg‘onni qo‘llab-quvvatlasa.\""
+    },
+    {
+      "id": "hypocrisy_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Fath al-Boriy\"*."
+    },
+    {
+      "id": "hypocrisy_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar yumshoqlik, diplomatik muomala va odamlarni yarashtirish yaxshi ishlar ekanini, ammo yolg‘on, nifoq va ikki tomonni o‘ynash hech qachon oqlanmasligini eslatadi."
+    },
+    {
+      "id": "hypocrisy_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "hypocrisy_simple_1",
+      "type": "mainText",
+      "text": "Ikkiyuzlamachilik — bu insonning turli odamlar oldida o‘zini turlicha ko‘rsatishi, shaxsiy manfaat, maqtov yoki javobgarlikdan qochish uchun haqiqiy so‘zlari, niyatlari yoki munosabatini yashirishidir."
+    },
+    {
+      "id": "hypocrisy_simple_2",
+      "type": "mainText",
+      "text": "Ikkiyuzlamachi inson odamning oldida do‘stona gapirishi, u ketgach esa unga qarshi chiqishi mumkin."
+    },
+    {
+      "id": "hypocrisy_simple_3",
+      "type": "mainText",
+      "text": "Bir tomonga yordam berishni va'da qiladi, ikkinchi tomonga esa buning aksini aytadi."
+    },
+    {
+      "id": "hypocrisy_simple_4",
+      "type": "mainText",
+      "text": "U hammaga yoqishga harakat qiladi, buning uchun yolg‘on gapirishga, laganbardorlik qilishga yoki ishonchga xiyonat qilishga ham tayyor bo‘ladi."
+    },
+    {
+      "id": "hypocrisy_simple_5",
+      "type": "mainText",
+      "text": "Ikkiyuzlamachilikni oqilona xushmuomalalikdan farqlash muhim."
+    },
+    {
+      "id": "hypocrisy_simple_6",
+      "type": "mainText",
+      "text": "Musulmon zarar oldini olish uchun qo‘pol odam bilan muloyim gaplashishi mumkin."
+    },
+    {
+      "id": "hypocrisy_simple_7",
+      "type": "mainText",
+      "text": "U har bir uchragan odamga barcha his-tuyg‘ulari va fikrlarini aytishga majbur emas."
+    },
+    {
+      "id": "hypocrisy_simple_8",
+      "type": "mainText",
+      "text": "Shuningdek, yarashish maqsadida urishgan odamlar orasida yaxshi so‘zlarni yetkazishi ham mumkin."
+    },
+    {
+      "id": "hypocrisy_simple_9",
+      "type": "mainText",
+      "text": "Agar bunda yolg‘on bo‘lmasa, xiyonat qilinmasa va zulm qo‘llab-quvvatlanmasa, bu ikkiyuzlamachilik hisoblanmaydi."
+    },
+    {
+      "id": "hypocrisy_simple_10",
+      "type": "mainText",
+      "text": "Ikkiyuzlamachilik quyidagi hollarda boshlanadi:"
+    },
+    {
+      "id": "hypocrisy_simple_11",
+      "type": "mainText",
+      "text": "har bir tomonga qarama-qarshi gaplarni aytish;"
+    },
+    {
+      "id": "hypocrisy_simple_12",
+      "type": "mainText",
+      "text": "odamni yuziga maqtab, ortidan haqorat qilish;"
+    },
+    {
+      "id": "hypocrisy_simple_13",
+      "type": "mainText",
+      "text": "manfaat uchun o‘zini do‘st qilib ko‘rsatish;"
+    },
+    {
+      "id": "hypocrisy_simple_14",
+      "type": "mainText",
+      "text": "adovatni kuchaytirish uchun gap tashish;"
+    },
+    {
+      "id": "hypocrisy_simple_15",
+      "type": "mainText",
+      "text": "janjallashayotgan ikkala tomonga ham yordam va'da qilish;"
+    },
+    {
+      "id": "hypocrisy_simple_16",
+      "type": "mainText",
+      "text": "xiyonatni samimiylik niqobi ostida yashirish;"
+    },
+    {
+      "id": "hypocrisy_simple_17",
+      "type": "mainText",
+      "text": "shaxsiy manfaatga qarab o‘z tamoyillarini o‘zgartirish."
+    },
+    {
+      "id": "hypocrisy_simple_18",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "hypocrisy_simple_19",
+      "type": "mainText",
+      "text": "rost gapiradi;"
+    },
+    {
+      "id": "hypocrisy_simple_20",
+      "type": "mainText",
+      "text": "manfaat uchun odamlarga laganbardorlik qilmaydi;"
+    },
+    {
+      "id": "hypocrisy_simple_21",
+      "type": "mainText",
+      "text": "unga ishonib topshirilgan sirlarni saqlaydi;"
+    },
+    {
+      "id": "hypocrisy_simple_22",
+      "type": "mainText",
+      "text": "nizolarni kuchaytirish uchun gap tashimaydi;"
+    },
+    {
+      "id": "hypocrisy_simple_23",
+      "type": "mainText",
+      "text": "hamma bilan adolat asosida muomala qiladi;"
+    },
+    {
+      "id": "hypocrisy_simple_24",
+      "type": "mainText",
+      "text": "odamning ortidan uning yuziga hurmat bilan ayta olmaydigan gapni aytmaydi."
+    },
+    {
+      "id": "hypocrisy_simple_25",
+      "type": "mainText",
+      "text": "Samimiylik ishonchni yaratadi."
+    },
+    {
+      "id": "hypocrisy_simple_26",
+      "type": "mainText",
+      "text": "Ikkiyuzlamachilik esa uni yo‘q qiladi."
+    },
+    {
+      "id": "hypocrisy_simple_27",
+      "type": "mainText",
+      "text": "Oynani tasavvur qiling."
+    },
+    {
+      "id": "hypocrisy_simple_28",
+      "type": "mainText",
+      "text": "Yaxshi oyna doimo bir xil tasvirni aks ettiradi."
+    },
+    {
+      "id": "hypocrisy_simple_29",
+      "type": "mainText",
+      "text": "U oldida kim turganiga qarab o‘zgarmaydi."
+    },
+    {
+      "id": "hypocrisy_simple_30",
+      "type": "mainText",
+      "text": "Ikkiyuzlamachi inson esa har bir kishiga boshqa-boshqa tasvirni ko‘rsatadigan oynaga o‘xshaydi."
+    },
+    {
+      "id": "hypocrisy_simple_31",
+      "type": "mainText",
+      "text": "Shuning uchun hech kim uning qaysi qiyofasi haqiqiy ekanini bilmaydi."
+    },
+    {
+      "id": "hypocrisy_simple_32",
+      "type": "mainText",
+      "text": "Natijada odamlar unga bo‘lgan ishonchini yo‘qotadilar."
+    },
+    {
+      "id": "hypocrisy_simple_33",
+      "type": "mainText",
+      "text": "Samimiy insonning esa faqat bitta yuzi bo‘ladi."
+    },
+    {
+      "id": "hypocrisy_simple_34",
+      "type": "mainText",
+      "text": "Shu sababli odamlar uning yonida o‘zlarini xotirjam va xavfsiz his qiladilar."
+    },
+    {
+      "id": "hypocrisy_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "hypocrisy_life_examples",
+      "type": "list",
+      "items": [
+        "Ikkiyuzlamachi inson esa har bir kishiga boshqa-boshqa tasvirni ko‘rsatadigan oynaga o‘xshaydi.",
+        "Shuning uchun hech kim uning qaysi qiyofasi haqiqiy ekanini bilmaydi.",
+        "Natijada odamlar unga bo‘lgan ishonchini yo‘qotadilar."
+      ]
+    },
+    {
+      "id": "hypocrisy_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "hypocrisy_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Men shunchaki har kimga uning eshitishni istagan gapini aytaman.\" Agar buning uchun haqiqatni yashirishga, yolg‘on gapirishga yoki turli odamlarga qarama-qarshi gaplarni aytishga to‘g‘ri kelsa, bu allaqachon ikkiyuzlamachilikdir."
+    },
+    {
+      "id": "hypocrisy_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Hech kimni xafa qilishni xohlamayman, shuning uchun hamma bilan rozi bo‘laman.\" Xushmuomalalik yolg‘onga rozi bo‘lishni talab qilmaydi. Hurmat bilan o‘z fikringizni bildirib, ikkiyuzlamachilikdan saqlanish mumkin."
+    },
+    {
+      "id": "hypocrisy_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Biroz laganbardorlik yaxshi munosabatlarni saqlashga yordam beradi.\" Laganbardorlik ishonchni yemiradi. Samimiy yaxshi so‘z shaxsiy manfaat uchun aytiladigan soxta maqtovdan mutlaqo farq qiladi."
+    },
+    {
+      "id": "hypocrisy_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Agar hech kim bilmasa, muammo yo‘q.\" Odamlar bilmasalar ham, Alloh qalblarda yashirilgan narsalarni va tillar aytayotgan barcha so‘zlarni biladi."
+    },
+    {
+      "id": "hypocrisy_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "hypocrisy_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men odamlarning oldida ham, ular yo‘qligida ham bir xilmanmi?",
+        "Shaxsiy manfaatim uchun turli odamlarga qarama-qarshi gaplarni aytmaymanmi?",
+        "Odamni yuziga maqtab, keyin ortidan yomon gapirmaymanmi?",
+        "Menga ishonib topshirilgan sirlarni saqlaymanmi?",
+        "Meni samimiy inson deb atash mumkinmi?"
+      ]
+    },
+    {
+      "id": "hypocrisy_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "hypocrisy_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Odam haqida uning yo‘qligida aytayotgan so‘zlaringizni uning yuziga ham hurmat bilan ayta olishingizni nazorat qiling.",
+        "Agar shaxsiy manfaat uchun laganbardorlik qilish istagi paydo bo‘lsa, undan voz keching va haqiqatni odob bilan ayting.",
+        "Har kuni kechqurun ilovaga samimiyligingizni saqlab qolganingiz, ikkiyuzlamachilikka berilmaganingiz va Alloh uchun halol yo‘l tutganingiz haqida bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "hypocrisy_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "hypocrisy_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Ikkiyuzlamachilik — bu shaxsiy manfaat uchun turli odamlarga turlicha yuz ko‘rsatish odatidir.",
+        "Islom insonni samimiylik, halollik va fe'l-atvor barqarorligiga tarbiyalaydi.",
+        "Ikkiyuzlamachilik ishonchni, do‘stlikni va odamlar o‘rtasidagi birlikni buzadi.",
+        "Mo‘min odamlarga laganbardorlik qilmaydi, har bir tomonga qarama-qarshi gaplarni aytmaydi va boshqalarning ishonchiga xiyonat qilmaydi.",
+        "Rasululloh ﷺ ikkiyuzlamachi insonni odamlarning eng yomonlaridan biri deb ataganlar va amaliy nifoq belgilaridan ogohlantirganlar.",
+        "Inson Allohning roziligi uchun samimiylikka, rostgo‘ylikka hamda so‘zlari, niyatlari va amallari bir-biriga mos bo‘lishiga qanchalik ko‘p intilsa, uning fe'l-atvori shunchalik mustahkam bo‘ladi, qalbi poklanadi va Parvardigorining rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

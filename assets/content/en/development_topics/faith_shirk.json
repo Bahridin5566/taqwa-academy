@@ -1,0 +1,1130 @@
+{
+  "lessonId": "topic_faith_shirk",
+  "title": "Shirk: What It Is and Why It Is Dangerous",
+  "subtitle": "The greatest right that Allah has over His servants is that they worship Him alone and associate no partners with Him in worship.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-19"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Luqman 31:13; An-Nisa 4:48; Az-Zumar 39:65",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 4477; Muslim 86; Muslim 2985",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_shirk_1",
+      "type": "section",
+      "title": "Introduction"
+    },
+    {
+      "id": "faith_shirk_2",
+      "type": "introduction",
+      "text": "The greatest right that Allah has over His servants is that they worship Him alone and associate no partners with Him in worship."
+    },
+    {
+      "id": "faith_shirk_3",
+      "type": "introduction",
+      "text": "Allah alone created mankind."
+    },
+    {
+      "id": "faith_shirk_4",
+      "type": "introduction",
+      "text": "He alone gives life and causes death."
+    },
+    {
+      "id": "faith_shirk_5",
+      "type": "introduction",
+      "text": "He alone governs the entire universe."
+    },
+    {
+      "id": "faith_shirk_6",
+      "type": "introduction",
+      "text": "He alone provides sustenance, grants healing, answers supplications, and decrees the destinies of His creation."
+    },
+    {
+      "id": "faith_shirk_7",
+      "type": "introduction",
+      "text": "Therefore, Allah alone is worthy of worship."
+    },
+    {
+      "id": "faith_shirk_8",
+      "type": "introduction",
+      "text": "Prayer, supplication, hope, fear, reliance, sacrifice, vows, and every other act of worship must be devoted exclusively to Him."
+    },
+    {
+      "id": "faith_shirk_9",
+      "type": "introduction",
+      "text": "Shirk is associating anyone or anything with Allah in matters that belong exclusively to Allah."
+    },
+    {
+      "id": "faith_shirk_10",
+      "type": "introduction",
+      "text": "It occurs when something that is the exclusive right of Allah is attributed to a human being, an angel, a prophet, a righteous person, a spirit, an object, or any other part of creation, or when an act of worship that should be directed only to the Creator is instead directed to the creation."
+    },
+    {
+      "id": "faith_shirk_11",
+      "type": "introduction",
+      "text": "Shirk is the opposite of tawhid."
+    },
+    {
+      "id": "faith_shirk_12",
+      "type": "introduction",
+      "text": "Tawhid purifies the heart from dependence upon creation and binds it to Allah alone."
+    },
+    {
+      "id": "faith_shirk_13",
+      "type": "introduction",
+      "text": "Shirk, on the other hand, directs part of worship away from Allah and thereby violates the primary purpose for which mankind was created."
+    },
+    {
+      "id": "faith_shirk_14",
+      "type": "introduction",
+      "text": "However, discussing shirk requires knowledge, caution, and justice."
+    },
+    {
+      "id": "faith_shirk_15",
+      "type": "introduction",
+      "text": "Not every mistake is shirk."
+    },
+    {
+      "id": "faith_shirk_16",
+      "type": "introduction",
+      "text": "Not every prohibited act takes a person out of Islam."
+    },
+    {
+      "id": "faith_shirk_17",
+      "type": "introduction",
+      "text": "Not everyone who utters incorrect words automatically becomes a polytheist."
+    },
+    {
+      "id": "faith_shirk_18",
+      "type": "introduction",
+      "text": "When evaluating a particular individual, it is necessary to consider their intention, knowledge, understanding, circumstances, and whether the evidence has been properly explained to them."
+    },
+    {
+      "id": "faith_shirk_19",
+      "type": "introduction",
+      "text": "Therefore, a Muslim should study shirk primarily to protect their own faith, correct their worship, and guard themselves against dangerous actions—not to hastily accuse others."
+    },
+    {
+      "id": "faith_shirk_20",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will understand:",
+      "items": [
+        "what shirk means;",
+        "why it is the greatest of all sins;",
+        "how major shirk differs from minor shirk;",
+        "why even righteous deeds must be performed solely for the sake of Allah;",
+        "how to protect your heart from the hidden desire for people's praise;",
+        "why a particular Muslim should never be hastily accused of shirk."
+      ]
+    },
+    {
+      "id": "faith_shirk_21",
+      "type": "section",
+      "title": "Main Idea"
+    },
+    {
+      "id": "faith_shirk_22",
+      "type": "mainText",
+      "text": "Shirk is of two types: major and minor."
+    },
+    {
+      "id": "faith_shirk_23",
+      "type": "mainText",
+      "text": "Major shirk is directing to someone besides Allah an act of worship that belongs exclusively to Him."
+    },
+    {
+      "id": "faith_shirk_24",
+      "type": "mainText",
+      "text": "For example, if a person supplicates to someone as though they possess independent supernatural authority, offers a sacrifice to someone as a deity, worships a created being, or believes that someone alongside Allah independently governs the universe."
+    },
+    {
+      "id": "faith_shirk_25",
+      "type": "mainText",
+      "text": "Major shirk destroys the foundation of tawhid."
+    },
+    {
+      "id": "faith_shirk_26",
+      "type": "mainText",
+      "text": "If a person knowingly commits it, fully understanding its meaning, and dies without repentance, that sin will not be forgiven."
+    },
+    {
+      "id": "faith_shirk_27",
+      "type": "mainText",
+      "text": "However, this general ruling does not give an ordinary person the right to pass a final judgment on every individual Muslim."
+    },
+    {
+      "id": "faith_shirk_28",
+      "type": "mainText",
+      "text": "Condemning a belief or an action is different from judging a particular individual."
+    },
+    {
+      "id": "faith_shirk_29",
+      "type": "mainText",
+      "text": "A particular person may not understand the meaning of their words, may have made a mistake, may have been influenced by incorrect teaching, or may be unaware of the established religious ḥukm (ruling)."
+    },
+    {
+      "id": "faith_shirk_30",
+      "type": "section",
+      "title": "What Does the Qur'an Say?"
+    },
+    {
+      "id": "faith_shirk_31",
+      "type": "mainText",
+      "text": "Therefore, in such matters, one must refer to knowledgeable and trustworthy scholars."
+    },
+    {
+      "id": "faith_shirk_32",
+      "type": "mainText",
+      "text": "Minor shirk consists of words and actions that are described as shirk in the Qur'an or the Sunnah but do not reach the level of major shirk."
+    },
+    {
+      "id": "faith_shirk_33",
+      "type": "mainText",
+      "text": "It does not take a person out of Islam; however, it is a grave sin that causes serious harm to sincerity and tawhid."
+    },
+    {
+      "id": "faith_shirk_34",
+      "type": "mainText",
+      "text": "One of the most well-known forms of minor shirk is performing acts of worship for show."
+    },
+    {
+      "id": "faith_shirk_35",
+      "type": "mainText",
+      "text": "For example, a person begins the prayer sincerely for the sake of Allah, but then deliberately beautifies it so that people will praise their piety."
+    },
+    {
+      "id": "faith_shirk_36",
+      "type": "mainText",
+      "text": "Or they give charity not to seek the pleasure of Allah, but to gain recognition and respect."
+    },
+    {
+      "id": "faith_shirk_37",
+      "type": "mainText",
+      "text": "Outwardly, the deed may appear righteous, but its true value is determined by the intention."
+    },
+    {
+      "id": "faith_shirk_38",
+      "type": "mainText",
+      "text": "It is important to understand the distinction:"
+    },
+    {
+      "id": "faith_shirk_39",
+      "type": "mainText",
+      "text": "Major shirk destroys the foundation of faith."
+    },
+    {
+      "id": "faith_shirk_40",
+      "type": "mainText",
+      "text": "Minor shirk does not take a person out of Islam, but it corrupts their sincerity, reduces or even nullifies the reward for a particular deed, and may become a path leading to more serious deviations."
+    },
+    {
+      "id": "faith_shirk_41",
+      "type": "mainText",
+      "text": "Therefore, a Muslim must never treat minor shirk lightly."
+    },
+    {
+      "id": "faith_shirk_42",
+      "type": "mainText",
+      "text": "They are required to safeguard not only the outward form of their worship but also the inner condition of their heart."
+    },
+    {
+      "id": "faith_shirk_43",
+      "type": "section",
+      "title": "What Does the Qur'an Say?"
+    },
+    {
+      "id": "faith_shirk_44",
+      "type": "quranEvidence",
+      "text": "Allah relates Luqman's advice to his son:\n\"When Luqman said to his son while advising him: 'O my son! Do not associate partners with Allah. Indeed, shirk is a tremendous injustice.'\"\nSurah Luqman, verse 13."
+    },
+    {
+      "id": "faith_shirk_45",
+      "type": "mainText",
+      "text": "What do we learn from this verse?"
+    },
+    {
+      "id": "faith_shirk_46",
+      "type": "mainText",
+      "text": "Luqman began his advice to his son by warning him against shirk."
+    },
+    {
+      "id": "faith_shirk_47",
+      "type": "mainText",
+      "text": "This shows that protecting tawhid is more important than all other moral and worldly instruction."
+    },
+    {
+      "id": "faith_shirk_48",
+      "type": "mainText",
+      "text": "Shirk is described as a tremendous injustice."
+    },
+    {
+      "id": "faith_shirk_49",
+      "type": "mainText",
+      "text": "Injustice means giving a right to someone to whom it does not belong."
+    },
+    {
+      "id": "faith_shirk_50",
+      "type": "mainText",
+      "text": "Worship is the exclusive right of Allah."
+    },
+    {
+      "id": "faith_shirk_51",
+      "type": "mainText",
+      "text": "He created mankind and granted them a body, intellect, hearing, sight, provision, and countless blessings."
+    },
+    {
+      "id": "faith_shirk_52",
+      "type": "mainText",
+      "text": "Therefore, directing worship to anyone besides Him is the greatest injustice."
+    },
+    {
+      "id": "faith_shirk_53",
+      "type": "mainText",
+      "text": "Shirk is also an injustice against the person themselves."
+    },
+    {
+      "id": "faith_shirk_54",
+      "type": "mainText",
+      "text": "Instead of freeing the heart to worship Allah alone, a person makes it dependent upon created beings."
+    },
+    {
+      "id": "faith_shirk_55",
+      "type": "mainText",
+      "text": "They begin to fear others as only Allah should be feared."
+    },
+    {
+      "id": "faith_shirk_56",
+      "type": "mainText",
+      "text": "They place their hope in others as hope should be placed only in Him."
+    },
+    {
+      "id": "faith_shirk_57",
+      "type": "mainText",
+      "text": "They turn to others with matters that should be directed only to their Lord."
+    },
+    {
+      "id": "faith_shirk_58",
+      "type": "mainText",
+      "text": "Thus, tawhid liberates the heart, whereas shirk enslaves it."
+    },
+    {
+      "id": "faith_shirk_59",
+      "type": "mainText",
+      "text": "This verse also teaches us how children should be educated in faith."
+    },
+    {
+      "id": "faith_shirk_60",
+      "type": "mainText",
+      "text": "Parents should not only teach them proper manners but, above all, explain who Allah is, why He alone deserves worship, and why no partners may ever be associated with Him."
+    },
+    {
+      "id": "faith_shirk_61",
+      "type": "quranEvidence",
+      "text": "Allah, the Exalted, says:\n\"Indeed, Allah does not forgive associating partners with Him, but He forgives anything less than that for whom He wills. Whoever associates partners with Allah has indeed fabricated a tremendous sin.\"\nSurah An-Nisa', verse 48."
+    },
+    {
+      "id": "faith_shirk_62",
+      "type": "mainText",
+      "text": "What do we learn from this verse?"
+    },
+    {
+      "id": "faith_shirk_63",
+      "type": "mainText",
+      "text": "This verse explains the unique danger of major shirk."
+    },
+    {
+      "id": "faith_shirk_64",
+      "type": "mainText",
+      "text": "If a person committed sins but died as a Muslim without falling into major shirk, then their case rests with the will of Allah."
+    },
+    {
+      "id": "faith_shirk_65",
+      "type": "mainText",
+      "text": "What do we learn from this verse?"
+    },
+    {
+      "id": "faith_shirk_66",
+      "type": "mainText",
+      "text": "Allah may forgive them through His mercy."
+    },
+    {
+      "id": "faith_shirk_67",
+      "type": "mainText",
+      "text": "Or He may punish them according to His justice."
+    },
+    {
+      "id": "faith_shirk_68",
+      "type": "mainText",
+      "text": "But whoever dies upon major shirk without repentance will not receive forgiveness."
+    },
+    {
+      "id": "faith_shirk_69",
+      "type": "mainText",
+      "text": "At the same time, the door of repentance remains open for as long as a person is alive."
+    },
+    {
+      "id": "faith_shirk_70",
+      "type": "mainText",
+      "text": "No matter how serious a person's past sins may have been, sincere repentance can bring Allah's forgiveness."
+    },
+    {
+      "id": "faith_shirk_71",
+      "type": "mainText",
+      "text": "To do so, a person must abandon shirk, affirm the oneness of Allah, sincerely regret what they have done, and firmly resolve never to return to it."
+    },
+    {
+      "id": "faith_shirk_72",
+      "type": "mainText",
+      "text": "Therefore, this verse does not call people to despair."
+    },
+    {
+      "id": "faith_shirk_73",
+      "type": "mainText",
+      "text": "Rather, it both warns and gives hope."
+    },
+    {
+      "id": "faith_shirk_74",
+      "type": "mainText",
+      "text": "Its warning is that repentance must not be delayed and that shirk must never be treated as an ordinary mistake."
+    },
+    {
+      "id": "faith_shirk_75",
+      "type": "mainText",
+      "text": "Its hope is that until death arrives, the path back to Allah remains open."
+    },
+    {
+      "id": "faith_shirk_76",
+      "type": "mainText",
+      "text": "This verse also teaches us not to confuse major shirk with other sins."
+    },
+    {
+      "id": "faith_shirk_77",
+      "type": "mainText",
+      "text": "Lying, theft, adultery, consuming what is unlawful, and other major sins are extremely dangerous, but they are not equal to major shirk and do not, by themselves, remove a person from Islam."
+    },
+    {
+      "id": "faith_shirk_78",
+      "type": "mainText",
+      "text": "Every violation must be judged according to its true place within the religion."
+    },
+    {
+      "id": "faith_shirk_79",
+      "type": "quranEvidence",
+      "text": "Allah, the Exalted, addressed His Messenger ﷺ:\n\"It has already been revealed to you and to those before you: 'If you associate partners with Allah, your deeds will surely become worthless, and you will certainly be among the losers.'\"\nSurah Az-Zumar, verse 65."
+    },
+    {
+      "id": "faith_shirk_80",
+      "type": "mainText",
+      "text": "What do we learn from this verse?"
+    },
+    {
+      "id": "faith_shirk_81",
+      "type": "mainText",
+      "text": "The Prophets are protected by Allah from shirk."
+    },
+    {
+      "id": "faith_shirk_82",
+      "type": "mainText",
+      "text": "However, this stern address demonstrates to the entire Ummah just how dangerous this sin truly is."
+    },
+    {
+      "id": "faith_shirk_83",
+      "type": "mainText",
+      "text": "If even the Messenger of Allah ﷺ was given such a warning, then no one else should ever consider themselves completely safe from misguidance without Allah's help."
+    },
+    {
+      "id": "faith_shirk_84",
+      "type": "mainText",
+      "text": "Major shirk nullifies a person's righteous deeds if they die upon it without repentance."
+    },
+    {
+      "id": "faith_shirk_85",
+      "type": "mainText",
+      "text": "Prayer, fasting, charity, and other righteous deeds will not save the one who has destroyed the very foundation of worshipping Allah and did not return to tawhid before death."
+    },
+    {
+      "id": "faith_shirk_86",
+      "type": "mainText",
+      "text": "This teaches us that numerous good deeds can never replace correct belief."
+    },
+    {
+      "id": "faith_shirk_87",
+      "type": "mainText",
+      "text": "A house cannot stand without a solid foundation."
+    },
+    {
+      "id": "faith_shirk_88",
+      "type": "mainText",
+      "text": "Likewise, worship cannot be accepted without tawhid and sincerity."
+    },
+    {
+      "id": "faith_shirk_89",
+      "type": "mainText",
+      "text": "This verse also nurtures caution within the believer."
+    },
+    {
+      "id": "faith_shirk_90",
+      "type": "mainText",
+      "text": "It is not enough merely to call oneself a believer."
+    },
+    {
+      "id": "faith_shirk_91",
+      "type": "mainText",
+      "text": "A person must study their religion, safeguard their beliefs, purify their intentions, and ask Allah to keep their heart firm upon the Straight Path."
+    },
+    {
+      "id": "faith_shirk_92",
+      "type": "mainText",
+      "text": "At the same time, fear of shirk must not become suspicion toward everyone else."
+    },
+    {
+      "id": "faith_shirk_93",
+      "type": "mainText",
+      "text": "Proper fear motivates a person to correct themselves, learn their religion, and be careful with their words and actions."
+    },
+    {
+      "id": "faith_shirk_94",
+      "type": "mainText",
+      "text": "Improper fear leads to hasty accusations, hostility, and confidence in one's own infallibility."
+    },
+    {
+      "id": "faith_shirk_95",
+      "type": "section",
+      "title": "What Did the Messenger of Allah ﷺ Say?"
+    },
+    {
+      "id": "faith_shirk_96",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه narrated:\n\"I asked, 'O Messenger of Allah! Which sin is the greatest before Allah?' He replied, 'To associate someone with Allah while He created you.'\"\nNarrated by Imam al-Bukhari, Sahih, hadith no. 4477, and Imam Muslim, Sahih, hadith no. 86."
+    },
+    {
+      "id": "faith_shirk_97",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?"
+    },
+    {
+      "id": "faith_shirk_98",
+      "type": "mainText",
+      "text": "The Messenger of Allah ﷺ described shirk as the greatest of all sins."
+    },
+    {
+      "id": "faith_shirk_99",
+      "type": "mainText",
+      "text": "The reason for its gravity is clear: Allah alone created mankind, yet a person dedicates part of His exclusive right to one of His creations."
+    },
+    {
+      "id": "faith_shirk_100",
+      "type": "mainText",
+      "text": "The creations themselves are in need of Allah."
+    },
+    {
+      "id": "faith_shirk_101",
+      "type": "mainText",
+      "text": "They did not create themselves."
+    },
+    {
+      "id": "faith_shirk_102",
+      "type": "mainText",
+      "text": "They have no independent authority over life and death."
+    },
+    {
+      "id": "faith_shirk_103",
+      "type": "mainText",
+      "text": "They do not govern the universe by their own will."
+    },
+    {
+      "id": "faith_shirk_104",
+      "type": "mainText",
+      "text": "Therefore, equating anyone with Allah in worship means placing a created being in a position it does not deserve."
+    },
+    {
+      "id": "faith_shirk_105",
+      "type": "mainText",
+      "text": "This hadith also shows that merely acknowledging the existence of Allah is not sufficient for complete Tawhid."
+    },
+    {
+      "id": "faith_shirk_106",
+      "type": "mainText",
+      "text": "Many people acknowledge that Allah is the Creator, yet they direct part of their worship to others."
+    },
+    {
+      "id": "faith_shirk_107",
+      "type": "mainText",
+      "text": "True Tawhid requires not only believing in the existence of Allah but also devoting all acts of worship exclusively to Him."
+    },
+    {
+      "id": "faith_shirk_108",
+      "type": "mainText",
+      "text": "Supplication (du'a), sacrifice, vows, complete reliance (tawakkul), and all other forms of worship must not be directed to anyone alongside Allah."
+    },
+    {
+      "id": "faith_shirk_109",
+      "type": "mainText",
+      "text": "At the same time, this hadith explains the general ruling regarding the sin rather than giving permission to hastily judge every individual case."
+    },
+    {
+      "id": "faith_shirk_110",
+      "type": "mainText",
+      "text": "A Muslim must clearly identify shirk as shirk whenever the Qur'an and the authentic Sunnah indicate it, but determining the ruling concerning a specific individual requires knowledge, evidence, and a just assessment."
+    },
+    {
+      "id": "faith_shirk_111",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayrah رضي الله عنه narrated that the Messenger of Allah ﷺ conveyed these words from Allah, the Most High:\n\"I am the One who is least in need of having partners associated with Me. Whoever performs a deed in which he associates someone else with Me, I will leave him and that which he associated with Me.\"\nNarrated by Imam Muslim, Sahih Muslim, Hadith 2985."
+    },
+    {
+      "id": "faith_shirk_112",
+      "type": "mainText",
+      "text": "What do we understand from this hadith?"
+    },
+    {
+      "id": "faith_shirk_113",
+      "type": "mainText",
+      "text": "Allah accepts worship that is performed sincerely for His sake alone."
+    },
+    {
+      "id": "faith_shirk_114",
+      "type": "mainText",
+      "text": "He is not in need of a person's deeds, the praise of people, or anyone being associated with Him in one's intention."
+    },
+    {
+      "id": "faith_shirk_115",
+      "type": "mainText",
+      "text": "If a person performs an act of worship so that others may see him, praise him, or call him righteous, he places that deed in danger."
+    },
+    {
+      "id": "faith_shirk_116",
+      "type": "mainText",
+      "text": "Showing off (riya') in worship is considered minor shirk as long as a person retains the foundation of faith but mixes a particular deed with the desire for people's praise."
+    },
+    {
+      "id": "faith_shirk_117",
+      "type": "mainText",
+      "text": "Such an action does not take a person out of Islam, but it may deprive that specific deed of its reward."
+    },
+    {
+      "id": "faith_shirk_118",
+      "type": "mainText",
+      "text": "For example, a person may donate money so that people will call him generous."
+    },
+    {
+      "id": "faith_shirk_119",
+      "type": "mainText",
+      "text": "He may recite the Qur'an beautifully, seeking above all the admiration of those listening."
+    },
+    {
+      "id": "faith_shirk_120",
+      "type": "mainText",
+      "text": "He may be diligent in prayer only when others are watching him."
+    },
+    {
+      "id": "faith_shirk_121",
+      "type": "mainText",
+      "text": "Outwardly, these deeds appear righteous, but Allah knows the true condition of the heart."
+    },
+    {
+      "id": "faith_shirk_122",
+      "type": "mainText",
+      "text": "At the same time, not every feeling of happiness upon receiving praise is considered showing off."
+    },
+    {
+      "id": "faith_shirk_123",
+      "type": "mainText",
+      "text": "If a person originally performed a deed sincerely for the sake of Allah, and afterwards people learned about it and praised him, involuntary happiness by itself does not make the deed an act of shirk."
+    },
+    {
+      "id": "faith_shirk_124",
+      "type": "mainText",
+      "text": "The danger arises when people's praise becomes the reason for worship, or when a person deliberately alters his worship in order to gain their attention."
+    },
+    {
+      "id": "faith_shirk_125",
+      "type": "mainText",
+      "text": "Therefore, a believer should constantly examine his intention:"
+    },
+    {
+      "id": "faith_shirk_126",
+      "type": "mainText",
+      "text": "For whose sake am I doing this deed?"
+    },
+    {
+      "id": "faith_shirk_127",
+      "type": "mainText",
+      "text": "Would I continue doing it if no one saw me?"
+    },
+    {
+      "id": "faith_shirk_128",
+      "type": "mainText",
+      "text": "Would I feel disappointed if people did not praise me?"
+    },
+    {
+      "id": "faith_shirk_129",
+      "type": "mainText",
+      "text": "Am I seeking the pleasure of Allah or the approval of the people around me?"
+    },
+    {
+      "id": "faith_shirk_130",
+      "type": "mainText",
+      "text": "Striving against showing off does not mean abandoning righteous deeds."
+    },
+    {
+      "id": "faith_shirk_131",
+      "type": "mainText",
+      "text": "A person should not stop praying, giving charity, or studying the religion merely out of fear of having an incorrect intention."
+    },
+    {
+      "id": "faith_shirk_132",
+      "type": "mainText",
+      "text": "Rather, he should correct his intention, ask Allah to grant him sincerity (ikhlas), and continue doing good for His sake alone."
+    },
+    {
+      "id": "faith_shirk_133",
+      "type": "section",
+      "title": "How did the Companions understand this topic?"
+    },
+    {
+      "id": "faith_shirk_134",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ feared not poverty, illness, or enemies more than they feared that their worship might cease to be sincere before Allah."
+    },
+    {
+      "id": "faith_shirk_135",
+      "type": "mainText",
+      "text": "They understood that every deed has value only when it is performed for the sake of Allah and in accordance with the Sunnah."
+    },
+    {
+      "id": "faith_shirk_136",
+      "type": "mainText",
+      "text": "For this reason, they constantly examined their intentions."
+    },
+    {
+      "id": "faith_shirk_137",
+      "type": "mainText",
+      "text": "They did not consider themselves completely safe from the temptations of the soul."
+    },
+    {
+      "id": "faith_shirk_138",
+      "type": "mainText",
+      "text": "Even while performing many righteous deeds, they would ask Allah to keep their hearts firm upon the Straight Path."
+    },
+    {
+      "id": "faith_shirk_139",
+      "type": "mainText",
+      "text": "This attitude nurtured humility within them."
+    },
+    {
+      "id": "faith_shirk_140",
+      "type": "mainText",
+      "text": "They did not take pride in their worship or consider themselves better than other people."
+    },
+    {
+      "id": "faith_shirk_141",
+      "type": "mainText",
+      "text": "The more a person understands the greatness of Allah, the more he fears committing anything that could compromise the purity of his Tawhid."
+    },
+    {
+      "id": "faith_shirk_142",
+      "type": "mainText",
+      "text": "At the same time, the Companions did not turn the study of shirk into a search for the faults of others."
+    },
+    {
+      "id": "faith_shirk_143",
+      "type": "mainText",
+      "text": "They first sought to correct themselves."
+    },
+    {
+      "id": "faith_shirk_144",
+      "type": "mainText",
+      "text": "They were more concerned about the condition of their own hearts than about the shortcomings of other people."
+    },
+    {
+      "id": "faith_shirk_145",
+      "type": "mainText",
+      "text": "This approach remains an example for every Muslim."
+    },
+    {
+      "id": "faith_shirk_146",
+      "type": "mainText",
+      "text": "When studying shirk, a person should ask himself:"
+    },
+    {
+      "id": "faith_shirk_147",
+      "type": "mainText",
+      "text": "\"Is there anything in my heart that weakens my sincerity toward Allah?\""
+    },
+    {
+      "id": "faith_shirk_148",
+      "type": "section",
+      "title": "How did the scholars explain it?"
+    },
+    {
+      "id": "faith_shirk_149",
+      "type": "mainText",
+      "text": "The scholars of Islam explained that shirk is the opposite of Tawhid."
+    },
+    {
+      "id": "faith_shirk_150",
+      "type": "mainText",
+      "text": "The purer a person's Tawhid is, the stronger his relationship with Allah becomes."
+    },
+    {
+      "id": "faith_shirk_151",
+      "type": "mainText",
+      "text": "The more the heart becomes attached to created beings in matters of worship, the further a person moves away from the true meaning of worship."
+    },
+    {
+      "id": "faith_shirk_152",
+      "type": "mainText",
+      "text": "They also explained that the different types of shirk must not be confused."
+    },
+    {
+      "id": "faith_shirk_153",
+      "type": "mainText",
+      "text": "Major shirk destroys the very foundation of Tawhid."
+    },
+    {
+      "id": "faith_shirk_154",
+      "type": "mainText",
+      "text": "Minor shirk does not destroy the foundation of Islam, but it remains a grave sin that weakens the heart and reduces the reward for righteous deeds."
+    },
+    {
+      "id": "faith_shirk_155",
+      "type": "mainText",
+      "text": "The scholars also continually warned against two extremes."
+    },
+    {
+      "id": "faith_shirk_156",
+      "type": "mainText",
+      "text": "The first extreme is to label everything as shirk."
+    },
+    {
+      "id": "faith_shirk_157",
+      "type": "mainText",
+      "text": "As a result, some people begin accusing other Muslims without knowledge or evidence."
+    },
+    {
+      "id": "faith_shirk_158",
+      "type": "mainText",
+      "text": "Such an approach contradicts the justice that Islam teaches."
+    },
+    {
+      "id": "faith_shirk_159",
+      "type": "mainText",
+      "text": "The second extreme is to believe that shirk existed only in the past and that there is nothing for people today to fear."
+    },
+    {
+      "id": "faith_shirk_160",
+      "type": "mainText",
+      "text": "This is also incorrect."
+    },
+    {
+      "id": "faith_shirk_161",
+      "type": "mainText",
+      "text": "Showing off (riya'), excessive attachment of the heart to created beings, and performing acts of worship in pursuit of people's praise all require a constant struggle against one's own soul."
+    },
+    {
+      "id": "faith_shirk_162",
+      "type": "mainText",
+      "text": "Therefore, a proper understanding of this subject should make a person more humble, more cautious, and more sincere—not arrogant or inclined to condemn others."
+    },
+    {
+      "id": "faith_shirk_163",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "faith_shirk_164",
+      "type": "mainText",
+      "text": "Imagine that someone receives an expensive gift."
+    },
+    {
+      "id": "faith_shirk_165",
+      "type": "mainText",
+      "text": "Instead of thanking the person who actually gave it to him, he begins thanking a complete stranger."
+    },
+    {
+      "id": "faith_shirk_166",
+      "type": "mainText",
+      "text": "Anyone would say that this is unjust."
+    },
+    {
+      "id": "faith_shirk_167",
+      "type": "mainText",
+      "text": "Worship is the greatest gift of the heart."
+    },
+    {
+      "id": "faith_shirk_168",
+      "type": "mainText",
+      "text": "It belongs to Allah alone."
+    },
+    {
+      "id": "faith_shirk_169",
+      "type": "mainText",
+      "text": "That is why not even a portion of worship may be given to anyone else."
+    },
+    {
+      "id": "faith_shirk_170",
+      "type": "mainText",
+      "text": "A person may honor his parents."
+    },
+    {
+      "id": "faith_shirk_171",
+      "type": "mainText",
+      "text": "He may love righteous people."
+    },
+    {
+      "id": "faith_shirk_172",
+      "type": "mainText",
+      "text": "He may seek knowledge from a teacher."
+    },
+    {
+      "id": "faith_shirk_173",
+      "type": "mainText",
+      "text": "He may ask a doctor for treatment."
+    },
+    {
+      "id": "faith_shirk_174",
+      "type": "mainText",
+      "text": "He may ask a friend to help him carry a heavy object."
+    },
+    {
+      "id": "faith_shirk_175",
+      "type": "mainText",
+      "text": "Everything mentioned above falls under ordinary means that Allah has permitted."
+    },
+    {
+      "id": "faith_shirk_176",
+      "type": "mainText",
+      "text": "However, it is not permissible to turn to created beings for anything that belongs exclusively to the worship of Allah."
+    },
+    {
+      "id": "faith_shirk_177",
+      "type": "mainText",
+      "text": "It is not permissible to believe that anyone independently controls a person's destiny."
+    },
+    {
+      "id": "faith_shirk_178",
+      "type": "mainText",
+      "text": "It is not permissible to place hope in a created being in the manner that hope should be placed only in Allah."
+    },
+    {
+      "id": "faith_shirk_179",
+      "type": "mainText",
+      "text": "It is not permissible to fear a created being in the manner that one should fear only Him."
+    },
+    {
+      "id": "faith_shirk_180",
+      "type": "mainText",
+      "text": "It is also important to understand the difference between respect and worship."
+    },
+    {
+      "id": "faith_shirk_181",
+      "type": "mainText",
+      "text": "Islam commands us to honor our parents, teachers, rulers, scholars, and elders."
+    },
+    {
+      "id": "faith_shirk_182",
+      "type": "mainText",
+      "text": "But respect must never become worship."
+    },
+    {
+      "id": "faith_shirk_183",
+      "type": "mainText",
+      "text": "The distinction is very simple:"
+    },
+    {
+      "id": "faith_shirk_184",
+      "type": "mainText",
+      "text": "Everything that is an act of worship belongs to Allah alone."
+    },
+    {
+      "id": "faith_shirk_185",
+      "type": "section",
+      "title": "Real-life examples"
+    },
+    {
+      "id": "faith_shirk_186",
+      "type": "mainText",
+      "text": "A person performs his prayer at home calmly and attentively."
+    },
+    {
+      "id": "faith_shirk_187",
+      "type": "mainText",
+      "text": "But when he comes to the mosque, he deliberately begins to recite more beautifully solely so that others will admire his piety."
+    },
+    {
+      "id": "faith_shirk_188",
+      "type": "mainText",
+      "text": "Outwardly, his prayer has become more beautiful."
+    },
+    {
+      "id": "faith_shirk_189",
+      "type": "mainText",
+      "text": "But if the reason is the desire to earn people's praise, such an intention is dangerous to sincerity."
+    },
+    {
+      "id": "faith_shirk_190",
+      "type": "mainText",
+      "text": "Another person gives charity to the poor."
+    },
+    {
+      "id": "faith_shirk_191",
+      "type": "mainText",
+      "text": "If no one learns about his donation, he feels disappointed."
+    },
+    {
+      "id": "faith_shirk_192",
+      "type": "mainText",
+      "text": "But if people begin speaking of him as a generous person, he derives particular satisfaction precisely from their praise."
+    },
+    {
+      "id": "faith_shirk_193",
+      "type": "mainText",
+      "text": "Such a condition of the heart requires serious correction of one's intention."
+    },
+    {
+      "id": "faith_shirk_194",
+      "type": "mainText",
+      "text": "A third person constantly says:"
+    },
+    {
+      "id": "faith_shirk_195",
+      "type": "mainText",
+      "text": "\"Without this person, my life would completely fall apart.\""
+    },
+    {
+      "id": "faith_shirk_196",
+      "type": "mainText",
+      "text": "Or:"
+    },
+    {
+      "id": "faith_shirk_197",
+      "type": "mainText",
+      "text": "\"Only he is capable of changing my destiny.\""
+    },
+    {
+      "id": "faith_shirk_198",
+      "type": "mainText",
+      "text": "If such words merely express ordinary gratitude to someone for helping, they may simply be an unfortunate choice of words."
+    },
+    {
+      "id": "faith_shirk_199",
+      "type": "mainText",
+      "text": "But if the heart truly begins to attribute to a created being the authority that belongs to Allah alone, this becomes extremely dangerous."
+    },
+    {
+      "id": "faith_shirk_200",
+      "type": "mainText",
+      "text": "Therefore, a Muslim carefully watches not only his words but also what is taking place in his heart."
+    },
+    {
+      "id": "faith_shirk_201",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "faith_shirk_202",
+      "type": "commonMistake",
+      "text": "Believing that shirk is limited to idol worship.\nIn reality, shirk can occur in various forms of worship if they are devoted to anyone other than Allah."
+    },
+    {
+      "id": "faith_shirk_203",
+      "type": "commonMistake",
+      "text": "Thinking that minor shirk is not dangerous.\nAlthough it does not remove a person from Islam, it corrupts sincerity and may cause a person to lose the reward for righteous deeds."
+    },
+    {
+      "id": "faith_shirk_204",
+      "type": "commonMistake",
+      "text": "Hastily accusing specific people of shirk.\nEvaluating beliefs and actions is different from passing judgment on a particular individual.\nSuch matters require knowledge, justice, and adherence to the established principles of the religion."
+    },
+    {
+      "id": "faith_shirk_205",
+      "type": "commonMistake",
+      "text": "Believing that merely pronouncing the words of Tawhid is sufficient.\nTrue Tawhid is manifested not only on the tongue but also in one's beliefs, intentions, and worship."
+    },
+    {
+      "id": "faith_shirk_206",
+      "type": "commonMistake",
+      "text": "Being more concerned with the mistakes of other people than with the condition of one's own heart.\nThe study of shirk should first and foremost help a person purify himself."
+    },
+    {
+      "id": "faith_shirk_207",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "faith_shirk_208",
+      "type": "questions",
+      "title": "Examine yourself",
+      "text": "Answer the following questions honestly:",
+      "items": [
+        "Do I perform acts of worship solely for the pleasure of Allah?",
+        "Has the desire for people's praise become the motive behind some of my actions?",
+        "Has my heart become more attached to created beings than it should be?",
+        "Do I experience toward anyone a degree of fear, hope, or reliance that should belong to Allah alone?",
+        "Do I correct my own faults before I begin looking for the faults of others?"
+      ]
+    },
+    {
+      "id": "faith_shirk_209",
+      "type": "section",
+      "title": "Practice for the week"
+    },
+    {
+      "id": "faith_shirk_210",
+      "type": "practice",
+      "title": "Practice for the week",
+      "text": "Throughout this week, try to do the following exercises.",
+      "items": [
+        "Before every righteous deed, ask yourself: \"If no one were ever to know about this, would I still do it for the sake of Allah?\"",
+        "After every obligatory prayer, ask Allah to make your worship sincere.",
+        "Every evening, reflect on one good deed you performed and examine whether there was any desire in it to earn people's praise.",
+        "If someone praises you for a good deed, silently thank Allah and remind yourself that the ability to do good is also one of His blessings.",
+        "During the week, try to perform at least one good deed in such a way that no one knows about it except Allah."
+      ]
+    },
+    {
+      "id": "faith_shirk_211",
+      "type": "section",
+      "title": "Summary"
+    },
+    {
+      "id": "faith_shirk_212",
+      "type": "summary",
+      "title": "Summary",
+      "text": "Remember the most important points.",
+      "items": [
+        "Shirk is the gravest of all sins because it violates Allah's greatest right—the exclusive right to be worshipped.",
+        "Major shirk destroys the foundation of Tawhid.",
+        "Minor shirk does not take a person out of Islam, but it poses a serious danger to sincerity.",
+        "Sincerity (ikhlas) is an essential condition for the acceptance of every act of worship.",
+        "A believer must continually purify his heart from the desire for human praise and from excessive dependence on created beings.",
+        "Studying shirk should make a person more humble, more cautious, and more attentive to his own shortcomings.",
+        "The stronger a person's Tawhid becomes, the more peaceful his heart becomes, the stronger his reliance (tawakkul) upon Allah becomes, and the purer all of his worship becomes."
+      ]
+    }
+  ]
+}

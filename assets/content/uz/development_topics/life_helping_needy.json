@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_helping_needy",
+  "title": "Muhtojlarga g‘amxo‘rlik",
+  "subtitle": "Muhtojlarga g‘amxo‘rlik qilish qalbni baxillik va beparvolikdan poklaydi, birodarlikni mustahkamlaydi, odamlarning azobini yengillashtiradi va jamiyatning yanada mehribon bo‘lishiga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_helping_needy_1",
+      "type": "section",
+      "title": "Muhtojlarga g‘amxo‘rlik"
+    },
+    {
+      "id": "life_helping_needy_2",
+      "type": "mainText",
+      "text": "Boshqalarga yordam berish faqat boylar yoki xayriya tashkilotlarining vazifasi, deb o‘ylash oson. Ba’zilar boshqalarning muhtojligiga beparvo qaraydilar, boshqalar esa shunday yordam beradilarki, insonning qadr-qimmatini kamsitadilar yoki uning ahvolini hammaga oshkor qiladilar. Islom esa ixlos, hurmat va donolik bilan yordam berishni o‘rgatadi."
+    },
+    {
+      "id": "life_helping_needy_3",
+      "type": "mainText",
+      "text": "Yechim shundaki, odamlarning ehtiyojini payqash, imkon qadar joiz vositalar bilan ularga yordam berish, ularning qadr-qimmatini asrash, imkon bo‘lsa yordamning haqiqatan ham zarurligini tekshirish hamda shaxsiy yordamni ishonchli xayriya tashkilotlari orqali ko‘rsatiladigan yordam bilan uyg‘unlashtirish kerak."
+    },
+    {
+      "id": "life_helping_needy_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_helping_needy_5",
+      "type": "introduction",
+      "text": "Muhtojlarga g‘amxo‘rlik qilish qalbni baxillik va beparvolikdan poklaydi, birodarlikni mustahkamlaydi, odamlarning azobini yengillashtiradi va jamiyatning yanada mehribon bo‘lishiga yordam beradi."
+    },
+    {
+      "id": "life_helping_needy_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_helping_needy_7",
+      "type": "mainText",
+      "text": "Mo‘min muhtojlarga ixlos, donolik va hurmat bilan yordam berishga, mukofotni faqat Allohdan kutishga intiladi."
+    },
+    {
+      "id": "life_helping_needy_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_helping_needy_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«...Ular o‘zlari yaxshi ko‘rgan taomni miskinga, yetimga va asirga beradilar.»\n«Al-Insan» surasi, 76:8.",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_needy_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Sendan nimani ehson qilishni so‘raydilar. Ayt: \"Qanday yaxshilik qilsangiz, u ota-onaga, qarindoshlarga, yetimlarga, miskinlarga va musofirlarga bo‘lsin...\"»\n«Al-Baqara» surasi, 2:215.",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_needy_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Sadaqalar faqirlar va miskinlar uchundir...»\n«At-Tavba» surasi, 9:60.",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_needy_12",
+      "type": "mainText",
+      "text": "Bu oyatlar bizni adolat va rahm-shafqatni saqlagan holda, haqiqatan ham muhtoj bo‘lganlarga yordam berishga undaydi."
+    },
+    {
+      "id": "life_helping_needy_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_helping_needy_14",
+      "type": "hadithEvidence",
+      "text": "Ibn Umar رضي الله عنهما rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Musulmon musulmonning birodaridir: unga zulm qilmaydi va uni yordamsiz tashlab qo‘ymaydi. Kim birodarining ehtiyojini qondirishga yordam bersa, Alloh ham uning ehtiyojida yordam beradi.»\nSahih al-Buxoriy (2442); Sahih Muslim (2580).",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_needy_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Kim bir mo‘minni dunyo tashvishlaridan biridan xalos qilsa, Alloh uni Qiyomat kunining tashvishlaridan biridan xalos qiladi.»\nSahih Muslim (2699).",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_needy_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_helping_needy_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari faqir va muhtojlarga g‘amxo‘rlik qilganlar, mol-dunyolarini Allohning roziligi yo‘lida sarflaganlar va yordam bergan kishilarining qadr-qimmatini saqlashga intilganlar. Ular yordam berish imon va birodarlikning namoyoni ekanini tushunganlar."
+    },
+    {
+      "id": "life_helping_needy_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_helping_needy_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy birodarga yordam berish haqidagi hadisni sharhlar ekan, muhtojni qo‘llab-quvvatlash buyuk ibodatlardan biri va Allohning bandasiga yordam berishiga sabab bo‘lishini tushuntirgan. Ibn Hajar al-Asqaloniy esa yordam haqiqiy foyda keltirishi va zarar yetkazish yoki kamsitish bilan birga bo‘lmasligi kerakligini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 2580 va 2699-raqamli hadislar sharhi; «Fath al-Bari», 2442-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_helping_needy_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_helping_needy_21",
+      "type": "mainText",
+      "text": "Yordam faqat pul bilan cheklanmaydi. Ba’zan inson uchun oziq-ovqat, kiyim-kechak, ilm, ish topishga ko‘mak, kasallik paytidagi yordam yoki yaxshi so‘z muhimroq bo‘ladi. Imkon bo‘lsa, yordam haqiqatan ham zarurligiga ishonch hosil qilish foydalidir, shunda yordam aynan unga muhtoj bo‘lgan kishiga yetib boradi. Avvalo ota-ona, qarindoshlar, qo‘shnilar va o‘z mahalliy jamoangizdagi insonlarning ehtiyojlarini yodda tutish, shu bilan birga shaxsan yetib borish imkoni bo‘lmagan kishilarga yordam beradigan ishonchli xayriya tashkilotlarini ham qo‘llab-quvvatlash lozim. Yordam berayotganda, boshqalarning mushkul ahvolini zarurat bo‘lmasa oshkor qilmaslik muhimdir."
+    },
+    {
+      "id": "life_helping_needy_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_helping_needy_23",
+      "type": "mainText",
+      "text": "Bir oila keksa qo‘shnisiga muntazam ravishda oziq-ovqat yetkazib beradi va bu haqda boshqalarga aytmaydi. Bir kishi qarindoshining og‘ir ahvolini bilib, zarur davolanish xarajatlarini to‘lashga yordam beradi. Tabiiy ofat yuz berganda musulmon ishonchli xayriya tashkiloti orqali ehson qiladi va bir vaqtning o‘zida o‘z hududidagi jabrlanganlarga ham yordam beradi."
+    },
+    {
+      "id": "life_helping_needy_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_helping_needy_25",
+      "type": "commonMistake",
+      "text": "Maqtov uchun yordam berish."
+    },
+    {
+      "id": "life_helping_needy_26",
+      "type": "commonMistake",
+      "text": "Muhtoj kishini so‘z bilan yoki qilgan yordamini eslatib kamsitish."
+    },
+    {
+      "id": "life_helping_needy_27",
+      "type": "commonMistake",
+      "text": "Imkon bo‘lsa ham, haqiqiy ehtiyojning yaqqol belgilarini tekshirmaslik."
+    },
+    {
+      "id": "life_helping_needy_28",
+      "type": "commonMistake",
+      "text": "Muhtojlarga g‘amxo‘rlikni butunlay davlat yoki tashkilotlar zimmasiga yuklash."
+    },
+    {
+      "id": "life_helping_needy_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_helping_needy_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_helping_needy_31",
+      "type": "section",
+      "title": "Haqiqatan ham yordamga muhtoj odamlarni payqaymanmi?"
+    },
+    {
+      "id": "life_helping_needy_32",
+      "type": "section",
+      "title": "Yordam berayotgan kishilarimning qadr-qimmatini saqlayapmanmi?"
+    },
+    {
+      "id": "life_helping_needy_33",
+      "type": "mainText",
+      "text": "Xayriya ishlarini qo‘llab-quvvatlash bilan birga yaqinlarim va mahalliy jamoamdagilarga ham yordam berayapmanmi?"
+    },
+    {
+      "id": "life_helping_needy_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_helping_needy_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Bir muhtoj kishiga uning qadr-qimmatini kamsitmagan holda yordam bering.",
+        "Imkon bo‘lsa, yordam haqiqatan ham zarurligiga ishonch hosil qiling.",
+        "Agar qarindoshingiz, qo‘shningiz yoki mahallangizdagi biror kishi muhtoj bo‘lsa, uni qo‘llab-quvvatlang.",
+        "Ishonchli xayriya tashkilotiga imkoningiz yetganicha ehson qiling."
+      ]
+    },
+    {
+      "id": "life_helping_needy_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_helping_needy_37",
+      "type": "mainText",
+      "text": "Islom rahm-shafqat, mas’uliyat va insonning qadr-qimmatiga hurmatni tarbiyalaydi. Mo‘min muhtojlarga ixlos bilan yordam beradi, maxfiylikni saqlaydi, haqiqiy ehtiyojni oqilona baholaydi, yaqinlari va mahalliy jamoasini unutmaydi hamda shaxsiy yordamni ishonchli xayriya tashkilotlarini qo‘llab-quvvatlash bilan uyg‘unlashtiradi."
+    }
+  ]
+}

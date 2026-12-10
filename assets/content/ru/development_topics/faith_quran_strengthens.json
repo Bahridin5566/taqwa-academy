@@ -1,0 +1,645 @@
+{
+  "lessonId": "topic_faith_quran_strengthens",
+  "title": "Как Коран укрепляет веру",
+  "subtitle": "Коран — Слово Аллаха: постоянное чтение с размышлением оживляет сердце, укрепляет убеждённость и направляет верующего к довольству Господа.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Yunus 10:57; Al-Isra 17:9; Al-Anfal 8:2",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Musnad Ahmad",
+      "reference": "Muslim 804; Al-Bukhari 5027; Ahmad 23482",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; An-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_quran_strengthens_section_why",
+      "type": "section",
+      "title": "Почему важно изучить эту тему"
+    },
+    {
+      "id": "faith_quran_strengthens_why_1",
+      "type": "introduction",
+      "text": "Представьте двух людей."
+    },
+    {
+      "id": "faith_quran_strengthens_why_2",
+      "type": "introduction",
+      "text": "Оба верят в Аллаха."
+    },
+    {
+      "id": "faith_quran_strengthens_why_3",
+      "type": "introduction",
+      "text": "Оба совершают намаз."
+    },
+    {
+      "id": "faith_quran_strengthens_why_4",
+      "type": "introduction",
+      "text": "Оба считают Коран священной книгой."
+    },
+    {
+      "id": "faith_quran_strengthens_why_5",
+      "type": "introduction",
+      "text": "Но первый человек открывает Коран редко."
+    },
+    {
+      "id": "faith_quran_strengthens_why_6",
+      "type": "introduction",
+      "text": "Он читает его только по особым случаям."
+    },
+    {
+      "id": "faith_quran_strengthens_why_7",
+      "type": "introduction",
+      "text": "Иногда он читает, не задумываясь над смыслом."
+    },
+    {
+      "id": "faith_quran_strengthens_why_8",
+      "type": "introduction",
+      "text": "Поэтому его сердце меняется медленно."
+    },
+    {
+      "id": "faith_quran_strengthens_why_9",
+      "type": "introduction",
+      "text": "Во время испытаний он легко впадает в тревогу."
+    },
+    {
+      "id": "faith_quran_strengthens_why_10",
+      "type": "introduction",
+      "text": "Когда появляются сомнения, ему трудно найти внутреннюю опору."
+    },
+    {
+      "id": "faith_quran_strengthens_why_11",
+      "type": "introduction",
+      "text": "Второй человек регулярно обращается к Корану."
+    },
+    {
+      "id": "faith_quran_strengthens_why_12",
+      "type": "introduction",
+      "text": "Он читает его внимательно."
+    },
+    {
+      "id": "faith_quran_strengthens_why_13",
+      "type": "introduction",
+      "text": "Размышляет над прочитанным."
+    },
+    {
+      "id": "faith_quran_strengthens_why_14",
+      "type": "introduction",
+      "text": "Старается применять аяты в своей жизни."
+    },
+    {
+      "id": "faith_quran_strengthens_why_15",
+      "type": "introduction",
+      "text": "Во время испытаний он вспоминает обещания Аллаха."
+    },
+    {
+      "id": "faith_quran_strengthens_why_16",
+      "type": "introduction",
+      "text": "Когда приходит страх, он находит успокоение в словах своего Господа."
+    },
+    {
+      "id": "faith_quran_strengthens_why_17",
+      "type": "introduction",
+      "text": "Когда ошибается, Коран напоминает ему о покаянии."
+    },
+    {
+      "id": "faith_quran_strengthens_why_18",
+      "type": "introduction",
+      "text": "Когда ослабевает, Коран возвращает ему надежду."
+    },
+    {
+      "id": "faith_quran_strengthens_why_19",
+      "type": "introduction",
+      "text": "Кто из этих двух людей будет духовно сильнее?"
+    },
+    {
+      "id": "faith_quran_strengthens_why_20",
+      "type": "introduction",
+      "text": "Кто легче сохранит стойкость перед испытаниями?"
+    },
+    {
+      "id": "faith_quran_strengthens_why_21",
+      "type": "introduction",
+      "text": "Кто быстрее найдёт правильное решение в трудной ситуации?"
+    },
+    {
+      "id": "faith_quran_strengthens_why_22",
+      "type": "introduction",
+      "text": "Ответ очевиден."
+    },
+    {
+      "id": "faith_quran_strengthens_why_23",
+      "type": "introduction",
+      "text": "Коран — это главное средство укрепления имана. Чем чаще человек читает его, размышляет над ним и живёт в соответствии с ним, тем крепче становится его вера и тем ближе он становится к Аллаху."
+    },
+    {
+      "id": "faith_quran_strengthens_why_24",
+      "type": "introduction",
+      "text": "Аллах ниспослал Коран не только для чтения красивым голосом."
+    },
+    {
+      "id": "faith_quran_strengthens_why_25",
+      "type": "introduction",
+      "text": "Он ниспослал его как руководство для жизни."
+    },
+    {
+      "id": "faith_quran_strengthens_why_26",
+      "type": "introduction",
+      "text": "Как исцеление для сердец."
+    },
+    {
+      "id": "faith_quran_strengthens_why_27",
+      "type": "introduction",
+      "text": "Как источник света."
+    },
+    {
+      "id": "faith_quran_strengthens_why_28",
+      "type": "introduction",
+      "text": "Как милость для верующих."
+    },
+    {
+      "id": "faith_quran_strengthens_why_29",
+      "type": "introduction",
+      "text": "Поэтому каждый верующий нуждается в постоянной связи с Книгой Аллаха."
+    },
+    {
+      "id": "faith_quran_strengthens_why_30",
+      "type": "introduction",
+      "text": "Именно Коран очищает сердце."
+    },
+    {
+      "id": "faith_quran_strengthens_why_31",
+      "type": "introduction",
+      "text": "Исправляет убеждения."
+    },
+    {
+      "id": "faith_quran_strengthens_why_32",
+      "type": "introduction",
+      "text": "Укрепляет терпение."
+    },
+    {
+      "id": "faith_quran_strengthens_why_33",
+      "type": "introduction",
+      "text": "Даёт надежду."
+    },
+    {
+      "id": "faith_quran_strengthens_why_34",
+      "type": "introduction",
+      "text": "Помогает отличать истину от лжи."
+    },
+    {
+      "id": "faith_quran_strengthens_why_35",
+      "type": "introduction",
+      "text": "Посланник Аллаха ﷺ воспитывал своих сподвижников прежде всего посредством Корана."
+    },
+    {
+      "id": "faith_quran_strengthens_why_36",
+      "type": "introduction",
+      "text": "Они не просто запоминали аяты."
+    },
+    {
+      "id": "faith_quran_strengthens_why_37",
+      "type": "introduction",
+      "text": "Они понимали их."
+    },
+    {
+      "id": "faith_quran_strengthens_why_38",
+      "type": "introduction",
+      "text": "Размышляли над ними."
+    },
+    {
+      "id": "faith_quran_strengthens_why_39",
+      "type": "introduction",
+      "text": "Применяли их в своей жизни."
+    },
+    {
+      "id": "faith_quran_strengthens_why_40",
+      "type": "introduction",
+      "text": "Именно поэтому их вера становилась всё крепче."
+    },
+    {
+      "id": "faith_quran_strengthens_objectives",
+      "type": "lessonObjective",
+      "title": "После изучения этой темы вы узнаете:",
+      "items": [
+        "почему Коран является главным источником укрепления имана;",
+        "каким образом чтение и размышление над Кораном меняют сердце;",
+        "почему одного чтения без понимания недостаточно;",
+        "какие качества развивает Коран в верующем;",
+        "как сделать Коран постоянной частью своей жизни."
+      ]
+    },
+    {
+      "id": "faith_quran_strengthens_section_main",
+      "type": "section",
+      "title": "Основная мысль"
+    },
+    {
+      "id": "faith_quran_strengthens_main_1",
+      "type": "mainText",
+      "text": "Коран укрепляет иман, потому что он является Словом Аллаха. Он оживляет сердце, усиливает убеждённость, приносит спокойствие, исправляет нрав и направляет человека к тому, что угодно Аллаху."
+    },
+    {
+      "id": "faith_quran_strengthens_section_quran",
+      "type": "section",
+      "title": "Что говорит Коран"
+    },
+    {
+      "id": "faith_quran_strengthens_quran_1",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«О люди! К вам уже пришло наставление от вашего Господа, исцеление для того, что в сердцах, руководство и милость для верующих.»\nСура «Юнус», 10:57."
+    },
+    {
+      "id": "faith_quran_strengthens_quran_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nАллах назвал Коран исцелением для сердец. Он очищает человека от сомнений, беспечности и духовной слабости, если человек искренне обращается к нему."
+    },
+    {
+      "id": "faith_quran_strengthens_quran_2",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Воистину, этот Коран ведёт к тому, что является самым правильным…»\nСура «Аль-Исра», 17:9."
+    },
+    {
+      "id": "faith_quran_strengthens_quran_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nКоран показывает человеку самый правильный путь. Следуя его руководству, верующий укрепляет свою веру и принимает более мудрые решения."
+    },
+    {
+      "id": "faith_quran_strengthens_quran_3",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Когда им читают Его аяты, это увеличивает их веру…»\nСура «Аль-Анфаль», 8:2."
+    },
+    {
+      "id": "faith_quran_strengthens_quran_3_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nСам Аллах сообщил, что Его слова увеличивают иман верующих. Поэтому постоянное чтение Корана и размышление над ним являются одними из важнейших причин укрепления веры."
+    },
+    {
+      "id": "faith_quran_strengthens_section_hadith",
+      "type": "section",
+      "title": "Что сказал Посланник Аллаха ﷺ"
+    },
+    {
+      "id": "faith_quran_strengthens_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Передал Абу Умама رضي الله عنه\nПосланник Аллаха ﷺ сказал:\n«Читайте Коран, ибо в День воскресения он придёт заступником за тех, кто его читал.»\nПередал:\nИмам Муслим, «Сахих», хадис №804."
+    },
+    {
+      "id": "faith_quran_strengthens_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого хадиса?\n\nЧтение Корана приносит пользу не только в земной жизни. По воле Аллаха Коран станет заступником для тех, кто регулярно обращался к нему и жил согласно его наставлениям."
+    },
+    {
+      "id": "faith_quran_strengthens_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Передал Усман ибн Аффан رضي الله عنه\nПосланник Аллаха ﷺ сказал:\n«Лучший из вас — тот, кто изучает Коран и обучает ему других.»\nПередал:\nИмам аль-Бухари, «Сахих», хадис №5027."
+    },
+    {
+      "id": "faith_quran_strengthens_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого хадиса?\n\nИзучение Корана является одним из самых достойных занятий для верующего. Чем ближе человек к Книге Аллаха, тем сильнее становится его вера и тем больше пользы он приносит другим."
+    },
+    {
+      "id": "faith_quran_strengthens_section_companions",
+      "type": "section",
+      "title": "Как понимали это сподвижники"
+    },
+    {
+      "id": "faith_quran_strengthens_companion_1",
+      "type": "hadithEvidence",
+      "text": "Передал Абдуллах ибн Масуд رضي الله عنه\nОн сказал:\n«Когда кто-либо из нас изучал десять аятов Корана, он не переходил к следующим, пока не понимал их смысл и не начинал поступать в соответствии с ними.»\nПередал:\nИмам Ахмад, *«Аль-Муснад»*, №23482. Основа этого сообщения также приводится в трудах по тафсиру и достоинствам Корана."
+    },
+    {
+      "id": "faith_quran_strengthens_companion_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого сообщения?\n\nСподвижники не стремились только к большому количеству прочитанных аятов. Для них было важнее понять слова Аллаха и воплотить их в своей жизни. Именно такой подход делал их иман крепче."
+    },
+    {
+      "id": "faith_quran_strengthens_companion_2",
+      "type": "hadithEvidence",
+      "text": "Передал Абу Абдуррахман ас-Сулами رحمه الله\nОн сказал:\n«Нам рассказывали те, кто обучал нас Корану из числа сподвижников Пророка ﷺ, что они брали от Посланника Аллаха ﷺ десять аятов и не переходили к следующим, пока не изучали содержащиеся в них знания и не претворяли их в жизнь.»\nПередал:\nИмам Ахмад, *«Аль-Муснад»*, №23482."
+    },
+    {
+      "id": "faith_quran_strengthens_companion_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого сообщения?\n\nЛучшие поколения изучали Коран постепенно. Они соединяли чтение, понимание и практику. Именно поэтому Коран глубоко изменил их сердца и сделал их веру необычайно сильной."
+    },
+    {
+      "id": "faith_quran_strengthens_section_scholars",
+      "type": "section",
+      "title": "Как объяснили учёные"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_1",
+      "type": "mainText",
+      "text": "Имам Ибн аль-Каййим رحمه الله писал:"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_2",
+      "type": "quote",
+      "text": "«Нет ничего более полезного для сердца, чем чтение Корана с размышлением и глубоким пониманием его смыслов.»"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_3",
+      "type": "importantNote",
+      "text": "Источник: *«Мифтах Дар ас-Са'ада».*"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_4",
+      "type": "mainText",
+      "text": "Эти слова напоминают, что настоящий результат приносит не только чтение, но и размышление над словами Аллаха."
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_5",
+      "type": "mainText",
+      "text": "Имам ан-Навави رحمه الله писал:"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_6",
+      "type": "quote",
+      "text": "«Следует проявлять особую заботу о чтении Корана, часто его повторять и соблюдать этикет при его чтении.»"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_7",
+      "type": "importantNote",
+      "text": "Источник: *«Ат-Тибьян фи адаб хамалат аль-Куръан».*"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_8",
+      "type": "mainText",
+      "text": "Постоянная связь с Кораном постепенно укрепляет сердце и помогает человеку оставаться на прямом пути."
+    },
+    {
+      "id": "faith_quran_strengthens_section_simple",
+      "type": "section",
+      "title": "Простое объяснение"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_1",
+      "type": "mainText",
+      "text": "Коран обращается прежде всего к сердцу человека."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_2",
+      "type": "mainText",
+      "text": "Он напоминает о величии Аллаха."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_3",
+      "type": "mainText",
+      "text": "Рассказывает о Его милости."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_4",
+      "type": "mainText",
+      "text": "Предостерегает от грехов."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_5",
+      "type": "mainText",
+      "text": "Учит терпению."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_6",
+      "type": "mainText",
+      "text": "Показывает примеры пророков عليهم السلام и праведников."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_7",
+      "type": "mainText",
+      "text": "Даёт ответы на многие жизненные вопросы."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_8",
+      "type": "mainText",
+      "text": "Когда человек регулярно читает Коран с размышлением, его сердце постепенно меняется."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_9",
+      "type": "mainText",
+      "text": "Он начинает больше доверять Аллаху."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_10",
+      "type": "mainText",
+      "text": "Легче переносит испытания."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_11",
+      "type": "mainText",
+      "text": "Спокойнее относится к трудностям."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_12",
+      "type": "mainText",
+      "text": "Сильнее стремится к добрым делам."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_13",
+      "type": "mainText",
+      "text": "Больше остерегается грехов."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_14",
+      "type": "mainText",
+      "text": "Коран укрепляет веру через:"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_15",
+      "type": "mainText",
+      "text": "размышление над смыслом аятов;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_16",
+      "type": "mainText",
+      "text": "познание имён и качеств Аллаха;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_17",
+      "type": "mainText",
+      "text": "напоминание о Судном дне;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_18",
+      "type": "mainText",
+      "text": "рассказы о пророках и праведниках;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_19",
+      "type": "mainText",
+      "text": "обещание награды за добро;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_20",
+      "type": "mainText",
+      "text": "предостережение от наказания за грехи;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_21",
+      "type": "mainText",
+      "text": "обучение правильному нраву;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_22",
+      "type": "mainText",
+      "text": "постоянное напоминание о цели жизни."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_23",
+      "type": "mainText",
+      "text": "Если человек читает Коран только языком, но не сердцем, польза будет меньше."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_24",
+      "type": "mainText",
+      "text": "Чем глубже человек понимает слова Аллаха и старается жить по ним, тем сильнее становится его иман."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_25",
+      "type": "mainText",
+      "text": "Представьте человека, который каждый день пьёт чистую воду."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_26",
+      "type": "mainText",
+      "text": "Его организм получает то, что необходимо для жизни."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_27",
+      "type": "mainText",
+      "text": "Если же он долго остаётся без воды, силы постепенно покидают его."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_28",
+      "type": "mainText",
+      "text": "То же происходит и с сердцем."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_29",
+      "type": "mainText",
+      "text": "Коран является духовной пищей для верующего."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_30",
+      "type": "mainText",
+      "text": "Когда человек регулярно читает его и размышляет над ним, сердце получает силу."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_31",
+      "type": "mainText",
+      "text": "Если же человек надолго оставляет Коран, его сердце постепенно начинает слабеть."
+    },
+    {
+      "id": "faith_quran_strengthens_section_examples",
+      "type": "section",
+      "title": "Жизненные примеры"
+    },
+    {
+      "id": "faith_quran_strengthens_life_examples",
+      "type": "list",
+      "items": [
+        "Его организм получает то, что необходимо для жизни.",
+        "Если же он долго остаётся без воды, силы постепенно покидают его.",
+        "Когда человек регулярно читает его и размышляет над ним, сердце получает силу."
+      ]
+    },
+    {
+      "id": "faith_quran_strengthens_section_mistakes",
+      "type": "section",
+      "title": "Частые ошибки"
+    },
+    {
+      "id": "faith_quran_strengthens_mistake_1",
+      "type": "commonMistake",
+      "text": "Ошибка 1. «Достаточно просто читать Коран, даже если я ничего не понимаю.» Нет. Само чтение приносит награду. Но понимание и размышление делают воздействие Корана на сердце намного сильнее."
+    },
+    {
+      "id": "faith_quran_strengthens_mistake_2",
+      "type": "commonMistake",
+      "text": "Ошибка 2. «Коран укрепляет только учёных.» Нет. Коран ниспослан для всех верующих. Каждый человек получает пользу настолько, насколько искренне обращается к Книге Аллаха."
+    },
+    {
+      "id": "faith_quran_strengthens_mistake_3",
+      "type": "commonMistake",
+      "text": "Ошибка 3. «Если я читаю понемногу, это бесполезно.» Нет. Лучшие дела — те, которые совершаются постоянно, даже если они небольшие. Регулярное чтение нескольких аятов лучше, чем редкое чтение больших объёмов."
+    },
+    {
+      "id": "faith_quran_strengthens_mistake_4",
+      "type": "commonMistake",
+      "text": "Ошибка 4. «Коран нужно читать только в трудные времена.» Нет. Верующий обращается к Корану постоянно. Тогда во время испытаний его сердце уже будет наполнено словами Аллаха."
+    },
+    {
+      "id": "faith_quran_strengthens_section_reflect",
+      "type": "section",
+      "title": "Проверь себя"
+    },
+    {
+      "id": "faith_quran_strengthens_reflection",
+      "type": "questions",
+      "title": "Проверь себя",
+      "text": "Ответьте себе честно:",
+      "items": [
+        "Читаю ли я Коран каждый день?",
+        "Размышляю ли я над смыслом прочитанного?",
+        "Стараюсь ли применять аяты в своей жизни?",
+        "Какие изменения в моём сердце произошли благодаря Корану?",
+        "Что мешает мне чаще обращаться к Книге Аллаха?"
+      ]
+    },
+    {
+      "id": "faith_quran_strengthens_section_practice",
+      "type": "section",
+      "title": "Практика недели"
+    },
+    {
+      "id": "faith_quran_strengthens_practice",
+      "type": "practice",
+      "title": "Практика недели",
+      "text": "Каждый день:",
+      "items": [
+        "Прочитайте хотя бы десять аятов Корана с переводом и постарайтесь понять их смысл.",
+        "Выберите один аят и сознательно примените его наставление в течение дня.",
+        "Каждый вечер записывайте в приложении, какой аят сегодня сильнее всего повлиял на ваше сердце и чему он вас научил."
+      ]
+    },
+    {
+      "id": "faith_quran_strengthens_section_summary",
+      "type": "section",
+      "title": "Краткий итог"
+    },
+    {
+      "id": "faith_quran_strengthens_summary",
+      "type": "summary",
+      "title": "Краткий итог",
+      "text": "Запомните главное:",
+      "items": [
+        "Коран — главный источник укрепления имана.",
+        "Чтение Корана должно сопровождаться размышлением и стремлением жить по его наставлениям.",
+        "Слова Аллаха оживляют сердце, укрепляют убеждённость и приносят спокойствие.",
+        "Постоянная связь с Кораном помогает легче переносить испытания и избегать грехов.",
+        "Лучшие поколения укрепляли свою веру, изучая, понимая и применяя Коран.",
+        "Чем чаще человек обращается к Книге Аллаха с искренностью и размышлением, тем крепче становится его иман, чище сердце и ближе он становится к довольству Аллаха."
+      ]
+    }
+  ]
+}

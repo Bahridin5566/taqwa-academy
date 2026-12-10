@@ -1,0 +1,14 @@
+{
+  "id": "after_rain",
+  "status": "available",
+  "source": "Hadith, al-Bukhari and Muslim",
+  "notes": "Recite after rainfall in acknowledgement of Allah’s grace and mercy.",
+  "entries": [
+    {
+      "arabic": "مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ",
+      "transliteration": "Mutirna bifadlillahi wa rahmatih.",
+      "translation": "We have received rain by the grace and mercy of Allah."
+    }
+  ],
+  "repeat": 1
+}

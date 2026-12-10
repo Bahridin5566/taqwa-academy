@@ -1,0 +1,13 @@
+{
+  "id": "before_sleep",
+  "status": "available",
+  "source": "Hadith, al-Bukhari, No. 6324",
+  "notes": "Recite immediately before sleeping.",
+  "entries": [
+    {
+      "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+      "transliteration": "Bismika Allahumma amutu wa ahya.",
+      "translation": "In Your Name, O Allah, I die and I live."
+    }
+  ]
+}

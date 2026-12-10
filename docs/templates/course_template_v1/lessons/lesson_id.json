@@ -1,0 +1,14 @@
+{
+  "resourceId": "course_template",
+  "lessonId": "lesson_id",
+  "title": "",
+  "status": "draft",
+  "metadata": {
+    "authoringStatus": "draft",
+    "contentReviewStatus": "notStarted",
+    "religiousReviewStatus": "notStarted",
+    "translationStatus": "notStarted",
+    "publicationStatus": "preparing"
+  },
+  "blocks": []
+}

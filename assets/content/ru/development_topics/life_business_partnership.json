@@ -1,0 +1,278 @@
+{
+  "lessonId": "topic_life_business_partnership",
+  "title": "Партнёрство в бизнесе",
+  "subtitle": "Даже хорошие друзья или родственники могут поссориться, если заранее не определили права и обязанности каждого.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_business_partnership_1",
+      "type": "section",
+      "title": "Партнёрство в бизнесе"
+    },
+    {
+      "id": "life_business_partnership_2",
+      "type": "mainText",
+      "text": "Партнёрство в исламе строится на доверии, честности и справедливости. Оно может стать причиной взаимной пользы и бараката, если партнёры ясно определяют свои обязанности, доли и порядок принятия решений. Но отсутствие договорённостей, сокрытие информации и несправедливое распределение прибыли часто становятся причиной конфликтов и потери доверия."
+    },
+    {
+      "id": "life_business_partnership_3",
+      "type": "mainText",
+      "text": "Проблема возникает тогда, когда партнёры начинают полагаться только на устные обещания, не фиксируют условия сотрудничества, скрывают доходы, перекладывают обязанности друг на друга или пытаются изменить договор в свою пользу."
+    },
+    {
+      "id": "life_business_partnership_4",
+      "type": "mainText",
+      "text": "Решение заключается в том, чтобы заранее письменно определить условия партнёрства, распределение обязанностей, доли прибыли, порядок покрытия убытков в соответствии с договором и нормами Шариата, способы принятия решений, ведение прозрачного учёта и порядок выхода одного из партнёров. Честность должна сохраняться не только при заключении договора, но и на протяжении всего сотрудничества."
+    },
+    {
+      "id": "life_business_partnership_5",
+      "type": "section",
+      "title": "Почему важно изучать эту тему"
+    },
+    {
+      "id": "life_business_partnership_6",
+      "type": "introduction",
+      "text": "Даже хорошие друзья или родственники могут поссориться, если заранее не определили права и обязанности каждого."
+    },
+    {
+      "id": "life_business_partnership_7",
+      "type": "introduction",
+      "text": "Ислам призывает выполнять договоры, соблюдать доверие и быть справедливыми друг к другу. Прозрачность защищает не только имущество, но и братские отношения."
+    },
+    {
+      "id": "life_business_partnership_8",
+      "type": "section",
+      "title": "Главная мысль"
+    },
+    {
+      "id": "life_business_partnership_9",
+      "type": "mainText",
+      "text": "Надёжное партнёрство строится на богобоязненности, честности, ясном договоре и взаимной ответственности."
+    },
+    {
+      "id": "life_business_partnership_10",
+      "type": "section",
+      "title": "Что говорит Коран"
+    },
+    {
+      "id": "life_business_partnership_11",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«О те, которые уверовали! Выполняйте договоры.»\nСура «Аль-Маида», 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_business_partnership_12",
+      "type": "mainText",
+      "text": "Этот аят является основой обязательности исполнения законных договоров, включая договоры о партнёрстве."
+    },
+    {
+      "id": "life_business_partnership_13",
+      "type": "quranEvidence",
+      "text": "Также Аллах сказал:\n«Воистину, Аллах велит вам возвращать вверенное имущество его владельцам и, когда вы судите между людьми, судить справедливо.»\nСура «Ан-Ниса», 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_business_partnership_14",
+      "type": "mainText",
+      "text": "Этот аят напоминает, что имущество партнёра и доверенные средства являются аманатом."
+    },
+    {
+      "id": "life_business_partnership_15",
+      "type": "quranEvidence",
+      "text": "Также Аллах сказал:\n«И не пожирайте имущества друг друга незаконно.»\nСура «Аль-Бакара», 2:188.",
+      "_closed": true
+    },
+    {
+      "id": "life_business_partnership_16",
+      "type": "mainText",
+      "text": "Этот аят запрещает несправедливое присвоение имущества и любых доходов, полученных нечестным путём."
+    },
+    {
+      "id": "life_business_partnership_17",
+      "type": "section",
+      "title": "Что говорит достоверная Сунна"
+    },
+    {
+      "id": "life_business_partnership_18",
+      "type": "hadithEvidence",
+      "text": "Передаётся от Абу Хурайры رضي الله عنه, что Пророк ﷺ сказал:\n«Признаком лицемера являются три: когда говорит — лжёт, когда обещает — нарушает обещание, а когда ему доверяют — предаёт.»\nСахих аль-Бухари (33); Сахих Муслим (59).",
+      "_closed": true
+    },
+    {
+      "id": "life_business_partnership_19",
+      "type": "mainText",
+      "text": "Честность и сохранение доверия являются основой любого совместного дела."
+    },
+    {
+      "id": "life_business_partnership_20",
+      "type": "hadithEvidence",
+      "text": "Также Абдуллах ибн Умар رضي الله عنه передал, что Посланник Аллаха ﷺ сказал:\n«Каждый из вас — пастырь, и каждый из вас ответственен за свою паству...»\nСахих аль-Бухари (7138); Сахих Муслим (1829).",
+      "_closed": true
+    },
+    {
+      "id": "life_business_partnership_21",
+      "type": "mainText",
+      "text": "Каждый партнёр несёт ответственность перед Аллахом за доверенное ему имущество, обязанности и принятые решения."
+    },
+    {
+      "id": "life_business_partnership_22",
+      "type": "section",
+      "title": "Как понимали это сахабы"
+    },
+    {
+      "id": "life_business_partnership_23",
+      "type": "mainText",
+      "text": "Сахабы Посланника Аллаха ﷺ понимали, что выполнение договоров и сохранение доверия являются частью веры. Они стремились честно исполнять принятые обязательства и избегали несправедливости в имущественных отношениях."
+    },
+    {
+      "id": "life_business_partnership_24",
+      "type": "section",
+      "title": "Как объясняли учёные"
+    },
+    {
+      "id": "life_business_partnership_25",
+      "type": "mainText",
+      "text": "Имам ан-Навави, комментируя хадис о признаках лицемера, разъяснил, что нарушение доверия относится к тяжким грехам. См.: «Шарх Сахих Муслим», комментарий к хадису №59."
+    },
+    {
+      "id": "life_business_partnership_26",
+      "type": "mainText",
+      "text": "Ибн Хаджар аль-Аскаляни в «Фатх аль-Бари», комментируя хадис №33, указал, что речь идёт об осуждении сознательного нарушения обещаний и доверия."
+    },
+    {
+      "id": "life_business_partnership_27",
+      "type": "mainText",
+      "text": "Поэтому успешное партнёрство невозможно без правдивости, прозрачности и соблюдения обязательств."
+    },
+    {
+      "id": "life_business_partnership_28",
+      "type": "section",
+      "title": "Простое объяснение"
+    },
+    {
+      "id": "life_business_partnership_29",
+      "type": "mainText",
+      "text": "Два партнёра заранее подписали договор, ведут общий учёт и регулярно обсуждают результаты работы. Даже при разногласиях они могут опереться на понятные правила."
+    },
+    {
+      "id": "life_business_partnership_30",
+      "type": "mainText",
+      "text": "Другие начали бизнес без письменного соглашения. Через некоторое время возникли споры о прибыли, обязанностях и вложениях."
+    },
+    {
+      "id": "life_business_partnership_31",
+      "type": "section",
+      "title": "Частые ошибки"
+    },
+    {
+      "id": "life_business_partnership_32",
+      "type": "commonMistake",
+      "text": "Начинать партнёрство без письменного договора."
+    },
+    {
+      "id": "life_business_partnership_33",
+      "type": "commonMistake",
+      "text": "Не определять обязанности и доли заранее."
+    },
+    {
+      "id": "life_business_partnership_34",
+      "type": "commonMistake",
+      "text": "Скрывать доходы или расходы."
+    },
+    {
+      "id": "life_business_partnership_35",
+      "type": "commonMistake",
+      "text": "Использовать имущество партнёрства в личных целях без согласия."
+    },
+    {
+      "id": "life_business_partnership_36",
+      "type": "commonMistake",
+      "text": "Не обсуждать порядок выхода партнёра."
+    },
+    {
+      "id": "life_business_partnership_37",
+      "type": "section",
+      "title": "Проверь себя"
+    },
+    {
+      "id": "life_business_partnership_38",
+      "type": "questions",
+      "title": "Проверь себя",
+      "items": []
+    },
+    {
+      "id": "life_business_partnership_39",
+      "type": "section",
+      "title": "Честен ли я с партнёром?"
+    },
+    {
+      "id": "life_business_partnership_40",
+      "type": "section",
+      "title": "Понимаю ли я свои обязанности?"
+    },
+    {
+      "id": "life_business_partnership_41",
+      "type": "section",
+      "title": "Готов ли я открыто вести учёт?"
+    },
+    {
+      "id": "life_business_partnership_42",
+      "type": "section",
+      "title": "Исполняю ли я обещания?"
+    },
+    {
+      "id": "life_business_partnership_43",
+      "type": "section",
+      "title": "Практика недели"
+    },
+    {
+      "id": "life_business_partnership_44",
+      "type": "practice",
+      "title": "Практика недели",
+      "items": [
+        "Проверьте, оформлено ли партнёрство письменно.",
+        "Убедитесь, что распределение обязанностей понятно всем.",
+        "Организуйте прозрачный учёт доходов и расходов.",
+        "Обсудите заранее порядок выхода партнёра и разрешения возможных споров."
+      ]
+    },
+    {
+      "id": "life_business_partnership_45",
+      "type": "section",
+      "title": "Краткий итог"
+    },
+    {
+      "id": "life_business_partnership_46",
+      "type": "mainText",
+      "text": "Надёжное партнёрство рождается не только из хороших отношений, но и из честности, ясного договора и взаимной ответственности. Сложные вопросы, связанные с видами партнёрства, распределением прибыли и убытков, изменением долей, прекращением договора, налогообложением и законодательством, требуют обращения к надёжному знающему учёному и квалифицированному юристу."
+    }
+  ]
+}

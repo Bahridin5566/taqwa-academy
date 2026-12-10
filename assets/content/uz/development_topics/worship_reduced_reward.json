@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_reduced_reward",
+  "title": "Ibodat savobini nima kamaytiradi",
+  "subtitle": "Ibodatning fiqhiy to‘g‘riligi va savobining komilligi bir xil masala emas. Riyo, zarar yetkazish, sadaqadan keyingi minnat, harom mol va qasddan beparvolik amalga zarar berishi mumkin. Har bir parishonlikni dalilsiz ibodatni butunlay bekor qiladi, deb bo‘lmaydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_reduced_reward_1",
+      "type": "introduction",
+      "text": "Ibodatning fiqhiy to‘g‘riligi va savobining komilligi bir xil masala emas. Riyo, zarar yetkazish, sadaqadan keyingi minnat, harom mol va qasddan beparvolik amalga zarar berishi mumkin. Har bir parishonlikni dalilsiz ibodatni butunlay bekor qiladi, deb bo‘lmaydi."
+    },
+    {
+      "id": "worship_reduced_reward_2",
+      "type": "quranEvidence",
+      "text": "Alloh sadaqani minnat va ozor bilan buzishni man etdi (Baqara, 2:264). Amal oldidan niyat, davomida to‘g‘ri shakl va huquqlar, undan keyin kamtarlik saqlanadi. Muayyan nuqson ibodatni bekor qilishi hanafiy olim tomonidan aniqlanadi."
+    }
+  ]
+}

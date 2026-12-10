@@ -1,0 +1,10 @@
+{
+  "id": "sleep_ayat_al_kursi",
+  "type": "reference",
+  "status": "available",
+  "related_dua_id": "ayat_al_kursi_after_prayer",
+  "context": "before_sleep",
+  "repeat": 1,
+  "notes": "Uyqudan oldin o‘qiladi. Abu Hurayra رضي الله عنه hadisida Allohning tonggacha himoyasi va shaytonning yaqinlashmasligi zikr qilingan.",
+  "context_source": "Abu Hurayra رضي الله عنه hadisi, al-Buxoriy"
+}

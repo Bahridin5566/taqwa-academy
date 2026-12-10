@@ -1,0 +1,835 @@
+{
+  "lessonId": "topic_faith_strength_weakness",
+  "title": "Why Iman Increases and Decreases",
+  "subtitle": "Iman increases through obedience to Allah and decreases through sins and heedlessness — every believer must care for the state of the heart.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Anfal 8:2; At-Tawbah 9:124; Al-Fath 48:4",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim; Ibn Abu Shaybah; Ibn al-Mubarak",
+      "reference": "Muslim 2750; Muslim 49",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_strength_weakness_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "faith_strength_weakness_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "faith_strength_weakness_why_2",
+      "type": "introduction",
+      "text": "Both consider themselves Muslims."
+    },
+    {
+      "id": "faith_strength_weakness_why_3",
+      "type": "introduction",
+      "text": "Both believe in Allah."
+    },
+    {
+      "id": "faith_strength_weakness_why_4",
+      "type": "introduction",
+      "text": "Both perform Salah."
+    },
+    {
+      "id": "faith_strength_weakness_why_5",
+      "type": "introduction",
+      "text": "Both know that the Qur'an is the Word of Allah."
+    },
+    {
+      "id": "faith_strength_weakness_why_6",
+      "type": "introduction",
+      "text": "But the first person thinks that iman always remains the same."
+    },
+    {
+      "id": "faith_strength_weakness_why_7",
+      "type": "introduction",
+      "text": "He does not notice how worship, sins, his environment, and his way of life affect his heart."
+    },
+    {
+      "id": "faith_strength_weakness_why_8",
+      "type": "introduction",
+      "text": "When prayer and Qur'an recitation feel easy, he is pleased with himself."
+    },
+    {
+      "id": "faith_strength_weakness_why_9",
+      "type": "introduction",
+      "text": "When worship becomes difficult, he becomes frightened and thinks that he has completely lost his faith."
+    },
+    {
+      "id": "faith_strength_weakness_why_10",
+      "type": "introduction",
+      "text": "At times, he continues committing sins because he believes that they do not affect his iman."
+    },
+    {
+      "id": "faith_strength_weakness_why_11",
+      "type": "introduction",
+      "text": "At other times, he relies only on the fact that he once believed and stops caring about the condition of his heart."
+    },
+    {
+      "id": "faith_strength_weakness_why_12",
+      "type": "introduction",
+      "text": "The second person understands that iman can increase and decrease."
+    },
+    {
+      "id": "faith_strength_weakness_why_13",
+      "type": "introduction",
+      "text": "He knows that worship strengthens faith."
+    },
+    {
+      "id": "faith_strength_weakness_why_14",
+      "type": "introduction",
+      "text": "He knows that sins, heedlessness, and repeatedly following one's desires weaken it."
+    },
+    {
+      "id": "faith_strength_weakness_why_15",
+      "type": "introduction",
+      "text": "When he experiences spiritual strength, he thanks Allah and tries to preserve that state."
+    },
+    {
+      "id": "faith_strength_weakness_why_16",
+      "type": "introduction",
+      "text": "When he notices weakness, he does not despair."
+    },
+    {
+      "id": "faith_strength_weakness_why_17",
+      "type": "introduction",
+      "text": "He looks for the cause."
+    },
+    {
+      "id": "faith_strength_weakness_why_18",
+      "type": "introduction",
+      "text": "He returns to prayer, the Qur'an, dhikr, dua, and repentance."
+    },
+    {
+      "id": "faith_strength_weakness_why_19",
+      "type": "introduction",
+      "text": "He understands that the condition of the heart does not change without a reason."
+    },
+    {
+      "id": "faith_strength_weakness_why_20",
+      "type": "introduction",
+      "text": "Which of these two people understands his faith more correctly?"
+    },
+    {
+      "id": "faith_strength_weakness_why_21",
+      "type": "introduction",
+      "text": "Who will recognize spiritual danger sooner?"
+    },
+    {
+      "id": "faith_strength_weakness_why_22",
+      "type": "introduction",
+      "text": "Who will respond more wisely to a period of weakness?"
+    },
+    {
+      "id": "faith_strength_weakness_why_23",
+      "type": "introduction",
+      "text": "Who will take better care of his heart?"
+    },
+    {
+      "id": "faith_strength_weakness_why_24",
+      "type": "introduction",
+      "text": "The answer is clear."
+    },
+    {
+      "id": "faith_strength_weakness_why_25",
+      "type": "introduction",
+      "text": "Iman is not a fixed condition. It increases through belief, beneficial knowledge, and obedience to Allah, and it decreases through sins, heedlessness, and distance from worship."
+    },
+    {
+      "id": "faith_strength_weakness_why_26",
+      "type": "introduction",
+      "text": "This understanding protects a believer from deceiving himself."
+    },
+    {
+      "id": "faith_strength_weakness_why_27",
+      "type": "introduction",
+      "text": "A person should not assume that his faith will remain strong regardless of how he lives."
+    },
+    {
+      "id": "faith_strength_weakness_why_28",
+      "type": "introduction",
+      "text": "Everything a person sees, hears, says, and does leaves an effect on the heart."
+    },
+    {
+      "id": "faith_strength_weakness_why_29",
+      "type": "introduction",
+      "text": "Every prayer leaves an effect."
+    },
+    {
+      "id": "faith_strength_weakness_why_30",
+      "type": "introduction",
+      "text": "Every sincere act of dhikr leaves an effect."
+    },
+    {
+      "id": "faith_strength_weakness_why_31",
+      "type": "introduction",
+      "text": "Every verse recited leaves an effect."
+    },
+    {
+      "id": "faith_strength_weakness_why_32",
+      "type": "introduction",
+      "text": "Every good deed leaves an effect."
+    },
+    {
+      "id": "faith_strength_weakness_why_33",
+      "type": "introduction",
+      "text": "But every sin also leaves an effect."
+    },
+    {
+      "id": "faith_strength_weakness_why_34",
+      "type": "introduction",
+      "text": "Heedlessness leaves an effect."
+    },
+    {
+      "id": "faith_strength_weakness_why_35",
+      "type": "introduction",
+      "text": "Bad company leaves an effect."
+    },
+    {
+      "id": "faith_strength_weakness_why_36",
+      "type": "introduction",
+      "text": "Long periods away from the Qur'an and worship also leave an effect."
+    },
+    {
+      "id": "faith_strength_weakness_why_37",
+      "type": "introduction",
+      "text": "For this reason, a believer does not simply say:"
+    },
+    {
+      "id": "faith_strength_weakness_why_38",
+      "type": "introduction",
+      "text": "\"There is faith in my heart.\""
+    },
+    {
+      "id": "faith_strength_weakness_why_39",
+      "type": "introduction",
+      "text": "He asks himself:"
+    },
+    {
+      "id": "faith_strength_weakness_why_40",
+      "type": "introduction",
+      "text": "What is the condition of my iman today?"
+    },
+    {
+      "id": "faith_strength_weakness_why_41",
+      "type": "introduction",
+      "text": "What strengthened it?"
+    },
+    {
+      "id": "faith_strength_weakness_why_42",
+      "type": "introduction",
+      "text": "What weakened it?"
+    },
+    {
+      "id": "faith_strength_weakness_why_43",
+      "type": "introduction",
+      "text": "What brought me closer to Allah?"
+    },
+    {
+      "id": "faith_strength_weakness_why_44",
+      "type": "introduction",
+      "text": "What made my heart heedless?"
+    },
+    {
+      "id": "faith_strength_weakness_why_45",
+      "type": "introduction",
+      "text": "The Prophets عليهم السلام did not merely call people to acknowledge the truth."
+    },
+    {
+      "id": "faith_strength_weakness_why_46",
+      "type": "introduction",
+      "text": "They called them to live according to it."
+    },
+    {
+      "id": "faith_strength_weakness_why_47",
+      "type": "introduction",
+      "text": "The Messenger of Allah ﷺ trained the Companions so that faith appeared in their words, actions, fear of Allah, hope in Him, and obedience to Him."
+    },
+    {
+      "id": "faith_strength_weakness_why_48",
+      "type": "introduction",
+      "text": "The Companions did not treat iman as a mere label."
+    },
+    {
+      "id": "faith_strength_weakness_why_49",
+      "type": "introduction",
+      "text": "They understood that it requires care, strengthening, and protection."
+    },
+    {
+      "id": "faith_strength_weakness_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why iman does not always remain at the same level;",
+        "how the Qur'an and Sunnah prove that iman increases and decreases;",
+        "which actions strengthen faith;",
+        "why sins and heedlessness weaken the heart;",
+        "how to respond correctly to periods of spiritual weakness."
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "faith_strength_weakness_main_1",
+      "type": "mainText",
+      "text": "Iman consists of conviction in the heart, words spoken by the tongue, and actions performed by the person. It increases through obedience to Allah, beneficial knowledge, and righteous deeds, and it decreases through sins, heedlessness, and neglect of worship."
+    },
+    {
+      "id": "faith_strength_weakness_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "faith_strength_weakness_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"The true believers are only those whose hearts tremble when Allah is mentioned, whose faith increases when His verses are recited to them, and who place their trust in their Lord.\"\nSurah Al-Anfal, 8:2."
+    },
+    {
+      "id": "faith_strength_weakness_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah clearly states that the recitation of His verses increases the iman of believers. The more attentively a person listens to the Qur'an, reflects on its meanings, and acts upon it, the stronger his faith becomes."
+    },
+    {
+      "id": "faith_strength_weakness_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Whenever a surah is revealed, some of them say, 'Which of you has this increased in faith?' As for those who believe, it increases their faith, and they rejoice.\"\nSurah At-Tawbah, 9:124."
+    },
+    {
+      "id": "faith_strength_weakness_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe same revelation can affect different hearts in different ways. A believer accepts the words of Allah, rejoices in them, and becomes stronger in faith. A heedless or diseased heart may receive little benefit from them."
+    },
+    {
+      "id": "faith_strength_weakness_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"He is the One Who sent tranquility into the hearts of the believers so that they may increase in faith along with their faith.\"\nSurah Al-Fath, 48:4."
+    },
+    {
+      "id": "faith_strength_weakness_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe believers already possessed iman. Yet Allah increased their faith through tranquility, certainty, and submission. This verse clearly shows that iman can grow and become stronger."
+    },
+    {
+      "id": "faith_strength_weakness_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "faith_strength_weakness_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Hanzalah Al-Usaydi رضي الله عنه\nHe related that he once met Abu Bakr رضي الله عنه and complained to him about the changing condition of his heart.\nWhen they were with the Messenger of Allah ﷺ and listened to his reminders about Paradise and Hellfire, it was as though they could see them with their own eyes.\nBut when they returned to their families and worldly responsibilities, that intense spiritual state became weaker.\nThe Messenger of Allah ﷺ said:\n\"By the One in Whose Hand is my soul, if you were to remain constantly in the state you are in when you are with me and when you remember Allah, the angels would shake your hands on your beds and in your pathways. But, Hanzalah, there is a time for this and a time for that.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2750."
+    },
+    {
+      "id": "faith_strength_weakness_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe condition of the heart can change. Even the Companions felt a difference between moments of powerful reminder and ordinary daily life. The Messenger of Allah ﷺ did not encourage heedlessness. Rather, he explained that a person does not remain at the same spiritual level at all times."
+    },
+    {
+      "id": "faith_strength_weakness_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Sa'id Al-Khudri رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Whoever among you sees an evil, let him change it with his hand. If he is unable to do so, then with his tongue. If he is unable to do so, then with his heart, and that is the weakest level of iman.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 49."
+    },
+    {
+      "id": "faith_strength_weakness_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe Messenger of Allah ﷺ showed that iman has different levels of strength. The stronger a person's faith is, the more it moves him to oppose wrongdoing within his ability and in accordance with the teachings of Islam."
+    },
+    {
+      "id": "faith_strength_weakness_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "faith_strength_weakness_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nHe said:\n\"Certainty (yaqin) is all of iman, and patience is half of iman.\"\nNarrated by:\nIbn Abu Shaybah, *Al-Musannaf*, Hadith No. 34373."
+    },
+    {
+      "id": "faith_strength_weakness_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions did not view iman as merely knowing certain religious facts. They understood that iman is reflected in the condition of the heart, patience, certainty, and obedience to Allah. The stronger a person's certainty becomes, the stronger his iman becomes."
+    },
+    {
+      "id": "faith_strength_weakness_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Ad-Darda رضي الله عنه\nHe said:\n\"Part of a person's understanding of the religion is that he keeps watch over his iman, whether it is increasing or decreasing.\"\nNarrated by:\nIbn Al-Mubarak, *Az-Zuhd*, Hadith No. 10."
+    },
+    {
+      "id": "faith_strength_weakness_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions constantly examined the condition of their hearts. They did not believe that embracing Islam once was enough. Instead, they regularly evaluated their spiritual condition and worked to strengthen their faith."
+    },
+    {
+      "id": "faith_strength_weakness_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_1",
+      "type": "mainText",
+      "text": "Imam Al-Bukhari رحمه الله included a separate chapter in his *Sahih* entitled:"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_2",
+      "type": "quote",
+      "text": "\"Chapter: Iman Increases and Decreases.\""
+    },
+    {
+      "id": "faith_strength_weakness_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sahih Al-Bukhari, Book of Iman.*"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_4",
+      "type": "mainText",
+      "text": "By giving this chapter such a title, Imam Al-Bukhari affirmed the belief of Ahl as-Sunnah wal-Jama'ah that iman is not fixed."
+    },
+    {
+      "id": "faith_strength_weakness_scholars_5",
+      "type": "mainText",
+      "text": "It increases through obedience to Allah and decreases because of disobedience."
+    },
+    {
+      "id": "faith_strength_weakness_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Taymiyyah رحمه الله wrote:"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_7",
+      "type": "quote",
+      "text": "\"Iman increases through obedience to Allah and decreases because of sins according to the consensus of the righteous predecessors of this Ummah.\""
+    },
+    {
+      "id": "faith_strength_weakness_scholars_8",
+      "type": "importantNote",
+      "text": "Source: *Majmu' Al-Fatawa.*"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_9",
+      "type": "mainText",
+      "text": "These words show that the increase and decrease of iman is not merely the opinion of individual scholars."
+    },
+    {
+      "id": "faith_strength_weakness_scholars_10",
+      "type": "mainText",
+      "text": "It is the belief of the earliest generations of Muslims."
+    },
+    {
+      "id": "faith_strength_weakness_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "faith_strength_weakness_simple_1",
+      "type": "mainText",
+      "text": "An increase in iman does not mean that every believer receives a new religion."
+    },
+    {
+      "id": "faith_strength_weakness_simple_2",
+      "type": "mainText",
+      "text": "It means that faith in the heart becomes stronger, clearer, and deeper."
+    },
+    {
+      "id": "faith_strength_weakness_simple_3",
+      "type": "mainText",
+      "text": "A person becomes more aware of the greatness of Allah."
+    },
+    {
+      "id": "faith_strength_weakness_simple_4",
+      "type": "mainText",
+      "text": "His love for Allah increases."
+    },
+    {
+      "id": "faith_strength_weakness_simple_5",
+      "type": "mainText",
+      "text": "His hope in Allah becomes stronger."
+    },
+    {
+      "id": "faith_strength_weakness_simple_6",
+      "type": "mainText",
+      "text": "He becomes more afraid of disobeying Him."
+    },
+    {
+      "id": "faith_strength_weakness_simple_7",
+      "type": "mainText",
+      "text": "Worship becomes easier for him."
+    },
+    {
+      "id": "faith_strength_weakness_simple_8",
+      "type": "mainText",
+      "text": "He leaves sins more quickly."
+    },
+    {
+      "id": "faith_strength_weakness_simple_9",
+      "type": "mainText",
+      "text": "He faces trials with greater calmness."
+    },
+    {
+      "id": "faith_strength_weakness_simple_10",
+      "type": "mainText",
+      "text": "He remembers Allah more often."
+    },
+    {
+      "id": "faith_strength_weakness_simple_11",
+      "type": "mainText",
+      "text": "He trusts His promises more firmly."
+    },
+    {
+      "id": "faith_strength_weakness_simple_12",
+      "type": "mainText",
+      "text": "A decrease in iman means that these qualities become weaker."
+    },
+    {
+      "id": "faith_strength_weakness_simple_13",
+      "type": "mainText",
+      "text": "Prayer begins to feel heavy."
+    },
+    {
+      "id": "faith_strength_weakness_simple_14",
+      "type": "mainText",
+      "text": "Qur'an recitation is repeatedly postponed."
+    },
+    {
+      "id": "faith_strength_weakness_simple_15",
+      "type": "mainText",
+      "text": "Dhikr is performed without attention."
+    },
+    {
+      "id": "faith_strength_weakness_simple_16",
+      "type": "mainText",
+      "text": "The heart responds less to reminders."
+    },
+    {
+      "id": "faith_strength_weakness_simple_17",
+      "type": "mainText",
+      "text": "Sins begin to appear small and insignificant."
+    },
+    {
+      "id": "faith_strength_weakness_simple_18",
+      "type": "mainText",
+      "text": "A person becomes more easily overcome by anger, envy, desires, and heedlessness."
+    },
+    {
+      "id": "faith_strength_weakness_simple_19",
+      "type": "mainText",
+      "text": "He may still consider himself a Muslim, but the condition of his faith has become weaker."
+    },
+    {
+      "id": "faith_strength_weakness_simple_20",
+      "type": "mainText",
+      "text": "Iman increases through:"
+    },
+    {
+      "id": "faith_strength_weakness_simple_21",
+      "type": "mainText",
+      "text": "studying the Qur'an and reflecting on its meanings;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_22",
+      "type": "mainText",
+      "text": "knowing Allah through His names and attributes;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_23",
+      "type": "mainText",
+      "text": "performing obligatory and voluntary acts of worship;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_24",
+      "type": "mainText",
+      "text": "sincere repentance;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_25",
+      "type": "mainText",
+      "text": "dhikr and dua;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_26",
+      "type": "mainText",
+      "text": "keeping the company of righteous people;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_27",
+      "type": "mainText",
+      "text": "reflecting on the signs of Allah;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_28",
+      "type": "mainText",
+      "text": "striving against one's desires;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_29",
+      "type": "mainText",
+      "text": "leaving sins for the sake of Allah;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_30",
+      "type": "mainText",
+      "text": "remaining patient during trials."
+    },
+    {
+      "id": "faith_strength_weakness_simple_31",
+      "type": "mainText",
+      "text": "Iman decreases because of:"
+    },
+    {
+      "id": "faith_strength_weakness_simple_32",
+      "type": "mainText",
+      "text": "persisting in sins;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_33",
+      "type": "mainText",
+      "text": "neglecting prayer;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_34",
+      "type": "mainText",
+      "text": "distancing oneself from the Qur'an;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_35",
+      "type": "mainText",
+      "text": "heedlessness;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_36",
+      "type": "mainText",
+      "text": "bad company;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_37",
+      "type": "mainText",
+      "text": "excessive attachment to worldly life;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_38",
+      "type": "mainText",
+      "text": "following one's desires;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_39",
+      "type": "mainText",
+      "text": "delaying repentance;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_40",
+      "type": "mainText",
+      "text": "arrogance and self-admiration;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_41",
+      "type": "mainText",
+      "text": "remaining far from beneficial knowledge and reminders for a long time."
+    },
+    {
+      "id": "faith_strength_weakness_simple_42",
+      "type": "mainText",
+      "text": "A believer does not feel the same spiritual strength every day."
+    },
+    {
+      "id": "faith_strength_weakness_simple_43",
+      "type": "mainText",
+      "text": "Sometimes the heart is soft."
+    },
+    {
+      "id": "faith_strength_weakness_simple_44",
+      "type": "mainText",
+      "text": "Sometimes it becomes distracted."
+    },
+    {
+      "id": "faith_strength_weakness_simple_45",
+      "type": "mainText",
+      "text": "Sometimes worship brings a special sense of joy."
+    },
+    {
+      "id": "faith_strength_weakness_simple_46",
+      "type": "mainText",
+      "text": "Sometimes a person performs it with difficulty."
+    },
+    {
+      "id": "faith_strength_weakness_simple_47",
+      "type": "mainText",
+      "text": "A change in feelings does not by itself mean that a person has left Islam."
+    },
+    {
+      "id": "faith_strength_weakness_simple_48",
+      "type": "mainText",
+      "text": "But it should encourage him to examine the causes affecting his heart."
+    },
+    {
+      "id": "faith_strength_weakness_simple_49",
+      "type": "mainText",
+      "text": "The main mistake is not that a person feels weakness."
+    },
+    {
+      "id": "faith_strength_weakness_simple_50",
+      "type": "mainText",
+      "text": "The real danger is that he stops resisting it and becomes accustomed to distance from Allah."
+    },
+    {
+      "id": "faith_strength_weakness_simple_51",
+      "type": "mainText",
+      "text": "Imagine a campfire."
+    },
+    {
+      "id": "faith_strength_weakness_simple_52",
+      "type": "mainText",
+      "text": "If you continue adding dry wood, the fire becomes stronger and brighter."
+    },
+    {
+      "id": "faith_strength_weakness_simple_53",
+      "type": "mainText",
+      "text": "If you stop caring for it, the flames gradually become weaker."
+    },
+    {
+      "id": "faith_strength_weakness_simple_54",
+      "type": "mainText",
+      "text": "If no wood is added for a long time, only glowing embers remain."
+    },
+    {
+      "id": "faith_strength_weakness_simple_55",
+      "type": "mainText",
+      "text": "Iman is very similar."
+    },
+    {
+      "id": "faith_strength_weakness_simple_56",
+      "type": "mainText",
+      "text": "Prayer, the Qur'an, dhikr, beneficial knowledge, and righteous deeds continually feed it."
+    },
+    {
+      "id": "faith_strength_weakness_simple_57",
+      "type": "mainText",
+      "text": "Sins, heedlessness, and distance from Allah gradually weaken it."
+    },
+    {
+      "id": "faith_strength_weakness_simple_58",
+      "type": "mainText",
+      "text": "That is why the heart requires constant care."
+    },
+    {
+      "id": "faith_strength_weakness_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "faith_strength_weakness_life_examples",
+      "type": "list",
+      "items": [
+        "If you continue adding dry wood, the fire becomes stronger and brighter.",
+        "If you stop caring for it, the flames gradually become weaker.",
+        "If no wood is added for a long time, only glowing embers remain."
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "faith_strength_weakness_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1. \"Iman always remains the same and never changes.\" No. The Qur'an and authentic Sunnah clearly teach that iman increases and decreases. This was the belief of the Companions and the scholars of Ahl as-Sunnah wal-Jama'ah."
+    },
+    {
+      "id": "faith_strength_weakness_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2. \"If my iman becomes weak, I am no longer a Muslim.\" No. Every believer experiences periods of spiritual strength and spiritual weakness. What matters is not remaining in that state but striving to return one's heart to Allah."
+    },
+    {
+      "id": "faith_strength_weakness_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3. \"Sins do not affect iman.\" No. Every sin leaves a mark on the heart. If a person does not repent and continues committing sins, his iman gradually becomes weaker."
+    },
+    {
+      "id": "faith_strength_weakness_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4. \"Knowledge alone is enough to strengthen iman.\" No. Beneficial knowledge must be accompanied by worship, sincerity, and acting upon what one has learned. It is the combination of knowledge and righteous action that strengthens iman."
+    },
+    {
+      "id": "faith_strength_weakness_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "faith_strength_weakness_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Is my iman stronger today than it was one year ago?",
+        "Which actions strengthen my faith the most?",
+        "Which habits weaken my heart the most?",
+        "What do I do when I notice spiritual weakness?",
+        "Do I care about the condition of my heart as much as I care about my worldly affairs?"
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "faith_strength_weakness_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "After every obligatory prayer, read at least a few verses from the Qur'an and reflect on their meanings.",
+        "Each day, leave at least one sin or harmful habit for the sake of Allah, even if it seems small.",
+        "Every evening, record in the app what strengthened your iman the most that day and what weakened it."
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "faith_strength_weakness_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Iman increases through obedience to Allah and decreases because of sins.",
+        "The Qur'an and authentic Sunnah clearly confirm that faith can increase and decrease.",
+        "The condition of the heart is constantly changing, so every believer should regularly examine it.",
+        "Every act of worship performed with sincerity strengthens iman.",
+        "Repentance, the Qur'an, prayer, dhikr, and beneficial knowledge are among the greatest means of strengthening faith.",
+        "The more carefully a person nurtures his iman, the stronger his relationship with Allah becomes, the purer his heart grows, and the easier it becomes for him to remain steadfast upon the straight path."
+      ]
+    }
+  ]
+}

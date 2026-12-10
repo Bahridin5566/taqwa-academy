@@ -1,0 +1,237 @@
+{
+  "lessonId": "topic_life_trust_accountability",
+  "title": "Trust and Accountability",
+  "subtitle": "Without trust, it is impossible to build a stable family, organization, or business. Transparent accountability protects the rights of everyone involved and helps prevent disputes.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_trust_accountability_1",
+      "type": "section",
+      "title": "Trust and Accountability"
+    },
+    {
+      "id": "life_trust_accountability_2",
+      "type": "mainText",
+      "text": "Trust is one of the most important principles of Islamic ethics in work, business, and leadership. Any money, property, documents, information, or authority entrusted to a person is an amanah. When responsibilities are fulfilled honestly and decisions and expenditures are transparent, trust is strengthened and barakah follows. However, when mistakes are concealed, records are neglected, or confidentiality is violated, suspicion, conflict, and injustice arise."
+    },
+    {
+      "id": "life_trust_accountability_3",
+      "type": "mainText",
+      "text": "Problems arise when a person fails to keep clear records, cannot explain their decisions, conceals mistakes, discloses entrusted information, or, conversely, turns accountability into suspicion and constant surveillance of people."
+    },
+    {
+      "id": "life_trust_accountability_4",
+      "type": "mainText",
+      "text": "The solution is to maintain honest and clear records, provide timely accounts for entrusted funds and decisions, protect confidential information, acknowledge and correct mistakes, treat people with respect, and avoid baseless suspicion."
+    },
+    {
+      "id": "life_trust_accountability_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_trust_accountability_6",
+      "type": "introduction",
+      "text": "Without trust, it is impossible to build a stable family, organization, or business. Transparent accountability protects the rights of everyone involved and helps prevent disputes."
+    },
+    {
+      "id": "life_trust_accountability_7",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_trust_accountability_8",
+      "type": "mainText",
+      "text": "An amanah requires honesty, transparency, responsibility, and respect for the rights of others."
+    },
+    {
+      "id": "life_trust_accountability_9",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_trust_accountability_10",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“Indeed, Allah commands you to render trusts to whom they are due and, when you judge between people, to judge with justice.”\nSurah An-Nisa', 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_trust_accountability_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“O you who have believed, fulfill your contracts.”\nSurah Al-Ma'idah, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_trust_accountability_12",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“O you who have believed, if a wicked person comes to you with news, verify it...”\nSurah Al-Hujurat, 49:6.",
+      "_closed": true
+    },
+    {
+      "id": "life_trust_accountability_13",
+      "type": "mainText",
+      "text": "These verses teach us to safeguard the amanah, fulfill our obligations, and verify information instead of making decisions based on rumors."
+    },
+    {
+      "id": "life_trust_accountability_14",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_trust_accountability_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayrah رضي الله عنه narrated that the Prophet ﷺ said:\n“The signs of a hypocrite are three: whenever he speaks, he lies; whenever he makes a promise, he breaks it; and whenever he is entrusted, he betrays the trust.”\nSahih al-Bukhari (33); Sahih Muslim (59).",
+      "_closed": true
+    },
+    {
+      "id": "life_trust_accountability_16",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Umar رضي الله عنه also narrated that the Messenger of Allah ﷺ said:\n“Each of you is a shepherd, and each of you is responsible for his flock...”\nSahih al-Bukhari (7138); Sahih Muslim (1829).",
+      "_closed": true
+    },
+    {
+      "id": "life_trust_accountability_17",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_trust_accountability_18",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that an amanah includes property, responsibilities, and entrusted information. They strove to fulfill what had been entrusted to them honestly and feared violating the rights of others."
+    },
+    {
+      "id": "life_trust_accountability_19",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_trust_accountability_20",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith concerning the amanah, explained that a believer is obligated to safeguard what has been entrusted to them and to avoid betrayal. See: Sharh Sahih Muslim, commentary on Hadith no. 59."
+    },
+    {
+      "id": "life_trust_accountability_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, in Fath al-Bari, commenting on Hadith no. 33, explained that betraying a trust is among the gravely condemned actions."
+    },
+    {
+      "id": "life_trust_accountability_22",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_trust_accountability_23",
+      "type": "mainText",
+      "text": "A manager regularly provides a clear report on how funds have been spent and acknowledges a mistake, correcting it. Another conceals documents and blames others. The first strengthens trust; the second destroys it."
+    },
+    {
+      "id": "life_trust_accountability_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_trust_accountability_25",
+      "type": "commonMistake",
+      "text": "Failing to maintain transparent records."
+    },
+    {
+      "id": "life_trust_accountability_26",
+      "type": "commonMistake",
+      "text": "Concealing mistakes or expenses."
+    },
+    {
+      "id": "life_trust_accountability_27",
+      "type": "commonMistake",
+      "text": "Disclosing entrusted information without authorization."
+    },
+    {
+      "id": "life_trust_accountability_28",
+      "type": "commonMistake",
+      "text": "Suspecting people without evidence."
+    },
+    {
+      "id": "life_trust_accountability_29",
+      "type": "commonMistake",
+      "text": "Turning oversight into constant surveillance."
+    },
+    {
+      "id": "life_trust_accountability_30",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_trust_accountability_31",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I treat the amanah with care?",
+        "Can I honestly explain my decisions and expenditures?",
+        "Do I safeguard entrusted information?",
+        "Do I acknowledge my mistakes and correct them?"
+      ]
+    },
+    {
+      "id": "life_trust_accountability_32",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_trust_accountability_33",
+      "type": "mainText",
+      "text": "✔ Review whether your records and reports are sufficiently transparent."
+    },
+    {
+      "id": "life_trust_accountability_34",
+      "type": "mainText",
+      "text": "✔ Correct any mistakes you discover without making excuses."
+    },
+    {
+      "id": "life_trust_accountability_35",
+      "type": "mainText",
+      "text": "✔ Maintain the confidentiality of entrusted information."
+    },
+    {
+      "id": "life_trust_accountability_36",
+      "type": "mainText",
+      "text": "✔ Base oversight on clear rules rather than suspicion."
+    },
+    {
+      "id": "life_trust_accountability_37",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_trust_accountability_38",
+      "type": "mainText",
+      "text": "Trust is strengthened through honesty, transparent accountability, safeguarding the amanah, and responsibility. Correcting mistakes also strengthens trust when it is accompanied by sincerity and justice. Complex issues related to financial reporting, auditing, commercial confidentiality, the protection of personal data, internal investigations, and legal matters require consultation with a trustworthy and knowledgeable scholar as well as an appropriately qualified specialist."
+    }
+  ]
+}

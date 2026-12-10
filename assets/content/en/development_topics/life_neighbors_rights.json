@@ -1,0 +1,242 @@
+{
+  "lessonId": "topic_life_neighbors_rights",
+  "title": "Neighbors' Rights",
+  "subtitle": "Good relations with neighbors strengthen trust, peace, and security within society, and they help a person demonstrate Islamic moral character in everyday life.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_neighbors_rights_1",
+      "type": "section",
+      "title": "Neighbors' Rights"
+    },
+    {
+      "id": "life_neighbors_rights_2",
+      "type": "mainText",
+      "text": "A person may devote great attention to worship while still causing inconvenience to neighbors through hurtful words, excessive noise, littering, disrespect, or indifference. Others believe that maintaining good relations with neighbors has nothing to do with religion. Islam teaches otherwise: every neighbor has rights, regardless of their nationality, financial status, or religion."
+    },
+    {
+      "id": "life_neighbors_rights_3",
+      "type": "mainText",
+      "text": "The solution is to avoid harming neighbors, treat them with kindness, respect their privacy, help them whenever possible, and strive to resolve disagreements peacefully."
+    },
+    {
+      "id": "life_neighbors_rights_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_neighbors_rights_5",
+      "type": "introduction",
+      "text": "Good relations with neighbors strengthen trust, peace, and security within society, and they help a person demonstrate Islamic moral character in everyday life."
+    },
+    {
+      "id": "life_neighbors_rights_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_neighbors_rights_7",
+      "type": "mainText",
+      "text": "A believer strives to be a source of peace for their neighbors, not a cause of distress."
+    },
+    {
+      "id": "life_neighbors_rights_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_neighbors_rights_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Worship Allah and associate nothing with Him. Be good to parents, relatives, orphans, the needy, the neighbor who is a relative, and the neighbor who is not a relative...\"\nSurah An-Nisa, 4:36.",
+      "_closed": true
+    },
+    {
+      "id": "life_neighbors_rights_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...Speak kindly to people.\"\nSurah Al-Baqarah, 2:83.",
+      "_closed": true
+    },
+    {
+      "id": "life_neighbors_rights_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Indeed, Allah commands justice, excellence...\"\nSurah An-Nahl, 16:90.",
+      "_closed": true
+    },
+    {
+      "id": "life_neighbors_rights_12",
+      "type": "mainText",
+      "text": "These verses encourage kindness, justice, and respect toward people, including one's neighbors."
+    },
+    {
+      "id": "life_neighbors_rights_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_neighbors_rights_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Shurayh رضي الله عنه that the Messenger of Allah ﷺ said:\n\"By Allah, he does not truly believe! By Allah, he does not truly believe! By Allah, he does not truly believe!\" They asked, \"Who, O Messenger of Allah?\" He said, \"The one whose neighbor is not safe from his harm.\"\nSahih al-Bukhari (6016); Sahih Muslim (46).",
+      "_closed": true
+    },
+    {
+      "id": "life_neighbors_rights_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Aisha رضي الله عنها that the Messenger of Allah ﷺ said:\n\"Jibril continued to urge me to treat the neighbor well until I thought that he would make him one of the heirs.\"\nSahih al-Bukhari (6014); Sahih Muslim (2625).",
+      "_closed": true
+    },
+    {
+      "id": "life_neighbors_rights_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_neighbors_rights_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ took the rights of neighbors seriously. They strove not to harm their neighbors, maintained good relations with them, and understood that good character is demonstrated not only in the mosque but also in everyday life."
+    },
+    {
+      "id": "life_neighbors_rights_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_neighbors_rights_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadiths concerning neighbors, explained that it is forbidden to harm a neighbor through words, actions, or any form of injustice. Ibn Hajar al-Asqalani noted that treating one's neighbor well includes offering help, showing friendliness, being patient, and refraining from causing harm. See: Sharh Sahih Muslim, commentary on Hadiths no. 46 and 2625; Fath al-Bari, commentary on Hadiths no. 6014 and 6016."
+    },
+    {
+      "id": "life_neighbors_rights_20",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_neighbors_rights_21",
+      "type": "mainText",
+      "text": "A neighbor's rights are not limited to merely avoiding conflict. They include respecting their peace and privacy, maintaining cleanliness, being courteous, offering lawful assistance when possible, and seeking to resolve disagreements calmly and fairly. If a neighbor is not a Muslim, this does not diminish their right to kind treatment and protection from harm."
+    },
+    {
+      "id": "life_neighbors_rights_22",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_neighbors_rights_23",
+      "type": "mainText",
+      "text": "A person lowers the noise late in the evening so as not to disturb the neighbors. A family helps an elderly neighbor carry heavy groceries. When a dispute arises over parking, neighbors calmly discuss the problem and seek a fair solution instead of exchanging insults."
+    },
+    {
+      "id": "life_neighbors_rights_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_neighbors_rights_25",
+      "type": "commonMistake",
+      "text": "Believing that good relations are required only with Muslim neighbors."
+    },
+    {
+      "id": "life_neighbors_rights_26",
+      "type": "commonMistake",
+      "text": "Causing inconvenience while considering it insignificant."
+    },
+    {
+      "id": "life_neighbors_rights_27",
+      "type": "commonMistake",
+      "text": "Intruding into neighbors' private lives."
+    },
+    {
+      "id": "life_neighbors_rights_28",
+      "type": "commonMistake",
+      "text": "Responding to conflict with harshness instead of seeking a peaceful solution."
+    },
+    {
+      "id": "life_neighbors_rights_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_neighbors_rights_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": []
+    },
+    {
+      "id": "life_neighbors_rights_31",
+      "type": "section",
+      "title": "Do my neighbors feel safe around me?"
+    },
+    {
+      "id": "life_neighbors_rights_32",
+      "type": "mainText",
+      "text": "Do I cause them inconvenience through my words or actions?"
+    },
+    {
+      "id": "life_neighbors_rights_33",
+      "type": "mainText",
+      "text": "Do I strive to preserve respect and peace even when disagreements arise?"
+    },
+    {
+      "id": "life_neighbors_rights_34",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_neighbors_rights_35",
+      "type": "mainText",
+      "text": "✔ Greet your neighbors and show them kindness."
+    },
+    {
+      "id": "life_neighbors_rights_36",
+      "type": "mainText",
+      "text": "✔ Check whether you are causing others unnecessary noise or other inconvenience."
+    },
+    {
+      "id": "life_neighbors_rights_37",
+      "type": "mainText",
+      "text": "✔ If possible, offer your neighbor a small act of lawful assistance."
+    },
+    {
+      "id": "life_neighbors_rights_38",
+      "type": "mainText",
+      "text": "✔ If there is an unresolved conflict, try to discuss it calmly and seek a fair solution."
+    },
+    {
+      "id": "life_neighbors_rights_39",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_neighbors_rights_40",
+      "type": "mainText",
+      "text": "Islam teaches respect for the rights of every neighbor. A believer does not cause harm, treats others with kindness, respects their privacy, helps according to their ability, and strives to resolve disagreements peacefully. Such conduct strengthens trust between people and is an essential part of noble Islamic character."
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "lessonId": "topic_faith_dua",
+  "title": "Dua as a Manifestation of Faith",
+  "subtitle": "Dua is more than asking for help — it is one of the clearest expressions of faith: through it a believer admits their need for Allah and His complete power over all things.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-19"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:186; Ghafir 40:60; An-Naml 27:62",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sunan Abi Dawud; Jami' at-Tirmidhi; Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Abu Dawud 1479; At-Tirmidhi 2969; Al-Bukhari 1145; Muslim 758",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "An-Nawawi; Ibn al-Qayyim; Al-Ghazali",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_dua_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "faith_dua_why_1",
+      "type": "introduction",
+      "text": "Dua is more than simply asking for help."
+    },
+    {
+      "id": "faith_dua_why_2",
+      "type": "introduction",
+      "text": "It is one of the clearest expressions of a person’s faith in Allah."
+    },
+    {
+      "id": "faith_dua_why_3",
+      "type": "introduction",
+      "text": "When a believer raises their hands and turns to their Lord, they acknowledge that perfect power, complete knowledge, and absolute control over all events belong to Allah alone."
+    },
+    {
+      "id": "faith_dua_why_4",
+      "type": "introduction",
+      "text": "A person may seek advice, treatment, support, or lawful assistance from other people."
+    },
+    {
+      "id": "faith_dua_why_5",
+      "type": "introduction",
+      "text": "However, the heart must understand that the final outcome depends only on Allah."
+    },
+    {
+      "id": "faith_dua_why_6",
+      "type": "introduction",
+      "text": "Allah alone grants healing."
+    },
+    {
+      "id": "faith_dua_why_7",
+      "type": "introduction",
+      "text": "Allah alone opens the doors of provision."
+    },
+    {
+      "id": "faith_dua_why_8",
+      "type": "introduction",
+      "text": "Allah alone saves people from hardship."
+    },
+    {
+      "id": "faith_dua_why_9",
+      "type": "introduction",
+      "text": "Allah alone guides hearts, eases difficulties, and answers prayers."
+    },
+    {
+      "id": "faith_dua_why_10",
+      "type": "introduction",
+      "text": "Sometimes a person remembers dua only after every other option has failed."
+    },
+    {
+      "id": "faith_dua_why_11",
+      "type": "introduction",
+      "text": "But for a believer, dua should not be the last resort."
+    },
+    {
+      "id": "faith_dua_why_12",
+      "type": "introduction",
+      "text": "Dua is the heart’s first refuge."
+    },
+    {
+      "id": "faith_dua_why_13",
+      "type": "introduction",
+      "text": "A believer turns to Allah in both hardship and ease."
+    },
+    {
+      "id": "faith_dua_why_14",
+      "type": "introduction",
+      "text": "They ask not only for worldly needs, but also for forgiveness, guidance, purity of heart, strength in faith, and a good end to life."
+    },
+    {
+      "id": "faith_dua_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will understand:",
+      "items": [
+        "why dua is an act of worship;",
+        "how dua is connected to belief in Allah’s oneness;",
+        "why Allah loves His servants to call upon Him;",
+        "whether a delayed answer means that a dua was rejected;",
+        "what condition the heart should be in during dua;",
+        "how to make dua a constant part of life."
+      ]
+    },
+    {
+      "id": "faith_dua_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "faith_dua_main_1",
+      "type": "mainText",
+      "text": "Dua is the servant’s call to Allah with need, hope, fear, humility, and love."
+    },
+    {
+      "id": "faith_dua_main_2",
+      "type": "mainText",
+      "text": "A person who makes dua admits their weakness and complete dependence on Allah."
+    },
+    {
+      "id": "faith_dua_main_3",
+      "type": "mainText",
+      "text": "They believe that Allah hears them, knows their condition, and is fully able to grant them what is good."
+    },
+    {
+      "id": "faith_dua_main_4",
+      "type": "mainText",
+      "text": "For this reason, sincere dua is a sign of living faith."
+    },
+    {
+      "id": "faith_dua_main_5",
+      "type": "mainText",
+      "text": "The more deeply a person understands the greatness of Allah and their own need for Him, the more sincere their dua becomes."
+    },
+    {
+      "id": "faith_dua_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "faith_dua_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah the Exalted says:\n“When My servants ask you about Me, indeed I am near. I answer the call of the caller when he calls upon Me. So let them respond to Me and believe in Me, so that they may be rightly guided.”\nSurah Al-Baqarah, 2:186."
+    },
+    {
+      "id": "faith_dua_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah is near to His servants through His knowledge, hearing, mercy, and response. A person does not need an intermediary in order to call upon their Lord. They may make dua at any time and in any place, as long as what they are asking for is lawful. Allah hears even the dua that is spoken quietly or kept hidden in the heart. However, this verse is not only about Allah answering dua. Allah also commands people to respond to Him through obedience and faith. This means that dua should be accompanied by worship, obedience to what is lawful, and an effort to leave sin."
+    },
+    {
+      "id": "faith_dua_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah the Exalted says:\n“Your Lord said: ‘Call upon Me, and I will answer you. Indeed, those who are too proud to worship Me will enter Hell in humiliation.’”\nSurah Ghafir, 40:60."
+    },
+    {
+      "id": "faith_dua_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah commanded His servants to call upon Him. This shows that dua is not merely something permitted. It is an act of worship that Allah loves. Refusing to make dua out of pride shows that a person has not understood their own weakness and need for their Lord. A believer, however, knows that without Allah’s help, they cannot even preserve the blessings they already possess. For this reason, the believer continues to ask Allah and never considers themselves independent of Him."
+    },
+    {
+      "id": "faith_dua_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah the Exalted says:\n“Who responds to the distressed person when he calls upon Him, removes harm, and makes you successors on the earth? Is there any god besides Allah? Little do you take heed.”\nSurah An-Naml, 27:62."
+    },
+    {
+      "id": "faith_dua_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nDua becomes especially sincere when a person realizes that no one besides Allah can save them from hardship. In a state of deep need, the heart stops depending on personal strength, wealth, connections, or social status. It turns to the One who has full power over all causes and all results. This verse reminds us that relief does not come from causes by themselves. Relief comes from Allah, who gives those causes their effect. Therefore, a believer uses lawful means, but the heart relies only on Allah."
+    },
+    {
+      "id": "faith_dua_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "faith_dua_hadith_1",
+      "type": "hadithEvidence",
+      "text": "An-Nu‘man ibn Bashir رضي الله عنه reported that the Messenger of Allah ﷺ said:\n“Dua is worship.”\nThen he recited the words of Allah:\n“Call upon Me, and I will answer you.”\nReported by:\nImam Abu Dawud, Sunan, hadith no. 1479.\nImam At-Tirmidhi, Sunan, hadith no. 2969."
+    },
+    {
+      "id": "faith_dua_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nDua holds a very high position in worship. During dua, a person expresses several acts of the heart at the same time: they acknowledge the greatness of Allah; they admit their own weakness; they hope in the mercy of their Lord; they fear being left without His help; they trust His wisdom; they humble themselves before Him. For this reason, dua should not be understood only as a way to obtain what one wants. The sincere act of turning to Allah is itself worship, even if the person has not yet seen the answer to their request."
+    },
+    {
+      "id": "faith_dua_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayrah رضي الله عنه reported that the Messenger of Allah ﷺ said:\n“Our Lord, Blessed and Exalted, descends every night to the lowest heaven when the last third of the night remains and says: ‘Who is calling upon Me so that I may answer him? Who is asking Me so that I may give him? Who is seeking My forgiveness so that I may forgive him?’”\nReported by:\nImam Al-Bukhari, Sahih, hadith no. 1145.\nImam Muslim, Sahih, hadith no. 758."
+    },
+    {
+      "id": "faith_dua_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nAllah loves His servants to turn to Him. He has given them special times when there is greater hope that dua will be accepted. The last third of the night is a time of quiet, sincerity, and private worship with one’s Lord. At that time, many people are asleep, while the believer rises and admits their need for Allah. They may ask for forgiveness, guidance, health, peace in the family, provision, relief from debt, and every other lawful blessing. This hadith also teaches that a believer should never feel ashamed to ask Allah again and again. Allah never becomes tired of hearing the requests of His servants. Rather, He calls them to turn to Him."
+    },
+    {
+      "id": "faith_dua_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "faith_dua_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abu Bakr As-Siddiq رضي الله عنه constantly made dua, even during times when there appeared to be no hardship.\nHe understood that a human being is always in need of the help of their Lord."
+    },
+    {
+      "id": "faith_dua_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this?\n\nTrue dua is not limited to times of difficulty. A believer calls upon Allah every day. They ask for forgiveness, guidance, good character, protection from sin, and steadfastness in faith. Regular dua is a sign of a living heart."
+    },
+    {
+      "id": "faith_dua_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Khattab رضي الله عنه said:\n“I am more concerned about being granted the ability to make dua than I am about when it will be answered. If Allah grants me the ability to make dua, then the answer comes with it.”"
+    },
+    {
+      "id": "faith_dua_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from these words?\n\nBeing inspired by Allah to make dua is itself a tremendous blessing. If Allah opens a person's heart to turn to Him, this is already a great act of His mercy and favor. Therefore, a believer does not abandon dua simply because they have not yet seen the result."
+    },
+    {
+      "id": "faith_dua_companion_3",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Abbas رضي الله عنه said:\n“The best act of worship is dua.”"
+    },
+    {
+      "id": "faith_dua_companion_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from these words?\n\nDuring dua, a person performs many acts of worship of the heart at once. They hope. They fear Allah. They love Him. They trust His wisdom. They humble themselves before Him. For this reason, dua is among the greatest acts of worship."
+    },
+    {
+      "id": "faith_dua_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "faith_dua_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله explained that a person should have complete confidence that Allah will answer their dua and should never become impatient.\nIf the answer is delayed, they should not assume that Allah did not hear them."
+    },
+    {
+      "id": "faith_dua_scholars_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this?\n\nAllah answers every sincere dua. However, the answer does not always come in the way a person expects. Sometimes Allah grants it immediately. Sometimes He delays it until the most suitable time. Sometimes He grants something even better. And sometimes He saves its reward for the Day of Judgment."
+    },
+    {
+      "id": "faith_dua_scholars_2",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote that dua is one of the strongest causes through which Allah changes a person's condition.\nHowever, sincerity, patience, and avoiding obstacles such as unlawful earnings and persistent sins are essential."
+    },
+    {
+      "id": "faith_dua_scholars_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this?\n\nDua is not merely repeating words. It is an act of worship that requires a sincere heart, a pure intention, and an effort to obey Allah. The closer a person is to Allah, the greater the effect of their dua."
+    },
+    {
+      "id": "faith_dua_scholars_3",
+      "type": "mainText",
+      "text": "Imam Al-Ghazali رحمه الله wrote that while making dua, a person should deeply feel their dependence upon Allah.\nWhen the heart truly realizes its need for its Lord, the words of dua come sincerely from within."
+    },
+    {
+      "id": "faith_dua_scholars_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this?\n\nThe power of dua does not lie in beautiful words. Its true strength lies in the condition of the heart. Very often, a short and sincere dua is more beloved to Allah than a long prayer spoken without presence of heart."
+    },
+    {
+      "id": "faith_dua_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "faith_dua_simple_1",
+      "type": "mainText",
+      "text": "Some people ask:"
+    },
+    {
+      "id": "faith_dua_simple_2",
+      "type": "mainText",
+      "text": "“If Allah already knows everything, why should we make dua?”"
+    },
+    {
+      "id": "faith_dua_simple_3",
+      "type": "mainText",
+      "text": "This is a very important question."
+    },
+    {
+      "id": "faith_dua_simple_4",
+      "type": "mainText",
+      "text": "Allah truly knows everything."
+    },
+    {
+      "id": "faith_dua_simple_5",
+      "type": "mainText",
+      "text": "He knows our thoughts, dreams, worries, and needs before we even ask Him."
+    },
+    {
+      "id": "faith_dua_simple_6",
+      "type": "mainText",
+      "text": "But dua is not made because Allah lacks knowledge."
+    },
+    {
+      "id": "faith_dua_simple_7",
+      "type": "mainText",
+      "text": "Dua is for the benefit of the servant."
+    },
+    {
+      "id": "faith_dua_simple_8",
+      "type": "mainText",
+      "text": "When making dua, a person admits their weakness."
+    },
+    {
+      "id": "faith_dua_simple_9",
+      "type": "mainText",
+      "text": "They acknowledge the greatness of Allah."
+    },
+    {
+      "id": "faith_dua_simple_10",
+      "type": "mainText",
+      "text": "They learn to place complete trust in their Lord."
+    },
+    {
+      "id": "faith_dua_simple_11",
+      "type": "mainText",
+      "text": "Dua strengthens the relationship between the servant and Allah."
+    },
+    {
+      "id": "faith_dua_simple_12",
+      "type": "mainText",
+      "text": "The more often a person turns to Allah, the stronger their faith becomes."
+    },
+    {
+      "id": "faith_dua_simple_13",
+      "type": "mainText",
+      "text": "Sometimes a person makes dua for a long time without seeing what they asked for."
+    },
+    {
+      "id": "faith_dua_simple_14",
+      "type": "mainText",
+      "text": "At such moments, they should never think that Allah has rejected them."
+    },
+    {
+      "id": "faith_dua_simple_15",
+      "type": "mainText",
+      "text": "Perhaps Allah has prepared something even better."
+    },
+    {
+      "id": "faith_dua_simple_16",
+      "type": "mainText",
+      "text": "Perhaps receiving that request immediately would have harmed them."
+    },
+    {
+      "id": "faith_dua_simple_17",
+      "type": "mainText",
+      "text": "Perhaps Allah has removed a hardship through that very dua—one that the person never even knew existed."
+    },
+    {
+      "id": "faith_dua_simple_18",
+      "type": "mainText",
+      "text": "For this reason, a believer never abandons dua."
+    },
+    {
+      "id": "faith_dua_simple_19",
+      "type": "mainText",
+      "text": "They know that every sincere prayer brings benefit."
+    },
+    {
+      "id": "faith_dua_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "faith_dua_example_1",
+      "type": "mainText",
+      "text": "A man searches for a job for a long time."
+    },
+    {
+      "id": "faith_dua_example_2",
+      "type": "mainText",
+      "text": "Every day he submits applications, attends interviews, and at the same time asks Allah to make things easy for him."
+    },
+    {
+      "id": "faith_dua_example_3",
+      "type": "mainText",
+      "text": "After some time, he receives a position that is much better than the one he originally wanted."
+    },
+    {
+      "id": "faith_dua_example_4",
+      "type": "mainText",
+      "text": "Later, he realizes that the delay in the answer to his dua was actually a blessing."
+    },
+    {
+      "id": "faith_dua_example_5",
+      "type": "mainText",
+      "text": "Another person asks Allah for healing over a long period of time."
+    },
+    {
+      "id": "faith_dua_example_6",
+      "type": "mainText",
+      "text": "The illness continues."
+    },
+    {
+      "id": "faith_dua_example_7",
+      "type": "mainText",
+      "text": "Yet during that very period, they begin reading the Quran more often, praying during the night, and sincerely turning to Allah."
+    },
+    {
+      "id": "faith_dua_example_8",
+      "type": "mainText",
+      "text": "Even if the illness has not yet disappeared, their heart has become much closer to Allah."
+    },
+    {
+      "id": "faith_dua_example_9",
+      "type": "mainText",
+      "text": "That itself is one of the greatest answers to their dua."
+    },
+    {
+      "id": "faith_dua_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "faith_dua_mistake_1",
+      "type": "commonMistake",
+      "text": "Making dua only during times of hardship. A believer turns to Allah both in difficulty and in ease."
+    },
+    {
+      "id": "faith_dua_mistake_2",
+      "type": "commonMistake",
+      "text": "Losing hope because the answer is delayed. Allah always answers, but not always in the way a person expects."
+    },
+    {
+      "id": "faith_dua_mistake_3",
+      "type": "commonMistake",
+      "text": "Asking for something unlawful or making dua in support of sin. Allah loves lawful and righteous supplications."
+    },
+    {
+      "id": "faith_dua_mistake_4",
+      "type": "commonMistake",
+      "text": "Making dua without the presence of the heart. Sincerity is more important than beautiful words."
+    },
+    {
+      "id": "faith_dua_mistake_5",
+      "type": "commonMistake",
+      "text": "Depending only on dua while neglecting lawful means. Islam teaches us to combine sincere dua with proper effort."
+    },
+    {
+      "id": "faith_dua_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "faith_dua_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Answer these questions honestly:",
+      "items": [
+        "Do I make dua even when nothing seems to be wrong?",
+        "Do I ask mostly for worldly matters, or also for my religion?",
+        "Do I lose patience when the answer is delayed?",
+        "How sincere is my heart during dua?",
+        "Which supplications have become a regular part of my daily life?"
+      ]
+    },
+    {
+      "id": "faith_dua_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "faith_dua_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Throughout this week, try to do the following:",
+      "items": [
+        "Spend at least two minutes making personal dua after every obligatory prayer.",
+        "Every morning ask Allah to strengthen your faith, purify your heart, and guide you toward righteous deeds.",
+        "Every evening thank Allah for at least three blessings He granted you that day.",
+        "Make dua not only for worldly matters, but also for forgiveness, taqwa, sincerity, beneficial knowledge, and a good ending to your life."
+      ]
+    },
+    {
+      "id": "faith_dua_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "faith_dua_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember:",
+      "items": [
+        "✔ Dua is an act of worship.",
+        "✔ Sincere dua is one of the strongest signs of true faith.",
+        "✔ Allah loves His servants to turn to Him.",
+        "✔ The answer to a dua may come immediately, later, or in a better form than expected.",
+        "✔ During dua, the heart should be filled with hope, humility, and trust in Allah.",
+        "✔ A believer combines dua with lawful effort.",
+        "✔ The more often a person turns to their Lord, the stronger their faith and relationship with Allah become."
+      ]
+    }
+  ]
+}

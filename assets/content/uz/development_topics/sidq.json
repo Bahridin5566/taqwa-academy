@@ -1,0 +1,480 @@
+{
+  "lessonId": "topic_character_sidq",
+  "title": "Rostgo‘ylik",
+  "subtitle": "Rostgo‘ylik — so‘z, niyat va amallarning haqiqatga mosligi hamda kuchli iymon belgisi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "At-Tawbah 9:119; Al-Ma'idah 5:119; Al-Ahzab 33:23",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari, Sahih Muslim, Sunan at-Tirmidhi, As-Sunan al-Kubra",
+      "reference": "Al-Bukhari 6094; Muslim 2607; At-Tirmidhi 2518; An-Nasa'i 5711",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "sidq_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "sidq_why_1",
+      "type": "introduction",
+      "text": "Tasavvur qiling, shunday inson borki, unga hamma ishonadi."
+    },
+    {
+      "id": "sidq_why_2",
+      "type": "introduction",
+      "text": "Ota-onasi unga ishonadi."
+    },
+    {
+      "id": "sidq_why_3",
+      "type": "introduction",
+      "text": "Do‘stlari unga ishonadi."
+    },
+    {
+      "id": "sidq_why_4",
+      "type": "introduction",
+      "text": "Hamkasblari unga ishonadi."
+    },
+    {
+      "id": "sidq_why_5",
+      "type": "introduction",
+      "text": "Hamkorlari unga ishonadi."
+    },
+    {
+      "id": "sidq_why_6",
+      "type": "introduction",
+      "text": "Hatto dushmanlari ham uning hech qachon yolg‘on gapirmasligini tan oladilar."
+    },
+    {
+      "id": "sidq_why_7",
+      "type": "introduction",
+      "text": "Bunday ishonchni pul bilan sotib olib bo‘lmaydi."
+    },
+    {
+      "id": "sidq_why_8",
+      "type": "introduction",
+      "text": "U bitta buyuk fazilat tufayli paydo bo‘ladi — rostgo‘ylik."
+    },
+    {
+      "id": "sidq_why_9",
+      "type": "introduction",
+      "text": "Rostgo‘ylik Islomdagi eng ulug‘ axloqiy fazilatlardan biridir."
+    },
+    {
+      "id": "sidq_why_10",
+      "type": "introduction",
+      "text": "Aynan shu sifat barcha Allohning payg‘ambarlarini ajratib turgan."
+    },
+    {
+      "id": "sidq_why_11",
+      "type": "introduction",
+      "text": "Payg‘ambarlik kelishidan oldin ham Makka aholisi Muhammad ﷺni \"As-Sodiq al-Amin\" — Rostgo‘y va Ishonchli deb atashgan."
+    },
+    {
+      "id": "sidq_why_12",
+      "type": "introduction",
+      "text": "Yolg‘on odamlar o‘rtasidagi ishonchni buzadi, munosabatlarni yemiradi, insonni hurmatdan mahrum qiladi va asta-sekin qalbni qotiradi."
+    },
+    {
+      "id": "sidq_why_13",
+      "type": "introduction",
+      "text": "Rostgo‘ylik esa iymonni mustahkamlaydi, qalbni poklaydi va insonni Allohning roziligiga olib boradi."
+    },
+    {
+      "id": "sidq_why_14",
+      "type": "introduction",
+      "text": "Shuning uchun Islom musulmonni har doim rostgo‘y bo‘lishga chaqiradi — so‘zida, amallarida, va'dalarida, shartnomalarida va niyatlarida."
+    },
+    {
+      "id": "sidq_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda rostgo‘ylik nimani anglatishini;",
+        "nima uchun Alloh rostgo‘ylarni sevishini;",
+        "rostgo‘ylik iymonni qanday mustahkamlashini;",
+        "yolg‘on qanday oqibatlarga olib kelishini;",
+        "doimo rost gapirish odatini qanday shakllantirishni."
+      ]
+    },
+    {
+      "id": "sidq_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "sidq_main_1",
+      "type": "mainText",
+      "text": "Rostgo‘ylik — bu so‘z, niyat va amallarning haqiqatga mos bo‘lishidir. U kuchli iymonning belgisi bo‘lib, insonni yaxshilik va taqvoga yetaklaydi hamda Allohga yaqinlashtiradi. Yolg‘on esa qalbni buzadi, iymonni zaiflashtiradi va ko‘plab gunohlarga sabab bo‘ladi."
+    },
+    {
+      "id": "sidq_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "sidq_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey iymon keltirganlar! Allohdan qo‘rqinglar va rostgo‘ylar bilan birga bo‘linglar.\"\n\"At-Tavba\" surasi, 9:119."
+    },
+    {
+      "id": "sidq_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh bizga faqat rost gapirishni buyurmaydi. U bizni rostgo‘y insonlar bilan birga bo‘lishga ham buyuradi. Bu shuni anglatadiki, rostgo‘ylik insonning hayot tarzi va uning atrofidagi muhitning ajralmas qismiga aylanishi kerak."
+    },
+    {
+      "id": "sidq_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Bu kunda rostgo‘ylarga ularning rostgo‘yligi foyda beradi.\"\n\"Al-Moida\" surasi, 5:119."
+    },
+    {
+      "id": "sidq_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nQiyomat kuni insonni chiroyli gaplar yoki bahonalar emas, balki uning samimiyligi va rostgo‘yligi qutqaradi. Shuning uchun har bir rost so‘z Alloh huzurida juda katta qadriyatga ega."
+    },
+    {
+      "id": "sidq_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Mo‘minlar orasida shunday kishilar borki, ular Alloh bilan qilgan ahdlariga sodiq bo‘ldilar...\"\n\"Al-Ahzob\" surasi, 33:23."
+    },
+    {
+      "id": "sidq_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nRostgo‘ylik faqat so‘zlarda namoyon bo‘lmaydi. U va'dalarga vafo qilishda, zimmadagi mas'uliyatni bajarishda va Alloh bilan tuzilgan ahdga sodiq qolishda ham namoyon bo‘ladi. Shuning uchun haqiqiy rostgo‘ylik amallarda barqarorlikni talab qiladi."
+    },
+    {
+      "id": "sidq_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "sidq_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Albatta, rostgo‘ylik yaxshilikka yetaklaydi, yaxshilik esa Jannatga olib boradi. Inson doimo rost gapirib va rostgo‘ylikka intilib yursa, oxir-oqibat Alloh huzurida siddiq (juda rostgo‘y) deb yoziladi. Albatta, yolg‘on buzuqlikka yetaklaydi, buzuqlik esa Do‘zaxga olib boradi. Inson doimo yolg‘on gapirib va yolg‘onchilikka intilib yursa, oxir-oqibat Alloh huzurida yolg‘onchi deb yoziladi.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", Hadis №6094.\nImom Muslim, \"Sahih\", Hadis №2607."
+    },
+    {
+      "id": "sidq_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nRostgo‘ylik ham, yolg‘on ham tasodifiy harakat emas. Ular insonning shaxsiyatini asta-sekin shakllantiradigan odatlardir. Har bir aytilgan so‘z insonni yo yaxshilik va taqvoga, yoki gunoh tomon yaqinlashtiradi."
+    },
+    {
+      "id": "sidq_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Hasan ibn Ali رضي الله عنهما rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Seni shubhaga soladigan narsani tark et va shubha bo‘lmagan narsaga amal qil. Albatta, rostgo‘ylik qalbga xotirjamlik beradi, yolg‘on esa shubha va bezovtalikni keltirib chiqaradi.\"\nRivoyat qilganlar:\nImom at-Termiziy, \"Sunan\", Hadis №2518.\nImom an-Nasoiy, \"As-Sunan al-Kubra\", Hadis №5711."
+    },
+    {
+      "id": "sidq_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nRostgo‘ylikning belgilaridan biri qalbning xotirjamligidir. Inson rost gapirganda va halol ish tutganda, uning qalbi tinchlanadi. Yolg‘on esa doimo fosh bo‘lish qo‘rquvini, shubhani va bezovtalikni keltirib chiqaradi."
+    },
+    {
+      "id": "sidq_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "sidq_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Rostgo‘ylikni mahkam tutinglar. Chunki rostgo‘ylik yaxshilikka yetaklaydi, yaxshilik esa Jannatga olib boradi.\"\nBu nasihat Rasululloh ﷺning so‘zlariga asoslanib, Ibn Mas'ud رضي الله عنه odamlarni o‘rgatgan ta'limotlarga mos keladi."
+    },
+    {
+      "id": "sidq_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar rostgo‘ylikni shunchaki yaxshi odat deb bilmaganlar. U insonni asta-sekin taqvoga, ixlosga va Allohning roziligiga olib boradigan yo‘l ekanini yaxshi tushunganlar. Shuning uchun ular rost gapirish qiyin yoki tashqi tomondan zararli bo‘lib ko‘rinsa ham, haqiqatni tark etmaganlar."
+    },
+    {
+      "id": "sidq_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه aytganlar:\n\"Inson uchun rostgo‘ylikdan yaxshiroq narsa yo‘q, hatto u senga zarar keltirayotgandek tuyulsa ham. Va yolg‘ondan yomonroq narsa yo‘q, hatto u senga foyda keltirayotgandek tuyulsa ham.\"\nManba:\nBu Umar رضي الله عنهning mashhur hikmatli so‘zi bo‘lib, ilk asarlar va Islom axloqiga oid kitoblarda keltirilgan."
+    },
+    {
+      "id": "sidq_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nRostgo‘ylik oxir-oqibat doimo foyda keltiradi, garchi boshida buning aksi ko‘rinsa ham. Yolg‘on esa vaqtinchalik foyda berishi mumkin, ammo oxir-oqibat insonni bu dunyoda ham, oxiratda ham zarar va pushaymonlikka olib boradi."
+    },
+    {
+      "id": "sidq_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "sidq_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "sidq_scholars_2",
+      "type": "quote",
+      "text": "\"Rostgo‘ylik — bu so‘zning haqiqatga mos kelishidir, u o‘tmish, hozirgi zamon yoki kelajak haqida bo‘ladimi, farqi yo‘q.\""
+    },
+    {
+      "id": "sidq_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\".*"
+    },
+    {
+      "id": "sidq_scholars_4",
+      "type": "mainText",
+      "text": "Bu shuni anglatadiki, musulmon faqat haqiqatni gapirishi kerak."
+    },
+    {
+      "id": "sidq_scholars_5",
+      "type": "mainText",
+      "text": "Rostgo‘ylik haqiqatni ataylab buzib ko‘rsatishga yo‘l qo‘ymaydi."
+    },
+    {
+      "id": "sidq_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "sidq_scholars_7",
+      "type": "quote",
+      "text": "\"Rostgo‘ylik iymonning barcha martabalarining asosidir. Undan ixlos, tavakkul, rizo, yaqin va boshqa barcha ulug‘ fazilatlar o‘sib chiqadi.\""
+    },
+    {
+      "id": "sidq_scholars_8",
+      "type": "mainText",
+      "text": "Manba: *\"Madarij as-Salikin\".*"
+    },
+    {
+      "id": "sidq_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar qalbning ko‘plab buyuk fazilatlari aynan rostgo‘ylikdan boshlanishini ko‘rsatadi."
+    },
+    {
+      "id": "sidq_scholars_10",
+      "type": "mainText",
+      "text": "Inson Alloh va odamlar oldida qanchalik rostgo‘y bo‘lsa, uning iymoni shunchalik mustahkam bo‘ladi."
+    },
+    {
+      "id": "sidq_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "sidq_simple_1",
+      "type": "mainText",
+      "text": "Rostgo‘ylik (sidq, الصدق) — bu insonning haqiqatni gapirishi, va'dalariga vafo qilishi, niyatlarida samimiy bo‘lishi va amallarida halol bo‘lishidir."
+    },
+    {
+      "id": "sidq_simple_2",
+      "type": "mainText",
+      "text": "Rostgo‘ylik faqat til bilan bog‘liq emas."
+    },
+    {
+      "id": "sidq_simple_3",
+      "type": "mainText",
+      "text": "U insonning butun hayotida namoyon bo‘ladi."
+    },
+    {
+      "id": "sidq_simple_4",
+      "type": "mainText",
+      "text": "Rostgo‘y inson:"
+    },
+    {
+      "id": "sidq_simple_5",
+      "type": "mainText",
+      "text": "faqat haqiqatni gapiradi;"
+    },
+    {
+      "id": "sidq_simple_6",
+      "type": "mainText",
+      "text": "odamlarni aldamaydi;"
+    },
+    {
+      "id": "sidq_simple_7",
+      "type": "mainText",
+      "text": "bergan va'dalariga vafo qiladi;"
+    },
+    {
+      "id": "sidq_simple_8",
+      "type": "mainText",
+      "text": "savdo va ishda halol bo‘ladi;"
+    },
+    {
+      "id": "sidq_simple_9",
+      "type": "mainText",
+      "text": "o‘zini aslida bo‘lmagan odam sifatida ko‘rsatmaydi;"
+    },
+    {
+      "id": "sidq_simple_10",
+      "type": "mainText",
+      "text": "Alloh oldida ham, insonlar oldida ham samimiy bo‘ladi."
+    },
+    {
+      "id": "sidq_simple_11",
+      "type": "mainText",
+      "text": "Haqiqiy rostgo‘ylik qalbdan boshlanadi."
+    },
+    {
+      "id": "sidq_simple_12",
+      "type": "mainText",
+      "text": "Qalb rost bo‘lsa, insonning so‘zlari ham, amallari ham rost bo‘ladi."
+    },
+    {
+      "id": "sidq_simple_13",
+      "type": "mainText",
+      "text": "Kompasni tasavvur qiling."
+    },
+    {
+      "id": "sidq_simple_14",
+      "type": "mainText",
+      "text": "Uning ko‘rsatkichi to‘g‘ri yo‘nalishni ko‘rsatib turgan ekan, sayohatchi notanish joyda ham manzilini topa oladi."
+    },
+    {
+      "id": "sidq_simple_15",
+      "type": "mainText",
+      "text": "Ammo kompas noto‘g‘ri yo‘nalishni ko‘rsata boshlasa, inson har bir qadami bilan maqsadidan uzoqlashib boradi."
+    },
+    {
+      "id": "sidq_simple_16",
+      "type": "mainText",
+      "text": "Rostgo‘ylik ham xuddi shu kompasga o‘xshaydi."
+    },
+    {
+      "id": "sidq_simple_17",
+      "type": "mainText",
+      "text": "U insonni doimo haqiqat sari yo‘naltiradi."
+    },
+    {
+      "id": "sidq_simple_18",
+      "type": "mainText",
+      "text": "Yolg‘on esa uni asta-sekin to‘g‘ri yo‘ldan og‘diradi."
+    },
+    {
+      "id": "sidq_simple_19",
+      "type": "mainText",
+      "text": "Avval inson arzimas narsada yolg‘on gapiradi."
+    },
+    {
+      "id": "sidq_simple_20",
+      "type": "mainText",
+      "text": "Keyin esa birinchi yolg‘onini yashirish uchun yana yolg‘on to‘qishga majbur bo‘ladi."
+    },
+    {
+      "id": "sidq_simple_21",
+      "type": "mainText",
+      "text": "Vaqt o‘tishi bilan yolg‘on odatga aylanadi."
+    },
+    {
+      "id": "sidq_simple_22",
+      "type": "mainText",
+      "text": "Rostgo‘ylik esa, aksincha, qalbga xotirjamlik beradi va insonni pok hamda ishonchli qiladi."
+    },
+    {
+      "id": "sidq_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "sidq_life_examples",
+      "type": "list",
+      "items": [
+        "Uning ko‘rsatkichi to‘g‘ri yo‘nalishni ko‘rsatib turgan ekan, sayohatchi notanish joyda ham manzilini topa oladi.",
+        "Ammo kompas noto‘g‘ri yo‘nalishni ko‘rsata boshlasa, inson har bir qadami bilan maqsadidan uzoqlashib boradi.",
+        "Yolg‘on esa uni asta-sekin to‘g‘ri yo‘ldan og‘diradi."
+      ]
+    },
+    {
+      "id": "sidq_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "sidq_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Kichkina yolg‘onning zarari yo‘q.\" Yo‘q. Har qanday yolg‘on insonni rostgo‘ylikdan uzoqlashtiradi va uni asta-sekin yolg‘onchilikka o‘rgatadi."
+    },
+    {
+      "id": "sidq_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"O‘z manfaatim uchun aldashim mumkin.\" Yo‘q. Islom savdoda, ishda, shartnomalarda va insonlar bilan munosabatlarda yolg‘on va aldovni taqiqlaydi. Haqiqiy manfaat hech qachon firibgarlik ustiga qurilmaydi."
+    },
+    {
+      "id": "sidq_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Hech kim bilmasa, yolg‘onning ahamiyati yo‘q.\" Yo‘q. Odamlar bilmasalar ham, Alloh insonning har bir so‘zini biladi. Haqiqiy rostgo‘ylik avvalo Alloh oldida namoyon bo‘ladi."
+    },
+    {
+      "id": "sidq_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Rostgo‘ylik faqat yolg‘on gapirmaslikdir.\" Yo‘q. Rostgo‘ylik niyatdagi samimiyatni, va'dalarga vafo qilishni, ibodatdagi ixlosni va zimmasidagi mas'uliyatlarni halol bajarishni ham o‘z ichiga oladi."
+    },
+    {
+      "id": "sidq_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "sidq_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men har doim haqiqatni gapiramanmi, hatto bu menga zarar keltirsa ham?",
+        "O‘z manfaatim uchun ba'zan haqiqatni yashiramanmi yoki bo‘rttirib gapiramanmi?",
+        "Bergan va'dalarimga vafo qilamanmi?",
+        "Odamlar menga to‘liq ishonishlari mumkinmi?",
+        "Men uchun qaysi biri muhimroq: odamlar oldidagi obro‘mi yoki Alloh oldida rostgo‘y bo‘lishmi?"
+      ]
+    },
+    {
+      "id": "sidq_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "sidq_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Nutqingizni kuzating va hatto eng kichik yolg‘onlardan ham ongli ravishda tiyiling.",
+        "Agar xato qilsangiz, uni rostgo‘ylik bilan tan oling. O‘zingizni oqlamang va aybni boshqalarga yuklamang.",
+        "Har kuni kechqurun ilovaga shunday bir holatni yozingki, unda rostgo‘ylik sizga qiyinchilikka qaramay to‘g‘ri qaror qabul qilishga yordam bergan bo‘lsin."
+      ]
+    },
+    {
+      "id": "sidq_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "sidq_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Rostgo‘ylik — musulmonning eng ulug‘ fazilatlaridan biridir.",
+        "U qalbdan boshlanadi va so‘zlarda, amallarda hamda niyatlarda namoyon bo‘ladi.",
+        "Rostgo‘ylik yaxshilikka yetaklaydi, yaxshilik esa Jannatga olib boradi.",
+        "Yolg‘on ishonchni buzadi, iymonni zaiflashtiradi va yangi gunohlarga sabab bo‘ladi.",
+        "Alloh rostgo‘ylarni sevadi va ularga ulkan mukofot va'da qilgan.",
+        "Alloh va insonlar oldida doimo rostgo‘y bo‘lgan kishi bu dunyoda ishonchli inson, oxiratda esa najot topuvchilardan bo‘ladi."
+      ]
+    }
+  ]
+}

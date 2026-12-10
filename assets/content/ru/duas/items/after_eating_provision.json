@@ -1,0 +1,14 @@
+{
+  "id": "after_eating_provision",
+  "status": "available",
+  "source": "Хадис, ат-Тирмизи, № 3458; хороший",
+  "notes": "Произносится после завершения еды в благодарность Аллаху за пищу и удел.",
+  "entries": [
+    {
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا، وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+      "transliteration": "Al-hamdu lillahil-ladhi at‘amani hadha, wa razaqanihi min ghayri hawlin minni wa la quwwah.",
+      "translation": "Хвала Аллаху, Который накормил меня этой пищей и даровал её мне без какой-либо силы и могущества с моей стороны."
+    }
+  ],
+  "repeat": 1
+}

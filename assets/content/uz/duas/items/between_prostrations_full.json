@@ -1,0 +1,14 @@
+{
+  "id": "between_prostrations_full",
+  "status": "available",
+  "source": "Hadis, Abu Dovud, № 850; yaxshi",
+  "notes": "Birinchi va ikkinchi sajda orasida o‘tirganda aytiladi. Boshqa rivoyatlarda so‘zlar tartibi farq qilishi mumkin; bu kartochkada Abu Dovudning 850-hadisidagi matn ishlatilgan.",
+  "entries": [
+    {
+      "arabic": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَعَافِنِي، وَاهْدِنِي، وَارْزُقْنِي",
+      "transliteration": "Allahummaghfir li, warhamni, wa ‘afini, wahdini, warzuqni.",
+      "translation": "Ey Alloh, meni mag‘firat qilgin, menga rahm qilgin, menga ofiyat ato etgin, meni hidoyat qilgin va menga rizq bergin."
+    }
+  ],
+  "repeat": 1
+}

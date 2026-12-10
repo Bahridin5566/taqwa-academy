@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_public_cleanliness",
+  "title": "Jamoat joylarining tozaligi",
+  "subtitle": "Jamoat joylarining tozaligi hayotni xavfsizroq va qulayroq qiladi, o‘zaro hurmatni mustahkamlaydi hamda jamiyatda tartibni saqlashga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religio‘sReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "so‘rceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "so‘rces": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_public_cleanliness_1",
+      "type": "section",
+      "title": "Jamoat joylarining tozaligi"
+    },
+    {
+      "id": "life_public_cleanliness_2",
+      "type": "mainText",
+      "text": "Ba’zilar jamoat joylarining tozaligi kommunal xizmatlarning vazifasi, har bir insonning emas, deb hisoblaydilar. Boshqalar uyida tozalikka rioya qiladilar, ammo ko‘chaga axlat tashlaydilar, umumiy mulkka zarar yetkazadilar yoki boshqalarga tug‘dirayotgan noqulaylik haqida o‘ylamaydilar. Islom poklikka g‘amxo‘rlik qilish va zararni bartaraf etish imon hamda odamlarga hurmatning bir ko‘rinishi ekanini o‘rgatadi."
+    },
+    {
+      "id": "life_public_cleanliness_3",
+      "type": "mainText",
+      "text": "Yechim shundaki, axlat tashlamaslik, jamoat mulkiga zarar yetkazmaslik, masjidlar, bog‘lar, ko‘p qavatli uylarning kirish yo‘laklari, transport va boshqa umumiy joylarni hurmat qilish, shuningdek, imkon qadar odamlarga zarar yetkazadigan narsalarni olib tashlash kerak."
+    },
+    {
+      "id": "life_public_cleanliness_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_public_cleanliness_5",
+      "type": "introduction",
+      "text": "Jamoat joylarining tozaligi hayotni xavfsizroq va qulayroq qiladi, o‘zaro hurmatni mustahkamlaydi hamda jamiyatda tartibni saqlashga yordam beradi."
+    },
+    {
+      "id": "life_public_cleanliness_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_public_cleanliness_7",
+      "type": "mainText",
+      "text": "Mo‘min umumiy joylarning tozaligiga g‘amxo‘rlik qiladi, atrofdagilarga zarar yetkazmaydi va jamoat mulkiga ehtiyotkorlik bilan munosabatda bo‘ladi."
+    },
+    {
+      "id": "life_public_cleanliness_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_public_cleanliness_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«...Yer isloh qilinganidan keyin unda buzg‘unchilik qilmang.»\n«Al-A’rof» surasi, 7:56.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_cleanliness_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Yaxshilik va taqvo yo‘lida bir-biringizga yordam bering, g‘noh va adovat yo‘lida esa bir-biringizga yordam bermang.»\n«Al-Moida» surasi, 5:2.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_cleanliness_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Albatta, Alloh tavba qiluvchilarni ham, poklanuvchilarni ham sevadi.»\n«Al-Baqara» surasi, 2:222.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_cleanliness_12",
+      "type": "mainText",
+      "text": "Bu oyatlar tartibni saqlashga, yaxshi ishlarda hamkorlik qilishga va poklikni asrashga da’vat etadi."
+    },
+    {
+      "id": "life_public_cleanliness_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_public_cleanliness_14",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Imon yetmishdan ortiq bo‘limni o‘z ichiga oladi... yo‘ldan zararli narsani olib tashlash ham imonning bir bo‘lagidir.»\nSahih al-Buxoriy (9); Sahih Muslim (35).",
+      "_closed": true
+    },
+    {
+      "id": "life_public_cleanliness_15",
+      "type": "hadithEvidence",
+      "text": "Abu Zarr رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Menga ummatimning amallari ko‘rsatildi... va yo‘ldan zararli narsani olib tashlash yaxshi amallar jumlasidan ekanini ko‘rdim.»\nSahih Muslim (553).",
+      "_closed": true
+    },
+    {
+      "id": "life_public_cleanliness_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_public_cleanliness_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari odamlarga hurmat faqat so‘z bilan emas, balki umumiy joylarga g‘amxo‘rlik qilish bilan ham namoyon bo‘lishini tushunganlar. Ular boshqalarga noqulaylik tug‘dirmaslikka, tozalikni saqlashga harakat qilganlar va buni go‘zal axloqning bir qismi deb bilganlar."
+    },
+    {
+      "id": "life_public_cleanliness_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_public_cleanliness_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy yo‘ldan zararli narsani olib tashlash inson savob oladigan fazilatli amallardan ekanini tushuntirgan. Ibn Hajar al-Asqaloniy esa “zarar” tushunchasi odamlarga noqulaylik yoki xavf tug‘diradigan barcha narsalarni o‘z ichiga olishini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 35 va 553-raqamli hadislar sharhi; «Fath al-Bari», 9-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_public_cleanliness_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_public_cleanliness_21",
+      "type": "mainText",
+      "text": "Jamoat joylarining tozaligi oddiy ishlardan boshlanadi: axlat tashlamaslik, mulkka zarar yetkazmaslik, masjid, bog‘, ko‘p qavatli uy kirish yo‘lagi, transport va boshqa umumiy foydalanish joylarida tartibga rioya qilish, shuningdek, imkon qadar odamlarga zarar yetkazishi mumkin bo‘lgan narsalarni olib tashlash."
+    },
+    {
+      "id": "life_public_cleanliness_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_public_cleanliness_23",
+      "type": "mainText",
+      "text": "Bir kishi yo‘ldan jarohat yetkazishi mumkin bo‘lgan buyumni olib tashlaydi. Oila dam olgandan so‘ng barcha axlatini yig‘ishtirib ketadi. Masjidga kelgan kishi uning mulkidan ehtiyotkorlik bilan foydalanadi. Yo‘lovchi jamoat transportida axlat qoldirmaydi va umumiy mulkni asraydi."
+    },
+    {
+      "id": "life_public_cleanliness_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_public_cleanliness_25",
+      "type": "commonMistake",
+      "text": "Jamoat joylarida axlat tashlash."
+    },
+    {
+      "id": "life_public_cleanliness_26",
+      "type": "commonMistake",
+      "text": "Umumiy mulkka zarar yetkazish yoki undan beparvolik bilan foydalanish."
+    },
+    {
+      "id": "life_public_cleanliness_27",
+      "type": "commonMistake",
+      "text": "Tozalikni saqlash faqat boshqalarning vazifasi, deb o‘ylash."
+    },
+    {
+      "id": "life_public_cleanliness_28",
+      "type": "commonMistake",
+      "text": "Atrofdagilarga noqulaylik yoki xavf tug‘dirish."
+    },
+    {
+      "id": "life_public_cleanliness_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_public_cleanliness_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_public_cleanliness_31",
+      "type": "section",
+      "title": "O‘zimdan keyin tozalik qoldiramanmi?"
+    },
+    {
+      "id": "life_public_cleanliness_32",
+      "type": "section",
+      "title": "Jamoat mulkiga ehtiyotkorlik bilan munosabatda bo‘lamanmi?"
+    },
+    {
+      "id": "life_public_cleanliness_33",
+      "type": "section",
+      "title": "Agar buni xavfsiz tarzda qila olsam, zararli narsani bartaraf etishga harakat qilamanmi?"
+    },
+    {
+      "id": "life_public_cleanliness_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_public_cleanliness_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Umumiy foydalanish joyidagi axlatni yig‘ishtiring yoki xavfsiz to‘siqni olib tashlang.",
+        "Masjid, ko‘p qavatli uy kirish yo‘lagi, bog‘ yoki transportdagi tozalikka e’tibor bering.",
+        "Yaqinlaringizga umumiy mulkka ehtiyotkorlik bilan munosabatda bo‘lishning ahamiyatini yaxshi so‘z bilan eslating.",
+        "Hech bir jamoat joyida o‘zingizdan keyin axlat qoldirmang."
+      ]
+    },
+    {
+      "id": "life_public_cleanliness_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_public_cleanliness_37",
+      "type": "mainText",
+      "text": "Islom poklik va tartibga g‘amxo‘rlik qilish orqali odamlarga hurmatni tarbiyalaydi. Mo‘min axlat tashlamaydi, jamoat mulkiga zarar yetkazmaydi, umumiy joylarni hurmat qiladi, imkon qadar yo‘ldagi zararli narsalarni olib tashlaydi hamda atrof-muhitni barcha uchun yanada toza, xavfsiz va qulay qilishga intiladi."
+    }
+  ]
+}

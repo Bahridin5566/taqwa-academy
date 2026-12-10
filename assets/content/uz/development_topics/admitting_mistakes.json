@@ -1,0 +1,635 @@
+{
+  "lessonId": "topic_character_admitting_mistakes",
+  "title": "O‘z xatosini qanday tan olish kerak",
+  "subtitle": "O‘z xatolarini tan olish — kamchiliklarni halol ko‘rish, o‘zini oqlamaslik va yetkazilgan zararni tuzatishga intilishdir; mo‘min Allohning roziligi uchun haqiqatga qaytadi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al Imran 3:135; Al-A'raf 7:23; Al-Baqarah 2:222",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sunan at-Tirmidhi; Sahih Muslim",
+      "reference": "At-Tirmidhi 2499; Muslim 2749",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; al-Ghazali",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "admitting_mistakes_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "admitting_mistakes_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "admitting_mistakes_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam hech qachon o‘z xatolarini tan olmaydi."
+    },
+    {
+      "id": "admitting_mistakes_why_3",
+      "type": "introduction",
+      "text": "Hatto aybi aniq bo‘lsa ham, u bahona izlaydi."
+    },
+    {
+      "id": "admitting_mistakes_why_4",
+      "type": "introduction",
+      "text": "U vaziyatni, boshqa odamlarni yoki tushunmovchilikni ayblaydi."
+    },
+    {
+      "id": "admitting_mistakes_why_5",
+      "type": "introduction",
+      "text": "Uning fikricha, xatosini tan olish uni zaif qilib ko‘rsatadi va obro‘sini tushiradi."
+    },
+    {
+      "id": "admitting_mistakes_why_6",
+      "type": "introduction",
+      "text": "Natijada odamlar unga bo‘lgan ishonchini yo‘qotadilar."
+    },
+    {
+      "id": "admitting_mistakes_why_7",
+      "type": "introduction",
+      "text": "U rivojlana olmaydi, chunki bir xil xatolarni qayta-qayta takrorlaydi."
+    },
+    {
+      "id": "admitting_mistakes_why_8",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham xato qiladi."
+    },
+    {
+      "id": "admitting_mistakes_why_9",
+      "type": "introduction",
+      "text": "Ammo xatosini anglaganida, uni tan olishga jur'ati yetadi."
+    },
+    {
+      "id": "admitting_mistakes_why_10",
+      "type": "introduction",
+      "text": "U bahona qidirmaydi."
+    },
+    {
+      "id": "admitting_mistakes_why_11",
+      "type": "introduction",
+      "text": "Agar birovga zarar yetkazgan bo‘lsa, uzr so‘raydi."
+    },
+    {
+      "id": "admitting_mistakes_why_12",
+      "type": "introduction",
+      "text": "Agar birovning haq-huquqini poymol qilgan bo‘lsa, uni tiklashga harakat qiladi."
+    },
+    {
+      "id": "admitting_mistakes_why_13",
+      "type": "introduction",
+      "text": "Agar Alloh oldida gunoh qilgan bo‘lsa, chin dildan tavba qiladi va o‘z xulqini tuzatadi."
+    },
+    {
+      "id": "admitting_mistakes_why_14",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan bunday inson yanada halolroq, donoroq va ruhiy jihatdan kuchliroq bo‘lib boradi."
+    },
+    {
+      "id": "admitting_mistakes_why_15",
+      "type": "introduction",
+      "text": "Odamlar qaysi biriga ko‘proq ishonadilar?"
+    },
+    {
+      "id": "admitting_mistakes_why_16",
+      "type": "introduction",
+      "text": "Alloh qaysi birini tezroq isloh yo‘liga boshlaydi?"
+    },
+    {
+      "id": "admitting_mistakes_why_17",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "admitting_mistakes_why_18",
+      "type": "introduction",
+      "text": "Aynan o‘z xatolarini tan ola bilish samimiyat, kamtarlik va go‘zal Islomiy axloqning muhim belgilaridan biridir."
+    },
+    {
+      "id": "admitting_mistakes_why_19",
+      "type": "introduction",
+      "text": "Xatoni tan olish qalbni poklaydi, odamlar o‘rtasidagi ishonchni mustahkamlaydi va insonning yaxshiroq bo‘lishiga yordam beradi."
+    },
+    {
+      "id": "admitting_mistakes_why_20",
+      "type": "introduction",
+      "text": "O‘z xatolarini tan olishdan bosh tortish esa buning aksiga olib keladi."
+    },
+    {
+      "id": "admitting_mistakes_why_21",
+      "type": "introduction",
+      "text": "Bu kibrni, o‘zini aldashni va isloh yo‘lining yopilishiga sabab bo‘ladi."
+    },
+    {
+      "id": "admitting_mistakes_why_22",
+      "type": "introduction",
+      "text": "Ko‘pincha muammo xatoning o‘zida emas, balki uni tan olishni istamaslikdadir."
+    },
+    {
+      "id": "admitting_mistakes_why_23",
+      "type": "introduction",
+      "text": "Har bir inson xato qiladi."
+    },
+    {
+      "id": "admitting_mistakes_why_24",
+      "type": "introduction",
+      "text": "Lekin olijanob inson boshqalardan xato qilmagani bilan emas, balki o‘z xatosini halol tan olib, uni tuzatishga harakat qilishi bilan ajralib turadi."
+    },
+    {
+      "id": "admitting_mistakes_why_25",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar o‘z ummatlariga Allohga tavba qilishni, xatolarini tan olishni va gunohlarini oqlamaslikni o‘rgatganlar."
+    },
+    {
+      "id": "admitting_mistakes_why_26",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "admitting_mistakes_why_27",
+      "type": "introduction",
+      "text": "U zot musulmonlarga Alloh va odamlar oldida halol bo‘lishni, xatolarini yolg‘on bahonalar ortiga yashirmaslikni hamda tavba va isloh qilishga shoshilishni o‘rgatganlar."
+    },
+    {
+      "id": "admitting_mistakes_why_28",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni o‘z xatosini tan olishdan qo‘rqmaydigan qilib tarbiyalaydi, chunki u haqiqiy sharaf xatosiz bo‘lishda emas, balki samimiy ravishda haqiqatga qaytishda ekanini biladi."
+    },
+    {
+      "id": "admitting_mistakes_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun xatoni tan olish zaiflik emas, balki kuch belgisi ekanini;",
+        "Qur'on va Sunnat o‘z xatolariga qanday munosabatda bo‘lishni o‘rgatishini;",
+        "qaysi to‘siqlar insonning nohaqligini tan olishiga xalaqit berishini;",
+        "nima uchun xatoni tan olish odamlar o‘rtasidagi ishonchni mustahkamlashini;",
+        "qanday qilib o‘z xatolarini Allohning roziligiga olib boradigan tarzda tan olishni."
+      ]
+    },
+    {
+      "id": "admitting_mistakes_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "admitting_mistakes_main_1",
+      "type": "mainText",
+      "text": "O‘z xatolarini tan olish — bu o‘z kamchiliklarini halol ko‘ra bilish, yolg‘on bahonalar bilan o‘zini oqlamaslik, qilgan ishlari uchun mas'uliyatni o‘z zimmasiga olish, yetkazilgan zararni tuzatishga intilish va Allohning roziligi uchun samimiy ravishda haqiqatga qaytishdir."
+    },
+    {
+      "id": "admitting_mistakes_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "admitting_mistakes_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ular biror fahsh ish qilganlarida yoki o‘zlariga zulm qilganlarida Allohni eslaydilar va gunohlari uchun mag‘firat so‘raydilar. Allohdan boshqa gunohlarni kim kechiradi? Va ular bila turib qilgan gunohlarida o‘jarlik qilmaydilar.\"\n\"Oli Imron\" surasi, 3:135."
+    },
+    {
+      "id": "admitting_mistakes_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMo‘min o‘z xatosida o‘jarlik qilmaydi. U uni tan oladi, Allohdan mag‘firat so‘raydi va o‘zini tuzatishga harakat qiladi."
+    },
+    {
+      "id": "admitting_mistakes_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey Parvardigorimiz! Biz o‘zimizga zulm qildik. Agar Sen bizni mag‘firat qilmasang va bizga rahm qilmasang, albatta ziyon ko‘ruvchilardan bo‘lamiz.\"\n\"Al-A'rof\" surasi, 7:23."
+    },
+    {
+      "id": "admitting_mistakes_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nBu Odam va Havvo alayhimassalomning tavbasidir. Ular o‘zlarini oqlamadilar, balki darhol xatolarini tan olib, Allohga tavba bilan yuzlandilar."
+    },
+    {
+      "id": "admitting_mistakes_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, Alloh tavba qiluvchilarni va poklanuvchilarni sevadi.\"\n\"Al-Baqara\" surasi, 2:222."
+    },
+    {
+      "id": "admitting_mistakes_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh o‘z xatolarini tan olib, chin dildan tavba qiladigan va gunohlardan poklanishga intiladigan insonlarni sevadi."
+    },
+    {
+      "id": "admitting_mistakes_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "admitting_mistakes_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Molik رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Odam farzandlarining barchasi xato qiluvchidir. Xato qiluvchilarning eng yaxshilari esa tavba qiluvchilardir.\"\nRivoyat qilgan:\nImom at-Termiziy, \"Sunan\", hadis №2499."
+    },
+    {
+      "id": "admitting_mistakes_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nXato qilish har bir insonga xosdir. Mo‘minning fazilati xato qilmasligida emas, balki chin dildan tavba qilib, o‘zini tuzatishidadir."
+    },
+    {
+      "id": "admitting_mistakes_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Jonim Qo‘lida bo‘lgan Zotga qasamki! Agar siz gunoh qilmagan bo‘lganingizda, Alloh sizlarni ketkazib, o‘rningizga gunoh qiladigan, so‘ng Allohdan mag‘firat so‘raydigan va U ularni mag‘firat qiladigan bir qavmni keltirgan bo‘lardi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №2749."
+    },
+    {
+      "id": "admitting_mistakes_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nAlloh bandalari uchun tavba eshigini ochib qo‘ygan. Eng muhimi, inson o‘z xatosida o‘jarlik qilmasligi, balki uni samimiy tan olib, mag‘firat so‘rashi va o‘zini tuzatishidir."
+    },
+    {
+      "id": "admitting_mistakes_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "admitting_mistakes_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abu Bakr As-Siddiq رضي الله عنه aytganlar:\n\"Gunoh qilganidan keyin Allohga chin dildan qaytgan kishiga Alloh tavba qilish imkonini bermaydigan biror inson yo‘q.\"\nManba:\nBu ma'no sahobalarning tavba haqidagi tushunchalariga asoslangan holda Islom aqidasi va axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "admitting_mistakes_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar xatoni tan olishni tahqir deb bilmaganlar. Ular samimiy tavba va o‘z nohaqligini tan olish Allohning rahmatiga eltuvchi yo‘l ekanini yaxshi tushunganlar."
+    },
+    {
+      "id": "admitting_mistakes_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه aytganlar:\n\"Hisob qilinishdan oldin o‘zingizni hisob qiling, amallaringiz taroziga tortilishidan oldin ularni baholang.\"\nManba:\nBu Umar رضي الله عنهning mashhur hikmatli so‘zlaridan bo‘lib, Islom axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "admitting_mistakes_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar doimo o‘z amallarini tahlil qilib borganlar. O‘zini muntazam hisob-kitob qiladigan inson o‘z xatolarini tezroq ko‘radi va ularni osonroq tan oladi."
+    },
+    {
+      "id": "admitting_mistakes_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "admitting_mistakes_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "admitting_mistakes_scholars_2",
+      "type": "quote",
+      "text": "\"Gunohni va Alloh oldidagi ojizligini tan olish tavbaning boshlanishidir.\""
+    },
+    {
+      "id": "admitting_mistakes_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Madarij as-Salikin\".*"
+    },
+    {
+      "id": "admitting_mistakes_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar isloh yo‘li o‘z xatosini halol tan olishdan boshlanishini ko‘rsatadi."
+    },
+    {
+      "id": "admitting_mistakes_scholars_5",
+      "type": "mainText",
+      "text": "Imom al-G‘azzoliy رحمه الله yozganlar:"
+    },
+    {
+      "id": "admitting_mistakes_scholars_6",
+      "type": "quote",
+      "text": "\"Kim o‘z kamchiliklarini ko‘rmasa, ularni tuzata olmaydi.\""
+    },
+    {
+      "id": "admitting_mistakes_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Ihyo Ulum ad-Din\".*"
+    },
+    {
+      "id": "admitting_mistakes_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar ma'naviy o‘sish o‘ziga nisbatan halol nazarsiz mumkin emasligini eslatadi."
+    },
+    {
+      "id": "admitting_mistakes_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "admitting_mistakes_simple_1",
+      "type": "mainText",
+      "text": "Islomda xatoni tan olish o‘ziga va Allohga nisbatan halollikdan boshlanadi."
+    },
+    {
+      "id": "admitting_mistakes_simple_2",
+      "type": "mainText",
+      "text": "Mo‘min mukammallik faqat Allohga xos ekanini biladi."
+    },
+    {
+      "id": "admitting_mistakes_simple_3",
+      "type": "mainText",
+      "text": "Har bir inson xato qilishi mumkin."
+    },
+    {
+      "id": "admitting_mistakes_simple_4",
+      "type": "mainText",
+      "text": "Shuning uchun o‘z xatosini tan olish insonni kamsitmaydi."
+    },
+    {
+      "id": "admitting_mistakes_simple_5",
+      "type": "mainText",
+      "text": "Aksincha, uni Alloh huzurida ham, odamlar oldida ham yuksaltiradi."
+    },
+    {
+      "id": "admitting_mistakes_simple_6",
+      "type": "mainText",
+      "text": "Xatoni tan olish shunchaki: \"Men xato qildim\", deyish emas."
+    },
+    {
+      "id": "admitting_mistakes_simple_7",
+      "type": "mainText",
+      "text": "Haqiqiy tan olish xatoning oqibatlarini tuzatishga va uni qayta takrorlamaslik uchun jiddiy harakat qilishni ham o‘z ichiga oladi."
+    },
+    {
+      "id": "admitting_mistakes_simple_8",
+      "type": "mainText",
+      "text": "Agar xato Allohning haqiga taalluqli bo‘lsa, inson chin dildan tavba qiladi."
+    },
+    {
+      "id": "admitting_mistakes_simple_9",
+      "type": "mainText",
+      "text": "Agar xato boshqa insonning haqqiga tegishli bo‘lsa, u buzilgan haqni tiklashga va undan uzr so‘rashga harakat qiladi."
+    },
+    {
+      "id": "admitting_mistakes_simple_10",
+      "type": "mainText",
+      "text": "Shuning uchun xatoni tan olish doimo mas'uliyat bilan bog‘liq."
+    },
+    {
+      "id": "admitting_mistakes_simple_11",
+      "type": "mainText",
+      "text": "O‘z xatolariga to‘g‘ri munosabat quyidagilarni o‘z ichiga oladi:"
+    },
+    {
+      "id": "admitting_mistakes_simple_12",
+      "type": "mainText",
+      "text": "halollik;"
+    },
+    {
+      "id": "admitting_mistakes_simple_13",
+      "type": "mainText",
+      "text": "kamtarlik;"
+    },
+    {
+      "id": "admitting_mistakes_simple_14",
+      "type": "mainText",
+      "text": "mas'uliyat;"
+    },
+    {
+      "id": "admitting_mistakes_simple_15",
+      "type": "mainText",
+      "text": "chin dildan tavba qilish;"
+    },
+    {
+      "id": "admitting_mistakes_simple_16",
+      "type": "mainText",
+      "text": "o‘zini tuzatishga intilish;"
+    },
+    {
+      "id": "admitting_mistakes_simple_17",
+      "type": "mainText",
+      "text": "uzr so‘rashga tayyorlik;"
+    },
+    {
+      "id": "admitting_mistakes_simple_18",
+      "type": "mainText",
+      "text": "xatoni takrorlamaslikka harakat qilish."
+    },
+    {
+      "id": "admitting_mistakes_simple_19",
+      "type": "mainText",
+      "text": "Noto‘g‘ri munosabat turli ko‘rinishlarda namoyon bo‘ladi:"
+    },
+    {
+      "id": "admitting_mistakes_simple_20",
+      "type": "mainText",
+      "text": "aybini inkor etish;"
+    },
+    {
+      "id": "admitting_mistakes_simple_21",
+      "type": "mainText",
+      "text": "doimiy bahona qidirish;"
+    },
+    {
+      "id": "admitting_mistakes_simple_22",
+      "type": "mainText",
+      "text": "boshqalarni ayblash;"
+    },
+    {
+      "id": "admitting_mistakes_simple_23",
+      "type": "mainText",
+      "text": "o‘jarlik;"
+    },
+    {
+      "id": "admitting_mistakes_simple_24",
+      "type": "mainText",
+      "text": "ochiq haqiqatni yashirish;"
+    },
+    {
+      "id": "admitting_mistakes_simple_25",
+      "type": "mainText",
+      "text": "mas'uliyatni boshqalarga yuklash;"
+    },
+    {
+      "id": "admitting_mistakes_simple_26",
+      "type": "mainText",
+      "text": "o‘zini tuzatishga harakat qilmasdan bir xil xatoni qayta-qayta takrorlash."
+    },
+    {
+      "id": "admitting_mistakes_simple_27",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "admitting_mistakes_simple_28",
+      "type": "mainText",
+      "text": "o‘z xatosini halol tan oladi;"
+    },
+    {
+      "id": "admitting_mistakes_simple_29",
+      "type": "mainText",
+      "text": "yolg‘on bilan o‘zini oqlamaydi;"
+    },
+    {
+      "id": "admitting_mistakes_simple_30",
+      "type": "mainText",
+      "text": "qilgan ishlari uchun mas'uliyatni o‘z zimmasiga oladi;"
+    },
+    {
+      "id": "admitting_mistakes_simple_31",
+      "type": "mainText",
+      "text": "agar birovga zarar yetkazgan bo‘lsa, uzr so‘raydi;"
+    },
+    {
+      "id": "admitting_mistakes_simple_32",
+      "type": "mainText",
+      "text": "o‘z xatolarini tuzatadi;"
+    },
+    {
+      "id": "admitting_mistakes_simple_33",
+      "type": "mainText",
+      "text": "tavba qilish va o‘zgarish imkonini bergani uchun Allohga shukr qiladi."
+    },
+    {
+      "id": "admitting_mistakes_simple_34",
+      "type": "mainText",
+      "text": "Xatoni halol tan olish qalbni poklaydi."
+    },
+    {
+      "id": "admitting_mistakes_simple_35",
+      "type": "mainText",
+      "text": "O‘jarlik bilan uni inkor etish esa qalbni tobora qattiqlashtiradi."
+    },
+    {
+      "id": "admitting_mistakes_simple_36",
+      "type": "mainText",
+      "text": "Kasal bo‘lib qolgan insonni tasavvur qiling."
+    },
+    {
+      "id": "admitting_mistakes_simple_37",
+      "type": "mainText",
+      "text": "Agar u kasalligini tan olmasa, shifokorga murojaat qilmaydi va davolanishni boshlamaydi."
+    },
+    {
+      "id": "admitting_mistakes_simple_38",
+      "type": "mainText",
+      "text": "Ammo muammoni halol tan olsa, sog‘ayish yo‘li boshlanadi."
+    },
+    {
+      "id": "admitting_mistakes_simple_39",
+      "type": "mainText",
+      "text": "Xatolar bilan ham xuddi shunday."
+    },
+    {
+      "id": "admitting_mistakes_simple_40",
+      "type": "mainText",
+      "text": "Inson o‘zini oqlab yurgan ekan, u bir joyda qolib ketadi."
+    },
+    {
+      "id": "admitting_mistakes_simple_41",
+      "type": "mainText",
+      "text": "Lekin xatosini samimiyat bilan tan olgan paytdan boshlab isloh yo‘li ochiladi."
+    },
+    {
+      "id": "admitting_mistakes_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "admitting_mistakes_life_examples",
+      "type": "list",
+      "items": [
+        "Agar u kasalligini tan olmasa, shifokorga murojaat qilmaydi va davolanishni boshlamaydi.",
+        "Ammo muammoni halol tan olsa, sog‘ayish yo‘li boshlanadi.",
+        "Inson o‘zini oqlab yurgan ekan, u bir joyda qolib ketadi."
+      ]
+    },
+    {
+      "id": "admitting_mistakes_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "admitting_mistakes_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Agar xatomni tan olsam, odamlar meni zaif deb o‘ylashadi.\" Aslida o‘z nohaqligini tan olish doimiy bahona qilishdan ko‘ra ko‘proq jasorat va kuch talab qiladi."
+    },
+    {
+      "id": "admitting_mistakes_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Hammasiga vaziyat aybdor.\" Ba'zan vaziyat haqiqatan ham ta'sir qiladi. Lekin u insonni o‘z amallari uchun javobgarlikdan ozod qilmaydi."
+    },
+    {
+      "id": "admitting_mistakes_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Men allaqachon xato qildim, endi hech narsani o‘zgartirib bo‘lmaydi.\" Tavba qilish, yetkazilgan zararni tuzatish va xulqni o‘zgartirish insonning kelajagini o‘zgartirishi mumkin. Shuning uchun umidsizlikka tushish kerak emas."
+    },
+    {
+      "id": "admitting_mistakes_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Men xatomni faqat Alloh oldida tan olaman, odamlardan uzr so‘rash shart emas.\" Agar xato boshqa insonning haqqini buzgan bo‘lsa, Islom nafaqat Allohga tavba qilishni, balki ranjitilgan insondan uzr so‘rashni va imkon qadar yetkazilgan zararni qoplashni ham o‘rgatadi."
+    },
+    {
+      "id": "admitting_mistakes_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "admitting_mistakes_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men uchun o‘z xatolarimni tan olish osonmi?",
+        "Mas'uliyatni o‘z zimmamga olish o‘rniga bahona qidirmaymanmi?",
+        "Agar birovga zarar yetkazgan bo‘lsam, undan uzr so‘raymanmi?",
+        "Xatolarimning oqibatlarini tuzatamanmi?",
+        "Bir xil xatolarni qayta-qayta takrorlamaymanmi?"
+      ]
+    },
+    {
+      "id": "admitting_mistakes_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "admitting_mistakes_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Agar o‘z xatongizni sezsangiz, darhol o‘zingizni oqlashga urinmang. Avval uni o‘zingiz va Alloh oldida halol tan oling.",
+        "Agar xatoyingiz tufayli biror inson zarar ko‘rgan bo‘lsa, undan uzr so‘rashga va imkon qadar yetkazilgan zararni qoplashga harakat qiling.",
+        "Har kuni kechqurun ilovaga o‘z xatongizni halol tan olganingiz, undan saboq chiqarganingiz va xulqingizni yaxshilashga harakat qilganingiz haqidagi bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "admitting_mistakes_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "admitting_mistakes_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "O‘z xatolarini tan olish — bu qilgan ishlari uchun halol javobgarlikni o‘z zimmasiga olish va ularni tuzatishga intilishdir.",
+        "Islom insonni yolg‘on bahonalar bilan o‘zini oqlashga emas, balki samimiy tavba va isloh orqali haqiqatga qaytishga o‘rgatadi.",
+        "Xatolarni tan olish odamlarning ishonchini mustahkamlaydi va qalbni poklaydi.",
+        "Mo‘min \"Men xato qildim\" deyishdan qo‘rqmaydi, chunki bu ma'naviy o‘sish yo‘li ekanini biladi.",
+        "Rasululloh ﷺ xato qiluvchilarning eng yaxshilari chin dildan tavba qilib, o‘zlarini isloh qiladiganlar ekanini ta'kidlaganlar.",
+        "Inson Allohning roziligi uchun o‘zini oqlash odatidan qanchalik uzoqlashsa, xatolarini halol tan olsa, buzilgan haqlarni tiklasa va samimiy ravishda Parvardigoriga qaytsa, uning qalbi shunchalik poklanadi, axloqi yanada go‘zallashadi va u Allohning rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

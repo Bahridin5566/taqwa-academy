@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_finishing_tasks",
+  "title": "Ishni qanday oxirigacha yetkazish mumkin",
+  "subtitle": "Foydali ishlarni oxirigacha yetkazish qobiliyati intizomni mustahkamlaydi, odamlarga foyda keltirishga, Alloh oldidagi mas’uliyatlarni ado etishga va kuchni behuda sarflamaslikka yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_finishing_tasks_1",
+      "type": "section",
+      "title": "Ishni qanday oxirigacha yetkazish mumkin"
+    },
+    {
+      "id": "life_finishing_tasks_2",
+      "type": "mainText",
+      "text": "Ko‘p odamlar foydali ishlarni katta ishtiyoq bilan boshlaydilar, ammo dastlabki qiyinchiliklar paydo bo‘lishi bilan ularni tezda tashlab qo‘yadilar. Ba’zilar o‘z zimmasiga haddan tashqari ko‘p vazifa oladi, boshqalar doimo ishni kechiktiradi, yana boshqalar esa qiziqishini tez yo‘qotadi. Natijada yaxshi niyatlar samarasiz qoladi."
+    },
+    {
+      "id": "life_finishing_tasks_3",
+      "type": "mainText",
+      "text": "Yechim shundaki, ishni Allohning roziligi uchun ixlosli niyat bilan boshlash, imkoniyatga mos hajmni tanlash, bosqichma-bosqich harakat qilish va doimiylikni saqlash kerak. Shu bilan birga, zararli, harom yoki amalda bajarib bo‘lmaydigan ishni oqilona tark etishni foydali ishni uzrsiz tashlab ketish odatidan farqlash muhimdir."
+    },
+    {
+      "id": "life_finishing_tasks_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_finishing_tasks_5",
+      "type": "introduction",
+      "text": "Foydali ishlarni oxirigacha yetkazish qobiliyati intizomni mustahkamlaydi, odamlarga foyda keltirishga, Alloh oldidagi mas’uliyatlarni ado etishga va kuchni behuda sarflamaslikka yordam beradi."
+    },
+    {
+      "id": "life_finishing_tasks_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_finishing_tasks_7",
+      "type": "mainText",
+      "text": "Mo‘min ishni faqat yaxshi boshlashga emas, balki sabr va doimiylik bilan uni mas’uliyatli tarzda yakunlashga ham intiladi."
+    },
+    {
+      "id": "life_finishing_tasks_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_finishing_tasks_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Bas, bo‘shaganingdan so‘ng yana mehnat qil.»\n«Ash-Sharh» surasi, 94:7.",
+      "_closed": true
+    },
+    {
+      "id": "life_finishing_tasks_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Ey imon keltirganlar! Sabr qiling, matonatli bo‘ling...»\n«Oli Imron» surasi, 3:200.",
+      "_closed": true
+    },
+    {
+      "id": "life_finishing_tasks_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Albatta, Alloh bir qavmning holatini ular o‘zlarini o‘zgartirmagunlaricha o‘zgartirmaydi.»\n«Ar-Ra'd» surasi, 13:11.",
+      "_closed": true
+    },
+    {
+      "id": "life_finishing_tasks_12",
+      "type": "mainText",
+      "text": "Bu oyatlar bizni dastlabki sa’y-harakatlardan keyin to‘xtab qolmaslikka, sabrli bo‘lishga va o‘z ustimizda muntazam ishlashga undaydi."
+    },
+    {
+      "id": "life_finishing_tasks_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_finishing_tasks_14",
+      "type": "hadithEvidence",
+      "text": "Oisha رضي الله عنها rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Allohga eng sevimli amallar, oz bo‘lsa ham, doimiy bajariladigan amallardir.»\nSahih al-Buxoriy (6464); Sahih Muslim (783).",
+      "_closed": true
+    },
+    {
+      "id": "life_finishing_tasks_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Senga foyda keltiradigan narsaga intil, Allohdan yordam so‘ra va ojizlik ko‘rsatma.»\nSahih Muslim (2664).",
+      "_closed": true
+    },
+    {
+      "id": "life_finishing_tasks_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_finishing_tasks_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari yaxshi amallarda doimiylikni qadrlaganlar, qiyinchiliklarga sabr bilan bardosh berganlar va ibodat hamda foydali mas’uliyatlarni sababsiz tark etmaganlar. Ular ixlos nafaqat yaxshi boshlanishda, balki sobitlikda ham namoyon bo‘lishini tushunganlar."
+    },
+    {
+      "id": "life_finishing_tasks_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_finishing_tasks_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy «Senga foyda keltiradigan narsaga intil» hadisini sharhlar ekan, foydali ishlarda g‘ayrat ko‘rsatishga va beparvolikdan saqlanishga chaqirgan. Ibn Hajar al-Asqaloniy Allohga eng sevimli amallar haqidagi hadisni sharhlar ekan, hatto kichik amallarda ham doimiylikning fazilatini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 2664-raqamli hadis sharhi; «Fath al-Bari», 6464-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_finishing_tasks_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_finishing_tasks_21",
+      "type": "mainText",
+      "text": "Katta natijalarga ko‘pincha kichik, ammo muntazam qadamlar orqali erishiladi. Har kuni ozroq Qur’on o‘qish, ilm olish yoki foydali ish qilish, juda ko‘p ishni boshlab, keyin tezda hammasini tashlab qo‘yishdan yaxshiroqdir. Agar biror ish zararli, harom yoki amalda bajarib bo‘lmaydigan bo‘lsa, undan voz kechish to‘g‘ri qaror bo‘lishi mumkin. Ammo dangasalik, zerikish yoki dastlabki qiyinchiliklar sababli foydali ishlarni tashlab qo‘yish odati asta-sekin insonning fe’l-atvori va mas’uliyat hissini zaiflashtiradi."
+    },
+    {
+      "id": "life_finishing_tasks_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_finishing_tasks_23",
+      "type": "mainText",
+      "text": "Bir kishi Qur’onni har kuni bir sahifadan o‘rganishni boshlaydi va shu rejasiga amal qiladi. Talaba oxirgi kunga qoldirish o‘rniga har kuni oz-ozdan tayyorlanadi. Xodim boshlagan topshirig‘ini uzrsiz kechiktirmasdan o‘z vaqtida yakunlaydi."
+    },
+    {
+      "id": "life_finishing_tasks_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_finishing_tasks_25",
+      "type": "commonMistake",
+      "text": "O‘z zimmasiga haddan tashqari ko‘p vazifa olish."
+    },
+    {
+      "id": "life_finishing_tasks_26",
+      "type": "commonMistake",
+      "text": "Dastlabki qiyinchiliklarda foydali ishni tashlab qo‘yish."
+    },
+    {
+      "id": "life_finishing_tasks_27",
+      "type": "commonMistake",
+      "text": "Rejani oqilona qayta ko‘rib chiqishni oddiy dangasalik bilan adashtirish."
+    },
+    {
+      "id": "life_finishing_tasks_28",
+      "type": "commonMistake",
+      "text": "Intizomsiz faqat ilhomga tayanish."
+    },
+    {
+      "id": "life_finishing_tasks_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_finishing_tasks_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_finishing_tasks_31",
+      "type": "section",
+      "title": "Foydali ishlarni oxirigacha yetkazamanmi yoki ularni tez-tez tashlab qo‘yamanmi?"
+    },
+    {
+      "id": "life_finishing_tasks_32",
+      "type": "section",
+      "title": "Rejalarim imkoniyatlarimga mos keladimi?"
+    },
+    {
+      "id": "life_finishing_tasks_33",
+      "type": "section",
+      "title": "Qiyinchilik paydo bo‘lganda sabr ko‘rsata olamanmi?"
+    },
+    {
+      "id": "life_finishing_tasks_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_finishing_tasks_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Bitta foydali ishni tanlang va uni har kuni oz miqdorda bajaring.",
+        "Ishni boshlashdan oldin niyatingizni Allohning roziligi uchun yangilang.",
+        "Barqaror doimiylik hosil bo‘lmaguncha ish hajmini oshirmang.",
+        "Har oqshom qaysi ishlarni oxirigacha yetkazganingizni va nimalarni tuzatish kerakligini qayd eting."
+      ]
+    },
+    {
+      "id": "life_finishing_tasks_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_finishing_tasks_37",
+      "type": "mainText",
+      "text": "Islom mas’uliyat, doimiylik va sabrni tarbiyalaydi. Mo‘min foydali ishlarni ixlosli niyat bilan boshlaydi, ularni o‘z imkoniyatiga qarab bajaradi, yakunlanishi lozim bo‘lgan ishlarni oxirigacha yetkazadi va faqat zararli, harom yoki haqiqatda bajarib bo‘lmaydigan ishlardangina oqilona voz kechadi."
+    }
+  ]
+}

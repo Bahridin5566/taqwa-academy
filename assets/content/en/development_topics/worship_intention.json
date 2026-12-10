@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_intention",
+  "title": "Intention and Its Importance",
+  "subtitle": "Intention is the heart’s direction: for whom and why a person acts. It distinguishes worship from habit and one act of worship from another. The foundation is the heart’s decision; a spoken formula does not replace it and should not become an obsessive repetition.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_intention_1",
+      "type": "introduction",
+      "text": "Intention is the heart’s direction: for whom and why a person acts. It distinguishes worship from habit and one act of worship from another. The foundation is the heart’s decision; a spoken formula does not replace it and should not become an obsessive repetition."
+    },
+    {
+      "id": "worship_intention_2",
+      "type": "hadithEvidence",
+      "text": "Allah commands sincere worship (Al-Bayyinah 98:5). The Messenger of Allah ﷺ said, “Actions are only by intentions, and each person will have what they intended” (Sahih al-Bukhari, no. 1; Sahih Muslim, no. 1907; meaning-based translation)."
+    },
+    {
+      "id": "worship_intention_3",
+      "type": "mainText",
+      "text": "A good intention never makes a prohibited method lawful. Ordinary lawful activities—work, sleep, family care, and study—may become rewardable through a sincere purpose and sound conduct. Detailed intention requirements for salah, fasting, zakat, and Hajj need Hanafi legal review."
+    }
+  ]
+}

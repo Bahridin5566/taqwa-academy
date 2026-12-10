@@ -1,0 +1,532 @@
+{
+  "lessonId": "topic_heart_purification_need",
+  "title": "Why the Heart Must Be Purified",
+  "subtitle": "The heart is the center of faith and intention; purifying it is a primary goal of Islam.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Ash-Shams 91:9-10; Ash-Shu'ara 26:88-89; Muhammad 47:24",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim, Sunan at-Tirmidhi, Sunan Ibn Majah",
+      "reference": "Muslim 2564, 144; At-Tirmidhi 2417, 3334; Ibn Majah 4244",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; Ibn Rajab al-Hanbali",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "heart_pur_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "heart_pur_why_1",
+      "type": "introduction",
+      "text": "Imagine two identical containers."
+    },
+    {
+      "id": "heart_pur_why_2",
+      "type": "introduction",
+      "text": "From the outside, both look clean and beautiful."
+    },
+    {
+      "id": "heart_pur_why_3",
+      "type": "introduction",
+      "text": "But one is filled with pure water, while the other is filled with dirty water."
+    },
+    {
+      "id": "heart_pur_why_4",
+      "type": "introduction",
+      "text": "Which one would benefit a person?"
+    },
+    {
+      "id": "heart_pur_why_5",
+      "type": "introduction",
+      "text": "The same is true of the human heart."
+    },
+    {
+      "id": "heart_pur_why_6",
+      "type": "introduction",
+      "text": "A person may appear righteous, perform the prayers regularly, fast, speak beautifully about Islam, and leave a good impression on others."
+    },
+    {
+      "id": "heart_pur_why_7",
+      "type": "introduction",
+      "text": "Yet if the heart is filled with arrogance, envy, hypocrisy, hatred, or excessive love for worldly life, these diseases will gradually weaken that person's faith."
+    },
+    {
+      "id": "heart_pur_why_8",
+      "type": "introduction",
+      "text": "On the other hand, when the heart is pure, even small righteous deeds become sincere, and drawing closer to Allah becomes easier."
+    },
+    {
+      "id": "heart_pur_why_9",
+      "type": "introduction",
+      "text": "For this reason, both the Qur'an and the Sunnah place tremendous emphasis on purifying the heart."
+    },
+    {
+      "id": "heart_pur_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why the heart is the most important part of a human being;",
+        "what the diseases of the heart are;",
+        "how sins affect the heart;",
+        "why purifying the heart is more important than merely improving one's outward appearance;",
+        "how to begin purifying your heart today.",
+        "________________________________________"
+      ]
+    },
+    {
+      "id": "heart_pur_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "heart_pur_main_1",
+      "type": "mainText",
+      "text": "The heart is the center of faith, intentions, and every action of a person. When the heart is purified, a person's entire life becomes upright. When the heart becomes corrupted, his words, actions, and religion gradually become corrupted as well."
+    },
+    {
+      "id": "heart_pur_main_2",
+      "type": "mainText",
+      "text": "Therefore, purifying the heart is one of the primary objectives of Islam."
+    },
+    {
+      "id": "heart_pur_main_3",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "heart_pur_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "heart_pur_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Successful indeed is the one who purifies it, and failed indeed is the one who corrupts it.\"\nSurah Ash-Shams, 91:9–10."
+    },
+    {
+      "id": "heart_pur_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from these verses?\n\nAllah does not link true success to wealth, social status, or knowledge. True success lies in purifying one's soul and heart. True failure is to neglect this purification. ________________________________________"
+    },
+    {
+      "id": "heart_pur_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"On the Day when neither wealth nor children will benefit anyone, except one who comes to Allah with a sound heart.\"\nSurah Ash-Shu'ara, 26:88–89."
+    },
+    {
+      "id": "heart_pur_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from these verses?\n\nOn the Day of Judgment, wealth, status, reputation, and family will not save anyone. The greatest treasure will be a pure heart. Therefore, a Muslim should care for the purity of his heart just as much as he cares for his outward deeds. ________________________________________"
+    },
+    {
+      "id": "heart_pur_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Do they not reflect upon the Qur'an? Or are there locks upon their hearts?\"\nSurah Muhammad, 47:24."
+    },
+    {
+      "id": "heart_pur_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nWhen the heart becomes polluted by sins, it gradually loses its ability to receive guidance. A person may continue reading the Qur'an, yet no longer experience the deep effect that a pure heart experiences. This is why purifying the heart prepares a person to understand the Word of Allah more deeply. ________________________________________"
+    },
+    {
+      "id": "heart_pur_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "heart_pur_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by An-Nu'man ibn Bashir رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Indeed, there is a piece of flesh in the body. If it is sound, the whole body is sound. If it is corrupted, the whole body is corrupted. Truly, it is the heart.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 52.\nImam Muslim, Sahih, Hadith No. 1599."
+    },
+    {
+      "id": "heart_pur_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nEvery action begins in the heart. If the heart is filled with faith and God-consciousness, a person naturally inclines toward righteousness. If the heart is diseased, then a person's speech, actions, and character gradually become corrupted. For this reason, reforming the heart must always come before reforming outward behavior. ________________________________________"
+    },
+    {
+      "id": "heart_pur_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurayrah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Indeed, Allah does not look at your bodies or your appearance, but He looks at your hearts and your deeds.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2564."
+    },
+    {
+      "id": "heart_pur_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nPeople usually judge others by their outward appearance. Allah, however, first looks at the condition of the heart. Therefore, the true beauty of a Muslim lies first and foremost in the purity of his heart, not merely in his appearance or eloquent speech."
+    },
+    {
+      "id": "heart_pur_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "heart_pur_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Hudhayfah ibn al-Yaman رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Trials will be presented to the hearts one after another, just as the reeds of a woven mat are intertwined. Any heart that accepts them will receive a black spot upon it. Any heart that rejects them will receive a white spot. Eventually, hearts will become of two kinds: one white like a smooth stone, which no trial can harm as long as the heavens and the earth remain; and the other black and overturned like an upside-down vessel, recognizing neither what is right nor rejecting what is wrong except that which agrees with its desires.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 144."
+    },
+    {
+      "id": "heart_pur_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nEvery sin leaves a mark upon the heart. If a person rejects temptation, repents to Allah, and turns away from sin, his heart becomes purer and stronger. But if he repeatedly accepts sins without repentance, his heart gradually darkens until it can no longer distinguish truth from falsehood. For this reason, purifying the heart is a daily necessity for every Muslim. ________________________________________"
+    },
+    {
+      "id": "heart_pur_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurayrah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"When a believer commits a sin, a black spot appears on his heart. If he abandons the sin, seeks Allah's forgiveness, and repents, his heart is polished clean. But if he returns to the sin, the spot increases until it covers his entire heart. This is the 'ran' (rust) that Allah mentioned: 'No! Rather, the stain of what they used to earn has covered their hearts.'\"\nNarrated by:\nImam At-Tirmidhi, Sunan, Hadith No. 3334.\nImam Ibn Majah, Sunan, Hadith No. 4244.\nThe hadith was authenticated by a number of scholars, including Shaykh Al-Albani."
+    },
+    {
+      "id": "heart_pur_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nNo sin disappears without leaving an effect. Every sin either darkens the heart or, through sincere repentance, becomes a reason for its purification. Therefore, the heart should be purified continuously, not only when a person feels spiritually weak. ________________________________________"
+    },
+    {
+      "id": "heart_pur_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "heart_pur_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "heart_pur_scholars_2",
+      "type": "quote",
+      "text": "\"The heart suffers from two diseases: the disease of desires and the disease of doubts. If they take control of a person, they destroy the heart just as illness destroys the body.\""
+    },
+    {
+      "id": "heart_pur_scholars_3",
+      "type": "importantNote",
+      "text": "Source: Ighathat al-Lahfan."
+    },
+    {
+      "id": "heart_pur_scholars_4",
+      "type": "mainText",
+      "text": "With these words, Imam Ibn al-Qayyim explained that the heart can become sick just as the body becomes sick."
+    },
+    {
+      "id": "heart_pur_scholars_5",
+      "type": "mainText",
+      "text": "However, the diseases of the heart are even more dangerous because a person may not notice them until they begin to weaken his faith."
+    },
+    {
+      "id": "heart_pur_scholars_6",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "heart_pur_scholars_7",
+      "type": "mainText",
+      "text": "Imam Ibn Rajab al-Hanbali رحمه الله wrote:"
+    },
+    {
+      "id": "heart_pur_scholars_8",
+      "type": "quote",
+      "text": "\"The foundation of all righteousness lies in correcting the heart. If the heart becomes righteous, all the limbs become righteous as well.\""
+    },
+    {
+      "id": "heart_pur_scholars_9",
+      "type": "importantNote",
+      "text": "Source: Jami' al-'Ulum wa al-Hikam."
+    },
+    {
+      "id": "heart_pur_scholars_10",
+      "type": "mainText",
+      "text": "For this reason, the great scholars always began a person's spiritual development with the purification of the heart before focusing on outward actions."
+    },
+    {
+      "id": "heart_pur_scholars_11",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "heart_pur_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "heart_pur_simple_1",
+      "type": "mainText",
+      "text": "In Arabic, the purification of the soul and the heart is called tazkiyah (التزكية)."
+    },
+    {
+      "id": "heart_pur_simple_2",
+      "type": "mainText",
+      "text": "The word comes from the Arabic root ز ك و, which carries the meanings of:"
+    },
+    {
+      "id": "heart_pur_simple_3",
+      "type": "mainText",
+      "text": "purification;"
+    },
+    {
+      "id": "heart_pur_simple_4",
+      "type": "mainText",
+      "text": "growth;"
+    },
+    {
+      "id": "heart_pur_simple_5",
+      "type": "mainText",
+      "text": "development;"
+    },
+    {
+      "id": "heart_pur_simple_6",
+      "type": "mainText",
+      "text": "blessing."
+    },
+    {
+      "id": "heart_pur_simple_7",
+      "type": "mainText",
+      "text": "Therefore, tazkiyah is not merely abandoning sins."
+    },
+    {
+      "id": "heart_pur_simple_8",
+      "type": "mainText",
+      "text": "Rather, it is the continual process of removing everything from the heart that distances a person from Allah and filling it with everything that brings him closer to Him."
+    },
+    {
+      "id": "heart_pur_simple_9",
+      "type": "mainText",
+      "text": "Purifying the heart includes removing:"
+    },
+    {
+      "id": "heart_pur_simple_10",
+      "type": "mainText",
+      "text": "arrogance;"
+    },
+    {
+      "id": "heart_pur_simple_11",
+      "type": "mainText",
+      "text": "envy;"
+    },
+    {
+      "id": "heart_pur_simple_12",
+      "type": "mainText",
+      "text": "hatred;"
+    },
+    {
+      "id": "heart_pur_simple_13",
+      "type": "mainText",
+      "text": "hypocrisy;"
+    },
+    {
+      "id": "heart_pur_simple_14",
+      "type": "mainText",
+      "text": "excessive attachment to worldly life;"
+    },
+    {
+      "id": "heart_pur_simple_15",
+      "type": "mainText",
+      "text": "and cultivating:"
+    },
+    {
+      "id": "heart_pur_simple_16",
+      "type": "mainText",
+      "text": "sincerity;"
+    },
+    {
+      "id": "heart_pur_simple_17",
+      "type": "mainText",
+      "text": "God-consciousness (taqwa);"
+    },
+    {
+      "id": "heart_pur_simple_18",
+      "type": "mainText",
+      "text": "patience;"
+    },
+    {
+      "id": "heart_pur_simple_19",
+      "type": "mainText",
+      "text": "gratitude;"
+    },
+    {
+      "id": "heart_pur_simple_20",
+      "type": "mainText",
+      "text": "love for Allah;"
+    },
+    {
+      "id": "heart_pur_simple_21",
+      "type": "mainText",
+      "text": "trust in Allah (tawakkul)."
+    },
+    {
+      "id": "heart_pur_simple_22",
+      "type": "mainText",
+      "text": "For this reason, purifying the heart is a lifelong journey."
+    },
+    {
+      "id": "heart_pur_simple_23",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "heart_pur_simple_24",
+      "type": "mainText",
+      "text": "Imagine a mirror."
+    },
+    {
+      "id": "heart_pur_simple_25",
+      "type": "mainText",
+      "text": "When it is clean, you can clearly see your reflection."
+    },
+    {
+      "id": "heart_pur_simple_26",
+      "type": "mainText",
+      "text": "But when it becomes covered with dust, dirt, and stains, the reflection grows increasingly unclear."
+    },
+    {
+      "id": "heart_pur_simple_27",
+      "type": "mainText",
+      "text": "The mirror itself has not changed."
+    },
+    {
+      "id": "heart_pur_simple_28",
+      "type": "mainText",
+      "text": "It simply needs to be cleaned."
+    },
+    {
+      "id": "heart_pur_simple_29",
+      "type": "mainText",
+      "text": "The same is true of the heart."
+    },
+    {
+      "id": "heart_pur_simple_30",
+      "type": "mainText",
+      "text": "Every sin is like another layer of dust."
+    },
+    {
+      "id": "heart_pur_simple_31",
+      "type": "mainText",
+      "text": "Every act of hatred, envy, arrogance, or hypocrisy leaves a mark upon it."
+    },
+    {
+      "id": "heart_pur_simple_32",
+      "type": "mainText",
+      "text": "If a person continually cleanses his heart through repentance, remembrance of Allah, and righteous deeds, it becomes clear again and is able to recognize the truth."
+    },
+    {
+      "id": "heart_pur_simple_33",
+      "type": "mainText",
+      "text": "But if the heart is neglected, it gradually loses the sweetness of worship, and sin begins to feel normal."
+    },
+    {
+      "id": "heart_pur_simple_34",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "heart_pur_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "heart_pur_life_examples",
+      "type": "list",
+      "items": [
+        "When it is clean, you can clearly see your reflection.",
+        "But when it becomes covered with dust, dirt, and stains, the reflection grows increasingly unclear.",
+        "Every act of hatred, envy, arrogance, or hypocrisy leaves a mark upon it."
+      ]
+    },
+    {
+      "id": "heart_pur_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "heart_pur_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"As long as my outward appearance is good, that is enough.\" No. Islam requires a believer to reform both outward actions and the inner condition of the heart. ________________________________________"
+    },
+    {
+      "id": "heart_pur_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"The more knowledge a person has, the purer his heart must be.\" No. Knowledge alone is not proof of a pure heart. History contains many examples of knowledgeable people who were destroyed by arrogance or hypocrisy. ________________________________________"
+    },
+    {
+      "id": "heart_pur_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"Purifying the heart is only for Sufis.\" No. Purifying the heart is an obligation upon every Muslim. The Qur'an, the authentic Sunnah, and the scholars of Ahl as-Sunnah have all emphasized this responsibility. ________________________________________"
+    },
+    {
+      "id": "heart_pur_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"If the heart has become corrupted, it is too late to change.\" No. As long as a person is alive and the door of repentance remains open, Allah accepts sincere repentance and purifies the heart of His servant. ________________________________________"
+    },
+    {
+      "id": "heart_pur_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "heart_pur_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Which diseases of the heart do I notice within myself?",
+        "What most often distances me from Allah?",
+        "When was the last time I sincerely repented to Allah?",
+        "Which sins do I still try to justify?",
+        "What can I do today to make my heart purer?",
+        "________________________________________"
+      ]
+    },
+    {
+      "id": "heart_pur_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "heart_pur_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "After the 'Isha prayer, spend five minutes examining yourself and ask: \"What brought my heart closer to Allah today, and what pushed it away from Him?\"",
+        "Every day make the following sincere supplication: \"O Allah, purify my heart from hypocrisy, envy, arrogance, and everything that You dislike.\"",
+        "Every evening, write in the app one disease of the heart that you struggled against during the day and one righteous deed that brought you closer to Allah. ________________________________________"
+      ]
+    },
+    {
+      "id": "heart_pur_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "heart_pur_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "The heart is the source of all human words and actions.",
+        "A pure heart is the greatest treasure of a believer.",
+        "Every sin leaves a mark upon the heart unless a person repents.",
+        "Repentance, remembrance of Allah, the Qur'an, and righteous deeds purify the heart.",
+        "Reforming the heart must come before reforming outward behavior.",
+        "The purer the heart becomes, the closer a person draws to Allah, and the easier it becomes to worship Him with sincerity and love."
+      ]
+    }
+  ]
+}

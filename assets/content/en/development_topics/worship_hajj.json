@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_hajj",
+  "title": "Hajj and Its Central Meanings",
+  "subtitle": "Hajj is obligatory pilgrimage to Allah’s House for those meeting the conditions of ability. Allah states its obligation upon those able to undertake the journey (Ali ‘Imran 3:97) and prohibits obscenity, sin, and dispute during Hajj (Al-Baqarah 2:197).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_hajj_1",
+      "type": "introduction",
+      "text": "Hajj is obligatory pilgrimage to Allah’s House for those meeting the conditions of ability. Allah states its obligation upon those able to undertake the journey (Ali ‘Imran 3:97) and prohibits obscenity, sin, and dispute during Hajj (Al-Baqarah 2:197)."
+    },
+    {
+      "id": "worship_hajj_2",
+      "type": "mainText",
+      "text": "Ihram teaches humility, talbiyah answers Allah’s call, tawaf centres worship upon His command, and ‘Arafah teaches supplication and remembrance of the Hereafter. These educational meanings do not replace precise ritual law. Health, safety, debt, dependants, lawful travel, mahram, disability, and proxy Hajj all require qualified Hanafi and professional review."
+    }
+  ]
+}

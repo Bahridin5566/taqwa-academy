@@ -1,0 +1,600 @@
+{
+  "lessonId": "topic_faith_prophets",
+  "title": "Payg‘ambarlar va rasullarga iymon",
+  "subtitle": "Payg‘ambarlar va rasullarga iymon — iymonning olti ruknidan biri: Alloh eng yaxshi bandalarini vahy yetkazish uchun tanlaganiga ishonch va Muhammad ﷺ oxirgi payg‘ambar.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:285; Al-Ahzab 33:40",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Muslim 8; Al-Bukhari 3443; Muslim 2365",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_prophets_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "faith_prophets_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "faith_prophets_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam Allohga imon keltirgan, namoz o‘qiydi va o‘zini musulmon deb biladi."
+    },
+    {
+      "id": "faith_prophets_why_3",
+      "type": "introduction",
+      "text": "Ammo u Allohning payg‘ambarlari va rasullari haqida juda kam biladi."
+    },
+    {
+      "id": "faith_prophets_why_4",
+      "type": "introduction",
+      "text": "U nima uchun Alloh aynan ularni O‘z vahyini yetkazish uchun tanlagani haqida o‘ylamaydi."
+    },
+    {
+      "id": "faith_prophets_why_5",
+      "type": "introduction",
+      "text": "Shuning uchun haqiqiy mo‘min qanday bo‘lishi kerakligini tushunishi qiyin bo‘ladi."
+    },
+    {
+      "id": "faith_prophets_why_6",
+      "type": "introduction",
+      "text": "Hayot sinovlariga duch kelganida esa, kimdan o‘rnak olishni bilmaydi."
+    },
+    {
+      "id": "faith_prophets_why_7",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning din haqidagi bilimi yuzaki bo‘lib qoladi."
+    },
+    {
+      "id": "faith_prophets_why_8",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham Allohga ibodat qiladi."
+    },
+    {
+      "id": "faith_prophets_why_9",
+      "type": "introduction",
+      "text": "Ammo u Alloh O‘z rahmati bilan insoniyatni hech qachon yo‘lboshchisiz qoldirmaganini biladi."
+    },
+    {
+      "id": "faith_prophets_why_10",
+      "type": "introduction",
+      "text": "U payg‘ambarlar va rasullarning hayotini o‘rganadi."
+    },
+    {
+      "id": "faith_prophets_why_11",
+      "type": "introduction",
+      "text": "U Nuh alayhissalomning sabrini, Ibrohim alayhissalomning ixlosini, Muso alayhissalomning matonatini, Iso alayhissalomning rahm-shafqatini va Muhammad ﷺning mukammal axloqlarini biladi."
+    },
+    {
+      "id": "faith_prophets_why_12",
+      "type": "introduction",
+      "text": "Payg‘ambarlarning har bir qissasi uning uchun hayot darsiga aylanadi."
+    },
+    {
+      "id": "faith_prophets_why_13",
+      "type": "introduction",
+      "text": "Sinov paytida ularning sabrini eslaydi."
+    },
+    {
+      "id": "faith_prophets_why_14",
+      "type": "introduction",
+      "text": "Ibodat paytida ularning ixlosini yodga oladi."
+    },
+    {
+      "id": "faith_prophets_why_15",
+      "type": "introduction",
+      "text": "Yaxshilikka da'vat qilayotganda ularning hikmatini o‘ziga namuna qiladi."
+    },
+    {
+      "id": "faith_prophets_why_16",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning imoni chuqurlashadi, axloqi go‘zallashadi va Alloh bilan aloqasi mustahkamlanadi."
+    },
+    {
+      "id": "faith_prophets_why_17",
+      "type": "introduction",
+      "text": "Bu ikki kishidan qaysi biri Allohning roziligiga eltuvchi yo‘lni yaxshiroq tushunadi?"
+    },
+    {
+      "id": "faith_prophets_why_18",
+      "type": "introduction",
+      "text": "Qaysi birining imoni mustahkamroq bo‘ladi?"
+    },
+    {
+      "id": "faith_prophets_why_19",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "faith_prophets_why_20",
+      "type": "introduction",
+      "text": "Payg‘ambarlar va rasullarga imon imonning olti ruknidan biri bo‘lib, Alloh insoniyatni O‘zining eng yaxshi bandalari orqali hidoyat qilganini eslatadi."
+    },
+    {
+      "id": "faith_prophets_why_21",
+      "type": "introduction",
+      "text": "Alloh payg‘ambarlarni odamlarning tanlovi bilan emas, balki O‘z hikmati bilan tanlagan."
+    },
+    {
+      "id": "faith_prophets_why_22",
+      "type": "introduction",
+      "text": "U O‘z vahyini insoniyatga yetkazish uchun eng munosib insonlarni tanladi."
+    },
+    {
+      "id": "faith_prophets_why_23",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar bir xil da'vat bilan kelganlar:"
+    },
+    {
+      "id": "faith_prophets_why_24",
+      "type": "introduction",
+      "text": "faqat Allohga ibodat qilish;"
+    },
+    {
+      "id": "faith_prophets_why_25",
+      "type": "introduction",
+      "text": "shirkni tark etish;"
+    },
+    {
+      "id": "faith_prophets_why_26",
+      "type": "introduction",
+      "text": "Allohning hukmlariga muvofiq yashash;"
+    },
+    {
+      "id": "faith_prophets_why_27",
+      "type": "introduction",
+      "text": "Oxirat hayotiga tayyorlanish."
+    },
+    {
+      "id": "faith_prophets_why_28",
+      "type": "introduction",
+      "text": "Zamon va ayrim shariat hukmlaridagi farqlarga qaramay, ularning da'vatining asosi doimo bir xil bo‘lgan."
+    },
+    {
+      "id": "faith_prophets_why_29",
+      "type": "introduction",
+      "text": "Oxirgi payg‘ambar va rasul Muhammad ﷺdir."
+    },
+    {
+      "id": "faith_prophets_why_30",
+      "type": "introduction",
+      "text": "Undan keyin na yangi payg‘ambar, na yangi vahiy keladi."
+    },
+    {
+      "id": "faith_prophets_why_31",
+      "type": "introduction",
+      "text": "Shuning uchun har bir musulmon Allohning barcha payg‘ambarlariga hech birini istisno qilmasdan imon keltirishi shart."
+    },
+    {
+      "id": "faith_prophets_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun payg‘ambarlarga imon imonning ajralmas qismi ekanini;",
+        "payg‘ambarlar oddiy odamlardan nimasi bilan farq qilishini;",
+        "payg‘ambar va rasul o‘rtasidagi farq nimadan iboratligini;",
+        "Qur'on va Sunnat payg‘ambarlar haqida nima deyishini;",
+        "payg‘ambarlarning hayoti musulmonning kundalik hayotiga qanday yordam berishini."
+      ]
+    },
+    {
+      "id": "faith_prophets_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_prophets_main_1",
+      "type": "mainText",
+      "text": "Payg‘ambarlar va rasullarga imon — bu Alloh insoniyat orasidan eng yaxshi kishilarni tanlab, ularga odamlarni hidoyat qilish uchun vahiy berganiga, ularning barchasi rostgo‘y, ishonchli bo‘lganiga, Allohning risolasini to‘liq yetkazganiga va Muhammad ﷺ Allohning oxirgi payg‘ambari va rasuli ekaniga qat'iy ishonishdir."
+    },
+    {
+      "id": "faith_prophets_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "faith_prophets_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Payg‘ambar Parvardigoridan unga nozil qilingan narsaga imon keltirdi, mo‘minlar ham. Ularning barchasi Allohga, Uning farishtalariga, Kitoblariga va payg‘ambarlariga imon keltirdilar...\"\n\"Al-Baqara\" surasi, 2:285."
+    },
+    {
+      "id": "faith_prophets_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAllohning barcha payg‘ambarlari va rasullariga imon keltirish imonning majburiy qismidir."
+    },
+    {
+      "id": "faith_prophets_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Biz Uning payg‘ambarlari orasida farq qilmaymiz.\"\n\"Al-Baqara\" surasi, 2:285."
+    },
+    {
+      "id": "faith_prophets_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMusulmon Allohning barcha payg‘ambarlari va rasullariga imon keltirishi va ularning birortasini inkor qilmasligi shart."
+    },
+    {
+      "id": "faith_prophets_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Muhammad sizlarning erkaklaringizdan birortasining otasi emas. Balki u Allohning Rasuli va payg‘ambarlarning oxirgisidir.\"\n\"Al-Ahzob\" surasi, 33:40."
+    },
+    {
+      "id": "faith_prophets_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMuhammad ﷺdan keyin yangi payg‘ambar kelmaydi. U zot bilan payg‘ambarlik nihoyasiga yetgan."
+    },
+    {
+      "id": "faith_prophets_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "faith_prophets_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Xattob رضي الله عنه rivoyat qiladilar:\nJibril haqidagi mashhur hadisda Rasululloh ﷺ dedilar:\n\"Imon — bu Allohga, Uning farishtalariga, Kitoblariga, payg‘ambarlariga, Oxirat kuniga va taqdirning yaxshisi ham, yomoni ham Allohdan ekaniga imon keltirishdir.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №8."
+    },
+    {
+      "id": "faith_prophets_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nPayg‘ambarlar va rasullarga imon imonning olti asosiy ruknidan biridir."
+    },
+    {
+      "id": "faith_prophets_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Men Maryamning o‘g‘li Isoga bu dunyoda ham, Oxiratda ham eng yaqinman. Payg‘ambarlar otalari bir, onalari boshqa bo‘lgan aka-ukalardir. Ularning dini esa bitta.\"\nRivoyat qilganlar:\nImom Al-Buxoriy, \"Sahih\", hadis №3443.\nImom Muslim, \"Sahih\", hadis №2365."
+    },
+    {
+      "id": "faith_prophets_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nBarcha payg‘ambarlar da'vatlarining asosida bir xil aqida bo‘lgan — ular odamlarni faqat yagona Allohga ibodat qilishga chaqirganlar, garchi ayrim shariat hukmlari o‘zaro farq qilgan bo‘lsa ham."
+    },
+    {
+      "id": "faith_prophets_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "faith_prophets_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Biz Allohning payg‘ambarlari orasida farq qilmas edik va ularning barchasi Parvardigorlaridan olib kelgan narsalarga imon keltirar edik.\"\nManba:\nBu sahobalarning tushunchasi Qur'on oyatlariga asoslangan bo‘lib, tafsir va aqida kitoblarida keltirilgan."
+    },
+    {
+      "id": "faith_prophets_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar barcha payg‘ambarlarni birdek hurmat qilganlar. Ular ularning birortasini inkor qilmaganlar va barchasi Alloh tomonidan bitta maqsad bilan yuborilganini — odamlarni faqat yagona Allohga ibodat qilishga da'vat etish uchun yuborilganini tushunganlar."
+    },
+    {
+      "id": "faith_prophets_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abu Abdurrahmon As-Sulamiy رحمه الله aytganlar:\n\"Rasululloh ﷺning sahobalari nafaqat ilmni o‘rganar, balki har bir ishlarida Payg‘ambar ﷺga ergashar edilar.\"\nManba:\nBu mazmun sahobalarning tarbiyasi va ularning Rasululloh ﷺ Sunnatlariga bo‘lgan munosabati haqida keltirilgan rivoyatlarda uchraydi."
+    },
+    {
+      "id": "faith_prophets_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar uchun payg‘ambarlar shunchaki tarixiy shaxslar emas edilar. Ular imon, ibodat, go‘zal axloq, sabr va haqiqatga da'vat borasida eng mukammal namuna edilar."
+    },
+    {
+      "id": "faith_prophets_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "faith_prophets_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn Taymiyya رحمه الله yozganlar:"
+    },
+    {
+      "id": "faith_prophets_scholars_2",
+      "type": "quote",
+      "text": "\"Payg‘ambarlar insonlar orasidagi Allohning eng afzal maxluqlaridir. Alloh ular orqali O‘z hidoyatini odamlarga yetkazdi.\""
+    },
+    {
+      "id": "faith_prophets_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Majmu' al-Fatava\".*"
+    },
+    {
+      "id": "faith_prophets_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar insoniyat haqiqatni va najot yo‘lini aynan payg‘ambarlar orqali taniganini ko‘rsatadi."
+    },
+    {
+      "id": "faith_prophets_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "faith_prophets_scholars_6",
+      "type": "quote",
+      "text": "\"Bu dunyo va Oxirat saodatiga olib boradigan yo‘l faqat Allohning rasullari olib kelgan hidoyatga ergashishdadir.\""
+    },
+    {
+      "id": "faith_prophets_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Miftah Dar as-Sa'adah\".*"
+    },
+    {
+      "id": "faith_prophets_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar haqiqiy baxt faqat payg‘ambarlar ko‘rsatgan yo‘lga ergashish orqali topilishini eslatadi."
+    },
+    {
+      "id": "faith_prophets_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "faith_prophets_simple_1",
+      "type": "mainText",
+      "text": "Payg‘ambarlar va rasullar Allohning tanlangan bandalaridir."
+    },
+    {
+      "id": "faith_prophets_simple_2",
+      "type": "mainText",
+      "text": "Alloh ularga O‘z hidoyatini odamlarga yetkazish vazifasini topshirgan."
+    },
+    {
+      "id": "faith_prophets_simple_3",
+      "type": "mainText",
+      "text": "Ular farishtalar emas, inson edilar."
+    },
+    {
+      "id": "faith_prophets_simple_4",
+      "type": "mainText",
+      "text": "Ular ovqat yeganlar, uxlaganlar, mehnat qilganlar, oila qurganlar va hayotdagi qiyinchiliklarga duch kelganlar."
+    },
+    {
+      "id": "faith_prophets_simple_5",
+      "type": "mainText",
+      "text": "Ammo Alloh ularni vahiy bilan sharaflagan va O‘z risolasini yetkazishda asragan."
+    },
+    {
+      "id": "faith_prophets_simple_6",
+      "type": "mainText",
+      "text": "Barcha payg‘ambarlar yuksak axloqqa ega bo‘lganlar."
+    },
+    {
+      "id": "faith_prophets_simple_7",
+      "type": "mainText",
+      "text": "Ular:"
+    },
+    {
+      "id": "faith_prophets_simple_8",
+      "type": "mainText",
+      "text": "rostgo‘y edilar;"
+    },
+    {
+      "id": "faith_prophets_simple_9",
+      "type": "mainText",
+      "text": "ishonchli edilar;"
+    },
+    {
+      "id": "faith_prophets_simple_10",
+      "type": "mainText",
+      "text": "sabrli edilar;"
+    },
+    {
+      "id": "faith_prophets_simple_11",
+      "type": "mainText",
+      "text": "dono edilar;"
+    },
+    {
+      "id": "faith_prophets_simple_12",
+      "type": "mainText",
+      "text": "taqvodor edilar;"
+    },
+    {
+      "id": "faith_prophets_simple_13",
+      "type": "mainText",
+      "text": "Allohga to‘liq itoat qilardilar."
+    },
+    {
+      "id": "faith_prophets_simple_14",
+      "type": "mainText",
+      "text": "Musulmon barcha payg‘ambarlarni sevadi va hurmat qiladi."
+    },
+    {
+      "id": "faith_prophets_simple_15",
+      "type": "mainText",
+      "text": "U ularning birortasini inkor qilmaydi."
+    },
+    {
+      "id": "faith_prophets_simple_16",
+      "type": "mainText",
+      "text": "U barchalari haqiqatni gapirganlariga va o‘z vazifalarini to‘liq bajarganlariga ishonadi."
+    },
+    {
+      "id": "faith_prophets_simple_17",
+      "type": "mainText",
+      "text": "Eng mashhur payg‘ambarlar:"
+    },
+    {
+      "id": "faith_prophets_simple_18",
+      "type": "mainText",
+      "text": "Odam alayhissalom — birinchi inson va birinchi payg‘ambar;"
+    },
+    {
+      "id": "faith_prophets_simple_19",
+      "type": "mainText",
+      "text": "Nuh alayhissalom — o‘z qavmiga yuborilgan birinchi rasul;"
+    },
+    {
+      "id": "faith_prophets_simple_20",
+      "type": "mainText",
+      "text": "Ibrohim alayhissalom — Allohning do‘sti (Xalilulloh);"
+    },
+    {
+      "id": "faith_prophets_simple_21",
+      "type": "mainText",
+      "text": "Muso alayhissalom — Tavrot nozil qilingan payg‘ambar;"
+    },
+    {
+      "id": "faith_prophets_simple_22",
+      "type": "mainText",
+      "text": "Iso alayhissalom — Injil nozil qilingan payg‘ambar;"
+    },
+    {
+      "id": "faith_prophets_simple_23",
+      "type": "mainText",
+      "text": "Muhammad ﷺ — butun insoniyat uchun yuborilgan oxirgi payg‘ambar va rasul."
+    },
+    {
+      "id": "faith_prophets_simple_24",
+      "type": "mainText",
+      "text": "Ularning barchasi odamlarni faqat yagona Allohga ibodat qilishga da'vat qilganlar."
+    },
+    {
+      "id": "faith_prophets_simple_25",
+      "type": "mainText",
+      "text": "Katta bir kompaniyani tasavvur qiling."
+    },
+    {
+      "id": "faith_prophets_simple_26",
+      "type": "mainText",
+      "text": "Kompaniya egasi barcha xodimlar ishni to‘g‘ri bajarishini xohlaydi."
+    },
+    {
+      "id": "faith_prophets_simple_27",
+      "type": "mainText",
+      "text": "Shuning uchun u o‘z talablarini yaxshi biladigan tajribali rahbarlarni tayinlaydi va ular boshqa xodimlarni o‘rgatadilar."
+    },
+    {
+      "id": "faith_prophets_simple_28",
+      "type": "mainText",
+      "text": "Agar bu rahbarlar bo‘lmaganida, har kim o‘zicha ish tutgan bo‘lar edi va ko‘plab xatolar yuzaga kelardi."
+    },
+    {
+      "id": "faith_prophets_simple_29",
+      "type": "mainText",
+      "text": "Xuddi shuningdek, Alloh insoniyatni payg‘ambarlar orqali hidoyat qildi."
+    },
+    {
+      "id": "faith_prophets_simple_30",
+      "type": "mainText",
+      "text": "Ular dinni o‘zlaridan to‘qib chiqarmadilar."
+    },
+    {
+      "id": "faith_prophets_simple_31",
+      "type": "mainText",
+      "text": "Ular faqat Alloh vahiy qilgan narsani odamlarga yetkazdilar va o‘z hayotlari bilan qanday yashash kerakligini ko‘rsatdilar."
+    },
+    {
+      "id": "faith_prophets_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "faith_prophets_life_examples",
+      "type": "list",
+      "items": [
+        "Kompaniya egasi barcha xodimlar ishni to‘g‘ri bajarishini xohlaydi.",
+        "Shuning uchun u o‘z talablarini yaxshi biladigan tajribali rahbarlarni tayinlaydi va ular boshqa xodimlarni o‘rgatadilar.",
+        "Agar bu rahbarlar bo‘lmaganida, har kim o‘zicha ish tutgan bo‘lar edi va ko‘plab xatolar yuzaga kelardi."
+      ]
+    },
+    {
+      "id": "faith_prophets_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "faith_prophets_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Faqat ayrim payg‘ambarlarga imon keltirish kifoya.\" Musulmon Allohning barcha payg‘ambarlari va rasullariga imon keltirishi shart. Ularning bittasini ham inkor qilish haqiqiy imonga zid hisoblanadi."
+    },
+    {
+      "id": "faith_prophets_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Payg‘ambarlar ilohiy tabiatga ega bo‘lganlar.\" Payg‘ambarlar inson edilar. Ular ilohiy sifatlarga ega emas edilar va ibodatga loyiq emaslar. Ibodat faqat Alloh uchundir."
+    },
+    {
+      "id": "faith_prophets_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Muhammad ﷺdan keyin yangi payg‘ambar kelishi mumkin.\" Alloh aniq bayon qilganki, Muhammad ﷺ oxirgi payg‘ambardir. U zot bilan payg‘ambarlik nihoyasiga yetgan."
+    },
+    {
+      "id": "faith_prophets_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Payg‘ambarlar qissalari faqat tarixni o‘rganish uchundir.\" Payg‘ambarlar qissalari ibrat olish, imonni mustahkamlash va go‘zal axloqni tarbiyalash uchun nozil qilingan. Har bir musulmon ulardan saboq olib, uni o‘z hayotida qo‘llashi kerak."
+    },
+    {
+      "id": "faith_prophets_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "faith_prophets_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men Allohning barcha payg‘ambarlarini sevaman va hurmat qilamanmi?",
+        "Ularning hayotini o‘rganib, ulardan o‘rnak olishga harakat qilamanmi?",
+        "Barcha payg‘ambarlar odamlarni faqat yagona Allohga ibodat qilishga chaqirganini doimo eslaymanmi?",
+        "Oxirgi Rasululloh — Muhammad ﷺning sunnatlariga amal qilamanmi?",
+        "Alloh insoniyatni O‘z payg‘ambarlari orqali hidoyat qilgani uchun Unga shukr qilamanmi?"
+      ]
+    },
+    {
+      "id": "faith_prophets_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_prophets_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Bir payg‘ambarning hayotidan bir voqeani o‘qing va undagi bitta go‘zal fazilatni tanlang.",
+        "Shu fazilatni bugundan boshlab o‘z hayotingizda qanday qo‘llashingiz mumkinligi haqida o‘ylang.",
+        "Har kuni kechqurun ilovaga payg‘ambarlarning hayotidan olgan bitta saboqni va shu saboq asosida xulqingizda qilishga qaror qilgan bitta o‘zgarishni yozib boring."
+      ]
+    },
+    {
+      "id": "faith_prophets_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_prophets_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Payg‘ambarlar va rasullarga imon imonning olti ruknidan biridir.",
+        "Barcha payg‘ambarlar Alloh tomonidan Uning vahyini odamlarga yetkazish uchun tanlangan.",
+        "Ularning barchasi odamlarni faqat yagona Allohga ibodat qilishga chaqirgan va Allohning risolasini to‘liq hamda rostgo‘ylik bilan yetkazgan.",
+        "Musulmon barcha payg‘ambarlarga imon keltirishi va ularning birortasini inkor qilmasligi shart.",
+        "Muhammad ﷺ Allohning oxirgi payg‘ambari va rasuli bo‘lib, u zotdan keyin boshqa payg‘ambar kelmaydi.",
+        "Inson payg‘ambarlarning hayotini qanchalik ko‘p o‘rgansa, ularga ergashsa, ularning ixlosi, sabri, rostgo‘yligi va Allohga tavakkalini o‘z hayotida tatbiq etsa, uning imoni shunchalik mustahkam, axloqi shunchalik pok bo‘ladi va u Alloh taoloning roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

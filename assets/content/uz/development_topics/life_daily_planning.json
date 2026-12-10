@@ -1,0 +1,243 @@
+{
+  "lessonId": "topic_life_daily_planning",
+  "title": "Kunni rejalashtirish",
+  "subtitle": "Yaxshi rejalashtirish farz ibodatlarni o‘z vaqtida ado etishga, odamlarga nisbatan mas’uliyatli bo‘lishga, tartibsizlikni kamaytirishga va kunni yanada samarali o‘tkazishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_daily_planning_1",
+      "type": "section",
+      "title": "Kunni rejalashtirish"
+    },
+    {
+      "id": "life_daily_planning_2",
+      "type": "mainText",
+      "text": "Kunni rejalashtirish vaqtni oqilona ishlatishning shariatda joiz vositasidir, u alohida bir ibodat turi emas. U Alloh, oila, odamlar va o‘z oldidagi mas’uliyatlarni bajarishga yordam beradi, shu bilan birga mehnat, ilm va dam olishni ham unutmaslikka xizmat qiladi. Rejaning o‘zi maqsad emas — inson vaqtini nima uchun sarflayotgani muhimdir."
+    },
+    {
+      "id": "life_daily_planning_3",
+      "type": "mainText",
+      "text": "Muammolar inson tartibsiz hayot kechirganida, muhim ishlarni doimo ortga surganida, mas’uliyatlarini unutganida yoki aksincha, kun tartibini doimiy bosim manbaiga aylantirib, har qanday o‘zgarishni muvaffaqiyatsizlik deb bilganda boshlanadi."
+    },
+    {
+      "id": "life_daily_planning_4",
+      "type": "mainText",
+      "text": "Yechim vaqtni oqilona taqsimlash, eng muhim ishlarni ustuvor qilish, ibodatni unutmaslik, haqiqiy imkoniyatlarni hisobga olish va o‘zgarishlarni umidsizliksiz qabul qilishdan iborat."
+    },
+    {
+      "id": "life_daily_planning_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_daily_planning_6",
+      "type": "introduction",
+      "text": "Yaxshi rejalashtirish farz ibodatlarni o‘z vaqtida ado etishga, odamlarga nisbatan mas’uliyatli bo‘lishga, tartibsizlikni kamaytirishga va kunni yanada samarali o‘tkazishga yordam beradi."
+    },
+    {
+      "id": "life_daily_planning_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_daily_planning_8",
+      "type": "mainText",
+      "text": "Mo‘min kunini Allohning roziligi uchun rejalashtiradi, ammo o‘z rejasiga emas, Allohga tavakkul qiladi, qo‘lidan kelgan barcha sa’y-harakatni qiladi va Uning taqdiriga rozi bo‘ladi."
+    },
+    {
+      "id": "life_daily_planning_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_daily_planning_10",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Bir ishingni tugatganingdan so‘ng, boshqa ishga astoydil kirish. Va faqat Parvardigoringga yuzlan.»\n«Ash-Sharh» surasi, 94:7–8.",
+      "_closed": true
+    },
+    {
+      "id": "life_daily_planning_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Albatta, Alloh tavakkul qiluvchilarni sevadi.»\n«Oli Imron» surasi, 3:159.",
+      "_closed": true
+    },
+    {
+      "id": "life_daily_planning_12",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Allohdan qo‘rqing. Albatta, Alloh qilayotgan amallaringizni biluvchidir.»\n«Al-Hashr» surasi, 59:18.",
+      "_closed": true
+    },
+    {
+      "id": "life_daily_planning_13",
+      "type": "mainText",
+      "text": "Bu oyatlar mehnat qilishni, kelajakni o‘ylashni, Alloh oldidagi mas’uliyatni yodda tutishni va sa’y-harakatni tavakkul bilan birlashtirishni o‘rgatadi."
+    },
+    {
+      "id": "life_daily_planning_14",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_daily_planning_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Senga foyda keltiradigan narsaga intil, Allohdan yordam so‘ra va ojizlik qilma.»\nSahih Muslim (2664).",
+      "_closed": true
+    },
+    {
+      "id": "life_daily_planning_16",
+      "type": "hadithEvidence",
+      "text": "Ibn Umar رضي الله عنهما rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Bu dunyoda go‘yo begona yoki musofir kabi bo‘l.»\nSahih al-Buxoriy (6416).",
+      "_closed": true
+    },
+    {
+      "id": "life_daily_planning_17",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_daily_planning_18",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari vaqtning qadriga yetar, ibodatlarni o‘z vaqtida ado etishga, mas’uliyatlarini bajarishga va har bir kunni foydali ishlarga sarflashga intilar, yaxshilikni sababsiz ortga surmas edilar."
+    },
+    {
+      "id": "life_daily_planning_19",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_daily_planning_20",
+      "type": "mainText",
+      "text": "Imom an-Navaviy «Senga foyda keltiradigan narsaga intil...» hadisini sharhlar ekan, foydali sabablarni qo‘llashni Allohga tavakkul bilan birlashtirish zarurligini tushuntirgan. Qarang: «Sharh Sahih Muslim», 2664-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_daily_planning_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy musofir haqidagi hadisni sharhlar ekan, hayot qisqa ekanini va undan oxiratga tayyorgarlik ko‘rish uchun foydalanish lozimligini eslatgan. Qarang: «Fath al-Bari», 6416-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_daily_planning_22",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_daily_planning_23",
+      "type": "mainText",
+      "text": "Farz namozlar, ish, oila, dam olish va muhim ishlar uchun vaqtni oldindan belgilash foydalidir. Biroq hayotda o‘zgarishlar bo‘lishi mumkin va har bir buzilgan reja xato degani emas. Rejalashtirish insonga yordam berishi kerak, unga og‘ir yuk bo‘lib qolmasligi lozim."
+    },
+    {
+      "id": "life_daily_planning_24",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_daily_planning_25",
+      "type": "mainText",
+      "text": "Xodim namozni o‘tkazib yubormaslik uchun vazifalarini oldindan taqsimlaydi. Ota-onalar farzandlariga vaqt ajratadilar. Talaba o‘qish, dam olish va Qur’on tilovatini uyg‘unlashtiradi. Tadbirkor uchrashuvlarni rejalashtirib, kutilmagan holatlar uchun ham vaqt qoldiradi."
+    },
+    {
+      "id": "life_daily_planning_26",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_daily_planning_27",
+      "type": "commonMistake",
+      "text": "Umuman rejasiz yashash."
+    },
+    {
+      "id": "life_daily_planning_28",
+      "type": "commonMistake",
+      "text": "Kun tartibini Alloh oldidagi mas’uliyatlardan ustun qo‘yish."
+    },
+    {
+      "id": "life_daily_planning_29",
+      "type": "commonMistake",
+      "text": "Kunni bajarib bo‘lmaydigan vazifalar bilan ortiqcha to‘ldirish."
+    },
+    {
+      "id": "life_daily_planning_30",
+      "type": "commonMistake",
+      "text": "Har bir reja o‘zgarganida umidsizlikka tushish."
+    },
+    {
+      "id": "life_daily_planning_31",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_daily_planning_32",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_daily_planning_33",
+      "type": "section",
+      "title": "Farz ibodatlar uchun vaqtim bormi?"
+    },
+    {
+      "id": "life_daily_planning_34",
+      "type": "section",
+      "title": "Rejam mas’uliyatlarimni yaxshiroq bajarishga yordam beradimi?"
+    },
+    {
+      "id": "life_daily_planning_35",
+      "type": "section",
+      "title": "Kutilmagan holatlar uchun vaqt qoldiramanmi?"
+    },
+    {
+      "id": "life_daily_planning_36",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_daily_planning_37",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Kechqurun ertangi kun uchun sodda reja tuzing.",
+        "Avvalo unga farz namozlar va eng muhim mas’uliyatlarni kiriting.",
+        "Oila, foydali ilm va dam olish uchun vaqt ajrating.",
+        "Har oqshom o‘zingizni ayblamasdan, nimani yaxshilay olganingizni baholab chiqing."
+      ]
+    },
+    {
+      "id": "life_daily_planning_38",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_daily_planning_39",
+      "type": "mainText",
+      "text": "Kunni rejalashtirish vaqtni oqilona ishlatishning shariatda joiz vositasidir, u o‘z-o‘zicha maqsad emas. Mo‘min sa’y-harakat, mas’uliyat va Allohga tavakkulni birlashtiradi hamda U va odamlar oldidagi burchlarini ado etishga intilib, ibodat, oila, mehnat va dam olish o‘rtasidagi muvozanatni saqlaydi."
+    }
+  ]
+}

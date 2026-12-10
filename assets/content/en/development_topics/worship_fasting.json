@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_fasting",
+  "title": "Fasting and Its Spiritual Meaning",
+  "subtitle": "Allah prescribed fasting so believers may develop taqwa (Al-Baqarah 2:183). Fasting trains a person to leave even lawful things at an appointed time for Allah and thereby become more able to avoid what is prohibited.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_fasting_1",
+      "type": "introduction",
+      "text": "Allah prescribed fasting so believers may develop taqwa (Al-Baqarah 2:183). Fasting trains a person to leave even lawful things at an appointed time for Allah and thereby become more able to avoid what is prohibited."
+    },
+    {
+      "id": "worship_fasting_2",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ warned about fasting without leaving false speech and conduct (Sahih al-Bukhari, no. 1903). Fasting should educate speech, patience, mercy, and gratitude. Illness, travel, pregnancy, and other conditions require Hanafi and medical review."
+    }
+  ]
+}

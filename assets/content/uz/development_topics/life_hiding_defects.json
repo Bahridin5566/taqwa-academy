@@ -1,0 +1,502 @@
+{
+  "lessonId": "topic_life_hiding_defects",
+  "title": "Tovarning nuqsonini yashirish",
+  "subtitle": "Savdo ishonch asosida quriladi. Xaridor qaror qabul qilishda tovar tavsifi, sotuvchining so‘zlari, fotosuratlar, hujjatlar va mavjud ma’lumotlarga tayanadi. Shu sababli sotuvchi nafaqat ochiq yolg‘on gapirmaslik, balki o‘ziga ma’lum bo‘lgan muhim nuqsonlarni ataylab yashirmaslik uchun ham javobgardir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_hiding_defects_1",
+      "type": "section",
+      "title": "Tovarning nuqsonini yashirish"
+    },
+    {
+      "id": "life_hiding_defects_2",
+      "type": "mainText",
+      "text": "Savdo ishonch asosida quriladi. Xaridor qaror qabul qilishda tovar tavsifi, sotuvchining so‘zlari, fotosuratlar, hujjatlar va mavjud ma’lumotlarga tayanadi. Shu sababli sotuvchi nafaqat ochiq yolg‘on gapirmaslik, balki o‘ziga ma’lum bo‘lgan muhim nuqsonlarni ataylab yashirmaslik uchun ham javobgardir."
+    },
+    {
+      "id": "life_hiding_defects_3",
+      "type": "mainText",
+      "text": "Muammo sotuvchi tovarning narxi, xavfsizligi, sifati, xizmat muddati yoki yaroqliligiga ta’sir qilishi mumkin bo‘lgan nuqsonni bilsa-yu, xaridor hech narsani sezmaydi degan umidda bu haqda sukut saqlaganida yuzaga keladi. Ba’zan tovar faqat foydali tomondan ko‘rsatiladi, shikastlangan joy yopib qo‘yiladi, nosozlik vaqtincha niqoblanadi yoki yolg‘on tasavvur uyg‘otadigan ikki ma’noli tavsifdan foydalaniladi."
+    },
+    {
+      "id": "life_hiding_defects_4",
+      "type": "mainText",
+      "text": "Bunday xatti-harakat sotuvchi yashirin muammoni haqiqatan ham bilmagan holatdan farq qiladi. Islom ongli ravishda aldash bilan bilmasdan qolishni bir-biridan ajratadi. Biroq ilgari noma’lum bo‘lgan nuqson savdodan keyin aniqlansa, inson halol yo‘l tutishi, haqiqatni aytishi va masalani shartnoma, tomonlarning qonuniy huquqlari hamda amaldagi qoidalar doirasida adolat bilan hal qilishi kerak."
+    },
+    {
+      "id": "life_hiding_defects_5",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim"
+    },
+    {
+      "id": "life_hiding_defects_6",
+      "type": "mainText",
+      "text": "Ba’zilar sotuvchi faqat xaridorning bevosita savollariga javob berishi shart, deb hisoblaydi. Agar xaridor muayyan nuqson haqida so‘ramagan bo‘lsa, ular bu haqda sukut saqlash mumkin, deb o‘ylaydi."
+    },
+    {
+      "id": "life_hiding_defects_7",
+      "type": "mainText",
+      "text": "Lekin xaridorning roziligi tovar haqidagi haqqoniy tasavvurga asoslanishi kerak. Agar muhim ma’lumot ataylab yashirilsa, tashqi rozilik har doim ham uning haqiqiy tanlovini aks ettirmaydi. Haqiqatni oldindan bilganida, xaridor savdodan voz kechishi, boshqa narx talab qilishi yoki boshqa tovarni tanlashi mumkin edi."
+    },
+    {
+      "id": "life_hiding_defects_8",
+      "type": "mainText",
+      "text": "Nuqsonlarni yashirish odamlarga moddiy zarar yetkazadi, ishonchni yemiradi va daromadni harom yoki shubhali qilib qo‘yishi mumkin. Bundan tashqari, bu nizolar, o‘zaro adovat va ishbilarmonlik obro‘sining yo‘qolishiga sabab bo‘ladi."
+    },
+    {
+      "id": "life_hiding_defects_9",
+      "type": "mainText",
+      "text": "Yechim shundaki, ma’lum bo‘lgan muhim nuqsonlar oldindan ochiq aytiladi, tovar ravshan va haqqoniy tarzda tavsiflanadi hamda xaridorda yolg‘on kutishlar uyg‘otilmaydi. Agar sotuvchi biror narsaga ishonch hosil qilmagan bo‘lsa, taxminni aniq haqiqat sifatida taqdim etmasdan, buni ochiq aytishi kerak."
+    },
+    {
+      "id": "life_hiding_defects_10",
+      "type": "section",
+      "title": "Asosiy fikr"
+    },
+    {
+      "id": "life_hiding_defects_11",
+      "type": "mainText",
+      "text": "Xaridorning qarori, tovar narxi, xavfsizligi, sifati, vazifasi yoki undan odatdagidek foydalanish imkoniyatiga oqilona tarzda ta’sir qilishi mumkin bo‘lgan nuqson muhim nuqson hisoblanadi."
+    },
+    {
+      "id": "life_hiding_defects_12",
+      "type": "mainText",
+      "text": "Bunday nuqsonlarga jiddiy shikastlanish, nosozlik, avvalgi ta’mir, qalbakilik, yaroqlilik muddatining o‘tishi, saqlash sharoitlarining buzilishi, muhim funksiyaning yo‘qligi yoki tovarning qiymati yoxud yaroqliligini kamaytiradigan boshqa holatlar kirishi mumkin."
+    },
+    {
+      "id": "life_hiding_defects_13",
+      "type": "mainText",
+      "text": "Bunday nuqsonni bilgan sotuvchi uni yashirmasligi kerak. Faqat ochiq yolg‘ondan saqlanishning o‘zi yetarli emas. Ataylab sukut saqlash, nuqsonni niqoblash yoki yolg‘on tasavvur uyg‘otadigan iboradan foydalanish ham aldov shakllaridan bo‘lishi mumkin."
+    },
+    {
+      "id": "life_hiding_defects_14",
+      "type": "mainText",
+      "text": "Shu bilan birga, sotuvchi haqiqatan ham bilmagan va oqilona tarzda aniqlay olmagan narsa uchun javobgar bo‘lmaydi. Unga noma’lum bo‘lgan yashirin nuqsonning o‘zi uni aldamchi qilib qo‘ymaydi. Javobgarlik bilim, niyat va keyingi xatti-harakat bilan bog‘liq."
+    },
+    {
+      "id": "life_hiding_defects_15",
+      "type": "mainText",
+      "text": "Agar sotuvchi muammo haqida keyinroq bilib qolsa, halollik yangi ma’lumotni yashirmaslikni va adolatli yechimdan qochmaslikni talab qiladi. Aniq oqibatlar tovar turi, shartnoma shartlari, kafolatlar, qonunchilik va haqiqiy holatlarga bog‘liq bo‘lishi mumkin."
+    },
+    {
+      "id": "life_hiding_defects_16",
+      "type": "mainText",
+      "text": "Xaridor ham halollikka rioya qilishi shart. U yo‘q nuqsonlarni o‘ylab topmasligi, zararni bo‘rttirmasligi, tovardan noto‘g‘ri foydalanganini yashirmasligi yoki haqli bo‘lmagan narsani talab qilmasligi kerak."
+    },
+    {
+      "id": "life_hiding_defects_17",
+      "type": "mainText",
+      "text": "Shunday qilib, adolatli savdo har ikki tomonni himoya qiladi: sotuvchi o‘ziga ma’lum bo‘lgan muhim holatlarni ochiq aytadi, xaridor esa o‘z huquqlarini suiiste’mol qilmaydi."
+    },
+    {
+      "id": "life_hiding_defects_18",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_hiding_defects_19",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Ey iymon keltirganlar! Mol-mulklaringizni o‘rtalaringizda nohaq yo‘l bilan yemanglar. Faqat o‘zaro rozilik asosidagi tijorat bundan mustasno.»\n«An-Niso» surasi, 4:29.",
+      "_closed": true
+    },
+    {
+      "id": "life_hiding_defects_20",
+      "type": "mainText",
+      "text": "Bu oyat boshqa insonning moli adolatli bitim va haqiqiy o‘zaro rozilik orqali halol bo‘lishini ko‘rsatadi. Agar sotuvchi xaridorning qarorini o‘zgartirishi mumkin bo‘lgan muhim nuqsonni ongli ravishda yashirsa, bu halol rozilik ma’nosiga zid bo‘ladi."
+    },
+    {
+      "id": "life_hiding_defects_21",
+      "type": "quranEvidence",
+      "text": "Alloh yana aytdi:\n«O‘lchovni to‘la beringlar va zarar yetkazuvchilardan bo‘lmanglar. To‘g‘ri tarozi bilan tortinglar. Odamlarning narsalarini kamaytirmanglar va yer yuzida buzg‘unchilik qilib yurmanglar.»\n«Ash-Shuaro» surasi, 26:181–183.",
+      "_closed": true
+    },
+    {
+      "id": "life_hiding_defects_22",
+      "type": "mainText",
+      "text": "Bu oyatlar odamlarning huquqlarini kamaytirishni taqiqlaydi. Bu tamoyil faqat tovarning vazni yoki miqdoriga emas, balki uning sifati, holati va muhim xususiyatlariga ham taalluqlidir. Insonga ko‘rsatilgan yoki va’da qilingan narsadan ataylab kamroq berib, to‘liq haq olish mumkin emas."
+    },
+    {
+      "id": "life_hiding_defects_23",
+      "type": "quranEvidence",
+      "text": "Alloh yana aytdi:\n«O‘lchov va tarozidan urib qoluvchilarga halokat bo‘lsin. Ular odamlardan o‘zlari uchun o‘lchab olganlarida to‘liq oladilar. Ammo odamlarga o‘lchab yoki tortib berganlarida kamaytiradilar.»\n«Al-Mutaffifin» surasi, 83:1–3.",
+      "_closed": true
+    },
+    {
+      "id": "life_hiding_defects_24",
+      "type": "mainText",
+      "text": "Bu oyatlar ikki xil mezonni qoralaydi: o‘z huquqlariga to‘liq rioya etilishini talab qilish, ammo boshqalarning huquqlarini kamaytirish. Ma’lum nuqsonni yashirish ana shunday adolatsiz kamaytirish shakllaridan biri bo‘lishi mumkin."
+    },
+    {
+      "id": "life_hiding_defects_25",
+      "type": "section",
+      "title": "Sahih Sunnat nima deydi"
+    },
+    {
+      "id": "life_hiding_defects_26",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ bir uyum don yonidan o‘tib, qo‘llarini uning ichiga soldilar va namlikni aniqladilar. U zot so‘radilar:\n«Bu nima, ey don egasi?»\nU javob berdi:\n«Uni yomg‘ir ho‘lladi, ey Rasululloh.»\nShunda u zot aytdilar:\n«Nega odamlar ko‘rishi uchun uni ustiga qo‘ymading? Kim bizni aldasa, bizdan emas.»\nSahih Muslim (102).",
+      "_closed": true
+    },
+    {
+      "id": "life_hiding_defects_27",
+      "type": "mainText",
+      "text": "Sotuvchi nam don borligini inkor qilmagan, ammo xaridorlar nuqsonni ko‘ra olmasligi uchun uni ichkariga joylashtirgan edi. Bu hadis aldov faqat aytilgan yolg‘onda emas, balki ma’lum nuqsonni ataylab yashirishda ham bo‘lishi mumkinligini ko‘rsatadi."
+    },
+    {
+      "id": "life_hiding_defects_28",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ yana aytdilar:\n«Agar sotuvchi va xaridor rostgo‘y bo‘lsalar va hamma narsani ochiq bayon qilsalar, ularning savdosiga baraka beriladi. Agar yashirsalar va yolg‘on gapirsalar, savdolarining barakasi yo‘q qilinadi.»\nSahih al-Buxoriy (2079); Sahih Muslim (1532).",
+      "_closed": true
+    },
+    {
+      "id": "life_hiding_defects_29",
+      "type": "mainText",
+      "text": "Bu hadis savdoning barakasini ikki sifat bilan bog‘laydi: rostgo‘ylik va ochiq bayon qilish. Sotuvchi nafaqat yolg‘on gaplardan saqlanishi, balki savdo uchun muhim ahamiyatga ega bo‘lgan ma’lum holatlarni ham oshkor qilishi kerak."
+    },
+    {
+      "id": "life_hiding_defects_30",
+      "type": "mainText",
+      "text": "Agar sotuvchi yashirin nuqsonni bilmagan bo‘lsa, uning bilmasligini avtomatik ravishda qasddan aldashga tenglashtirib bo‘lmaydi. Biroq muammo aniqlangandan keyin u rostgo‘ylik ko‘rsatishi va adolatli yechimga intilishi kerak."
+    },
+    {
+      "id": "life_hiding_defects_31",
+      "type": "mainText",
+      "text": "Muayyan nuqsonning muhim yoki muhim emasligi, sotuvchi uni bilishi shart bo‘lgan-bo‘lmagani, tomonlarning qanday huquqlarga egaligi, tovarni qaytarish, narxni kamaytirish yoki zararni qoplash mumkinligi bilan bog‘liq murakkab masalalarda ishonchli, bilimli olimga va tegishli malakali mutaxassisga murojaat qilish talab etiladi."
+    },
+    {
+      "id": "life_hiding_defects_32",
+      "type": "section",
+      "title": "Rasululloh ﷺning sahobalari buni qanday tushunganlar"
+    },
+    {
+      "id": "life_hiding_defects_33",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari halol savdo bitimga haqiqatan ta’sir qiladigan narsalarni ochiq bayon qilmasdan mumkin emasligini tushunganlar. Ular odamlarning molini aldov yoki ma’lum nuqsonlarni yashirish orqali qo‘lga kiritish mumkin emasligini bilganlar."
+    },
+    {
+      "id": "life_hiding_defects_34",
+      "type": "mainText",
+      "text": "Hakim ibn Hizam رضي الله عنه Rasululloh ﷺning shunday deganlarini rivoyat qilgan:"
+    },
+    {
+      "id": "life_hiding_defects_35",
+      "type": "mainText",
+      "text": "«Agar sotuvchi va xaridor rostgo‘y bo‘lsalar va hamma narsani ochiq bayon qilsalar, ularning savdosiga baraka beriladi. Agar yashirsalar va yolg‘on gapirsalar, savdolarining barakasi yo‘q qilinadi.»"
+    },
+    {
+      "id": "life_hiding_defects_36",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (2079); Sahih Muslim (1532)."
+    },
+    {
+      "id": "life_hiding_defects_37",
+      "type": "mainText",
+      "text": "Sahobalar «hamma narsani ochiq bayon qilsalar» degan so‘zlar savdo uchun ahamiyatli bo‘lgan holatlarga tegishli ekanini tushunganlar. Shu sababli rostgo‘ylik va ochiqlik barakaga sabab bo‘ladi, ma’lum nuqsonni yashirish esa savdoni barakadan mahrum qiladi."
+    },
+    {
+      "id": "life_hiding_defects_38",
+      "type": "mainText",
+      "text": "Abu Hurayra رضي الله عنه ham Rasululloh ﷺning uyum ichiga yashirilgan nam donni ko‘rib, shunday deganlarini rivoyat qilgan:"
+    },
+    {
+      "id": "life_hiding_defects_39",
+      "type": "mainText",
+      "text": "«Nega odamlar ko‘rishi uchun uni ustiga qo‘ymading? Kim bizni aldasa, bizdan emas.»"
+    },
+    {
+      "id": "life_hiding_defects_40",
+      "type": "mainText",
+      "text": "Sahih Muslim (102)."
+    },
+    {
+      "id": "life_hiding_defects_41",
+      "type": "mainText",
+      "text": "Bu hadis sotuvchiga ma’lum bo‘lgan muhim nuqsonni ataylab yashirish mumkin emasligini ko‘rsatadi. Xaridor uning qaroriga ta’sir qilishi mumkin bo‘lgan narsani ko‘rish imkoniyatiga ega bo‘lishi kerak."
+    },
+    {
+      "id": "life_hiding_defects_42",
+      "type": "section",
+      "title": "Olimlar qanday tushuntirganlar"
+    },
+    {
+      "id": "life_hiding_defects_43",
+      "type": "mainText",
+      "text": "Imom an-Navaviy «Kim bizni aldasa, bizdan emas» hadisiga sharh berib, bu hadis musulmonlar o‘rtasidagi munosabatlarda har qanday aldovdan qattiq ogohlantirish ekanini hamda firibgarlik, nuqsonlarni yashirish va odamlarni chalg‘itishning boshqa usullari haromligiga dalolat qilishini yozgan. Qarang: «Sharh Sahih Muslim», 101–102-hadislarga sharh."
+    },
+    {
+      "id": "life_hiding_defects_44",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy sotuvchi va xaridorning rostgo‘yligi haqidagi hadisni tushuntirar ekan, savdoning barakasi halollik va unga ta’sir qiladigan ma’lum holatlarni ochiq bayon qilish bilan bog‘liq ekanini qayd etgan. Qarang: «Fath al-Boriy», 2079-hadisga sharh."
+    },
+    {
+      "id": "life_hiding_defects_45",
+      "type": "mainText",
+      "text": "Bundan kelib chiqadiki, sotuvchi o‘ziga ma’lum bo‘lgan narsa uchun javobgardir. Islom xaridorning qaroriga ta’sir qilishi mumkin bo‘lgan muhim ma’lumotni ongli ravishda yashirishni taqiqlaydi. Shu bilan birga, inson yashirin nuqsonni bilmaganining o‘zi sababli aldamchi bo‘lib qolmaydi. Biroq muammo aniqlangandan keyin u halol va adolatli yo‘l tutishi shart."
+    },
+    {
+      "id": "life_hiding_defects_46",
+      "type": "section",
+      "title": "Sodda tushuntirish"
+    },
+    {
+      "id": "life_hiding_defects_47",
+      "type": "mainText",
+      "text": "Ikki sotuvchini tasavvur qiling."
+    },
+    {
+      "id": "life_hiding_defects_48",
+      "type": "mainText",
+      "text": "Ikkalasi ham bir xil tovarni sotadi."
+    },
+    {
+      "id": "life_hiding_defects_49",
+      "type": "mainText",
+      "text": "Birinchisi tovar ichida jiddiy nuqson borligini biladi, ammo uni tezroq va qimmatroq sotish uchun ataylab yashiradi."
+    },
+    {
+      "id": "life_hiding_defects_50",
+      "type": "mainText",
+      "text": "Ikkinchisi tovarni diqqat bilan tekshirgan va hech qanday muammo topmagan. Keyinchalik oldindan oqilona tarzda aniqlab bo‘lmaydigan yashirin ishlab chiqarish nuqsoni bo‘lgani ma’lum bo‘ladi."
+    },
+    {
+      "id": "life_hiding_defects_51",
+      "type": "mainText",
+      "text": "Tashqi tomondan, har ikki holat ham xaridorning shikoyati bilan yakunlanishi mumkin."
+    },
+    {
+      "id": "life_hiding_defects_52",
+      "type": "mainText",
+      "text": "Ammo Alloh huzurida ular o‘rtasida asosiy farq bor."
+    },
+    {
+      "id": "life_hiding_defects_53",
+      "type": "mainText",
+      "text": "Birinchi holatda sotuvchi o‘ziga ma’lum bo‘lgan ma’lumotni ongli ravishda yashirgan."
+    },
+    {
+      "id": "life_hiding_defects_54",
+      "type": "mainText",
+      "text": "Ikkinchi holatda esa sotuvchi muammoni bilmagan. Agar muammo aniqlangandan keyin u haqiqatni yashirmasa va masalani halol yo‘l bilan hal qilishga harakat qilsa, uning dastlabki bilmasligi o‘z-o‘zidan aldov hisoblanmaydi."
+    },
+    {
+      "id": "life_hiding_defects_55",
+      "type": "mainText",
+      "text": "Shu sababli Islom faqat savdoning natijasini emas, balki insonning bilimi, niyati va keyingi xatti-harakatini ham baholaydi."
+    },
+    {
+      "id": "life_hiding_defects_56",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_hiding_defects_57",
+      "type": "mainText",
+      "text": "Avtomobil sotuvchisi jiddiy avariyadan keyin kuzovning yuk ko‘taruvchi qismlari shikastlanganini biladi va bu haqda xaridorga aytadi."
+    },
+    {
+      "id": "life_hiding_defects_58",
+      "type": "mainText",
+      "text": "Telefon sotuvchisi, agar bu unga ma’lum bo‘lsa, qurilma ilgari ta’mirlanganini aytib ogohlantiradi."
+    },
+    {
+      "id": "life_hiding_defects_59",
+      "type": "mainText",
+      "text": "Mebel sotuvchisi konstruksiya ichida buyumning mustahkamligiga ta’sir qiladigan yashirin yoriq borligini ma’lum qiladi."
+    },
+    {
+      "id": "life_hiding_defects_60",
+      "type": "mainText",
+      "text": "Internet-do‘kon faqat eng yaxshi rakurslardan olingan suratlarni emas, balki tovarning haqiqiy shikastlari ko‘rinadigan fotosuratlarni ham joylashtiradi."
+    },
+    {
+      "id": "life_hiding_defects_61",
+      "type": "mainText",
+      "text": "Savdodan keyin sotuvchi ishlab chiqaruvchidan ilgari unga ma’lum bo‘lmagan yashirin ishlab chiqarish nuqsoni haqida rasmiy ma’lumot oladi. U bu ma’lumotni yashirmaydi va masalani shartnoma, tomonlarning qonuniy huquqlari hamda amaldagi qoidalar doirasida vijdonan hal qilishga harakat qiladi."
+    },
+    {
+      "id": "life_hiding_defects_62",
+      "type": "mainText",
+      "text": "Xaridor ham halol yo‘l tutadi: xariddan keyin o‘z aybi bilan yuzaga kelgan shikastlarni da’vo qilmaydi va asossiz tovon olishga urinmaydi."
+    },
+    {
+      "id": "life_hiding_defects_63",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_hiding_defects_64",
+      "type": "commonMistake",
+      "text": "Faqat ochiq yolg‘on gapirmaslikning o‘zi yetarli, deb hisoblash."
+    },
+    {
+      "id": "life_hiding_defects_65",
+      "type": "commonMistake",
+      "text": "Xaridor savol bermagan bo‘lsa, muhim nuqson haqida ataylab sukut saqlash."
+    },
+    {
+      "id": "life_hiding_defects_66",
+      "type": "commonMistake",
+      "text": "Tovarni ma’lum nuqsonlar yashirinadigan tarzda ko‘rsatish."
+    },
+    {
+      "id": "life_hiding_defects_67",
+      "type": "commonMistake",
+      "text": "Xaridorga aytmasdan, savdodan oldin shikastlarni niqoblash."
+    },
+    {
+      "id": "life_hiding_defects_68",
+      "type": "commonMistake",
+      "text": "Ilgari noma’lum bo‘lgan yashirin nuqson keyinroq aniqlangani uchungina har qanday sotuvchini aldamchi deb hisoblash."
+    },
+    {
+      "id": "life_hiding_defects_69",
+      "type": "commonMistake",
+      "text": "Holatlarni aniqlab olmasdan turib, tovarni qaytarishni, tovon talab qilishni yoki boshqa tomonni ayblashni boshlash."
+    },
+    {
+      "id": "life_hiding_defects_70",
+      "type": "commonMistake",
+      "text": "Yetarli bilimga ega bo‘lmasdan murakkab tijorat nizolari haqida mustaqil ravishda qat’iy diniy yoki huquqiy hukmlar chiqarish."
+    },
+    {
+      "id": "life_hiding_defects_71",
+      "type": "section",
+      "title": "O‘zingizni tekshiring"
+    },
+    {
+      "id": "life_hiding_defects_72",
+      "type": "questions",
+      "title": "O‘zingizni tekshiring",
+      "text": "Quyidagi savollar haqida o‘ylab ko‘ring.",
+      "items": []
+    },
+    {
+      "id": "life_hiding_defects_73",
+      "type": "section",
+      "title": "Men xaridorga o‘zimga ma’lum bo‘lgan barcha muhim nuqsonlarni aytyapmanmi?"
+    },
+    {
+      "id": "life_hiding_defects_74",
+      "type": "section",
+      "title": "Men xaridorda tovarning haqiqiy holatidan ko‘ra yaxshiroq taassurot uyg‘otmayapmanmi?"
+    },
+    {
+      "id": "life_hiding_defects_75",
+      "type": "section",
+      "title": "Uning qaroriga oqilona tarzda ta’sir qilishi mumkin bo‘lgan ma’lumotni yashirmayapmanmi?"
+    },
+    {
+      "id": "life_hiding_defects_76",
+      "type": "mainText",
+      "text": "Agar savdodan keyin ilgari noma’lum bo‘lgan muammoni bilib qolsam, bu haqda halol aytishga tayyormanmi?"
+    },
+    {
+      "id": "life_hiding_defects_77",
+      "type": "mainText",
+      "text": "Boshqa insonni uning nuqsonni haqiqatan bilganiga yetarli dalil bo‘lmasdan turib ayblamayapmanmi?"
+    },
+    {
+      "id": "life_hiding_defects_78",
+      "type": "section",
+      "title": "Yuzaga kelgan kelishmovchiliklarni adolatli va xotirjam hal qilishga intilyapmanmi?"
+    },
+    {
+      "id": "life_hiding_defects_79",
+      "type": "mainText",
+      "text": "Shartnomalar, tovarni qaytarish, tovon yoki qonunchilik bilan bog‘liq murakkab masalalarga duch kelganimda bilimli kishilarga murojaat qilyapmanmi?"
+    },
+    {
+      "id": "life_hiding_defects_80",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_hiding_defects_81",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Bu hafta davomida quyidagi ishlarni bajarishga harakat qiling.",
+      "items": [
+        "Har bir savdodan oldin tovarni yana bir bor tekshiring va aytish kerak bo‘lgan ma’lum nuqsonlar bor-yo‘qligini o‘ylab ko‘ring.",
+        "Tovarlaringiz tavsifini qayta ko‘rib chiqing va ularning haqiqiy holatiga mos kelishiga ishonch hosil qiling.",
+        "Savdodan keyin xato yoki yangi muhim ma’lumotni aniqlasangiz, boshqa tomonni halol ravishda xabardor qilishni kechiktirmang.",
+        "Ma’lum nuqsonlarni yashirish uchun fotosurat, tavsif yoki tovarni namoyish etish usulidan foydalanmang.",
+        "Har bir ish kunining oxirida o‘zingizdan so‘rang: «Bugun men ko‘proq ochiqlik va halollik ko‘rsatishim mumkin bo‘lgan biror holat bo‘ldimi?»",
+        "Allohdan sizga rostgo‘ylik, savdoda baraka berishini va odamlar haqiga nisbatan adolatsizlikdan asrashini so‘rang."
+      ]
+    },
+    {
+      "id": "life_hiding_defects_82",
+      "type": "section",
+      "title": "Qisqa xulosa"
+    },
+    {
+      "id": "life_hiding_defects_83",
+      "type": "mainText",
+      "text": "Yodingizda tuting:"
+    },
+    {
+      "id": "life_hiding_defects_84",
+      "type": "mainText",
+      "text": "✔ Ma’lum bo‘lgan muhim nuqsonni ataylab yashirish aldov shakllaridan biridir."
+    },
+    {
+      "id": "life_hiding_defects_85",
+      "type": "mainText",
+      "text": "✔ Sotuvchi savdoga ta’sir qiladigan o‘ziga ma’lum ma’lumotni xaridorga halol aytishi shart."
+    },
+    {
+      "id": "life_hiding_defects_86",
+      "type": "mainText",
+      "text": "✔ Ilgari noma’lum bo‘lgan yashirin nuqsonning o‘zi sotuvchini aldamchi qilib qo‘ymaydi, ammo u aniqlangandan keyin halol yo‘l tutish kerak."
+    },
+    {
+      "id": "life_hiding_defects_87",
+      "type": "mainText",
+      "text": "✔ Rostgo‘ylik va ochiqlik savdoda barakaga sabab bo‘ladi."
+    },
+    {
+      "id": "life_hiding_defects_88",
+      "type": "mainText",
+      "text": "✔ Vijdonan yo‘l tutish qiyinchiliklar yuzaga kelganda ham sotuvchi va xaridor o‘rtasidagi ishonchni saqlashga yordam beradi."
+    },
+    {
+      "id": "life_hiding_defects_89",
+      "type": "mainText",
+      "text": "✔ Adolatga intilish, yuzaga kelgan muammoni halol muhokama qilish va har ikki tomonning qonuniy huquqlarini hurmat qilish umumiy tamoyillardir."
+    },
+    {
+      "id": "life_hiding_defects_90",
+      "type": "mainText",
+      "text": "✔ Tovarni qaytarish, tovon, kafolat majburiyatlari, tijorat shartnomalari, qonunchilik va mulkiy nizolar bilan bog‘liq murakkab masalalarda ishonchli, bilimli olimga va tegishli malakali mutaxassisga murojaat qilish talab etiladi."
+    }
+  ]
+}

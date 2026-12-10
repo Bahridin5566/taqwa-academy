@@ -1,0 +1,237 @@
+{
+  "lessonId": "topic_life_greed",
+  "title": "Stinginess",
+  "subtitle": "A proper attitude toward wealth helps preserve justice, strengthen family relationships, prevent injustice, and cultivate contentment with what Allah has granted.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_greed_1",
+      "type": "section",
+      "title": "Stinginess"
+    },
+    {
+      "id": "life_greed_2",
+      "type": "mainText",
+      "text": "Islam teaches careful stewardship of wealth while warning against stinginess. Stinginess is different from wise frugality and financial prudence. Wise frugality helps a person avoid unnecessary spending, while financial prudence allows them to plan for the future and avoid reckless risks. Stinginess, however, leads a person to withhold wealth where they are obligated to spend it or where they are able to help others without harming themselves. At the same time, Islam does not shame the poor: helping others is according to one's means, and obligatory spending on oneself and those whom one is responsible for supporting has its proper place."
+    },
+    {
+      "id": "life_greed_3",
+      "type": "mainText",
+      "text": "The problem arises when a person neglects obligatory expenses, is stingy toward their family, withholds the rights due to others, refuses reasonable assistance solely out of fear of losing wealth, or makes accumulating money the primary goal of life. Such an attitude gradually hardens the heart and destroys trust between people."
+    },
+    {
+      "id": "life_greed_4",
+      "type": "mainText",
+      "text": "The solution is to distinguish between obligatory expenses, voluntary charity, wise frugality, and stinginess. A believer cares for their family, fulfills their responsibilities, thanks Allah for His provision, and helps others according to their ability."
+    },
+    {
+      "id": "life_greed_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_greed_6",
+      "type": "introduction",
+      "text": "A proper attitude toward wealth helps preserve justice, strengthen family relationships, prevent injustice, and cultivate contentment with what Allah has granted."
+    },
+    {
+      "id": "life_greed_7",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_greed_8",
+      "type": "mainText",
+      "text": "A believer is careful with wealth but not stingy. They fulfill their obligations, manage their wealth wisely, and help others according to their ability for the sake of Allah's pleasure."
+    },
+    {
+      "id": "life_greed_9",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_greed_10",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“Let not those who are stingy with what Allah has given them from His bounty think that it is good for them. Rather, it is bad for them...”\nSurah Al Imran, 3:180.",
+      "_closed": true
+    },
+    {
+      "id": "life_greed_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“...Whoever is protected from the stinginess of their own soul—it is they who are the successful.”\nSurah At-Taghabun, 64:16.",
+      "_closed": true
+    },
+    {
+      "id": "life_greed_12",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“And do not keep your hand chained to your neck, nor extend it completely, lest you become blameworthy and left in poverty.”\nSurah Al-Isra, 17:29.",
+      "_closed": true
+    },
+    {
+      "id": "life_greed_13",
+      "type": "mainText",
+      "text": "These verses teach believers to avoid both stinginess and reckless wastefulness."
+    },
+    {
+      "id": "life_greed_14",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_greed_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Jabir ibn Abdullah رضي الله عنه that the Messenger of Allah ﷺ said:\n“Beware of ظلم (injustice)... and beware of stinginess, for stinginess destroyed those who came before you...”\nSahih Muslim (2578).",
+      "_closed": true
+    },
+    {
+      "id": "life_greed_16",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Prophet ﷺ said:\n“The best charity is that which is given from surplus wealth...”\nSahih al-Bukhari (1426); Sahih Muslim (1034).",
+      "_closed": true
+    },
+    {
+      "id": "life_greed_17",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_greed_18",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ sought to fulfill the rights of Allah and the rights of people, understanding that wealth is a blessing entrusted to them by Allah. They were generous for the sake of Allah's pleasure, but they did not regard doing what exceeded a person's ability as obligatory."
+    },
+    {
+      "id": "life_greed_19",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_greed_20",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained that blameworthy stinginess is withholding what a person is obligated to give or what they are required to provide in assistance. See: Sharh Sahih Muslim, commentary on Hadith no. 2578."
+    },
+    {
+      "id": "life_greed_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani noted that the best charity is that which is given without causing harm to oneself or to those whom a person is obligated to support. See: Fath al-Bari, commentary on Hadith no. 1426."
+    },
+    {
+      "id": "life_greed_22",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_greed_23",
+      "type": "mainText",
+      "text": "One person carefully manages the family budget, pays necessary expenses, helps their parents, and occasionally supports those in need according to their ability. Another person constantly refuses even obligatory spending despite having sufficient means and is afraid to spend any amount of money. The first demonstrates wise frugality, while the second gradually falls into stinginess."
+    },
+    {
+      "id": "life_greed_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_greed_25",
+      "type": "commonMistake",
+      "text": "Confusing stinginess with wise frugality."
+    },
+    {
+      "id": "life_greed_26",
+      "type": "commonMistake",
+      "text": "Blaming a poor person for being unable to provide financial assistance."
+    },
+    {
+      "id": "life_greed_27",
+      "type": "commonMistake",
+      "text": "Neglecting obligatory expenses in order to accumulate wealth."
+    },
+    {
+      "id": "life_greed_28",
+      "type": "commonMistake",
+      "text": "Refusing reasonable assistance solely out of fear of losing money."
+    },
+    {
+      "id": "life_greed_29",
+      "type": "commonMistake",
+      "text": "Considering the amount of money a person has to be the primary measure of success."
+    },
+    {
+      "id": "life_greed_30",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_greed_31",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I fulfill my obligatory expenses?",
+        "Do I help others according to my ability?",
+        "Do I withhold wealth where I am obligated to spend it?",
+        "Can I distinguish wise frugality from stinginess?"
+      ]
+    },
+    {
+      "id": "life_greed_32",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_greed_33",
+      "type": "mainText",
+      "text": "✔ Make sure all of your obligatory expenses have been fulfilled."
+    },
+    {
+      "id": "life_greed_34",
+      "type": "mainText",
+      "text": "✔ Review your budget and separate necessary expenses from unnecessary ones."
+    },
+    {
+      "id": "life_greed_35",
+      "type": "mainText",
+      "text": "✔ If you are able, offer practical assistance to someone in need."
+    },
+    {
+      "id": "life_greed_36",
+      "type": "mainText",
+      "text": "✔ Thank Allah for the provision He has given you and ask Him to protect you from stinginess."
+    },
+    {
+      "id": "life_greed_37",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_greed_38",
+      "type": "mainText",
+      "text": "Islam teaches a wise approach to wealth. Stinginess is different from frugality, financial prudence, and responsible planning. A believer fulfills obligatory expenses, helps others according to their ability, and does not humiliate those who are themselves in need. Complex matters related to zakat, family property obligations, inheritance, and financial rights require consultation with a trustworthy and knowledgeable scholar as well as an appropriately qualified specialist."
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "lessonId": "topic_heart_purification_need",
+  "title": "Nima uchun qalbni poklash zarur",
+  "subtitle": "Qalb — iymon va niyat markazi; uni poklash Islomning asosiy maqsadlaridan biridir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Ash-Shams 91:9-10; Ash-Shu'ara 26:88-89; Muhammad 47:24",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim, Sunan at-Tirmidhi, Sunan Ibn Majah",
+      "reference": "Muslim 2564, 144; At-Tirmidhi 2417, 3334; Ibn Majah 4244",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; Ibn Rajab al-Hanbali",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "heart_pur_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "heart_pur_why_1",
+      "type": "introduction",
+      "text": "Tasavvur qiling, ikkita bir xil idish bor."
+    },
+    {
+      "id": "heart_pur_why_2",
+      "type": "introduction",
+      "text": "Tashqaridan ikkalasi ham toza va chiroyli ko‘rinadi."
+    },
+    {
+      "id": "heart_pur_why_3",
+      "type": "introduction",
+      "text": "Ammo bittasi musaffo suv bilan, ikkinchisi esa iflos suv bilan to‘lgan."
+    },
+    {
+      "id": "heart_pur_why_4",
+      "type": "introduction",
+      "text": "Qaysi biri insonga foyda keltiradi?"
+    },
+    {
+      "id": "heart_pur_why_5",
+      "type": "introduction",
+      "text": "Insonning qalbi ham xuddi shunday."
+    },
+    {
+      "id": "heart_pur_why_6",
+      "type": "introduction",
+      "text": "Odam tashqi tomondan solih ko‘rinishi, muntazam namoz o‘qishi, ro‘za tutishi, Islom haqida chiroyli gapirishi va odamlar orasida yaxshi obro‘ga ega bo‘lishi mumkin."
+    },
+    {
+      "id": "heart_pur_why_7",
+      "type": "introduction",
+      "text": "Ammo agar uning qalbi kibr, hasad, nifoq, adovat yoki dunyoga ortiqcha muhabbat bilan to‘lgan bo‘lsa, bu kasalliklar asta-sekin uning iymonini zaiflashtiradi."
+    },
+    {
+      "id": "heart_pur_why_8",
+      "type": "introduction",
+      "text": "Aksincha, qalb pok bo‘lsa, hatto kichik yaxshiliklar ham ixlos bilan bajariladi va inson Rabbiga yaqinlashishni osonroq his qiladi."
+    },
+    {
+      "id": "heart_pur_why_9",
+      "type": "introduction",
+      "text": "Shuning uchun Qur'on va Sunnat qalbni poklashga juda katta ahamiyat beradi."
+    },
+    {
+      "id": "heart_pur_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun qalb insonning eng muhim a'zosi ekanini;",
+        "qalbning qanday kasalliklari borligini;",
+        "gunohlar qalbga qanday ta'sir qilishini;",
+        "nima uchun qalbni poklash tashqi ko‘rinishni bezashdan muhimroq ekanini;",
+        "bugunning o‘zidayoq qalbingizni poklashni qanday boshlashni.",
+        "________________________________________"
+      ]
+    },
+    {
+      "id": "heart_pur_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "heart_pur_main_1",
+      "type": "mainText",
+      "text": "Qalb — iymonning, niyatlarning va insonning barcha amallarining markazidir. Agar qalb poklansa, insonning butun hayoti to‘g‘rilanadi. Agar qalb buzilsa, asta-sekin uning so‘zlari, amallari va butun diniy hayoti ham buziladi."
+    },
+    {
+      "id": "heart_pur_main_2",
+      "type": "mainText",
+      "text": "Shuning uchun qalbni poklash Islomning eng asosiy maqsadlaridan biridir."
+    },
+    {
+      "id": "heart_pur_main_3",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "heart_pur_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "heart_pur_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Darhaqiqat, o‘z nafsini poklagan kishi najot topdi. Uni gunoh bilan bulg‘agan esa ziyon ko‘rdi.\"\n\"Ash-Shams\" surasi, 91:9–10."
+    },
+    {
+      "id": "heart_pur_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatlardan nimani tushunamiz?\n\nAlloh haqiqiy muvaffaqiyatni boylik, mansab yoki ilm bilan bog‘lamagan. Eng katta muvaffaqiyat — qalb va nafsni poklashdir. Haqiqiy mag‘lubiyat esa uni poklashga beparvolik qilishdir. ________________________________________"
+    },
+    {
+      "id": "heart_pur_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"U Kunda na mol-dunyo, na farzandlar foyda beradi. Faqat Alloh huzuriga pok qalb bilan kelgan kishigina najot topadi.\"\n\"Ash-Shu'aro\" surasi, 26:88–89."
+    },
+    {
+      "id": "heart_pur_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatlardan nimani tushunamiz?\n\nQiyomat kunida mol-mulk, mansab, obro‘ yoki qarindoshlar insonni qutqara olmaydi. Eng katta boylik — pok qalb bo‘ladi. Shuning uchun musulmon qalbining pokligiga tashqi amallari kabi katta e'tibor berishi kerak. ________________________________________"
+    },
+    {
+      "id": "heart_pur_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Axir ular Qur'on haqida tafakkur qilmaydilarmi? Yoki qalblarida qulf bormi?\"\n\"Muhammad\" surasi, 47:24."
+    },
+    {
+      "id": "heart_pur_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nQalb gunohlar bilan ifloslanganda, u asta-sekin hidoyatni qabul qilish qobiliyatini yo‘qota boshlaydi. Inson Qur'onni o‘qishi mumkin, ammo pok qalb his qiladigan ta'sirni endi his qilmaydi. Shuning uchun qalbni poklash insonni Allohning Kalomini chuqurroq anglashga tayyorlaydi. ________________________________________"
+    },
+    {
+      "id": "heart_pur_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "heart_pur_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Nu'mon ibn Bashir رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Ogoh bo‘ling! Tanada bir parcha go‘sht bor. Agar u sog‘lom bo‘lsa, butun tana sog‘lom bo‘ladi. Agar u buzilgan bo‘lsa, butun tana buziladi. Ogoh bo‘ling! Bu — qalbdir.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", Hadis №52.\nImom Muslim, \"Sahih\", Hadis №1599."
+    },
+    {
+      "id": "heart_pur_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nInsonning barcha amallari qalbdan boshlanadi. Agar qalb iymon va taqvo bilan to‘lgan bo‘lsa, inson yaxshilik sari intiladi. Ammo qalb kasal bo‘lsa, asta-sekin uning so‘zlari, amallari va axloqi ham buzila boshlaydi. Shuning uchun qalbni isloh qilish har doim xulq-atvorni isloh qilishdan oldin turishi kerak. ________________________________________"
+    },
+    {
+      "id": "heart_pur_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Albatta, Alloh sizlarning tanalaringizga ham, tashqi ko‘rinishingizga ham qaramaydi. U sizlarning qalblaringiz va amallaringizga qaraydi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №2564."
+    },
+    {
+      "id": "heart_pur_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nOdamlar odatda insonni tashqi ko‘rinishiga qarab baholaydilar. Ammo Alloh, avvalo, uning qalbining holatiga qaraydi. Shuning uchun musulmonning haqiqiy go‘zalligi avvalo uning qalbining pokligidadir, nafaqat chiroyli tashqi ko‘rinishi yoki yaxshi so‘zlaridadir."
+    },
+    {
+      "id": "heart_pur_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "heart_pur_companion_1",
+      "type": "hadithEvidence",
+      "text": "Huzayfa ibn al-Yamon رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Fitnalar qalblarga birin-ketin, xuddi bo‘yra tolalari to‘qilgani kabi taqdim etiladi. Qaysi qalb ularni qabul qilsa, unda qora nuqta paydo bo‘ladi. Qaysi qalb ularni rad etsa, unda oq nuqta paydo bo‘ladi. Oxir-oqibat qalblar ikki xil bo‘lib qoladi: biri oppoq, silliq toshga o‘xshash bo‘lib, osmonlar va yer turgan ekan, hech qanday fitna unga zarar yetkaza olmaydi. Ikkinchisi esa qora va ag‘darilgan idishga o‘xshaydi: u na yaxshilikni taniydi, na yomonlikdan qaytaradi, faqat nafsi istagan narsani qabul qiladi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №144."
+    },
+    {
+      "id": "heart_pur_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHar bir gunoh qalbda iz qoldiradi. Agar inson gunohni rad etsa, tavba qilsa va fitnalardan saqlansa, uning qalbi yanada pok va mustahkam bo‘ladi. Ammo agar u gunohlarga berilib ketsa va tavba qilmasa, qalbi asta-sekin qorayadi hamda haq bilan botilni ajrata olmay qoladi. Shuning uchun qalbni poklab borish har bir musulmonning kundalik vazifasidir. ________________________________________"
+    },
+    {
+      "id": "heart_pur_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Mo‘min gunoh qilganida uning qalbida qora nuqta paydo bo‘ladi. Agar u gunohni tark etsa, Allohdan mag‘firat so‘rasa va tavba qilsa, qalbi poklanadi. Agar yana gunohga qaytsa, qora nuqta kattalashib boradi, oxiri butun qalbni qoplaydi. Alloh taolo aytgan: 'Yo‘q! Balki ularning qalblarini qilgan gunohlari qoplab olgandir', degan oyatdagi 'ron' ana shudir.\"\nRivoyat qilganlar:\nImom at-Termiziy, \"Sunan\", Hadis №3334.\nImom Ibn Moja, \"Sunan\", Hadis №4244.\nHadisni bir qancha muhaddislar, jumladan Shayx al-Alboniy sahih deb baholaganlar."
+    },
+    {
+      "id": "heart_pur_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHech bir gunoh izsiz o‘tmaydi. Har bir gunoh qalbni qoraytiradi yoki samimiy tavbadan keyin qalbning poklanishiga sabab bo‘ladi. Shuning uchun qalbni faqat ruhiy zaiflik sezilganda emas, balki doimo poklab borish kerak. ________________________________________"
+    },
+    {
+      "id": "heart_pur_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "heart_pur_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "heart_pur_scholars_2",
+      "type": "quote",
+      "text": "\"Qalb ikki kasallikka mubtalo bo‘ladi: shahvat kasalligi va shubha kasalligi. Agar ular insonni egallab olsa, ular qalbni xuddi kasallik tanani halok qilgani kabi halok qiladi.\""
+    },
+    {
+      "id": "heart_pur_scholars_3",
+      "type": "mainText",
+      "text": "Manba: \"Ig‘osatul-Lahfon\"."
+    },
+    {
+      "id": "heart_pur_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlari bilan Imom Ibn al-Qayyim qalb ham tana kabi kasal bo‘lishini tushuntirganlar."
+    },
+    {
+      "id": "heart_pur_scholars_5",
+      "type": "mainText",
+      "text": "Ammo qalb kasalliklari tanadagi kasalliklardan ham xavfliroqdir. Chunki inson ularni uzoq vaqt sezmasligi mumkin, oxir-oqibat esa ular uning iymonini zaiflashtiradi."
+    },
+    {
+      "id": "heart_pur_scholars_6",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "heart_pur_scholars_7",
+      "type": "mainText",
+      "text": "Imom Ibn Rajab al-Hanbaliy رحمه الله yozganlar:"
+    },
+    {
+      "id": "heart_pur_scholars_8",
+      "type": "quote",
+      "text": "\"Barcha yaxshiliklarning asosi qalbni isloh qilishdadir. Agar qalb solih bo‘lsa, tananing barcha a'zolari ham solih bo‘ladi.\""
+    },
+    {
+      "id": "heart_pur_scholars_9",
+      "type": "mainText",
+      "text": "Manba: \"Jomi'ul-'Ulum val-Hikam\"."
+    },
+    {
+      "id": "heart_pur_scholars_10",
+      "type": "mainText",
+      "text": "Shuning uchun buyuk ulamolar inson tarbiyasini avvalo qalbni poklashdan boshlaganlar, keyin esa tashqi amallarni isloh qilishga o‘tganlar."
+    },
+    {
+      "id": "heart_pur_scholars_11",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "heart_pur_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "heart_pur_simple_1",
+      "type": "mainText",
+      "text": "Arab tilida qalb va nafsni poklash \"tazkiya\" (التزكية) deb ataladi."
+    },
+    {
+      "id": "heart_pur_simple_2",
+      "type": "mainText",
+      "text": "Bu so‘z arab tilidagi ز ك و ildizidan kelib chiqqan bo‘lib, quyidagi ma'nolarni anglatadi:"
+    },
+    {
+      "id": "heart_pur_simple_3",
+      "type": "mainText",
+      "text": "poklanish;"
+    },
+    {
+      "id": "heart_pur_simple_4",
+      "type": "mainText",
+      "text": "o‘sish;"
+    },
+    {
+      "id": "heart_pur_simple_5",
+      "type": "mainText",
+      "text": "kamol topish;"
+    },
+    {
+      "id": "heart_pur_simple_6",
+      "type": "mainText",
+      "text": "baraka topish."
+    },
+    {
+      "id": "heart_pur_simple_7",
+      "type": "mainText",
+      "text": "Shuning uchun tazkiya faqat gunohlarni tark etish degani emas."
+    },
+    {
+      "id": "heart_pur_simple_8",
+      "type": "mainText",
+      "text": "Bu — qalbni Allohdan uzoqlashtiradigan barcha narsalardan doimo poklab borish va uni Allohga yaqinlashtiradigan fazilatlar bilan to‘ldirishdir."
+    },
+    {
+      "id": "heart_pur_simple_9",
+      "type": "mainText",
+      "text": "Qalbni poklash quyidagilarni o‘z ichiga oladi:"
+    },
+    {
+      "id": "heart_pur_simple_10",
+      "type": "mainText",
+      "text": "kibrdan qutulish;"
+    },
+    {
+      "id": "heart_pur_simple_11",
+      "type": "mainText",
+      "text": "hasaddan qutulish;"
+    },
+    {
+      "id": "heart_pur_simple_12",
+      "type": "mainText",
+      "text": "adovatdan qutulish;"
+    },
+    {
+      "id": "heart_pur_simple_13",
+      "type": "mainText",
+      "text": "nifoqdan qutulish;"
+    },
+    {
+      "id": "heart_pur_simple_14",
+      "type": "mainText",
+      "text": "dunyoga haddan tashqari muhabbatdan qutulish;"
+    },
+    {
+      "id": "heart_pur_simple_15",
+      "type": "mainText",
+      "text": "hamda quyidagilarni tarbiyalash:"
+    },
+    {
+      "id": "heart_pur_simple_16",
+      "type": "mainText",
+      "text": "ixlos;"
+    },
+    {
+      "id": "heart_pur_simple_17",
+      "type": "mainText",
+      "text": "taqvo;"
+    },
+    {
+      "id": "heart_pur_simple_18",
+      "type": "mainText",
+      "text": "sabr;"
+    },
+    {
+      "id": "heart_pur_simple_19",
+      "type": "mainText",
+      "text": "shukr;"
+    },
+    {
+      "id": "heart_pur_simple_20",
+      "type": "mainText",
+      "text": "Allohga muhabbat;"
+    },
+    {
+      "id": "heart_pur_simple_21",
+      "type": "mainText",
+      "text": "Unga tavakkul."
+    },
+    {
+      "id": "heart_pur_simple_22",
+      "type": "mainText",
+      "text": "Shuning uchun qalbni poklash inson umrining oxirigacha davom etadigan jarayondir."
+    },
+    {
+      "id": "heart_pur_simple_23",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "heart_pur_simple_24",
+      "type": "mainText",
+      "text": "Bir oynani tasavvur qiling."
+    },
+    {
+      "id": "heart_pur_simple_25",
+      "type": "mainText",
+      "text": "U toza bo‘lsa, inson o‘z aksini aniq ko‘radi."
+    },
+    {
+      "id": "heart_pur_simple_26",
+      "type": "mainText",
+      "text": "Ammo oyna chang, kir va dog‘lar bilan qoplansa, undagi tasvir tobora xiralashadi."
+    },
+    {
+      "id": "heart_pur_simple_27",
+      "type": "mainText",
+      "text": "Oynaning o‘zi yo‘qolmaydi."
+    },
+    {
+      "id": "heart_pur_simple_28",
+      "type": "mainText",
+      "text": "U faqat tozalanishga muhtoj bo‘ladi."
+    },
+    {
+      "id": "heart_pur_simple_29",
+      "type": "mainText",
+      "text": "Qalb ham xuddi shunday."
+    },
+    {
+      "id": "heart_pur_simple_30",
+      "type": "mainText",
+      "text": "Har bir gunoh yangi chang qatlamiga o‘xshaydi."
+    },
+    {
+      "id": "heart_pur_simple_31",
+      "type": "mainText",
+      "text": "Har bir adovat, hasad, kibr yoki nifoq qalbda iz qoldiradi."
+    },
+    {
+      "id": "heart_pur_simple_32",
+      "type": "mainText",
+      "text": "Agar inson qalbini tavba, Allohni zikr qilish va yaxshi amallar bilan muntazam poklab borsa, u yana musaffo bo‘ladi va haqiqatni ravshan ko‘ra boshlaydi."
+    },
+    {
+      "id": "heart_pur_simple_33",
+      "type": "mainText",
+      "text": "Ammo qalb poklanmasa, u asta-sekin ibodatning lazzatini yo‘qotadi va gunoh unga odatiy hol bo‘lib ko‘rina boshlaydi."
+    },
+    {
+      "id": "heart_pur_simple_34",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "heart_pur_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "heart_pur_life_examples",
+      "type": "list",
+      "items": [
+        "Ammo oyna chang, kir va dog‘lar bilan qoplansa, undagi tasvir tobora xiralashadi.",
+        "Agar inson qalbini tavba, Allohni zikr qilish va yaxshi amallar bilan muntazam poklab borsa, u yana musaffo bo‘ladi va haqiqatni ravshan ko‘ra boshlaydi.",
+        "Ammo qalb poklanmasa, u asta-sekin ibodatning lazzatini yo‘qotadi va gunoh unga odatiy hol bo‘lib ko‘rina boshlaydi."
+      ]
+    },
+    {
+      "id": "heart_pur_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "heart_pur_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Asosiysi, insonning tashqi ko‘rinishi to‘g‘ri bo‘lsa bas.\" Yo‘q. Islom insondan nafaqat tashqi amallarini, balki qalbining holatini ham isloh qilishni talab qiladi. ________________________________________"
+    },
+    {
+      "id": "heart_pur_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Kimning ilmi ko‘p bo‘lsa, uning qalbi ham albatta pok bo‘ladi.\" Yo‘q. Ko‘p ilmning o‘zi qalb pokligining dalili emas. Tarixda ilmli bo‘lib, ammo kibr yoki nifoq sabab halok bo‘lgan insonlar ham bo‘lgan. ________________________________________"
+    },
+    {
+      "id": "heart_pur_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Qalbni poklash faqat so‘fiylarning vazifasi.\" Yo‘q. Qalbni poklash har bir musulmonning burchidir. Bu haqda Qur'on, sahih Sunnat va Ahl as-Sunna val-Jamoa ulamolari bir ovozdan ta'kidlaganlar. ________________________________________"
+    },
+    {
+      "id": "heart_pur_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Agar qalb buzilgan bo‘lsa, endi uni tuzatib bo‘lmaydi.\" Yo‘q. Inson tirik ekan va tavba eshigi ochiq ekan, Alloh samimiy tavbani qabul qiladi va bandasining qalbini poklaydi. ________________________________________"
+    },
+    {
+      "id": "heart_pur_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "heart_pur_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga rostgo‘ylik bilan javob bering:",
+      "items": [
+        "Men qalbimda qanday kasalliklarni sezaman?",
+        "Meni Allohdan eng ko‘p nima uzoqlashtiradi?",
+        "Oxirgi marta qachon chin dildan tavba qildim?",
+        "Qaysi gunohlarimni hanuz oqlashga harakat qilaman?",
+        "Bugun qalbimni pokroq qilish uchun nima qila olaman?",
+        "________________________________________"
+      ]
+    },
+    {
+      "id": "heart_pur_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "heart_pur_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Xufton namozidan keyin besh daqiqa o‘zingizni hisob-kitob qiling va o‘zingizdan so‘rang: \"Bugun meni Allohga nima yaqinlashtirdi va nima U Zotdan uzoqlashtirdi?\"",
+        "Har kuni Allohdan quyidagicha duo qiling: \"Ey Alloh! Qalbimni nifoqdan, hasaddan, kibirdan va Sen yoqtirmaydigan har qanday narsadan poklagin.\"",
+        "Har kecha ilovada o‘sha kuni qarshi kurashgan bir qalb kasalligini va sizni Allohga yaqinlashtirgan bir yaxshi amalni yozib boring. ________________________________________"
+      ]
+    },
+    {
+      "id": "heart_pur_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "heart_pur_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Qalb insonning barcha so‘zlari va amallarining manbaidir.",
+        "Pok qalb mo‘minning eng katta boyligidir.",
+        "Har bir gunoh, agar tavba qilinmasa, qalbda iz qoldiradi.",
+        "Tavba, Allohni zikr qilish, Qur'on va solih amallar qalbni poklaydi.",
+        "Qalbni isloh qilish tashqi xulq-atvorni isloh qilishdan oldin turishi kerak.",
+        "Qalb qanchalik pok bo‘lsa, inson Allohga shunchalik yaqin bo‘ladi va Unga ixlos hamda muhabbat bilan ibodat qilish shunchalik osonlashadi."
+      ]
+    }
+  ]
+}

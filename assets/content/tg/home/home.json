@@ -1,0 +1,77 @@
+{
+  "prayerCard": {
+    "title": "Намоз — асоси рӯзи шумост",
+    "prayers": [
+      {
+        "id": "fajr",
+        "name": "Бомдод",
+        "fardRakaat": 2
+      },
+      {
+        "id": "dhuhr",
+        "name": "Пешин",
+        "fardRakaat": 4
+      },
+      {
+        "id": "asr",
+        "name": "Аср",
+        "fardRakaat": 4
+      },
+      {
+        "id": "maghrib",
+        "name": "Шом",
+        "fardRakaat": 3
+      },
+      {
+        "id": "isha",
+        "name": "Хуфтан",
+        "fardRakaat": 4
+      }
+    ],
+    "dailyQuotes": [
+      {
+        "text": "Ҳамоно намоз барои мӯъминон дар вақтҳои муайян фарз гардидааст.",
+        "source": "Қуръон, 4:103",
+        "verifiedReference": "Quran 4:103"
+      },
+      {
+        "text": "Эй касоне, ки имон овардаед! Аз сабр ва намоз ёрӣ ҷӯед. Ҳамоно Аллоҳ бо сабркунандагон аст.",
+        "source": "Қуръон, 2:153",
+        "verifiedReference": "Quran 2:153"
+      },
+      {
+        "text": "Ҳамоно намоз инсонро аз корҳои зишт ва нописанд бозмедорад.",
+        "source": "Қуръон, 29:45",
+        "verifiedReference": "Quran 29:45"
+      },
+      {
+        "text": "Барои ёди Ман намозро барпо дор.",
+        "source": "Қуръон, 20:14",
+        "verifiedReference": "Quran 20:14"
+      },
+      {
+        "text": "Миёни инсон ва ширк ва куфр тарк кардани намоз аст.",
+        "source": "Ҳадис, Муслим",
+        "verifiedReference": "Hadith Muslim"
+      },
+      {
+        "text": "Дӯстдоштатарин амал назди Аллоҳ намозест, ки дар вақташ адо карда мешавад.",
+        "source": "Ҳадис, Бухорӣ ва Муслим",
+        "verifiedReference": "Hadith al-Bukhari and Muslim"
+      }
+    ]
+  },
+  "recommended": [
+    {
+      "type": "topic",
+      "id": "develop_patience"
+    }
+  ],
+  "newMaterials": [
+    {
+      "type": "topic",
+      "id": "develop_patience",
+      "addedAt": "2026-07-13"
+    }
+  ]
+}

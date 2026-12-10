@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_public_responsibility",
+  "title": "Jamiyat oldidagi mas‘uliyat",
+  "subtitle": "Jamiyat oldidagi mas‘uliyat odamlar o‘rtasidagi ishonchni mustahkamlaydi, hayotni xavfsizroq qiladi, adolat qaror topishiga xizmat qiladi va har bir insonga umumiy manfaat uchun imkon qadar hissa qo‘shishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religio‘sReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "so‘rceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "so‘rces": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_public_responsibility_1",
+      "type": "section",
+      "title": "Jamiyat oldidagi mas‘uliyat"
+    },
+    {
+      "id": "life_public_responsibility_2",
+      "type": "mainText",
+      "text": "Ba’zilar faqat shaxsiy ibodat bilan shug‘ullanish kifoya, atrofda bo‘layotgan ishlarga e’tibor berish shart emas, deb hisoblaydilar. Boshqalar jamiyatga foyda keltirishni istaydilar, ammo halollikni, insonlarning huquqlarini unutadilar yoki yaxshi maqsad yo‘lida zarar yetkazadilar. Islom jamiyatga g‘amxo‘rlik Allohning haqlari va insonlarning huquqlariga rioya qilish, halol muomala, o‘zaro yordam va zarar yetkazishdan tiyilishdan boshlanishini o‘rgatadi."
+    },
+    {
+      "id": "life_public_responsibility_3",
+      "type": "mainText",
+      "text": "Yechim shundaki, o‘z vazifalarini vijdonan bajarish, jamoat tartibini hurmat qilish, atrofdagilarning huquqlariga rioya etish, foydali ishlarda ishtirok etish va na so‘z, na amal bilan zarar yetkazmaslik kerak."
+    },
+    {
+      "id": "life_public_responsibility_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_public_responsibility_5",
+      "type": "introduction",
+      "text": "Jamiyat oldidagi mas‘uliyat odamlar o‘rtasidagi ishonchni mustahkamlaydi, hayotni xavfsizroq qiladi, adolat qaror topishiga xizmat qiladi va har bir insonga umumiy manfaat uchun imkon qadar hissa qo‘shishga yordam beradi."
+    },
+    {
+      "id": "life_public_responsibility_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_public_responsibility_7",
+      "type": "mainText",
+      "text": "Mo‘min adolat, halollik va insonlarning huquqlariga hurmat bilan jamiyatga foyda keltirishga intiladi."
+    },
+    {
+      "id": "life_public_responsibility_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_public_responsibility_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«...Yaxshilik va taqvoda bir-biringizga yordam bering, g‘noh va adovatda esa bir-biringizga yordam bermang.»\n«Al-Moida» surasi, 5:2.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_responsibility_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Albatta, Alloh adolat qilishni va yaxshilik qilishni buyuradi...»\n«An-Nahl» surasi, 16:90.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_responsibility_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Yer isloh qilinganidan keyin unda buzg‘unchilik qilmang.»\n«Al-A’rof» surasi, 7:56.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_responsibility_12",
+      "type": "mainText",
+      "text": "Bu oyatlar adolatga, yaxshilik yo‘lida o‘zaro yordamga va jamiyatga har qanday zarar yetkazishdan tiyilishga da’vat etadi."
+    },
+    {
+      "id": "life_public_responsibility_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_public_responsibility_14",
+      "type": "hadithEvidence",
+      "text": "Abu Sa’id al-Xudriy رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Sizlardan kim bir munkarni ko‘rsa, uni qo‘li bilan o‘zgartirsin. Agar bunga qodir bo‘lmasa, tili bilan. Agar bunga ham qodir bo‘lmasa, qalbi bilan. Bu esa imonning eng zaif darajasidir.»\nSahih Muslim (49).",
+      "_closed": true
+    },
+    {
+      "id": "life_public_responsibility_15",
+      "type": "hadithEvidence",
+      "text": "Abu Sa’id al-Xudriy رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Zarar yetkazish ham, zararga zararla javob qaytarish ham joiz emas.»\nSunan Ibn Moja (2340). Hadis sahih.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_responsibility_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_public_responsibility_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari musulmonning mas’uliyati faqat shaxsiy ibodat bilan cheklanmasligini tushunganlar. Ular insonlarning huquqlariga rioya qilishga, adolatni qo‘llab-quvvatlashga, muhtojlarga yordam berishga va jamiyatga foyda keltirishga intilganlar hamda buni imonlarining bir qismi deb bilganlar."
+    },
+    {
+      "id": "life_public_responsibility_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_public_responsibility_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy munkarni o‘zgartirish haqidagi hadisni sharhlar ekan, bu ish bilim va imkoniyat doirasida hamda kattaroq zarar kelib chiqishining oldini olishni hisobga olgan holda amalga oshirilishi kerakligini tushuntirgan. Ibn Hajar al-Asqaloniy esa zarar yetkazish taqiqi insonlar o‘rtasidagi barcha munosabatlarga taalluqli ekanini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 49-raqamli hadis sharhi; «Fath al-Bari»; zulm va zarar yetkazishni taqiqlovchi hadislar sharhlari."
+    },
+    {
+      "id": "life_public_responsibility_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_public_responsibility_21",
+      "type": "mainText",
+      "text": "Jamiyat oldidagi mas’uliyat halol mehnatda, qonuniy qoidalarga rioya qilishda, boshqalarning mulkini hurmat qilishda, jamoat joylarini toza saqlashda, qo‘shnilarga yordam berishda, foydali tashabbuslarda qatnashishda va atrofdagilarga zarar yetkazadigan ishlardan tiyilishda namoyon bo‘ladi. Jamiyatga foyda keltirish Shariat me’yorlari yoki insonlarning huquqlarini buzishni oqlamaydi."
+    },
+    {
+      "id": "life_public_responsibility_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_public_responsibility_23",
+      "type": "mainText",
+      "text": "Bir kishi jamoat joyida axlat tashlamaydi va o‘zidan keyin tozalikni saqlaydi. Tadbirkor xodimlariga halol haq to‘laydi va mijozlar oldidagi majburiyatlarini bajaradi. Mahalla aholisi birgalikda hududni tozalashga yordam beradi yoki og‘ir ahvolga tushib qolgan oilani qo‘llab-quvvatlaydi."
+    },
+    {
+      "id": "life_public_responsibility_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_public_responsibility_25",
+      "type": "commonMistake",
+      "text": "Jamiyat oldidagi mas’uliyatni faqat davlat yoki ayrim faollarning vazifasi deb hisoblash."
+    },
+    {
+      "id": "life_public_responsibility_26",
+      "type": "commonMistake",
+      "text": "Foydali maqsadga erishish uchun insonlarning huquqlarini buzish."
+    },
+    {
+      "id": "life_public_responsibility_27",
+      "type": "commonMistake",
+      "text": "Faqat o‘ziga foyda bo‘lgandagina halol bo‘lish."
+    },
+    {
+      "id": "life_public_responsibility_28",
+      "type": "commonMistake",
+      "text": "Qonuniy foyda keltirish imkoniyati bo‘la turib, jamiyatdagi ochiq muammolarga befarq bo‘lish."
+    },
+    {
+      "id": "life_public_responsibility_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_public_responsibility_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_public_responsibility_31",
+      "type": "section",
+      "title": "Kundalik hayotimda atrofdagilarning huquqlarini hurmat qilamanmi?"
+    },
+    {
+      "id": "life_public_responsibility_32",
+      "type": "section",
+      "title": "So‘zlarim va amallarim jamiyatga foyda keltiradimi yoki zarar?"
+    },
+    {
+      "id": "life_public_responsibility_33",
+      "type": "section",
+      "title": "Foydali ishlarda halol va mas’uliyat bilan ishtirok etishga tayyormanmi?"
+    },
+    {
+      "id": "life_public_responsibility_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_public_responsibility_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Uyingiz, ko‘changiz, masjidingiz yoki mahallangiz uchun bitta foydali ish qiling.",
+        "Ishda, yo‘lda yoki jamoat joylarida boshqalarning huquqlarini buzmayotganingizni tekshiring.",
+        "Foydali jamoat tashabbusini qo‘llab-quvvatlang yoki boshqalarga foyda keltirayotgan kishiga yordam bering.",
+        "Atrofdagilarga zarar yetkazishi mumkin bo‘lgan har qanday ishdan voz keching."
+      ]
+    },
+    {
+      "id": "life_public_responsibility_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_public_responsibility_37",
+      "type": "mainText",
+      "text": "Islom Alloh va insonlar oldidagi mas’uliyat tuyg‘usini tarbiyalaydi. Mo‘min atrofdagilarning huquqlariga rioya qiladi, jamoat tartibini hurmat qiladi, halollikni namoyon etadi, yaxshi ishlarda yordam beradi, zarar yetkazishdan tiyiladi va jamiyatga haqiqiy foyda keltirishga intiladi. Bunday xulq odamlar o‘rtasidagi ishonch va adolatni mustahkamlaydi hamda Islomning go‘zal axloqining bir qismidir."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "visit_sick_healing_seven",
+  "status": "available",
+  "source": "Hadith of Ibn ‘Abbas رضي الله عنهما, Abu Dawud and at-Tirmidhi; hasan",
+  "notes": "Recite seven times when visiting a sick person whose death is not immediately present. The promise in the report is understood within Allah’s will, wisdom and decree, not as a human guarantee.",
+  "repeat": 7,
+  "entries": [
+    {
+      "arabic": "أَسْأَلُ اللَّهَ الْعَظِيمَ، رَبَّ الْعَرْشِ الْعَظِيمِ، أَنْ يَشْفِيَكَ",
+      "transliteration": "As’alullahal-‘Azim, Rabbal-‘Arshil-‘Azim, an yashfiyak.",
+      "translation": "I ask Allah the Magnificent, Lord of the Magnificent Throne, to heal you."
+    }
+  ]
+}

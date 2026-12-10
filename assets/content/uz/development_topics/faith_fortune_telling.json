@@ -1,0 +1,812 @@
+{
+  "lessonId": "topic_faith_fortune_telling",
+  "title": "Folbinlik, sehr-jodu va folbinlarga murojaat qilish",
+  "subtitle": "Har bir inson kelajakda uni nima kutayotganini bilishni istaydi. Biz sog‘lig‘imiz, oilamiz, farzandlarimiz, ishimiz, mol-mulkimiz va kelajagimiz haqida tashvishlanamiz. Sinovlar cho‘zilib, javoblar darhol topilmaganda, har qanday yo‘l bilan bo‘lsa ham xotirjamlik topishga intilish paydo bo‘ladi. Aynan shunday paytlarda ko‘pchilik yordamni Islom taqiqlagan joylardan izlay boshlaydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-19"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Naml 27:65; Al-Anam 6:59; Al-Baqarah 2:102",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim; Sunan Abi Dawud; Jami at-Tirmidhi; Sunan Ibn Majah; Sahih al-Bukhari",
+      "reference": "Muslim 2230; Muslim 89; Abu Dawud 3904; At-Tirmidhi 135; Ibn Majah 639; Al-Bukhari 2766",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_fortune_telling_1",
+      "type": "section",
+      "title": "Nima uchun bu mavzu muhim?"
+    },
+    {
+      "id": "faith_fortune_telling_2",
+      "type": "introduction",
+      "text": "Har bir inson kelajakda uni nima kutayotganini bilishni istaydi. Biz sog‘lig‘imiz, oilamiz, farzandlarimiz, ishimiz, mol-mulkimiz va kelajagimiz haqida tashvishlanamiz. Sinovlar cho‘zilib, javoblar darhol topilmaganda, har qanday yo‘l bilan bo‘lsa ham xotirjamlik topishga intilish paydo bo‘ladi. Aynan shunday paytlarda ko‘pchilik yordamni Islom taqiqlagan joylardan izlay boshlaydi."
+    },
+    {
+      "id": "faith_fortune_telling_3",
+      "type": "introduction",
+      "text": "Bugun buning uchun o‘zini sehrgar yoki bashoratchi deb ataydigan odamning oldiga borish ham shart emas. Telefonni ochish, munajjimlar bashoratini ko‘rsatadigan ilovani o‘rnatish, «bugungi bashorat»ni o‘qish, «ertaga seni nima kutmoqda» degan testni ishlash yoki o‘zini ekstrasens, g‘ayritabiiy kuch egasi, bashoratchi, ruhlar bilan aloqa qiluvchi yoki taqdirni o‘zgartira olishini da’vo qiladigan tabib deb tanishtiruvchi kishiga murojaat qilish kifoya. Bularning barchasi ko‘pincha zararsiz ko‘ngilochar mashg‘ulot, qadimiy hikmat, ruhiy yordam yoki zamonaviy ilm sifatida taqdim etiladi."
+    },
+    {
+      "id": "faith_fortune_telling_4",
+      "type": "introduction",
+      "text": "Islom esa butunlay boshqa yo‘lni o‘rgatadi. Mo‘min biladiki, g‘ayb ilmi faqat Allohga xosdir. Qalbning xotirjamligi yashirin bilimlarni izlash bilan emas, balki mustahkam tavhid, ixlos, Allohga tavakkul qilish, duo, joiz sabablarni qo‘llash va sabr orqali hosil bo‘ladi."
+    },
+    {
+      "id": "faith_fortune_telling_5",
+      "type": "introduction",
+      "text": "Shuning uchun bu mavzu faqat ochiq-oydin sehr-jodu haqida emas. Bu inson qalbini kimga bog‘layotgani, javoblarni kimdan izlayotgani va hayotiy qarorlarini nimaga asoslayotgani haqidadir."
+    },
+    {
+      "id": "faith_fortune_telling_6",
+      "type": "section",
+      "title": "Folbinlik, sehr-jodu va bashoratchilarga murojaat qilish nima?"
+    },
+    {
+      "id": "faith_fortune_telling_7",
+      "type": "mainText",
+      "text": "Folbinlik — bu g‘aybni, kelajakni yoki yashirin narsalarni Allohning ishonchli vahiyiga asoslanmagan va shar’an joiz sabab bo‘lmagan usullar orqali bilishga urinishdir."
+    },
+    {
+      "id": "faith_fortune_telling_8",
+      "type": "mainText",
+      "text": "Folbinlikka qadimdan mavjud bo‘lgan va bugungi kunda ham uchraydigan turli shakllar kiradi:"
+    },
+    {
+      "id": "faith_fortune_telling_9",
+      "type": "mainText",
+      "text": "munajjimlar bashorati va astrologik prognozlar;"
+    },
+    {
+      "id": "faith_fortune_telling_10",
+      "type": "mainText",
+      "text": "kartalar, runlar, qahva qoldig‘i, mum, ko‘zgular va boshqa buyumlar orqali fol ochish;"
+    },
+    {
+      "id": "faith_fortune_telling_11",
+      "type": "mainText",
+      "text": "kaft chiziqlari, tug‘ilgan sana, raqamlar, ismlar va shunga o‘xshash usullar orqali bashorat qilish;"
+    },
+    {
+      "id": "faith_fortune_telling_12",
+      "type": "mainText",
+      "text": "g‘aybni bilishini da’vo qiladigan bashoratchilar, ekstrasenslar, mediumlar va boshqa shaxslarga murojaat qilish;"
+    },
+    {
+      "id": "faith_fortune_telling_13",
+      "type": "mainText",
+      "text": "har kuni «taqdir bashorati», «yulduzlar maslahati» yoki «sizning kelajagingiz»ni e’lon qiladigan mobil ilovalar va internet xizmatlari."
+    },
+    {
+      "id": "faith_fortune_telling_14",
+      "type": "mainText",
+      "text": "Bu usullarning barchasini bir narsa birlashtiradi: insonga odamlardan yashirin bo‘lgan narsalarni bilish va’da qilinadi."
+    },
+    {
+      "id": "faith_fortune_telling_15",
+      "type": "mainText",
+      "text": "Sehr-jodu (sihr) esa alohida mavzudir. Islom nuqtayi nazaridan sihrning mavjudligi haqiqat bo‘lib, bu Qur’on va Sunnat bilan tasdiqlangan. Ammo bu har qanday g‘ayrioddiy hodisa albatta sehr-jodu sababli yuz beradi degani emas."
+    },
+    {
+      "id": "faith_fortune_telling_16",
+      "type": "mainText",
+      "text": "Sehr-jodu harom amallarni, aldovni, shaytonlardan foydalanishni, firibgarlikni, ruhiy ta’sirni yoki bir necha usullarning aralashmasini o‘z ichiga olishi mumkin. Odamlar sehr-jodu deb ataydigan har bir narsa ham aslida sihr bo‘lavermaydi."
+    },
+    {
+      "id": "faith_fortune_telling_17",
+      "type": "mainText",
+      "text": "Shuningdek, bir-biridan farq qiladigan bir necha masalani ajratib tushunish zarur."
+    },
+    {
+      "id": "faith_fortune_telling_18",
+      "type": "mainText",
+      "text": "Agar biror kishi Allohdan mustaqil ravishda g‘aybni bilishini da’vo qilsa yoki vahiy bo‘lmasdan turib kelajakni, odamlarning taqdirini yoki yashirin voqealarni bilish qobiliyatini o‘ziga nisbat bersa, bunday da’vo Islom aqidasining asoslariga zid hisoblanadi."
+    },
+    {
+      "id": "faith_fortune_telling_19",
+      "type": "mainText",
+      "text": "Agar kimdir ayyorona savollar, kuzatuvchanlik, psixologik bilimlar, tasodifiy mos kelishlar yoki umumiy va noaniq gaplar orqali o‘zini g‘ayritabiiy qobiliyat egasidek ko‘rsatishga urinsa, bu haqiqiy sehr-jodu bo‘lmasa ham, firibgarlik va ruhiy manipulyatsiyaning bir ko‘rinishidir."
+    },
+    {
+      "id": "faith_fortune_telling_20",
+      "type": "mainText",
+      "text": "Agar inson xavotir buzilishi, tushkunlik, ruhiy kasallik, asab tizimi bilan bog‘liq muammolar yoki boshqa kasalliklardan aziyat chekayotgan bo‘lsa, buning o‘zi sehr-joduning dalili emas. Bunday holatlarda malakali shifokorlarga murojaat qilish, davolanishning joiz sabablaridan foydalanish, shu bilan birga duo qilish va Qur’on tilovat qilish lozim."
+    },
+    {
+      "id": "faith_fortune_telling_21",
+      "type": "mainText",
+      "text": "Shuningdek, oilaviy kelishmovchiliklar, moliyaviy qiyinchiliklar, ishdagi muvaffaqiyatsizliklar, kasalliklar yoki hayotdagi sinovlarni avtomatik ravishda sihr ta’siriga bog‘lash to‘g‘ri emas. Ba’zan bunga insonning o‘z xatolari, ba’zan tabiiy sabablar, ba’zan Allohning sinovi, ba’zan esa tibbiy muammolar sabab bo‘ladi."
+    },
+    {
+      "id": "faith_fortune_telling_22",
+      "type": "mainText",
+      "text": "Mo‘min haqiqiy sabablarni gumon va taxminlardan ajratishi hamda hayotini qo‘rquv va asossiz gumonlarga qurmasligi kerak."
+    },
+    {
+      "id": "faith_fortune_telling_23",
+      "type": "section",
+      "title": "Bu nima uchun xavfli?"
+    },
+    {
+      "id": "faith_fortune_telling_24",
+      "type": "mainText",
+      "text": "Folbinlik va bashoratchilarga murojaat qilishning eng katta xavfi faqat noto‘g‘ri ma’lumot olishda emas. Bundan ham xavflisi shundaki, insonning qalbi asta-sekin o‘zgarib boradi."
+    },
+    {
+      "id": "faith_fortune_telling_25",
+      "type": "mainText",
+      "text": "Inson javobni endi Allohdan emas, folbindan kutadigan bo‘ladi."
+    },
+    {
+      "id": "faith_fortune_telling_26",
+      "type": "mainText",
+      "text": "U umidini Allohga emas, navbatdagi bashoratga bog‘laydi."
+    },
+    {
+      "id": "faith_fortune_telling_27",
+      "type": "mainText",
+      "text": "U Allohdan emas, yomon bashoratdan qo‘rqadigan bo‘ladi."
+    },
+    {
+      "id": "faith_fortune_telling_28",
+      "type": "mainText",
+      "text": "Vaqt o‘tishi bilan qarorlar tafakkur, maslahat, istixora va joiz sabablar asosida emas, balki munajjimlar bashorati, kartalar yoki begona odamlarning so‘zlari ta’sirida qabul qilina boshlaydi."
+    },
+    {
+      "id": "faith_fortune_telling_29",
+      "type": "mainText",
+      "text": "Bu holat Allohga bo‘lgan haqiqiy tavakkulni zaiflashtiradi."
+    },
+    {
+      "id": "faith_fortune_telling_30",
+      "type": "mainText",
+      "text": "Iymonga zarar yetkazishdan tashqari yana boshqa oqibatlar ham yuzaga keladi."
+    },
+    {
+      "id": "faith_fortune_telling_31",
+      "type": "mainText",
+      "text": "Inson doimiy bashoratlarga qaram bo‘lib qoladi."
+    },
+    {
+      "id": "faith_fortune_telling_32",
+      "type": "mainText",
+      "text": "Ichki xotirjamligini yo‘qotadi."
+    },
+    {
+      "id": "faith_fortune_telling_33",
+      "type": "mainText",
+      "text": "Har qanday tasodifni alomat deb qabul qiladi."
+    },
+    {
+      "id": "faith_fortune_telling_34",
+      "type": "mainText",
+      "text": "Kelajakdan qo‘rqish, xavotir va shubhalar kuchayadi."
+    },
+    {
+      "id": "faith_fortune_telling_35",
+      "type": "mainText",
+      "text": "Ko‘plab oilalar yana va yana «sehrni yechib beramiz», «turmush o‘rtog‘ingizni qaytaramiz», «savdoda omad keltiramiz», «barcha kasalliklarni davolaymiz» yoki «kelajakni ochib beramiz» deb va’da qiladigan odamlarga murojaat qilib, katta mablag‘larini yo‘qotadilar."
+    },
+    {
+      "id": "faith_fortune_telling_36",
+      "type": "mainText",
+      "text": "Afsuski, ko‘plab firibgarlar odamlarning dardi va musibatidan foydalanadilar. Ular insonning qo‘rquvini sezadilar, yo‘naltiruvchi savollar beradilar, umumiy gaplarni aytadilar va keyin yangi «marosimlar», «tozalashlar» yoki «himoya» uchun yana ko‘proq pul talab qiladilar. Bu yordam emas, balki odamlarning musibatidan foyda ko‘rishdir."
+    },
+    {
+      "id": "faith_fortune_telling_37",
+      "type": "mainText",
+      "text": "Mo‘min shuni yodda tutishi kerakki, o‘zini tabib yoki shifobaxsh deb tanishtirgan har bir kishi firibgar bo‘lavermaydi. Shuningdek, har qanday g‘ayrioddiy hodisa ham sehr-jodu bilan bog‘liq emas. Har bir holat ehtiyotkorlik, ilm va tekshiruvni talab qiladi."
+    },
+    {
+      "id": "faith_fortune_telling_38",
+      "type": "mainText",
+      "text": "Yana shuni ham unutmaslik kerakki, ayrim odamlarning xatosi sababli hech kimni dalilsiz sehr-joduda ayblash yoki muayyan shaxs haqida kufr hukmini chiqarishga hech kimning haqqi yo‘q. Bunday hukmlar ilmni, zarur shartlarning bajarilishini va to‘siqlarning mavjud emasligini talab qiladi hamda oddiy odamlarning shoshilinch xulosalariga kirmaydi."
+    },
+    {
+      "id": "faith_fortune_telling_39",
+      "type": "section",
+      "title": "Bu haqda Qur’on nima deydi?"
+    },
+    {
+      "id": "faith_fortune_telling_40",
+      "type": "mainText",
+      "text": "Alloh bir necha oyatlarda g‘ayb ilmi faqat O‘ziga tegishli ekanini eslatadi."
+    },
+    {
+      "id": "faith_fortune_telling_41",
+      "type": "quranEvidence",
+      "text": "«Ayting: Osmonlar va yerdagi hech kim g‘aybni bilmaydi, faqat Allohgina biladi...»\n(«An-Naml» surasi, 27:65)"
+    },
+    {
+      "id": "faith_fortune_telling_42",
+      "type": "mainText",
+      "text": "Bu oyat Islom aqidasining eng muhim asoslaridan birini bayon qiladi. Hech bir inson o‘z-o‘zidan kelajakni, yashirin voqealarni yoki odamlarning taqdirini bilmaydi. Agar Alloh payg‘ambarlariga vahiy orqali g‘aybning bir qismini bildirgan bo‘lsa, bu U Zotning irodasi bilan bo‘lgan istisno bo‘lib, insonning mustaqil qobiliyati emas."
+    },
+    {
+      "id": "faith_fortune_telling_43",
+      "type": "quranEvidence",
+      "text": "Alloh yana marhamat qiladi:\n«G‘ayb kalitlari Uning huzuridadir. Ularni Undan boshqa hech kim bilmaydi...»\n(«Al-An’om» surasi, 6:59)"
+    },
+    {
+      "id": "faith_fortune_telling_44",
+      "type": "mainText",
+      "text": "Shuning uchun musulmon kelajak haqidagi bilimni odamlardan emas, balki olamlarning Parvardigoriga tavakkul qilish orqali izlaydi."
+    },
+    {
+      "id": "faith_fortune_telling_45",
+      "type": "quranEvidence",
+      "text": "Horut va Morut qissasini bayon qilar ekan, Alloh odamlar ulardan o‘zlariga zarar keltiradigan va ular uchun sinov bo‘lgan sehr-joduni o‘rganayotganlarini xabar qiladi. Shu bilan birga farishtalar ularni bu ish bilan kufrga tushib qolmaslik haqida ogohlantirgan edilar.\n(«Al-Baqara» surasi, 2:102)"
+    },
+    {
+      "id": "faith_fortune_telling_46",
+      "type": "mainText",
+      "text": "Bu oyat sihrning sinov sifatida mavjudligini tasdiqlaydi va shu bilan birga musulmon uni izlamasligi, o‘rganmasligi va unga murojaat qilmasligi kerakligini ko‘rsatadi."
+    },
+    {
+      "id": "faith_fortune_telling_47",
+      "type": "section",
+      "title": "Bu haqda ishonchli Sunnat nima deydi?"
+    },
+    {
+      "id": "faith_fortune_telling_48",
+      "type": "mainText",
+      "text": "Rasululloh ﷺ musulmonlarni folbinlar va bashoratchilarga murojaat qilishdan qattiq ogohlantirganlar."
+    },
+    {
+      "id": "faith_fortune_telling_49",
+      "type": "hadithEvidence",
+      "text": "Sahih hadislardan birida rivoyat qilinishicha, kim folbinning oldiga borib undan biror narsa haqida so‘rasa, uning namozi qirq kun davomida savob jihatidan qabul qilinmaydi.\n(Sahih Muslim, № 2230)"
+    },
+    {
+      "id": "faith_fortune_telling_50",
+      "type": "mainText",
+      "text": "Bu hadis, hatto inson shunchaki qiziqish uchun borgan bo‘lsa ham, bunday odamlarga murojaat qilish naqadar og‘ir ish ekanini ko‘rsatadi."
+    },
+    {
+      "id": "faith_fortune_telling_51",
+      "type": "hadithEvidence",
+      "text": "Yana bir sahih hadisda Rasululloh ﷺ kim bashoratchi yoki folbinning oldiga borib, uning aytganlariga ishonsa, Payg‘ambar ﷺ olib kelgan ta’limotga zid bo‘lgan nihoyatda og‘ir gunohni sodir etgani haqida ogohlantirganlar.\n(Sunan Abu Dovud, № 3904; Sunan at-Termiziy, № 135; Sunan Ibn Moja, № 639. Bu hadisni bir qator olimlar, jumladan Shayx al-Alboniy sahih deb baholagan.)"
+    },
+    {
+      "id": "faith_fortune_telling_52",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Rasululloh ﷺ sehr-joduni halokatga olib boruvchi eng katta gunohlar qatoriga kiritganlar.\n(Sahih al-Buxoriy, № 2766; Sahih Muslim, № 89)"
+    },
+    {
+      "id": "faith_fortune_telling_53",
+      "type": "mainText",
+      "text": "Bu hadislar Islom folbinlik va sehr-joduni zararsiz ko‘ngilochar mashg‘ulot yoki madaniy an’ana deb hisoblamasligini ko‘rsatadi. Ular insonning iymoni uchun jiddiy xavf tug‘diradi, chunki tavhidni zaiflashtiradi, Allohga bo‘lgan tavakkulni susaytiradi hamda adashish, qo‘rquv va firibgarlik eshigini ochadi."
+    },
+    {
+      "id": "faith_fortune_telling_54",
+      "type": "section",
+      "title": "Rasululloh ﷺning sahobalari tavhidni qanday asraganlar?"
+    },
+    {
+      "id": "faith_fortune_telling_55",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari g‘ayb ilmi faqat Allohga tegishli ekanini hammadan yaxshi bilganlar. Shu sababli ular kelajakni bilish uchun folbinlarga murojaat qilmaganlar va hayotlarini bashoratlarga bog‘lamaganlar."
+    },
+    {
+      "id": "faith_fortune_telling_56",
+      "type": "mainText",
+      "text": "Sinovlarga duch kelganlarida ular kelajakni bilishga urinmaganlar. Aksincha, Allohga duo qilganlar, o‘zaro maslahatlashganlar, joiz sabablarni qo‘llaganlar va sabr qilganlar. Ular insonga ertaga nima bo‘lishini bilish berilmaganini va aynan shu narsa iymon sinovining bir qismi ekanini tushunganlar."
+    },
+    {
+      "id": "faith_fortune_telling_57",
+      "type": "mainText",
+      "text": "Shuningdek, ular har bir kasallikni, har bir moliyaviy yo‘qotishni yoki har bir oilaviy muammoni yashirin sabablar bilan izohlamaganlar. Ular sinovlarning turlicha bo‘lishini bilganlar: ba’zan bu insonning o‘z xatolarining oqibati bo‘ladi, ba’zan tabiiy sabablar tufayli yuz beradi, ba’zan Allohning sinovi bo‘ladi, ba’zan esa inson uning hikmatini bilmaydi. Shu sababli ular dalilsiz ayblash va asossiz gumonlardan yiroq bo‘lganlar."
+    },
+    {
+      "id": "faith_fortune_telling_58",
+      "type": "mainText",
+      "text": "Ularning qalblari g‘aybni bilishini da’vo qiladigan odamlarga emas, Allohga bog‘langan edi."
+    },
+    {
+      "id": "faith_fortune_telling_59",
+      "type": "section",
+      "title": "Islom ulamolari bu masalani qanday tushuntirganlar?"
+    },
+    {
+      "id": "faith_fortune_telling_60",
+      "type": "mainText",
+      "text": "Ahl as-Sunna ulamolari bu mavzuning asosi tavhidni asrash ekanini tushuntirganlar."
+    },
+    {
+      "id": "faith_fortune_telling_61",
+      "type": "mainText",
+      "text": "Ular g‘aybni faqat Alloh bilishini, faqat O‘zi xohlagan qismini payg‘ambarlariga vahiy orqali bildirganini bayon qilganlar."
+    },
+    {
+      "id": "faith_fortune_telling_62",
+      "type": "mainText",
+      "text": "Shuningdek, ular inson ayrim narsalarni tajriba, ilm, kuzatuv va hisob-kitob orqali bilishi mumkinligini tushuntirganlar. Shifokor kasallikning rivojlanishini taxmin qilishi, iqtisodchi bozor o‘zgarishlarini tahlil qilishi, meteorolog esa kuzatuv va ilmiy ma’lumotlarga asoslanib ob-havo prognozini berishi mumkin. Bularning barchasi sabablarni o‘rganishga taalluqli bo‘lib, g‘aybni bilish emas."
+    },
+    {
+      "id": "faith_fortune_telling_63",
+      "type": "mainText",
+      "text": "Ammo kimdir vahiy bo‘lmasdan turib g‘aybni bilishini, odamlarning taqdirini aytishini yoki yashirin narsalarni ochib berishini va taqdirni o‘zgartirishini da’vo qilsa, bunday da’volar Islom ta’limotiga zid hisoblanadi."
+    },
+    {
+      "id": "faith_fortune_telling_64",
+      "type": "mainText",
+      "text": "Ulamolar yana ikki xil xatodan ogohlantirganlar."
+    },
+    {
+      "id": "faith_fortune_telling_65",
+      "type": "mainText",
+      "text": "Bir tomondan, sihrning mavjudligini inkor etish to‘g‘ri emas, chunki bu Qur’on va Sunnat bilan tasdiqlangan."
+    },
+    {
+      "id": "faith_fortune_telling_66",
+      "type": "mainText",
+      "text": "Ikkinchi tomondan esa, har bir kasallikni, har bir oilaviy muammoni yoki har bir hayotiy muvaffaqiyatsizlikni sehr-joduga bog‘lash ham noto‘g‘ri."
+    },
+    {
+      "id": "faith_fortune_telling_67",
+      "type": "mainText",
+      "text": "Musulmon Allohga tavakkul qilishni joiz sabablarni qo‘llash bilan birlashtirishi lozim."
+    },
+    {
+      "id": "faith_fortune_telling_68",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "faith_fortune_telling_69",
+      "type": "mainText",
+      "text": "Tasavvur qiling, bir inson kechasi notanish yo‘ldan ketmoqda."
+    },
+    {
+      "id": "faith_fortune_telling_70",
+      "type": "mainText",
+      "text": "Agar uning yonida yo‘lni yaxshi biladigan tajribali yo‘lboshchi bo‘lsa, u xotirjam holda unga ergashadi."
+    },
+    {
+      "id": "faith_fortune_telling_71",
+      "type": "mainText",
+      "text": "Ammo agar begona bir kishi kelib:"
+    },
+    {
+      "id": "faith_fortune_telling_72",
+      "type": "mainText",
+      "text": "«Men sening butun kelajagingni bilaman. Faqat men aytgan ishni qil», —"
+    },
+    {
+      "id": "faith_fortune_telling_73",
+      "type": "mainText",
+      "text": "desa, aqlli inson hayotini unga ishonib topshirmaydi."
+    },
+    {
+      "id": "faith_fortune_telling_74",
+      "type": "mainText",
+      "text": "Bundan ham ko‘proq, mo‘min qalbini g‘aybni bilishini da’vo qiladigan kishiga ishonib topshirmaydi."
+    },
+    {
+      "id": "faith_fortune_telling_75",
+      "type": "mainText",
+      "text": "Alloh hamma narsani biladi."
+    },
+    {
+      "id": "faith_fortune_telling_76",
+      "type": "mainText",
+      "text": "Inson esa faqat Alloh vahiy, tajriba, kuzatuv va joiz sabablar orqali bilishga imkon bergan narsalarnigina biladi."
+    },
+    {
+      "id": "faith_fortune_telling_77",
+      "type": "mainText",
+      "text": "Shuning uchun musulmon bashoratlardan qo‘rqib yashamaydi."
+    },
+    {
+      "id": "faith_fortune_telling_78",
+      "type": "mainText",
+      "text": "U Allohning rahmatidan umidvor bo‘lib yashaydi va joiz sabablar doirasida qo‘lidan kelgan barcha ishni qiladi."
+    },
+    {
+      "id": "faith_fortune_telling_79",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "faith_fortune_telling_80",
+      "type": "subtitle",
+      "text": "Munajjimlar bashorati va ijtimoiy tarmoqlardagi «prognozlar»"
+    },
+    {
+      "id": "faith_fortune_telling_81",
+      "type": "mainText",
+      "text": "Bir inson har tong ilovani ochib quyidagilarni o‘qiydi:"
+    },
+    {
+      "id": "faith_fortune_telling_82",
+      "type": "mainText",
+      "text": "«Bugun sizni muhim uchrashuv kutmoqda.»"
+    },
+    {
+      "id": "faith_fortune_telling_83",
+      "type": "mainText",
+      "text": "«Bugun yangi ish boshlash tavsiya etilmaydi.»"
+    },
+    {
+      "id": "faith_fortune_telling_84",
+      "type": "mainText",
+      "text": "«Bugun sizning burjingiz uchun xavfli kun.»"
+    },
+    {
+      "id": "faith_fortune_telling_85",
+      "type": "mainText",
+      "text": "Vaqt o‘tishi bilan u rejalarini vaziyat talab qilgani uchun emas, balki navbatdagi bashoratni o‘qigani uchun o‘zgartira boshlaydi."
+    },
+    {
+      "id": "faith_fortune_telling_86",
+      "type": "mainText",
+      "text": "Muammo faqat matnning o‘zida emas."
+    },
+    {
+      "id": "faith_fortune_telling_87",
+      "type": "mainText",
+      "text": "Asosiy muammo shundaki, qalb yo‘l-yo‘riqni endi Allohdan emas, tasodifiy bashoratlardan kutadigan bo‘ladi."
+    },
+    {
+      "id": "faith_fortune_telling_88",
+      "type": "mainText",
+      "text": "Mo‘min kunini Allohni zikr qilish, duo va joiz rejalashtirish bilan boshlagani afzal, bunday bashoratlar bilan emas."
+    },
+    {
+      "id": "faith_fortune_telling_89",
+      "type": "mainText",
+      "text": "Kartalar yoki qahva qoldig‘i orqali «shunchaki ko‘ngil ochish»"
+    },
+    {
+      "id": "faith_fortune_telling_90",
+      "type": "mainText",
+      "text": "Ba’zilar shunday deydilar:"
+    },
+    {
+      "id": "faith_fortune_telling_91",
+      "type": "mainText",
+      "text": "«Biz ishonmaymiz, shunchaki ko‘ngil ochish uchun.»"
+    },
+    {
+      "id": "faith_fortune_telling_92",
+      "type": "mainText",
+      "text": "Ammo vaqt o‘tishi bilan ayrimlar tasodifiy mos kelishlarga e’tibor bera boshlaydilar, keyin yana shu ishlarga qaytadilar va oxir-oqibat buni jiddiy qabul qiladigan bo‘ladilar."
+    },
+    {
+      "id": "faith_fortune_telling_93",
+      "type": "mainText",
+      "text": "Hamma narsa o‘yin sifatida boshlangan bo‘lsa ham, qalb asta-sekin javoblarni izlash taqiqlangan joylarga o‘rganib qoladi."
+    },
+    {
+      "id": "faith_fortune_telling_94",
+      "type": "mainText",
+      "text": "Shuning uchun musulmon iymonini asrash maqsadida bunday «ko‘ngilochar» mashg‘ulotlardan uzoq turadi."
+    },
+    {
+      "id": "faith_fortune_telling_95",
+      "type": "subtitle",
+      "text": "Ekstrasenslar va pullik maslahatlar"
+    },
+    {
+      "id": "faith_fortune_telling_96",
+      "type": "mainText",
+      "text": "Bir inson biznesi, oilasi yoki kasalligi sababli tashvishda."
+    },
+    {
+      "id": "faith_fortune_telling_97",
+      "type": "mainText",
+      "text": "Unga barcha muammolarining sababini aytib berishlarini, kelajagini ko‘rsatishlarini yoki taqdirini o‘zgartirishlarini va’da qiladilar."
+    },
+    {
+      "id": "faith_fortune_telling_98",
+      "type": "mainText",
+      "text": "Ba’zan bunday odamlar umumiy gaplarni aytadilar, insonning reaksiyasini diqqat bilan kuzatadilar yoki kerakli ma’lumotni uning o‘zidan olish uchun ayyorona savollar beradilar."
+    },
+    {
+      "id": "faith_fortune_telling_99",
+      "type": "mainText",
+      "text": "Qo‘rquvga tushgan insonga ularning g‘ayritabiiy qobiliyatga ega ekanlari tuyuladi."
+    },
+    {
+      "id": "faith_fortune_telling_100",
+      "type": "mainText",
+      "text": "Natijada u pulini ham, qalbining xotirjamligini ham yo‘qotadi va yanada ko‘proq adashadi."
+    },
+    {
+      "id": "faith_fortune_telling_101",
+      "type": "mainText",
+      "text": "Mo‘min muammolarining yechimini joiz sabablar, duo, istixora, bilimli insonlar bilan maslahatlashish va Allohga tavakkul qilish orqali izlaydi."
+    },
+    {
+      "id": "faith_fortune_telling_102",
+      "type": "subtitle",
+      "text": "Tabib niqobi ostidagi firibgarlar"
+    },
+    {
+      "id": "faith_fortune_telling_103",
+      "type": "mainText",
+      "text": "Ba’zi odamlar o‘zlarini tabib yoki shifobaxsh deb tanishtiradilar, ammo tushunarsiz belgilar, yashirin marosimlar, noma’lum iboralar, odamlarni qo‘rqitish yoki doimiy ravishda yangi to‘lovlarni talab qilish kabi usullardan foydalanadilar."
+    },
+    {
+      "id": "faith_fortune_telling_104",
+      "type": "mainText",
+      "text": "Islom bunday yo‘llarni ma’qullamaydi."
+    },
+    {
+      "id": "faith_fortune_telling_105",
+      "type": "mainText",
+      "text": "Agar insonga ma’naviy yordam kerak bo‘lsa, shar’iy ruqya Qur’on va sahih duolarga asoslanadi. Unda yashirin marosimlar, tushunarsiz so‘zlar yoki insonlarning qo‘rquvidan foydalanish bo‘lmaydi."
+    },
+    {
+      "id": "faith_fortune_telling_106",
+      "type": "mainText",
+      "text": "Odamlarni qo‘rqitishga, ularning taqdirini to‘liq boshqarishni va’da qilishga yoki muntazam pul undirib borishga asoslangan har qanday «yordam» jiddiy shubha uyg‘otishi kerak."
+    },
+    {
+      "id": "faith_fortune_telling_107",
+      "type": "subtitle",
+      "text": "Oilaviy tashvish"
+    },
+    {
+      "id": "faith_fortune_telling_108",
+      "type": "mainText",
+      "text": "Ba’zan er-xotin o‘rtasida janjallar ko‘payadi."
+    },
+    {
+      "id": "faith_fortune_telling_109",
+      "type": "mainText",
+      "text": "Kimdir darrov:"
+    },
+    {
+      "id": "faith_fortune_telling_110",
+      "type": "mainText",
+      "text": "«Bu albatta sehr-jodu», —"
+    },
+    {
+      "id": "faith_fortune_telling_111",
+      "type": "mainText",
+      "text": "deydi."
+    },
+    {
+      "id": "faith_fortune_telling_112",
+      "type": "mainText",
+      "text": "Shundan keyin ular munosabatlarini yaxshilash, bir-birini tushunish, xatolarini tuzatish yoki oilaviy mutaxassisga murojaat qilish o‘rniga faqat sirli sabablarni qidira boshlaydilar."
+    },
+    {
+      "id": "faith_fortune_telling_113",
+      "type": "mainText",
+      "text": "Holbuki, ba’zan haqiqiy sabab mutlaqo boshqacha bo‘ladi: yig‘ilib qolgan ranjishlar, charchoq, hurmatning yo‘qligi, moliyaviy qiyinchiliklar yoki muloqotdagi muammolar."
+    },
+    {
+      "id": "faith_fortune_telling_114",
+      "type": "mainText",
+      "text": "Shuning uchun ilm va dalilsiz xulosa chiqarish mumkin emas."
+    },
+    {
+      "id": "faith_fortune_telling_115",
+      "type": "subtitle",
+      "text": "Kasallik va ruhiy salomatlik"
+    },
+    {
+      "id": "faith_fortune_telling_116",
+      "type": "mainText",
+      "text": "Bir insonda kuchli xavotir, uyqusizlik, vahima xurujlari, bezovta qiluvchi fikrlar yoki og‘ir tushkunlik paydo bo‘ladi."
+    },
+    {
+      "id": "faith_fortune_telling_117",
+      "type": "mainText",
+      "text": "Ba’zi odamlar darrov:"
+    },
+    {
+      "id": "faith_fortune_telling_118",
+      "type": "mainText",
+      "text": "«Bu albatta sehr-jodu», —"
+    },
+    {
+      "id": "faith_fortune_telling_119",
+      "type": "mainText",
+      "text": "deydilar."
+    },
+    {
+      "id": "faith_fortune_telling_120",
+      "type": "mainText",
+      "text": "Bunday shoshqaloq xulosa insonni zarur tibbiy yordamdan mahrum qilishi mumkin."
+    },
+    {
+      "id": "faith_fortune_telling_121",
+      "type": "mainText",
+      "text": "Islom davolanishga chaqiradi."
+    },
+    {
+      "id": "faith_fortune_telling_122",
+      "type": "mainText",
+      "text": "Shuning uchun jismoniy yoki ruhiy alomatlar paydo bo‘lsa, malakali shifokor yoki tegishli mutaxassisga murojaat qilish zarur."
+    },
+    {
+      "id": "faith_fortune_telling_123",
+      "type": "mainText",
+      "text": "Qur’on tilovati, shar’iy ruqya, duo va Allohni zikr qilish mo‘min uchun ulug‘ ne’matlardandir. Ammo zarur bo‘lganda ular tibbiy tekshiruv va davolanishning o‘rnini bosa olmaydi."
+    },
+    {
+      "id": "faith_fortune_telling_124",
+      "type": "mainText",
+      "text": "Mo‘min ma’naviy vositalarni joiz moddiy sabablar bilan birga qo‘llaydi."
+    },
+    {
+      "id": "faith_fortune_telling_125",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "faith_fortune_telling_126",
+      "type": "mainText",
+      "text": "Ba’zilar munajjimlar bashoratini o‘qishning hech qanday ahamiyati yo‘q deb o‘ylaydilar."
+    },
+    {
+      "id": "faith_fortune_telling_127",
+      "type": "mainText",
+      "text": "Boshqalar esa har bir hodisada sehr-joduning alomatini ko‘radilar."
+    },
+    {
+      "id": "faith_fortune_telling_128",
+      "type": "mainText",
+      "text": "Ba’zilar dalilsiz aniq odamlarni ayblaydilar."
+    },
+    {
+      "id": "faith_fortune_telling_129",
+      "type": "mainText",
+      "text": "Yana boshqalar faqat sirli sabablarni qidirib, tibbiy yordamni butunlay rad etadilar."
+    },
+    {
+      "id": "faith_fortune_telling_130",
+      "type": "mainText",
+      "text": "Shuningdek:"
+    },
+    {
+      "id": "faith_fortune_telling_131",
+      "type": "mainText",
+      "text": "«Menga shunday bashorat qilishdi — buni hammaga yuboring», —"
+    },
+    {
+      "id": "faith_fortune_telling_132",
+      "type": "mainText",
+      "text": "degan xabarlarni tarqatadiganlar ham bor."
+    },
+    {
+      "id": "faith_fortune_telling_133",
+      "type": "mainText",
+      "text": "Bunday ishlar faqat adashish va xavotirni yanada kuchaytiradi."
+    },
+    {
+      "id": "faith_fortune_telling_134",
+      "type": "mainText",
+      "text": "Yana bir xato — shar’iy ruqya bilan shifokorga murojaat qilishni bir-biriga zid deb hisoblashdir."
+    },
+    {
+      "id": "faith_fortune_telling_135",
+      "type": "mainText",
+      "text": "Aslida Islom joiz sabablarni qo‘llashga va shu bilan birga Allohdan yordam so‘rashga buyuradi."
+    },
+    {
+      "id": "faith_fortune_telling_136",
+      "type": "section",
+      "title": "Agar inson ilgari bashoratchiga murojaat qilgan bo‘lsa"
+    },
+    {
+      "id": "faith_fortune_telling_137",
+      "type": "mainText",
+      "text": "Agar musulmon ilgari folbin, ekstrasens yoki g‘aybni bilishini da’vo qilgan boshqa bir kishiga murojaat qilgan bo‘lsa, umidsizlikka tushmasligi kerak."
+    },
+    {
+      "id": "faith_fortune_telling_138",
+      "type": "mainText",
+      "text": "To‘g‘ri yo‘l — bunday murojaatlarni butunlay to‘xtatishdir."
+    },
+    {
+      "id": "faith_fortune_telling_139",
+      "type": "mainText",
+      "text": "U Allohga chin dildan tavba qilishi, qilgan ishidan pushaymon bo‘lishi va bu yo‘lga boshqa qaytmaslikka qat’iy ahd qilishi lozim."
+    },
+    {
+      "id": "faith_fortune_telling_140",
+      "type": "mainText",
+      "text": "Eshitgan bashoratlarini boshqalarga tarqatishni to‘xtatishi va hayotini ularga asoslamasligi kerak."
+    },
+    {
+      "id": "faith_fortune_telling_141",
+      "type": "mainText",
+      "text": "Farz namozlarga, Qur’on tilovatiga, duo, Allohni zikr qilish va tavhidni mustahkamlashga alohida e’tibor qaratish foydalidir."
+    },
+    {
+      "id": "faith_fortune_telling_142",
+      "type": "mainText",
+      "text": "Agar kasallik, kuchli xavotir yoki oilaviy muammolar mavjud bo‘lsa, joiz yordam izlash lozim: shifokorlarga, psixologlarga yoki boshqa malakali mutaxassislarga murojaat qilish hamda bir vaqtning o‘zida Allohdan yengillik va shifo so‘rash kerak."
+    },
+    {
+      "id": "faith_fortune_telling_143",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "faith_fortune_telling_144",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": [
+        "Mening kayfiyatim boshqalarning bashoratlariga bog‘liq bo‘lib qolmaganmi?",
+        "Men munajjimlar bashoratini yoki shunga o‘xshash prognozlarni «shunchaki qiziqish uchun» bo‘lsa ham o‘qiymanmi?",
+        "Muhim qarorlarimni g‘aybni bilishini da’vo qiladigan odamlarning ta’siri ostida qabul qilmayapmanmi?",
+        "Har qanday muammoni dalilsiz sehr-joduga bog‘lamayapmanmi?",
+        "Allohga tavakkul qilish bilan birga joiz sabablarni — shifokorga murojaat qilishni, davolanishni, mutaxassislar maslahatini va shaxsiy mas’uliyatni — qo‘llayapmanmi?",
+        "Men kelajak haqidagi qo‘rquvlarimdan ko‘ra Allohga ko‘proq tavakkul qilamanmi?"
+      ]
+    },
+    {
+      "id": "faith_fortune_telling_145",
+      "type": "section",
+      "title": "Bir haftalik amal"
+    },
+    {
+      "id": "faith_fortune_telling_146",
+      "type": "practice",
+      "title": "Bir haftalik amal",
+      "text": "Shu hafta davomida quyidagi amallarni bajarishga harakat qiling.",
+      "items": [
+        "Agar ilgari munajjimlar bashorati yoki shunga o‘xshash prognozlarni o‘qib yurgan bo‘lsangiz, ularni yetti kun davomida butunlay tark eting va qalbingiz qanchalik xotirjam bo‘lishini kuzating.",
+        "Har qanday muhim qarordan oldin joiz sabablarni qo‘llang: yaxshilab o‘ylang, bilimli insonlar bilan maslahat qiling, duo qiling va Allohga tavakkul qiling.",
+        "Har bir farz namozidan keyin Allohdan tavhidingizni mustahkamlashini, sizni adashishlardan asrashini va qalbingizni haq yo‘lda sobit qilishini so‘rang.",
+        "Agar folbinlik yoki bashoratlar haqida gap-so‘zlarni eshitsangiz, ularni tarqatmang va suhbatni xotirjamlik bilan foydali mavzuga burishga harakat qiling.",
+        "Agar sizni kasallik alomatlari yoki og‘ir ruhiy holat bezovta qilayotgan bo‘lsa, malakali shifokor yoki mutaxassisga murojaat qilishni kechiktirmang va shu bilan birga Allohdan shifo hamda yengillik so‘rang."
+      ]
+    },
+    {
+      "id": "faith_fortune_telling_147",
+      "type": "section",
+      "title": "Xulosa"
+    },
+    {
+      "id": "faith_fortune_telling_148",
+      "type": "mainText",
+      "text": "Kelajak insonlardan yashirilgan, ammo u Allohga to‘liq ma’lumdir."
+    },
+    {
+      "id": "faith_fortune_telling_149",
+      "type": "mainText",
+      "text": "Shu sababli mo‘min g‘ayb pardasini harom yo‘llar bilan ochishga urinmaydi. U iymonini mustahkamlaydi, joiz sabablarni qo‘llaydi, Allohga duo qiladi va Parvardigoriga tavakkul qilib hayot yo‘lida davom etadi."
+    },
+    {
+      "id": "faith_fortune_telling_150",
+      "type": "mainText",
+      "text": "Folbinlik, bashoratchilarga murojaat qilish va g‘aybni bilish haqidagi da’volarga ishonish insonga haqiqiy xotirjamlik bermaydi. Aksincha, ular yangi qo‘rquvlarni, qaramlikni va shubhalarni keltirib chiqaradi."
+    },
+    {
+      "id": "faith_fortune_telling_151",
+      "type": "mainText",
+      "text": "Haqiqiy xotirjamlik inson hamma narsa Allohning taqdiri bilan sodir bo‘lishini anglaganida keladi. Uning vazifasi esa Parvardigoriga ixlos bilan ibodat qilish, joiz sabablarning barchasidan foydalanish, zarur tibbiy va boshqa halol yordamga murojaat qilish, xurofotlardan uzoq turish va firibgarlikka aldanmaslikdir."
+    },
+    {
+      "id": "faith_fortune_telling_152",
+      "type": "mainText",
+      "text": "Allohdan qalblarimizni tavhidda sobit qilishini, bizni oshkora va yashirin adashishlardan asrashini, foydali ilm, dinni to‘g‘ri tushunish, chin tavakkul va taqvoli hayotni ato etishini so‘raymiz. Omin."
+    }
+  ]
+}

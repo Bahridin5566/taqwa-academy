@@ -1,0 +1,231 @@
+{
+  "lessonId": "topic_life_repaying_debts",
+  "title": "Repaying Debts",
+  "subtitle": "Proper fulfillment of debt obligations strengthens trust between people, protects the rights of both parties, and helps prevent conflicts and injustice.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_repaying_debts_1",
+      "type": "section",
+      "title": "Repaying Debts"
+    },
+    {
+      "id": "life_repaying_debts_2",
+      "type": "mainText",
+      "text": "Islam encourages people to fulfill their debt obligations conscientiously. Repaying a debt on time is not merely a financial responsibility; it is also a sign of honesty, responsibility, and respect for another person's rights. If genuine difficulties arise, Islam teaches a person not to hide from the situation, but to seek a fair and mutually agreed solution."
+    },
+    {
+      "id": "life_repaying_debts_3",
+      "type": "mainText",
+      "text": "The problem begins when a person delays repaying a debt without a valid reason, unilaterally changes the repayment schedule or payment amount, fails to keep proof of payments made, avoids communication with the creditor, or gives priority to secondary expenses instead of fulfilling their obligations. At the same time, the creditor is also required to act justly and take the debtor's actual circumstances into account."
+    },
+    {
+      "id": "life_repaying_debts_4",
+      "type": "mainText",
+      "text": "The solution is to repay debts on time, plan payments in advance, keep proof of all payments, maintain honest communication with the creditor, and, if difficulties arise, promptly agree on a new repayment schedule. It is not permissible to change the repayment terms unilaterally without the consent of the other party. Both the debtor and the creditor have rights and responsibilities."
+    },
+    {
+      "id": "life_repaying_debts_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_repaying_debts_6",
+      "type": "introduction",
+      "text": "Proper fulfillment of debt obligations strengthens trust between people, protects the rights of both parties, and helps prevent conflicts and injustice."
+    },
+    {
+      "id": "life_repaying_debts_7",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_repaying_debts_8",
+      "type": "mainText",
+      "text": "A believer strives to fulfill their obligations on time, and when difficulties arise, they communicate honestly and seek a solution through mutual agreement."
+    },
+    {
+      "id": "life_repaying_debts_9",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_repaying_debts_10",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“O you who believe! When you contract a debt for a fixed term, write it down.”\nSurah Al-Baqarah, 2:282.",
+      "_closed": true
+    },
+    {
+      "id": "life_repaying_debts_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“But if the debtor is in hardship, then grant him time until it becomes easier for him...”\nSurah Al-Baqarah, 2:280.",
+      "_closed": true
+    },
+    {
+      "id": "life_repaying_debts_12",
+      "type": "mainText",
+      "text": "These verses teach believers to honor agreements, preserve the rights of both parties, and show mercy to a person who is genuinely experiencing hardship."
+    },
+    {
+      "id": "life_repaying_debts_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_repaying_debts_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n“Delaying repayment by a wealthy person is injustice.”\nSahih al-Bukhari (2400); Sahih Muslim (1564).",
+      "_closed": true
+    },
+    {
+      "id": "life_repaying_debts_15",
+      "type": "hadithEvidence",
+      "text": "It is also narrated from Abu Hurayrah رضي الله عنه that the Prophet ﷺ said:\n“Whoever takes people's wealth intending to repay it, Allah will help him repay it...”\nSahih al-Bukhari (2387).",
+      "_closed": true
+    },
+    {
+      "id": "life_repaying_debts_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_repaying_debts_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ paid close attention to fulfilling their debt obligations. They strove to repay their debts on time, preserve people's trust, and understood that respecting another person's rights is part of righteousness."
+    },
+    {
+      "id": "life_repaying_debts_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_repaying_debts_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained that delaying repayment despite having the means is an act of injustice, whereas a person who is genuinely unable to repay should strive to resolve the matter honestly. See: Sharh Sahih Muslim, commentary on Hadith no. 1564."
+    },
+    {
+      "id": "life_repaying_debts_20",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, in Fath al-Bari, noted that a sincere intention to repay one's debt and the fulfillment of obligations are signs of honesty and integrity."
+    },
+    {
+      "id": "life_repaying_debts_21",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_repaying_debts_22",
+      "type": "mainText",
+      "text": "One person regularly set aside money in advance for each payment, kept proof of bank transfers, and immediately contacted the creditor when temporary financial difficulties arose. Together they agreed on a new repayment schedule that was acceptable to both parties. Another person stopped making payments without notice, decided to change the repayment schedule unilaterally, and stopped responding to messages. The first respects the rights of another person, while the second creates injustice and destroys trust."
+    },
+    {
+      "id": "life_repaying_debts_23",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_repaying_debts_24",
+      "type": "commonMistake",
+      "text": "Delaying repayment without a valid reason."
+    },
+    {
+      "id": "life_repaying_debts_25",
+      "type": "commonMistake",
+      "text": "Unilaterally changing the repayment schedule or payment procedure."
+    },
+    {
+      "id": "life_repaying_debts_26",
+      "type": "commonMistake",
+      "text": "Failing to keep proof of payments."
+    },
+    {
+      "id": "life_repaying_debts_27",
+      "type": "commonMistake",
+      "text": "Avoiding communication with the creditor."
+    },
+    {
+      "id": "life_repaying_debts_28",
+      "type": "commonMistake",
+      "text": "Giving priority to non-essential expenses over debt obligations."
+    },
+    {
+      "id": "life_repaying_debts_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_repaying_debts_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I fulfill my debt obligations on time?",
+        "Do I keep proof of the payments I have made?",
+        "Do I inform the creditor in advance if difficulties arise?",
+        "Do I respect the rights of the other party as much as I expect my own rights to be respected?"
+      ]
+    },
+    {
+      "id": "life_repaying_debts_31",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_repaying_debts_32",
+      "type": "mainText",
+      "text": "✔ Check the repayment deadlines for all your debts."
+    },
+    {
+      "id": "life_repaying_debts_33",
+      "type": "mainText",
+      "text": "✔ Gather and keep proof of all payments you have made."
+    },
+    {
+      "id": "life_repaying_debts_34",
+      "type": "mainText",
+      "text": "✔ If difficulties arise, discuss a new repayment schedule with your creditor as early as possible."
+    },
+    {
+      "id": "life_repaying_debts_35",
+      "type": "mainText",
+      "text": "✔ Review your spending and make repayment of mandatory debts a priority."
+    },
+    {
+      "id": "life_repaying_debts_36",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_repaying_debts_37",
+      "type": "mainText",
+      "text": "Islam cultivates honesty, responsibility, and respect for agreements. Timely repayment of debts, keeping proof of payments, maintaining open communication with the creditor, and changing repayment terms only through mutual agreement help preserve trust and protect the rights of both parties. Complex issues involving loan agreements, changes to contractual obligations, legal disputes, enforcement proceedings, and legislation require consultation with a trustworthy and knowledgeable scholar as well as an appropriately qualified specialist."
+    }
+  ]
+}

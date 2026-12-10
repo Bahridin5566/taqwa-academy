@@ -1,0 +1,231 @@
+{
+  "lessonId": "topic_life_internet_time",
+  "title": "The Internet and Wasting Time",
+  "subtitle": "Our relationship with the internet affects our time, heart, knowledge, family, work, and worship. Healthy digital habits help us stay focused on what truly matters.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_internet_time_1",
+      "type": "section",
+      "title": "The Internet and Wasting Time"
+    },
+    {
+      "id": "life_internet_time_2",
+      "type": "mainText",
+      "text": "The internet helps us study, work, stay connected with loved ones, gain beneficial knowledge, and spread goodness. However, mindlessly scrolling through feeds, constant notifications, phone addiction, prohibited content, and endless entertainment can quietly consume hours of our lives, weaken our worship, and interfere with fulfilling our responsibilities."
+    },
+    {
+      "id": "life_internet_time_3",
+      "type": "mainText",
+      "text": "The solution is not to abandon technology completely, but to use the internet wisely: choose what is beneficial, limit what is useless, and do not allow digital habits to control your life."
+    },
+    {
+      "id": "life_internet_time_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_internet_time_5",
+      "type": "introduction",
+      "text": "Our relationship with the internet affects our time, heart, knowledge, family, work, and worship. Healthy digital habits help us stay focused on what truly matters."
+    },
+    {
+      "id": "life_internet_time_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_internet_time_7",
+      "type": "mainText",
+      "text": "A believer uses technology as a means of benefit and does not allow it to distract them from Allah, their responsibilities, or righteous deeds."
+    },
+    {
+      "id": "life_internet_time_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_internet_time_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"By time! Indeed, mankind is in loss, except those who believe, perform righteous deeds, encourage one another to the truth, and encourage one another to patience.\"\nSurah Al-Asr, 103:1–3.",
+      "_closed": true
+    },
+    {
+      "id": "life_internet_time_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Then, when you have finished, continue striving.\"\nSurah Ash-Sharh, 94:7.",
+      "_closed": true
+    },
+    {
+      "id": "life_internet_time_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Indeed, the hearing, the sight, and the heart—all of these will be questioned.\"\nSurah Al-Isra', 17:36.",
+      "_closed": true
+    },
+    {
+      "id": "life_internet_time_12",
+      "type": "mainText",
+      "text": "These verses remind us of the value of time, our responsibility for our actions, and the need to use our abilities for good."
+    },
+    {
+      "id": "life_internet_time_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_internet_time_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Ibn Abbas رضي الله عنهما that the Messenger of Allah ﷺ said:\n\"There are two blessings that many people fail to make good use of: health and free time.\"\nSahih al-Bukhari (6412).",
+      "_closed": true
+    },
+    {
+      "id": "life_internet_time_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"Strive for that which benefits you, seek Allah's help, and do not give in to helplessness.\"\nSahih Muslim (2664).",
+      "_closed": true
+    },
+    {
+      "id": "life_internet_time_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_internet_time_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ valued their time, hastened toward beneficial deeds, and avoided whatever distracted them from worship and fulfilling their responsibilities. They understood that every opportunity should be used beneficially."
+    },
+    {
+      "id": "life_internet_time_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_internet_time_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith, \"Strive for that which benefits you,\" explained the importance of being diligent in beneficial matters and avoiding negligence. Ibn Hajar al-Asqalani, commenting on the hadith about health and free time, pointed out that many people only come to appreciate these blessings after they have lost them. See: Sharh Sahih Muslim, commentary on Hadith no. 2664; Fath al-Bari, commentary on Hadith no. 6412."
+    },
+    {
+      "id": "life_internet_time_20",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_internet_time_21",
+      "type": "mainText",
+      "text": "The internet is neither inherently good nor inherently evil. Everything depends on how a person uses it. Beneficial knowledge, work, staying connected with relatives, and learning Islam can all be blessings. However, mindless consumption, addiction, viewing prohibited content, and neglecting prayer, family, or work cause harm. Reasonable digital boundaries help maintain balance: turn off unnecessary notifications, limit time spent scrolling through unproductive feeds, and put your phone aside during prayer, family time, study, and work."
+    },
+    {
+      "id": "life_internet_time_22",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_internet_time_23",
+      "type": "mainText",
+      "text": "A person uses the internet to study the Qur'an and for work, but limits time spent on social media in the evening. Parents agree not to use their phones during family dinner. A student turns off notifications while preparing for an exam in order to concentrate."
+    },
+    {
+      "id": "life_internet_time_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_internet_time_25",
+      "type": "commonMistake",
+      "text": "Endlessly scrolling through feeds without a purpose."
+    },
+    {
+      "id": "life_internet_time_26",
+      "type": "commonMistake",
+      "text": "Neglecting prayer, family, or work because of a phone."
+    },
+    {
+      "id": "life_internet_time_27",
+      "type": "commonMistake",
+      "text": "Viewing prohibited content."
+    },
+    {
+      "id": "life_internet_time_28",
+      "type": "commonMistake",
+      "text": "Believing that completely abandoning technology is the only solution."
+    },
+    {
+      "id": "life_internet_time_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_internet_time_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I use the internet for beneficial purposes, or mostly out of habit?",
+        "Does my phone interfere with my worship and responsibilities?",
+        "Have I established reasonable limits on my digital time?"
+      ]
+    },
+    {
+      "id": "life_internet_time_31",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_internet_time_32",
+      "type": "mainText",
+      "text": "✔ Set a specific amount of time for social media."
+    },
+    {
+      "id": "life_internet_time_33",
+      "type": "mainText",
+      "text": "✔ Put your phone aside during prayer, family time, and important tasks."
+    },
+    {
+      "id": "life_internet_time_34",
+      "type": "mainText",
+      "text": "✔ Subscribe to at least one beneficial educational or Islamic resource instead of an unproductive one."
+    },
+    {
+      "id": "life_internet_time_35",
+      "type": "mainText",
+      "text": "✔ At the end of each day, evaluate how much of your internet use was genuinely beneficial."
+    },
+    {
+      "id": "life_internet_time_36",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_internet_time_37",
+      "type": "mainText",
+      "text": "The internet is a beneficial tool if a person controls it rather than becoming controlled by it. A believer values their time, avoids what is prohibited, establishes reasonable digital boundaries, and uses modern technology for the worship of Allah, acquiring knowledge, work, and other beneficial pursuits."
+    }
+  ]
+}

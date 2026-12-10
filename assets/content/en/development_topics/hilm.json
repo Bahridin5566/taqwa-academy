@@ -1,0 +1,490 @@
+{
+  "lessonId": "topic_character_hilm",
+  "title": "Gentleness",
+  "subtitle": "Gentleness is kindness, calmness, and wisdom in dealing with people.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Aal 'Imran 3:159; Ta-Ha 20:44; Fussilat 41:34",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim",
+      "reference": "Muslim 2592, 2593",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; an-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "hilm_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "hilm_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "hilm_why_2",
+      "type": "introduction",
+      "text": "Both want to convey the truth."
+    },
+    {
+      "id": "hilm_why_3",
+      "type": "introduction",
+      "text": "Both possess knowledge."
+    },
+    {
+      "id": "hilm_why_4",
+      "type": "introduction",
+      "text": "Both sincerely wish good for others."
+    },
+    {
+      "id": "hilm_why_5",
+      "type": "introduction",
+      "text": "Yet one speaks harshly, rudely, and humiliates those who listen."
+    },
+    {
+      "id": "hilm_why_6",
+      "type": "introduction",
+      "text": "The other speaks calmly, respectfully, and with kindness."
+    },
+    {
+      "id": "hilm_why_7",
+      "type": "introduction",
+      "text": "People begin to avoid the first person."
+    },
+    {
+      "id": "hilm_why_8",
+      "type": "introduction",
+      "text": "They listen carefully to the second."
+    },
+    {
+      "id": "hilm_why_9",
+      "type": "introduction",
+      "text": "The difference between them is gentleness."
+    },
+    {
+      "id": "hilm_why_10",
+      "type": "introduction",
+      "text": "Gentleness is not weakness."
+    },
+    {
+      "id": "hilm_why_11",
+      "type": "introduction",
+      "text": "It is not abandoning the truth."
+    },
+    {
+      "id": "hilm_why_12",
+      "type": "introduction",
+      "text": "It is not trying to please everyone."
+    },
+    {
+      "id": "hilm_why_13",
+      "type": "introduction",
+      "text": "Gentleness is the ability to speak and act in a way that brings people closer to the truth rather than pushing them away from it."
+    },
+    {
+      "id": "hilm_why_14",
+      "type": "introduction",
+      "text": "This was exactly the character of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "hilm_why_15",
+      "type": "introduction",
+      "text": "Even when people hurt him, insulted him, or rejected his message, he remained patient, merciful, and gentle."
+    },
+    {
+      "id": "hilm_why_16",
+      "type": "introduction",
+      "text": "That is why Islam teaches that a believer's strength is shown not only by speaking the truth, but also by the manner in which he speaks it."
+    },
+    {
+      "id": "hilm_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what gentleness means in Islam;",
+        "why Allah loves gentleness;",
+        "how gentleness differs from weakness;",
+        "how gentleness benefits family life, work, and calling others to Islam;",
+        "how to develop a gentle character."
+      ]
+    },
+    {
+      "id": "hilm_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "hilm_main_1",
+      "type": "mainText",
+      "text": "Gentleness is a noble quality that is expressed through kindness, calmness, and wisdom in dealing with people. It beautifies every action, helps others accept the truth, and is one of the qualities most beloved to Allah."
+    },
+    {
+      "id": "hilm_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "hilm_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"It is by the mercy of Allah that you were gentle with them. Had you been harsh and hard-hearted, they would certainly have dispersed from around you.\"\nSurah Aal 'Imran, 3:159."
+    },
+    {
+      "id": "hilm_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah explains one of the greatest reasons why people loved the Messenger of Allah ﷺ. It was his gentleness. Even the truth itself may be rejected when it is delivered harshly."
+    },
+    {
+      "id": "hilm_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah said to Musa and Harun عليهما السلام:\n\"Speak to him gently. Perhaps he may take heed or become fearful.\"\nSurah Ta-Ha, 20:44."
+    },
+    {
+      "id": "hilm_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThese words were spoken regarding Pharaoh, one of the most arrogant and tyrannical people in history. If Allah commanded gentleness even toward him, then a Muslim should be even more gentle when dealing with ordinary people."
+    },
+    {
+      "id": "hilm_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Repel evil with what is better. Then the one between whom and you there was hostility may become as though he were a close friend.\"\nSurah Fussilat, 41:34."
+    },
+    {
+      "id": "hilm_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nGentleness and kindness have the power to transform people's hearts. Sometimes a calm response accomplishes more than the strongest argument."
+    },
+    {
+      "id": "hilm_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "hilm_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Aisha رضي الله عنها\nThe Messenger of Allah ﷺ said:\n\"Indeed, Allah is Gentle and loves gentleness. He grants through gentleness what He does not grant through harshness or through anything else.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2593."
+    },
+    {
+      "id": "hilm_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nGentleness is a quality loved by Allah Himself. Therefore, the person who treats others gently receives Allah's special help and blessings."
+    },
+    {
+      "id": "hilm_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Jarir ibn Abdullah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Whoever is deprived of gentleness is deprived of all goodness.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2592."
+    },
+    {
+      "id": "hilm_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nA lack of gentleness deprives a person of many blessings. Harshness damages relationships, drives people away, and often becomes the cause of conflict. Gentleness, however, opens hearts, strengthens trust, and helps people accept the truth."
+    },
+    {
+      "id": "hilm_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "hilm_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"A believer is neither harsh, nor cruel, nor indecent in speech.\"\nThe meaning of this statement is consistent with numerous narrations from the Companions and the teachings of the Messenger of Allah ﷺ regarding the character of a true believer."
+    },
+    {
+      "id": "hilm_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that harshness is incompatible with complete Islamic character. Even while defending the truth, they treated people with respect and never humiliated them. For them, gentleness was a sign of strength, not weakness."
+    },
+    {
+      "id": "hilm_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Khattab رضي الله عنه said:\n\"Do not think that strength lies in harshness. True strength lies in mastering yourself.\"\nSource:\nThis well-known statement of Umar رضي الله عنه is recorded in early collections of narrations from the Companions and in books on Islamic ethics."
+    },
+    {
+      "id": "hilm_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nA truly strong person is not the one who dominates others. A truly strong person is the one who can control his words, emotions, and actions for the sake of Allah."
+    },
+    {
+      "id": "hilm_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "hilm_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "hilm_scholars_2",
+      "type": "quote",
+      "text": "\"Gentleness beautifies knowledge, beautifies calling people to Allah, and beautifies a person's character. Whenever gentleness is removed from something, it becomes unattractive.\""
+    },
+    {
+      "id": "hilm_scholars_3",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about purification of the soul and Islamic character."
+    },
+    {
+      "id": "hilm_scholars_4",
+      "type": "mainText",
+      "text": "These words teach us that even correct speech often loses its effectiveness when it is delivered without gentleness."
+    },
+    {
+      "id": "hilm_scholars_5",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "hilm_scholars_6",
+      "type": "quote",
+      "text": "\"Gentleness is a praiseworthy quality that means treating people kindly, dealing with them with ease, and avoiding harshness wherever gentleness brings greater benefit.\""
+    },
+    {
+      "id": "hilm_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim* (his commentary on the hadiths about gentleness)."
+    },
+    {
+      "id": "hilm_scholars_8",
+      "type": "mainText",
+      "text": "These words remind us that gentleness is an expression of wisdom."
+    },
+    {
+      "id": "hilm_scholars_9",
+      "type": "mainText",
+      "text": "It does not weaken justice; rather, it helps deliver justice in the best possible way."
+    },
+    {
+      "id": "hilm_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "hilm_simple_1",
+      "type": "mainText",
+      "text": "Gentleness (rifq, الرفق) is the ability to treat people with kindness, calmness, and respect even when the situation invites harshness."
+    },
+    {
+      "id": "hilm_simple_2",
+      "type": "mainText",
+      "text": "Gentleness does not mean giving up one's principles."
+    },
+    {
+      "id": "hilm_simple_3",
+      "type": "mainText",
+      "text": "It means presenting them in the proper way."
+    },
+    {
+      "id": "hilm_simple_4",
+      "type": "mainText",
+      "text": "A gentle person:"
+    },
+    {
+      "id": "hilm_simple_5",
+      "type": "mainText",
+      "text": "speaks calmly and respectfully;"
+    },
+    {
+      "id": "hilm_simple_6",
+      "type": "mainText",
+      "text": "does not humiliate others;"
+    },
+    {
+      "id": "hilm_simple_7",
+      "type": "mainText",
+      "text": "controls his anger;"
+    },
+    {
+      "id": "hilm_simple_8",
+      "type": "mainText",
+      "text": "corrects mistakes without harshness;"
+    },
+    {
+      "id": "hilm_simple_9",
+      "type": "mainText",
+      "text": "shows patience toward the weaknesses of others;"
+    },
+    {
+      "id": "hilm_simple_10",
+      "type": "mainText",
+      "text": "seeks to help people rather than defeat them in arguments."
+    },
+    {
+      "id": "hilm_simple_11",
+      "type": "mainText",
+      "text": "True gentleness comes from inner strength."
+    },
+    {
+      "id": "hilm_simple_12",
+      "type": "mainText",
+      "text": "Only a person who has mastered himself can remain calm while others lose their temper."
+    },
+    {
+      "id": "hilm_simple_13",
+      "type": "mainText",
+      "text": "Imagine two doctors."
+    },
+    {
+      "id": "hilm_simple_14",
+      "type": "mainText",
+      "text": "Both prescribe the same medicine."
+    },
+    {
+      "id": "hilm_simple_15",
+      "type": "mainText",
+      "text": "The first speaks harshly, impatiently, and arrogantly."
+    },
+    {
+      "id": "hilm_simple_16",
+      "type": "mainText",
+      "text": "The second speaks calmly, respectfully, and with genuine care."
+    },
+    {
+      "id": "hilm_simple_17",
+      "type": "mainText",
+      "text": "The medicine is exactly the same."
+    },
+    {
+      "id": "hilm_simple_18",
+      "type": "mainText",
+      "text": "Yet patients trust the second doctor far more."
+    },
+    {
+      "id": "hilm_simple_19",
+      "type": "mainText",
+      "text": "The same is true with the truth."
+    },
+    {
+      "id": "hilm_simple_20",
+      "type": "mainText",
+      "text": "The truth itself is beautiful."
+    },
+    {
+      "id": "hilm_simple_21",
+      "type": "mainText",
+      "text": "But the way it is presented can either open a person's heart or close it."
+    },
+    {
+      "id": "hilm_simple_22",
+      "type": "mainText",
+      "text": "Gentleness allows the truth to enter the heart."
+    },
+    {
+      "id": "hilm_simple_23",
+      "type": "mainText",
+      "text": "Harshness often causes people to reject even the most correct advice."
+    },
+    {
+      "id": "hilm_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "hilm_life_examples",
+      "type": "list",
+      "items": [
+        "The first speaks harshly, impatiently, and arrogantly.",
+        "The second speaks calmly, respectfully, and with genuine care.",
+        "But the way it is presented can either open a person's heart or close it."
+      ]
+    },
+    {
+      "id": "hilm_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "hilm_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"If I'm telling the truth, I can say it harshly.\" No. Islam teaches us not only to speak the truth, but also to speak it with wisdom and gentleness."
+    },
+    {
+      "id": "hilm_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"Gentleness is a sign of weakness.\" No. It takes far greater strength to remain gentle than to explode in anger. Controlling yourself is harder than controlling others."
+    },
+    {
+      "id": "hilm_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"Being strict is always more effective.\" No. In many situations, gentleness is what enables a person to accept advice and change. Firmness is only appropriate where it is genuinely necessary and in accordance with Islamic teachings."
+    },
+    {
+      "id": "hilm_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"When someone makes a mistake, they should immediately be corrected harshly.\" No. The Messenger of Allah ﷺ first sought to teach the person, understand his situation, and then correct the mistake in the wisest possible manner."
+    },
+    {
+      "id": "hilm_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "hilm_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "How do I usually speak to people when I disagree with them?",
+        "Is it easy for me to remain calm during disagreements?",
+        "Do I correct people's mistakes with respect or with irritation?",
+        "What do my family members hear from me more often: kind words or harsh criticism?",
+        "Does my way of speaking bring people closer to Allah?"
+      ]
+    },
+    {
+      "id": "hilm_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "hilm_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Before responding in anger, pause for a few seconds and ask yourself whether you can express the same message more gently.",
+        "Make a sincere effort to give at least one person a kind word or a genuine compliment each day for the sake of Allah.",
+        "Every evening, write in the app one situation in which gentleness helped you avoid a conflict or improve your relationship with someone."
+      ]
+    },
+    {
+      "id": "hilm_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "hilm_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Gentleness is one of the qualities most beloved to Allah.",
+        "It does not contradict firmness upon the truth; rather, it beautifies it.",
+        "The Messenger of Allah ﷺ was the greatest example of gentleness in dealing with people.",
+        "Gentleness opens hearts, strengthens trust, and makes it easier for people to accept the truth.",
+        "Harshness usually damages relationships more than it corrects mistakes.",
+        "A person who develops gentleness becomes closer to people and closer to the pleasure of Allah."
+      ]
+    }
+  ]
+}

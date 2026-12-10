@@ -1,0 +1,8 @@
+{
+  "id": "during_rain",
+  "type": "reference",
+  "status": "available",
+  "related_dua_id": "when_raining",
+  "context": "nature",
+  "notes": "Контекстный вход к установленной дуа во время дождя. Не смешивается с дуа после дождя; при опасной погоде дуа не заменяет меры безопасности."
+}

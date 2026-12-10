@@ -1,0 +1,625 @@
+{
+  "lessonId": "topic_character_ingratitude",
+  "title": "Noshukrlik",
+  "subtitle": "Noshukrlik — Alloh ne'matlari va odamlarning yaxshiligini qadrlay olmaslik; mo‘min har ne'mat uchun Allohga shukr qiladi va odamlarga minnatdorchilik bildiradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Ibrahim 14:7; Al-Baqara 2:152; Saba 34:13",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sunan Abu Dawud; Sunan at-Tirmidhi; Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Abu Dawud 4811; at-Tirmidhi 1954; Al-Bukhari 4837; Muslim 2820",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; al-Ghazali",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "ingratitude_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "ingratitude_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "ingratitude_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam doimo faqat o‘zida yo‘q narsalarni ko‘radi."
+    },
+    {
+      "id": "ingratitude_why_3",
+      "type": "introduction",
+      "text": "Agar unga o‘nta ne'mat berilsa, ulardan faqat qisqa vaqt quvonadi."
+    },
+    {
+      "id": "ingratitude_why_4",
+      "type": "introduction",
+      "text": "Ammo ulardan bittasi yo‘qolishi bilan qolgan barcha yaxshiliklarni unutadi va shikoyat qilishni boshlaydi."
+    },
+    {
+      "id": "ingratitude_why_5",
+      "type": "introduction",
+      "text": "U o‘ziga yaxshilik qilgan odamlarga kamdan-kam minnatdorchilik bildiradi."
+    },
+    {
+      "id": "ingratitude_why_6",
+      "type": "introduction",
+      "text": "Unga boshqalar unga yaxshilik qilishga majburdek tuyuladi."
+    },
+    {
+      "id": "ingratitude_why_7",
+      "type": "introduction",
+      "text": "U sog‘lig‘ini, oilasini, mol-mulkini, vaqtini va Allohga ibodat qilish imkoniyatini faqat ularni yo‘qotgandagina qadrlaydi."
+    },
+    {
+      "id": "ingratitude_why_8",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning qalbi norozilikka to‘ladi va hayotdagi quvonchini yo‘qotadi."
+    },
+    {
+      "id": "ingratitude_why_9",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham qiyinchiliklarga duch keladi."
+    },
+    {
+      "id": "ingratitude_why_10",
+      "type": "introduction",
+      "text": "Ammo u og‘ir kunlarda ham Allohning ne'matlarini ko‘ra oladi."
+    },
+    {
+      "id": "ingratitude_why_11",
+      "type": "introduction",
+      "text": "U odamlarga qilgan yaxshiliklari uchun minnatdorchilik bildiradi, chunki bu ham Allohga shukr qilishning bir qismi ekanini biladi."
+    },
+    {
+      "id": "ingratitude_why_12",
+      "type": "introduction",
+      "text": "U bor narsasidan mamnun bo‘lib, halol yo‘l bilan yanada yaxshiroq bo‘lishga intilishdan to‘xtamaydi."
+    },
+    {
+      "id": "ingratitude_why_13",
+      "type": "introduction",
+      "text": "U har bir ne'mat Allohning hadyasi ekanini, faqat o‘z mehnatining natijasi emasligini tushunadi."
+    },
+    {
+      "id": "ingratitude_why_14",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "ingratitude_why_15",
+      "type": "introduction",
+      "text": "Alloh qaysi birini sevadi?"
+    },
+    {
+      "id": "ingratitude_why_16",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "ingratitude_why_17",
+      "type": "introduction",
+      "text": "Aynan shukr qilish tirik qalbning, yetuk iymonning va Alloh hamda odamlar bilan to‘g‘ri munosabatning eng buyuk belgilaridan biridir."
+    },
+    {
+      "id": "ingratitude_why_18",
+      "type": "introduction",
+      "text": "U insonga ichki xotirjamlik beradi, uni baxtliroq qiladi, odamlar o‘rtasidagi munosabatlarni mustahkamlaydi va ne'matlarning ko‘payishiga sabab bo‘ladi."
+    },
+    {
+      "id": "ingratitude_why_19",
+      "type": "introduction",
+      "text": "Noshukrlik esa buning aksini qiladi."
+    },
+    {
+      "id": "ingratitude_why_20",
+      "type": "introduction",
+      "text": "U doimiy norozilikni, hasadni va shikoyatni keltirib chiqaradi, odamlar o‘rtasidagi munosabatlarni buzadi va insondan baxt hissini tortib oladi."
+    },
+    {
+      "id": "ingratitude_why_21",
+      "type": "introduction",
+      "text": "Ko‘pincha inson ne'matlar kamligi uchun emas, balki ularga o‘rganib qolgani uchun ularni sezmay qo‘yadi."
+    },
+    {
+      "id": "ingratitude_why_22",
+      "type": "introduction",
+      "text": "U ularni odatiy hol deb qabul qiladi."
+    },
+    {
+      "id": "ingratitude_why_23",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar Allohga chuqur shukr qiluvchi zotlar bo‘lganlar."
+    },
+    {
+      "id": "ingratitude_why_24",
+      "type": "introduction",
+      "text": "Ular ham yengillikda, ham sinov paytida Allohga shukr qilganlar."
+    },
+    {
+      "id": "ingratitude_why_25",
+      "type": "introduction",
+      "text": "Bu ayniqsa Rasululloh ﷺning hayotlarida yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "ingratitude_why_26",
+      "type": "introduction",
+      "text": "Alloh u zotning avvalgi va keyingi gunohlarini mag‘firat qilgan bo‘lsa ham, u zot tunlarning uzoq qismini namoz bilan o‘tkazganlar."
+    },
+    {
+      "id": "ingratitude_why_27",
+      "type": "introduction",
+      "text": "Buning sababi so‘ralganda, u zot Allohning shukr qiluvchi bandasi bo‘lishni istashlarini aytganlar."
+    },
+    {
+      "id": "ingratitude_why_28",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni Allohning ne'matlarini ko‘ra oladigan, Unga shukr qiladigan va odamlarning yaxshiligini qadrlaydigan shaxs qilib tarbiyalaydi."
+    },
+    {
+      "id": "ingratitude_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda noshukrlik nima ekanini;",
+        "nima uchun shukr ibodatning eng ulug‘ ko‘rinishlaridan biri ekanini;",
+        "noshukrlik qalbni qanday buzishini;",
+        "uning bu dunyo va oxiratdagi oqibatlarini;",
+        "Allohga va odamlarga shukr qilish odatini qanday rivojlantirishni."
+      ]
+    },
+    {
+      "id": "ingratitude_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "ingratitude_main_1",
+      "type": "mainText",
+      "text": "Noshukrlik — bu Allohning ne'matlarini va odamlarning yaxshiligini qadrlamaslik, berilgan ne'matlarni unutish va ularni odatiy hol deb qabul qilishdir. Mo‘min har bir ne'mat uchun Allohga shukr qiladi va odamlarning yaxshiliklari uchun ularga minnatdorchilik bildiradi."
+    },
+    {
+      "id": "ingratitude_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "ingratitude_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Agar shukr qilsangiz, albatta sizlarga yanada ziyoda qilaman. Agar noshukrlik qilsangiz, albatta Mening azobim qattiqdir.\"\n\"Ibrohim\" surasi, 14:7."
+    },
+    {
+      "id": "ingratitude_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nShukr Allohning ne'matlarini ko‘paytirishiga sabab bo‘ladi. Noshukrlik esa barakani yo‘qotishga va azob xavfiga olib keladi."
+    },
+    {
+      "id": "ingratitude_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Meni eslanglar, Men ham sizlarni eslayman. Menga shukr qilinglar va noshukrlik qilmanglar.\"\n\"Al-Baqara\" surasi, 2:152."
+    },
+    {
+      "id": "ingratitude_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh bandalariga shukr qilishni buyuradi va noshukrlikdan qaytaradi."
+    },
+    {
+      "id": "ingratitude_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Bandalarim orasida shukr qiluvchilar juda ozdir.\"\n\"Saba\" surasi, 34:13."
+    },
+    {
+      "id": "ingratitude_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHaqiqiy shukr kam uchraydigan fazilat bo‘lib, uni rivojlantirish uchun inson doimo o‘z ustida ishlashi kerak."
+    },
+    {
+      "id": "ingratitude_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "ingratitude_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kim odamlarga minnatdorchilik bildirmasa, Allohga ham shukr qilmaydi.\"\nRivoyat qilganlar:\nImom Abu Dovud, \"Sunan\", hadis №4811.\nImom at-Termiziy, \"Sunan\", hadis №1954 (hadisni hasan-sahih deb baholagan)."
+    },
+    {
+      "id": "ingratitude_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nOdamlarga minnatdorchilik bildirish Allohga shukr qilishning bir qismidir. Mo‘min o‘ziga qilingan yaxshilikni qadrlaydi va buning uchun minnatdorligini bildiradi."
+    },
+    {
+      "id": "ingratitude_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Oisha رضي الله عنها rivoyat qiladilar:\nU zot Rasululloh ﷺ kechalari shunchalik uzoq namoz o‘qiganlarini aytadilarki, muborak oyoqlari shishib ketardi.\nU zotdan so‘rashganda:\n\"Nega bunday qilasiz? Axir Alloh sizning avvalgi va keyingi gunohlaringizni mag‘firat qilgan-ku.\"\nRasululloh ﷺ javob berdilar:\n\"Men shukr qiluvchi banda bo‘lmaymi?\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", hadis №4837.\nImom Muslim, \"Sahih\", hadis №2820."
+    },
+    {
+      "id": "ingratitude_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHaqiqiy shukr faqat so‘z bilan emas. U ibodatda, Allohga itoatda va U bergan barcha ne'matlarni to‘g‘ri ishlatishda namoyon bo‘ladi."
+    },
+    {
+      "id": "ingratitude_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "ingratitude_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنهما aytganlar:\n\"Shukr — bu Allohga itoat qilish va Uning ne'matlarini e'tirof etishdir.\"\nManba:\nBu ma'no tafsir kitoblarida Allohga shukr qilish haqidagi oyatlar sharhida keltirilgan."
+    },
+    {
+      "id": "ingratitude_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar shukr faqat til bilan aytiladigan so‘z emasligini yaxshi tushunganlar. Haqiqiy shukr inson Alloh bergan ne'matlarni Uning itoatida ishlatganida namoyon bo‘ladi."
+    },
+    {
+      "id": "ingratitude_companion_2",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abu Tolib رضي الله عنه aytganlar:\n\"Ne'mat uchun shukr qilish — o‘sha ne'matni saqlab qolishning eng yaxshi yo‘lidir.\"\nManba:\nBu Ali رضي الله عنهning mashhur hikmatli so‘zlaridan bo‘lib, Islom hikmati va axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "ingratitude_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar shukr ne'matlarni saqlash va ularning ko‘payishiga sabab bo‘lishiga ishonganlar. Noshukrlik esa ularni yo‘qotishga sabab bo‘ladi."
+    },
+    {
+      "id": "ingratitude_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "ingratitude_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "ingratitude_scholars_2",
+      "type": "quote",
+      "text": "\"Shukr uch asosga qurilgan: ne'matni qalb bilan tan olish, Allohni til bilan hamd aytish va ne'matni Uning itoatida ishlatish.\""
+    },
+    {
+      "id": "ingratitude_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Madarij as-Salikin\".*"
+    },
+    {
+      "id": "ingratitude_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar shukr qalbning holati, tilning zikri va amallarning to‘g‘riligidan iborat ekanini ko‘rsatadi."
+    },
+    {
+      "id": "ingratitude_scholars_5",
+      "type": "mainText",
+      "text": "Imom al-G‘azzoliy رحمه الله yozganlar:"
+    },
+    {
+      "id": "ingratitude_scholars_6",
+      "type": "quote",
+      "text": "\"Har bir ne'mat shukrni talab qiladi. Har bir ne'matning shukri esa uni Alloh bergan maqsadda ishlatishdir.\""
+    },
+    {
+      "id": "ingratitude_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Ihyo Ulum ad-Din\".*"
+    },
+    {
+      "id": "ingratitude_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar sog‘liq, mol-mulk, ilm, vaqt va qobiliyatlar Allohning omonati ekanini hamda ularni gunoh yo‘lida ishlatish mumkin emasligini eslatadi."
+    },
+    {
+      "id": "ingratitude_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "ingratitude_simple_1",
+      "type": "mainText",
+      "text": "Noshukrlik — bu insonning qalbi va xulq-atvoridagi shunday holatki, u o‘ziga berilgan ne'matlarni qadrlamaydi, yaxshiliklarni unutadi va Allohga ham, odamlarga ham shukr qilmaydi."
+    },
+    {
+      "id": "ingratitude_simple_2",
+      "type": "mainText",
+      "text": "Noshukrlik faqat so‘zlarda namoyon bo‘lmaydi."
+    },
+    {
+      "id": "ingratitude_simple_3",
+      "type": "mainText",
+      "text": "Ba'zan inson jim yuradi, ammo qalbida barcha yaxshiliklarga o‘zi erishganini o‘ylaydi."
+    },
+    {
+      "id": "ingratitude_simple_4",
+      "type": "mainText",
+      "text": "Ba'zan u juda ko‘p ne'matlarga ega bo‘lsa ham, doimo shikoyat qiladi."
+    },
+    {
+      "id": "ingratitude_simple_5",
+      "type": "mainText",
+      "text": "Ba'zan esa odamlarning yordamini qabul qiladi, ammo ularga hech qachon rahmat aytmaydi."
+    },
+    {
+      "id": "ingratitude_simple_6",
+      "type": "mainText",
+      "text": "Shuni tushunish muhimki, Islomda shukrning ikki yo‘nalishi bor."
+    },
+    {
+      "id": "ingratitude_simple_7",
+      "type": "mainText",
+      "text": "Birinchisi — Allohning barcha ne'matlari uchun Unga shukr qilish."
+    },
+    {
+      "id": "ingratitude_simple_8",
+      "type": "mainText",
+      "text": "Ikkinchisi — odamlarning qilgan yaxshiliklari uchun ularga minnatdorchilik bildirish."
+    },
+    {
+      "id": "ingratitude_simple_9",
+      "type": "mainText",
+      "text": "Shukrning har ikkala turi ham olijanob axloqning bir qismidir."
+    },
+    {
+      "id": "ingratitude_simple_10",
+      "type": "mainText",
+      "text": "Noshukrlik ko‘pincha boshqa gunohlarga olib boradi:"
+    },
+    {
+      "id": "ingratitude_simple_11",
+      "type": "mainText",
+      "text": "doimiy norozilik;"
+    },
+    {
+      "id": "ingratitude_simple_12",
+      "type": "mainText",
+      "text": "sababsiz shikoyat;"
+    },
+    {
+      "id": "ingratitude_simple_13",
+      "type": "mainText",
+      "text": "hasad;"
+    },
+    {
+      "id": "ingratitude_simple_14",
+      "type": "mainText",
+      "text": "kibr;"
+    },
+    {
+      "id": "ingratitude_simple_15",
+      "type": "mainText",
+      "text": "boshqalarning yaxshiligini inkor etish;"
+    },
+    {
+      "id": "ingratitude_simple_16",
+      "type": "mainText",
+      "text": "munosabatlarning buzilishi;"
+    },
+    {
+      "id": "ingratitude_simple_17",
+      "type": "mainText",
+      "text": "qalbning qotib qolishi."
+    },
+    {
+      "id": "ingratitude_simple_18",
+      "type": "mainText",
+      "text": "Noshukrlik quyidagi ko‘rinishlarda namoyon bo‘lishi mumkin:"
+    },
+    {
+      "id": "ingratitude_simple_19",
+      "type": "mainText",
+      "text": "Allohning ne'matlarini sezmaslik;"
+    },
+    {
+      "id": "ingratitude_simple_20",
+      "type": "mainText",
+      "text": "barcha muvaffaqiyatlarni faqat o‘z mehnatining natijasi deb bilish;"
+    },
+    {
+      "id": "ingratitude_simple_21",
+      "type": "mainText",
+      "text": "odamlarning qilgan yaxshiliklarini tez unutish;"
+    },
+    {
+      "id": "ingratitude_simple_22",
+      "type": "mainText",
+      "text": "yaxshilikka qo‘pollik bilan javob berish;"
+    },
+    {
+      "id": "ingratitude_simple_23",
+      "type": "mainText",
+      "text": "ko‘plab ne'matlarga ega bo‘lsa ham doimo shikoyat qilish;"
+    },
+    {
+      "id": "ingratitude_simple_24",
+      "type": "mainText",
+      "text": "Alloh bergan ne'matlarni gunoh yo‘lida ishlatish."
+    },
+    {
+      "id": "ingratitude_simple_25",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "ingratitude_simple_26",
+      "type": "mainText",
+      "text": "har bir ne'mat uchun Allohga shukr qiladi;"
+    },
+    {
+      "id": "ingratitude_simple_27",
+      "type": "mainText",
+      "text": "odamlarning yaxshiliklari uchun ularga minnatdorchilik bildiradi;"
+    },
+    {
+      "id": "ingratitude_simple_28",
+      "type": "mainText",
+      "text": "hatto kichik ne'matlarni ham qadrlaydi;"
+    },
+    {
+      "id": "ingratitude_simple_29",
+      "type": "mainText",
+      "text": "ne'matlarni odatiy hol deb hisoblamaydi;"
+    },
+    {
+      "id": "ingratitude_simple_30",
+      "type": "mainText",
+      "text": "berilgan ne'matlarni halol va yaxshi ishlarda ishlatadi;"
+    },
+    {
+      "id": "ingratitude_simple_31",
+      "type": "mainText",
+      "text": "har qanday yaxshilik faqat Allohning fazli va rahmati bilan kelishini biladi."
+    },
+    {
+      "id": "ingratitude_simple_32",
+      "type": "mainText",
+      "text": "Shukr ne'matlarni ko‘paytiradi."
+    },
+    {
+      "id": "ingratitude_simple_33",
+      "type": "mainText",
+      "text": "Noshukrlik esa insonni ularning haqiqiy qadrini his qilishdan mahrum qiladi."
+    },
+    {
+      "id": "ingratitude_simple_34",
+      "type": "mainText",
+      "text": "Bog‘bonga serhosil yer sovg‘a qilinganini tasavvur qiling."
+    },
+    {
+      "id": "ingratitude_simple_35",
+      "type": "mainText",
+      "text": "Agar u uni parvarish qilsa, sug‘orsa va bu ne'matni qadrlasa, bog‘ tobora chiroyli bo‘lib, ko‘proq hosil beradi."
+    },
+    {
+      "id": "ingratitude_simple_36",
+      "type": "mainText",
+      "text": "Ammo agar u unga qarashni to‘xtatsa, faqat shikoyat qilsa va yer o‘z-o‘zidan hosil berishi kerak deb hisoblasa, bog‘ asta-sekin quriydi."
+    },
+    {
+      "id": "ingratitude_simple_37",
+      "type": "mainText",
+      "text": "Allohning ne'matlari bilan ham xuddi shunday."
+    },
+    {
+      "id": "ingratitude_simple_38",
+      "type": "mainText",
+      "text": "Shukr insonga ularni ko‘rishga, qadrlashga va to‘g‘ri ishlatishga yordam beradi."
+    },
+    {
+      "id": "ingratitude_simple_39",
+      "type": "mainText",
+      "text": "Noshukrlik esa qalbni hatto eng ulug‘ ne'matlarga nisbatan ham ko‘r qilib qo‘yadi."
+    },
+    {
+      "id": "ingratitude_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "ingratitude_life_examples",
+      "type": "list",
+      "items": [
+        "Bog‘bonga serhosil yer sovg‘a qilinganini tasavvur qiling.",
+        "Agar u uni parvarish qilsa, sug‘orsa va bu ne'matni qadrlasa, bog‘ tobora chiroyli bo‘lib, ko‘proq hosil beradi.",
+        "Ammo agar u unga qarashni to‘xtatsa, faqat shikoyat qilsa va yer o‘z-o‘zidan hosil berishi kerak deb hisoblasa, bog‘ asta-sekin quriydi."
+      ]
+    },
+    {
+      "id": "ingratitude_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "ingratitude_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Men hamma narsaga o‘zim erishdim.\" Insonning mehnati muhim, ammo Allohning rahmatisiz u na sog‘liq, na aql va na maqsadlariga erishish imkoniyatiga ega bo‘lardi."
+    },
+    {
+      "id": "ingratitude_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Ko‘proq ne'matga ega bo‘lganimdan keyin shukr qilaman.\" Shukr yangi ne'matlar kelgandan keyin boshlanmaydi. Aynan mavjud ne'matlar uchun shukr qilish ularning ko‘payishiga sabab bo‘ladi."
+    },
+    {
+      "id": "ingratitude_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Men qalbimda Allohga shukr qilaman, shu kifoya.\" Shukr faqat qalbda emas, balki til va amallarda ham namoyon bo‘lishi kerak. Allohning ne'matlarini gunoh yo‘lida ishlatish haqiqiy shukrga zid keladi."
+    },
+    {
+      "id": "ingratitude_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Odamlarga rahmat aytish shart emas, chunki hamma narsa Allohdan.\" Alloh ko‘plab ne'matlarni odamlari orqali yetkazadi. Shuning uchun odamlarga minnatdorchilik bildirish Allohga shukr qilishning bir qismidir."
+    },
+    {
+      "id": "ingratitude_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "ingratitude_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men hayotimdagi Allohning ne'matlarini tez-tez eslaymanmi?",
+        "Odamlarga qilgan yaxshiliklari uchun minnatdorchilik bildiramanmi?",
+        "Men ko‘proq shikoyat qilamanmi yoki ko‘proq shukr qilamanmi?",
+        "Ilmimni, sog‘lig‘imni, mol-mulkimni va vaqtimni Alloh rozi bo‘ladigan ishlarda ishlatyapmanmi?",
+        "Agar bugun har kuni foydalanayotgan ne'matlarimdan biri olib qo‘yilsa, uning qanchalik buyuk ne'mat bo‘lganini anglay olamanmi?"
+      ]
+    },
+    {
+      "id": "ingratitude_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "ingratitude_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Bugun sizga berilgan kamida beshta Allohning ne'matini yozib qo‘ying, hatto ular oddiy tuyulsa ham.",
+        "Sizga yaxshilik qilgan kamida bitta insonga samimiy so‘z yoki yaxshi amal bilan minnatdorchilik bildiring.",
+        "Har kuni kechqurun ilovaga Allohga yoki odamlarga nafaqat so‘z bilan, balki amalda ham shukr qilganingizning bitta misolini yozib boring."
+      ]
+    },
+    {
+      "id": "ingratitude_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "ingratitude_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Noshukrlik — bu Allohning ne'matlarini va odamlarning yaxshiligini qadrlamaslikdir.",
+        "Islom Allohga qalb, til va amallar bilan shukr qilishni hamda odamlarga minnatdorchilik bildirishni o‘rgatadi.",
+        "Shukr ne'matlarning ko‘payishiga sabab bo‘ladi, noshukrlik esa baraka va qanoatni yo‘qotadi.",
+        "Mo‘min hatto kichik ne'matlarni ham qadrlaydi va ularni odatiy hol deb hisoblamaydi.",
+        "Rasululloh ﷺ o‘z hayotlari bilan haqiqiy shukr ibodatda, Allohga itoatda va odamlarga yaxshi munosabatda namoyon bo‘lishini ko‘rsatganlar.",
+        "Inson Allohning roziligi uchun Uning ne'matlarini qanchalik ko‘p anglab, Unga shukr qilsa, odamlarning yaxshiligini qadrlasa va berilgan ne'matlarni ezgu ishlarda ishlatsa, uning qalbi shunchalik xotirjam bo‘ladi, hayotida baraka ko‘payadi va Parvardigorining rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

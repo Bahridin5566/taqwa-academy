@@ -1,0 +1,14 @@
+{
+  "id": "after_eating_provision",
+  "status": "available",
+  "source": "Hadith, at-Tirmidhi, no. 3458; hasan",
+  "notes": "Recite after finishing a meal as gratitude to Allah for the food and provision.",
+  "entries": [
+    {
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا، وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+      "transliteration": "Al-hamdu lillahil-ladhi at‘amani hadha, wa razaqanihi min ghayri hawlin minni wa la quwwah.",
+      "translation": "All praise is for Allah, who fed me this food and provided it for me without any power or strength from me."
+    }
+  ],
+  "repeat": 1
+}

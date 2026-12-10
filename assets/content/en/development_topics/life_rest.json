@@ -1,0 +1,234 @@
+{
+  "lessonId": "topic_life_rest",
+  "title": "Rest",
+  "subtitle": "Some people consider rest a waste of time and drive themselves to exhaustion. Others turn rest into endless idleness, forgetting their responsibilities. Islam teaches a different path: lawful rest helps a person regain strength for the worship of Allah, work, family, and other beneficial responsibilities. At the same time, rest should never become an excuse for laziness or harmful forms of entertainment. One should also take personal health and the signs of overwork into consideration.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_rest_1",
+      "type": "introduction",
+      "text": "Some people consider rest a waste of time and drive themselves to exhaustion. Others turn rest into endless idleness, forgetting their responsibilities. Islam teaches a different path: lawful rest helps a person regain strength for the worship of Allah, work, family, and other beneficial responsibilities. At the same time, rest should never become an excuse for laziness or harmful forms of entertainment. One should also take personal health and the signs of overwork into consideration."
+    },
+    {
+      "id": "life_rest_2",
+      "type": "introduction",
+      "text": "The solution is to rest within lawful limits, restore one's strength, and then return to one's responsibilities with gratitude to Allah."
+    },
+    {
+      "id": "life_rest_3",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_rest_4",
+      "type": "introduction",
+      "text": "Proper rest helps a person remain consistent in worship, work, study, and family life over the long term, while also reducing the risk of overwork and burnout."
+    },
+    {
+      "id": "life_rest_5",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_rest_6",
+      "type": "mainText",
+      "text": "A believer rests not for the sake of idleness, but in order to serve Allah better and fulfill their responsibilities conscientiously."
+    },
+    {
+      "id": "life_rest_7",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_rest_8",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"He made the night for you as a covering, sleep as rest, and the day as a time for activity.\"\nSurah Al-Furqan, 25:47.",
+      "_closed": true
+    },
+    {
+      "id": "life_rest_9",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Then, when you have finished, continue striving.\"\nSurah Ash-Sharh, 94:7.",
+      "_closed": true
+    },
+    {
+      "id": "life_rest_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...and do not throw yourselves into destruction with your own hands...\"\nSurah Al-Baqarah, 2:195.",
+      "_closed": true
+    },
+    {
+      "id": "life_rest_11",
+      "type": "mainText",
+      "text": "These verses remind us of Allah's mercy in granting rest, the importance of beneficial activity, and the prohibition against causing harm to oneself."
+    },
+    {
+      "id": "life_rest_12",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_rest_13",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abdullah ibn Amr رضي الله عنهما that the Messenger of Allah ﷺ said:\n\"Indeed, your Lord has a right over you, your own self has a right over you, and your family has a right over you. So give everyone who has a right their due.\"\nSahih al-Bukhari (5199).",
+      "_closed": true
+    },
+    {
+      "id": "life_rest_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Aisha رضي الله عنها that the Messenger of Allah ﷺ said:\n\"The deeds most beloved to Allah are those that are done consistently, even if they are small.\"\nSahih al-Bukhari (6464); Sahih Muslim (783).",
+      "_closed": true
+    },
+    {
+      "id": "life_rest_15",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_rest_16",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ strove to remain consistent in worship, but they did not consider it correct to exhaust themselves without necessity. They understood that a person's strength is limited and should be used wisely."
+    },
+    {
+      "id": "life_rest_17",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_rest_18",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith about the rights of one's Lord, oneself, and one's family, explained the necessity of maintaining fairness between different responsibilities. Ibn Hajar al-Asqalani, commenting on the hadith about the deeds most beloved to Allah, highlighted the virtue of consistency without excess. See: Sharh Sahih Muslim; Fath al-Bari, commentary on Hadith no. 6464."
+    },
+    {
+      "id": "life_rest_19",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_rest_20",
+      "type": "mainText",
+      "text": "Lawful rest is not abandoning responsibility—it is restoring one's strength. A walk, spending time with family, a beneficial hobby, adequate sleep, and peaceful relaxation can help a person preserve the strength needed to fulfill obligatory duties. If fatigue becomes persistent, signs of burnout appear, or one's health deteriorates, a person should consult a doctor or another qualified specialist."
+    },
+    {
+      "id": "life_rest_21",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_rest_22",
+      "type": "mainText",
+      "text": "After a demanding day at work, a person rests with their family and then performs the prayer on time. A student takes a short break between study sessions in order to continue learning more effectively. Parents divide household responsibilities so that each family member has time to recover their strength."
+    },
+    {
+      "id": "life_rest_23",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_rest_24",
+      "type": "commonMistake",
+      "text": "Considering any form of rest to be laziness."
+    },
+    {
+      "id": "life_rest_25",
+      "type": "commonMistake",
+      "text": "Turning rest into endless idleness."
+    },
+    {
+      "id": "life_rest_26",
+      "type": "commonMistake",
+      "text": "Spending free time on harmful or prohibited forms of entertainment."
+    },
+    {
+      "id": "life_rest_27",
+      "type": "commonMistake",
+      "text": "Ignoring the signs of overwork and burnout."
+    },
+    {
+      "id": "life_rest_28",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_rest_29",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Does my rest help me fulfill my responsibilities more effectively?"
+      ]
+    },
+    {
+      "id": "life_rest_30",
+      "type": "section",
+      "title": "Has my rest become an excuse for idleness?"
+    },
+    {
+      "id": "life_rest_31",
+      "type": "mainText",
+      "text": "Am I taking sufficient care of my health and restoring my strength?"
+    },
+    {
+      "id": "life_rest_32",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_rest_33",
+      "type": "mainText",
+      "text": "✔ Set aside a reasonable amount of time each day for lawful rest."
+    },
+    {
+      "id": "life_rest_34",
+      "type": "mainText",
+      "text": "✔ Plan your rest so that it does not interfere with your obligatory responsibilities."
+    },
+    {
+      "id": "life_rest_35",
+      "type": "mainText",
+      "text": "✔ Spend part of your free time with your family or engaged in a beneficial activity."
+    },
+    {
+      "id": "life_rest_36",
+      "type": "mainText",
+      "text": "✔ If you experience prolonged fatigue, take steps to recover your strength and, if necessary, consult a doctor."
+    },
+    {
+      "id": "life_rest_37",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_rest_38",
+      "type": "mainText",
+      "text": "In Islam, rest is a lawful means of restoring one's strength for the worship of Allah and the fulfillment of responsibilities. A believer avoids both idleness and excessive self-exhaustion, takes care of their health, uses free time beneficially, and strives to remain consistent in righteous deeds."
+    }
+  ]
+}

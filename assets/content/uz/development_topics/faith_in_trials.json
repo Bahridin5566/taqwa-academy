@@ -1,0 +1,623 @@
+{
+  "lessonId": "topic_faith_in_trials",
+  "title": "Sinovlar vaqtida iymon",
+  "subtitle": "Har bir inson hayotida sinovlarga duch keladi, lekin mustahkam iymon qiyinchilik vaqtida ham xotirjamlik, umid va Allohga bo‘ysunishni saqlab qolishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Ankabut 29:2-3; Al-Baqarah 2:155-157",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Muslim 2999; Al-Bukhari 5641; Muslim 2573",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "An-Nawawi; Al-Ghazali; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_in_trials_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "faith_in_trials_why_1",
+      "type": "introduction",
+      "text": "Kimdir kasallikka uchraydi."
+    },
+    {
+      "id": "faith_in_trials_why_2",
+      "type": "introduction",
+      "text": "Kimdir mol-mulkidan ayriladi."
+    },
+    {
+      "id": "faith_in_trials_why_3",
+      "type": "introduction",
+      "text": "Ba'zilar xiyonat yoki adolatsizlikni boshdan kechiradi."
+    },
+    {
+      "id": "faith_in_trials_why_4",
+      "type": "introduction",
+      "text": "Yana boshqalar qashshoqlik, yolg‘izlik, oilaviy muammolar yoki og‘ir ruhiy kechinmalarni boshdan kechiradi."
+    },
+    {
+      "id": "faith_in_trials_why_5",
+      "type": "introduction",
+      "text": "Ba'zan esa musibat emas, balki boylik, hokimiyat, muvaffaqiyat yoki yuqori martabaning o‘zi inson uchun sinov bo‘ladi."
+    },
+    {
+      "id": "faith_in_trials_why_6",
+      "type": "introduction",
+      "text": "Mana shunday vaziyatlarning barchasida mo‘minni iymoni qo‘llab-quvvatlaydi."
+    },
+    {
+      "id": "faith_in_trials_why_7",
+      "type": "introduction",
+      "text": "Aynan iymon insonning xotirjam bo‘lishiga, umidini yo‘qotmasligiga, noumidlikka tushmasligiga va Allohning yo‘lini tark etmasligiga yordam beradi."
+    },
+    {
+      "id": "faith_in_trials_why_8",
+      "type": "introduction",
+      "text": "Iymon zaif bo‘lsa, hatto kichik qiyinchiliklar ham insonni sindirib qo‘yishi mumkin."
+    },
+    {
+      "id": "faith_in_trials_why_9",
+      "type": "introduction",
+      "text": "Iymon mustahkam bo‘lsa esa, inson eng og‘ir sinovlarni ham o‘z sha'ni va Allohga bo‘lgan ishonchini saqlagan holda yengib o‘tadi."
+    },
+    {
+      "id": "faith_in_trials_why_10",
+      "type": "introduction",
+      "text": "Shuning uchun sinovlar nafaqat sabrning, balki iymonning ham sinovidir."
+    },
+    {
+      "id": "faith_in_trials_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun Alloh mo‘minlarni sinaydi;",
+        "har bir sinov Allohning jazosi hisoblanadimi;",
+        "nima uchun hatto payg‘ambarlar ham og‘ir sinovlardan o‘tganlari;",
+        "hayotning eng og‘ir davrlarida iymonni qanday saqlash mumkinligi;",
+        "mo‘minga har qanday sinovni munosib yengib o‘tishga yordam beradigan fazilatlar."
+      ]
+    },
+    {
+      "id": "faith_in_trials_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_in_trials_main_1",
+      "type": "mainText",
+      "text": "Sinovlar dunyo hayotining ajralmas qismidir."
+    },
+    {
+      "id": "faith_in_trials_main_2",
+      "type": "mainText",
+      "text": "Ularning o‘zi Allohning muhabbati yoki g‘azabining belgisi emas."
+    },
+    {
+      "id": "faith_in_trials_main_3",
+      "type": "mainText",
+      "text": "Alloh sinovlar orqali mo‘minlarning qalbini poklaydi, ularni tarbiyalaydi, iymonini mustahkamlaydi va martabasini yuksaltiradi."
+    },
+    {
+      "id": "faith_in_trials_main_4",
+      "type": "mainText",
+      "text": "Haqiqiy mo‘min qiyinchilik vaqtida ibodatni tark etmaydi, Allohning rahmatidan noumid bo‘lmaydi va Parvardigoriga bo‘lgan ishonchini saqlab qoladi."
+    },
+    {
+      "id": "faith_in_trials_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "faith_in_trials_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Odamlar: \"Iymon keltirdik\", deganlari uchungina sinovsiz qoldirilamiz, deb o‘yladilarmi? Biz ulardan avval o‘tganlarni ham sinaganmiz. Albatta, Alloh rostgo‘ylarni ham, yolg‘onchilarni ham ayon qiladi.\"\n\"Al-Ankabut\" surasi, 29:2–3."
+    },
+    {
+      "id": "faith_in_trials_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHar bir iymon keltirgan inson albatta sinovlardan o‘tadi. Alloh insonni uning qalbini bilmagani uchun sinamaydi. U insonning iymoni amalda namoyon bo‘lishi uchun sinaydi. Qiyinchiliklar vaqtida insonning Allohga bo‘lgan muhabbati, sadoqati va itoati haqiqatan ham qay darajada ekanligi ma'lum bo‘ladi."
+    },
+    {
+      "id": "faith_in_trials_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, Biz sizlarni biroz qo‘rquv, ochlik, mol-mulk, jonlar va hosillarning kamayishi bilan sinaymiz. Sabr qiluvchilarga xushxabar bering.\"\n\"Al-Baqara\" surasi, 2:155."
+    },
+    {
+      "id": "faith_in_trials_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh oldindan dunyo hayoti faqat xotirjamlik va farovonlikdan iborat bo‘lmasligini bildirgan. Qo‘rquv, kasallik, moliyaviy yo‘qotish va boshqa qiyinchiliklar dunyo hayotining bir qismidir. Shuning uchun mo‘min sinov kelganida hayratga tushmaydi. U bularning barchasi Allohning hikmati bilan sodir bo‘lishini va insonning ruhiy kamoloti uchun sabab bo‘lishi mumkinligini biladi."
+    },
+    {
+      "id": "faith_in_trials_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ularga musibat yetganda: \"Albatta, biz Allohnikimiz va albatta Unga qaytuvchilarmiz\", deydilar. Ana o‘shalarga Parvardigorlaridan salovot va rahmat bordir. Aynan ular hidoyat topganlardir.\"\n\"Al-Baqara\" surasi, 2:156–157."
+    },
+    {
+      "id": "faith_in_trials_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHaqiqiy mo‘min sinov vaqtida eng avvalo Allohni eslaydi. U o‘zining ham, qo‘lidagi barcha ne'matlarning ham Allohga tegishli ekanini biladi. Bu so‘zlar qalbga taskin beradi, taqdirni qabul qilishga yordam beradi va insonning Allohning rahmatiga bo‘lgan umidini mustahkamlaydi. Alloh ana shunday bandalarga O‘zining rahmati, barakasi va hidoyatini va'da qilgan."
+    },
+    {
+      "id": "faith_in_trials_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "faith_in_trials_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Suhayb ibn Sinon رضي الله عنه rivoyat qiladilar.\nRasululloh ﷺ dedilar:\n\"Mo‘minning ishi naqadar ajablanarlidir! Uning har bir ishi o‘zi uchun yaxshilikdir. Bu faqat mo‘minga nasib bo‘ladi. Agar unga yaxshilik yetsa, shukr qiladi va bu uning uchun yaxshilik bo‘ladi. Agar unga musibat yetsa, sabr qiladi va bu ham uning uchun yaxshilik bo‘ladi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №2999."
+    },
+    {
+      "id": "faith_in_trials_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nMustahkam iymon insonni har qanday vaziyatdan foyda olishga o‘rgatadi. Ne'mat vaqtida u Allohga shukr qiladi. Sinov vaqtida esa sabr qiladi. Shuning uchun mo‘minning hayotidagi har bir holat uni Allohga yanada yaqinlashtirishi mumkin."
+    },
+    {
+      "id": "faith_in_trials_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Sa'id al-Xudriy va Abu Hurayra رضي الله عنهما rivoyat qiladilar.\nRasululloh ﷺ dedilar:\n\"Musulmonga yetadigan har qanday charchoq, kasallik, tashvish, g‘am, ozor yoki qayg‘u, hatto tikanning sanchilishi ham Alloh uning sababli gunohlarining bir qismini kechiradi.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", hadis №5641.\nImom Muslim, \"Sahih\", hadis №2573."
+    },
+    {
+      "id": "faith_in_trials_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nMo‘min sabr va Allohga umid bilan boshdan kechirgan biror sinov behuda ketmaydi. Hatto eng kichik og‘riq ham gunohlarning kechirilishiga sabab bo‘lishi mumkin. Shuning uchun mo‘min sinovni faqat qiyinchilik deb emas, balki poklanish va Allohga yaqinlashish uchun imkoniyat deb ham ko‘radi."
+    },
+    {
+      "id": "faith_in_trials_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "faith_in_trials_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه aytganlar:\n«Menga qanday musibat yetmasin, Alloh unda menga to‘rt ne'mat berdi: u dinimga zarar yetkazmadi, undan ham og‘irrog‘i bo‘lmadi, meni Allohning roziligidan mahrum qilmadi va men buning uchun savob umid qilaman.»"
+    },
+    {
+      "id": "faith_in_trials_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zdan nimani tushunamiz?\n\nSahobalar sinovlarga boshqacha nazar bilan qaraganlar. Ular faqat yo‘qotgan narsalariga emas, balki Alloh saqlab qolgan ne'matlarga ham qaraganlar. Ular uchun dindan ayrilish mol yoki sog‘liqni yo‘qotishdan ko‘ra og‘irroq musibat edi. Ana shunday qarash ularga eng og‘ir sinovlarda ham xotirjamlik va mustahkamlik bergan."
+    },
+    {
+      "id": "faith_in_trials_companion_2",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abu Tolib رضي الله عنه aytganlar:\n«Sabrning iymonga nisbati boshning tanaga nisbati kabidir.»"
+    },
+    {
+      "id": "faith_in_trials_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zdan nimani tushunamiz?\n\nQanday qilib tana boshsiz yashay olmasa, iymon ham sabrsiz mukammal bo‘la olmaydi. Sinov vaqtida aynan sabr insonni noumidlikdan, g‘azabdan va gunohdan saqlaydi. Har safar Alloh uchun sabr qilgan insonning iymoni yanada mustahkamlanadi."
+    },
+    {
+      "id": "faith_in_trials_companion_3",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n«Yaqin — bu butun iymondir.»"
+    },
+    {
+      "id": "faith_in_trials_companion_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zdan nimani tushunamiz?\n\nSinov vaqtida inson eng avvalo yaqinga muhtoj bo‘ladi. U Alloh uning holatini to‘liq bilishiga, U hech qachon bandasiga zulm qilmasligiga va har bir taqdirda hikmat borligiga qat'iy ishonishi kerak. Mana shu ishonch qalbni xotirjam qiladi va iymonni mustahkamlaydi."
+    },
+    {
+      "id": "faith_in_trials_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "faith_in_trials_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله aytadilar, sinov faqat mo‘min uchun yaxshilikka aylanishi mumkin."
+    },
+    {
+      "id": "faith_in_trials_scholars_2",
+      "type": "mainText",
+      "text": "Ne'mat kelganda u shukr qiladi."
+    },
+    {
+      "id": "faith_in_trials_scholars_3",
+      "type": "mainText",
+      "text": "Musibat kelganda esa sabr qiladi."
+    },
+    {
+      "id": "faith_in_trials_scholars_4",
+      "type": "mainText",
+      "text": "Har ikkala holatda ham unga savob yoziladi."
+    },
+    {
+      "id": "faith_in_trials_scholars_5",
+      "type": "mainText",
+      "text": "Ushbu so‘zdan nimani tushunamiz?"
+    },
+    {
+      "id": "faith_in_trials_scholars_6",
+      "type": "mainText",
+      "text": "Asosiy narsa hodisaning o‘zi emas, balki insonning unga qanday munosabatda bo‘lishidir."
+    },
+    {
+      "id": "faith_in_trials_scholars_7",
+      "type": "mainText",
+      "text": "Ham quvonch, ham qiyinchilik insonni Allohga yaqinlashtirishi mumkin."
+    },
+    {
+      "id": "faith_in_trials_scholars_8",
+      "type": "mainText",
+      "text": "Imom G‘azzoliy رحمه الله yozadilar, sinovlar qalbni dunyoga ortiqcha bog‘lanishdan poklaydi."
+    },
+    {
+      "id": "faith_in_trials_scholars_9",
+      "type": "mainText",
+      "text": "Farovonlik davrida inson moliga, martabasiga yoki kuchiga haddan tashqari suyanib qolishi mumkin."
+    },
+    {
+      "id": "faith_in_trials_scholars_10",
+      "type": "mainText",
+      "text": "Sinov esa uni yana Allohga qaytaradi."
+    },
+    {
+      "id": "faith_in_trials_scholars_11",
+      "type": "mainText",
+      "text": "Ushbu so‘zdan nimani tushunamiz?"
+    },
+    {
+      "id": "faith_in_trials_scholars_12",
+      "type": "mainText",
+      "text": "Ko‘pincha sinov insonning ruhiy uyg‘onishiga sabab bo‘ladi."
+    },
+    {
+      "id": "faith_in_trials_scholars_13",
+      "type": "mainText",
+      "text": "U ko‘proq duo qiladi, Qur'on o‘qiydi va oxirat haqida ko‘proq tafakkur qiladi."
+    },
+    {
+      "id": "faith_in_trials_scholars_14",
+      "type": "mainText",
+      "text": "Ba'zan bitta sinov ko‘p yillik farovonlikdan ham foydaliroq bo‘lishi mumkin."
+    },
+    {
+      "id": "faith_in_trials_scholars_15",
+      "type": "mainText",
+      "text": "Ibn al-Qayyim رحمه الله aytganlar:"
+    },
+    {
+      "id": "faith_in_trials_scholars_16",
+      "type": "quote",
+      "text": "«Agar Alloh bandasini doimo faqat ne'matda qoldirsa, uning nafsi buzilishi mumkin. Shuning uchun Alloh uni O‘zining eshigiga qaytaradigan narsalar bilan sinaydi.»"
+    },
+    {
+      "id": "faith_in_trials_scholars_17",
+      "type": "mainText",
+      "text": "Ushbu so‘zdan nimani tushunamiz?"
+    },
+    {
+      "id": "faith_in_trials_scholars_18",
+      "type": "mainText",
+      "text": "Har bir sinov jazo degani emas."
+    },
+    {
+      "id": "faith_in_trials_scholars_19",
+      "type": "mainText",
+      "text": "Ba'zi sinovlar tavbaga, hayotni to‘g‘rilashga va Allohga yaqinlashishga sabab bo‘ladi."
+    },
+    {
+      "id": "faith_in_trials_scholars_20",
+      "type": "mainText",
+      "text": "Ko‘plab insonlar aynan og‘ir sinovlardan keyin dinlariga yanada jiddiyroq amal qila boshlaganlar."
+    },
+    {
+      "id": "faith_in_trials_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "faith_in_trials_simple_1",
+      "type": "mainText",
+      "text": "Deyarli har bir inson qiyinchilik vaqtida o‘zidan:"
+    },
+    {
+      "id": "faith_in_trials_simple_2",
+      "type": "mainText",
+      "text": "«Nega aynan men?» — deb so‘raydi."
+    },
+    {
+      "id": "faith_in_trials_simple_3",
+      "type": "mainText",
+      "text": "Kasallik, yaqin insonni yo‘qotish, moliyaviy muammo yoki adolatsizlik yuz berganda, hayot juda og‘irlashgandek tuyuladi."
+    },
+    {
+      "id": "faith_in_trials_simple_4",
+      "type": "mainText",
+      "text": "Shunday paytda shayton insonning qalbiga:"
+    },
+    {
+      "id": "faith_in_trials_simple_5",
+      "type": "mainText",
+      "text": "«Agar Alloh seni yaxshi ko‘rganida, bu sodir bo‘lmas edi», — degan vasvasani tashlashi mumkin."
+    },
+    {
+      "id": "faith_in_trials_simple_6",
+      "type": "mainText",
+      "text": "Ammo bu fikr noto‘g‘ridir."
+    },
+    {
+      "id": "faith_in_trials_simple_7",
+      "type": "mainText",
+      "text": "Islom bizga sinovning o‘zi Allohning muhabbatidan mahrum bo‘lish belgisi emasligini o‘rgatadi."
+    },
+    {
+      "id": "faith_in_trials_simple_8",
+      "type": "mainText",
+      "text": "Yer yuzidagi eng sevimli insonlar — payg‘ambarlar edilar."
+    },
+    {
+      "id": "faith_in_trials_simple_9",
+      "type": "mainText",
+      "text": "Ammo aynan ular eng og‘ir sinovlardan o‘tganlar."
+    },
+    {
+      "id": "faith_in_trials_simple_10",
+      "type": "mainText",
+      "text": "Ayyub alayhissalom yillar davomida og‘ir kasallikka sabr qilganlar."
+    },
+    {
+      "id": "faith_in_trials_simple_11",
+      "type": "mainText",
+      "text": "Yusuf alayhissalom quduqqa tashlangan, otalaridan ajralgan va qamoqqa tushganlar."
+    },
+    {
+      "id": "faith_in_trials_simple_12",
+      "type": "mainText",
+      "text": "Ibrohim alayhissalom olovga tashlanganlar."
+    },
+    {
+      "id": "faith_in_trials_simple_13",
+      "type": "mainText",
+      "text": "Rasululloh ﷺ farzandlarining vafotini boshdan kechirganlar, ko‘p ozor ko‘rganlar va hijrat qilishga majbur bo‘lganlar."
+    },
+    {
+      "id": "faith_in_trials_simple_14",
+      "type": "mainText",
+      "text": "Agar sinov Allohning muhabbatidan mahrum bo‘lish belgisi bo‘lganida, nega Allohning eng sevimli bandalari undan o‘tganlar?"
+    },
+    {
+      "id": "faith_in_trials_simple_15",
+      "type": "mainText",
+      "text": "Sinovlarning hikmatlari turlicha bo‘ladi."
+    },
+    {
+      "id": "faith_in_trials_simple_16",
+      "type": "mainText",
+      "text": "Ba'zilari gunohlarni poklaydi."
+    },
+    {
+      "id": "faith_in_trials_simple_17",
+      "type": "mainText",
+      "text": "Ba'zilari insonning darajasini ko‘taradi."
+    },
+    {
+      "id": "faith_in_trials_simple_18",
+      "type": "mainText",
+      "text": "Ba'zilari sabr va iymonni mustahkamlaydi."
+    },
+    {
+      "id": "faith_in_trials_simple_19",
+      "type": "mainText",
+      "text": "Ba'zan esa inson sinovning hikmatini faqat oradan yillar o‘tgach tushunadi."
+    },
+    {
+      "id": "faith_in_trials_simple_20",
+      "type": "mainText",
+      "text": "Mo‘min sabablarni tark etmaydi."
+    },
+    {
+      "id": "faith_in_trials_simple_21",
+      "type": "mainText",
+      "text": "Kasal bo‘lsa — davolanadi."
+    },
+    {
+      "id": "faith_in_trials_simple_22",
+      "type": "mainText",
+      "text": "Qarzga tushsa — halol rizq izlaydi."
+    },
+    {
+      "id": "faith_in_trials_simple_23",
+      "type": "mainText",
+      "text": "Oilaviy muammo bo‘lsa — uni hal qilish uchun harakat qiladi."
+    },
+    {
+      "id": "faith_in_trials_simple_24",
+      "type": "mainText",
+      "text": "Lekin qalbi faqat Allohga tavakkul qiladi."
+    },
+    {
+      "id": "faith_in_trials_simple_25",
+      "type": "mainText",
+      "text": "Mana shu haqiqiy iymonning sinov vaqtidagi ko‘rinishidir."
+    },
+    {
+      "id": "faith_in_trials_simple_26",
+      "type": "mainText",
+      "text": "Hayotiy misollar"
+    },
+    {
+      "id": "faith_in_trials_simple_27",
+      "type": "mainText",
+      "text": "Bir kishi ko‘p yillar ishlagan ishidan ayrildi."
+    },
+    {
+      "id": "faith_in_trials_simple_28",
+      "type": "mainText",
+      "text": "Avvaliga u juda qattiq tushkunlikka tushdi."
+    },
+    {
+      "id": "faith_in_trials_simple_29",
+      "type": "mainText",
+      "text": "Ammo namozni tark etmadi, duolarni ko‘paytirdi va halol rizq izlashda davom etdi."
+    },
+    {
+      "id": "faith_in_trials_simple_30",
+      "type": "mainText",
+      "text": "Oradan vaqt o‘tib, Alloh unga avvalgidan ham yaxshiroq ish nasib qildi."
+    },
+    {
+      "id": "faith_in_trials_simple_31",
+      "type": "mainText",
+      "text": "Keyinchalik u shunday der edi:"
+    },
+    {
+      "id": "faith_in_trials_simple_32",
+      "type": "mainText",
+      "text": "«Eski ishimni yo‘qotganim meni Allohga yanada yaqinlashtirdi.»"
+    },
+    {
+      "id": "faith_in_trials_simple_33",
+      "type": "mainText",
+      "text": "Yana bir inson og‘ir kasallikka chalindi."
+    },
+    {
+      "id": "faith_in_trials_simple_34",
+      "type": "mainText",
+      "text": "Avvaliga u faqat:"
+    },
+    {
+      "id": "faith_in_trials_simple_35",
+      "type": "mainText",
+      "text": "«Nega aynan men?» — deb o‘ylardi."
+    },
+    {
+      "id": "faith_in_trials_simple_36",
+      "type": "mainText",
+      "text": "Keyinchalik esa Qur'onni ko‘proq o‘qiy boshladi, duolarni ko‘paytirdi va Allohning ne'matlariga ko‘proq shukr qildi."
+    },
+    {
+      "id": "faith_in_trials_simple_37",
+      "type": "mainText",
+      "text": "Sog‘ayganidan keyin u shunday dedi:"
+    },
+    {
+      "id": "faith_in_trials_simple_38",
+      "type": "mainText",
+      "text": "«Men sog‘lig‘imni bir muddat yo‘qotdim, ammo iymonimni topdim.»"
+    },
+    {
+      "id": "faith_in_trials_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "faith_in_trials_life_examples",
+      "type": "list",
+      "items": [
+        "Deyarli har bir inson qiyinchilik vaqtida o‘zidan:",
+        "Kasallik, yaqin insonni yo‘qotish, moliyaviy muammo yoki adolatsizlik yuz berganda, hayot juda og‘irlashgandek tuyuladi.",
+        "«Agar Alloh seni yaxshi ko‘rganida, bu sodir bo‘lmas edi», — degan vasvasani tashlashi mumkin."
+      ]
+    },
+    {
+      "id": "faith_in_trials_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "faith_in_trials_mistake_1",
+      "type": "commonMistake",
+      "text": "Har bir sinovni albatta Allohning jazosi deb o‘ylash. Sinov poklanish, tarbiya yoki darajaning ko‘tarilishiga sabab bo‘lishi ham mumkin."
+    },
+    {
+      "id": "faith_in_trials_mistake_2",
+      "type": "commonMistake",
+      "text": "Mo‘minning hayotida qiyinchilik bo‘lmasligi kerak deb hisoblash. Eng og‘ir sinovlardan aynan payg‘ambarlar va eng solih insonlar o‘tganlar."
+    },
+    {
+      "id": "faith_in_trials_mistake_3",
+      "type": "commonMistake",
+      "text": "Musibat vaqtida odamlarga ko‘proq shikoyat qilib, Allohga kamroq murojaat qilish. Mo‘min eng avvalo Parvardigoridan yordam so‘raydi."
+    },
+    {
+      "id": "faith_in_trials_mistake_4",
+      "type": "commonMistake",
+      "text": "Qiyinchilik paytida namozni, Qur'onni va ibodatni tark etish. Aslida inson aynan shunday kunlarda Allohga yanada ko‘proq muhtoj bo‘ladi."
+    },
+    {
+      "id": "faith_in_trials_mistake_5",
+      "type": "commonMistake",
+      "text": "Allohning rahmatidan noumid bo‘lish. Noumidlik sinovni yengillashtirmaydi, aksincha uni yanada og‘irlashtiradi."
+    },
+    {
+      "id": "faith_in_trials_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "faith_in_trials_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga rostgo‘ylik bilan javob bering:",
+      "items": [
+        "Men sinovlarga qanday munosabat bildiraman?",
+        "Qiyinchilik vaqtida ibodatim ko‘payadimi yoki kamayadimi?",
+        "Men Allohning hikmatiga, uni to‘liq tushunmasam ham, ishonamanmi?",
+        "Bugungi qiyinchiliklarim orasida qaysi ne'matlar uchun Allohga shukr qila olaman?",
+        "Hayotimdagi qaysi sinovlar meni Allohga yaqinlashtirdi?"
+      ]
+    },
+    {
+      "id": "faith_in_trials_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_in_trials_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Hafta davomida quyidagilarni bajarishga harakat qiling:",
+      "items": [
+        "Har bir namozdan keyin Allohdan iymoningizni mustahkamlashini va sizga go‘zal sabr ato etishini so‘rang.",
+        "Har safar biror qiyinchilik yuz bersa, ayting: «Albatta, biz Allohnikimiz va albatta Unga qaytuvchilarmiz.»",
+        "Har oqshom Alloh siz uchun saqlab qolgan kamida bitta ne'matni eslang.",
+        "Og‘ir sinovlardan o‘tgan payg‘ambarlardan biri haqidagi qissani o‘qing va undan o‘zingiz uchun qanday saboq olishingiz mumkinligi haqida tafakkur qiling."
+      ]
+    },
+    {
+      "id": "faith_in_trials_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_in_trials_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Yodingizda bo‘lsin:",
+      "items": [
+        "✔ Sinovlar dunyo hayotining ajralmas qismidir.",
+        "✔ Har bir sinov Allohning jazosi degani emas.",
+        "✔ Alloh sinovlar orqali mo‘minlarni poklaydi va tarbiyalaydi.",
+        "✔ Eng og‘ir sinovlardan payg‘ambarlar o‘tganlar.",
+        "✔ Sabr va tavakkul iymonni mustahkamlaydi.",
+        "✔ Har bir qiyinchilik gunohlarning kechirilishiga sabab bo‘lishi mumkin.",
+        "✔ Mo‘min barcha halol sabablarni qiladi, ammo qalbini faqat Allohga bog‘laydi.",
+        "✔ Kim sinovni iymon, sabr va umid bilan qarshi olsa, Allohga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

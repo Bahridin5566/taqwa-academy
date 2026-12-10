@@ -1,0 +1,863 @@
+{
+  "lessonId": "topic_faith_six_pillars",
+  "title": "The Six Pillars of Iman",
+  "subtitle": "Iman is built on six pillars - the single and indivisible foundation of the Islamic faith.",
+  "metadata": {
+    "authoringStatus": "machine_translated_draft",
+    "contentReviewStatus": "pending",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "pending_full_native_review",
+    "sourceVerificationStatus": "pending",
+    "version": "2.0.0-draft",
+    "lastUpdated": "2026-08-22",
+    "publicationStatus": "not_connected"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:285; An-Nisa 4:136; Al-Hujurat 49:15",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Hadith of Jibril",
+      "reference": "Sahih Muslim 8a; numbering varies by edition",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Classical Sunni and Hanafi creed commentary",
+      "reference": "Exact Arabic wording, attributions, theological framing, and edition references require qualified review",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "mentalHealth",
+      "title": "Professional review",
+      "reference": "Clinical review required for passages on panic, intrusive thoughts, and compulsive repentance",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "six_pillars_section_why",
+      "type": "section",
+      "title": "Why is it important to study this topic?"
+    },
+    {
+      "id": "six_pillars_why_1",
+      "type": "introduction",
+      "text": "Imagine a house."
+    },
+    {
+      "id": "six_pillars_why_2",
+      "type": "introduction",
+      "text": "For it to be strong, it needs a strong foundation."
+    },
+    {
+      "id": "six_pillars_why_3",
+      "type": "introduction",
+      "text": "If the foundation is damaged, no amount of beautiful walls or an expensive roof can save the house from destruction."
+    },
+    {
+      "id": "six_pillars_why_4",
+      "type": "introduction",
+      "text": "The faith of a Muslim is the same."
+    },
+    {
+      "id": "six_pillars_why_5",
+      "type": "introduction",
+      "text": "Iman has a solid foundation consisting of six great pillars."
+    },
+    {
+      "id": "six_pillars_why_6",
+      "type": "introduction",
+      "text": "If a person does not believe in at least one of them or consciously rejects it, his iman becomes incomplete."
+    },
+    {
+      "id": "six_pillars_why_7",
+      "type": "introduction",
+      "text": "That is why the Messenger of Allah ﷺ explained in detail what every Muslim is obliged to believe."
+    },
+    {
+      "id": "six_pillars_why_8",
+      "type": "introduction",
+      "text": "Without knowledge of these fundamentals it is impossible to build a correct belief."
+    },
+    {
+      "id": "six_pillars_why_9",
+      "type": "introduction",
+      "text": "Therefore, studying the six pillars of Iman is the responsibility of every Muslim."
+    },
+    {
+      "id": "six_pillars_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic you will learn:",
+      "items": [
+        "what are the six pillars of iman;",
+        "why each of them is required;",
+        "how these fundamentals are related to each other;",
+        "what happens if a person rejects one of the pillars;",
+        "how belief in the six pillars affects the daily life of a Muslim."
+      ]
+    },
+    {
+      "id": "six_pillars_section_main",
+      "type": "section",
+      "title": "Main idea"
+    },
+    {
+      "id": "six_pillars_main_1",
+      "type": "mainText",
+      "text": "Iman is built on six foundations: faith in Allah, His angels, His Scriptures, His messengers, the Last Day and predestination - both good and difficult. All these pillars form a single whole, and full-fledged iman is impossible without faith in all of them."
+    },
+    {
+      "id": "six_pillars_section_quran",
+      "type": "section",
+      "title": "What the Koran says"
+    },
+    {
+      "id": "six_pillars_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah said:\n“The Messenger believed in what was revealed to him from his Lord, and so did the believers. They all believed in Allah, His angels, His Scriptures and His messengers...\"\nSurah Al-Baqarah, 2:285."
+    },
+    {
+      "id": "six_pillars_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we understand from this verse?\n\nAllah lists the basic beliefs of every believer. A true Muslim accepts everything that Allah has revealed, without dividing one part of the religion and rejecting another. This verse indicates that faith has certain foundations that are obligatory for every Muslim."
+    },
+    {
+      "id": "six_pillars_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah said:\n“It is not piety that you turn your faces to the east or west. But pious is he who believes in Allah, the Last Day, the angels, the Scripture and the prophets...\"\nSurah Al-Baqarah, 2:177."
+    },
+    {
+      "id": "six_pillars_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we understand from this verse?\n\nTrue godliness does not begin with outward actions. It begins with right faith. Only then does faith manifest itself in good deeds, worship and good character."
+    },
+    {
+      "id": "six_pillars_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah said:\n“O you who believe! Believe in Allah, His Messenger, the Scripture that He revealed to His Messenger, and the Scripture that He revealed before. And whoever does not believe in Allah, His angels, His Scripture, His messengers and the Last Day has fallen into deep error.”\nSurah An-Nisa, 4:136."
+    },
+    {
+      "id": "six_pillars_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we understand from this verse?\n\nAllah again lists the foundations of iman and warns that denying even one of them is a serious mistake. Therefore, a Muslim is obliged to accept all the pillars of faith completely."
+    },
+    {
+      "id": "six_pillars_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ said"
+    },
+    {
+      "id": "six_pillars_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Umar ibn al-Khattab\nHe said that one day Jibril عليه السلام came to the Messenger of Allah ﷺ in the form of a man and asked:\n“Tell me about iman.”\nThe Messenger of Allah ﷺ replied:\n“Iman is faith in Allah, His angels, His Scriptures, His messengers, the Last Day and faith in predestination - both good and bad.”\nSent by:\nImam al-Bukhari, Sahih, Hadith No. 50.\nImam Muslim, Sahih, Hadith No. 8."
+    },
+    {
+      "id": "six_pillars_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we understand from the hadith?\n\nThis is the most complete and most famous hadith explaining the basics of iman. It is from here that Muslims learn about the six pillars of faith. Therefore, Jibril's hadith is one of the most important sources of Islamic belief."
+    },
+    {
+      "id": "six_pillars_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurayrah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n“A believer is stronger and more loved by Allah than a weak believer, although there is good in everyone...”\nSent by:\nImam Muslim, Sahih, Hadith No. 2664."
+    },
+    {
+      "id": "six_pillars_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we understand from the hadith?\n\nThe strength of a believer begins with the strength of his iman. The stronger a person believes in the foundations of his religion, the more resilient he becomes in the face of trials, doubts and life's difficulties."
+    },
+    {
+      "id": "six_pillars_section_companions",
+      "type": "section",
+      "title": "How did the Companions understand this?"
+    },
+    {
+      "id": "six_pillars_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Umar\nHe said:\n“We lived for some time, and each of us was first given iman, and then the Koran was revealed. We studied what was permitted and what was forbidden, commands and prohibitions, and learned how to treat them. And then the time came when a person was first given the Koran, which he read from beginning to end, not understanding either its commands or prohibitions and not knowing where to stop.”\nSent by:\nImam al-Hakim, *Al-Mustadrak*, No. 101.\nAlso cited by al-Bayhaqi. The meaning of the message is recognized as reliable by a number of scientists."
+    },
+    {
+      "id": "six_pillars_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we understand from this message?\n\nThe Companions first strengthened the foundation of their faith. Only then did they move on to studying a large amount of knowledge. They understood that without a strong iman, knowledge would not bring the expected benefit."
+    },
+    {
+      "id": "six_pillars_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nHe said:\n“We studied iman before we studied the Quran. Then we studied the Koran, and thanks to it our iman increased.”\nSent by:\nIbn Majah, *\"Sunan\"* (various ways of transmission).\nThe meaning of this message is widely cited by scientists when explaining the methods of cultivating faith."
+    },
+    {
+      "id": "six_pillars_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we understand from this message?\n\nFor the first generations of Muslims, faith was not just knowledge. They sought to ensure that every new knowledge strengthened their iman and was reflected in their lives."
+    },
+    {
+      "id": "six_pillars_section_scholars",
+      "type": "section",
+      "title": "As scientists explained"
+    },
+    {
+      "id": "six_pillars_scholars_1",
+      "type": "mainText",
+      "text": "Imam at-Tahawi رحمه الله wrote:"
+    },
+    {
+      "id": "six_pillars_scholars_2",
+      "type": "quote",
+      "text": "“We believe in Allah, His angels, His books, His messengers, the Last Day and the destiny - good and bad - from Allah Most High.”"
+    },
+    {
+      "id": "six_pillars_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *“Aqida at-Tahaviya.”*"
+    },
+    {
+      "id": "six_pillars_scholars_4",
+      "type": "mainText",
+      "text": "These words became one of the most famous summaries of Islamic belief among the scholars of Ahl-s-Sunnah."
+    },
+    {
+      "id": "six_pillars_scholars_5",
+      "type": "mainText",
+      "text": "Imam Ibn Taymiyyah رحمه الله wrote:"
+    },
+    {
+      "id": "six_pillars_scholars_6",
+      "type": "quote",
+      "text": "“The basis of religion is belief in everything that the Messenger of Allah ﷺ came with, both in general and in detail in what became known to man.”"
+    },
+    {
+      "id": "six_pillars_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *\"Majmu' al-Fataawa\".*"
+    },
+    {
+      "id": "six_pillars_scholars_8",
+      "type": "mainText",
+      "text": "This means that a Muslim accepts everything that has come authentically from Allah and His Messenger ﷺ, without rejecting any part of the creed."
+    },
+    {
+      "id": "six_pillars_section_simple",
+      "type": "section",
+      "title": "Simple explanation"
+    },
+    {
+      "id": "six_pillars_simple_1",
+      "type": "mainText",
+      "text": "The six pillars of Iman are the basic beliefs that every Muslim must accept."
+    },
+    {
+      "id": "six_pillars_simple_2",
+      "type": "mainText",
+      "text": "They are the foundation of the Islamic faith."
+    },
+    {
+      "id": "six_pillars_simple_3",
+      "type": "mainText",
+      "text": "Each pillar complements the others."
+    },
+    {
+      "id": "six_pillars_simple_4",
+      "type": "mainText",
+      "text": "You cannot select only some of them and reject others."
+    },
+    {
+      "id": "six_pillars_simple_5",
+      "type": "mainText",
+      "text": "True faith requires accepting all six pillars completely."
+    },
+    {
+      "id": "six_pillars_simple_6",
+      "type": "mainText",
+      "text": "These pillars are:"
+    },
+    {
+      "id": "six_pillars_simple_7",
+      "type": "mainText",
+      "text": "1. Faith in Allah."
+    },
+    {
+      "id": "six_pillars_simple_8",
+      "type": "mainText",
+      "text": "2. Belief in angels."
+    },
+    {
+      "id": "six_pillars_simple_9",
+      "type": "mainText",
+      "text": "3. Belief in the Scriptures of Allah."
+    },
+    {
+      "id": "six_pillars_simple_10",
+      "type": "mainText",
+      "text": "4. Belief in prophets and messengers."
+    },
+    {
+      "id": "six_pillars_simple_11",
+      "type": "mainText",
+      "text": "5. Belief in the Last Day."
+    },
+    {
+      "id": "six_pillars_simple_12",
+      "type": "mainText",
+      "text": "6. Belief in predestination (al-Qadar), both good and difficult."
+    },
+    {
+      "id": "six_pillars_simple_13",
+      "type": "mainText",
+      "text": "It is these six principles that were explained by the Messenger of Allah ﷺ in the famous hadith of Jibril, which scholars call one of the greatest hadiths of Islam."
+    },
+    {
+      "id": "six_pillars_simple_14",
+      "type": "mainText",
+      "text": "Imagine a table that stands on six strong legs."
+    },
+    {
+      "id": "six_pillars_simple_15",
+      "type": "mainText",
+      "text": "As long as all the legs are intact, the table stands strong and stable."
+    },
+    {
+      "id": "six_pillars_simple_16",
+      "type": "mainText",
+      "text": "But if you remove at least one of them, stability will be violated."
+    },
+    {
+      "id": "six_pillars_simple_17",
+      "type": "mainText",
+      "text": "The same applies to iman."
+    },
+    {
+      "id": "six_pillars_simple_18",
+      "type": "mainText",
+      "text": "Each of the six pillars supports a person's faith."
+    },
+    {
+      "id": "six_pillars_simple_19",
+      "type": "mainText",
+      "text": "Faith in Allah gives purpose to life."
+    },
+    {
+      "id": "six_pillars_simple_20",
+      "type": "mainText",
+      "text": "Believing in angels reminds us that everything we do is recorded."
+    },
+    {
+      "id": "six_pillars_simple_21",
+      "type": "mainText",
+      "text": "Faith in the Scriptures shows the way to truth."
+    },
+    {
+      "id": "six_pillars_simple_22",
+      "type": "mainText",
+      "text": "Faith in the prophets teaches us to follow this path correctly."
+    },
+    {
+      "id": "six_pillars_simple_23",
+      "type": "mainText",
+      "text": "Belief in the Last Day helps us remember our responsibility to Allah."
+    },
+    {
+      "id": "six_pillars_simple_24",
+      "type": "mainText",
+      "text": "Belief in predestination brings peace during trials."
+    },
+    {
+      "id": "six_pillars_simple_25",
+      "type": "mainText",
+      "text": "When all these foundations are present together, iman becomes strong and stable."
+    },
+    {
+      "id": "six_pillars_section_examples",
+      "type": "section",
+      "title": "Life examples"
+    },
+    {
+      "id": "six_pillars_life_examples",
+      "type": "list",
+      "items": [
+        "As long as all the legs are intact, the table stands strong and stable.",
+        "But if you remove at least one of them, stability will be violated.",
+        "Each of the six pillars supports a person's faith."
+      ]
+    },
+    {
+      "id": "six_pillars_v2_001",
+      "type": "section",
+      "title": "Why do the pillars form a single foundation?"
+    },
+    {
+      "id": "six_pillars_v2_002",
+      "type": "mainText",
+      "text": "The six pillars are not six disparate themes. Faith in Allah determines the source of truth and worship. Angels relate to the created hidden world and the transmission of commands. The Scriptures contain revelation, the messengers explain and embody guidance. The last day reveals final responsibility, and predestination establishes the perfect knowledge, will and wisdom of Allah without canceling man's responsibility."
+    },
+    {
+      "id": "six_pillars_v2_003",
+      "type": "mainText",
+      "text": "You cannot accept only those pillars that seem close to personal experience and deliberately reject the rest. The source of knowledge about the hidden is revelation, and not fantasy, dream, film or popular legend. Where the Qur'an and the authentic Sunnah have not provided details, the student stops and does not turn the assumption into a binding belief."
+    },
+    {
+      "id": "six_pillars_v2_004",
+      "type": "mainText",
+      "text": "The study of the pillars has a practical purpose. They change dua, decisions, attitude towards sin, testing, death and people. If the lesson remains only a list of terms, a person has not seen the full educational power of iman. In this case, the practical conclusion should follow from the proof, and not add new details to the hidden."
+    },
+    {
+      "id": "six_pillars_v2_005",
+      "type": "section",
+      "title": "First Pillar: Faith in Allah"
+    },
+    {
+      "id": "six_pillars_v2_006",
+      "type": "mainText",
+      "title": "Uniqueness of Worship",
+      "text": "Allah alone is worthy of worship. Dua, fear of worship, hope, sacrifice and supreme hope are directed to Him. Natural love and reaching out to people for available help does not equal worship if set boundaries are maintained."
+    },
+    {
+      "id": "six_pillars_v2_007",
+      "type": "mainText",
+      "title": "Names and qualities",
+      "text": "The believer affirms what Allah described Himself with and what the Messenger ﷺ described Him with, without denying, likening to creation or inventing the unknown. Accurate theological formulations require training from a qualified teacher."
+    },
+    {
+      "id": "six_pillars_v2_008",
+      "type": "mainText",
+      "title": "Dominance and reasons",
+      "text": "Allah is the Creator and Controller. Causes operate only by His will, but man is responsible for the permitted means and duties. Faith does not justify the refusal of treatment, work and safety."
+    },
+    {
+      "id": "six_pillars_v2_009",
+      "type": "mainText",
+      "title": "Practical fruit",
+      "text": "Knowledge of Allah fuels love, fear, hope, gratitude and sincerity. A believer is less dependent on people's praise, but does not use sincerity as a reason to neglect their legal rights."
+    },
+    {
+      "id": "six_pillars_v2_010",
+      "type": "section",
+      "title": "Second Pillar: Faith in Angels"
+    },
+    {
+      "id": "six_pillars_v2_011",
+      "type": "mainText",
+      "title": "Created slaves of Allah",
+      "text": "Angels are creations of Allah who do not compete with Him and carry out His commands. They are not worshiped or addressed in any way that pertains to worship."
+    },
+    {
+      "id": "six_pillars_v2_012",
+      "type": "mainText",
+      "title": "Knowledge only from revelation",
+      "text": "The names, duties and qualities of angels are accepted on the basis of the Qur'an and the authentic Sunnah. An artistic image, folk story, or personal vision does not establish a religious fact."
+    },
+    {
+      "id": "six_pillars_v2_013",
+      "type": "mainText",
+      "title": "Awareness of case recording",
+      "text": "Belief in angels who record deeds fosters responsibility for secret and public speech. It does not mean living in morbid panic or trying to count every involuntary thought."
+    },
+    {
+      "id": "six_pillars_v2_014",
+      "type": "mainText",
+      "title": "Difference from spirits and people",
+      "text": "Angels should not be confused with genies, souls of the dead, or symbols of goodness. Each category has its own description in the sources. Ignorance of the details is not filled with esoteric schemes."
+    },
+    {
+      "id": "six_pillars_v2_015",
+      "type": "section",
+      "title": "Third Pillar: Faith in the Scriptures"
+    },
+    {
+      "id": "six_pillars_v2_016",
+      "type": "mainText",
+      "title": "Revelation as Guidance",
+      "text": "Allah sent down the Scriptures to His messengers. A Muslim believes in the said revelations in their original form and in the Qur'an as the final guide and criterion. Details of the preservation and history of previous texts are studied separately and without simplistic slogans."
+    },
+    {
+      "id": "six_pillars_v2_017",
+      "type": "mainText",
+      "title": "The Qur'an is read and understood",
+      "text": "Belief in the Qur'an includes respect, reading, reflection and following. The translation conveys the meaning, but does not become the Arabic Qur'an in all legal aspects. Complex verses are learned through language and recognized tafsir."
+    },
+    {
+      "id": "six_pillars_v2_018",
+      "type": "mainText",
+      "title": "You can’t just choose what’s convenient",
+      "text": "Man does not make his own desire the measure of revelation. If the norm is difficult, he clarifies accuracy and understanding, asks for help and corrects himself. Difficulty in understanding does not allow distortion of the text."
+    },
+    {
+      "id": "six_pillars_v2_019",
+      "type": "mainText",
+      "title": "Transmission with precision",
+      "text": "When quoting Scripture, you need to indicate the surah and verse, not cut off the context, and distinguish between a semantic translation and a commentary. A pretty card without a link is not a reliable source."
+    },
+    {
+      "id": "six_pillars_v2_020",
+      "type": "section",
+      "title": "Fourth Pillar: Faith in Messengers"
+    },
+    {
+      "id": "six_pillars_v2_021",
+      "type": "mainText",
+      "title": "Unified call",
+      "text": "All the messengers called to worship Allah alone. A Muslim believes in all the messengers called revelation and does not reject one for the sake of another."
+    },
+    {
+      "id": "six_pillars_v2_022",
+      "type": "mainText",
+      "title": "Human nature and election",
+      "text": "Messengers were people chosen for revelation. They are not ascribed divine qualities and are not reduced to ordinary public figures. Love is demonstrated by respect and following trustworthy guidance."
+    },
+    {
+      "id": "six_pillars_v2_023",
+      "type": "mainText",
+      "title": "Seal of Prophecy",
+      "text": "Muhammad ﷺ is the last prophet. Claims for new prophetic revelation after him contradict this basis. Dreams and inspiration do not create a new mandatory norm."
+    },
+    {
+      "id": "six_pillars_v2_024",
+      "type": "mainText",
+      "title": "Authentic Sunnah",
+      "text": "Following the Messenger ﷺ requires distinguishing a reliable hadith from a weak or fictitious message, understanding the context and explanation of the scholars. Professed love does not justify attributing beautiful words to him without a source."
+    },
+    {
+      "id": "six_pillars_v2_025",
+      "type": "section",
+      "title": "Fifth Pillar: Belief in the Last Day"
+    },
+    {
+      "id": "six_pillars_v2_026",
+      "type": "mainText",
+      "title": "Resurrection and reckoning",
+      "text": "Allah will resurrect creation and judge fairly. Worldly impunity is not the ultimate success, and the loss of rights in this life does not mean that there is no justice."
+    },
+    {
+      "id": "six_pillars_v2_027",
+      "type": "mainText",
+      "title": "Preparation by affairs",
+      "text": "Faith in calculation encourages repentance, prayer, repayment of debts and correction of harm. It should not become a reason to constantly assign Heaven or Hell to others."
+    },
+    {
+      "id": "six_pillars_v2_028",
+      "type": "mainText",
+      "title": "Hope and Fear",
+      "text": "The believer fears responsibility and hopes for mercy. Some threats can lead to despair, and some promises can lead to carelessness. The Quran and Sunnah connect both directions."
+    },
+    {
+      "id": "six_pillars_v2_029",
+      "type": "mainText",
+      "title": "Intimate details",
+      "text": "The events of the grave, resurrection, Heaven and Hell are described only within the limits of reliable texts. Sensational stories about returning after death and artistic images do not become evidence."
+    },
+    {
+      "id": "six_pillars_v2_030",
+      "type": "section",
+      "title": "Sixth Pillar: Belief in Predestination"
+    },
+    {
+      "id": "six_pillars_v2_031",
+      "type": "mainText",
+      "title": "Perfect knowledge of Allah",
+      "text": "Allah knows everything before it arises and does not acquire new knowledge. Human ignorance of the future does not contradict His knowledge. Detailed theological questions are studied by a specialist, without homemade analogies that liken Allah to creation."
+    },
+    {
+      "id": "six_pillars_v2_032",
+      "type": "mainText",
+      "title": "Will and creation",
+      "text": "Nothing goes beyond the power and will of Allah. At the same time, a person is given choice and responsibility within the limits of his created ability. Predestination is not an excuse for sin, any more than the knowledge of a teacher causes a student to answer incorrectly. Any analogy is limited and does not describe Allah completely."
+    },
+    {
+      "id": "six_pillars_v2_033",
+      "type": "mainText",
+      "title": "Using Reasons",
+      "text": "A person is treated, works, studies and takes safety measures. He does not know the prescribed future and acts according to available knowledge. After the result, he corrects mistakes and does not blame predestination."
+    },
+    {
+      "id": "six_pillars_v2_034",
+      "type": "mainText",
+      "title": "Attitude towards the test",
+      "text": "Belief in qadar helps one accept what has already happened without believing that one could have guaranteed a different outcome. Sadness and asking for help are allowed; acceptance does not require denying pain or injustice."
+    },
+    {
+      "id": "six_pillars_v2_035",
+      "type": "section",
+      "title": "How the pillars influence each other"
+    },
+    {
+      "id": "six_pillars_v2_036",
+      "type": "mainText",
+      "title": "Revelation and transmission",
+      "text": "Allah sends guidance through the angel Jibril to the messengers, and the Scriptures preserve the message for people. This connection shows why belief in one element is not separated from the others."
+    },
+    {
+      "id": "six_pillars_v2_037",
+      "type": "mainText",
+      "title": "Leadership and responsibility",
+      "text": "The Messengers clarify the way, and the Last Day sets the final reckoning for answering the guidance. Responsibility is fair and based on Allah's knowledge of each person."
+    },
+    {
+      "id": "six_pillars_v2_038",
+      "type": "mainText",
+      "title": "Predestination and action",
+      "text": "Allah knows and has predetermined, but man receives the revelation, understands the obligation and acts. You cannot use a hidden command that a person does not know against a clear command that he knows."
+    },
+    {
+      "id": "six_pillars_v2_039",
+      "type": "mainText",
+      "title": "Heart and disposition",
+      "text": "Believing in Allah's observation, recording of deeds and calculation strengthens honesty where there is no human control. It should lead to the protection of rights, and not to pride in one's knowledge of terms."
+    },
+    {
+      "id": "six_pillars_v2_040",
+      "type": "section",
+      "title": "Life situations"
+    },
+    {
+      "id": "six_pillars_v2_041",
+      "type": "mainText",
+      "title": "1. Anonymous story about an angel",
+      "text": "Situation. An unsourced story about the angel's new name and special function is being circulated in the chat.\n\nParsing. The hidden is established by revelation, but popularity is not proven by the source.\n\nThe right step. Do not forward as religious fact; find an verse or a reliable hadith or label the story as unverified."
+    },
+    {
+      "id": "six_pillars_v2_042",
+      "type": "mainText",
+      "title": "2. The translation of the verse is called the only meaning",
+      "text": "Situation. The user bases the dispute on one Russian word.\n\nParsing. The translation is limited and needs Arabic context and tafsir.\n\nThe right step. Compare translations, grammar and recognized comments."
+    },
+    {
+      "id": "six_pillars_v2_043",
+      "type": "mainText",
+      "title": "3. Sleep as a new command",
+      "text": "Situation. A person demands from his family to perform an action allegedly ordered to him in a dream.\n\nParsing. The dream does not create a generally binding norm and does not abolish Sharia.\n\nThe right step. Check the action according to the Quran and Sunnah; do not impose sleep on others."
+    },
+    {
+      "id": "six_pillars_v2_044",
+      "type": "mainText",
+      "title": "4. Sin is justified by kadar",
+      "text": "Situation. The violator says that he was forced by predestination.\n\nParsing. The person did not know the prescription before the act and made a choice.\n\nThe right step. Admit responsibility, repent and restore rights."
+    },
+    {
+      "id": "six_pillars_v2_045",
+      "type": "mainText",
+      "title": "5. Failure after preparation",
+      "text": "Situation. The student considers a bad grade to be proof of Allah's wrath.\n\nParsing. The worldly outcome does not reveal all the hidden meaning.\n\nThe right step. Analyze the preparation, correct the process and maintain hope."
+    },
+    {
+      "id": "six_pillars_v2_046",
+      "type": "mainText",
+      "title": "6. Fear of the Last Day Becomes Panic",
+      "text": "Situation. The person does not sleep and endlessly repeats repentance.\n\nParsing. Useful fear leads to action; obsessive ritual requires a different approach.\n\nThe right step. Get a religious rule and help from a mental health professional."
+    },
+    {
+      "id": "six_pillars_v2_047",
+      "type": "mainText",
+      "title": "7. Guarantee of Paradise for a specific person",
+      "text": "Situation. After a good deed, a friend is promised a certain final outcome.\n\nParsing. The final judgment relates to Allah, except those named by evidence.\n\nThe right step. Hoping for good and making dua without guaranteeing the unseen."
+    },
+    {
+      "id": "six_pillars_v2_048",
+      "type": "mainText",
+      "title": "8. Guaranteed Hell after the video",
+      "text": "Situation. A person is declared dead one fragment at a time.\n\nParsing. The fact, the context, the repentance and the state of the heart are not established.\n\nThe right step. Do not disseminate the decision and leave the individual trial to the competent authorities and Allah."
+    },
+    {
+      "id": "six_pillars_v2_049",
+      "type": "mainText",
+      "title": "9. Artistic image of the prophet",
+      "text": "Situation. The film becomes the main source of biography.\n\nParsing. Dramatization changes events and is not evidence.\n\nThe right step. Study Sira from proven books and separate fiction."
+    },
+    {
+      "id": "six_pillars_v2_050",
+      "type": "mainText",
+      "title": "10. Refusal from a doctor due to off-camera",
+      "text": "Situation. The patient considers treatment to be a failure to accept predestination.\n\nParsing. The use of reasons itself enters into the created order.\n\nThe right step. Contact a doctor and scientist on a specific issue, without delaying urgent help."
+    },
+    {
+      "id": "six_pillars_v2_051",
+      "type": "mainText",
+      "title": "11. Injustice remains uncorrected",
+      "text": "Situation. The man says that everything will be decided on the Day of Judgment, and does not repay the debt.\n\nParsing. Belief in calculation reinforces the obligation to correct the right now.\n\nThe right step. Pay off the debt, apologize, and repair the harm."
+    },
+    {
+      "id": "six_pillars_v2_052",
+      "type": "mainText",
+      "title": "12. Dispute about the details of the sacred",
+      "text": "Situation. People quarrel over a detail for which there is no reliable text.\n\nParsing. Assumption is turned into the basis of loyalty and enmity.\n\nThe right step. Stop with what is known and don’t accuse without proof."
+    },
+    {
+      "id": "six_pillars_v2_053",
+      "type": "section",
+      "title": "Additional common mistakes"
+    },
+    {
+      "id": "six_pillars_v2_054",
+      "type": "commonMistake",
+      "text": "Think of the pillars as just a list to remember."
+    },
+    {
+      "id": "six_pillars_v2_055",
+      "type": "commonMistake",
+      "text": "Inventing details of the hidden without text."
+    },
+    {
+      "id": "six_pillars_v2_056",
+      "type": "commonMistake",
+      "text": "Mixing angels, genies and souls of the dead."
+    },
+    {
+      "id": "six_pillars_v2_057",
+      "type": "commonMistake",
+      "text": "Attribute to sleep the power of a new revelation."
+    },
+    {
+      "id": "six_pillars_v2_058",
+      "type": "commonMistake",
+      "text": "Use predestination as an excuse for sin."
+    },
+    {
+      "id": "six_pillars_v2_059",
+      "type": "commonMistake",
+      "text": "To refuse reasons under the guise of accepting qadar."
+    },
+    {
+      "id": "six_pillars_v2_060",
+      "type": "commonMistake",
+      "text": "Guarantee a specific person Heaven or Hell."
+    },
+    {
+      "id": "six_pillars_v2_061",
+      "type": "commonMistake",
+      "text": "Consider feature film as a reliable source of Syrah."
+    },
+    {
+      "id": "six_pillars_v2_062",
+      "type": "commonMistake",
+      "text": "Select only the convenient parts from revelation."
+    },
+    {
+      "id": "six_pillars_v2_063",
+      "type": "commonMistake",
+      "text": "Study the hidden through esotericism and superstition."
+    },
+    {
+      "id": "six_pillars_v2_064",
+      "type": "section",
+      "title": "Advanced Self Test"
+    },
+    {
+      "id": "six_pillars_v2_065",
+      "type": "questions",
+      "title": "Questions on the six pillars",
+      "items": [
+        "Can I explain each pillar in one precise sentence?",
+        "How does faith in Allah affect my worship?",
+        "Am I passing on unverified stories about angels?",
+        "Do I distinguish the Qur'an from a semantic translation and a commentary?",
+        "Do I check the hadith before attributing it to the Prophet ﷺ?",
+        "How has belief in calculation changed the attitude towards other people's rights?",
+        "Am I justifying error by predestination?",
+        "What permitted reason am I required to use?",
+        "Am I arguing about an intimate detail without a source?",
+        "Which pillar needs systematic study?"
+      ]
+    },
+    {
+      "id": "six_pillars_v2_066",
+      "type": "section",
+      "title": "Extended Practice of the Week"
+    },
+    {
+      "id": "six_pillars_v2_067",
+      "type": "practice",
+      "title": "Six days - six pillars, seventh day - connection",
+      "items": [
+        "Day 1: Study one verse about monotheism and write down the practical fruit.",
+        "Day 2: Check one known piece of information about angels.",
+        "Day 3: Read a passage of the Quran with tafsir.",
+        "Day 4: Study one authentic episode of Sirah.",
+        "Day 5: return or defend one right, remembering the calculation.",
+        "Day 6: Separate the available cause and the uncontrollable outcome.",
+        "Day 7: Map the connections of all six pillars."
+      ]
+    },
+    {
+      "id": "six_pillars_section_mistakes",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "six_pillars_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1. “It is enough to believe only in Allah.” No. Allah has also obligated us to believe in angels, scriptures, prophets, the Last Day and predestination."
+    },
+    {
+      "id": "six_pillars_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2. “Some pillars of iman are less important.” No. All six pillars are mandatory. You cannot accept some and reject others."
+    },
+    {
+      "id": "six_pillars_mistake_3",
+      "type": "commonMistake",
+      "text": "Error 3. “Predestination means that a person is not responsible for his actions.” No. Allah knows everything in advance, but man has a choice and is responsible for his decisions and actions."
+    },
+    {
+      "id": "six_pillars_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4. “It is enough to know the names of the six pillars.” No. True iman lies not only in knowing their names, but also in sincerely believing in them and living in accordance with this belief."
+    },
+    {
+      "id": "six_pillars_section_reflect",
+      "type": "section",
+      "title": "Test yourself"
+    },
+    {
+      "id": "six_pillars_reflection",
+      "type": "questions",
+      "title": "Test yourself",
+      "text": "Think honestly:",
+      "items": [
+        "Will I be able to name all six pillars of Iman without prompting?",
+        "Do I understand the meaning of each one?",
+        "Which pillar do I know the worst?",
+        "How does belief in Judgment Day affect my daily actions?",
+        "How does believing in predestination help me cope with life's challenges?"
+      ]
+    },
+    {
+      "id": "six_pillars_section_practice",
+      "type": "section",
+      "title": "Practice of the week"
+    },
+    {
+      "id": "six_pillars_practice",
+      "type": "practice",
+      "title": "Practice of the week",
+      "text": "Every day:",
+      "items": [
+        "Repeat all six pillars of Iman until you can easily recite them from memory.",
+        "After each prayer, ask Allah to strengthen your faith in all the basics of iman.",
+        "Every evening, write down in the app one time when believing in one of the six pillars helped you make the right decision or cope with a trial more calmly."
+      ]
+    },
+    {
+      "id": "six_pillars_section_summary",
+      "type": "section",
+      "title": "Brief summary"
+    },
+    {
+      "id": "six_pillars_summary",
+      "type": "summary",
+      "title": "Brief summary",
+      "text": "Remember the main thing:",
+      "items": [
+        "Iman is built on six pillars.",
+        "All six pillars are equally obligatory for every Muslim.",
+        "They form the single and indivisible foundation of the Islamic faith.",
+        "Denial of at least one of them destroys the usefulness of belief.",
+        "The better a person understands these fundamentals, the stronger his iman becomes.",
+        "Studying the six pillars of Iman is the first step towards a correct understanding of Islam and conscious worship of Allah."
+      ]
+    }
+  ]
+}

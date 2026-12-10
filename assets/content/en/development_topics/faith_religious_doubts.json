@@ -1,0 +1,639 @@
+{
+  "lessonId": "topic_faith_religious_doubts",
+  "title": "How to Respond to Religious Doubts",
+  "subtitle": "Doubt may arise due to lack of knowledge, misunderstood text, emotional shock, constant viewing of polemical materials, or an obsessive thought. The very fact that a question appears does not make a person an unbeliever. It is important not to hide the question and not feed it random answers, but to calmly determine its type and turn to reliable knowledge.",
+  "metadata": {
+    "authoringStatus": "machine_translated_draft",
+    "contentReviewStatus": "pending",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "pending_full_native_review",
+    "sourceVerificationStatus": "pending",
+    "version": "2.0.0-draft",
+    "lastUpdated": "2026-08-22",
+    "publicationStatus": "not_connected"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Ali 'Imran 3:7; An-Nisa 4:82; An-Nahl 16:43; Al-Isra 17:36; Al-Hujurat 49:6",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari and Sahih Muslim",
+      "reference": "Sahih al-Bukhari 52 and 3276; Sahih Muslim 1599, 132a, 134a",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Classical tafsir and hadith commentary",
+      "reference": "Qualified review required for exact wording, context, and edition references",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "mentalHealth",
+      "title": "Professional review of obsessive doubt",
+      "reference": "Clinical review required where repetitive reassurance, OCD, anxiety, or depression is discussed",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_religious_doubts_001",
+      "type": "section",
+      "title": "Why is it important to study this topic?"
+    },
+    {
+      "id": "faith_religious_doubts_002",
+      "type": "introduction",
+      "text": "A religious question in itself is not a crime against faith. The person may not know the evidence, misunderstand the translation, encounter a seeming contradiction, or experience an experience that has altered their emotional perception. The right attitude begins not with shame or with a hasty answer, but with an accurate determination of what exactly is in doubt and what kind of knowledge is needed."
+    },
+    {
+      "id": "faith_religious_doubts_003",
+      "type": "introduction",
+      "text": "Doubts increase when different issues are confused. A historical fact is discussed as a moral assessment, emotional pain as a logical refutation, an inaccurate quote as an Islamic position, and a Muslim mistake as evidence of the falsity of the religion. The separation of levels does not automatically resolve the issue, but it does make honest inquiry possible."
+    },
+    {
+      "id": "faith_religious_doubts_004",
+      "type": "introduction",
+      "text": "The two extremes are equally harmful. The first is to prohibit any question and blame the questioner, which leaves him alone with anxiety and dubious sources. The second is to consider every doubt a sign of intellectual superiority and endlessly consume polemical content without learning the basics. The mature path combines respect for the question, the discipline of evidence, and patience."
+    },
+    {
+      "id": "faith_religious_doubts_005",
+      "type": "introduction",
+      "text": "Sometimes a question comes back after many answers, changes form and requires a new guarantee. Then the problem may not only be a lack of information, but also an obsessive search for certainty. In this case, additional spores are able to maintain the cycle. Religious rule and, in cases of persistent anxiety or disruption to life, help from a mental health professional are needed."
+    },
+    {
+      "id": "faith_religious_doubts_006",
+      "type": "lessonObjective",
+      "title": "After studying the topic you will be able to:",
+      "items": [
+        "distinguish between intellectual questioning, emotional pain, misinformation and intrusive doubt;",
+        "formulate one testable question instead of a general feeling of confusion;",
+        "check the quotation, translation, historical statement, and logical premise;",
+        "choose a specialist who is competent in the matter at hand;",
+        "maintain obligatory worship while searching for the answer;",
+        "Know when to stop the endless searching and seek clinical help."
+      ]
+    },
+    {
+      "id": "faith_religious_doubts_007",
+      "type": "section",
+      "title": "Main idea"
+    },
+    {
+      "id": "faith_religious_doubts_008",
+      "type": "mainText",
+      "text": "Doubt is seen as a task that needs to be correctly described, and not as a final verdict on a person. Some questions can be solved by checking the source, others by studying Arabic or history, others by understanding the basics of faith, and some require time, spiritual support or medical help. The same answer does not apply to all types of doubt."
+    },
+    {
+      "id": "faith_religious_doubts_009",
+      "type": "mainText",
+      "text": "Sincere inquiry accepts the rules: do not distort the other side's position, do not change the question after each answer, distinguish between the proven and the probable, recognize the limits of knowledge and be willing to correct your own premise. The goal is truth and guidance, not winning an argument or an endless sense of intellectual stimulation."
+    },
+    {
+      "id": "faith_religious_doubts_010",
+      "type": "mainText",
+      "text": "While the matter is being investigated, one is not obliged to destroy the entire practice of faith. He retains what he knows to be obligatory, makes dua, avoids obvious forbidden things, and receives support. The vagueness of one argument does not automatically turn all other grounds of belief into lies."
+    },
+    {
+      "id": "faith_religious_doubts_011",
+      "type": "section",
+      "title": "Main types of religious doubts"
+    },
+    {
+      "id": "faith_religious_doubts_012",
+      "type": "mainText",
+      "title": "Lack of basic knowledge",
+      "text": "The term or position seems strange because the person has not studied the background of the topic. A consistent introductory course is useful, rather than the most complex argument all at once."
+    },
+    {
+      "id": "faith_religious_doubts_013",
+      "type": "mainText",
+      "title": "Translation or quotation error",
+      "text": "The dispute is based on an inaccurate translation of the verse, a torn phrase from a scientist, or a hadith without a degree of authenticity. The first step is to check the text."
+    },
+    {
+      "id": "faith_religious_doubts_014",
+      "type": "mainText",
+      "title": "Apparent contradiction",
+      "text": "Two texts or a religious statement and a scientific fact seem incompatible. It is necessary to clarify the reliability of both, the scope of the statements and the recognized methods of agreement."
+    },
+    {
+      "id": "faith_religious_doubts_015",
+      "type": "mainText",
+      "title": "Moral quandary",
+      "text": "It is difficult for a person to understand the wisdom of a norm or historical event. It is necessary to separate the precise description of the norm from the cultural practice and examine the goals, conditions and limitations."
+    },
+    {
+      "id": "faith_religious_doubts_016",
+      "type": "mainText",
+      "title": "Emotional doubt after pain",
+      "text": "After death, illness or injustice, the question “why?” brings not only the search for an argument, but also sorrow. Dry argument without empathy can be useless."
+    },
+    {
+      "id": "faith_religious_doubts_017",
+      "type": "mainText",
+      "title": "Social doubt",
+      "text": "The person is ashamed of their faith due to peer pressure or negative images of Muslims. What is needed is knowledge, a safe community and calm conversation skills."
+    },
+    {
+      "id": "faith_religious_doubts_018",
+      "type": "mainText",
+      "title": "Obsessive Doubt",
+      "text": "The answer makes it easier for minutes, then a new “what if” appears. The main thing is not a new argument, but a change in reaction and a limitation of assurances."
+    },
+    {
+      "id": "faith_religious_doubts_019",
+      "type": "mainText",
+      "title": "Doubt used as an excuse",
+      "text": "Sometimes a person does not want to leave a profitable sin and collects questions only to postpone the decision. This cannot be assumed about others without knowledge, but it is useful to honestly examine your own motivation."
+    },
+    {
+      "id": "faith_religious_doubts_020",
+      "type": "section",
+      "title": "What the Qur’an says"
+    },
+    {
+      "id": "faith_religious_doubts_021",
+      "type": "quranEvidence",
+      "title": "Contact those with knowledge",
+      "text": "Allah said: “Ask the people of knowledge if you do not know” (An-Nakhl, 16:43; meaning translation). The verse acknowledges the state of ignorance and indicates a practical way out. It does not mean trusting any popular person: one should look for competence, reliability and understanding of a particular field."
+    },
+    {
+      "id": "faith_religious_doubts_022",
+      "type": "quranEvidence",
+      "title": "Meditation on Scripture",
+      "text": "Allah calls to reflect on the Quran and indicates that if it were not from Allah, many contradictions would be found in it (An-Nisa, 4:82; semantic translation). Reflection requires reading the context and consulting the tafsir; it is different from drawing a conclusion from a single translated passage."
+    },
+    {
+      "id": "faith_religious_doubts_023",
+      "type": "quranEvidence",
+      "title": "Verses that are clear and require interpretation",
+      "text": "The Qur'an reports clear verses that form the basis of Scripture and others that require correct understanding; people with evasion follow the ambiguous for the sake of confusion (Al Imran, 3:7; semantic translation). A difficult text is interpreted in the light of clear fundamentals, rather than being used to destroy the whole without study."
+    },
+    {
+      "id": "faith_religious_doubts_024",
+      "type": "quranEvidence",
+      "title": "Checking the message",
+      "text": "Allah commanded to check an important message so as not to unknowingly harm people and then not regret (Al-Hujurat, 49:6; semantic translation). The principle is especially important for viral accusations, historical pictures and quotes that create doubt before identifying the source."
+    },
+    {
+      "id": "faith_religious_doubts_025",
+      "type": "quranEvidence",
+      "title": "Don't follow without knowledge",
+      "text": "Allah said: “Do not follow what you have no knowledge of” and reminded of the responsibility of hearing, sight and heart (Al-Isra, 17:36; semantic translation). Blindly accepting an answer and blindly accepting a doubt both need to be tested."
+    },
+    {
+      "id": "faith_religious_doubts_026",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "faith_religious_doubts_027",
+      "type": "hadithEvidence",
+      "title": "Prompting Questions and Ending the Cycle",
+      "text": "The Prophet ﷺ reported on a chain of inciting questions that could continue to the point of inadmissibility, and ordered to seek protection from Allah and stop (Sahih al-Bukhari, no. 3276; Sahih Muslim, no. 134a; semantic translation). The Hadith does not prohibit sincere learning; it responds to an endless cycle that does not seek finite knowledge."
+    },
+    {
+      "id": "faith_religious_doubts_028",
+      "type": "hadithEvidence",
+      "title": "Heavy involuntary thoughts",
+      "text": "The Companions reported thoughts that they considered too difficult to utter. The Prophet ﷺ called their aversion to such thoughts clear faith (Sahih Muslim, no. 132a; semantic translation). An unsolicited thought and a consciously accepted belief are not the same thing."
+    },
+    {
+      "id": "faith_religious_doubts_029",
+      "type": "hadithEvidence",
+      "title": "Clear and doubtful",
+      "text": "The Prophet ﷺ explained that what is permitted is clear, what is forbidden is clear, and between them there are doubtful issues unknown to many; he who avoids the doubtful protects religion and honor (Sahih al-Bukhari, No. 52; Sahih Muslim, No. 1599; semantic translation). The hadith recognizes the existence of complex issues and the need for knowledge, and does not allow declaring everything incomprehensible forbidden."
+    },
+    {
+      "id": "faith_religious_doubts_030",
+      "type": "section",
+      "title": "Method for analyzing one doubt"
+    },
+    {
+      "id": "faith_religious_doubts_031",
+      "type": "mainText",
+      "title": "Write the question in one sentence",
+      "text": "The phrase “I doubt everything” is too broad. Write down one statement: which text, event, or conclusion is challenging."
+    },
+    {
+      "id": "faith_religious_doubts_032",
+      "type": "mainText",
+      "title": "Specify the desired answer",
+      "text": "Are you looking for a translation, authenticity of a hadith, historical fact, logical explanation, legal solution or support after pain? This determines the specialist."
+    },
+    {
+      "id": "faith_religious_doubts_033",
+      "type": "mainText",
+      "title": "Separate quote from comment",
+      "text": "Find where the verse or hadith ends and the author’s explanation of the video begins. Often the controversy is directed against a commentary erroneously represented by revelation."
+    },
+    {
+      "id": "faith_religious_doubts_034",
+      "type": "mainText",
+      "title": "Check the original source",
+      "text": "Find Arabic text, number, full context and credibility rating. For history, compare early sources and the work of specialized researchers."
+    },
+    {
+      "id": "faith_religious_doubts_035",
+      "type": "mainText",
+      "title": "Reveal the premise",
+      "text": "Ask what unspoken rule makes an argument persuasive: “if there is pain, there can be no wisdom” or “different interpretations mean no truth.” The premise also requires proof."
+    },
+    {
+      "id": "faith_religious_doubts_036",
+      "type": "mainText",
+      "title": "Separate fact and assessment",
+      "text": "The fact answers what happened; evaluation - why it is right or wrong. Do not argue about the morality of an event until its exact description has been established."
+    },
+    {
+      "id": "faith_religious_doubts_037",
+      "type": "mainText",
+      "title": "Find a competent specialist",
+      "text": "Issues of hadith, philosophy, biology, psychology and family fiqh require different knowledge. One teacher does not have to answer everything."
+    },
+    {
+      "id": "faith_religious_doubts_038",
+      "type": "mainText",
+      "title": "Give the answer time",
+      "text": "A complex problem may require reading and several meetings. The absence of an immediate response does not prove the absence of a response at all."
+    },
+    {
+      "id": "faith_religious_doubts_039",
+      "type": "mainText",
+      "title": "Record the result obtained",
+      "text": "Write down the evidence, remaining questions, and degree of certainty. This prevents a return to the original formulation as if no work happened."
+    },
+    {
+      "id": "faith_religious_doubts_040",
+      "type": "mainText",
+      "title": "Stop obsessive searching",
+      "text": "If the question has already been sufficiently answered, but the anxiety requires a new assurance, apply the agreed upon search limit and contact a mental health professional."
+    },
+    {
+      "id": "faith_religious_doubts_041",
+      "type": "section",
+      "title": "How to evaluate a source"
+    },
+    {
+      "id": "faith_religious_doubts_042",
+      "type": "mainText",
+      "title": "Authorship",
+      "text": "Who created the material, what is their background and is there recognized competence in the topic? Anonymity does not make the statement false, but it does reduce verifiability."
+    },
+    {
+      "id": "faith_religious_doubts_043",
+      "type": "mainText",
+      "title": "Primary links",
+      "text": "Are there accurate verses, hadiths, books, pages, research data? The bibliography should allow you to verify the statement, not just give an impression."
+    },
+    {
+      "id": "faith_religious_doubts_044",
+      "type": "mainText",
+      "title": "Presentation of the other side",
+      "text": "Does the author convey a strong and recognizable position of the opponent or replace it with a caricature? An honest analysis acknowledges complexity and limitations."
+    },
+    {
+      "id": "faith_religious_doubts_045",
+      "type": "mainText",
+      "title": "The language of confidence",
+      "text": "Does the material differentiate between proven, probable, controversial and unknown? Being categorical with weak data is a warning sign."
+    },
+    {
+      "id": "faith_religious_doubts_046",
+      "type": "mainText",
+      "title": "Corrections",
+      "text": "Does the author have a practice of correcting errors and updating links? Refusing any corrections for the sake of reputation reduces trust."
+    },
+    {
+      "id": "faith_religious_doubts_047",
+      "type": "mainText",
+      "title": "Emotional manipulation",
+      "text": "Ridicule, threats, and shocking editing can distract from the weakness of an argument. Strong emotion is no substitute for proof."
+    },
+    {
+      "id": "faith_religious_doubts_048",
+      "type": "mainText",
+      "title": "Financial and social interest",
+      "text": "The material can promote a course, a political group, or a personal brand. Interest does not disprove the argument, but it should be considered."
+    },
+    {
+      "id": "faith_religious_doubts_049",
+      "type": "section",
+      "title": "Life situations"
+    },
+    {
+      "id": "faith_religious_doubts_050",
+      "type": "mainText",
+      "title": "1. Apparent contradiction between two translations",
+      "text": "Situation. The user sees different Russian words in two translations of the verse and decides that the Qur’an is contradictory.\n\nWhich is mixed. Translation conveys the range of meaning of another language. The difference in translations is not equal to the difference in the Arabic original.\n\nParsing order. Compare Arabic text, several translations and recognized tafsir, ask a language specialist about grammar and context."
+    },
+    {
+      "id": "faith_religious_doubts_051",
+      "type": "mainText",
+      "title": "2. Viral historical image",
+      "text": "Situation. The publication attributes the brutal event to a Muslim ruler without a date or source.\n\nWhich is mixed. The emotional conclusion is formed before the fact is verified; the image is copied multiple times from the same unverified post.\n\nParsing order. Find an early source, a historian's research, the context of the era, and distinguish between the confirmed, the controversial, and the fictitious."
+    },
+    {
+      "id": "faith_religious_doubts_052",
+      "type": "mainText",
+      "title": "3. The problem of evil after personal loss",
+      "text": "Situation. After the death of a loved one, a person asks how Allah's mercy is compatible with pain.\n\nWhich is mixed. Answering with formal logic alone can ignore grief; a statement about a specific hidden cause of death would be speech without knowledge.\n\nParsing order. First support the bereaved, then gradually discuss life as a challenge, limitations of knowledge and hope, without prohibiting medical or psychological help."
+    },
+    {
+      "id": "faith_religious_doubts_053",
+      "type": "mainText",
+      "title": "4. Science and the text of revelation",
+      "text": "Situation. The short clip states that a scientific article has definitively refuted the verse.\n\nWhich is mixed. It is necessary to check what exactly the article claims, how stable the conclusion is, and whether the verse is really interpreted as the author presented it.\n\nParsing order. Separate scientific data, philosophical interpretation and tafsir; contact specialists in both areas."
+    },
+    {
+      "id": "faith_religious_doubts_054",
+      "type": "mainText",
+      "title": "5. Unreliable hadith as a basis for doubt",
+      "text": "Situation. The critic gives a shocking report, calling it reliable only because it is in an old book.\n\nWhich is mixed. The presence of text in a collection does not imply reliability; chains, versions and ratings may vary.\n\nParsing order. Find the Arabic text, source, chain and evaluations of hadith scholars, then discuss the meaning only after establishing the status."
+    },
+    {
+      "id": "faith_religious_doubts_055",
+      "type": "mainText",
+      "title": "6. The act of a Muslim",
+      "text": "Situation. A person is confronted with the hypocrisy of a religious leader and begins to doubt the entire religion.\n\nWhich is mixed. The sin of a representative is serious, but the truth of a norm and the violation of a norm are different issues.\n\nParsing order. Protect victims, demand accountability, and at the same time evaluate religious teaching by its sources, not by human violation."
+    },
+    {
+      "id": "faith_religious_doubts_056",
+      "type": "mainText",
+      "title": "7. The cultural custom is called Islamic",
+      "text": "Situation. The family restricts the daughter's legal rights and claims that this is what Islam requires.\n\nWhich is mixed. Custom, family interest and legal norm are mixed.\n\nParsing order. Ask for accurate proof, contact a competent Hanafi specialist, and consider local legal protections."
+    },
+    {
+      "id": "faith_religious_doubts_057",
+      "type": "mainText",
+      "title": "8. Unanswered dua",
+      "text": "Situation. A person asked for a specific result and after refusal, he believes that Allah does not hear him.\n\nWhich is mixed. A dua is not an agreement on a form and duration chosen by a person. The unknown answer does not reveal all wisdom.\n\nParsing order. Continue the permissible dua, use the reasons, acknowledge the pain and study the texts about the forms of the answer without promising a specific outcome."
+    },
+    {
+      "id": "faith_religious_doubts_058",
+      "type": "mainText",
+      "title": "9. A difficult question for a teenager",
+      "text": "Situation. A teenager asks a question about predestination, and an adult accuses him of weak faith.\n\nWhich is mixed. Shame shuts down the conversation and directs the teenager to random sources.\n\nParsing order. Thank you for your trust, clarify the question, recognize the limit of knowledge and together find a competent answer."
+    },
+    {
+      "id": "faith_religious_doubts_059",
+      "type": "mainText",
+      "title": "10. Endless viewing of debates",
+      "text": "Situation. The student watches the controversy every evening, but does not learn the basics and becomes more and more anxious.\n\nWhich is mixed. The debate format rewards speed and conflict rather than systemic understanding.\n\nParsing order. Take a break, go through the basic course, write down a limited list of questions and discuss them with the teacher."
+    },
+    {
+      "id": "faith_religious_doubts_060",
+      "type": "mainText",
+      "title": "11. Doubt about your own sincerity",
+      "text": "Situation. After each deed, the person asks whether he was completely sincere and repeats the deed.\n\nWhich is mixed. Full internal guarantee is not achievable; repetition can become a ritual.\n\nParsing order. It is reasonable to check the intention before doing something, carry it out, ask for acceptance, and do not repeat it just because of anxiety."
+    },
+    {
+      "id": "faith_religious_doubts_061",
+      "type": "mainText",
+      "title": "12. Different answers from scientists",
+      "text": "Situation. A person sees two opinions and decides that religious knowledge does not exist.\n\nWhich is mixed. Disagreement may have methodological reasons and boundaries; Not every topic is equally controversial.\n\nParsing order. Find out the status of the disagreement, the evidence, the position of the madhhab and the rule of thumb for yourself."
+    },
+    {
+      "id": "faith_religious_doubts_062",
+      "type": "mainText",
+      "title": "13. Translation of a philosophical term",
+      "text": "Situation. The word \"reason\", \"freedom\" or \"knowledge\" is used by the parties with different meanings.\n\nWhich is mixed. The dispute continues over terms, although participants respond to different statements.\n\nParsing order. Define the term, give an example, and only then evaluate the argument."
+    },
+    {
+      "id": "faith_religious_doubts_063",
+      "type": "mainText",
+      "title": "14. Doubt after a depressive episode",
+      "text": "Situation. A person emotionally does not feel the same confidence and takes this as a logical conclusion.\n\nWhich is mixed. Depression can affect emotions, attention, and sense of meaning; it does not decide the truth of the belief.\n\nParsing order. Maintain your practice, get treatment and discuss arguments in a more stable state without shame."
+    },
+    {
+      "id": "faith_religious_doubts_064",
+      "type": "section",
+      "title": "How to have a conversation with someone who has doubts"
+    },
+    {
+      "id": "faith_religious_doubts_065",
+      "type": "mainText",
+      "title": "Listen first",
+      "text": "Do not interrupt with a ready-made answer after the first words. Ask the person to complete the thought and clarify what is most difficult for him: the argument itself, fear of judgment, personal loss or environmental pressure. Listening does not mean agreeing with the conclusion; it helps answer the real question."
+    },
+    {
+      "id": "faith_religious_doubts_066",
+      "type": "mainText",
+      "title": "Don't blame the hidden agenda",
+      "text": "One cannot automatically assume that a person is asking a question out of arrogance, a desire to sin, or hatred of religion. Such motives are possible, but the hidden is not established by one inconvenient question. Discuss language and evidence while maintaining the boundaries of respectful conversation."
+    },
+    {
+      "id": "faith_religious_doubts_067",
+      "type": "mainText",
+      "title": "Restate the question in your own words",
+      "text": "Say: “Did I understand correctly that this is what makes it difficult for you?” Retelling brings out mixed themes and shows the person that they have been heard. If he corrects the wording, commit the new version instead of replying to the old one."
+    },
+    {
+      "id": "faith_religious_doubts_068",
+      "type": "mainText",
+      "title": "Recognize the limit of knowledge",
+      "text": "An honest “I don’t know” is more useful than improvisation. You can name what is known, and write down the rest and pass it on to a specialist. The promise to return with an answer must be within a reasonable period of time; If you can't find the answer, please report it directly."
+    },
+    {
+      "id": "faith_religious_doubts_069",
+      "type": "mainText",
+      "title": "Don't overload with links",
+      "text": "Dozens of books and videos can add to the confusion. Select one introductory material, one primary source, and one appropriate teacher. Once you've mastered the basics, move on to advanced objections."
+    },
+    {
+      "id": "faith_religious_doubts_070",
+      "type": "mainText",
+      "title": "Separate support and argument",
+      "text": "A person in grief may initially require presence and practical help rather than a lecture. Later he can discuss a philosophical question. Empathy does not negate truth, but creates a safe space for honest inquiry."
+    },
+    {
+      "id": "faith_religious_doubts_071",
+      "type": "mainText",
+      "title": "Don't turn the conversation into a public spectacle",
+      "text": "A difficult personal issue rarely benefits from an unexpected publication or group argument. Ask permission before sharing details, remove personal information, and consider the risk of reputational and family harm."
+    },
+    {
+      "id": "faith_religious_doubts_072",
+      "type": "mainText",
+      "title": "Conclude with a specific next step",
+      "text": "At the end, agree on what exactly will be checked, who is answering, what material is being read, and when the conversation will continue. Without the next step, the conversation easily returns to the same general language."
+    },
+    {
+      "id": "faith_religious_doubts_073",
+      "type": "section",
+      "title": "Why systematic learning of the fundamentals is important"
+    },
+    {
+      "id": "faith_religious_doubts_074",
+      "type": "mainText",
+      "text": "Individual objections often rest on ideas about God, revelation, prophecy, or morality that have never been clearly articulated. Therefore, it is useful to study the basics sequentially: the existence and unity of Allah, the meaning of prophecy, the preservation and role of the Quran, the place of the authentic Sunnah, predestination and responsibility. Then the new question is located in the general map, and is not perceived as the destruction of an unknown whole."
+    },
+    {
+      "id": "faith_religious_doubts_075",
+      "type": "mainText",
+      "text": "Consistency does not mean avoiding uncomfortable questions until the end of a multi-year course. An urgent issue can be addressed immediately, but at the same time a person strengthens the base. Otherwise, each new video forces you to start from scratch, and knowledge remains a set of unrelated answers to someone else’s agenda."
+    },
+    {
+      "id": "faith_religious_doubts_076",
+      "type": "mainText",
+      "text": "A helpful program includes readings, opportunities to ask questions, checking for understanding, and practical connections to worship. Polemical answers alone are not enough: faith is nourished by the Quran, dua, moral correction and a healthy community. However, spiritual practice should not be used as a ban on intellectual exploration."
+    },
+    {
+      "id": "faith_religious_doubts_077",
+      "type": "mainText",
+      "text": "The material level must be selected. It is difficult for a beginner to evaluate complex philosophical terms, the subtleties of hadith studies, or rare historical disputes without basic concepts. Moving from clear to complex reduces false contradictions and teaches you to recognize when an argument hinges on the definition of a single word."
+    },
+    {
+      "id": "faith_religious_doubts_078",
+      "type": "mainText",
+      "text": "A personal journal of questions helps you see progress. For each question, the date, exact wording, source of doubt, materials verified, answer received, and remaining uncertainty are recorded. After a few weeks, it becomes noticeable whether understanding is growing or whether the same questions are repeated for the sake of brief reassurance. In the second case, it is useful to show the journal to a specialist, without turning note-taking into a new ritual of endless checking."
+    },
+    {
+      "id": "faith_religious_doubts_079",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "faith_religious_doubts_080",
+      "type": "commonMistake",
+      "text": "Consider any question a sign of disbelief."
+    },
+    {
+      "id": "faith_religious_doubts_081",
+      "type": "commonMistake",
+      "text": "Demand an immediate answer to a complex problem."
+    },
+    {
+      "id": "faith_religious_doubts_082",
+      "type": "commonMistake",
+      "text": "Based on a translation without checking the original."
+    },
+    {
+      "id": "faith_religious_doubts_083",
+      "type": "commonMistake",
+      "text": "Discuss a moral assessment before establishing a historical fact."
+    },
+    {
+      "id": "faith_religious_doubts_084",
+      "type": "commonMistake",
+      "text": "Mistaking a viral quote for an Islamic position."
+    },
+    {
+      "id": "faith_religious_doubts_085",
+      "type": "commonMistake",
+      "text": "Confusing a Muslim's crime with a religious norm."
+    },
+    {
+      "id": "faith_religious_doubts_086",
+      "type": "commonMistake",
+      "text": "Study only polemics without basic knowledge."
+    },
+    {
+      "id": "faith_religious_doubts_087",
+      "type": "commonMistake",
+      "text": "Select an answer only based on emotional relief."
+    },
+    {
+      "id": "faith_religious_doubts_088",
+      "type": "commonMistake",
+      "text": "Change the question after each answer received."
+    },
+    {
+      "id": "faith_religious_doubts_089",
+      "type": "commonMistake",
+      "text": "Consider recognized disagreement as evidence of the absence of truth."
+    },
+    {
+      "id": "faith_religious_doubts_090",
+      "type": "commonMistake",
+      "text": "Accuse the questioner instead of clarifying his question."
+    },
+    {
+      "id": "faith_religious_doubts_091",
+      "type": "commonMistake",
+      "text": "Promise that one argument will eliminate all emotional pain."
+    },
+    {
+      "id": "faith_religious_doubts_092",
+      "type": "commonMistake",
+      "text": "Ignore the compulsive nature of the endless search."
+    },
+    {
+      "id": "faith_religious_doubts_093",
+      "type": "commonMistake",
+      "text": "Leaving anxiety or depression treatment for new debates."
+    },
+    {
+      "id": "faith_religious_doubts_094",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "faith_religious_doubts_095",
+      "type": "questions",
+      "title": "Questions for an honest search",
+      "items": [
+        "Can I write down my doubt in one precise sentence?",
+        "What type of answer do I need: text, history, logic, fiqh or support?",
+        "Have I checked the original source of the quote?",
+        "What is the premise behind my conclusion?",
+        "Am I confusing human action with teaching?",
+        "Have I learned the basic position before criticism?",
+        "Have I consulted a specialist in this particular area?",
+        "Have you already recorded the answer you received?",
+        "Does the question change after each assurance?",
+        "Does questing impair sleep, study, and worship?",
+        "Am I willing to accept an answer that corrects my premise?",
+        "Do I need help for anxiety or depression?"
+      ]
+    },
+    {
+      "id": "faith_religious_doubts_096",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "faith_religious_doubts_097",
+      "type": "practice",
+      "title": "Seven-day route of one question",
+      "items": [
+        "Day 1: formulate one question and do not add new topics.",
+        "Day 2: Find primary text and full context.",
+        "Day 3: write down facts separately from assessments and emotions.",
+        "Day 4: Identify one key premise and test it.",
+        "Day 5: ask a question to a competent specialist, attaching sources.",
+        "Day 6: Write down the answer, evidence, and what remains unknown.",
+        "Day 7: Stop additional searching for an agreed period of time and return to systemic training."
+      ]
+    },
+    {
+      "id": "faith_religious_doubts_098",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "faith_religious_doubts_099",
+      "type": "summary",
+      "title": "Brief conclusion",
+      "text": "Religious doubt should neither be suppressed by accusation nor turned into endless entertainment. It needs to be precisely defined, separated by text, fact, premise, assessment and emotional pain, verified by the original source and contacted by a suitable specialist. A complex issue may take time. While the search is underway, the person retains known responsibilities and support. If the answers provide only brief relief and the question returns in new forms, it is necessary to limit reassurance and evaluate the intrusive or clinical component."
+    },
+    {
+      "id": "faith_religious_doubts_100",
+      "type": "list",
+      "title": "Remember",
+      "items": [
+        "Questioning is not the same as abandoning faith.",
+        "One precise question is more useful than the general feeling of “I doubt everything.”",
+        "Translation, commentary and original text must be distinguished.",
+        "A Muslim's mistake does not become the norm of Islam.",
+        "Competence must correspond to the area of ​​issue.",
+        "Not every difficult question has an immediate short answer.",
+        "An obsessive search for certainty requires a different approach than lack of information."
+      ]
+    }
+  ]
+}

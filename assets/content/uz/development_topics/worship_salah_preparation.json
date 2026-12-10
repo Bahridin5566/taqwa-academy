@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_salah_preparation",
+  "title": "Namozga tayyorgarlik",
+  "subtitle": "Tayyorgarlik vaqtni bilish, poklanish, joy va kiyim tozaligi, avratni yopish, qiblaga yuzlanish va tegishli niyatni o‘z ichiga oladi. Tahorat oyati Moida 5:6 da kelgan. Rasululloh ﷺ poklanishsiz namoz qabul qilinmasligini bildirganlar (Sahih Muslim, №224).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_salah_preparation_1",
+      "type": "introduction",
+      "text": "Tayyorgarlik vaqtni bilish, poklanish, joy va kiyim tozaligi, avratni yopish, qiblaga yuzlanish va tegishli niyatni o‘z ichiga oladi. Tahorat oyati Moida 5:6 da kelgan. Rasululloh ﷺ poklanishsiz namoz qabul qilinmasligini bildirganlar (Sahih Muslim, №224)."
+    },
+    {
+      "id": "worship_salah_preparation_2",
+      "type": "mainText",
+      "text": "Vaqtni tekshiring, suvni isrof qilmay tahorat oling va shoshmasdan keling. Shartlarning hanafiy tafsiloti olim tomonidan tekshiriladi."
+    }
+  ]
+}

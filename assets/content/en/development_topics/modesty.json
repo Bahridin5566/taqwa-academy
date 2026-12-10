@@ -1,0 +1,475 @@
+{
+  "lessonId": "topic_character_modesty",
+  "title": "Modesty (Haya)",
+  "subtitle": "Modesty means restraining oneself from what is unworthy before Allah and guarding purity of words, actions, and intentions.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-'Alaq 96:14; Ghafir 40:19; Al-A'raf 7:26",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 24, 6117, 3483; Muslim 36, 37",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "modesty_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "modesty_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "modesty_why_2",
+      "type": "introduction",
+      "text": "One has lost all sense of modesty."
+    },
+    {
+      "id": "modesty_why_3",
+      "type": "introduction",
+      "text": "He commits sins without shame, uses indecent language, openly displays his wrongdoings, and never thinks about the fact that Allah knows everything he does."
+    },
+    {
+      "id": "modesty_why_4",
+      "type": "introduction",
+      "text": "Over time, his heart becomes harder, and his conscience grows weaker."
+    },
+    {
+      "id": "modesty_why_5",
+      "type": "introduction",
+      "text": "The other person also makes mistakes."
+    },
+    {
+      "id": "modesty_why_6",
+      "type": "introduction",
+      "text": "But whenever he is about to commit something forbidden, a feeling of shame before Allah arises in his heart."
+    },
+    {
+      "id": "modesty_why_7",
+      "type": "introduction",
+      "text": "That feeling prevents him from many sins and helps him become a better person."
+    },
+    {
+      "id": "modesty_why_8",
+      "type": "introduction",
+      "text": "Which of these two people will people respect?"
+    },
+    {
+      "id": "modesty_why_9",
+      "type": "introduction",
+      "text": "Which one is beloved to Allah?"
+    },
+    {
+      "id": "modesty_why_10",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "modesty_why_11",
+      "type": "introduction",
+      "text": "Modesty (Hayā') is one of the most beautiful qualities of a believer."
+    },
+    {
+      "id": "modesty_why_12",
+      "type": "introduction",
+      "text": "It protects a person from sin, purifies the heart, and beautifies every other noble characteristic."
+    },
+    {
+      "id": "modesty_why_13",
+      "type": "introduction",
+      "text": "Modesty does not mean weakness or excessive shyness."
+    },
+    {
+      "id": "modesty_why_14",
+      "type": "introduction",
+      "text": "True modesty is an inner sense that prevents a person from doing anything dishonorable before Allah and before people."
+    },
+    {
+      "id": "modesty_why_15",
+      "type": "introduction",
+      "text": "All of the Prophets were distinguished by profound modesty."
+    },
+    {
+      "id": "modesty_why_16",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "modesty_why_17",
+      "type": "introduction",
+      "text": "He was the most modest of all people."
+    },
+    {
+      "id": "modesty_why_18",
+      "type": "introduction",
+      "text": "His modesty never prevented him from speaking the truth, defending justice, or carrying out the commands of Allah."
+    },
+    {
+      "id": "modesty_why_19",
+      "type": "introduction",
+      "text": "That is why Islam teaches that when a person loses the sense of modesty, committing every kind of sin becomes much easier."
+    },
+    {
+      "id": "modesty_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what modesty means in Islam;",
+        "why modesty is a part of faith;",
+        "how modesty differs from weakness;",
+        "how the sense of modesty protects a person from sin;",
+        "how to develop true modesty."
+      ]
+    },
+    {
+      "id": "modesty_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "modesty_main_1",
+      "type": "mainText",
+      "text": "Modesty (Hayā') is the quality by which a person, out of love for Allah and awareness that He is always watching, restrains himself from everything unworthy while preserving the purity of his words, actions, and intentions. Modesty is one of the greatest signs of living faith and noble character."
+    },
+    {
+      "id": "modesty_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "modesty_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Does he not know that Allah sees?\"\nSurah Al-'Alaq, 96:14."
+    },
+    {
+      "id": "modesty_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nConstant awareness that Allah sees us creates a sense of modesty before Him and prevents us from committing sins."
+    },
+    {
+      "id": "modesty_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Allah knows the stealthy glance of the eyes and what the hearts conceal.\"\nSurah Ghafir, 40:19."
+    },
+    {
+      "id": "modesty_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah knows not only our actions but also our hidden glances and secret intentions. This encourages every believer to preserve inner purity."
+    },
+    {
+      "id": "modesty_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"But the garment of righteousness—that is best.\"\nSurah Al-A'raf, 7:26."
+    },
+    {
+      "id": "modesty_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA person's greatest adornment is not beautiful clothing. Rather, it is righteousness, modesty, and noble character."
+    },
+    {
+      "id": "modesty_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "modesty_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Umar رضي الله عنهما\nThe Messenger of Allah ﷺ said:\n\"Modesty is a part of faith.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 24.\nImam Muslim, Sahih, Hadith No. 36."
+    },
+    {
+      "id": "modesty_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe stronger a person's faith, the stronger his sense of modesty before Allah. The loss of modesty is a sign of weakened faith."
+    },
+    {
+      "id": "modesty_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Imran ibn Husayn رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Modesty brings nothing but good.\"\nIn another narration:\n\"Modesty is entirely good.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6117.\nImam Muslim, Sahih, Hadith No. 37."
+    },
+    {
+      "id": "modesty_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nTrue modesty never harms a person. On the contrary, it protects him from sin, beautifies his character, and becomes a cause of Allah's pleasure."
+    },
+    {
+      "id": "modesty_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "modesty_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"The most modest person is the one who constantly remembers that Allah is watching him.\"\nSource:\nThis meaning is found in works on Islamic ethics and spiritual development based on the teachings of the Companions."
+    },
+    {
+      "id": "modesty_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that true modesty begins with the awareness that Allah always sees us. When a person remembers this, he feels ashamed to commit sins even when he is completely alone."
+    },
+    {
+      "id": "modesty_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Mas'ud Al-Ansari رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Among the words that people have retained from the teachings of the earlier Prophets is: 'If you feel no shame, then do as you wish.'\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 3483."
+    },
+    {
+      "id": "modesty_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThis is not permission to do whatever one wishes. Rather, it is a serious warning. When a person loses the sense of modesty, nothing remains to restrain him from committing any kind of sin."
+    },
+    {
+      "id": "modesty_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "modesty_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "modesty_scholars_2",
+      "type": "quote",
+      "text": "\"True modesty is the quality that motivates a person to abandon evil and prevents him from violating the rights of others.\""
+    },
+    {
+      "id": "modesty_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim* (his commentary on the hadiths concerning modesty)."
+    },
+    {
+      "id": "modesty_scholars_4",
+      "type": "mainText",
+      "text": "These words show that modesty is not passivity or mere shyness."
+    },
+    {
+      "id": "modesty_scholars_5",
+      "type": "mainText",
+      "text": "It is a moral strength that restrains a person from sin and injustice."
+    },
+    {
+      "id": "modesty_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "modesty_scholars_7",
+      "type": "quote",
+      "text": "\"Modesty is born from love for Allah, knowledge of His greatness, and awareness that He always sees His servant.\""
+    },
+    {
+      "id": "modesty_scholars_8",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about purification of the heart and spiritual development."
+    },
+    {
+      "id": "modesty_scholars_9",
+      "type": "mainText",
+      "text": "These words remind us that the more a person knows Allah, the deeper his sense of modesty before Him becomes."
+    },
+    {
+      "id": "modesty_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "modesty_simple_1",
+      "type": "mainText",
+      "text": "Modesty (Hayā', الحياء) is the inner feeling that motivates a person to avoid everything that displeases Allah and diminishes his dignity."
+    },
+    {
+      "id": "modesty_simple_2",
+      "type": "mainText",
+      "text": "A modest person:"
+    },
+    {
+      "id": "modesty_simple_3",
+      "type": "mainText",
+      "text": "feels ashamed to disobey Allah;"
+    },
+    {
+      "id": "modesty_simple_4",
+      "type": "mainText",
+      "text": "avoids indecent speech and behavior;"
+    },
+    {
+      "id": "modesty_simple_5",
+      "type": "mainText",
+      "text": "maintains modesty in dress and conduct;"
+    },
+    {
+      "id": "modesty_simple_6",
+      "type": "mainText",
+      "text": "does not publicize his sins;"
+    },
+    {
+      "id": "modesty_simple_7",
+      "type": "mainText",
+      "text": "respects the feelings and dignity of others;"
+    },
+    {
+      "id": "modesty_simple_8",
+      "type": "mainText",
+      "text": "strives to keep his heart and intentions pure."
+    },
+    {
+      "id": "modesty_simple_9",
+      "type": "mainText",
+      "text": "True modesty begins not before people, but before Allah."
+    },
+    {
+      "id": "modesty_simple_10",
+      "type": "mainText",
+      "text": "When a person realizes that Allah always sees him, he becomes ashamed to commit even those sins that no one else will ever know about."
+    },
+    {
+      "id": "modesty_simple_11",
+      "type": "mainText",
+      "text": "This awareness becomes one of the strongest protections against wrongdoing."
+    },
+    {
+      "id": "modesty_simple_12",
+      "type": "mainText",
+      "text": "Imagine a person standing inside a room with transparent glass walls."
+    },
+    {
+      "id": "modesty_simple_13",
+      "type": "mainText",
+      "text": "He knows that every movement he makes can be seen by others."
+    },
+    {
+      "id": "modesty_simple_14",
+      "type": "mainText",
+      "text": "Naturally, he becomes careful about everything he does."
+    },
+    {
+      "id": "modesty_simple_15",
+      "type": "mainText",
+      "text": "A believer lives with an even greater awareness."
+    },
+    {
+      "id": "modesty_simple_16",
+      "type": "mainText",
+      "text": "He knows that Allah always sees him—whether he is among people or completely alone."
+    },
+    {
+      "id": "modesty_simple_17",
+      "type": "mainText",
+      "text": "This awareness prevents him from many sins before he even commits them."
+    },
+    {
+      "id": "modesty_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "modesty_life_examples",
+      "type": "list",
+      "items": [
+        "He knows that every movement he makes can be seen by others.",
+        "Naturally, he becomes careful about everything he does.",
+        "He knows that Allah always sees him—whether he is among people or completely alone."
+      ]
+    },
+    {
+      "id": "modesty_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "modesty_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"Modesty means weakness or lack of confidence.\" No. True modesty makes a person stronger. It keeps him away from sin, but it never prevents him from speaking the truth, defending justice, or fulfilling his responsibilities."
+    },
+    {
+      "id": "modesty_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"The important thing is to feel ashamed before people.\" No. The greatest form of modesty is modesty before Allah. Even if no one else sees us, Allah sees everything."
+    },
+    {
+      "id": "modesty_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"It is enough to hide my sins from others.\" No. Concealing one's sins from people is better than exposing them. However, true modesty encourages a person not only to hide sin but also to abandon it, repent sincerely, and reform himself."
+    },
+    {
+      "id": "modesty_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Modesty means being too embarrassed to ask questions about religion.\" No. Islam encourages sincere and respectful questions about religion. Modesty should never prevent a person from seeking beneficial knowledge."
+    },
+    {
+      "id": "modesty_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "modesty_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I feel ashamed before Allah when I am alone?",
+        "Do I control my words, my gaze, and my actions?",
+        "Do I conceal my sins and sincerely repent for them?",
+        "Does my modesty ever prevent me from doing good or speaking the truth?",
+        "Do I constantly remember that Allah always sees me?"
+      ]
+    },
+    {
+      "id": "modesty_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "modesty_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Before every important action, ask yourself: \"Would I be ashamed to stand before Allah after doing this?\"",
+        "Whenever you feel tempted to commit a sin, remind yourself that Allah is watching you, then immediately turn to something beneficial: recite the Qur'an, make dhikr, perform prayer, or help someone.",
+        "Every evening, write in the app one occasion when your sense of modesty before Allah prevented you from doing something wrong or inspired you to do something good."
+      ]
+    },
+    {
+      "id": "modesty_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "modesty_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Modesty is one of the most important parts of faith.",
+        "It begins with modesty before Allah, not before people.",
+        "True modesty protects a person from sin and beautifies his character.",
+        "It is not a sign of weakness but of spiritual strength and living faith.",
+        "The Messenger of Allah ﷺ was the most modest of all people and remains the perfect example for every believer.",
+        "The more deeply a person lives with the awareness of Allah's presence, the purer his heart becomes, the more righteous his actions and intentions become, and the closer he comes to earning the pleasure of his Lord."
+      ]
+    }
+  ]
+}

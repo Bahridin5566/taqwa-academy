@@ -1,0 +1,520 @@
+{
+  "lessonId": "topic_life_embezzlement",
+  "title": "Misappropriating Others' Property",
+  "subtitle": "Some people believe that they may take a small amount, temporarily use someone else’s belongings, or spend entrusted funds if they intend to return them later. Others justify themselves by saying, “No one will notice,” “They owe me anyway,” “This is shared property,” or “I worked so much, so I have a right to it.”",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_embezzlement_1",
+      "type": "section",
+      "title": "Misappropriating Others’ Property"
+    },
+    {
+      "id": "life_embezzlement_2",
+      "type": "mainText",
+      "text": "In Islam, a person’s property is protected. It is not permissible to take, withhold, spend, or use another person’s money, belongings, goods, or other assets without a lawful basis and the owner’s consent. Violating this principle destroys trust, creates hostility, and may cause serious harm to an individual, a family, an organization, or society as a whole."
+    },
+    {
+      "id": "life_embezzlement_3",
+      "type": "mainText",
+      "text": "The problem arises when a person deliberately turns someone else’s property, which does not belong to them, to their own benefit. This may occur through theft, deception, abuse of trust, withholding entrusted money, misappropriating goods, concealing revenue, using an organization’s property for personal purposes, or spending funds for purposes other than those for which they were intended."
+    },
+    {
+      "id": "life_embezzlement_4",
+      "type": "mainText",
+      "text": "However, not every loss of property and not every disagreement between people amounts to deliberate misappropriation. It is necessary to distinguish between intentionally taking possession of another person’s property, misusing entrusted funds, an error in calculations or accounting, an unpaid loan, a found item, and a genuine property dispute in which each side believes that it is in the right."
+    },
+    {
+      "id": "life_embezzlement_5",
+      "type": "mainText",
+      "text": "Therefore, a person must not be hastily accused of theft, misappropriation, or betrayal without clear evidence. An error may be corrected, a loan may have an agreed repayment date, a found item is subject to specific rules, and a dispute over ownership may require documents, witnesses, expert assessment, and a decision by competent people."
+    },
+    {
+      "id": "life_embezzlement_6",
+      "type": "mainText",
+      "text": "The solution is to respect the property of others, clearly document loans and transfers of property, maintain accurate records, return entrusted property to its owner, correct mistakes as soon as they are discovered, and resolve disputes fairly, without threats, taking the law into one’s own hands, or making unfounded accusations."
+    },
+    {
+      "id": "life_embezzlement_7",
+      "type": "section",
+      "title": "Why It Is Important to Study This Topic"
+    },
+    {
+      "id": "life_embezzlement_8",
+      "type": "introduction",
+      "text": "Some people believe that they may take a small amount, temporarily use someone else’s belongings, or spend entrusted funds if they intend to return them later. Others justify themselves by saying, “No one will notice,” “They owe me anyway,” “This is shared property,” or “I worked so much, so I have a right to it.”"
+    },
+    {
+      "id": "life_embezzlement_9",
+      "type": "introduction",
+      "text": "However, another person’s property does not become permissible because of need, resentment, personal merit, or a person’s confidence that they are right. A claim to property must have a clear and lawful basis."
+    },
+    {
+      "id": "life_embezzlement_10",
+      "type": "introduction",
+      "text": "Deliberate misappropriation may deprive a person of their means of livelihood and violate the rights of heirs, workers, business partners, or property owners. It destroys trust and makes the property obtained through such means prohibited."
+    },
+    {
+      "id": "life_embezzlement_11",
+      "type": "introduction",
+      "text": "At the same time, hastily accusing an innocent person is also an injustice. If there is no clear evidence, the circumstances must first be established: Was the property transferred as a loan, a gift, entrusted for safekeeping, jointly owned property, or a contribution to a shared undertaking? Did an error occur? Did the owner give permission? Is there a genuine dispute over ownership rights?"
+    },
+    {
+      "id": "life_embezzlement_12",
+      "type": "introduction",
+      "text": "The correct path is not to take what belongs to others without right, not to conceal property or documents, not to spend entrusted funds at one’s own discretion, and, when disagreements arise, to refer to evidence, fair mediation, and competent adjudication."
+    },
+    {
+      "id": "life_embezzlement_13",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "life_embezzlement_14",
+      "type": "mainText",
+      "text": "Misappropriating another person’s property means deliberately taking possession of, withholding, or using another person’s property without their consent and without a lawful right."
+    },
+    {
+      "id": "life_embezzlement_15",
+      "type": "mainText",
+      "text": "Misuse of entrusted property differs in that a person was entrusted with property or given access to it, but spent or used it for purposes other than those intended or for personal benefit."
+    },
+    {
+      "id": "life_embezzlement_16",
+      "type": "mainText",
+      "text": "An error in itself is not the same as deliberate misappropriation. If a person makes a mistake in calculations, receives an excess amount, or accidentally uses someone else’s property, they must correct the mistake and restore the owner’s right once they become aware of it."
+    },
+    {
+      "id": "life_embezzlement_17",
+      "type": "mainText",
+      "text": "A loan is also not misappropriation if the property was transferred with the owner’s consent and the borrower intends to fulfil the obligation. However, deliberately avoiding repayment despite being able to repay, or taking another person’s funds with the intention of not returning them, is a serious violation."
+    },
+    {
+      "id": "life_embezzlement_18",
+      "type": "mainText",
+      "text": "A found item does not become the property of the finder merely because its owner is unknown. A found item must be handled according to the rules of Shariah, with the aim of preserving the property and returning it to its owner."
+    },
+    {
+      "id": "life_embezzlement_19",
+      "type": "mainText",
+      "text": "A genuine property dispute does not allow one side automatically to accuse the other of theft or misappropriation. A dispute may arise because of an unclear contract, jointly owned property, inheritance, debt, a gift, payment for work, or differing understandings of the terms of a transaction."
+    },
+    {
+      "id": "life_embezzlement_20",
+      "type": "mainText",
+      "text": "Therefore, a Muslim is required to safeguard the property of others, fulfil trusts, restore rights to their owners, and avoid both unlawful misappropriation and unfounded accusations."
+    },
+    {
+      "id": "life_embezzlement_21",
+      "type": "section",
+      "title": "What the Qur’an Says"
+    },
+    {
+      "id": "life_embezzlement_22",
+      "type": "quranEvidence",
+      "text": "Allah said:\n“Do not consume one another’s property unlawfully, nor use it to bribe judges in order to wrongfully consume a portion of other people’s property while you know.”\nSurah Al-Baqarah, 2:188.",
+      "_closed": true
+    },
+    {
+      "id": "life_embezzlement_23",
+      "type": "mainText",
+      "text": "Qur’an"
+    },
+    {
+      "id": "life_embezzlement_24",
+      "type": "mainText",
+      "text": "+1"
+    },
+    {
+      "id": "life_embezzlement_25",
+      "type": "mainText",
+      "text": "This verse establishes a general prohibition against acquiring another person’s property through unlawful means. This includes misappropriation, deception, concealing another person’s right, and using false arguments to take possession of something that does not belong to a person."
+    },
+    {
+      "id": "life_embezzlement_26",
+      "type": "quranEvidence",
+      "text": "Allah also said:\n“O you who believe! Do not consume one another’s property unlawfully, but only through trade conducted by mutual consent.”\nSurah An-Nisa, 4:29.",
+      "_closed": true
+    },
+    {
+      "id": "life_embezzlement_27",
+      "type": "mainText",
+      "text": "Qur’an"
+    },
+    {
+      "id": "life_embezzlement_28",
+      "type": "mainText",
+      "text": "+1"
+    },
+    {
+      "id": "life_embezzlement_29",
+      "type": "mainText",
+      "text": "This verse indicates that another person’s property becomes permissible only through a lawful basis, such as a voluntary transaction, a gift, payment, or another recognized right. The absence of consent and a lawful basis makes taking possession of the property impermissible."
+    },
+    {
+      "id": "life_embezzlement_30",
+      "type": "quranEvidence",
+      "text": "Allah also said:\n“Indeed, Allah commands you to return trusts to their rightful owners and, when you judge between people, to judge with justice.”\nSurah An-Nisa, 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_embezzlement_31",
+      "type": "mainText",
+      "text": "This verse requires entrusted property to be returned to those to whom it belongs and disputes to be resolved fairly. It combines two important principles: the duty to safeguard what has been entrusted and the prohibition against unjust decisions in property disputes."
+    },
+    {
+      "id": "life_embezzlement_32",
+      "type": "section",
+      "title": "What the Authentic Sunnah Says"
+    },
+    {
+      "id": "life_embezzlement_33",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayrah رضي الله عنه reported that the Prophet ﷺ said:\n“Whoever takes people’s property intending to repay it, Allah will help him repay it. Whoever takes it intending to destroy it, Allah will destroy him.”\nSahih al-Bukhari (2387).",
+      "_closed": true
+    },
+    {
+      "id": "life_embezzlement_34",
+      "type": "mainText",
+      "text": "Sunnah"
+    },
+    {
+      "id": "life_embezzlement_35",
+      "type": "mainText",
+      "text": "This hadith shows the difference between an honest loan and taking another person’s property with the intention of not returning it. Outwardly, both people may take money, but their intentions and subsequent actions are different."
+    },
+    {
+      "id": "life_embezzlement_36",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ also said:\n“Whoever unjustly seizes even a handspan of land will have it encircled around him from seven earths on the Day of Resurrection.”\nSahih al-Bukhari (2452); Sahih Muslim (1610).",
+      "_closed": true
+    },
+    {
+      "id": "life_embezzlement_37",
+      "type": "mainText",
+      "text": "This hadith shows the seriousness of deliberately seizing even a small amount of another person’s property. The small size of what was misappropriated does not make the act permissible."
+    },
+    {
+      "id": "life_embezzlement_38",
+      "type": "mainText",
+      "text": "Zayd ibn Khalid al-Juhani رضي الله عنه reported that the Messenger of Allah ﷺ was asked about a found item. He instructed that its identifying features be remembered and that it be announced for one year so that it could be returned to its owner if the owner was found."
+    },
+    {
+      "id": "life_embezzlement_39",
+      "type": "hadithEvidence",
+      "text": "Sahih al-Bukhari (2426); Sahih Muslim (1722).",
+      "_closed": true
+    },
+    {
+      "id": "life_embezzlement_40",
+      "type": "mainText",
+      "text": "This hadith shows that a found item does not automatically become the property of the finder. Its identifying features must be preserved, and the prescribed steps must be taken to search for its owner."
+    },
+    {
+      "id": "life_embezzlement_41",
+      "type": "mainText",
+      "text": "If a complex question arises concerning jointly owned property, inheritance, debts, entrusted property, a found item, an accounting error, misuse of property in an official capacity, a commercial transaction, or a right to a specific asset, hasty accusations must not be made and guilt must not be determined independently. Documents and evidence should be gathered, unauthorized disposal of the disputed property should cease, and a trustworthy, knowledgeable scholar and an appropriately qualified lawyer should be consulted."
+    },
+    {
+      "id": "life_embezzlement_42",
+      "type": "section",
+      "title": "How the Companions Understood This"
+    },
+    {
+      "id": "life_embezzlement_43",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that people’s property is inviolable unless the owner willingly transfers it on a lawful basis. They carefully fulfilled what had been entrusted to them, restored rights to their owners, and avoided unlawfully taking possession of other people’s property."
+    },
+    {
+      "id": "life_embezzlement_44",
+      "type": "mainText",
+      "text": "Abu Hurayrah رضي الله عنه reported that the Prophet ﷺ said:"
+    },
+    {
+      "id": "life_embezzlement_45",
+      "type": "mainText",
+      "text": "“Whoever takes people’s property intending to repay it, Allah will help him repay it. Whoever takes it intending to destroy it, Allah will destroy him.”"
+    },
+    {
+      "id": "life_embezzlement_46",
+      "type": "mainText",
+      "text": "Sahih al-Bukhari (2387)."
+    },
+    {
+      "id": "life_embezzlement_47",
+      "type": "mainText",
+      "text": "The Companions understood that what matters is not only a person’s outward actions, but also their intention and their subsequent fulfilment of entrusted obligations."
+    },
+    {
+      "id": "life_embezzlement_48",
+      "type": "mainText",
+      "text": "Zayd ibn Khalid al-Juhani رضي الله عنه also reported that the Messenger of Allah ﷺ was asked about a found item. He instructed that its identifying features be remembered, that it be announced for one year, and that it be returned to its owner if the owner was found."
+    },
+    {
+      "id": "life_embezzlement_49",
+      "type": "mainText",
+      "text": "Sahih al-Bukhari (2426); Sahih Muslim (1722)."
+    },
+    {
+      "id": "life_embezzlement_50",
+      "type": "mainText",
+      "text": "The Companions understood that a found item does not become the property of the finder merely because its owner is unknown. Another person’s property remains subject to its owner’s rights."
+    },
+    {
+      "id": "life_embezzlement_51",
+      "type": "mainText",
+      "text": "The Prophet ﷺ also said:"
+    },
+    {
+      "id": "life_embezzlement_52",
+      "type": "mainText",
+      "text": "“Whoever unjustly seizes even a handspan of land will have it encircled around him from seven earths on the Day of Resurrection.”"
+    },
+    {
+      "id": "life_embezzlement_53",
+      "type": "mainText",
+      "text": "Sahih al-Bukhari (2452); Sahih Muslim (1610)."
+    },
+    {
+      "id": "life_embezzlement_54",
+      "type": "mainText",
+      "text": "The Companions understood that even a small unlawful misappropriation remains an injustice and does not become permissible because of its small amount."
+    },
+    {
+      "id": "life_embezzlement_55",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "life_embezzlement_56",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, while explaining the hadiths concerning the unjust misappropriation of other people’s property, stated that the prohibition applies to every form of unlawfully taking possession of the rights of others, regardless of the amount of property involved. See: Sharh Sahih Muslim, commentary on hadith no. 1610."
+    },
+    {
+      "id": "life_embezzlement_57",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, while explaining the hadith, “Whoever takes people’s property…,” noted that intending to repay a debt is different from deliberately misappropriating another person’s property, and that a sincere effort to fulfil an obligation is deserving of Allah’s help. See: Fath al-Bari, commentary on hadith no. 2387."
+    },
+    {
+      "id": "life_embezzlement_58",
+      "type": "mainText",
+      "text": "It follows from this that a Muslim is required to treat other people’s property with care, fulfil entrusted obligations, restore rights to their owners, and not accuse people without clear evidence."
+    },
+    {
+      "id": "life_embezzlement_59",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "life_embezzlement_60",
+      "type": "mainText",
+      "text": "Imagine three people."
+    },
+    {
+      "id": "life_embezzlement_61",
+      "type": "mainText",
+      "text": "The first knowingly withholds another person’s money, even though he knows that it does not belong to him."
+    },
+    {
+      "id": "life_embezzlement_62",
+      "type": "mainText",
+      "text": "The second mistakenly receives an excess transfer or incorrect change and, upon learning of the error, returns the money to its owner."
+    },
+    {
+      "id": "life_embezzlement_63",
+      "type": "mainText",
+      "text": "The third disputes with another person over who owns the property because the parties understand the documents or the terms of the contract differently."
+    },
+    {
+      "id": "life_embezzlement_64",
+      "type": "mainText",
+      "text": "Outwardly, all three cases concern the same property."
+    },
+    {
+      "id": "life_embezzlement_65",
+      "type": "mainText",
+      "text": "However, before Allah, there is a great difference between these situations."
+    },
+    {
+      "id": "life_embezzlement_66",
+      "type": "mainText",
+      "text": "In the first case, the person knowingly misappropriates another person’s property."
+    },
+    {
+      "id": "life_embezzlement_67",
+      "type": "mainText",
+      "text": "In the second case, an error has occurred, and it is corrected by restoring the owner’s right."
+    },
+    {
+      "id": "life_embezzlement_68",
+      "type": "mainText",
+      "text": "In the third case, there is a property dispute that requires the facts to be established and the matter to be judged fairly, rather than hasty accusations being made."
+    },
+    {
+      "id": "life_embezzlement_69",
+      "type": "mainText",
+      "text": "Therefore, Islam considers not only the fact that a person possesses property, but also the basis on which it was obtained, whether the owner consented, whether the trust was fulfilled, and whether evidence exists."
+    },
+    {
+      "id": "life_embezzlement_70",
+      "type": "section",
+      "title": "Real-Life Examples"
+    },
+    {
+      "id": "life_embezzlement_71",
+      "type": "mainText",
+      "text": "A person discovers that extra money was transferred to them by mistake and reports it so that it can be returned to its owner."
+    },
+    {
+      "id": "life_embezzlement_72",
+      "type": "mainText",
+      "text": "An employee does not use an organization’s property for personal purposes without permission."
+    },
+    {
+      "id": "life_embezzlement_73",
+      "type": "mainText",
+      "text": "A person who finds a lost item does not regard it as their own property and tries to handle it in accordance with the requirements of Shariah."
+    },
+    {
+      "id": "life_embezzlement_74",
+      "type": "mainText",
+      "text": "A borrower repays a debt on time when able to do so."
+    },
+    {
+      "id": "life_embezzlement_75",
+      "type": "mainText",
+      "text": "When a property dispute arises, the parties preserve the documents, avoid accusing one another, and seek to resolve the matter through lawful means."
+    },
+    {
+      "id": "life_embezzlement_76",
+      "type": "mainText",
+      "text": "If the circumstances are complex, a person consults a trustworthy, knowledgeable scholar and a qualified lawyer rather than independently declaring the other party guilty."
+    },
+    {
+      "id": "life_embezzlement_77",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "life_embezzlement_78",
+      "type": "commonMistake",
+      "text": "Believing that a small amount of property unlawfully withheld does not matter."
+    },
+    {
+      "id": "life_embezzlement_79",
+      "type": "commonMistake",
+      "text": "Using entrusted property as though it were one’s own without the owner’s permission."
+    },
+    {
+      "id": "life_embezzlement_80",
+      "type": "commonMistake",
+      "text": "Misappropriating a found item without observing the requirements of Shariah."
+    },
+    {
+      "id": "life_embezzlement_81",
+      "type": "commonMistake",
+      "text": "Confusing an error with deliberate misappropriation."
+    },
+    {
+      "id": "life_embezzlement_82",
+      "type": "commonMistake",
+      "text": "Accusing a person of theft or misappropriation without clear evidence."
+    },
+    {
+      "id": "life_embezzlement_83",
+      "type": "commonMistake",
+      "text": "Treating every property dispute as proof that one of the parties is guilty."
+    },
+    {
+      "id": "life_embezzlement_84",
+      "type": "commonMistake",
+      "text": "Independently issuing categorical religious or legal judgments on complex property matters."
+    },
+    {
+      "id": "life_embezzlement_85",
+      "type": "section",
+      "title": "Check Yourself"
+    },
+    {
+      "id": "life_embezzlement_86",
+      "type": "questions",
+      "title": "Check Yourself",
+      "text": "Reflect on the following questions.",
+      "items": [
+        "Do I always treat other people’s property with care?",
+        "Am I withholding anything that I am required to return to its owner?",
+        "Do I correct my mistakes if I accidentally receive another person’s property?",
+        "Do I accuse people without sufficient evidence?",
+        "Do I distinguish between deliberate misappropriation, an error, a loan, a found item, and a property dispute?",
+        "Do I consult knowledgeable people when I face complex property matters?"
+      ]
+    },
+    {
+      "id": "life_embezzlement_87",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "life_embezzlement_88",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "During this week, try to carry out the following actions.",
+      "items": [
+        "Check whether you have any property, documents, or money belonging to others that must be returned to their owners.",
+        "Review your agreements concerning loans and entrusted property to ensure that they are clear to all parties.",
+        "If you discover an error of your own in calculations or accounting, try to correct it as soon as possible.",
+        "Refrain from hasty accusations until the circumstances have been reliably established.",
+        "At the end of each day, ask yourself: “Have I violated another person’s property rights today?”",
+        "Ask Allah to grant you honesty, trustworthiness, respect for the rights of others, and protection from injustice."
+      ]
+    },
+    {
+      "id": "life_embezzlement_89",
+      "type": "section",
+      "title": "Brief Conclusion"
+    },
+    {
+      "id": "life_embezzlement_90",
+      "type": "summary",
+      "title": "Brief Conclusion",
+      "text": "Remember:",
+      "items": [
+        "Deliberately misappropriating another person’s property is among the serious violations of people’s rights.",
+        "Deliberate misappropriation, misuse of entrusted property, an error, a loan, a found item, and a genuine property dispute must be distinguished from one another.",
+        "Not every disagreement over property means that one of the parties is guilty of misappropriation.",
+        "A Muslim is required to fulfil trusts, restore rights to their owners, and treat other people’s property with care.",
+        "Honesty, responsibility, and respect for property rights strengthen trust between people and help preserve the purity of one’s wealth.",
+        "The general principles are safeguarding what has been entrusted, respecting ownership, fulfilling obligations, and upholding justice.",
+        "Complex questions concerning jointly owned property, inheritance, debts, found property, commercial relationships, accounting errors, legislation, and property disputes require consultation with a trustworthy, knowledgeable scholar and an appropriately qualified lawyer."
+      ]
+    }
+  ]
+}

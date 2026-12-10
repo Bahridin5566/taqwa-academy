@@ -1,0 +1,605 @@
+{
+  "lessonId": "topic_character_respect_elders",
+  "title": "Kattalarga hurmat",
+  "subtitle": "Kattalarni hurmat qilish — ularga izzat, muloyimlik va sabr ko‘rsatishni anglatadi; mo‘min ularning hayotiy tajribasini qadrlaydi va Allohning roziligi uchun hurmat bilan muomala qiladi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Isra 17:23-24; Luqman 31:14",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sunan at-Tirmidhi; Sunan Abu Dawud",
+      "reference": "At-Tirmidhi 1921; Abu Dawud 4843",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn Hajar",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "respect_elders_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "respect_elders_why_1",
+      "type": "introduction",
+      "text": "Ikki nafar yosh yigitni tasavvur qiling."
+    },
+    {
+      "id": "respect_elders_why_2",
+      "type": "introduction",
+      "text": "Birinchisi kattalarni hurmat qilish bugungi kunda unchalik muhim emas, deb hisoblaydi."
+    },
+    {
+      "id": "respect_elders_why_3",
+      "type": "introduction",
+      "text": "U ota-onasi va yoshi ulug‘ insonlarning gapini bo‘ladi, ular bilan qo‘pol muomala qiladi, ularning fikriga kamdan-kam quloq soladi va ularga alohida hurmat ko‘rsatishni zarur deb bilmaydi."
+    },
+    {
+      "id": "respect_elders_why_4",
+      "type": "introduction",
+      "text": "Agar yoshi katta inson unga tanbeh bersa, jahli chiqadi va qo‘pol javob qaytaradi."
+    },
+    {
+      "id": "respect_elders_why_5",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan bunday inson odamlar bilan bo‘lgan munosabatlaridagi barakani yo‘qota boshlaydi."
+    },
+    {
+      "id": "respect_elders_why_6",
+      "type": "introduction",
+      "text": "U nasihatlarni qabul qilish va hayotiy tajribaga ega insonlardan o‘rganishda qiynaladi."
+    },
+    {
+      "id": "respect_elders_why_7",
+      "type": "introduction",
+      "text": "Ikkinchi yigit esa kattalar bilan har doim ham bir fikrda bo‘lmasligi mumkin."
+    },
+    {
+      "id": "respect_elders_why_8",
+      "type": "introduction",
+      "text": "Ammo u ularga bo‘lgan hurmatini saqlab qoladi."
+    },
+    {
+      "id": "respect_elders_why_9",
+      "type": "introduction",
+      "text": "U diqqat bilan tinglaydi, ovozini balandlatmaydi, muloyim gapiradi va boshqacha fikrda bo‘lsa ham odobni saqlaydi."
+    },
+    {
+      "id": "respect_elders_why_10",
+      "type": "introduction",
+      "text": "U yosh insonlarga tajriba olib kelishini va kattalarni hurmat qilish yaxshi tarbiyaning bir qismi ekanini tushunadi."
+    },
+    {
+      "id": "respect_elders_why_11",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan bunday inson odamlarning muhabbatini, ishonchini va duolarini qozonadi."
+    },
+    {
+      "id": "respect_elders_why_12",
+      "type": "introduction",
+      "text": "Atrofdagilar qaysi birini ko‘proq hurmat qiladilar?"
+    },
+    {
+      "id": "respect_elders_why_13",
+      "type": "introduction",
+      "text": "Alloh qaysi biriga ilmida, munosabatlarida va hayotida ko‘proq baraka beradi?"
+    },
+    {
+      "id": "respect_elders_why_14",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "respect_elders_why_15",
+      "type": "introduction",
+      "text": "Aynan kattalarni hurmat qilish olijanob xulq, kamtarlik va to‘g‘ri Islomiy tarbiyaning muhim belgilaridan biridir."
+    },
+    {
+      "id": "respect_elders_why_16",
+      "type": "introduction",
+      "text": "Hurmat oilalarni mustahkamlaydi, avlodlarni bir-biriga bog‘laydi va o‘zaro ishonch muhitini yaratadi."
+    },
+    {
+      "id": "respect_elders_why_17",
+      "type": "introduction",
+      "text": "Hurmatning yo‘qligi esa munosabatlarni buzadi, kibrni paydo qiladi va insonni ko‘plab ne'matlardan mahrum etadi."
+    },
+    {
+      "id": "respect_elders_why_18",
+      "type": "introduction",
+      "text": "Ko‘pincha muammo yoshdagi farqda emas, balki hurmatning yetishmasligidadir."
+    },
+    {
+      "id": "respect_elders_why_19",
+      "type": "introduction",
+      "text": "Hatto yoshi katta inson xato qilgan taqdirda ham, bu unga qo‘pol muomala qilish yoki uni kamsitishga haqq bermaydi."
+    },
+    {
+      "id": "respect_elders_why_20",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar kattalarni hurmat qilganlar va o‘z ummatlarini go‘zal axloqqa tarbiyalaganlar."
+    },
+    {
+      "id": "respect_elders_why_21",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "respect_elders_why_22",
+      "type": "introduction",
+      "text": "U zot yoshi ulug‘ insonlarni hurmat qilganlar, ularga g‘amxo‘rlik ko‘rsatganlar va musulmonlarga ularga nisbatan hurmat hamda mehribonlik bilan munosabatda bo‘lishni o‘rgatganlar."
+    },
+    {
+      "id": "respect_elders_why_23",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni kattalarni qo‘rqqani yoki manfaat kutgani uchun emas, balki Allohning roziligi va Uning amrini ado etish uchun hurmat qiladigan qilib tarbiyalaydi."
+    },
+    {
+      "id": "respect_elders_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun kattalarni hurmat qilish odobli musulmonning burchi ekanini;",
+        "Qur'on va Sunnat yoshi ulug‘ insonlarga qanday munosabatda bo‘lishni o‘rgatishini;",
+        "qaysi xatolar avlodlar o‘rtasidagi hurmatni eng ko‘p buzishini;",
+        "qanday qilib o‘z qadr-qimmatini yo‘qotmagan holda hurmat ko‘rsatishni;",
+        "qanday qilib kattalarga Allohning roziligiga olib boradigan tarzda munosabatda bo‘lishni."
+      ]
+    },
+    {
+      "id": "respect_elders_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "respect_elders_main_1",
+      "type": "mainText",
+      "text": "Kattalarni hurmat qilish — bu ularga hurmat, muloyimlik, sabr va yaxshilik ko‘rsatish, ularning hayotiy tajribasini qadrlash, haqlariga rioya qilish va Allohning roziligi uchun ularga izzat-ikrom bilan munosabatda bo‘lishdir."
+    },
+    {
+      "id": "respect_elders_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "respect_elders_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Parvardigoring faqat O‘zigagina ibodat qilishingizni va ota-onaga yaxshilik qilishingizni amr etdi. Agar ulardan biri yoki ikkalasi ham sening huzuringda keksalik yoshiga yetsalar, ularga hatto: «Uf!» ham dema, ularga baqirma va ularga hurmat bilan gapir.\"\n\"Al-Isro\" surasi, 17:23."
+    },
+    {
+      "id": "respect_elders_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHatto ota-onaga nisbatan eng kichik hurmatsizlik ham taqiqlangan. Mo‘min kattalar bilan muloyim va hurmat bilan gaplashishi shart."
+    },
+    {
+      "id": "respect_elders_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Mehribonlik bilan ular uchun kamtarlik qanotini yoy va ayt: «Parvardigorim! Ular meni kichkinaligimda tarbiyalaganlari kabi Sen ham ularga rahm qilgin.»\"\n\"Al-Isro\" surasi, 17:24."
+    },
+    {
+      "id": "respect_elders_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nOta-onaga hurmat nafaqat so‘zlarda, balki kamtarlikda, g‘amxo‘rlikda va ular uchun qilinadigan samimiy duolarda ham namoyon bo‘lishi kerak."
+    },
+    {
+      "id": "respect_elders_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Biz insonga ota-onasiga yaxshilik qilishni vasiyat qildik.\"\n\"Luqmon\" surasi, 31:14."
+    },
+    {
+      "id": "respect_elders_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nOta-onaga yaxshilik qilish har bir musulmonning eng muhim burchlaridan biridir."
+    },
+    {
+      "id": "respect_elders_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "respect_elders_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Amr رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kichiklarga rahm qilmaydigan va kattalarga hurmat ko‘rsatmaydigan kishi bizdan emas.\"\nRivoyat qilgan:\nImom at-Termiziy, \"Sunan\", hadis №1921."
+    },
+    {
+      "id": "respect_elders_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nKattalarni hurmat qilish Islomiy axloqning ajralmas qismidir."
+    },
+    {
+      "id": "respect_elders_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Muso al-Ash'ari رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Albatta, Allohni ulug‘lashning bir ko‘rinishi — yoshi ulug‘ musulmonni hurmat qilishdir...\"\nRivoyat qilgan:\nImom Abu Dovud, \"Sunan\", hadis №4843."
+    },
+    {
+      "id": "respect_elders_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nYoshi ulug‘ insonlarni hurmat qilish orqali mo‘min Alloh ulug‘ qilgan narsalarni ulug‘laydi."
+    },
+    {
+      "id": "respect_elders_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "respect_elders_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Umar رضي الله عنه aytganlar:\n\"Allohni ulug‘lashning belgilaridan biri — yoshi ulug‘ musulmonni hurmat qilishdir.\"\nManba:\nBu tushuncha Rasululloh ﷺning ta'limotlariga asoslanadi va sahobalar tomonidan Islom axloqi masalalarida rivoyat qilingan."
+    },
+    {
+      "id": "respect_elders_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar yoshi ulug‘ insonlarni hurmat qilishni shunchaki yaxshi odob deb emas, balki Allohga yaqinlashtiradigan ibodatlardan biri deb bilganlar. Ular kattalarga hurmat ko‘rsatish Allohning roziligiga eltishini yaxshi tushunganlar."
+    },
+    {
+      "id": "respect_elders_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنه aytganlar:\n\"Baraka sizlarning kattalaringiz bilan birgadir.\"\nManba:\nBu Ibn Abbos رضي الله عنهning mashhur hikmatli so‘zlaridan bo‘lib, Islom axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "respect_elders_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nYoshi ulug‘ insonlar hayotiy tajriba, donolik va ko‘pincha oila hamda jamiyat uchun baraka sababidir. Shuning uchun ularga hurmat ko‘rsatish nafaqat ularning o‘zlariga, balki hurmat qilayotgan insonning o‘ziga ham foyda keltiradi."
+    },
+    {
+      "id": "respect_elders_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "respect_elders_scholars_1",
+      "type": "mainText",
+      "text": "Imom An-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "respect_elders_scholars_2",
+      "type": "quote",
+      "text": "\"Yoshi, ilmi va fazilati katta bo‘lgan insonlarga hurmat ko‘rsatish Sunnatdandir.\""
+    },
+    {
+      "id": "respect_elders_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\".*"
+    },
+    {
+      "id": "respect_elders_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar hurmat Islom odobi va go‘zal axloqning ajralmas qismi ekanini ko‘rsatadi."
+    },
+    {
+      "id": "respect_elders_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn Hajar رحمه الله yozganlar:"
+    },
+    {
+      "id": "respect_elders_scholars_6",
+      "type": "quote",
+      "text": "\"Kattalarga hurmat ko‘rsatish musulmonlar orasidagi muhabbatni, o‘zaro hurmatni va birlikni mustahkamlaydi.\""
+    },
+    {
+      "id": "respect_elders_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Fath al-Bari\".*"
+    },
+    {
+      "id": "respect_elders_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar hurmat avlodlarni birlashtirib, jamiyatni yanada mustahkam qilishini eslatadi."
+    },
+    {
+      "id": "respect_elders_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "respect_elders_simple_1",
+      "type": "mainText",
+      "text": "Islomda kattalarni hurmat qilish Alloh belgilagan tartibni hurmat qilishning bir qismidir."
+    },
+    {
+      "id": "respect_elders_simple_2",
+      "type": "mainText",
+      "text": "Insonning yoshi hurmatga loyiqdir."
+    },
+    {
+      "id": "respect_elders_simple_3",
+      "type": "mainText",
+      "text": "Uzoq umr ko‘rgan, ko‘p sinovlarni boshdan kechirgan va katta tajriba hamda bilim orttirgan inson hurmat bilan muomala qilinishga haqlidir."
+    },
+    {
+      "id": "respect_elders_simple_4",
+      "type": "mainText",
+      "text": "Hurmat qilish yoshi katta insonni mutlaqo xato qilmaydi, degani emas."
+    },
+    {
+      "id": "respect_elders_simple_5",
+      "type": "mainText",
+      "text": "Har bir inson xato qilishi mumkin."
+    },
+    {
+      "id": "respect_elders_simple_6",
+      "type": "mainText",
+      "text": "Ammo hatto uning fikriga qo‘shilmaslik kerak bo‘lsa ham, bu xotirjamlik, odob va uning qadr-qimmatini saqlagan holda amalga oshirilishi lozim."
+    },
+    {
+      "id": "respect_elders_simple_7",
+      "type": "mainText",
+      "text": "Islomda ota-onaning o‘rni alohidadir."
+    },
+    {
+      "id": "respect_elders_simple_8",
+      "type": "mainText",
+      "text": "Yolg‘iz Allohga ibodat qilishdan keyin ota-onaga yaxshilik qilish eng ulug‘ amallardan biridir."
+    },
+    {
+      "id": "respect_elders_simple_9",
+      "type": "mainText",
+      "text": "Biroq hurmat faqat ota-onaga emas, balki boshqa yoshi ulug‘ insonlarga, ustozlarga, qarindoshlarga va o‘zidan katta bo‘lgan barcha kishilarga ham taalluqlidir."
+    },
+    {
+      "id": "respect_elders_simple_10",
+      "type": "mainText",
+      "text": "Kattalarni to‘g‘ri hurmat qilish quyidagilarni o‘z ichiga oladi:"
+    },
+    {
+      "id": "respect_elders_simple_11",
+      "type": "mainText",
+      "text": "hurmat;"
+    },
+    {
+      "id": "respect_elders_simple_12",
+      "type": "mainText",
+      "text": "xushmuomalalik;"
+    },
+    {
+      "id": "respect_elders_simple_13",
+      "type": "mainText",
+      "text": "sabr;"
+    },
+    {
+      "id": "respect_elders_simple_14",
+      "type": "mainText",
+      "text": "diqqat bilan tinglash;"
+    },
+    {
+      "id": "respect_elders_simple_15",
+      "type": "mainText",
+      "text": "muloyim gapirish;"
+    },
+    {
+      "id": "respect_elders_simple_16",
+      "type": "mainText",
+      "text": "yoshi ulug‘ insonlarga yordam berish;"
+    },
+    {
+      "id": "respect_elders_simple_17",
+      "type": "mainText",
+      "text": "ularning tajribasi va nasihatlarini qadrlash."
+    },
+    {
+      "id": "respect_elders_simple_18",
+      "type": "mainText",
+      "text": "Hurmatsizlik esa turli ko‘rinishlarda namoyon bo‘ladi:"
+    },
+    {
+      "id": "respect_elders_simple_19",
+      "type": "mainText",
+      "text": "qo‘pollik;"
+    },
+    {
+      "id": "respect_elders_simple_20",
+      "type": "mainText",
+      "text": "ovozni balandlatish;"
+    },
+    {
+      "id": "respect_elders_simple_21",
+      "type": "mainText",
+      "text": "gapni bo‘lish;"
+    },
+    {
+      "id": "respect_elders_simple_22",
+      "type": "mainText",
+      "text": "masxara qilish;"
+    },
+    {
+      "id": "respect_elders_simple_23",
+      "type": "mainText",
+      "text": "kibr;"
+    },
+    {
+      "id": "respect_elders_simple_24",
+      "type": "mainText",
+      "text": "nasihatlarga beparvolik;"
+    },
+    {
+      "id": "respect_elders_simple_25",
+      "type": "mainText",
+      "text": "yoshi ulug‘ insonlarni kamsitish."
+    },
+    {
+      "id": "respect_elders_simple_26",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "respect_elders_simple_27",
+      "type": "mainText",
+      "text": "kattalar bilan hurmat bilan gaplashadi;"
+    },
+    {
+      "id": "respect_elders_simple_28",
+      "type": "mainText",
+      "text": "ularni diqqat bilan tinglaydi;"
+    },
+    {
+      "id": "respect_elders_simple_29",
+      "type": "mainText",
+      "text": "zarur bo‘lsa ularga yordam beradi;"
+    },
+    {
+      "id": "respect_elders_simple_30",
+      "type": "mainText",
+      "text": "qo‘pollikka yo‘l qo‘ymaydi;"
+    },
+    {
+      "id": "respect_elders_simple_31",
+      "type": "mainText",
+      "text": "sabrli bo‘ladi;"
+    },
+    {
+      "id": "respect_elders_simple_32",
+      "type": "mainText",
+      "text": "hayotiy tajribaga ega insonlardan o‘rganish imkonini bergani uchun Allohga shukr qiladi."
+    },
+    {
+      "id": "respect_elders_simple_33",
+      "type": "mainText",
+      "text": "Kattalarni hurmat qilish insonning o‘zini ham yuksaltiradi."
+    },
+    {
+      "id": "respect_elders_simple_34",
+      "type": "mainText",
+      "text": "Hurmat qilmaslik esa, avvalo, uni namoyon qilgan insonning o‘zini past qiladi."
+    },
+    {
+      "id": "respect_elders_simple_35",
+      "type": "mainText",
+      "text": "Katta daraxtni tasavvur qiling."
+    },
+    {
+      "id": "respect_elders_simple_36",
+      "type": "mainText",
+      "text": "Yosh shoxlar mustahkam ildizlar tufayli o‘sadi."
+    },
+    {
+      "id": "respect_elders_simple_37",
+      "type": "mainText",
+      "text": "Agar daraxt ildizlarini yo‘qotsa, u asta-sekin quriy boshlaydi."
+    },
+    {
+      "id": "respect_elders_simple_38",
+      "type": "mainText",
+      "text": "Jamiyat ham xuddi shunday."
+    },
+    {
+      "id": "respect_elders_simple_39",
+      "type": "mainText",
+      "text": "Kattalar yoshlarga bilim, tajriba, an'analar va donolikni meros qilib qoldiradilar."
+    },
+    {
+      "id": "respect_elders_simple_40",
+      "type": "mainText",
+      "text": "Yoshlar kattalarni hurmat qilganida, jamiyat yanada mustahkam bo‘ladi."
+    },
+    {
+      "id": "respect_elders_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "respect_elders_life_examples",
+      "type": "list",
+      "items": [
+        "Agar daraxt ildizlarini yo‘qotsa, u asta-sekin quriy boshlaydi.",
+        "Kattalar yoshlarga bilim, tajriba, an'analar va donolikni meros qilib qoldiradilar.",
+        "Yoshlar kattalarni hurmat qilganida, jamiyat yanada mustahkam bo‘ladi."
+      ]
+    },
+    {
+      "id": "respect_elders_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "respect_elders_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Yoshning o‘zi hech narsani anglatmaydi.\" Yosh insonni xatosiz qilib qo‘ymaydi. Lekin uzoq umr, hayotiy tajriba va boshdan kechirilgan sinovlar hurmatga loyiqdir."
+    },
+    {
+      "id": "respect_elders_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Agar yoshi katta inson xato qilsa, unga qo‘pol gapirish mumkin.\" Hatto yoshi katta insonning xatosini tuzatayotgan paytda ham musulmon hurmat va odobni saqlashi shart."
+    },
+    {
+      "id": "respect_elders_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Hurmat qilish — uning hamma gapiga rozi bo‘lish degani.\" Islom har bir fikrga ko‘r-ko‘rona qo‘shilishni talab qilmaydi. Ammo kelishmovchilik bo‘lgan taqdirda ham yaxshi muomalani saqlash lozim."
+    },
+    {
+      "id": "respect_elders_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Faqat qarindosh bo‘lgan kattalarni hurmat qilish kifoya.\" Islom nafaqat ota-onani va qarindoshlarni, balki barcha yoshi ulug‘ musulmonlarni hamda hurmatga loyiq bo‘lgan har bir insonni hurmat qilishni o‘rgatadi."
+    },
+    {
+      "id": "respect_elders_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "respect_elders_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men kattalar bilan doimo hurmat bilan gaplashamanmi?",
+        "Suhbat vaqtida ularning gapini bo‘lmaymanmi?",
+        "Ularning nasihatlari va hayotiy tajribasi uchun minnatdormanmi?",
+        "Imkonim bo‘lsa, yoshi ulug‘ insonlarga yordam beramanmi?",
+        "Kattalarga nisbatan qo‘pollik yoki kibr ko‘rsatmaymanmi?"
+      ]
+    },
+    {
+      "id": "respect_elders_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "respect_elders_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Hech bo‘lmaganda bitta yoshi ulug‘ insonga alohida hurmat ko‘rsating: uni diqqat bilan tinglang, unga yordam bering yoki unga yaxshi so‘z ayting.",
+        "Agar yoshi katta inson bilan fikringiz bir xil bo‘lmasa, o‘z fikringizni xotirjam, muloyim va hurmat bilan bildiring.",
+        "Har kuni kechqurun ilovaga yoshi ulug‘ insonga hurmat ko‘rsatganingiz yoki uning hayotiy tajribasidan foydali bir saboq olganingiz haqidagi bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "respect_elders_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "respect_elders_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Kattalarni hurmat qilish — bu ularga izzat, mehribonlik, sabr va go‘zal muomala ko‘rsatishdir.",
+        "Islom yoshi ulug‘ insonlarni shaxsiy manfaat uchun emas, balki Allohning roziligi uchun hurmat qilishni o‘rgatadi, chunki bu go‘zal axloq va taqvoning belgilaridan biridir.",
+        "Kattalarga hurmat oilalarni mustahkamlaydi, avlodlarni birlashtiradi va munosabatlarga baraka olib keladi.",
+        "Mo‘min yoshi katta inson bilan rozi bo‘lmasligi mumkin, ammo hech qachon qo‘pollik va kamsitishga yo‘l qo‘ymaydi.",
+        "Rasululloh ﷺ kattalarga hurmat va kichiklarga mehribonlik haqiqiy musulmonning ajralib turadigan fazilatlaridan ekanini o‘rgatganlar.",
+        "Inson Allohning roziligi uchun kattalarni qanchalik hurmat qilsa, ularning hayotiy tajribasini qadrlasa, ularga yordam bersa va ular bilan muloyim hamda izzat bilan muomala qilsa, uning axloqi shunchalik go‘zallashadi, hayotiga baraka kiradi va u Allohning rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

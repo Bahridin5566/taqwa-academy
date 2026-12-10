@@ -1,0 +1,297 @@
+## Этап 8A.1 завершён
+
+### Полный stack trace / assertion
+
+```
+'package:flutter/src/widgets/navigator.dart':
+Failed assertion: line 5860 pos 12: '_history.isNotEmpty': is not true
+```
+
+Это `NavigatorState.build()` (Flutter 3.29.3). Красный экран при перестроении вкладки; нижний бар остаётся, т.к. он вне вложенного `Navigator`.
+
+### Корневая причина
+
+В `main_shell.dart` у каждого таба:
+
+```dart
+onPopWithResult: (result) {
+  navigatorKey.currentState?.pop(); // небезопасно
+}
+```
+
+`pop()` **не** проверяет `canPop()`. На стеке из 1 маршрута удаляется **root-route** → `_history` пустой. После простоя/stale `NavigatorPopHandler._canPop` на Huawei это реально. Следующий tap «Главная» / rebuild `IndexedStack` → assertion.
+
+### Какой Navigator пустел
+
+Вложенный tab-`Navigator` внутри `MainShell` (`IndexedStack`: Home / Topics / Learning / My / Settings).
+
+### Исправленные файлы
+
+| Файл | Что сделано |
+|------|-------------|
+| `lib/core/navigation/tab_navigation_controller.dart` | безопасный select/back/pop + debug-логи |
+| `lib/app/shell/main_shell.dart` | `popActiveTabSafely`, `PopScope` для Back, lifecycle без навигации |
+| `test/navigator_empty_history_8a1_test.dart` | **14** regression tests |
+| `docs/NAVIGATOR_EMPTY_HISTORY_FIX_8A1.md` | полный отчёт |
+
+### Вкладки и Back сейчас
+
+- Другая вкладка → только смена `currentIndex`, стеки не трогаются  
+- Та же вкладка → `popUntil(isFirst)` только если `canPop`  
+- Nested pop → только при `canPop` (больше не сносит root)  
+- System Back → nested `maybePop` → иначе Home → иначе выход  
+- `resumed` → только prayer refresh, без навигации  
+
+### Проверки
+
+| | |
+|--|--|
+| analyze | 1 info (старый arb-тест) + исправлен initializing formal |
+| test | **259 passed** (+14 новых) |
+| APK | `release/test/taqwa-academy-debug-2026-07-14-8a1.apk` |
+
+Автовоспроизведение бага в widget-harness: `pop()` на root → blank → смена вкладки → `_history.isNotEmpty`. После фикса тот же сценарий pause→resume→Home проходит без ошибок. Проверку на физическом Huawei нужно пройти по чеклисту в доке.
+
+
+
+
+## Этап 8A завершён
+
+### Финальный статус: **READY FOR CONTENT WORK**
+
+Архитектура и оболочка заморожены для работы над контентом. Для публикации в store остаются отдельные блокеры (уведомления на Huawei, production signing).
+
+---
+
+### Проверено
+
+| Метрика | Значение |
+|---------|----------|
+| Экранов (маршрутизируемых) | **22** |
+| Вкладок нижней навигации | **5** |
+| Именованных маршрутов | **20** |
+| Регрессионных сценариев A–G | **7** |
+| Тестов | **237 / 237 passed** |
+| `flutter analyze` | 0 errors, 0 warnings, 1 info |
+
+---
+
+### Исправленные дефекты (8A)
+
+| Sev | Проблема | Исправление |
+|-----|----------|-------------|
+| P2 | Дублирующий ключ `myNotes` в ARB перезаписывал «Мои заметки» | Ключ разделён: `myNotes` + `mySectionNotes` |
+| P2 | Удаление размышления показывало `deleteNote` | → `deleteReflection` |
+| P2 | Inline «добавить заметку» без tooltip | Добавлен `tooltip` |
+| P2 | Overflow в related-materials | Column вместо Row |
+| P3 | `mounted` в `DailyPracticeScreen` | Добавлены проверки |
+| P3 | `'...'` в заголовке главы при загрузке | Пустая строка до загрузки |
+
+P0/P1: **0** (краш заметок закрыт в 7C, проверен в 8A).
+
+---
+
+### Неисправленные ограничения (документированы)
+
+- **Уведомления на Huawei** — код PASS, доставка **NOT VERIFIED ON DEVICE**
+- **Тема «Сабр»** — JSON только ru; en/uz/tg → unavailable
+- **Энциклопедия** — тела глав через fallback `assets/book/chapters/`
+- **Курс намаза** — preparing, 0 уроков (ожидаемо)
+- **Huawei 45–60 мин** — не выполнялся в CI (нет устройства)
+- **NDK 26 vs 27** — предупреждение Gradle, сборка OK
+
+---
+
+### Git
+
+- Репозиторий инициализирован
+- Baseline commit: `c09229d`
+- Ветка: **`release-polish/8a`**
+- Незакоммичены: правки в `test/release_polish_8a_test.dart`, `test/book_note_crash_fix_7c_test.dart` (форматирование)
+
+---
+
+### APK
+
+| Файл | Размер |
+|------|--------|
+| `release/test/taqwa-academy-debug-2026-07-14-8a.apk` | ~100 MB |
+| `release/test/taqwa-academy-release-2026-07-14-8a.apk` | ~29 MB |
+
+---
+
+### Отчёты
+
+- [docs/RELEASE_POLISH_BASELINE_8A.md](docs/RELEASE_POLISH_BASELINE_8A.md)
+- [docs/USER_FLOW_MAP_8A.md](docs/USER_FLOW_MAP_8A.md)
+- [docs/CURRENT_CONTENT_INVENTORY_8A.md](docs/CURRENT_CONTENT_INVENTORY_8A.md)
+- [docs/APP_RELEASE_READINESS_8A.md](docs/APP_RELEASE_READINESS_8A.md)
+
+---
+
+### Что проверить на Huawei
+
+Установите debug APK и пройдите чек-лист из `APP_RELEASE_READINESS_8A.md` (5 вкладок, 4 языка, книга + заметки, Сабр, офлайн, уведомление ближайшего намаза). Особенно важно подтвердить, что заметки после 7C не падают.
+
+Остановился, как указано в этапе 8A.
+
+
+
+
+
+
+## Этап 6M завершён
+
+### Найденная причина (с доказательством в коде)
+
+**Главная:** в `AndroidManifest.xml` не было receivers плагина `flutter_local_notifications` для **запланированных** уведомлений (`ScheduledNotificationReceiver`, `ScheduledNotificationBootReceiver`, `ActionBroadcastReceiver`).  
+`show()` работал, `zonedSchedule()` — нет при закрытом приложении. Это объясняет симптом на Huawei.
+
+**Дополнительно:**
+- параллельные `reschedule()` могли отменять только что запланированные ID;
+- фильтр «будущего времени» переведён на сравнение в UTC.
+
+### Исправления
+
+| Компонент | Изменение |
+|-----------|-----------|
+| `AndroidManifest.xml` | Receivers + `RECEIVE_BOOT_COMPLETED`, `VIBRATE` |
+| `PrayerNotificationPlanner` | UTC-фильтр, `planDetailed()`, расширенный диапазон cancel |
+| `PrayerNotificationService` | Очередь reschedule, pending после schedule, debug API |
+| Debug UI | Экран **Notification diagnostics (6M)** в настройках (только debug) |
+
+### Debug на планшете
+
+**Настройки намаза → Notification diagnostics (6M)**
+
+1. **«Проверить запланированное уведомление через 2 минуты»** — тот же `zonedSchedule`, channel `prayer_times_v1`, `inexactAllowWhileIdle`, id `99998`
+2. **«Asr copy через 2 мин»** — реальный текст Асра, id `99997`
+3. Список **Planned**, **Pending**, блок **Asr today** (ID, timezone, found in pending)
+
+### Ожидаемые значения Asr (Исфара/Душанbe, 14.07.2026)
+
+- Timezone: `Asia/Dushanbe`
+- Local: `17:59`
+- Notification ID: `59357`
+- Channel: `prayer_times_v1`
+
+### Тест на Huawei
+
+1. Открыть diagnostics → запланировать тест на 2 мин → убедиться, что id `99998` в **Pending**
+2. Закрыть приложение, заблокировать экран, ждать **≥ 15 мин**
+3. Повторить с открытым приложением
+4. Утром открыть приложение → проверить, что Asr в pending до 17:59
+
+`inexactAllowWhileIdle` **не менялся** — exact alarm не запрашивался.
+
+### Артефакты
+
+- Отчёт: [`docs/PRAYER_NOTIFICATION_DEVICE_DIAGNOSTICS_6M.md`](docs/PRAYER_NOTIFICATION_DEVICE_DIAGNOSTICS_6M.md)
+- APK: `release/test/taqwa-academy-debug-2026-07-14-6m.apk`
+- **205 тестов** — все проходят; `flutter analyze` — без ошибок
+
+---
+
+Установите APK на Huawei, пройдите протокол из отчёта и заполните таблицу результатов. Этап 7A не начинаем до подтверждения доставки scheduled-уведомлений на устройстве.
+
+
+
+
+
+Приложение запущено на эмуляторе **Pixel 7** (`emulator-5554`).
+
+- Сборка и установка прошли успешно
+- `flutter run` активен в фоне (hot reload доступен)
+- На экране эмулятора должно быть открыто **Taqwa Academy**
+
+Если окно эмулятора свёрнуто — разверните его в списке окон Android Emulator. Для проверки расписания намазов откройте соответствующий раздел в приложении.
+
+
+
+
+
+
+
+
+
+
+
+
+**Этап 6G завершён.** Уведомления используют то же итоговое расписание, что и экраны Prayer Times.
+
+## Что сделано
+
+### Единый источник времени
+- `PrayerNotificationPlanner` читает `PrayerTimeEntry.instantUtc` из кэшированного `DailyPrayerSchedule` (orchestrator → UI → уведомления)
+- Поправки региональные и личные **не применяются повторно** — только вычитание «за 5/10/15 мин» из настроек
+
+### Планирование
+- Только **Fajr, Dhuhr, Asr, Maghrib, Isha** (Sunrise исключён)
+- Стабильные ID: `date + prayer` → `PrayerNotificationIds.forDateAndPrayer()`
+- Отмена только prayer-ID в 7-дневном окне (не `cancelAll()`)
+- `AndroidScheduleMode.inexactAllowWhileIdle`, без exact alarm
+
+### Пересоздание уведомлений
+Автоматически при: смене города/региона, official↔adhan, поправок, настроек, locale, cold start, новом дне (app resume)
+
+### UI настроек
+- Статус разрешения (разрешено/запрещено)
+- Кнопка «Открыть настройки приложения»
+- **«Проверить уведомление»** (мгновенное show)
+- Заголовок: **Вақти намоз / Время намаза / Prayer Time / Namoz vaqti**
+- Debug: количество запланированных (только debug build)
+
+### Новые файлы
+- `prayer_notification_planner.dart`, `prayer_notification_id.dart`, `scheduled_prayer_notification.dart`
+- `docs/PRAYER_NOTIFICATIONS_VALIDATION.md`
+- `test/features/prayer_times/prayer_notification_test.dart` (14 тестов)
+
+## Проверки
+
+| Проверка | Результат |
+|----------|-----------|
+| `flutter analyze` | 0 errors |
+| `flutter test` | **137/137** |
+| `flutter build apk --debug` | OK |
+
+## Краткие ответы (§20)
+
+1. **Schedule:** кэш orchestrator, `instantUtc` = official/astronomical + regional + user adjustment  
+2. **Настройки:** master off по умолчанию + 5 намазов с «В начале времени»  
+3. **Разрешения:** POST_NOTIFICATIONS только при включении  
+4. **Запланировано:** до 5×7 (если все включены и в будущем) — видно в debug  
+5. **official/cache/adhan:** metadata.source в debug-записях  
+6. **Поправки:** учитываются один раз через `instantUtc`  
+7. **Дубликаты:** deterministic ID + cancel перед reschedule  
+8. **Скриншоты:** не снимались (эмулятор уже с `flutter run`)  
+9. **Тестовое уведомление:** кнопка в настройках → immediate show  
+10. **analyze/test/build:** все пройдены  
+11. **Ограничения:** inexact delivery 1–10 мин; без полного азана; permanently denied → ручное открытие настроек
+
+Приложение можно проверить: **Настройки намазов → Уведомления → включить → Проверить уведомление**.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+`flutter run -d emulator-5554` не выполнился: эмулятор не был запущен (доступны только Windows/Chrome/Edge).
+
+Pixel 7 уже стартует (`flutter emulators --launch Pixel_7`), но пока в статусе **offline** — дождитесь полной загрузки, затем:
+
+```powershell
+flutter devices
+flutter run -d emulator-5554
+```
+
+Сборка и тесты (66/66) прошли успешно; для ручной проверки UI нужен только запущенный эмулятор.

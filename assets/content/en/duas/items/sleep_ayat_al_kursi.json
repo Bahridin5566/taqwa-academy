@@ -1,0 +1,10 @@
+{
+  "id": "sleep_ayat_al_kursi",
+  "type": "reference",
+  "status": "available",
+  "related_dua_id": "ayat_al_kursi_after_prayer",
+  "context": "before_sleep",
+  "repeat": 1,
+  "notes": "Recite before sleep. The hadith of Abu Hurayrah رضي الله عنه mentions Allah's protection until morning and that Satan will not approach the reciter.",
+  "context_source": "Hadith of Abu Hurayrah رضي الله عنه, al-Bukhari"
+}

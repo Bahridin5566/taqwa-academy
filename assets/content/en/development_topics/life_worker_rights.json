@@ -1,0 +1,433 @@
+{
+  "lessonId": "topic_life_worker_rights",
+  "title": "Employee Rights",
+  "subtitle": "Sometimes people believe that once an employment agreement has been concluded, the employee is only required to carry out instructions, while the employee’s own rights are of secondary importance.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_worker_rights_1",
+      "type": "section",
+      "title": "Employee Rights"
+    },
+    {
+      "id": "life_worker_rights_2",
+      "type": "mainText",
+      "text": "In Islam, an employee has rights that must be respected and upheld. These rights are neither a gift from the employer nor an expression of the employer’s goodwill. Rather, they are obligations established by justice and confirmed by the Qur’an and the authentic Sunnah. When an employee’s rights are violated, it is not only the individual who suffers, but also trust between people, the quality of work, and the well-being of society."
+    },
+    {
+      "id": "life_worker_rights_3",
+      "type": "mainText",
+      "text": "The problem arises when an employee is viewed merely as a source of profit. This may be seen in violating the terms of an agreement, delaying lawful payment, treating employees disrespectfully, creating unsafe working conditions, depriving them of necessary rest, or denying them other lawful rights. Sometimes such violations occur not because of malicious intent, but because of poor organization, negligence, or ignorance. However, this does not remove the responsibility to uphold people’s rights."
+    },
+    {
+      "id": "life_worker_rights_4",
+      "type": "mainText",
+      "text": "The solution is for the employee’s rights to be clearly defined in advance and respected throughout the entire period of employment. The agreement should be clear, payment should be made on time, working conditions should be as safe as is reasonably possible, and every person should be treated with respect. When difficulties arise, both parties should strive for honest dialogue, adherence to the agreement, and the pursuit of a just solution."
+    },
+    {
+      "id": "life_worker_rights_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_worker_rights_6",
+      "type": "introduction",
+      "text": "Sometimes people believe that once an employment agreement has been concluded, the employee is only required to carry out instructions, while the employee’s own rights are of secondary importance."
+    },
+    {
+      "id": "life_worker_rights_7",
+      "type": "introduction",
+      "text": "However, Islam regards employment relationships as a mutual trust. An employee has the right to know the conditions of the job, receive the agreed payment, work under reasonable and safe conditions, preserve personal dignity, and enjoy the lawful rights provided by the agreement that do not contradict the Shariah."
+    },
+    {
+      "id": "life_worker_rights_8",
+      "type": "introduction",
+      "text": "Protecting these rights helps preserve trust, reduces conflicts, and reminds everyone that justice is an obligation rather than merely an act of personal kindness."
+    },
+    {
+      "id": "life_worker_rights_9",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_worker_rights_10",
+      "type": "mainText",
+      "text": "Employee rights are a trust that must be upheld for the sake of seeking Allah’s pleasure."
+    },
+    {
+      "id": "life_worker_rights_11",
+      "type": "mainText",
+      "text": "An employee has the right to the fulfillment of a lawful agreement, timely payment for work, respectful treatment, reasonably safe working conditions, and other lawful rights arising from the agreement that do not contradict the Shariah."
+    },
+    {
+      "id": "life_worker_rights_12",
+      "type": "mainText",
+      "text": "Respecting these rights strengthens trust between people and promotes just employment relationships."
+    },
+    {
+      "id": "life_worker_rights_13",
+      "type": "section",
+      "title": "What the Qur’an says"
+    },
+    {
+      "id": "life_worker_rights_14",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“O you who have believed, fulfill your contracts.”\nSurah Al-Ma’idah, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_worker_rights_15",
+      "type": "mainText",
+      "text": "This verse establishes the general principle that agreements must be fulfilled. Therefore, the agreed working conditions, the amount of payment, and the other lawful terms of the agreement must be observed by both parties."
+    },
+    {
+      "id": "life_worker_rights_16",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“Indeed, Allah commands you to render trusts to whom they are due and, when you judge between people, to judge with justice.”\nSurah An-Nisa’, 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_worker_rights_17",
+      "type": "mainText",
+      "text": "The rights of employees are part of the trust that Allah has commanded to be upheld. Justice requires that a person not be deprived of what rightfully belongs to them."
+    },
+    {
+      "id": "life_worker_rights_18",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“Allah does not burden a soul beyond its capacity.”\nSurah Al-Baqarah, 2:286.",
+      "_closed": true
+    },
+    {
+      "id": "life_worker_rights_19",
+      "type": "mainText",
+      "text": "This verse reminds us that work-related demands should take a person’s actual abilities into account. An employee should not be subjected to requirements that are clearly impossible to fulfill."
+    },
+    {
+      "id": "life_worker_rights_20",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_worker_rights_21",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Umar رضي الله عنه reported that the Messenger of Allah ﷺ said:\n“Each of you is a shepherd, and each of you is responsible for his flock. The ruler is a shepherd and is responsible for his flock…”\nSahih al-Bukhari (7138); Sahih Muslim (1829).",
+      "_closed": true
+    },
+    {
+      "id": "life_worker_rights_22",
+      "type": "mainText",
+      "text": "This hadith establishes the general principle that every leader is responsible for those under their care. An employer is accountable before Allah for treating employees justly and respecting their lawful rights."
+    },
+    {
+      "id": "life_worker_rights_23",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayrah رضي الله عنه also reported that the Prophet ﷺ said:\n“A wealthy person who delays the repayment of a debt commits injustice.”\nSahih al-Bukhari (2400); Sahih Muslim (1564).",
+      "_closed": true
+    },
+    {
+      "id": "life_worker_rights_24",
+      "type": "mainText",
+      "text": "If the lawful payment has become due and the employer is able to make it, delaying it without a valid reason is an act of injustice. Therefore, paying wages on time is part of respecting the rights of employees."
+    },
+    {
+      "id": "life_worker_rights_25",
+      "type": "mainText",
+      "text": "Specific questions concerning working hours, rest periods, leave, wages, occupational safety, compensation, termination of employment, and the requirements of labour law depend on the terms of the agreement and the particular circumstances of each case. In complex matters, one should consult a trustworthy and knowledgeable scholar as well as an appropriately qualified labour law specialist."
+    },
+    {
+      "id": "life_worker_rights_26",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_worker_rights_27",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that respecting people's rights is part of fulfilling one's trust before Allah. If a person is entrusted with leadership over others, they are accountable not only for the results of the work, but also for treating those under their responsibility with justice."
+    },
+    {
+      "id": "life_worker_rights_28",
+      "type": "mainText",
+      "text": "Abdullah ibn Umar رضي الله عنه reported that the Messenger of Allah ﷺ said:"
+    },
+    {
+      "id": "life_worker_rights_29",
+      "type": "mainText",
+      "text": "“Each of you is a shepherd, and each of you is responsible for his flock. The ruler is a shepherd and is responsible for his flock…”"
+    },
+    {
+      "id": "life_worker_rights_30",
+      "type": "mainText",
+      "text": "Sahih al-Bukhari (7138); Sahih Muslim (1829)."
+    },
+    {
+      "id": "life_worker_rights_31",
+      "type": "mainText",
+      "text": "The Companions understood that this principle applies to every leader within the scope of the responsibility entrusted to them. Therefore, the rights of employees cannot be regarded as secondary or optional."
+    },
+    {
+      "id": "life_worker_rights_32",
+      "type": "mainText",
+      "text": "Abu Hurayrah رضي الله عنه also reported that the Prophet ﷺ said:"
+    },
+    {
+      "id": "life_worker_rights_33",
+      "type": "mainText",
+      "text": "“A wealthy person who delays the repayment of a debt commits injustice.”"
+    },
+    {
+      "id": "life_worker_rights_34",
+      "type": "mainText",
+      "text": "Sahih al-Bukhari (2400); Sahih Muslim (1564)."
+    },
+    {
+      "id": "life_worker_rights_35",
+      "type": "mainText",
+      "text": "The Companions understood that if a person is able to fulfill an obligation, they should not delay, without a valid reason, giving another person what rightfully belongs to them."
+    },
+    {
+      "id": "life_worker_rights_36",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_worker_rights_37",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith about leadership and responsibility, explained that every person will be questioned about how they fulfilled the duties entrusted to them according to their position. See: Sharh Sahih Muslim, commentary on Hadith No. 1829."
+    },
+    {
+      "id": "life_worker_rights_38",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, explaining the hadith, “Each of you is a shepherd…,” stated that responsibility extends to everything entrusted to a person, including safeguarding the interests of those under their care. See: Fath al-Bari, commentary on Hadith No. 7138."
+    },
+    {
+      "id": "life_worker_rights_39",
+      "type": "mainText",
+      "text": "From this, it follows that respecting the rights of employees is part of fulfilling one's trust, establishing justice, and honoring agreements."
+    },
+    {
+      "id": "life_worker_rights_40",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_worker_rights_41",
+      "type": "mainText",
+      "text": "Imagine two employers."
+    },
+    {
+      "id": "life_worker_rights_42",
+      "type": "mainText",
+      "text": "The first clearly explains the working conditions in advance, pays wages on time, organizes work in a manner that is as safe as is reasonably possible, treats people with respect, and provides the lawful rights specified in the agreement."
+    },
+    {
+      "id": "life_worker_rights_43",
+      "type": "mainText",
+      "text": "The second believes that because they pay wages, they are free to change the conditions whenever they wish, delay payments, deny lawful rest, or treat employees with disregard."
+    },
+    {
+      "id": "life_worker_rights_44",
+      "type": "mainText",
+      "text": "Before people, both may appear to be successful leaders."
+    },
+    {
+      "id": "life_worker_rights_45",
+      "type": "mainText",
+      "text": "But before Allah, there is a tremendous difference between them."
+    },
+    {
+      "id": "life_worker_rights_46",
+      "type": "mainText",
+      "text": "The first fulfills the trust."
+    },
+    {
+      "id": "life_worker_rights_47",
+      "type": "mainText",
+      "text": "The second violates people's rights."
+    },
+    {
+      "id": "life_worker_rights_48",
+      "type": "section",
+      "title": "Practical examples"
+    },
+    {
+      "id": "life_worker_rights_49",
+      "type": "mainText",
+      "text": "An employee knows in advance their duties, rate of pay, and working conditions."
+    },
+    {
+      "id": "life_worker_rights_50",
+      "type": "mainText",
+      "text": "The employer pays wages on time without unjustified delays."
+    },
+    {
+      "id": "life_worker_rights_51",
+      "type": "mainText",
+      "text": "Reasonable safety measures are observed during work as far as is realistically possible."
+    },
+    {
+      "id": "life_worker_rights_52",
+      "type": "mainText",
+      "text": "The employee is given the rest periods provided by the agreement and the law."
+    },
+    {
+      "id": "life_worker_rights_53",
+      "type": "mainText",
+      "text": "A manager offers corrections respectfully without humiliating the employee's human dignity."
+    },
+    {
+      "id": "life_worker_rights_54",
+      "type": "mainText",
+      "text": "If a dispute arises, both parties first refer to the agreement, then calmly discuss the situation and seek a just solution."
+    },
+    {
+      "id": "life_worker_rights_55",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_worker_rights_56",
+      "type": "commonMistake",
+      "text": "Believing that paying wages gives an employer the right to ignore an employee's other rights."
+    },
+    {
+      "id": "life_worker_rights_57",
+      "type": "commonMistake",
+      "text": "Changing working conditions without consent when the agreement or the law requires such consent."
+    },
+    {
+      "id": "life_worker_rights_58",
+      "type": "commonMistake",
+      "text": "Unjustifiably delaying payment despite being able to pay on time."
+    },
+    {
+      "id": "life_worker_rights_59",
+      "type": "commonMistake",
+      "text": "Creating unsafe working conditions when reasonable safety measures could have been taken."
+    },
+    {
+      "id": "life_worker_rights_60",
+      "type": "commonMistake",
+      "text": "Humiliating employees through harshness, threats, or unjust accusations."
+    },
+    {
+      "id": "life_worker_rights_61",
+      "type": "commonMistake",
+      "text": "On the employee's side—demanding something that is not provided by the agreement or the law."
+    },
+    {
+      "id": "life_worker_rights_62",
+      "type": "commonMistake",
+      "text": "On the employee's side—using discussions about rights as an excuse for neglecting personal obligations."
+    },
+    {
+      "id": "life_worker_rights_63",
+      "type": "commonMistake",
+      "text": "Making definitive religious or legal rulings independently regarding complex employment matters."
+    },
+    {
+      "id": "life_worker_rights_64",
+      "type": "section",
+      "title": "Self-assessment"
+    },
+    {
+      "id": "life_worker_rights_65",
+      "type": "mainText",
+      "text": "Reflect on the following questions."
+    },
+    {
+      "id": "life_worker_rights_66",
+      "type": "mainText",
+      "text": "Do I respect the rights of others as I would like my own rights to be respected?"
+    },
+    {
+      "id": "life_worker_rights_67",
+      "type": "mainText",
+      "text": "Do I fulfill my agreements honestly?"
+    },
+    {
+      "id": "life_worker_rights_68",
+      "type": "mainText",
+      "text": "Do I violate another person's dignity through my words or actions?"
+    },
+    {
+      "id": "life_worker_rights_69",
+      "type": "mainText",
+      "text": "Do I strive to resolve disputes calmly and fairly?"
+    },
+    {
+      "id": "life_worker_rights_70",
+      "type": "mainText",
+      "text": "Am I able to admit my own mistakes?"
+    },
+    {
+      "id": "life_worker_rights_71",
+      "type": "mainText",
+      "text": "Do I seek guidance from knowledgeable people when complex employment issues arise?"
+    },
+    {
+      "id": "life_worker_rights_72",
+      "type": "section",
+      "title": "Practice for the week"
+    },
+    {
+      "id": "life_worker_rights_73",
+      "type": "practice",
+      "title": "Practice for the week",
+      "text": "Throughout this week, try to do the following:",
+      "items": [
+        "Read your employment agreement carefully once again.",
+        "Check whether the agreed working conditions and payment terms are being observed.",
+        "If there is an unresolved issue, discuss it calmly and respectfully.",
+        "Thank someone who honestly respects your rights.",
+        "If you have violated someone's employment rights, try to correct the situation as soon as possible.",
+        "Ask Allah to grant you justice, honesty, wisdom, and barakah in your work."
+      ]
+    },
+    {
+      "id": "life_worker_rights_74",
+      "type": "section",
+      "title": "Summary"
+    },
+    {
+      "id": "life_worker_rights_75",
+      "type": "summary",
+      "title": "Summary",
+      "text": "Remember:",
+      "items": [
+        "Employee rights are part of the trust before Allah.",
+        "Honoring agreements, paying wages on time, respecting human dignity, providing reasonably safe working conditions, allowing proper rest, and observing other lawful rights are all requirements of justice.",
+        "Protecting employees' rights does not conflict with conscientious work; rather, it strengthens trust between people.",
+        "Both employers and employees are obligated to strive for honesty, mutual respect, and faithfulness to their agreements.",
+        "Complex matters relating to working hours, wages, rest periods, workplace safety, compensation, dismissal, financial liability, and labour law require consultation with a trustworthy and knowledgeable scholar as well as an appropriately qualified labour law specialist."
+      ]
+    }
+  ]
+}

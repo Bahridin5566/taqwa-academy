@@ -1,0 +1,615 @@
+{
+  "lessonId": "topic_faith_last_day",
+  "title": "Belief in the Last Day",
+  "subtitle": "Belief in the Last Day is one of the six pillars of iman: conviction in resurrection, just accountability, and eternal life after death.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Az-Zalzalah 99:7-8; Al-Ankabut 29:57; Al-Hajj 22:7",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Sunan at-Tirmidhi; Sunan an-Nasa'i",
+      "reference": "Muslim 8; Al-Bukhari 6018; Muslim 47; Al-Bukhari 6416; At-Tirmidhi 2307; An-Nasa'i 1824",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; al-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_last_day_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "faith_last_day_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "faith_last_day_why_2",
+      "type": "introduction",
+      "text": "The first person believes in Allah, performs the prayers, and considers himself a Muslim."
+    },
+    {
+      "id": "faith_last_day_why_3",
+      "type": "introduction",
+      "text": "However, he rarely thinks about the Last Day."
+    },
+    {
+      "id": "faith_last_day_why_4",
+      "type": "introduction",
+      "text": "He lives as though this worldly life is all that exists."
+    },
+    {
+      "id": "faith_last_day_why_5",
+      "type": "introduction",
+      "text": "As a result, he becomes overly concerned with wealth, status, people's opinions, and worldly success."
+    },
+    {
+      "id": "faith_last_day_why_6",
+      "type": "introduction",
+      "text": "When he is offered an opportunity to gain something through sin, he readily accepts it."
+    },
+    {
+      "id": "faith_last_day_why_7",
+      "type": "introduction",
+      "text": "When he experiences injustice, he believes that true justice will never come."
+    },
+    {
+      "id": "faith_last_day_why_8",
+      "type": "introduction",
+      "text": "Gradually, love for this world begins to dominate his heart."
+    },
+    {
+      "id": "faith_last_day_why_9",
+      "type": "introduction",
+      "text": "The second person also worships Allah."
+    },
+    {
+      "id": "faith_last_day_why_10",
+      "type": "introduction",
+      "text": "But he firmly believes in the Last Day."
+    },
+    {
+      "id": "faith_last_day_why_11",
+      "type": "introduction",
+      "text": "He knows that eternal life begins after death."
+    },
+    {
+      "id": "faith_last_day_why_12",
+      "type": "introduction",
+      "text": "He remembers that every human being will be resurrected."
+    },
+    {
+      "id": "faith_last_day_why_13",
+      "type": "introduction",
+      "text": "Every word, every deed, and every intention will be presented before Allah."
+    },
+    {
+      "id": "faith_last_day_why_14",
+      "type": "introduction",
+      "text": "He knows that no one will escape Allah's perfect justice."
+    },
+    {
+      "id": "faith_last_day_why_15",
+      "type": "introduction",
+      "text": "Whenever he has the opportunity to obtain something unlawful, he remembers his meeting with Allah."
+    },
+    {
+      "id": "faith_last_day_why_16",
+      "type": "introduction",
+      "text": "When he faces hardship, he hopes for the reward of the Hereafter."
+    },
+    {
+      "id": "faith_last_day_why_17",
+      "type": "introduction",
+      "text": "Whenever he performs a good deed, he does it solely to seek Allah's pleasure, not the praise of people."
+    },
+    {
+      "id": "faith_last_day_why_18",
+      "type": "introduction",
+      "text": "Over time, his heart becomes more peaceful, his patience becomes stronger, and his desire to perform righteous deeds increases."
+    },
+    {
+      "id": "faith_last_day_why_19",
+      "type": "introduction",
+      "text": "Which of these two people will make wiser decisions?"
+    },
+    {
+      "id": "faith_last_day_why_20",
+      "type": "introduction",
+      "text": "Whose faith will become stronger?"
+    },
+    {
+      "id": "faith_last_day_why_21",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "faith_last_day_why_22",
+      "type": "introduction",
+      "text": "Belief in the Last Day is one of the six pillars of Iman. It teaches a believer to view life through the perspective of eternity rather than through the temporary attractions of this world."
+    },
+    {
+      "id": "faith_last_day_why_23",
+      "type": "introduction",
+      "text": "Allah did not create this world as mankind's permanent home."
+    },
+    {
+      "id": "faith_last_day_why_24",
+      "type": "introduction",
+      "text": "This worldly life is a test."
+    },
+    {
+      "id": "faith_last_day_why_25",
+      "type": "introduction",
+      "text": "After it comes death, resurrection, judgment, accountability, Paradise, or Hell."
+    },
+    {
+      "id": "faith_last_day_why_26",
+      "type": "introduction",
+      "text": "Every person will see the results of their own deeds."
+    },
+    {
+      "id": "faith_last_day_why_27",
+      "type": "introduction",
+      "text": "No good deed will ever be forgotten."
+    },
+    {
+      "id": "faith_last_day_why_28",
+      "type": "introduction",
+      "text": "No injustice will remain without judgment."
+    },
+    {
+      "id": "faith_last_day_why_29",
+      "type": "introduction",
+      "text": "Every Prophet warned his people about the Last Day."
+    },
+    {
+      "id": "faith_last_day_why_30",
+      "type": "introduction",
+      "text": "They reminded people that real life begins after death and that every human being will certainly meet their Lord."
+    },
+    {
+      "id": "faith_last_day_why_31",
+      "type": "introduction",
+      "text": "The Messenger of Allah ﷺ spoke about this subject more than anyone else."
+    },
+    {
+      "id": "faith_last_day_why_32",
+      "type": "introduction",
+      "text": "He described the events of the Day of Judgment, encouraged people to prepare for it, and explained that belief in the Hereafter makes a person sincere, patient, and mindful of Allah."
+    },
+    {
+      "id": "faith_last_day_why_33",
+      "type": "introduction",
+      "text": "Therefore, Islam nurtures believers who live with constant awareness of their meeting with Allah and prepare for that day through righteous deeds."
+    },
+    {
+      "id": "faith_last_day_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why belief in the Last Day is an essential part of Iman;",
+        "what awaits every person after death;",
+        "what the Qur'an and the Sunnah teach about the Day of Judgment;",
+        "why remembering the Hereafter transforms a person's behavior;",
+        "how to prepare for meeting Allah."
+      ]
+    },
+    {
+      "id": "faith_last_day_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "faith_last_day_main_1",
+      "type": "mainText",
+      "text": "Belief in the Last Day is the firm conviction that after death Allah will resurrect all people, judge them with perfect justice, reward the righteous with Paradise, punish the disbelievers and those whom He wills to punish with Hell, and that this worldly life is only preparation for eternal life."
+    },
+    {
+      "id": "faith_last_day_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "faith_last_day_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Whoever does an atom's weight of good will see it. And whoever does an atom's weight of evil will see it.\"\nSurah Az-Zalzalah, 99:7–8."
+    },
+    {
+      "id": "faith_last_day_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nNot a single deed will ever be lost. Allah will recompense every person with absolute justice."
+    },
+    {
+      "id": "faith_last_day_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Every soul will taste death. Then to Us you will be returned.\"\nSurah Al-Ankabut, 29:57."
+    },
+    {
+      "id": "faith_last_day_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nDeath is inevitable for every human being, and afterward everyone will return to Allah."
+    },
+    {
+      "id": "faith_last_day_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, the Hour is certainly coming—there is no doubt about it—and Allah will resurrect all those who are in the graves.\"\nSurah Al-Hajj, 22:7."
+    },
+    {
+      "id": "faith_last_day_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe coming of the Day of Judgment and the resurrection of all people are absolute and undeniable realities."
+    },
+    {
+      "id": "faith_last_day_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "faith_last_day_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Umar ibn Al-Khattab رضي الله عنه\nIn the famous Hadith of Jibril, the Messenger of Allah ﷺ said:\n\"Iman is to believe in Allah, His angels, His Books, His Messengers, the Last Day, and divine decree, both its good and its difficult aspects.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 8."
+    },
+    {
+      "id": "faith_last_day_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nBelief in the Last Day is one of the six essential pillars of Iman."
+    },
+    {
+      "id": "faith_last_day_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Whoever believes in Allah and the Last Day should speak good or remain silent...\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6018.\nImam Muslim, Sahih, Hadith No. 47."
+    },
+    {
+      "id": "faith_last_day_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nTrue belief in the Last Day is reflected in a person's actions, speech, and treatment of others."
+    },
+    {
+      "id": "faith_last_day_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "faith_last_day_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Umar رضي الله عنه\nHe said:\n\"When evening comes, do not expect to live until the morning. When morning comes, do not expect to live until the evening. Take advantage of your health before sickness and your life before death.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6416."
+    },
+    {
+      "id": "faith_last_day_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this narration?\n\nThe Companions constantly remembered death and the Hereafter. They did not delay repentance or righteous deeds because they knew that meeting Allah could come at any moment."
+    },
+    {
+      "id": "faith_last_day_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Remember often the destroyer of pleasures: death.\"\nNarrated by:\nImam At-Tirmidhi, Sunan, Hadith No. 2307.\nImam An-Nasa'i, Sunan, Hadith No. 1824.\nThis hadith has been authenticated by a number of scholars."
+    },
+    {
+      "id": "faith_last_day_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe Companions frequently reflected on death. This did not make them pessimistic. Rather, remembering death encouraged them to value their time, hasten toward righteous deeds, and stay away from sins."
+    },
+    {
+      "id": "faith_last_day_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "faith_last_day_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "faith_last_day_scholars_2",
+      "type": "quote",
+      "text": "\"The heart comes alive through constant remembrance of the Hereafter, and it dies through excessive attachment to this world.\""
+    },
+    {
+      "id": "faith_last_day_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Al-Fawa'id.*"
+    },
+    {
+      "id": "faith_last_day_scholars_4",
+      "type": "mainText",
+      "text": "These words remind us that remembering the Hereafter purifies the heart and helps a person establish the correct priorities in life."
+    },
+    {
+      "id": "faith_last_day_scholars_5",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "faith_last_day_scholars_6",
+      "type": "quote",
+      "text": "\"Reflecting upon death and what comes after it is among the greatest causes of rectifying the heart.\""
+    },
+    {
+      "id": "faith_last_day_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim.*"
+    },
+    {
+      "id": "faith_last_day_scholars_8",
+      "type": "mainText",
+      "text": "These words show that belief in the Last Day is not meant to fill a person with fear alone, but to inspire personal growth and righteousness."
+    },
+    {
+      "id": "faith_last_day_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "faith_last_day_simple_1",
+      "type": "mainText",
+      "text": "The Last Day is the day on which the existence of this world will come to an end."
+    },
+    {
+      "id": "faith_last_day_simple_2",
+      "type": "mainText",
+      "text": "By Allah's command, every human being will be resurrected after death."
+    },
+    {
+      "id": "faith_last_day_simple_3",
+      "type": "mainText",
+      "text": "All people will be gathered before their Lord for the Great Judgment."
+    },
+    {
+      "id": "faith_last_day_simple_4",
+      "type": "mainText",
+      "text": "Every person will receive the record of their deeds."
+    },
+    {
+      "id": "faith_last_day_simple_5",
+      "type": "mainText",
+      "text": "All deeds will be weighed."
+    },
+    {
+      "id": "faith_last_day_simple_6",
+      "type": "mainText",
+      "text": "No one will be wronged even by the weight of the smallest particle."
+    },
+    {
+      "id": "faith_last_day_simple_7",
+      "type": "mainText",
+      "text": "After the judgment, people will enter either Paradise or Hell according to Allah's perfect justice and mercy."
+    },
+    {
+      "id": "faith_last_day_simple_8",
+      "type": "mainText",
+      "text": "A Muslim believes in everything authentically reported in the Qur'an and the Sunnah concerning the Last Day."
+    },
+    {
+      "id": "faith_last_day_simple_9",
+      "type": "mainText",
+      "text": "This includes belief in:"
+    },
+    {
+      "id": "faith_last_day_simple_10",
+      "type": "mainText",
+      "text": "death;"
+    },
+    {
+      "id": "faith_last_day_simple_11",
+      "type": "mainText",
+      "text": "the life of Barzakh;"
+    },
+    {
+      "id": "faith_last_day_simple_12",
+      "type": "mainText",
+      "text": "resurrection;"
+    },
+    {
+      "id": "faith_last_day_simple_13",
+      "type": "mainText",
+      "text": "the gathering before judgment;"
+    },
+    {
+      "id": "faith_last_day_simple_14",
+      "type": "mainText",
+      "text": "accountability for deeds;"
+    },
+    {
+      "id": "faith_last_day_simple_15",
+      "type": "mainText",
+      "text": "the Scales (Mizan);"
+    },
+    {
+      "id": "faith_last_day_simple_16",
+      "type": "mainText",
+      "text": "the Bridge (Sirat);"
+    },
+    {
+      "id": "faith_last_day_simple_17",
+      "type": "mainText",
+      "text": "Paradise;"
+    },
+    {
+      "id": "faith_last_day_simple_18",
+      "type": "mainText",
+      "text": "Hell."
+    },
+    {
+      "id": "faith_last_day_simple_19",
+      "type": "mainText",
+      "text": "Remembering these realities encourages every believer to:"
+    },
+    {
+      "id": "faith_last_day_simple_20",
+      "type": "mainText",
+      "text": "repent more frequently;"
+    },
+    {
+      "id": "faith_last_day_simple_21",
+      "type": "mainText",
+      "text": "increase righteous deeds;"
+    },
+    {
+      "id": "faith_last_day_simple_22",
+      "type": "mainText",
+      "text": "remain patient during trials;"
+    },
+    {
+      "id": "faith_last_day_simple_23",
+      "type": "mainText",
+      "text": "avoid sins;"
+    },
+    {
+      "id": "faith_last_day_simple_24",
+      "type": "mainText",
+      "text": "remember that the true and everlasting life is the life after death."
+    },
+    {
+      "id": "faith_last_day_simple_25",
+      "type": "mainText",
+      "text": "Imagine a student who knows the exact date of the final examination."
+    },
+    {
+      "id": "faith_last_day_simple_26",
+      "type": "mainText",
+      "text": "That student understands that one day they will be tested on everything they have learned."
+    },
+    {
+      "id": "faith_last_day_simple_27",
+      "type": "mainText",
+      "text": "Therefore, they prepare in advance and do not waste their time."
+    },
+    {
+      "id": "faith_last_day_simple_28",
+      "type": "mainText",
+      "text": "But if another student thinks only about entertainment and forgets about the examination, that student will not be prepared when the day arrives."
+    },
+    {
+      "id": "faith_last_day_simple_29",
+      "type": "mainText",
+      "text": "Worldly life is similar."
+    },
+    {
+      "id": "faith_last_day_simple_30",
+      "type": "mainText",
+      "text": "The Day of Judgment will certainly come."
+    },
+    {
+      "id": "faith_last_day_simple_31",
+      "type": "mainText",
+      "text": "Every person will stand before Allah and answer for every word, every action, and every intention."
+    },
+    {
+      "id": "faith_last_day_simple_32",
+      "type": "mainText",
+      "text": "Therefore, a wise person begins preparing for that meeting today."
+    },
+    {
+      "id": "faith_last_day_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "faith_last_day_life_examples",
+      "type": "list",
+      "items": [
+        "That student understands that one day they will be tested on everything they have learned.",
+        "Therefore, they prepare in advance and do not waste their time.",
+        "But if another student thinks only about entertainment and forgets about the examination, that student will not be prepared when the day arrives."
+      ]
+    },
+    {
+      "id": "faith_last_day_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "faith_last_day_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"It is better not to think about the Last Day so that we will not feel afraid.\" Belief in the Last Day was not given to remove hope. It helps people live consciously, avoid sins, and strive for the pleasure of Allah."
+    },
+    {
+      "id": "faith_last_day_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"The important thing is to enjoy this life. I can think about the Hereafter later.\" This worldly life is temporary. Preparation for eternal life must begin today."
+    },
+    {
+      "id": "faith_last_day_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"My small sins are insignificant.\" Allah has informed us that every person will see even the smallest good and the smallest evil. Therefore, neither good deeds nor sins should ever be considered insignificant."
+    },
+    {
+      "id": "faith_last_day_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"If someone is wealthy or successful in this world, Allah must certainly be pleased with them.\" Worldly success is not proof of Allah's pleasure. True success is determined by a person's faith and their final outcome in the Hereafter."
+    },
+    {
+      "id": "faith_last_day_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "faith_last_day_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I frequently remember my meeting with Allah?",
+        "Does my belief in the Last Day prevent me from committing sins?",
+        "Am I using my time to perform righteous deeds?",
+        "If I were to meet my Lord today, would I be prepared?",
+        "What would change in my life if I constantly remembered the Last Day?"
+      ]
+    },
+    {
+      "id": "faith_last_day_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "faith_last_day_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Before going to sleep, remember the good deeds you performed today and the mistakes for which you should seek Allah's forgiveness.",
+        "Perform at least one righteous deed that no one knows about except Allah.",
+        "Every evening, record in the app one action that brought you closer to the Hereafter and one sin that you avoided because you remembered your meeting with Allah."
+      ]
+    },
+    {
+      "id": "faith_last_day_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "faith_last_day_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Belief in the Last Day is one of the six pillars of Iman.",
+        "After death, every person will experience Barzakh, resurrection, accountability, judgment, Paradise, or Hell.",
+        "No good deed or evil deed will go without recompense.",
+        "Every Prophet warned their people about the Last Day and called them to prepare for it.",
+        "True belief in the Hereafter is reflected in a person's speech, actions, and choices.",
+        "The more a believer remembers meeting Allah, prepares for the Day of Judgment, increases righteous deeds, abandons sins, and lives for the eternal life to come, the stronger that believer's Iman becomes, the purer the heart becomes, and the closer that believer comes to the mercy and pleasure of Almighty Allah."
+      ]
+    }
+  ]
+}

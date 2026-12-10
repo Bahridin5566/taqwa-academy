@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_rest",
+  "title": "Dam olish",
+  "subtitle": "To‘g‘ri dam olish ibodatda, ishda, o‘qishda va oilaviy hayotda uzoqroq barqaror bo‘lishga yordam beradi, shuningdek ortiqcha charchash va ruhiy holdan toyish xavfini kamaytiradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_rest_1",
+      "type": "section",
+      "title": "Dam olish"
+    },
+    {
+      "id": "life_rest_2",
+      "type": "mainText",
+      "text": "Ba'zilar dam olishni vaqtni behuda sarflash deb hisoblaydilar va o‘zlarini holdan toyguncha charchatadilar. Boshqalar esa dam olishni cheksiz bekorchilikka aylantirib, o‘z vazifalarini unutadilar. Islom boshqa yo‘lni o‘rgatadi: halol dam olish Allohga ibodat qilish, mehnat, oila va boshqa foydali mas’uliyatlarni bajarish uchun kuchni tiklashga yordam beradi. Shu bilan birga, dam olish bekorchilik yoki zararli ko‘ngilochar mashg‘ulotlarga bahona bo‘lmasligi kerak. Shuningdek, salomatlik holati va ortiqcha charchash alomatlarini ham inobatga olish lozim."
+    },
+    {
+      "id": "life_rest_3",
+      "type": "mainText",
+      "text": "Yechim shundan iboratki, halol doirada dam olish, kuchni tiklash va keyin Allohga shukr qilgan holda o‘z vazifalariga qaytish kerak."
+    },
+    {
+      "id": "life_rest_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_rest_5",
+      "type": "introduction",
+      "text": "To‘g‘ri dam olish ibodatda, ishda, o‘qishda va oilaviy hayotda uzoqroq barqaror bo‘lishga yordam beradi, shuningdek ortiqcha charchash va ruhiy holdan toyish xavfini kamaytiradi."
+    },
+    {
+      "id": "life_rest_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_rest_7",
+      "type": "mainText",
+      "text": "Mo‘min bekorchilik uchun emas, balki Allohga yaxshiroq ibodat qilish va o‘z vazifalarini vijdonan bajarish uchun dam oladi."
+    },
+    {
+      "id": "life_rest_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_rest_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«U sizlar uchun kechani libos, uyquni orom, kunduzni esa faoliyat vaqti qildi.»\n«Al-Furqon» surasi, 25:47.",
+      "_closed": true
+    },
+    {
+      "id": "life_rest_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Bas, bo‘shaganingdan so‘ng yana mehnat qil.»\n«Ash-Sharh» surasi, 94:7.",
+      "_closed": true
+    },
+    {
+      "id": "life_rest_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...o‘z qo‘llaringiz bilan o‘zingizni halokatga tashlamang...»\n«Al-Baqara» surasi, 2:195.",
+      "_closed": true
+    },
+    {
+      "id": "life_rest_12",
+      "type": "mainText",
+      "text": "Bu oyatlar dam olishning Allohning ne’mati ekanini, foydali mehnat zarurligini va o‘ziga zarar yetkazish taqiqlanganini eslatadi."
+    },
+    {
+      "id": "life_rest_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_rest_14",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Amr رضي الله عنهما rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Albatta, Parvardigoringning senda haqqi bor, nafsingning senda haqqi bor va oilangning ham senda haqqi bor. Bas, har bir haq egasining haqqini ado et.»\nSahih al-Buxoriy (5199).",
+      "_closed": true
+    },
+    {
+      "id": "life_rest_15",
+      "type": "hadithEvidence",
+      "text": "Oisha رضي الله عنها rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Allohga eng sevimli amallar oz bo‘lsa ham, doimiy bajariladigan amallardir.»\nSahih al-Buxoriy (6464); Sahih Muslim (783).",
+      "_closed": true
+    },
+    {
+      "id": "life_rest_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_rest_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari ibodatda doimiy bo‘lishga intilganlar, ammo o‘zlarini zaruratsiz holdan toydirishni to‘g‘ri deb bilmaganlar. Ular insonning kuchi cheklanganini va undan oqilona foydalanish kerakligini tushunganlar."
+    },
+    {
+      "id": "life_rest_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_rest_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy Parvardigorning, nafsning va oilaning haqlari haqidagi hadisni sharhlar ekan, turli mas’uliyatlar o‘rtasida adolatni saqlash zarurligini tushuntirgan. Ibn Hajar al-Asqaloniy esa Allohga eng sevimli amallar haqidagi hadisni sharhlar ekan, ortiqcha zo‘riqishsiz doimiy bo‘lishning fazilatini ta’kidlagan. Qarang: «Sharh Sahih Muslim»; «Fath al-Bari», 6464-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_rest_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_rest_21",
+      "type": "mainText",
+      "text": "Halol dam olish mas’uliyatdan voz kechish emas, balki kuchni tiklashdir. Sayr qilish, oila bilan vaqt o‘tkazish, foydali mashg‘ulot, yetarli uyqu va xotirjam dam olish insonga farz vazifalarni bajarish uchun kuchni saqlashga yordam beradi. Agar charchoq doimiy bo‘lib qolsa, ruhiy holdan toyish alomatlari paydo bo‘lsa yoki salomatlik yomonlashsa, shifokorga yoki tegishli mutaxassisga murojaat qilish lozim."
+    },
+    {
+      "id": "life_rest_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_rest_23",
+      "type": "mainText",
+      "text": "Og‘ir ish kunidan keyin inson oilasi bilan dam oladi, so‘ng namozni o‘z vaqtida ado etadi. Talaba mashg‘ulotlar orasida qisqa tanaffus qiladi, shunda o‘qishni yanada samarali davom ettiradi. Ota-onalar uy ishlarini shunday taqsimlaydilarki, har birida kuchini tiklash uchun vaqt qoladi."
+    },
+    {
+      "id": "life_rest_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_rest_25",
+      "type": "commonMistake",
+      "text": "Har qanday dam olishni dangasalik deb hisoblash."
+    },
+    {
+      "id": "life_rest_26",
+      "type": "commonMistake",
+      "text": "Dam olishni cheksiz bekorchilikka aylantirish."
+    },
+    {
+      "id": "life_rest_27",
+      "type": "commonMistake",
+      "text": "Bo‘sh vaqtni zararli yoki harom ko‘ngilochar mashg‘ulotlarga sarflash."
+    },
+    {
+      "id": "life_rest_28",
+      "type": "commonMistake",
+      "text": "Ortiqcha charchash va ruhiy holdan toyish alomatlarini e’tiborsiz qoldirish."
+    },
+    {
+      "id": "life_rest_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_rest_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_rest_31",
+      "type": "section",
+      "title": "Dam olishim vazifalarimni yaxshiroq bajarishga yordam beryaptimi?"
+    },
+    {
+      "id": "life_rest_32",
+      "type": "section",
+      "title": "Dam olish men uchun bekorchilikka bahona bo‘lib qolmayaptimi?"
+    },
+    {
+      "id": "life_rest_33",
+      "type": "section",
+      "title": "Salomatligim va kuchimni tiklashga yetarlicha e’tibor beryapmanmi?"
+    },
+    {
+      "id": "life_rest_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_rest_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Har kuni halol dam olish uchun oqilona vaqt ajrating.",
+        "Dam olishni farz vazifalarga xalaqit bermaydigan tarzda rejalashtiring.",
+        "Bo‘sh vaqtingizning bir qismini oila bilan yoki foydali mashg‘ulotda o‘tkazing.",
+        "Agar uzoq davom etayotgan charchoqni his qilsangiz, kuchingizni tiklashga e’tibor bering va zarurat tug‘ilganda shifokorga murojaat qiling."
+      ]
+    },
+    {
+      "id": "life_rest_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_rest_37",
+      "type": "mainText",
+      "text": "Islomda dam olish Allohga ibodat qilish va mas’uliyatlarni bajarish uchun kuchni tiklashning halol vositasidir. Mo‘min ham bekorchilikdan, ham ortiqcha holdan toydirishdan saqlanadi, salomatligini asraydi, bo‘sh vaqtidan foydali foydalanadi va yaxshi amallarda doimiy bo‘lishga intiladi."
+    }
+  ]
+}

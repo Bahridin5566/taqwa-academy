@@ -1,0 +1,615 @@
+{
+  "lessonId": "topic_character_listening",
+  "title": "Tinglashni bilish",
+  "subtitle": "Tinglashni bilish — boshqa insonning so‘zlarini diqqat, sabr va hurmat bilan tinglash qobiliyatidir; mo‘min gapirishdan oldin tinglashni biladi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Az-Zumar 39:17-18; Al-A'raf 7:204; Al-Isra 17:36",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6018, 3035; Muslim 47, 2475",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; ash-Shafii",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "listening_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "listening_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "listening_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam gapirishni yaxshi ko‘radi."
+    },
+    {
+      "id": "listening_why_3",
+      "type": "introduction",
+      "text": "Kimdir fikrini ayta boshlashi bilan u deyarli darhol uning so‘zini bo‘ladi."
+    },
+    {
+      "id": "listening_why_4",
+      "type": "introduction",
+      "text": "U oldindan suhbatdoshining nima demoqchi ekanini bilaman deb o‘ylaydi."
+    },
+    {
+      "id": "listening_why_5",
+      "type": "introduction",
+      "text": "Boshqa odam gapirayotgan paytda u tinglamaydi, balki faqat nima deb javob berishini o‘ylaydi."
+    },
+    {
+      "id": "listening_why_6",
+      "type": "introduction",
+      "text": "Agar suhbat cho‘zilsa, sabri tugaydi."
+    },
+    {
+      "id": "listening_why_7",
+      "type": "introduction",
+      "text": "Natijada odamlar o‘zlarini tushunishmayotganini va hurmat qilinmayotganini his qiladilar."
+    },
+    {
+      "id": "listening_why_8",
+      "type": "introduction",
+      "text": "Shu sababli ular asta-sekin unga o‘z fikrlari va muammolarini kamroq ayta boshlaydilar."
+    },
+    {
+      "id": "listening_why_9",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham yaxshi gapira oladi."
+    },
+    {
+      "id": "listening_why_10",
+      "type": "introduction",
+      "text": "Ammo u, avvalo, tinglashni biladi."
+    },
+    {
+      "id": "listening_why_11",
+      "type": "introduction",
+      "text": "U suhbatdoshiga diqqat bilan qaraydi, uning so‘zini bo‘lmaydi, aytilayotgan gapning ma'nosini tushunishga harakat qiladi va shundan keyingina javob beradi."
+    },
+    {
+      "id": "listening_why_12",
+      "type": "introduction",
+      "text": "Agar biror narsani tushunmasa, xotirjam tarzda aniqlashtiruvchi savollar beradi."
+    },
+    {
+      "id": "listening_why_13",
+      "type": "introduction",
+      "text": "U shoshilib hukm chiqarmaydi va tez xulosa qilmaydi."
+    },
+    {
+      "id": "listening_why_14",
+      "type": "introduction",
+      "text": "U bilan suhbatlashgandan keyin odamlar o‘zlarini chin dildan tinglanganini his qiladilar."
+    },
+    {
+      "id": "listening_why_15",
+      "type": "introduction",
+      "text": "Qaysi biri ko‘proq hurmat qilinadi?"
+    },
+    {
+      "id": "listening_why_16",
+      "type": "introduction",
+      "text": "Odamlar o‘z fikrlari va muammolarini qaysi biriga ko‘proq ishonib aytadilar?"
+    },
+    {
+      "id": "listening_why_17",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "listening_why_18",
+      "type": "introduction",
+      "text": "Aynan tinglashni bilish donolik, yetuklik va go‘zal Islomiy axloqning muhim belgilaridan biridir."
+    },
+    {
+      "id": "listening_why_19",
+      "type": "introduction",
+      "text": "Bu insonlarga yaxshiroq tushunishga, nizolarning oldini olishga, to‘g‘ri qarorlar qabul qilishga va yaxshi munosabatlarni saqlashga yordam beradi."
+    },
+    {
+      "id": "listening_why_20",
+      "type": "introduction",
+      "text": "Tinglashni bilmaslik esa buning aksini qiladi."
+    },
+    {
+      "id": "listening_why_21",
+      "type": "introduction",
+      "text": "U tushunmovchilik, ranjish, shoshqaloq xulosalar va keraksiz bahslarni keltirib chiqaradi."
+    },
+    {
+      "id": "listening_why_22",
+      "type": "introduction",
+      "text": "Ko‘pincha odamlar turli fikrda bo‘lganlari uchun emas, balki hech kim boshqasini chin dildan tinglashni istamagani uchun janjallashadilar."
+    },
+    {
+      "id": "listening_why_23",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar juda yaxshi tinglovchilar bo‘lganlar."
+    },
+    {
+      "id": "listening_why_24",
+      "type": "introduction",
+      "text": "Ular hatto xato qilayotgan yoki yoqimsiz gaplarni aytayotgan odamlarni ham diqqat bilan tinglaganlar."
+    },
+    {
+      "id": "listening_why_25",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol ko‘ringan."
+    },
+    {
+      "id": "listening_why_26",
+      "type": "introduction",
+      "text": "U zot odamlarni diqqat bilan tinglar, ularni kamsitmas, zarurat bo‘lmasa so‘zlarini bo‘lmas va aytilgan gapni to‘liq tushunganlaridan keyingina javob berardilar."
+    },
+    {
+      "id": "listening_why_27",
+      "type": "introduction",
+      "text": "Shuning uchun odamlar u zotga chuqur hurmat va ishonch bilan qaraganlar."
+    },
+    {
+      "id": "listening_why_28",
+      "type": "introduction",
+      "text": "Islom insonni nafaqat chiroyli gapirishga, balki diqqat bilan tinglashga ham tarbiyalaydi."
+    },
+    {
+      "id": "listening_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun tinglashni bilish mo‘minning muhim fazilatlaridan biri ekanini;",
+        "Qur'on va Sunnat boshqalarning so‘zlarini diqqat bilan tinglashni qanday o‘rgatishini;",
+        "qaysi xatolar insonning yaxshi tinglovchi bo‘lishiga to‘sqinlik qilishini;",
+        "nima uchun diqqat bilan tinglash munosabatlarni mustahkamlashini;",
+        "qanday qilib Allohning roziligiga olib boradigan va odamlarga foyda keltiradigan tarzda tinglashni o‘rganishni."
+      ]
+    },
+    {
+      "id": "listening_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "listening_main_1",
+      "type": "mainText",
+      "text": "Tinglashni bilish — bu boshqa insonning so‘zlarini diqqat, sabr va hurmat bilan tinglash hamda faqat javob tayyorlash emas, balki uning ma'nosini tushunishga intilishdir. Mo‘min gapirishdan oldin tinglashni biladi, chunki suhbatdoshga hurmat ko‘rsatish go‘zal axloqning bir qismidir."
+    },
+    {
+      "id": "listening_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "listening_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Mening bandalarimga xushxabar beringki, ular so‘zni diqqat bilan tinglaydilar va uning eng yaxshisiga ergashadilar. Aynan ularni Alloh hidoyat qilgan va aynan ular aql egalaridir.\"\n\"Az-Zumar\" surasi, 39:17–18."
+    },
+    {
+      "id": "listening_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh avval diqqat bilan tinglaydigan, keyin esa haqiqatga ergashadigan kishilarni maqtaydi. Bu aql va hidoyat belgisidir."
+    },
+    {
+      "id": "listening_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Qur'on tilovat qilinganda uni diqqat bilan tinglang va sukut saqlang, shoyad sizlarga rahm qilinsa.\"\n\"Al-A'rof\" surasi, 7:204."
+    },
+    {
+      "id": "listening_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nIslom, ayniqsa Allohning Kalomi tilovat qilinayotganda, tinglash odobini tarbiyalaydi. Diqqat bilan tinglash ham go‘zal tarbiyaning bir qismidir."
+    },
+    {
+      "id": "listening_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"O‘zing bilmagan narsaga ergashma. Albatta, quloq, ko‘z va qalb — bularning barchasi haqida so‘raladi.\"\n\"Al-Isro\" surasi, 17:36."
+    },
+    {
+      "id": "listening_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nEshitish ham mas'uliyatdir. Inson Alloh huzurida nimalarni tinglagani, qanday tinglagani va qanday xulosalar chiqargani haqida javob beradi."
+    },
+    {
+      "id": "listening_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "listening_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kim Allohga va Oxirat kuniga iymon keltirgan bo‘lsa, yaxshi gapirsin yoki sukut saqlasin.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", hadis №6018.\nImom Muslim, \"Sahih\", hadis №47."
+    },
+    {
+      "id": "listening_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nBu hadis nafaqat to‘g‘ri gapirishni, balki avval diqqat bilan tinglab, keyin foydali so‘zni aytishni ham o‘rgatadi."
+    },
+    {
+      "id": "listening_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Jarir ibn Abdulloh رضي الله عنه rivoyat qiladilar:\nU zot aytdilar:\n\"Islomni qabul qilganimdan beri Rasululloh ﷺ meni hech qachon huzurlariga kirishdan to‘smaganlar va qachon meni ko‘rsalar, tabassum bilan qarshi olganlar.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", hadis №3035.\nImom Muslim, \"Sahih\", hadis №2475."
+    },
+    {
+      "id": "listening_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nRasululloh ﷺ odamlarga doimo e'tibor va hurmat bilan munosabatda bo‘lganlar. Insonni tinglash, unga vaqt ajratish va samimiy qiziqish ko‘rsatish go‘zal Islomiy axloqning muhim qismidir."
+    },
+    {
+      "id": "listening_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "listening_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Gapirishdan oldin yaxshilab tinglang.\"\nManba:\nBu ma'no Islom axloqi va solih salaflarning nasihatlari haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "listening_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar diqqat bilan tinglash insonni xatolardan, adolatsizlikdan va o‘ylamasdan aytilgan so‘zlardan saqlashini yaxshi tushunganlar. Avval tinglab, keyin gapiradigan inson haqiqatga yaqinroq bo‘ladi."
+    },
+    {
+      "id": "listening_companion_2",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abu Tolib رضي الله عنه aytganlar:\n\"Agar senga ikkita quloq va bitta til berilgan bo‘lsa, demak, ko‘proq tinglashing, kamroq gapirishing kerak.\"\nManba:\nBu Ali رضي الله عنهning mashhur hikmatli so‘zlaridan bo‘lib, Islom hikmati va axloqi haqidagi kitoblarda keng keltirilgan."
+    },
+    {
+      "id": "listening_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar donolik diqqat bilan tinglashdan boshlanishini bilganlar. Inson gapirgandan ko‘ra tinglaganida ko‘proq o‘rganadi."
+    },
+    {
+      "id": "listening_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "listening_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "listening_scholars_2",
+      "type": "quote",
+      "text": "\"To‘g‘ri tushunish yaxshi tinglash orqali hosil bo‘ladi. Kim yaxshi tinglamasa, yaxshi ham tushunmaydi.\""
+    },
+    {
+      "id": "listening_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Al-Favoid\".*"
+    },
+    {
+      "id": "listening_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar diqqat bilan tinglash haqiqatni to‘g‘ri anglashning birinchi qadami ekanini ko‘rsatadi."
+    },
+    {
+      "id": "listening_scholars_5",
+      "type": "mainText",
+      "text": "Imom ash-Shofi'iy رحمه الله aytganlar:"
+    },
+    {
+      "id": "listening_scholars_6",
+      "type": "quote",
+      "text": "\"Men hech qachon biror kishi bilan haqiqat mening tilimdan yoki uning tilidan ayon bo‘lishini istamasdan bahslashmaganman.\""
+    },
+    {
+      "id": "listening_scholars_7",
+      "type": "mainText",
+      "text": "Bu so‘z Imom ash-Shofi'iyning hayoti va axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "listening_scholars_8",
+      "type": "mainText",
+      "text": "Bu bizga suhbat va munozaraning maqsadi o‘zini haq deb ko‘rsatish emas, balki haqiqatni topish ekanini eslatadi."
+    },
+    {
+      "id": "listening_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "listening_simple_1",
+      "type": "mainText",
+      "text": "Tinglashni bilish shunchaki boshqa odam gapirayotgan paytda jim turish emas."
+    },
+    {
+      "id": "listening_simple_2",
+      "type": "mainText",
+      "text": "Bu suhbatdoshning so‘zlariga ongli ravishda e'tibor berish, uning fikrini, his-tuyg‘ularini va niyatini tushunishga intilishdir."
+    },
+    {
+      "id": "listening_simple_3",
+      "type": "mainText",
+      "text": "Haqiqiy tinglovchi zaruratsiz boshqalarning so‘zini bo‘lmaydi."
+    },
+    {
+      "id": "listening_simple_4",
+      "type": "mainText",
+      "text": "U shoshilib xulosa chiqarmaydi."
+    },
+    {
+      "id": "listening_simple_5",
+      "type": "mainText",
+      "text": "U faqat boshqalarning xatolarini izlamaydi."
+    },
+    {
+      "id": "listening_simple_6",
+      "type": "mainText",
+      "text": "U insonni to‘liq tushunishga harakat qiladi."
+    },
+    {
+      "id": "listening_simple_7",
+      "type": "mainText",
+      "text": "Islomda tinglashni bilish donolik va go‘zal xulqning belgisi hisoblanadi."
+    },
+    {
+      "id": "listening_simple_8",
+      "type": "mainText",
+      "text": "Yaxshi tinglay oladigan inson kamroq xato qiladi, odamlarni yaxshiroq tushunadi va ko‘proq to‘g‘ri qarorlar qabul qiladi."
+    },
+    {
+      "id": "listening_simple_9",
+      "type": "mainText",
+      "text": "Tinglashni bilmaslik ko‘pincha boshqa xatolarga olib keladi:"
+    },
+    {
+      "id": "listening_simple_10",
+      "type": "mainText",
+      "text": "shoshqaloq xulosalar;"
+    },
+    {
+      "id": "listening_simple_11",
+      "type": "mainText",
+      "text": "adolatsiz ayblovlar;"
+    },
+    {
+      "id": "listening_simple_12",
+      "type": "mainText",
+      "text": "nizolar;"
+    },
+    {
+      "id": "listening_simple_13",
+      "type": "mainText",
+      "text": "kibr;"
+    },
+    {
+      "id": "listening_simple_14",
+      "type": "mainText",
+      "text": "e'tiborsizlik;"
+    },
+    {
+      "id": "listening_simple_15",
+      "type": "mainText",
+      "text": "o‘zaro tushunmovchilik;"
+    },
+    {
+      "id": "listening_simple_16",
+      "type": "mainText",
+      "text": "ishonchning yo‘qolishi."
+    },
+    {
+      "id": "listening_simple_17",
+      "type": "mainText",
+      "text": "Tinglashni bilmaslik quyidagicha namoyon bo‘lishi mumkin:"
+    },
+    {
+      "id": "listening_simple_18",
+      "type": "mainText",
+      "text": "suhbatdoshning so‘zini bo‘lish;"
+    },
+    {
+      "id": "listening_simple_19",
+      "type": "mainText",
+      "text": "gap tugamasdan javob berish;"
+    },
+    {
+      "id": "listening_simple_20",
+      "type": "mainText",
+      "text": "faqat o‘z javobini o‘ylash;"
+    },
+    {
+      "id": "listening_simple_21",
+      "type": "mainText",
+      "text": "suhbat paytida chalg‘ish;"
+    },
+    {
+      "id": "listening_simple_22",
+      "type": "mainText",
+      "text": "boshqalarning his-tuyg‘ularini e'tiborga olmaslik;"
+    },
+    {
+      "id": "listening_simple_23",
+      "type": "mainText",
+      "text": "faqat o‘z fikrini to‘g‘ri deb hisoblash."
+    },
+    {
+      "id": "listening_simple_24",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "listening_simple_25",
+      "type": "mainText",
+      "text": "diqqat bilan tinglaydi;"
+    },
+    {
+      "id": "listening_simple_26",
+      "type": "mainText",
+      "text": "zaruratsiz so‘zni bo‘lmaydi;"
+    },
+    {
+      "id": "listening_simple_27",
+      "type": "mainText",
+      "text": "sabr qiladi;"
+    },
+    {
+      "id": "listening_simple_28",
+      "type": "mainText",
+      "text": "aniqlashtiruvchi savollar beradi;"
+    },
+    {
+      "id": "listening_simple_29",
+      "type": "mainText",
+      "text": "insonni tushunishga harakat qiladi;"
+    },
+    {
+      "id": "listening_simple_30",
+      "type": "mainText",
+      "text": "suhbatdoshini to‘liq tinglaganidan keyingina javob beradi."
+    },
+    {
+      "id": "listening_simple_31",
+      "type": "mainText",
+      "text": "Yaxshi tinglovchi odamlarni yaxshiroq tushunadi."
+    },
+    {
+      "id": "listening_simple_32",
+      "type": "mainText",
+      "text": "Tinglashni bilmaydigan esa hatto aniq narsalarni ham noto‘g‘ri tushunishi mumkin."
+    },
+    {
+      "id": "listening_simple_33",
+      "type": "mainText",
+      "text": "Shifokorni tasavvur qiling."
+    },
+    {
+      "id": "listening_simple_34",
+      "type": "mainText",
+      "text": "Agar u bemorning shikoyatini tinglamasdan turib dori yozib bersa, tashxisda xato qilish ehtimoli juda katta bo‘ladi."
+    },
+    {
+      "id": "listening_simple_35",
+      "type": "mainText",
+      "text": "Ammo agar avval bemorni diqqat bilan tinglasa, kerakli savollarni bersa va shundan keyingina xulosa chiqarsa, davolash ancha to‘g‘ri bo‘ladi."
+    },
+    {
+      "id": "listening_simple_36",
+      "type": "mainText",
+      "text": "Oddiy hayotda ham xuddi shunday."
+    },
+    {
+      "id": "listening_simple_37",
+      "type": "mainText",
+      "text": "Diqqat bilan tinglaydigan inson odamlarni yaxshiroq tushunadi va kamroq xato qiladi."
+    },
+    {
+      "id": "listening_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "listening_life_examples",
+      "type": "list",
+      "items": [
+        "Agar u bemorning shikoyatini tinglamasdan turib dori yozib bersa, tashxisda xato qilish ehtimoli juda katta bo‘ladi.",
+        "Ammo agar avval bemorni diqqat bilan tinglasa, kerakli savollarni bersa va shundan keyingina xulosa chiqarsa, davolash ancha to‘g‘ri bo‘ladi.",
+        "Diqqat bilan tinglaydigan inson odamlarni yaxshiroq tushunadi va kamroq xato qiladi."
+      ]
+    },
+    {
+      "id": "listening_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "listening_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Men uning nima demoqchi ekanini allaqachon tushundim.\" Ko‘pincha inson aynan shoshilib xulosa qilgani uchun xato qiladi. Avval suhbatdoshning gapini oxirigacha tinglash kerak."
+    },
+    {
+      "id": "listening_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"U gapirayotganda men javobimni tayyorlayman.\" Agar inson faqat o‘z javobi haqida o‘ylasa, u aslida tinglamaydi. Natijada aytilgan gapning mazmuni tushunilmay qoladi."
+    },
+    {
+      "id": "listening_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Men yordam bermoqchi bo‘lganim uchun so‘zini bo‘laman.\" Hatto yaxshi niyat ham suhbatdoshning so‘zini bo‘lish odatini oqlamaydi. Avval insonga fikrini to‘liq bayon qilish imkonini berish kerak."
+    },
+    {
+      "id": "listening_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Men rozi bo‘lmagan fikrni tinglashning qiziq joyi yo‘q.\" Dono inson o‘zi rozi bo‘lmagan fikrni ham xotirjam tinglay oladi. Bu uni adolatsizlik va shoshqaloq xulosalardan saqlaydi."
+    },
+    {
+      "id": "listening_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "listening_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men odamlarni oxirigacha tinglaymanmi?",
+        "Zaruratsiz suhbatdoshimning so‘zini bo‘lmaymanmi?",
+        "Men insonni tushunishga harakat qilamanmi yoki faqat javobimni tayyorlaymanmi?",
+        "Biror narsani tushunmasam, aniqlashtiruvchi savollar beramanmi?",
+        "Men bilan suhbatlashgandan keyin odamlar o‘zlarini haqiqatan ham tinglangan deb his qiladilarmi?"
+      ]
+    },
+    {
+      "id": "listening_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "listening_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Hech bo‘lmaganda bitta suhbat davomida suhbatdoshingizning fikrini oxirigacha bo‘lmasdan tinglang.",
+        "Javob berishdan oldin, uning aytganlarini qisqacha o‘z so‘zlaringiz bilan takrorlang, shunda uni to‘g‘ri tushunganingizga ishonch hosil qilasiz.",
+        "Har kuni kechqurun ilovaga diqqat bilan tinglaganingiz tufayli xatodan saqlanganingiz, insonni yaxshiroq tushunganingiz yoki yaxshi munosabatni saqlab qolganingiz haqidagi bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "listening_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "listening_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Tinglashni bilish — bu boshqalarning so‘zlarini diqqat, sabr va hurmat bilan tinglash qobiliyatidir.",
+        "Islom avval tinglashni, tushunishni va shundan keyin gapirishni o‘rgatadi.",
+        "Diqqat bilan tinglash ishonchni mustahkamlaydi, to‘g‘ri qaror qabul qilishga yordam beradi va ko‘plab nizolarning oldini oladi.",
+        "Mo‘min zaruratsiz suhbatdoshining so‘zini bo‘lmaydi va o‘z fikrini aytishdan oldin uni tushunishga harakat qiladi.",
+        "Rasululloh ﷺ o‘z amallari bilan odamlarga hurmat, avvalo, ularni diqqat bilan tinglashdan boshlanishini ko‘rsatganlar.",
+        "Inson Allohning roziligi uchun sabrni, diqqatni va boshqalarning so‘zlariga hurmatni qanchalik rivojlantirsa, uning qarorlari shunchalik dono bo‘ladi, odamlar bilan munosabatlari mustahkamlanadi va u Parvardigorining rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

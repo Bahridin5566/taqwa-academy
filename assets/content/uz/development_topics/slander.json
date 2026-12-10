@@ -1,0 +1,550 @@
+{
+  "lessonId": "topic_character_slander",
+  "title": "Tuhmat",
+  "subtitle": "Tuhmat — asossiz ayblov yoki odam haqida yolg‘on ma'lumot tarqatish; mo‘min dalilsiz ayblamaydi va odamlarning obro‘sini asraydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Nur 24:4, 24:19; Al-Hujurat 49:6",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Sunan at-Tirmidhi",
+      "reference": "Al-Bukhari 6064; Muslim 2563; At-Tirmidhi 1931",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "slander_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "slander_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "slander_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri boshqalarni osongina ayblaydi."
+    },
+    {
+      "id": "slander_why_3",
+      "type": "introduction",
+      "text": "U yolg‘on mish-mishlarni tarqatadi, odamlarga ular qilmagan ishlarni nisbat beradi, tasdiqlanmagan voqealarni gapirib yuradi va buni oddiy suhbat deb hisoblaydi."
+    },
+    {
+      "id": "slander_why_4",
+      "type": "introduction",
+      "text": "U o‘z so‘zlari qanchalik katta zarar yetkazishi mumkinligi haqida kam o‘ylaydi."
+    },
+    {
+      "id": "slander_why_5",
+      "type": "introduction",
+      "text": "Bitta bo‘hton sababli inson o‘zining yaxshi nomini, ishini, do‘stlarini, oilasini yoki jamiyatdagi hurmatini yo‘qotishi mumkin."
+    },
+    {
+      "id": "slander_why_6",
+      "type": "introduction",
+      "text": "Ikkinchi inson esa har doim so‘zlariga ehtiyotkor bo‘ladi."
+    },
+    {
+      "id": "slander_why_7",
+      "type": "introduction",
+      "text": "Agar haqiqatni bilmasa, sukut saqlaydi."
+    },
+    {
+      "id": "slander_why_8",
+      "type": "introduction",
+      "text": "Agar biror ayblovni eshitsa, dalil talab qiladi."
+    },
+    {
+      "id": "slander_why_9",
+      "type": "introduction",
+      "text": "U insonning obro‘-e'tibori Alloh huzurida ulkan qadriyat ekanini va asossiz ayblash eng og‘ir gunohlardan biri ekanini tushunadi."
+    },
+    {
+      "id": "slander_why_10",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "slander_why_11",
+      "type": "introduction",
+      "text": "Alloh qaysi birini sevadi?"
+    },
+    {
+      "id": "slander_why_12",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "slander_why_13",
+      "type": "introduction",
+      "text": "Aynan bo‘htondan tiyilish va odamlarning obro‘sini himoya qilish haqiqiy mo‘minning belgilaridandir."
+    },
+    {
+      "id": "slander_why_14",
+      "type": "introduction",
+      "text": "Bu fazilatlar ishonchni saqlaydi, begunohlarni himoya qiladi, jamiyatni mustahkamlaydi va adolatsizlikning tarqalishiga to‘sqinlik qiladi."
+    },
+    {
+      "id": "slander_why_15",
+      "type": "introduction",
+      "text": "Bo‘hton esa buning aksini qiladi."
+    },
+    {
+      "id": "slander_why_16",
+      "type": "introduction",
+      "text": "U insonlarning taqdirini buzadi, adovatni yoyadi, ishonchni yo‘q qiladi va og‘ir nizolarga sabab bo‘ladi."
+    },
+    {
+      "id": "slander_why_17",
+      "type": "introduction",
+      "text": "Ko‘pincha bitta yolg‘on ayblov shunday zarar keltiradiki, uni hatto ko‘p yillar o‘tgach ham to‘liq tuzatib bo‘lmaydi."
+    },
+    {
+      "id": "slander_why_18",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar o‘z so‘zlarida mutlaqo adolatli bo‘lganlar."
+    },
+    {
+      "id": "slander_why_19",
+      "type": "introduction",
+      "text": "Ular hech qachon dalilsiz odamlarni ayblamaganlar va yolg‘onni tarqatishni taqiqlaganlar."
+    },
+    {
+      "id": "slander_why_20",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "slander_why_21",
+      "type": "introduction",
+      "text": "U zot yolg‘on ayblovlarni qat'iyan man qilganlar, begunohlarning obro‘sini himoya qilganlar va inson har bir nohaq so‘zi uchun Alloh oldida javob berishini eslatganlar."
+    },
+    {
+      "id": "slander_why_22",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni har bir so‘zini sinchiklab tekshirishga, hech qachon dalilsiz ayblamaslikka va hatto bitta nohaq jumla aytishdan ham qo‘rqishga tarbiyalaydi."
+    },
+    {
+      "id": "slander_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda bo‘hton nima ekanini;",
+        "nima uchun bo‘hton katta gunohlardan biri hisoblanishini;",
+        "bo‘hton g‘iybatdan qanday farq qilishini;",
+        "bo‘hton inson va jamiyatga qanday oqibatlar keltirishini;",
+        "faqat tekshirilgan va adolatli ma'lumotni gapirish odatini qanday shakllantirishni."
+      ]
+    },
+    {
+      "id": "slander_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "slander_main_1",
+      "type": "mainText",
+      "text": "Bo‘hton — bu insonni yolg‘on ayblash, unga qilmagan ishini nisbat berish yoki u haqida yolg‘on ma'lumot tarqatishdir. Mo‘min hech qachon odamlarni dalilsiz ayblamaydi, ularning obro‘sini himoya qiladi va faqat haqiqat ekaniga ishonch hosil qilgan narsanigina gapiradi. Chunki bo‘hton tilning eng og‘ir gunohlaridan biridir."
+    },
+    {
+      "id": "slander_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "slander_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Pokiza ayollarni ayblab, keyin to‘rt nafar guvoh keltira olmaganlarni sakson darra uringlar va ularning guvohligini hech qachon qabul qilmanglar. Ana o‘shalar fosiqlardir.\"\n\"An-Nur\" surasi, 24:4."
+    },
+    {
+      "id": "slander_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nBu oyat yolg‘on ayblov naqadar og‘ir gunoh ekanini ko‘rsatadi. Islom dalil talab qiladi va odamlarni dalilsiz ayblashni taqiqlaydi."
+    },
+    {
+      "id": "slander_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, mo‘minlar orasida buzuqlik tarqalishini istaydiganlar uchun dunyoda ham, oxiratda ham alamli azob bordir.\"\n\"An-Nur\" surasi, 24:19."
+    },
+    {
+      "id": "slander_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nYolg‘on ayblovlarni, sharmanda qiluvchi mish-mishlarni va tahqirlovchi ma'lumotlarni tarqatish Allohning azobiga sabab bo‘ladi. Mo‘min bunday suhbatlarda ishtirok etmasligi kerak."
+    },
+    {
+      "id": "slander_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey iymon keltirganlar! Agar sizlarga bir fosiq kishi biror xabar keltirsa, uni tekshirib ko‘ring. Aks holda bilmasdan odamlarga ozor yetkazib, keyin qilgan ishingizdan pushaymon bo‘lib qolishingiz mumkin.\"\n\"Al-Hujurot\" surasi, 49:6."
+    },
+    {
+      "id": "slander_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nBiror ayblovga ishonish yoki uni boshqalarga yetkazishdan oldin musulmon uning haqiqatini tekshirishi shart. Bo‘htonlarning ko‘pi aynan tasdiqlanmagan mish-mishlarni tarqatishdan boshlanadi."
+    },
+    {
+      "id": "slander_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "slander_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Gumondan saqlaninglar, chunki gumon eng yolg‘on gapdir. Bir-biringizni kuzatmanglar, ayblaringizni qidirmanglar, hasad qilmanglar, bir-biringizdan yuz o‘girmanglar va dushmanlashmanglar. Ey Allohning bandalari, birodar bo‘linglar.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", Hadis №6064.\nImom Muslim, \"Sahih\", Hadis №2563."
+    },
+    {
+      "id": "slander_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nKo‘pgina yolg‘on ayblovlar aynan asossiz gumonlardan boshlanadi. Islom taxmin va gumon asosida odamlarni ayblashni qat'iyan taqiqlaydi."
+    },
+    {
+      "id": "slander_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Ibn Umar رضي الله عنهما rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kim o‘z birodarining obro‘sini himoya qilsa, Qiyomat kuni Alloh uni Do‘zax olovidan himoya qiladi.\"\nRivoyat qilgan:\nImom at-Termiziy, \"Sunan\", Hadis №1931 (*hasan*)."
+    },
+    {
+      "id": "slander_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nBegunoh insonning obro‘sini himoya qilish eng ulug‘ ezgu amallardan biridir. Mo‘min nafaqat o‘zi bo‘hton qilmaydi, balki boshqalardan yolg‘on ayblovlarni eshitganda ham ularni to‘xtatishga harakat qiladi."
+    },
+    {
+      "id": "slander_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "slander_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنهما aytganlar:\n\"Birodaringni haqiqat ekaniga ishonching bo‘lmagan narsada ayblama. Chunki ertaga o‘zing ham nohaq ayblanishing mumkin.\"\nManba:\nBu ma'no sahobalarning nasihatlariga asoslangan Islom axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "slander_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar asossiz ayblov insonning obro‘sini barbod qilishi mumkinligini yaxshi tushunganlar. Shuning uchun ular so‘zlarida nihoyatda ehtiyotkor bo‘lganlar va aniq dalilsiz boshqalar haqida hech narsa aytmaganlar."
+    },
+    {
+      "id": "slander_companion_2",
+      "type": "hadithEvidence",
+      "text": "Oisha رضي الله عنها aytganlar:\nHadis al-Ifk (Oisha رضي الله عنهاga qilingan yolg‘on bo‘hton) voqeasi paytida Alloh taolo Qur'on oyatlarini nozil qilib, uning begunohligini e'lon qildi.\nShundan keyin Oisha رضي الله عنها bo‘hton inson uchun qanchalik og‘ir sinov ekanini va tasdiqlanmagan ayblovlarni tarqatmaslik naqadar muhimligini ko‘p bor eslatganlar.\nBu voqea sahih hadis to‘plamlarida batafsil rivoyat qilingan."
+    },
+    {
+      "id": "slander_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu voqeadan nimani tushunamiz?\n\nHatto eng solih inson ham bo‘hton qurboniga aylanishi mumkin. Shuning uchun musulmon ayblovlarga ishonishga ham, ularni tarqatishga ham shoshilmasligi kerak."
+    },
+    {
+      "id": "slander_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "slander_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "slander_scholars_2",
+      "type": "quote",
+      "text": "\"Ilmsiz va dalilsiz ayblovlar hamda odamning obro‘siga putur yetkazadigan gaplarni tarqatish haromdir. Musulmon o‘z birodarining obro‘sini xuddi jonini va molini asragandek himoya qilishi shart.\""
+    },
+    {
+      "id": "slander_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Riyozus-solihin\"* va *\"Sharh Sahih Muslim\"*."
+    },
+    {
+      "id": "slander_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar Islomda insonning obro‘-e'tibori uning joni va moli kabi himoya qilinishini ko‘rsatadi."
+    },
+    {
+      "id": "slander_scholars_5",
+      "type": "mainText",
+      "text": "Har qanday asossiz ayblov ana shu huquqqa tajovuz hisoblanadi."
+    },
+    {
+      "id": "slander_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "slander_scholars_7",
+      "type": "quote",
+      "text": "\"Yolg‘on so‘z shamoldan ham tezroq tarqalishi mumkin, ammo uning oqibatlari odamlarning qalbida uzoq yillar saqlanib qoladi.\""
+    },
+    {
+      "id": "slander_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning til gunohlari va axloq tarbiyasi haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "slander_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar bo‘htonni aytish oson, ammo u yetkazgan zararni tuzatish juda qiyin ekanini eslatadi."
+    },
+    {
+      "id": "slander_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "slander_simple_1",
+      "type": "mainText",
+      "text": "Bo‘hton — bu inson haqida ataylab yolg‘on ma'lumot tarqatish, yolg‘on ayblov qo‘yish yoki unga mavjud bo‘lmagan kamchiliklarni nisbat berishdir."
+    },
+    {
+      "id": "slander_simple_2",
+      "type": "mainText",
+      "text": "Agar g‘iybatda insonning haqiqiy kamchiligi uning yo‘qligida aytilsa, bo‘htonda u haqida yolg‘on gapiriladi."
+    },
+    {
+      "id": "slander_simple_3",
+      "type": "mainText",
+      "text": "Shuning uchun bo‘hton bir vaqtning o‘zida bir necha gunohni o‘z ichiga oladi:"
+    },
+    {
+      "id": "slander_simple_4",
+      "type": "mainText",
+      "text": "yolg‘on;"
+    },
+    {
+      "id": "slander_simple_5",
+      "type": "mainText",
+      "text": "adolatsizlik;"
+    },
+    {
+      "id": "slander_simple_6",
+      "type": "mainText",
+      "text": "insonning obro‘siga tajovuz qilish;"
+    },
+    {
+      "id": "slander_simple_7",
+      "type": "mainText",
+      "text": "fitna tarqatish;"
+    },
+    {
+      "id": "slander_simple_8",
+      "type": "mainText",
+      "text": "boshqalarga zarar yetkazish."
+    },
+    {
+      "id": "slander_simple_9",
+      "type": "mainText",
+      "text": "Bo‘hton turli ko‘rinishlarda bo‘lishi mumkin:"
+    },
+    {
+      "id": "slander_simple_10",
+      "type": "mainText",
+      "text": "yolg‘on ayblovlar;"
+    },
+    {
+      "id": "slander_simple_11",
+      "type": "mainText",
+      "text": "to‘qib chiqarilgan voqealar;"
+    },
+    {
+      "id": "slander_simple_12",
+      "type": "mainText",
+      "text": "tasdiqlanmagan mish-mishlarni haqiqat sifatida tarqatish;"
+    },
+    {
+      "id": "slander_simple_13",
+      "type": "mainText",
+      "text": "yolg‘on guvohlik berish;"
+    },
+    {
+      "id": "slander_simple_14",
+      "type": "mainText",
+      "text": "haqiqatni buzib ko‘rsatish;"
+    },
+    {
+      "id": "slander_simple_15",
+      "type": "mainText",
+      "text": "bila turib yolg‘on ma'lumotni chop etish yoki tarqatish."
+    },
+    {
+      "id": "slander_simple_16",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "slander_simple_17",
+      "type": "mainText",
+      "text": "hech kimni dalilsiz ayblamaydi;"
+    },
+    {
+      "id": "slander_simple_18",
+      "type": "mainText",
+      "text": "biror ma'lumotni tarqatishdan oldin uni tekshiradi;"
+    },
+    {
+      "id": "slander_simple_19",
+      "type": "mainText",
+      "text": "mish-mishlarni yoymaydi;"
+    },
+    {
+      "id": "slander_simple_20",
+      "type": "mainText",
+      "text": "begunohlarning obro‘sini himoya qiladi;"
+    },
+    {
+      "id": "slander_simple_21",
+      "type": "mainText",
+      "text": "agar noto‘g‘ri gapirgan bo‘lsa, xatosini tan oladi;"
+    },
+    {
+      "id": "slander_simple_22",
+      "type": "mainText",
+      "text": "Alloh barcha haqiqatni bilishini unutmaydi."
+    },
+    {
+      "id": "slander_simple_23",
+      "type": "mainText",
+      "text": "Bo‘hton nafaqat boshqa insonning obro‘sini buzadi."
+    },
+    {
+      "id": "slander_simple_24",
+      "type": "mainText",
+      "text": "U bo‘htonchining o‘z qalbini ham buzadi."
+    },
+    {
+      "id": "slander_simple_25",
+      "type": "mainText",
+      "text": "Oppoq kiyimni tasavvur qiling."
+    },
+    {
+      "id": "slander_simple_26",
+      "type": "mainText",
+      "text": "Unga bir tomchi qora bo‘yoq tushsa, darhol katta dog‘ paydo bo‘ladi."
+    },
+    {
+      "id": "slander_simple_27",
+      "type": "mainText",
+      "text": "Keyinchalik uni yuvishga harakat qilsangiz ham, izi qolishi mumkin."
+    },
+    {
+      "id": "slander_simple_28",
+      "type": "mainText",
+      "text": "Insonning obro‘si ham xuddi shunday."
+    },
+    {
+      "id": "slander_simple_29",
+      "type": "mainText",
+      "text": "Bitta yolg‘on ayblov uning yaxshi nomiga uzoq vaqt dog‘ tushirishi mumkin, hatto keyinchalik haqiqat oshkor bo‘lsa ham."
+    },
+    {
+      "id": "slander_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "slander_life_examples",
+      "type": "list",
+      "items": [
+        "Unga bir tomchi qora bo‘yoq tushsa, darhol katta dog‘ paydo bo‘ladi.",
+        "Keyinchalik uni yuvishga harakat qilsangiz ham, izi qolishi mumkin.",
+        "Bitta yolg‘on ayblov uning yaxshi nomiga uzoq vaqt dog‘ tushirishi mumkin, hatto keyinchalik haqiqat oshkor bo‘lsa ham."
+      ]
+    },
+    {
+      "id": "slander_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "slander_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Men faqat eshitgan gapimni aytdim.\" Yo‘q. Agar inson tasdiqlanmagan ayblovni tarqatsa, u ham bo‘hton gunohiga sherik bo‘ladi. Musulmon avvalo xabarning haqiqatini tekshirishi shart."
+    },
+    {
+      "id": "slander_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Hamma shuni aytyapti, demak bu rost.\" Yo‘q. Ko‘pchilik bir xil yolg‘onni takrorlashi mumkin. Haqiqat odamlar soni bilan emas, dalillar bilan aniqlanadi."
+    },
+    {
+      "id": "slander_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Men undan faqat shubhalanaman.\" Shubha dalil emas. Islom odamlarni taxmin, gumon yoki shaxsiy adovat asosida ayblashni qat'iyan man etadi."
+    },
+    {
+      "id": "slander_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Keyin uzr so‘rayman.\" Har doim ham uzr yetkazilgan zararni to‘liq bartaraf eta olmaydi. Insonning yaxshi nomi butun umrga zarar ko‘rishi mumkin. Shuning uchun tilni tiyish keyinchalik oqibatlarni tuzatishga urinishdan ancha osondir."
+    },
+    {
+      "id": "slander_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "slander_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men biror xabarga ishonishdan oldin uni tekshiramanmi?",
+        "Dalilsiz ayblovlarni boshqalarga yetkazamanmi?",
+        "Men odamlar haqida tez yomon gumon qilamanmi?",
+        "Nohaq ayblangan insonni himoya qilamanmi?",
+        "Men haqimda ham shunday tasdiqlanmagan mish-mishlar tarqalishini xohlarmidim?"
+      ]
+    },
+    {
+      "id": "slander_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "slander_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Agar biror inson haqida ayblov eshitsangiz, aniq dalillar bo‘lmaguncha unga ishonishga va uni boshqalarga tarqatishga shoshilmang.",
+        "Biror xabarni yoki kimdir haqidagi gapni boshqalarga aytishdan oldin o‘zingizdan so‘rang: \"Men bu haqiqat ekaniga ishonchim komilmi va uni tarqatish foyda keltiradimi?\"",
+        "Har kuni kechqurun ilovaga tasdiqlanmagan ma'lumotni tarqatishdan tiyilganingiz yoki biror insonni nohaq ayblovdan himoya qilganingiz haqida bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "slander_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "slander_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Bo‘hton — bu insonni yolg‘on ayblash yoki u haqida yolg‘on ma'lumot tarqatishdir.",
+        "Bo‘hton g‘iybatdan ham og‘irroq gunohdir, chunki unda yolg‘on ham, adolatsizlik ham mavjud.",
+        "Islom odamlarni aniq dalilsiz ayblashni qat'iyan taqiqlaydi.",
+        "Mo‘min har qanday xabarga ishonishdan yoki uni boshqalarga yetkazishdan oldin uni tekshirishi shart.",
+        "Rasululloh ﷺ odamlarning obro‘sini himoya qilishni o‘rgatganlar va gumon hamda mish-mishlarga asoslangan ayblovlardan qattiq ogohlantirganlar.",
+        "Inson Allohning roziligi uchun so‘zlariga qanchalik ehtiyotkor bo‘lsa, uning qalbi shunchalik poklanadi, atrofidagi odamlar o‘zlarini shunchalik xavfsiz his qiladilar va u adolatga, Allohning rahmati hamda roziligiga shunchalik yaqinlashadi."
+      ]
+    }
+  ]
+}

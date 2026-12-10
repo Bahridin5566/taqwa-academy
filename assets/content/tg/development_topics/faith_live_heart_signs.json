@@ -1,0 +1,660 @@
+{
+  "lessonId": "topic_faith_live_heart_signs",
+  "title": "Нишонаҳои дили зинда ва имони устувор",
+  "subtitle": "Дили зинда Аллоҳро дӯст медорад, ба ҳақ зуд посух медиҳад ва зуд тавба мекунад — имони устувор дар ҳолати дил зоҳир мешавад.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Hadid 57:16; Qaf 50:37; Ar-Ra'd 13:28",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Ibn Abu Shaybah",
+      "reference": "Al-Bukhari 52, 6308; Muslim 1599, 2564; Ibn Abu Shaybah 30384",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; Ibn Taymiyyah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_live_heart_signs_section_why",
+      "type": "section",
+      "title": "Чаро омӯхтани ин мавзӯъ муҳим аст?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_1",
+      "type": "introduction",
+      "text": "Ду нафарро тасаввур кунед."
+    },
+    {
+      "id": "faith_live_heart_signs_why_2",
+      "type": "introduction",
+      "text": "Ҳар ду худро мусулмон мешуморанд."
+    },
+    {
+      "id": "faith_live_heart_signs_why_3",
+      "type": "introduction",
+      "text": "Ҳар ду асосҳои Исломро медонанд."
+    },
+    {
+      "id": "faith_live_heart_signs_why_4",
+      "type": "introduction",
+      "text": "Ҳар ду ибодат мекунанд."
+    },
+    {
+      "id": "faith_live_heart_signs_why_5",
+      "type": "introduction",
+      "text": "Аммо дили шахси аввал сахт шудааст."
+    },
+    {
+      "id": "faith_live_heart_signs_why_6",
+      "type": "introduction",
+      "text": "Ӯ Аллоҳро кам ёд мекунад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_7",
+      "type": "introduction",
+      "text": "Қуръон қариб ба қалбаш таъсир намерасонад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_8",
+      "type": "introduction",
+      "text": "Гуноҳ дигар дар дили ӯ пушаймонӣ ба вуҷуд намеорад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_9",
+      "type": "introduction",
+      "text": "Панду насиҳат рафторашро тағйир намедиҳад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_10",
+      "type": "introduction",
+      "text": "Ӯ тадриҷан ба ғафлат одат мекунад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_11",
+      "type": "introduction",
+      "text": "Шахси дуюм низ хато мекунад ва баъзан ба гуноҳ меафтад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_12",
+      "type": "introduction",
+      "text": "Аммо дили ӯ зинда мемонад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_13",
+      "type": "introduction",
+      "text": "Вақте оятҳои Қуръонро мешунавад, қалбаш нарм мешавад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_14",
+      "type": "introduction",
+      "text": "Вақте хато мекунад, зуд тавба менамояд."
+    },
+    {
+      "id": "faith_live_heart_signs_why_15",
+      "type": "introduction",
+      "text": "Аз имкони анҷом додани кори нек шод мегардад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_16",
+      "type": "introduction",
+      "text": "Агар ибодатеро аз даст диҳад, нигарон мешавад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_17",
+      "type": "introduction",
+      "text": "Ӯ ҳамеша аз Аллоҳ мехоҳад, ки қалбашро устувор нигоҳ дорад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_18",
+      "type": "introduction",
+      "text": "Кадоме аз ин ду нафар дар амнияти бештар қарор дорад?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_19",
+      "type": "introduction",
+      "text": "Кадоме баъд аз хато зудтар ба сӯи Аллоҳ бармегардад?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_20",
+      "type": "introduction",
+      "text": "Кадоме озмоишҳоро сабуктар паси сар мекунад?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_21",
+      "type": "introduction",
+      "text": "Кадоме ба рушди рӯҳонии худ идома медиҳад?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_22",
+      "type": "introduction",
+      "text": "Ҷавоб равшан аст."
+    },
+    {
+      "id": "faith_live_heart_signs_why_23",
+      "type": "introduction",
+      "text": "Дили зинда қалбест, ки аз имон, муҳаббат ба Аллоҳ, тарс аз Ӯ ва хоҳиши итоат ба Ӯ пур мебошад. Ҳар қадар дил зинда бошад, ҳамон қадар имон устувортар ва рафтан дар роҳи рост осонтар мегардад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_24",
+      "type": "introduction",
+      "text": "Ислом танҳо ба амалҳои зоҳирии инсон аҳамият намедиҳад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_25",
+      "type": "introduction",
+      "text": "Он пеш аз ҳама ба ҳолати қалб ғамхорӣ карданро меомӯзонад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_26",
+      "type": "introduction",
+      "text": "Маҳз қалб сухан ва амали инсонро роҳнамоӣ мекунад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_27",
+      "type": "introduction",
+      "text": "Агар қалб зинда бошад, инсонро ба сӯи некӣ мебарад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_28",
+      "type": "introduction",
+      "text": "Агар қалб бемор шавад, итоат ба Аллоҳ барои инсон душвортар мегардад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_29",
+      "type": "introduction",
+      "text": "Аз ҳамин сабаб мӯъмин ҳамеша ҳолати қалби худро назорат мекунад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_30",
+      "type": "introduction",
+      "text": "Ӯ кӯшиш мекунад, ки нишонаҳои аввали заъфи онро сари вақт пай барад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_31",
+      "type": "introduction",
+      "text": "Ӯ мунтазир намешавад, ки ғафлат комилан бар қалбаш ҳукмрон гардад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_32",
+      "type": "introduction",
+      "text": "Паёмбарон عليهم السلام пеш аз он ки рафтори мардумро тағйир диҳанд, қалбҳои онҳоро пок месохтанд."
+    },
+    {
+      "id": "faith_live_heart_signs_why_33",
+      "type": "introduction",
+      "text": "Расули Аллоҳ ﷺ саҳобагонро тавре тарбия мекарданд, ки қалбҳояшон аз ихлос, тақво ва муҳаббат ба Аллоҳ пур бошад."
+    },
+    {
+      "id": "faith_live_heart_signs_why_34",
+      "type": "introduction",
+      "text": "Аз ҳамин сабаб имони онҳо ҳатто дар сахттарин озмоишҳо устувор мемонд."
+    },
+    {
+      "id": "faith_live_heart_signs_objectives",
+      "type": "lessonObjective",
+      "title": "Пас аз омӯзиши ин мавзуъ шумо мефаҳмед:",
+      "items": [
+        "кадом нишонаҳо ба зинда будани дил ишора мекунанд;",
+        "имони устувор дар зиндагии ҳаррӯза чӣ гуна зоҳир мешавад;",
+        "кадом нишонаҳо аз заиф шудани дил хабар медиҳанд;",
+        "чӣ чиз ба зинда нигоҳ доштани қалб кӯмак мекунад;",
+        "чӣ гуна ҳар рӯз ба ҳолати имони худ ғамхорӣ намудан лозим аст."
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_main",
+      "type": "section",
+      "title": "Андешаи асосӣ"
+    },
+    {
+      "id": "faith_live_heart_signs_main_1",
+      "type": "mainText",
+      "text": "Дили зинда қалбест, ки Аллоҳро дӯст медорад, ҳақро зуд қабул мекунад, ба ибодат майл дорад, гуноҳро бад мебинад ва пайваста ба сӯи Парвардигори худ бармегардад. Чунин дил нишонаи имони устувор мебошад."
+    },
+    {
+      "id": "faith_live_heart_signs_section_quran",
+      "type": "section",
+      "title": "Қуръон чӣ мегӯяд?"
+    },
+    {
+      "id": "faith_live_heart_signs_quran_1",
+      "type": "quranEvidence",
+      "text": "Аллоҳ таъоло мефармояд:\n«Оё ҳанӯз вақти он нарасидааст, ки дилҳои мӯъминон дар баробари зикри Аллоҳ ва ҳақиқате, ки нозил шудааст, фурӯтан гарданд?»\nСураи «Ал-Ҳадид», 57:16."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_1_explanation",
+      "type": "mainText",
+      "text": "Аз ин оят чӣ мефаҳмем?\n\nДили зинда дар баробари Каломи Аллоҳ фурӯтан мешавад. Агар инсон муддати дароз чунин таъсирро эҳсос накунад, бояд дар бораи ҳолати рӯҳонии худ андеша намояд ва бештар ба Қуръон рӯ оварад."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_2",
+      "type": "quranEvidence",
+      "text": "Аллоҳ таъоло мефармояд:\n«Ба ростӣ, дар ин барои касе, ки қалби зинда дорад ё бо ҳузури дил гӯш фаро медиҳад, пандест.»\nСураи «Қоф», 50:37."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_2_explanation",
+      "type": "mainText",
+      "text": "Аз ин оят чӣ мефаҳмем?\n\nҲар кас аз панду насиҳат баҳра намегирад. Аз он шахсе фоида мегирад, ки қалби зинда ва ҳушёр дорад ва барои қабули ҳақ омода аст."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_3",
+      "type": "quranEvidence",
+      "text": "Аллоҳ таъоло мефармояд:\n«Онҳо касоне ҳастанд, ки имон овардаанд ва дилҳояшон бо зикри Аллоҳ ором мегирад. Огоҳ бошед, ки дилҳо танҳо бо зикри Аллоҳ ором мегиранд.»\nСураи «Ар-Раъд», 13:28."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_3_explanation",
+      "type": "mainText",
+      "text": "Аз ин оят чӣ мефаҳмем?\n\nЯке аз муҳимтарин нишонаҳои дили зинда он аст, ки бо ёди Аллоҳ оромӣ меёбад. Ҳар қадар инсон ба Парвардигори худ наздиктар шавад, ҳамон қадар оромии ботинии бештар пайдо мекунад."
+    },
+    {
+      "id": "faith_live_heart_signs_section_hadith",
+      "type": "section",
+      "title": "Паёмбари Аллоҳ ﷺ чӣ фармудааст?"
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Аз Нуъмон ибни Башир رضي الله عنه ривоят шудааст\nРасули Аллоҳ ﷺ фармуданд:\n«Огоҳ бошед, ки дар бадан порае гӯшт ҳаст. Агар он солим бошад, тамоми бадан солим мешавад ва агар он фосид гардад, тамоми бадан фосид мешавад. Огоҳ бошед, ки он қалб аст.»\nРивоят кардаанд:\nИмом Бухорӣ, «Саҳеҳ», ҳадиси №52.\nИмом Муслим, «Саҳеҳ», ҳадиси №1599."
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Аз ин ҳадис чӣ мефаҳмем?\n\nҲамаи амалҳои инсон аз ҳолати қалби ӯ оғоз мешаванд. Бо ислоҳи қалб инсон зиндагии худро ислоҳ мекунад. Аз ҳамин сабаб ғамхорӣ ба қалб яке аз муҳимтарин вазифаҳои мӯъмин мебошад."
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Аз Абу Ҳурайра رضي الله عنه ривоят шудааст\nРасули Аллоҳ ﷺ фармуданд:\n«Ба ростӣ, Аллоҳ ба ҷисмҳои шумо ва ба сурату намуди шумо наменигарад, балки Ӯ ба қалбҳои шумо ва амалҳои шумо менигарад.»\nРивоят кардааст:\nИмом Муслим, «Саҳеҳ», ҳадиси №2564."
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Аз ин ҳадис чӣ мефаҳмем?\n\nАрзиши ҳақиқии инсон назди Аллоҳ бо намуди зоҳирӣ муайян намешавад. Муҳимтарин чиз ҳолати қалб ва ихлоси амалҳои ӯст. Аз ҳамин сабаб комёбии ҳақиқӣ аз поксозии қалб ва устувор кардани имон оғоз мешавад."
+    },
+    {
+      "id": "faith_live_heart_signs_section_companions",
+      "type": "section",
+      "title": "Саҳобагон инро чӣ гуна мефаҳмиданд?"
+    },
+    {
+      "id": "faith_live_heart_signs_companion_1",
+      "type": "hadithEvidence",
+      "text": "Аз Абдуллоҳ ибни Масъуд رضي الله عنه ривоят шудааст\nӮ гуфт:\n«Ба ростӣ, мӯъмин гуноҳҳои худро чунон мебинад, ки гӯё дар пояи кӯҳ нишастааст ва метарсад, ки он бар сари ӯ фурӯ афтад. Аммо фоҷир гуноҳҳои худро мисли магасе мебинад, ки аз назди биниаш гузаштааст.»\nРивоят кардааст:\nИмом Бухорӣ, «Саҳеҳ», ҳадиси №6308."
+    },
+    {
+      "id": "faith_live_heart_signs_companion_1_explanation",
+      "type": "mainText",
+      "text": "Аз ин сухан чӣ мефаҳмем?\n\nЯке аз нишонаҳои дили зинда он аст, ки инсон ба гуноҳҳои худ беэътиноӣ намекунад. Ҳар қадар имони инсон қавитар бошад, ҳамон қадар аз нофармонии Аллоҳ бештар метарсад ва зудтар ба тавба рӯ меорад."
+    },
+    {
+      "id": "faith_live_heart_signs_companion_2",
+      "type": "hadithEvidence",
+      "text": "Аз Алӣ ибни Абу Толиб رضي الله عنه ривоят шудааст\nӮ гуфт:\n«Имон аз нуқтаи сафеде дар қалб оғоз мешавад. Ҳар қадар имон зиёд шавад, он сафедӣ низ бештар мегардад, то тамоми қалб сафед гардад. Ниҳоқ бошад аз нуқтаи сиёҳ оғоз мешавад. Ҳар қадар он зиёд шавад, сиёҳӣ тамоми қалбро фаро мегирад.»\nРивоят кардааст:\nИбни Абу Шайба, *«Ал-Мусаннаф»*, ҳадиси №30384."
+    },
+    {
+      "id": "faith_live_heart_signs_companion_2_explanation",
+      "type": "mainText",
+      "text": "Аз ин сухан чӣ мефаҳмем?\n\nСаҳобагон медонистанд, ки ҳолати қалб ҳамеша тағйир меёбад. Корҳои нек қалбро қавӣ намуда, онро бо нур пур мекунанд. Аммо гуноҳҳо, агар инсон тавба накунад, тадриҷан қалбро сахт мегардонанд."
+    },
+    {
+      "id": "faith_live_heart_signs_section_scholars",
+      "type": "section",
+      "title": "Уламо чӣ гуна шарҳ додаанд?"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_1",
+      "type": "mainText",
+      "text": "Имом Ибни ал-Қаййим رحمه الله навиштааст:"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_2",
+      "type": "quote",
+      "text": "«Қалб бемориҳо дорад ва доруҳо низ дорад. Ҳаёти он дар зикри Аллоҳ, ғизои он дар имон ва шифои он дар ихлос ва тавба мебошад.»"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_3",
+      "type": "importantNote",
+      "text": "Манбаъ: *«Иғосат ал-Лаҳфон».*"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_4",
+      "type": "mainText",
+      "text": "Ин суханон нишон медиҳанд, ки қалб ба ғизои доимии рӯҳонӣ ниёз дорад."
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_5",
+      "type": "mainText",
+      "text": "Агар инсон онро бо имон ғизо надиҳад, қалб тадриҷан заиф мешавад."
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_6",
+      "type": "mainText",
+      "text": "Имом Ибни Таймия رحمه الله фармудааст:"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_7",
+      "type": "quote",
+      "text": "«Дар ин дунё биҳиште ҳаст. Касе, ки дар он дохил нашавад, ба Биҳишти охират низ дохил нахоҳад шуд.»"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_8",
+      "type": "importantNote",
+      "text": "Манбаъ: *«Маҷмуъ ал-Фатово».*"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_9",
+      "type": "mainText",
+      "text": "Уламо шарҳ додаанд, ки мақсад аз ин сухан ширинии имон, муҳаббат ба Аллоҳ, оромии қалб ва наздикӣ ба Ӯ мебошад."
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_10",
+      "type": "mainText",
+      "text": "Ин ҳолат яке аз бузургтарин нишонаҳои дили зинда аст."
+    },
+    {
+      "id": "faith_live_heart_signs_section_simple",
+      "type": "section",
+      "title": "Шарҳи сода"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_1",
+      "type": "mainText",
+      "text": "Дили зинда қалбе нест, ки ҳеҷ гоҳ хато намекунад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_2",
+      "type": "mainText",
+      "text": "Он қалбест, ки аз бозгашт ба сӯи Аллоҳ даст намекашад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_3",
+      "type": "mainText",
+      "text": "Чунин қалб ҳақро зуд қабул мекунад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_4",
+      "type": "mainText",
+      "text": "Шунидани Қуръонро дӯст медорад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_5",
+      "type": "mainText",
+      "text": "Аз панду насиҳат баҳра мегирад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_6",
+      "type": "mainText",
+      "text": "Аз ибодат шод мешавад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_7",
+      "type": "mainText",
+      "text": "Пас аз гуноҳ пушаймон мегардад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_8",
+      "type": "mainText",
+      "text": "Барои ислоҳи худ кӯшиш мекунад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_9",
+      "type": "mainText",
+      "text": "Одамони солеҳро дӯст медорад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_10",
+      "type": "mainText",
+      "text": "Аз ҳар чизе, ки ӯро аз Аллоҳ дур месозад, канорагирӣ менамояд."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_11",
+      "type": "mainText",
+      "text": "Нишонаҳои дили зинда инҳоянд:"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_12",
+      "type": "mainText",
+      "text": "муҳаббат ба Аллоҳ ва хоҳиши наздик шудан ба Ӯ;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_13",
+      "type": "mainText",
+      "text": "шодӣ аз намоз, Қуръон, зикр ва дуо;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_14",
+      "type": "mainText",
+      "text": "пушаймонӣ баъд аз гуноҳ;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_15",
+      "type": "mainText",
+      "text": "хоҳиши тавба ва ислоҳи худ;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_16",
+      "type": "mainText",
+      "text": "фурӯтанӣ дар баробари Каломи Аллоҳ;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_17",
+      "type": "mainText",
+      "text": "майл ба корҳои нек;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_18",
+      "type": "mainText",
+      "text": "дӯст доштани ҳақ, ҳатто агар бар хилофи хоҳиши нафс бошад;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_19",
+      "type": "mainText",
+      "text": "хоҳиши омӯхтани донишҳои судманд;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_20",
+      "type": "mainText",
+      "text": "раҳмдилӣ нисбат ба мардум;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_21",
+      "type": "mainText",
+      "text": "ғамхории доимӣ ба покии қалб."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_22",
+      "type": "mainText",
+      "text": "Агар инсон ин сифатҳоро дар худ бинад, бояд Аллоҳро шукр гӯяд ва аз Ӯ пойдории онҳоро бихоҳад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_23",
+      "type": "mainText",
+      "text": "Агар баъзе аз ин сифатҳо заиф шуда бошанд, ин сабаби ноумедӣ нест."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_24",
+      "type": "mainText",
+      "text": "Ин даъватест барои бозгашт ба сӯи Аллоҳ."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_25",
+      "type": "mainText",
+      "text": "Қалб метавонад баъд аз заъф дубора зинда шавад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_26",
+      "type": "mainText",
+      "text": "Бо раҳмати Аллоҳ он метавонад аз нав бо нури имон пур гардад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_27",
+      "type": "mainText",
+      "text": "Дарахти солимро тасаввур кунед."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_28",
+      "type": "mainText",
+      "text": "Он оби кофӣ ва нури офтоб мегирад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_29",
+      "type": "mainText",
+      "text": "Баргҳои он сабзанд."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_30",
+      "type": "mainText",
+      "text": "Мева медиҳад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_31",
+      "type": "mainText",
+      "text": "Ҳатто шамоли сахт онро ба осонӣ намешиканад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_32",
+      "type": "mainText",
+      "text": "Аммо агар муддати дароз ба он об надиҳанд, тадриҷан хушк мешавад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_33",
+      "type": "mainText",
+      "text": "Аввал ин тағйирот қариб дида намешавад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_34",
+      "type": "mainText",
+      "text": "Пас баргҳо зард мешаванд."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_35",
+      "type": "mainText",
+      "text": "Баъд дарахт дигар мева намедиҳад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_36",
+      "type": "mainText",
+      "text": "Қалби инсон низ ба ҳамин монанд аст."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_37",
+      "type": "mainText",
+      "text": "Агар он пайваста аз Қуръон, намоз, зикр ва ихлос нерӯ гирад, зинда ва пурқувват мемонад."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_38",
+      "type": "mainText",
+      "text": "Аммо агар инсон Аллоҳро фаромӯш кунад, қалб тадриҷан қувваи рӯҳонии худро аз даст медиҳад."
+    },
+    {
+      "id": "faith_live_heart_signs_section_examples",
+      "type": "section",
+      "title": "Мисолҳои зиндагӣ"
+    },
+    {
+      "id": "faith_live_heart_signs_life_examples",
+      "type": "list",
+      "items": [
+        "Аммо агар муддати дароз ба он об надиҳанд, тадриҷан хушк мешавад.",
+        "Агар он пайваста аз Қуръон, намоз, зикр ва ихлос нерӯ гирад, зинда ва пурқувват мемонад.",
+        "Аммо агар инсон Аллоҳро фаромӯш кунад, қалб тадриҷан қувваи рӯҳонии худро аз даст медиҳад."
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_mistakes",
+      "type": "section",
+      "title": "Хатоҳои маъмул"
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_1",
+      "type": "commonMistake",
+      "text": "Хатои 1. «Дили зинда ҳеҷ гоҳ гуноҳ намекунад.» Не. Ҳатто инсонҳои солеҳ ҳам метавонанд хато кунанд. Фарқи асосӣ дар он аст, ки дили зинда зуд пушаймон мешавад ва ба сӯи Аллоҳ бармегардад."
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_2",
+      "type": "commonMistake",
+      "text": "Хатои 2. «Агар ҳангоми ибодат эҳсоси қавӣ надошта бошам, пас дилам мурдааст.» Не. Ҳолати қалб тағйир меёбад. Мӯъмин ҳатто дар замоне ки эҳсоси махсуси рӯҳонӣ надорад, ибодати Аллоҳро тарк намекунад."
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_3",
+      "type": "commonMistake",
+      "text": "Хатои 3. «Фақат амалҳои зоҳириро ислоҳ кардан кофист.» Не. Ислом талаб мекунад, ки пеш аз ҳама қалб ислоҳ карда шавад. Маҳз қалб сухан ва амалҳои инсонро роҳнамоӣ мекунад."
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_4",
+      "type": "commonMistake",
+      "text": "Хатои 4. «Агар дил сахт шуда бошад, дигар онро ислоҳ кардан мумкин нест.» Не. Аллоҳ дари тавбаро барои ҳар касе, ки бо ихлос ба сӯи Ӯ баргардад, боз гузоштааст. Ҳатто баъд аз солҳои зиёд дар ғафлат будан, қалб метавонад бо раҳмати Аллоҳ дубора зинда гардад."
+    },
+    {
+      "id": "faith_live_heart_signs_section_reflect",
+      "type": "section",
+      "title": "Худро бисанҷ"
+    },
+    {
+      "id": "faith_live_heart_signs_reflection",
+      "type": "questions",
+      "title": "Худро бисанҷ",
+      "text": "Бо худ ростқавлона андеша кунед:",
+      "items": [
+        "Оё намоз ба қалби ман оромӣ мебахшад?",
+        "Ҳангоми хондан ё шунидани Қуръон дилам нарм мешавад?",
+        "Пас аз гуноҳ пушаймонӣ эҳсос мекунам?",
+        "Оё дар давоми рӯз бештар Аллоҳро ёд кардан мехоҳам?",
+        "Имрӯз кадом нишонаҳои дили зиндаро дар худ мебинам?"
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_practice",
+      "type": "section",
+      "title": "Машқи ҳафта"
+    },
+    {
+      "id": "faith_live_heart_signs_practice",
+      "type": "practice",
+      "title": "Машқи ҳафта",
+      "text": "Ҳар рӯз:",
+      "items": [
+        "Пас аз ҳар намоз ҳадди ақал панҷ дақиқа барои хондани Қуръон ё зикри ором ҷудо кунед ва дар бораи ҳолати қалби худ андеша намоед.",
+        "Ҳадди ақал як кори нек анҷом диҳед, ки шуморо ба Аллоҳ наздиктар созад: ба касе кумак кунед, садақаи пинҳонӣ диҳед ё барои гуноҳи худ бо ихлос тавба кунед.",
+        "Ҳар бегоҳ дар барнома нависед, ки имрӯз чӣ чиз қалби шуморо зинда кард ва чӣ чиз онро заиф намуд."
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_summary",
+      "type": "section",
+      "title": "Хулосаи кӯтоҳ"
+    },
+    {
+      "id": "faith_live_heart_signs_summary",
+      "type": "summary",
+      "title": "Хулосаи кӯтоҳ",
+      "text": "Дар хотир доред:",
+      "items": [
+        "Дили зинда Аллоҳро дӯст медорад ва мехоҳад ба Ӯ итоат намояд.",
+        "Имони устувор на танҳо дар сухан, балки дар ҳолати қалб низ зоҳир мешавад.",
+        "Қуръон, намоз, зикр ва тавбаи самимӣ қалбро зинда мегардонанд.",
+        "Гуноҳ, ғафлат ва дурии тӯлонӣ аз Аллоҳ қалбро сахт мекунанд.",
+        "Мӯъмин ҳамеша ҳолати қалби худро назорат мекунад ва аз Аллоҳ устувории онро мехоҳад.",
+        "Ҳар қадар дили инсон зиндатар бошад, ҳамон қадар имони ӯ қавитар, анҷом додани корҳои нек барояш осонтар ва наздикии ӯ ба ризои Аллоҳ бештар мегардад."
+      ]
+    }
+  ]
+}

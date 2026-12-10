@@ -1,0 +1,231 @@
+{
+  "lessonId": "topic_life_sleep_routine",
+  "title": "Sleep and Morning Routine",
+  "subtitle": "A sensible routine helps a person fulfill obligatory duties more easily, manage time more effectively, and remain consistent in beneficial deeds.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_sleep_routine_1",
+      "type": "section",
+      "title": "Sleep and Morning Routine"
+    },
+    {
+      "id": "life_sleep_routine_2",
+      "type": "mainText",
+      "text": "Some people sacrifice sleep for the sake of work, while others go to bed late without any real need and struggle to begin their day. As a result, worship, work, family life, and personal order all suffer. Islam teaches us to regard sleep as a lawful human need and the morning as a blessed time for worship and beneficial deeds, without making one's daily routine an end in itself."
+    },
+    {
+      "id": "life_sleep_routine_3",
+      "type": "mainText",
+      "text": "The solution is to observe the Islamic etiquette of sleep, go to bed and wake up on time whenever possible, and begin the morning with the worship of Allah and beneficial responsibilities. If sleep problems become persistent, a person should consult a doctor."
+    },
+    {
+      "id": "life_sleep_routine_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_sleep_routine_5",
+      "type": "introduction",
+      "text": "A sensible routine helps a person fulfill obligatory duties more easily, manage time more effectively, and remain consistent in beneficial deeds."
+    },
+    {
+      "id": "life_sleep_routine_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_sleep_routine_7",
+      "type": "mainText",
+      "text": "A believer values their time and strength, using sleep as a means of worship and fulfilling responsibilities rather than as an excuse for negligence or excessive self-exhaustion."
+    },
+    {
+      "id": "life_sleep_routine_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_sleep_routine_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"He made the night for you as a covering, sleep as rest, and the day as a time for activity.\"\nSurah Al-Furqan, 25:47.",
+      "_closed": true
+    },
+    {
+      "id": "life_sleep_routine_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Establish the prayer... and especially the recitation of the Qur'an at dawn. Indeed, the recitation at dawn is witnessed.\"\nSurah Al-Isra', 17:78.",
+      "_closed": true
+    },
+    {
+      "id": "life_sleep_routine_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"And among His signs are your sleep by night and by day and your seeking of His bounty...\"\nSurah Ar-Rum, 30:23.",
+      "_closed": true
+    },
+    {
+      "id": "life_sleep_routine_12",
+      "type": "mainText",
+      "text": "These verses remind us that sleep is a blessing from Allah, while the morning is a time for worship and beneficial activity."
+    },
+    {
+      "id": "life_sleep_routine_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_sleep_routine_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Al-Bara' ibn Azib رضي الله عنه that the Messenger of Allah ﷺ said:\n\"When you go to bed, perform ablution as you do for prayer, then lie down on your right side...\"\nSahih al-Bukhari (247); Sahih Muslim (2710).",
+      "_closed": true
+    },
+    {
+      "id": "life_sleep_routine_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"When one of you sleeps, Satan ties three knots at the back of his head... If he wakes up, remembers Allah, performs ablution, and prays, he will become energetic and cheerful...\"\nSahih al-Bukhari (1142); Sahih Muslim (776).",
+      "_closed": true
+    },
+    {
+      "id": "life_sleep_routine_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_sleep_routine_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ valued the early hours of the day, strove to perform the prayers on time, and regarded sleep as a means of restoring strength for worship and fulfilling their responsibilities."
+    },
+    {
+      "id": "life_sleep_routine_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_sleep_routine_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith about waking up, explained that remembering Allah, performing ablution, and praying help a person begin the day with worship and diligence. Ibn Hajar al-Asqalani, commenting on the hadith about performing ablution before sleep, pointed out the virtue of following this etiquette. See: Sharh Sahih Muslim, commentary on Hadith no. 776; Fath al-Bari, commentary on Hadith no. 247."
+    },
+    {
+      "id": "life_sleep_routine_20",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_sleep_routine_21",
+      "type": "mainText",
+      "text": "Islam does not require people to sleep as little as possible. Adequate sleep and a sensible morning routine help a person fulfill their responsibilities more effectively. If insomnia, excessive daytime sleepiness, or other sleep disturbances persist for a long time, a person should consult a doctor."
+    },
+    {
+      "id": "life_sleep_routine_22",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_sleep_routine_23",
+      "type": "mainText",
+      "text": "A person turns off distracting devices in advance so they can go to bed on time. After waking up, they remember Allah, perform the Fajr prayer, and then begin work or study. Parents help their children develop a calm evening routine without unnecessary haste."
+    },
+    {
+      "id": "life_sleep_routine_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_sleep_routine_25",
+      "type": "commonMistake",
+      "text": "Going to bed late without necessity."
+    },
+    {
+      "id": "life_sleep_routine_26",
+      "type": "commonMistake",
+      "text": "Missing the Fajr prayer because of negligence."
+    },
+    {
+      "id": "life_sleep_routine_27",
+      "type": "commonMistake",
+      "text": "Neglecting the etiquette of sleep."
+    },
+    {
+      "id": "life_sleep_routine_28",
+      "type": "commonMistake",
+      "text": "Depriving yourself of sleep and considering it a sign of diligence."
+    },
+    {
+      "id": "life_sleep_routine_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_sleep_routine_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I go to bed on time without a valid reason to stay up?",
+        "Do I begin my morning with the remembrance of Allah and the obligatory prayer?",
+        "Does my daily routine help me fulfill my responsibilities more effectively?"
+      ]
+    },
+    {
+      "id": "life_sleep_routine_31",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_sleep_routine_32",
+      "type": "mainText",
+      "text": "✔ Whenever possible, go to bed and wake up at the same time each day."
+    },
+    {
+      "id": "life_sleep_routine_33",
+      "type": "mainText",
+      "text": "✔ Before sleeping, perform ablution and recite the authentic evening adhkar taught in the Sunnah."
+    },
+    {
+      "id": "life_sleep_routine_34",
+      "type": "mainText",
+      "text": "✔ After waking up, begin your day with the remembrance of Allah and the Fajr prayer."
+    },
+    {
+      "id": "life_sleep_routine_35",
+      "type": "mainText",
+      "text": "✔ If sleep problems persist for a long time, consult a doctor."
+    },
+    {
+      "id": "life_sleep_routine_36",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_sleep_routine_37",
+      "type": "mainText",
+      "text": "In Islam, sleep and the morning routine are built upon moderation, gratitude to Allah, and consistency in fulfilling obligatory duties. A believer observes the etiquette of sleep, begins each new day wisely, takes care of their strength, and uses it for worship, family, work, and other beneficial deeds."
+    }
+  ]
+}

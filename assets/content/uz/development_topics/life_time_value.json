@@ -1,0 +1,243 @@
+{
+  "lessonId": "topic_life_time_value",
+  "title": "Vaqtning qadri",
+  "subtitle": "Vaqtga to‘g‘ri munosabat iymonni mustahkamlashga, mas’uliyatlarni bajarishga, hayotda tartibni saqlashga va imkoniyatlar qo‘ldan ketmasidan ulardan foydalanishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_time_value_1",
+      "type": "section",
+      "title": "Vaqtning qadri"
+    },
+    {
+      "id": "life_time_value_2",
+      "type": "mainText",
+      "text": "Vaqt Allohning eng ulug‘ ne’matlaridan biri va inson undan so‘raladigan omonatdir. Uni ortga qaytarib bo‘lmaydi, sotib olib bo‘lmaydi va jamg‘arib ham bo‘lmaydi. Har bir kun Allohga yaqinlashish, odamlarga foyda yetkazish, xatolarni tuzatish va yaxshi amallar qilish uchun yangi imkoniyatlarni beradi."
+    },
+    {
+      "id": "life_time_value_3",
+      "type": "mainText",
+      "text": "Muammolar inson yaxshilikni “keyinga” qoldirganda, soat va kunlarini behuda sarflaganda, tinimsiz ko‘ngilochar mashg‘ulotlarga berilib ketganda yoki oldinda hali juda ko‘p vaqt bor deb o‘ylaganda boshlanadi."
+    },
+    {
+      "id": "life_time_value_4",
+      "type": "mainText",
+      "text": "Yechim har bir kunning qadrini anglash, ustuvor vazifalarni to‘g‘ri belgilash, muntazam ibodat qilish hamda oila, mehnat, ilm va dam olish uchun isrofgarchilik va haddan oshmasdan vaqt ajratishdan iborat."
+    },
+    {
+      "id": "life_time_value_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_time_value_6",
+      "type": "introduction",
+      "text": "Vaqtga to‘g‘ri munosabat iymonni mustahkamlashga, mas’uliyatlarni bajarishga, hayotda tartibni saqlashga va imkoniyatlar qo‘ldan ketmasidan ulardan foydalanishga yordam beradi."
+    },
+    {
+      "id": "life_time_value_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_time_value_8",
+      "type": "mainText",
+      "text": "Mo‘min vaqtni Allohning omonati deb biladi va uni bu dunyo hamda oxiratda foyda keltiradigan ishlarga sarflashga harakat qiladi."
+    },
+    {
+      "id": "life_time_value_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_time_value_10",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Asr (vaqt) bilan qasam! Albatta, inson ziyon ichidadir. Faqat iymon keltirganlar, solih amallar qilganlar, bir-birlariga haqiqatni tavsiya qilganlar va bir-birlariga sabrni tavsiya qilganlar bundan mustasno.»\n«Al-Asr» surasi, 103:1–3.",
+      "_closed": true
+    },
+    {
+      "id": "life_time_value_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«U kecha va kunduzni bir-birining o‘rniga keladigan qilib qo‘ydi. Bu eslashni yoki shukr qilishni istagan kishilar uchundir.»\n«Al-Furqon» surasi, 25:62.",
+      "_closed": true
+    },
+    {
+      "id": "life_time_value_12",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Qalbini Bizning zikrimizdan g‘ofil qilib qo‘ygan, havoyi nafsiga ergashgan va ishi behuda bo‘lgan kimsaga ergashma.»\n«Al-Kahf» surasi, 18:28.",
+      "_closed": true
+    },
+    {
+      "id": "life_time_value_13",
+      "type": "mainText",
+      "text": "Bu oyatlar muvaffaqiyat umrning uzunligiga emas, balki iymon, solih amallar va vaqtni oqilona ishlatishga bog‘liq ekanini eslatadi."
+    },
+    {
+      "id": "life_time_value_14",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_time_value_15",
+      "type": "hadithEvidence",
+      "text": "Ibn Abbos رضي الله عنهما rivoyat qilganlar, Payg‘ambar ﷺ dedilar:\n«Ikki ne’mat borki, ko‘p odamlar ular sababli ziyon ko‘radilar: sog‘lik va bo‘sh vaqt.»\nSahih al-Buxoriy (6412).",
+      "_closed": true
+    },
+    {
+      "id": "life_time_value_16",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas’ud رضي الله عنه rivoyat qilganlar, Payg‘ambar ﷺ dedilar:\n«Qiyomat kuni Odam farzandining qadamlari joyidan siljimaydi, toki undan... umrini qanday o‘tkazgani haqida so‘ralmaguncha...»\nSunan at-Termiziy (2417). Hadis sahih.",
+      "_closed": true
+    },
+    {
+      "id": "life_time_value_17",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_time_value_18",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari vaqtning qadriga yetar, yaxshi amallar, ilm olish, ibodat va odamlarga xizmat qilishda bir-birlaridan o‘zishga intilar edilar. Ular qo‘ldan boy berilgan imkoniyatlar ortga qaytmasligini yaxshi tushunganlar."
+    },
+    {
+      "id": "life_time_value_19",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_time_value_20",
+      "type": "mainText",
+      "text": "Imom an-Navaviy umrni asrash va uni Allohga itoatda sarflash zarurligini bayon qilgan. Qarang: «Riyoz as-Solihin», yaxshi amallarga shoshilish haqidagi bob."
+    },
+    {
+      "id": "life_time_value_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy sog‘lik va bo‘sh vaqt haqidagi hadisni sharhlar ekan, ko‘pchilik bu ne’matlarning qadrini faqat ularni yo‘qotganidan keyingina anglashini tushuntirgan. Qarang: «Fath al-Bari», 6412-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_time_value_22",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_time_value_23",
+      "type": "mainText",
+      "text": "Vaqtni qadrlash dam olmasdan yashash yoki doimo o‘zini aybdor his qilish degani emas. Islom muvozanatni saqlashni o‘rgatadi: mas’uliyatlarni bajarish, Allohga ibodat qilish, mehnat qilish, dam olish, oilaga vaqt ajratish va sog‘liq haqida g‘amxo‘rlik qilish. Yo‘qotilgan bir kun umidsizlikka sabab bo‘lmasligi kerak. Muhimi, chin dildan tavba qilish, o‘zini tuzatish va keyingi kunni yanada yaxshiroq o‘tkazishga harakat qilishdir."
+    },
+    {
+      "id": "life_time_value_24",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_time_value_25",
+      "type": "mainText",
+      "text": "Talaba har kuni ta’lim olish va Qur’on o‘qish uchun vaqt ajratadi. Ota-ona farzandlari bilan muloqotni keyinga qoldirmaydi. Xodim o‘z vazifalarini halol va vijdonan bajaradi hamda ish vaqtini behuda sarflamaydi. Inson ijtimoiy tarmoqlarni maqsadsiz tomosha qilishni cheklab, foydali ishlarga vaqt ajratadi."
+    },
+    {
+      "id": "life_time_value_26",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_time_value_27",
+      "type": "commonMistake",
+      "text": "Yaxshi ishlarni doimo keyinga qoldirish."
+    },
+    {
+      "id": "life_time_value_28",
+      "type": "commonMistake",
+      "text": "Vaqtni behuda sarflash."
+    },
+    {
+      "id": "life_time_value_29",
+      "type": "commonMistake",
+      "text": "Ko‘ngilochar mashg‘ulotlar sababli mas’uliyatlarni e’tiborsiz qoldirish."
+    },
+    {
+      "id": "life_time_value_30",
+      "type": "commonMistake",
+      "text": "O‘zini tuzatish o‘rniga o‘tgan xatolar sababli umidsizlikka tushish."
+    },
+    {
+      "id": "life_time_value_31",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_time_value_32",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_time_value_33",
+      "type": "section",
+      "title": "Vaqtimni ongli ravishda ishlatyapmanmi?"
+    },
+    {
+      "id": "life_time_value_34",
+      "type": "mainText",
+      "text": "Kunimda ibodat, oila, mehnat va ilm uchun vaqt bormi?"
+    },
+    {
+      "id": "life_time_value_35",
+      "type": "section",
+      "title": "Bugunoq nimani yaxshilashim mumkin?"
+    },
+    {
+      "id": "life_time_value_36",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_time_value_37",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Har oqshom vaqtingiz nimaga sarflanganini baholab chiqing.",
+        "Har kuni Qur’on, zikr yoki foydali ilm uchun vaqt ajrating.",
+        "Vaqtingizni olayotgan hech bo‘lmaganda bitta foydasiz odatdan voz keching.",
+        "Uzoq vaqtdan beri ortga surib kelayotgan bitta yaxshi ishni rejalashtiring va amalga oshiring."
+      ]
+    },
+    {
+      "id": "life_time_value_38",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_time_value_39",
+      "type": "mainText",
+      "text": "Vaqt Allohning omonati va Unga iymon, ibodat hamda foydali amallar orqali yaqinlashish imkoniyatidir. Mo‘min har bir kunning qadrini biladi, haddan oshmaydi, qo‘ldan boy berilgan imkoniyatlar sababli umidini yo‘qotmaydi, balki bugungi kundan Allohning roziligiga erishish yo‘lida eng yaxshi tarzda foydalanishga intiladi."
+    }
+  ]
+}

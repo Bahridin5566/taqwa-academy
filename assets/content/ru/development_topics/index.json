@@ -1,0 +1,1667 @@
+{
+  "schemaVersion": 1,
+  "language": "ru",
+  "topicCount": 236,
+  "areas": [
+    "faith",
+    "worship",
+    "heart",
+    "character",
+    "family",
+    "life_responsibility"
+  ],
+  "topics": [
+    {
+      "id": "topic_faith_what_is_iman",
+      "area": "faith",
+      "title": "Что такое иман",
+      "sortOrder": 1,
+      "globalSortOrder": 1
+    },
+    {
+      "id": "topic_faith_six_pillars",
+      "area": "faith",
+      "title": "Шесть столпов имана",
+      "sortOrder": 2,
+      "globalSortOrder": 2
+    },
+    {
+      "id": "topic_faith_belief_in_allah",
+      "area": "faith",
+      "title": "Вера в Аллаха",
+      "sortOrder": 3,
+      "globalSortOrder": 3
+    },
+    {
+      "id": "topic_faith_tawhid_meaning",
+      "area": "faith",
+      "title": "Единобожие и его значение",
+      "sortOrder": 4,
+      "globalSortOrder": 4
+    },
+    {
+      "id": "topic_faith_beautiful_names",
+      "area": "faith",
+      "title": "Прекрасные имена и качества Аллаха",
+      "sortOrder": 5,
+      "globalSortOrder": 5
+    },
+    {
+      "id": "topic_faith_angels",
+      "area": "faith",
+      "title": "Вера в ангелов",
+      "sortOrder": 6,
+      "globalSortOrder": 6
+    },
+    {
+      "id": "topic_faith_books",
+      "area": "faith",
+      "title": "Вера в Писания Аллаха",
+      "sortOrder": 7,
+      "globalSortOrder": 7
+    },
+    {
+      "id": "topic_faith_prophets",
+      "area": "faith",
+      "title": "Вера в пророков и посланников",
+      "sortOrder": 8,
+      "globalSortOrder": 8
+    },
+    {
+      "id": "topic_faith_last_day",
+      "area": "faith",
+      "title": "Вера в Последний день",
+      "sortOrder": 9,
+      "globalSortOrder": 9
+    },
+    {
+      "id": "topic_faith_qadar",
+      "area": "faith",
+      "title": "Вера в предопределение",
+      "sortOrder": 10,
+      "globalSortOrder": 10
+    },
+    {
+      "id": "topic_faith_strengthening",
+      "area": "faith",
+      "title": "Как укреплять иман",
+      "sortOrder": 11,
+      "globalSortOrder": 11
+    },
+    {
+      "id": "topic_faith_strength_weakness",
+      "area": "faith",
+      "title": "Почему иман усиливается и ослабевает",
+      "sortOrder": 12,
+      "globalSortOrder": 12
+    },
+    {
+      "id": "topic_faith_live_heart_signs",
+      "area": "faith",
+      "title": "Признаки живого сердца и крепкой веры",
+      "sortOrder": 13,
+      "globalSortOrder": 13
+    },
+    {
+      "id": "topic_faith_quran_strengthens",
+      "area": "faith",
+      "title": "Как Коран укрепляет веру",
+      "sortOrder": 14,
+      "globalSortOrder": 14
+    },
+    {
+      "id": "topic_faith_signs_contemplation",
+      "area": "faith",
+      "title": "Размышление над знамениями Аллаха",
+      "sortOrder": 15,
+      "globalSortOrder": 15
+    },
+    {
+      "id": "topic_faith_in_trials",
+      "area": "faith",
+      "title": "Вера во время испытаний",
+      "sortOrder": 16,
+      "globalSortOrder": 16
+    },
+    {
+      "id": "topic_faith_dua",
+      "area": "faith",
+      "title": "Дуа как проявление веры",
+      "sortOrder": 17,
+      "globalSortOrder": 17
+    },
+    {
+      "id": "topic_faith_tawakkul_causes",
+      "area": "faith",
+      "title": "Таваккуль и принятие причин",
+      "sortOrder": 18,
+      "globalSortOrder": 18
+    },
+    {
+      "id": "topic_faith_shirk",
+      "area": "faith",
+      "title": "Ширк: что это и почему он опасен",
+      "sortOrder": 19,
+      "globalSortOrder": 19
+    },
+    {
+      "id": "topic_faith_superstitions",
+      "area": "faith",
+      "title": "Суеверия и ложные приметы",
+      "sortOrder": 20,
+      "globalSortOrder": 20
+    },
+    {
+      "id": "topic_faith_fortune_telling",
+      "area": "faith",
+      "title": "Гадание, колдовство и обращение к предсказателям",
+      "sortOrder": 21,
+      "globalSortOrder": 21
+    },
+    {
+      "id": "topic_faith_religious_doubts",
+      "area": "faith",
+      "title": "Как относиться к религиозным сомнениям",
+      "sortOrder": 22,
+      "globalSortOrder": 22
+    },
+    {
+      "id": "topic_faith_intrusive_thoughts",
+      "area": "faith",
+      "title": "Навязчивые мысли в вопросах веры",
+      "sortOrder": 23,
+      "globalSortOrder": 23
+    },
+    {
+      "id": "topic_faith_speaking_without_knowledge",
+      "area": "faith",
+      "title": "Опасность говорить о религии без знания",
+      "sortOrder": 24,
+      "globalSortOrder": 24
+    },
+    {
+      "id": "topic_faith_love_fear_hope",
+      "area": "faith",
+      "title": "Любовь к Аллаху, страх и надежда",
+      "sortOrder": 25,
+      "globalSortOrder": 25
+    },
+    {
+      "id": "topic_worship_what_is_ibadah",
+      "area": "worship",
+      "title": "Что такое поклонение",
+      "sortOrder": 1,
+      "globalSortOrder": 26
+    },
+    {
+      "id": "topic_worship_sincerity",
+      "area": "worship",
+      "title": "Искренность в поклонении",
+      "sortOrder": 2,
+      "globalSortOrder": 27
+    },
+    {
+      "id": "topic_worship_following_sunnah",
+      "area": "worship",
+      "title": "Следование Сунне в поклонении",
+      "sortOrder": 3,
+      "globalSortOrder": 28
+    },
+    {
+      "id": "topic_worship_intention",
+      "area": "worship",
+      "title": "Намерение и его значение",
+      "sortOrder": 4,
+      "globalSortOrder": 29
+    },
+    {
+      "id": "topic_worship_small_deeds",
+      "area": "worship",
+      "title": "Постоянство в малых благих делах",
+      "sortOrder": 5,
+      "globalSortOrder": 30
+    },
+    {
+      "id": "topic_worship_obligatory_optional",
+      "area": "worship",
+      "title": "Баланс обязательного и дополнительного",
+      "sortOrder": 6,
+      "globalSortOrder": 31
+    },
+    {
+      "id": "topic_worship_transforms",
+      "area": "worship",
+      "title": "Почему поклонение меняет человека",
+      "sortOrder": 7,
+      "globalSortOrder": 32
+    },
+    {
+      "id": "topic_worship_acceptance_reasons",
+      "area": "worship",
+      "title": "Причины принятия благих дел",
+      "sortOrder": 8,
+      "globalSortOrder": 33
+    },
+    {
+      "id": "topic_worship_reduced_reward",
+      "area": "worship",
+      "title": "Что уменьшает награду за поклонение",
+      "sortOrder": 9,
+      "globalSortOrder": 34
+    },
+    {
+      "id": "topic_worship_spiritual_laziness",
+      "area": "worship",
+      "title": "Как бороться с духовной ленью",
+      "sortOrder": 10,
+      "globalSortOrder": 35
+    },
+    {
+      "id": "topic_worship_salah_importance",
+      "area": "worship",
+      "title": "Значение намаза в жизни мусульманина",
+      "sortOrder": 11,
+      "globalSortOrder": 36
+    },
+    {
+      "id": "topic_worship_salah_preparation",
+      "area": "worship",
+      "title": "Подготовка к намазу",
+      "sortOrder": 12,
+      "globalSortOrder": 37
+    },
+    {
+      "id": "topic_worship_five_daily",
+      "area": "worship",
+      "title": "Сохранение пяти ежедневных намазов",
+      "sortOrder": 13,
+      "globalSortOrder": 38
+    },
+    {
+      "id": "topic_worship_salah_on_time",
+      "area": "worship",
+      "title": "Намаз вовремя",
+      "sortOrder": 14,
+      "globalSortOrder": 39
+    },
+    {
+      "id": "topic_worship_khushu",
+      "area": "worship",
+      "title": "Хушуъ в намазе",
+      "sortOrder": 15,
+      "globalSortOrder": 40
+    },
+    {
+      "id": "topic_worship_mosque",
+      "area": "worship",
+      "title": "Намаз в мечети",
+      "sortOrder": 16,
+      "globalSortOrder": 41
+    },
+    {
+      "id": "topic_worship_jumuah",
+      "area": "worship",
+      "title": "Пятничный намаз",
+      "sortOrder": 17,
+      "globalSortOrder": 42
+    },
+    {
+      "id": "topic_worship_witr_night",
+      "area": "worship",
+      "title": "Витр и ночные молитвы",
+      "sortOrder": 18,
+      "globalSortOrder": 43
+    },
+    {
+      "id": "topic_worship_missed_prayers",
+      "area": "worship",
+      "title": "Как восполнять пропущенные намазы",
+      "sortOrder": 19,
+      "globalSortOrder": 44
+    },
+    {
+      "id": "topic_worship_salah_mistakes",
+      "area": "worship",
+      "title": "Частые ошибки в отношении намаза",
+      "sortOrder": 20,
+      "globalSortOrder": 45
+    },
+    {
+      "id": "topic_worship_fasting",
+      "area": "worship",
+      "title": "Пост и его духовный смысл",
+      "sortOrder": 21,
+      "globalSortOrder": 46
+    },
+    {
+      "id": "topic_worship_zakat",
+      "area": "worship",
+      "title": "Закят и очищение имущества",
+      "sortOrder": 22,
+      "globalSortOrder": 47
+    },
+    {
+      "id": "topic_worship_sadaqah",
+      "area": "worship",
+      "title": "Садака и скрытая благотворительность",
+      "sortOrder": 23,
+      "globalSortOrder": 48
+    },
+    {
+      "id": "topic_worship_quran_reading",
+      "area": "worship",
+      "title": "Чтение Корана как поклонение",
+      "sortOrder": 24,
+      "globalSortOrder": 49
+    },
+    {
+      "id": "topic_worship_dhikr",
+      "area": "worship",
+      "title": "Зикр Аллаха в течение дня",
+      "sortOrder": 25,
+      "globalSortOrder": 50
+    },
+    {
+      "id": "topic_worship_dua",
+      "area": "worship",
+      "title": "Дуа: смысл, условия и причины принятия",
+      "sortOrder": 26,
+      "globalSortOrder": 51
+    },
+    {
+      "id": "topic_worship_tawbah",
+      "area": "worship",
+      "title": "Покаяние как поклонение",
+      "sortOrder": 27,
+      "globalSortOrder": 52
+    },
+    {
+      "id": "topic_worship_hajj",
+      "area": "worship",
+      "title": "Хадж и его основные смыслы",
+      "sortOrder": 28,
+      "globalSortOrder": 53
+    },
+    {
+      "id": "topic_worship_udhiyah",
+      "area": "worship",
+      "title": "Курбан и смысл жертвоприношения",
+      "sortOrder": 29,
+      "globalSortOrder": 54
+    },
+    {
+      "id": "topic_worship_istikhara",
+      "area": "worship",
+      "title": "Истихара: когда и как её совершать",
+      "sortOrder": 30,
+      "globalSortOrder": 55
+    },
+    {
+      "id": "topic_heart_purification_need",
+      "area": "heart",
+      "title": "Почему необходимо очищать сердце",
+      "sortOrder": 1,
+      "globalSortOrder": 56
+    },
+    {
+      "id": "topic_heart_tawbah",
+      "area": "heart",
+      "title": "Тавба: возвращение к Аллаху",
+      "sortOrder": 2,
+      "globalSortOrder": 57
+    },
+    {
+      "id": "topic_heart_ikhlas",
+      "area": "heart",
+      "title": "Ихлас: искренность перед Аллахом",
+      "sortOrder": 3,
+      "globalSortOrder": 58
+    },
+    {
+      "id": "topic_heart_muhasaba",
+      "area": "heart",
+      "title": "Мухасаба",
+      "sortOrder": 4,
+      "globalSortOrder": 59
+    },
+    {
+      "id": "topic_heart_muraqaba",
+      "area": "heart",
+      "title": "Муракаба",
+      "sortOrder": 5,
+      "globalSortOrder": 60
+    },
+    {
+      "id": "topic_heart_love_allah",
+      "area": "heart",
+      "title": "Любовь к Аллаху",
+      "sortOrder": 6,
+      "globalSortOrder": 61
+    },
+    {
+      "id": "topic_heart_fear_hope",
+      "area": "heart",
+      "title": "Страх перед Аллахом и надежда на Него",
+      "sortOrder": 7,
+      "globalSortOrder": 62
+    },
+    {
+      "id": "topic_heart_haya",
+      "area": "heart",
+      "title": "Стыдливость перед Аллахом",
+      "sortOrder": 8,
+      "globalSortOrder": 63
+    },
+    {
+      "id": "topic_heart_ridha",
+      "area": "heart",
+      "title": "Удовлетворённость предопределением",
+      "sortOrder": 9,
+      "globalSortOrder": 64
+    },
+    {
+      "id": "topic_heart_tawakkul",
+      "area": "heart",
+      "title": "Таваккул",
+      "sortOrder": 10,
+      "globalSortOrder": 65
+    },
+    {
+      "id": "topic_heart_shukr",
+      "area": "heart",
+      "title": "Шукр",
+      "sortOrder": 11,
+      "globalSortOrder": 66
+    },
+    {
+      "id": "topic_heart_zuhd",
+      "area": "heart",
+      "title": "Зухд",
+      "sortOrder": 12,
+      "globalSortOrder": 67
+    },
+    {
+      "id": "topic_heart_riya",
+      "area": "heart",
+      "title": "Рия",
+      "sortOrder": 13,
+      "globalSortOrder": 68
+    },
+    {
+      "id": "topic_heart_self_admiration",
+      "area": "heart",
+      "title": "Самодовольство",
+      "sortOrder": 14,
+      "globalSortOrder": 69
+    },
+    {
+      "id": "topic_heart_arrogance",
+      "area": "heart",
+      "title": "Высокомерие",
+      "sortOrder": 15,
+      "globalSortOrder": 70
+    },
+    {
+      "id": "topic_heart_envy",
+      "area": "heart",
+      "title": "Зависть",
+      "sortOrder": 16,
+      "globalSortOrder": 71
+    },
+    {
+      "id": "topic_heart_malice",
+      "area": "heart",
+      "title": "Злоба и желание мести",
+      "sortOrder": 17,
+      "globalSortOrder": 72
+    },
+    {
+      "id": "topic_heart_worldly_love",
+      "area": "heart",
+      "title": "Любовь к мирскому",
+      "sortOrder": 18,
+      "globalSortOrder": 73
+    },
+    {
+      "id": "topic_heart_greed",
+      "area": "heart",
+      "title": "Жадность",
+      "sortOrder": 19,
+      "globalSortOrder": 74
+    },
+    {
+      "id": "topic_heart_praise_love",
+      "area": "heart",
+      "title": "Любовь к похвале",
+      "sortOrder": 20,
+      "globalSortOrder": 75
+    },
+    {
+      "id": "topic_heart_bad_opinion_allah",
+      "area": "heart",
+      "title": "Плохое мнение об Аллахе",
+      "sortOrder": 21,
+      "globalSortOrder": 76
+    },
+    {
+      "id": "topic_heart_despair",
+      "area": "heart",
+      "title": "Отчаяние",
+      "sortOrder": 22,
+      "globalSortOrder": 77
+    },
+    {
+      "id": "topic_heart_heedlessness",
+      "area": "heart",
+      "title": "Беспечность сердца",
+      "sortOrder": 23,
+      "globalSortOrder": 78
+    },
+    {
+      "id": "topic_heart_hardness",
+      "area": "heart",
+      "title": "Жестокость сердца",
+      "sortOrder": 24,
+      "globalSortOrder": 79
+    },
+    {
+      "id": "topic_heart_emptiness",
+      "area": "heart",
+      "title": "Духовная пустота",
+      "sortOrder": 25,
+      "globalSortOrder": 80
+    },
+    {
+      "id": "topic_heart_revival",
+      "area": "heart",
+      "title": "Как оживить сердце",
+      "sortOrder": 26,
+      "globalSortOrder": 81
+    },
+    {
+      "id": "topic_heart_sin_impact",
+      "area": "heart",
+      "title": "Влияние грехов на сердце",
+      "sortOrder": 27,
+      "globalSortOrder": 82
+    },
+    {
+      "id": "topic_heart_quran_impact",
+      "area": "heart",
+      "title": "Влияние Корана на сердце",
+      "sortOrder": 28,
+      "globalSortOrder": 83
+    },
+    {
+      "id": "topic_heart_contemplation",
+      "area": "heart",
+      "title": "Польза размышления",
+      "sortOrder": 29,
+      "globalSortOrder": 84
+    },
+    {
+      "id": "topic_heart_anxiety_faith",
+      "area": "heart",
+      "title": "Как переживать тревогу с верой",
+      "sortOrder": 30,
+      "globalSortOrder": 85
+    },
+    {
+      "id": "topic_heart_return_after_fall",
+      "area": "heart",
+      "title": "Как вернуться к Аллаху после падения",
+      "sortOrder": 31,
+      "globalSortOrder": 86
+    },
+    {
+      "id": "topic_heart_sincere_repentance",
+      "area": "heart",
+      "title": "Признаки искреннего покаяния",
+      "sortOrder": 32,
+      "globalSortOrder": 87
+    },
+    {
+      "id": "develop_patience",
+      "area": "character",
+      "title": "Сабр",
+      "sortOrder": 1,
+      "globalSortOrder": 88
+    },
+    {
+      "id": "topic_character_sidq",
+      "area": "character",
+      "title": "Правдивость",
+      "sortOrder": 2,
+      "globalSortOrder": 89
+    },
+    {
+      "id": "topic_character_hilm",
+      "area": "character",
+      "title": "Мягкость",
+      "sortOrder": 3,
+      "globalSortOrder": 90
+    },
+    {
+      "id": "topic_character_haya",
+      "area": "character",
+      "title": "Скромность",
+      "sortOrder": 4,
+      "globalSortOrder": 91
+    },
+    {
+      "id": "topic_character_tawadu",
+      "area": "character",
+      "title": "Смирение",
+      "sortOrder": 5,
+      "globalSortOrder": 92
+    },
+    {
+      "id": "topic_character_rahma",
+      "area": "character",
+      "title": "Милосердие",
+      "sortOrder": 6,
+      "globalSortOrder": 93
+    },
+    {
+      "id": "topic_character_adl",
+      "area": "character",
+      "title": "Справедливость",
+      "sortOrder": 7,
+      "globalSortOrder": 94
+    },
+    {
+      "id": "topic_character_keeping_promise",
+      "area": "character",
+      "title": "Верность обещанию",
+      "sortOrder": 8,
+      "globalSortOrder": 95
+    },
+    {
+      "id": "topic_character_reliability",
+      "area": "character",
+      "title": "Надёжность",
+      "sortOrder": 9,
+      "globalSortOrder": 96
+    },
+    {
+      "id": "topic_character_generosity",
+      "area": "character",
+      "title": "Щедрость",
+      "sortOrder": 10,
+      "globalSortOrder": 97
+    },
+    {
+      "id": "topic_character_courage",
+      "area": "character",
+      "title": "Мужество",
+      "sortOrder": 11,
+      "globalSortOrder": 98
+    },
+    {
+      "id": "topic_character_chastity",
+      "area": "character",
+      "title": "Целомудрие",
+      "sortOrder": 12,
+      "globalSortOrder": 99
+    },
+    {
+      "id": "topic_character_modesty",
+      "area": "character",
+      "title": "Стыдливость",
+      "sortOrder": 13,
+      "globalSortOrder": 100
+    },
+    {
+      "id": "topic_character_forgiveness",
+      "area": "character",
+      "title": "Прощение",
+      "sortOrder": 14,
+      "globalSortOrder": 101
+    },
+    {
+      "id": "topic_character_gratitude_people",
+      "area": "character",
+      "title": "Благодарность людям",
+      "sortOrder": 15,
+      "globalSortOrder": 102
+    },
+    {
+      "id": "topic_character_anger_management",
+      "area": "character",
+      "title": "Управление гневом",
+      "sortOrder": 16,
+      "globalSortOrder": 103
+    },
+    {
+      "id": "topic_character_rudeness",
+      "area": "character",
+      "title": "Грубость",
+      "sortOrder": 17,
+      "globalSortOrder": 104
+    },
+    {
+      "id": "topic_character_lying",
+      "area": "character",
+      "title": "Ложь",
+      "sortOrder": 18,
+      "globalSortOrder": 105
+    },
+    {
+      "id": "topic_character_gossip",
+      "area": "character",
+      "title": "Сплетни",
+      "sortOrder": 19,
+      "globalSortOrder": 106
+    },
+    {
+      "id": "topic_character_slander",
+      "area": "character",
+      "title": "Клевета",
+      "sortOrder": 20,
+      "globalSortOrder": 107
+    },
+    {
+      "id": "topic_character_mockery",
+      "area": "character",
+      "title": "Насмешки",
+      "sortOrder": 21,
+      "globalSortOrder": 108
+    },
+    {
+      "id": "topic_character_schadenfreude",
+      "area": "character",
+      "title": "Злорадство",
+      "sortOrder": 22,
+      "globalSortOrder": 109
+    },
+    {
+      "id": "topic_character_suspicion",
+      "area": "character",
+      "title": "Подозрительность",
+      "sortOrder": 23,
+      "globalSortOrder": 110
+    },
+    {
+      "id": "topic_character_resentment",
+      "area": "character",
+      "title": "Обидчивость",
+      "sortOrder": 24,
+      "globalSortOrder": 111
+    },
+    {
+      "id": "topic_character_stubbornness",
+      "area": "character",
+      "title": "Упрямство",
+      "sortOrder": 25,
+      "globalSortOrder": 112
+    },
+    {
+      "id": "topic_character_haste",
+      "area": "character",
+      "title": "Поспешность",
+      "sortOrder": 26,
+      "globalSortOrder": 113
+    },
+    {
+      "id": "topic_character_idle_talk",
+      "area": "character",
+      "title": "Пустословие",
+      "sortOrder": 27,
+      "globalSortOrder": 114
+    },
+    {
+      "id": "topic_character_hypocrisy",
+      "area": "character",
+      "title": "Двуличие",
+      "sortOrder": 28,
+      "globalSortOrder": 115
+    },
+    {
+      "id": "topic_character_injustice",
+      "area": "character",
+      "title": "Несправедливость",
+      "sortOrder": 29,
+      "globalSortOrder": 116
+    },
+    {
+      "id": "topic_character_ingratitude",
+      "area": "character",
+      "title": "Неблагодарность",
+      "sortOrder": 30,
+      "globalSortOrder": 117
+    },
+    {
+      "id": "topic_character_speech_adab",
+      "area": "character",
+      "title": "Адаб разговора",
+      "sortOrder": 31,
+      "globalSortOrder": 118
+    },
+    {
+      "id": "topic_character_listening",
+      "area": "character",
+      "title": "Умение слушать",
+      "sortOrder": 32,
+      "globalSortOrder": 119
+    },
+    {
+      "id": "topic_character_giving_advice",
+      "area": "character",
+      "title": "Как давать совет",
+      "sortOrder": 33,
+      "globalSortOrder": 120
+    },
+    {
+      "id": "topic_character_accepting_criticism",
+      "area": "character",
+      "title": "Как принимать критику",
+      "sortOrder": 34,
+      "globalSortOrder": 121
+    },
+    {
+      "id": "topic_character_admitting_mistakes",
+      "area": "character",
+      "title": "Как признавать ошибки",
+      "sortOrder": 35,
+      "globalSortOrder": 122
+    },
+    {
+      "id": "topic_character_conflict",
+      "area": "character",
+      "title": "Поведение при конфликте",
+      "sortOrder": 36,
+      "globalSortOrder": 123
+    },
+    {
+      "id": "topic_character_respect_elders",
+      "area": "character",
+      "title": "Уважение к старшим",
+      "sortOrder": 37,
+      "globalSortOrder": 124
+    },
+    {
+      "id": "topic_character_husnuz_zan",
+      "area": "character",
+      "title": "Хорошее мнение о людях",
+      "sortOrder": 38,
+      "globalSortOrder": 125
+    },
+    {
+      "id": "topic_character_others_rights",
+      "area": "character",
+      "title": "Соблюдение чужих прав",
+      "sortOrder": 39,
+      "globalSortOrder": 126
+    },
+    {
+      "id": "topic_character_online",
+      "area": "character",
+      "title": "Исламский характер в интернете",
+      "sortOrder": 40,
+      "globalSortOrder": 127
+    },
+    {
+      "id": "topic_family_honoring_parents",
+      "area": "family",
+      "title": "Почтение к родителям",
+      "sortOrder": 1,
+      "globalSortOrder": 128
+    },
+    {
+      "id": "topic_family_children_duties",
+      "area": "family",
+      "title": "Обязанности детей перед родителями",
+      "sortOrder": 2,
+      "globalSortOrder": 129
+    },
+    {
+      "id": "topic_family_elderly_care",
+      "area": "family",
+      "title": "Забота о пожилых родителях",
+      "sortOrder": 3,
+      "globalSortOrder": 130
+    },
+    {
+      "id": "topic_family_kinship",
+      "area": "family",
+      "title": "Родственные связи",
+      "sortOrder": 4,
+      "globalSortOrder": 131
+    },
+    {
+      "id": "topic_family_restoring_ties",
+      "area": "family",
+      "title": "Как восстановить отношения",
+      "sortOrder": 5,
+      "globalSortOrder": 132
+    },
+    {
+      "id": "topic_family_obedience_limits",
+      "area": "family",
+      "title": "Границы послушания родителям",
+      "sortOrder": 6,
+      "globalSortOrder": 133
+    },
+    {
+      "id": "topic_family_non_muslim_relatives",
+      "area": "family",
+      "title": "Отношение к неверующим родственникам",
+      "sortOrder": 7,
+      "globalSortOrder": 134
+    },
+    {
+      "id": "topic_family_property_disputes",
+      "area": "family",
+      "title": "Семейные имущественные споры",
+      "sortOrder": 8,
+      "globalSortOrder": 135
+    },
+    {
+      "id": "topic_family_marriage_goals",
+      "area": "family",
+      "title": "Цели брака",
+      "sortOrder": 9,
+      "globalSortOrder": 136
+    },
+    {
+      "id": "topic_family_spouse_choice",
+      "area": "family",
+      "title": "Выбор супруга",
+      "sortOrder": 10,
+      "globalSortOrder": 137
+    },
+    {
+      "id": "topic_family_marriage_prep",
+      "area": "family",
+      "title": "Подготовка к браку",
+      "sortOrder": 11,
+      "globalSortOrder": 138
+    },
+    {
+      "id": "topic_family_spouse_rights",
+      "area": "family",
+      "title": "Права мужа и жены",
+      "sortOrder": 12,
+      "globalSortOrder": 139
+    },
+    {
+      "id": "topic_family_mutual_respect",
+      "area": "family",
+      "title": "Взаимное уважение",
+      "sortOrder": 13,
+      "globalSortOrder": 140
+    },
+    {
+      "id": "topic_family_love_mercy",
+      "area": "family",
+      "title": "Любовь и милосердие",
+      "sortOrder": 14,
+      "globalSortOrder": 141
+    },
+    {
+      "id": "topic_family_provision",
+      "area": "family",
+      "title": "Материальное обеспечение семьи",
+      "sortOrder": 15,
+      "globalSortOrder": 142
+    },
+    {
+      "id": "topic_family_household_duties",
+      "area": "family",
+      "title": "Домашние обязанности",
+      "sortOrder": 16,
+      "globalSortOrder": 143
+    },
+    {
+      "id": "topic_family_jealousy",
+      "area": "family",
+      "title": "Ревность",
+      "sortOrder": 17,
+      "globalSortOrder": 144
+    },
+    {
+      "id": "topic_family_secrets",
+      "area": "family",
+      "title": "Тайны семьи",
+      "sortOrder": 18,
+      "globalSortOrder": 145
+    },
+    {
+      "id": "topic_family_conflicts",
+      "area": "family",
+      "title": "Семейные конфликты",
+      "sortOrder": 19,
+      "globalSortOrder": 146
+    },
+    {
+      "id": "topic_family_spousal_forgiveness",
+      "area": "family",
+      "title": "Прощение между супругами",
+      "sortOrder": 20,
+      "globalSortOrder": 147
+    },
+    {
+      "id": "topic_family_relatives_interference",
+      "area": "family",
+      "title": "Вмешательство родственников",
+      "sortOrder": 21,
+      "globalSortOrder": 148
+    },
+    {
+      "id": "topic_family_divorce",
+      "area": "family",
+      "title": "Развод",
+      "sortOrder": 22,
+      "globalSortOrder": 149
+    },
+    {
+      "id": "topic_family_post_divorce_rights",
+      "area": "family",
+      "title": "Права после развода",
+      "sortOrder": 23,
+      "globalSortOrder": 150
+    },
+    {
+      "id": "topic_family_children_amanah",
+      "area": "family",
+      "title": "Дети как аманат",
+      "sortOrder": 24,
+      "globalSortOrder": 151
+    },
+    {
+      "id": "topic_family_parent_responsibility",
+      "area": "family",
+      "title": "Ответственность родителей",
+      "sortOrder": 25,
+      "globalSortOrder": 152
+    },
+    {
+      "id": "topic_family_children_faith",
+      "area": "family",
+      "title": "Воспитание веры у детей",
+      "sortOrder": 26,
+      "globalSortOrder": 153
+    },
+    {
+      "id": "topic_family_teaching_salah",
+      "area": "family",
+      "title": "Обучение ребёнка намазу",
+      "sortOrder": 27,
+      "globalSortOrder": 154
+    },
+    {
+      "id": "topic_family_discipline",
+      "area": "family",
+      "title": "Мягкость и дисциплина",
+      "sortOrder": 28,
+      "globalSortOrder": 155
+    },
+    {
+      "id": "topic_family_child_humiliation",
+      "area": "family",
+      "title": "Унижение ребёнка",
+      "sortOrder": 29,
+      "globalSortOrder": 156
+    },
+    {
+      "id": "topic_family_fairness_children",
+      "area": "family",
+      "title": "Справедливость между детьми",
+      "sortOrder": 30,
+      "globalSortOrder": 157
+    },
+    {
+      "id": "topic_family_parent_example",
+      "area": "family",
+      "title": "Личный пример родителей",
+      "sortOrder": 31,
+      "globalSortOrder": 158
+    },
+    {
+      "id": "topic_family_adolescence",
+      "area": "family",
+      "title": "Подростковый возраст",
+      "sortOrder": 32,
+      "globalSortOrder": 159
+    },
+    {
+      "id": "topic_family_children_internet",
+      "area": "family",
+      "title": "Интернет и дети",
+      "sortOrder": 33,
+      "globalSortOrder": 160
+    },
+    {
+      "id": "topic_family_children_education",
+      "area": "family",
+      "title": "Образование детей",
+      "sortOrder": 34,
+      "globalSortOrder": 161
+    },
+    {
+      "id": "topic_family_withdrawn_child",
+      "area": "family",
+      "title": "Общение с замкнутым ребёнком",
+      "sortOrder": 35,
+      "globalSortOrder": 162
+    },
+    {
+      "id": "topic_family_parents_dua",
+      "area": "family",
+      "title": "Дуа родителей за детей",
+      "sortOrder": 36,
+      "globalSortOrder": 163
+    },
+    {
+      "id": "topic_family_islamic_atmosphere",
+      "area": "family",
+      "title": "Исламская атмосфера в доме",
+      "sortOrder": 37,
+      "globalSortOrder": 164
+    },
+    {
+      "id": "topic_family_joint_worship",
+      "area": "family",
+      "title": "Совместное поклонение семьи",
+      "sortOrder": 38,
+      "globalSortOrder": 165
+    },
+    {
+      "id": "topic_family_council",
+      "area": "family",
+      "title": "Семейный совет",
+      "sortOrder": 39,
+      "globalSortOrder": 166
+    },
+    {
+      "id": "topic_family_hospitality",
+      "area": "family",
+      "title": "Гостеприимство",
+      "sortOrder": 40,
+      "globalSortOrder": 167
+    },
+    {
+      "id": "topic_family_neighbors",
+      "area": "family",
+      "title": "Отношение к соседям",
+      "sortOrder": 41,
+      "globalSortOrder": 168
+    },
+    {
+      "id": "topic_family_budget",
+      "area": "family",
+      "title": "Семейный бюджет",
+      "sortOrder": 42,
+      "globalSortOrder": 169
+    },
+    {
+      "id": "topic_family_internal_debts",
+      "area": "family",
+      "title": "Долги внутри семьи",
+      "sortOrder": 43,
+      "globalSortOrder": 170
+    },
+    {
+      "id": "topic_family_sick_relatives",
+      "area": "family",
+      "title": "Забота о больных родственниках",
+      "sortOrder": 44,
+      "globalSortOrder": 171
+    },
+    {
+      "id": "topic_life_halal_income",
+      "area": "life_responsibility",
+      "title": "Халяльный заработок",
+      "sortOrder": 1,
+      "globalSortOrder": 172
+    },
+    {
+      "id": "topic_life_honest_trade",
+      "area": "life_responsibility",
+      "title": "Честность в торговле",
+      "sortOrder": 2,
+      "globalSortOrder": 173
+    },
+    {
+      "id": "topic_life_work_worship",
+      "area": "life_responsibility",
+      "title": "Работа как поклонение",
+      "sortOrder": 3,
+      "globalSortOrder": 174
+    },
+    {
+      "id": "topic_life_diligence",
+      "area": "life_responsibility",
+      "title": "Добросовестность в труде",
+      "sortOrder": 4,
+      "globalSortOrder": 175
+    },
+    {
+      "id": "topic_life_buyer_deception",
+      "area": "life_responsibility",
+      "title": "Обман покупателя",
+      "sortOrder": 5,
+      "globalSortOrder": 176
+    },
+    {
+      "id": "topic_life_hiding_defects",
+      "area": "life_responsibility",
+      "title": "Скрытие недостатков товара",
+      "sortOrder": 6,
+      "globalSortOrder": 177
+    },
+    {
+      "id": "topic_life_honest_measure",
+      "area": "life_responsibility",
+      "title": "Честная мера и вес",
+      "sortOrder": 7,
+      "globalSortOrder": 178
+    },
+    {
+      "id": "topic_life_bribery",
+      "area": "life_responsibility",
+      "title": "Взятка",
+      "sortOrder": 8,
+      "globalSortOrder": 179
+    },
+    {
+      "id": "topic_life_embezzlement",
+      "area": "life_responsibility",
+      "title": "Присвоение чужого имущества",
+      "sortOrder": 9,
+      "globalSortOrder": 180
+    },
+    {
+      "id": "topic_life_work_time",
+      "area": "life_responsibility",
+      "title": "Использование рабочего времени",
+      "sortOrder": 10,
+      "globalSortOrder": 181
+    },
+    {
+      "id": "topic_life_employer_duty",
+      "area": "life_responsibility",
+      "title": "Ответственность работодателя",
+      "sortOrder": 11,
+      "globalSortOrder": 182
+    },
+    {
+      "id": "topic_life_worker_rights",
+      "area": "life_responsibility",
+      "title": "Права работника",
+      "sortOrder": 12,
+      "globalSortOrder": 183
+    },
+    {
+      "id": "topic_life_delayed_wages",
+      "area": "life_responsibility",
+      "title": "Задержка заработной платы",
+      "sortOrder": 13,
+      "globalSortOrder": 184
+    },
+    {
+      "id": "topic_life_business_partnership",
+      "area": "life_responsibility",
+      "title": "Партнёрство в бизнесе",
+      "sortOrder": 14,
+      "globalSortOrder": 185
+    },
+    {
+      "id": "topic_life_trust_accountability",
+      "area": "life_responsibility",
+      "title": "Доверие и отчётность",
+      "sortOrder": 15,
+      "globalSortOrder": 186
+    },
+    {
+      "id": "topic_life_fair_competition",
+      "area": "life_responsibility",
+      "title": "Конкуренция без вреда",
+      "sortOrder": 16,
+      "globalSortOrder": 187
+    },
+    {
+      "id": "topic_life_keeping_promises",
+      "area": "life_responsibility",
+      "title": "Выполнение обещаний",
+      "sortOrder": 17,
+      "globalSortOrder": 188
+    },
+    {
+      "id": "topic_life_wealth_attitude",
+      "area": "life_responsibility",
+      "title": "Отношение к богатству",
+      "sortOrder": 18,
+      "globalSortOrder": 189
+    },
+    {
+      "id": "topic_life_debt_responsibility",
+      "area": "life_responsibility",
+      "title": "Долги и ответственность должника",
+      "sortOrder": 19,
+      "globalSortOrder": 190
+    },
+    {
+      "id": "topic_life_dangerous_debt",
+      "area": "life_responsibility",
+      "title": "Когда долг становится опасным",
+      "sortOrder": 20,
+      "globalSortOrder": 191
+    },
+    {
+      "id": "topic_life_repaying_debts",
+      "area": "life_responsibility",
+      "title": "Возвращение долгов",
+      "sortOrder": 21,
+      "globalSortOrder": 192
+    },
+    {
+      "id": "topic_life_wastefulness",
+      "area": "life_responsibility",
+      "title": "Расточительство",
+      "sortOrder": 22,
+      "globalSortOrder": 193
+    },
+    {
+      "id": "topic_life_greed",
+      "area": "life_responsibility",
+      "title": "Жадность",
+      "sortOrder": 23,
+      "globalSortOrder": 194
+    },
+    {
+      "id": "topic_life_household_budget",
+      "area": "life_responsibility",
+      "title": "Семейный бюджет",
+      "sortOrder": 24,
+      "globalSortOrder": 195
+    },
+    {
+      "id": "topic_life_savings",
+      "area": "life_responsibility",
+      "title": "Накопления",
+      "sortOrder": 25,
+      "globalSortOrder": 196
+    },
+    {
+      "id": "topic_life_zakat_wealth",
+      "area": "life_responsibility",
+      "title": "Закят имущества",
+      "sortOrder": 26,
+      "globalSortOrder": 197
+    },
+    {
+      "id": "topic_life_sadaqah",
+      "area": "life_responsibility",
+      "title": "Садака",
+      "sortOrder": 27,
+      "globalSortOrder": 198
+    },
+    {
+      "id": "topic_life_inheritance",
+      "area": "life_responsibility",
+      "title": "Наследство",
+      "sortOrder": 28,
+      "globalSortOrder": 199
+    },
+    {
+      "id": "topic_life_others_property",
+      "area": "life_responsibility",
+      "title": "Чужое имущество",
+      "sortOrder": 29,
+      "globalSortOrder": 200
+    },
+    {
+      "id": "topic_life_usury",
+      "area": "life_responsibility",
+      "title": "Ростовщичество",
+      "sortOrder": 30,
+      "globalSortOrder": 201
+    },
+    {
+      "id": "topic_life_time_value",
+      "area": "life_responsibility",
+      "title": "Ценность времени",
+      "sortOrder": 31,
+      "globalSortOrder": 202
+    },
+    {
+      "id": "topic_life_daily_planning",
+      "area": "life_responsibility",
+      "title": "Планирование дня",
+      "sortOrder": 32,
+      "globalSortOrder": 203
+    },
+    {
+      "id": "topic_life_procrastination",
+      "area": "life_responsibility",
+      "title": "Борьба с откладыванием дел",
+      "sortOrder": 33,
+      "globalSortOrder": 204
+    },
+    {
+      "id": "topic_life_balance",
+      "area": "life_responsibility",
+      "title": "Баланс семьи, работы и религии",
+      "sortOrder": 34,
+      "globalSortOrder": 205
+    },
+    {
+      "id": "topic_life_discipline",
+      "area": "life_responsibility",
+      "title": "Дисциплина",
+      "sortOrder": 35,
+      "globalSortOrder": 206
+    },
+    {
+      "id": "topic_life_sleep_routine",
+      "area": "life_responsibility",
+      "title": "Сон и утренний распорядок",
+      "sortOrder": 36,
+      "globalSortOrder": 207
+    },
+    {
+      "id": "topic_life_early_morning",
+      "area": "life_responsibility",
+      "title": "Польза раннего начала дня",
+      "sortOrder": 37,
+      "globalSortOrder": 208
+    },
+    {
+      "id": "topic_life_rest",
+      "area": "life_responsibility",
+      "title": "Отдых",
+      "sortOrder": 38,
+      "globalSortOrder": 209
+    },
+    {
+      "id": "topic_life_internet_time",
+      "area": "life_responsibility",
+      "title": "Интернет и потеря времени",
+      "sortOrder": 39,
+      "globalSortOrder": 210
+    },
+    {
+      "id": "topic_life_finishing_tasks",
+      "area": "life_responsibility",
+      "title": "Как доводить дела до конца",
+      "sortOrder": 40,
+      "globalSortOrder": 211
+    },
+    {
+      "id": "topic_life_neighbors_rights",
+      "area": "life_responsibility",
+      "title": "Права соседей",
+      "sortOrder": 41,
+      "globalSortOrder": 212
+    },
+    {
+      "id": "topic_life_helping_needy",
+      "area": "life_responsibility",
+      "title": "Забота о нуждающихся",
+      "sortOrder": 42,
+      "globalSortOrder": 213
+    },
+    {
+      "id": "topic_life_public_responsibility",
+      "area": "life_responsibility",
+      "title": "Общественная ответственность",
+      "sortOrder": 43,
+      "globalSortOrder": 214
+    },
+    {
+      "id": "topic_life_law_compliance",
+      "area": "life_responsibility",
+      "title": "Соблюдение закона",
+      "sortOrder": 44,
+      "globalSortOrder": 215
+    },
+    {
+      "id": "topic_life_environment",
+      "area": "life_responsibility",
+      "title": "Забота об окружающей среде",
+      "sortOrder": 45,
+      "globalSortOrder": 216
+    },
+    {
+      "id": "topic_life_public_cleanliness",
+      "area": "life_responsibility",
+      "title": "Чистота общественных мест",
+      "sortOrder": 46,
+      "globalSortOrder": 217
+    },
+    {
+      "id": "topic_life_online_words",
+      "area": "life_responsibility",
+      "title": "Ответственность за слова в интернете",
+      "sortOrder": 47,
+      "globalSortOrder": 218
+    },
+    {
+      "id": "topic_life_unverified_info",
+      "area": "life_responsibility",
+      "title": "Распространение непроверенной информации",
+      "sortOrder": 48,
+      "globalSortOrder": 219
+    },
+    {
+      "id": "topic_life_disagreement_adab",
+      "area": "life_responsibility",
+      "title": "Исламский этикет разногласий",
+      "sortOrder": 49,
+      "globalSortOrder": 220
+    },
+    {
+      "id": "topic_life_helping_hardship",
+      "area": "life_responsibility",
+      "title": "Помощь человеку в трудности",
+      "sortOrder": 50,
+      "globalSortOrder": 221
+    },
+    {
+      "id": "topic_life_non_muslim_justice",
+      "area": "life_responsibility",
+      "title": "Справедливость к немусульманам",
+      "sortOrder": 51,
+      "globalSortOrder": 222
+    },
+    {
+      "id": "topic_life_societal_benefit",
+      "area": "life_responsibility",
+      "title": "Полезность обществу",
+      "sortOrder": 52,
+      "globalSortOrder": 223
+    },
+    {
+      "id": "topic_life_hard_decisions",
+      "area": "life_responsibility",
+      "title": "Как принимать трудные решения",
+      "sortOrder": 53,
+      "globalSortOrder": 224
+    },
+    {
+      "id": "topic_life_istikhara_advice",
+      "area": "life_responsibility",
+      "title": "Истихара и совет",
+      "sortOrder": 54,
+      "globalSortOrder": 225
+    },
+    {
+      "id": "topic_life_success_failure",
+      "area": "life_responsibility",
+      "title": "Отношение к успеху и неудаче",
+      "sortOrder": 55,
+      "globalSortOrder": 226
+    },
+    {
+      "id": "topic_life_property_loss",
+      "area": "life_responsibility",
+      "title": "Потеря имущества",
+      "sortOrder": 56,
+      "globalSortOrder": 227
+    },
+    {
+      "id": "topic_life_unemployment",
+      "area": "life_responsibility",
+      "title": "Безработица",
+      "sortOrder": 57,
+      "globalSortOrder": 228
+    },
+    {
+      "id": "topic_life_illness_treatment",
+      "area": "life_responsibility",
+      "title": "Болезнь и лечение",
+      "sortOrder": 58,
+      "globalSortOrder": 229
+    },
+    {
+      "id": "topic_life_death_loved_one",
+      "area": "life_responsibility",
+      "title": "Смерть близкого",
+      "sortOrder": 59,
+      "globalSortOrder": 230
+    },
+    {
+      "id": "topic_life_aging_preparation",
+      "area": "life_responsibility",
+      "title": "Подготовка к старости",
+      "sortOrder": 60,
+      "globalSortOrder": 231
+    },
+    {
+      "id": "topic_worship_fajr",
+      "area": "worship",
+      "title": "Намаз Фаджр",
+      "sortOrder": 31,
+      "globalSortOrder": 232
+    },
+    {
+      "id": "topic_worship_morning_evening_adhkar",
+      "area": "worship",
+      "title": "Утренние и вечерние азкары",
+      "sortOrder": 32,
+      "globalSortOrder": 233
+    },
+    {
+      "id": "topic_worship_dua_before_sleep",
+      "area": "worship",
+      "title": "Дуа перед сном",
+      "sortOrder": 33,
+      "globalSortOrder": 234
+    },
+    {
+      "id": "topic_character_good_akhlaq",
+      "area": "character",
+      "title": "Хороший нрав",
+      "sortOrder": 41,
+      "globalSortOrder": 235
+    },
+    {
+      "id": "topic_life_redressing_harm",
+      "area": "life_responsibility",
+      "title": "Возмещение причинённого вреда",
+      "sortOrder": 61,
+      "globalSortOrder": 236
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_salah_preparation",
+  "title": "Preparing for Salah",
+  "subtitle": "Preparation includes knowing the time, purification, cleanliness of place and clothing, covering the awrah, facing the qiblah, and the applicable intention. Wudu is explained in Al-Ma’idah 5:6. The Messenger of Allah ﷺ taught that prayer without purification is not accepted (Sahih Muslim, no. 224).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_salah_preparation_1",
+      "type": "introduction",
+      "text": "Preparation includes knowing the time, purification, cleanliness of place and clothing, covering the awrah, facing the qiblah, and the applicable intention. Wudu is explained in Al-Ma’idah 5:6. The Messenger of Allah ﷺ taught that prayer without purification is not accepted (Sahih Muslim, no. 224)."
+    },
+    {
+      "id": "worship_salah_preparation_2",
+      "type": "mainText",
+      "text": "Check the time, perform wudu without wasting water, remove distractions, and arrive calmly. Detailed Hanafi conditions concerning nullifiers, impurity, awrah, qiblah, and intention require scholar review."
+    }
+  ]
+}

@@ -1,0 +1,475 @@
+{
+  "lessonId": "topic_life_hiding_defects",
+  "title": "Concealing Product Defects",
+  "subtitle": "Some people believe that a seller is only required to answer the buyer’s direct questions. If the buyer does not ask about a specific defect, they assume that it is acceptable to remain silent about it.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_hiding_defects_1",
+      "type": "section",
+      "title": "Concealing Product Defects"
+    },
+    {
+      "id": "life_hiding_defects_2",
+      "type": "mainText",
+      "text": "Trade is built on trust. A buyer makes a purchasing decision based on the product description, the seller’s statements, photographs, documents, and available information. Therefore, a seller is responsible not only for refraining from telling outright lies, but also for not deliberately concealing significant defects that are known to them."
+    },
+    {
+      "id": "life_hiding_defects_3",
+      "type": "mainText",
+      "text": "The problem arises when a seller knows about a defect that could affect the product’s price, safety, quality, service life, or suitability for use, yet remains silent about it, hoping that the buyer will not notice anything. Sometimes a product is presented only from its best angle, damage is covered up, a malfunction is temporarily disguised, or ambiguous descriptions are used to create a false impression."
+    },
+    {
+      "id": "life_hiding_defects_4",
+      "type": "mainText",
+      "text": "Such behavior is different from a situation in which the seller genuinely did not know about a hidden problem. Islam distinguishes between deliberate deception and unintentional ignorance. However, if a previously unknown defect is discovered after the sale, a person must act honestly, disclose the truth, and resolve the matter fairly within the limits of the contract, the lawful rights of the parties, and the applicable rules."
+    },
+    {
+      "id": "life_hiding_defects_5",
+      "type": "section",
+      "title": "Why It Is Important to Study This Topic"
+    },
+    {
+      "id": "life_hiding_defects_6",
+      "type": "introduction",
+      "text": "Some people believe that a seller is only required to answer the buyer’s direct questions. If the buyer does not ask about a specific defect, they assume that it is acceptable to remain silent about it."
+    },
+    {
+      "id": "life_hiding_defects_7",
+      "type": "introduction",
+      "text": "However, the buyer’s consent should be based on a truthful understanding of the product. If significant information is deliberately concealed, apparent consent does not always reflect the buyer’s genuine choice. Had the buyer known the truth beforehand, they might have declined the purchase, requested a different price, or chosen another product."
+    },
+    {
+      "id": "life_hiding_defects_8",
+      "type": "introduction",
+      "text": "Concealing defects causes financial harm to people, destroys trust, and may make one’s earnings unlawful or doubtful. It also gives rise to disputes, mutual resentment, and the loss of business reputation."
+    },
+    {
+      "id": "life_hiding_defects_9",
+      "type": "introduction",
+      "text": "The solution is to disclose known significant defects in advance, describe the product clearly and truthfully, and avoid creating false expectations in the buyer. If the seller is uncertain about something, they should say so openly rather than presenting an assumption as an established fact."
+    },
+    {
+      "id": "life_hiding_defects_10",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "life_hiding_defects_11",
+      "type": "mainText",
+      "text": "A significant defect is one that could reasonably influence the buyer’s decision, the product’s price, safety, quality, intended purpose, or its ability to function normally."
+    },
+    {
+      "id": "life_hiding_defects_12",
+      "type": "mainText",
+      "text": "Such defects may include serious damage, a malfunction, previous repairs, counterfeit status, an expired shelf life, improper storage conditions, the absence of an important feature, or any other circumstance that reduces the product’s value or suitability."
+    },
+    {
+      "id": "life_hiding_defects_13",
+      "type": "mainText",
+      "text": "A seller who knows about such a defect must not conceal it. Simply avoiding direct lies is not enough. Deliberate silence, disguising a defect, or using wording that creates a false impression can also be forms of deception."
+    },
+    {
+      "id": "life_hiding_defects_14",
+      "type": "mainText",
+      "text": "At the same time, a seller is not responsible for something they genuinely did not know and could not reasonably have discovered. A hidden defect that was unknown to them does not, by itself, make them a deceiver. Responsibility is connected to knowledge, intention, and subsequent conduct."
+    },
+    {
+      "id": "life_hiding_defects_15",
+      "type": "mainText",
+      "text": "If the seller learns about the problem later, honesty requires them not to conceal the new information or avoid a fair resolution. The specific consequences may depend on the type of product, the terms of the contract, warranties, applicable laws, and the factual circumstances."
+    },
+    {
+      "id": "life_hiding_defects_16",
+      "type": "mainText",
+      "text": "The buyer is also required to act honestly. They must not invent defects, exaggerate the extent of damage, conceal improper use of the product, or demand something to which they have no right."
+    },
+    {
+      "id": "life_hiding_defects_17",
+      "type": "mainText",
+      "text": "In this way, fair trade protects both parties: the seller discloses known significant facts, and the buyer does not abuse their rights."
+    },
+    {
+      "id": "life_hiding_defects_18",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "life_hiding_defects_19",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“O you who have believed, do not consume one another’s wealth unjustly, but only through trade conducted by mutual consent.”\nSurah An-Nisa, 4:29.",
+      "_closed": true
+    },
+    {
+      "id": "life_hiding_defects_20",
+      "type": "mainText",
+      "text": "This verse shows that another person’s property becomes lawful through a fair transaction and genuine mutual consent. If a seller deliberately conceals a significant defect that could change the buyer’s decision, this contradicts the meaning of honest consent."
+    },
+    {
+      "id": "life_hiding_defects_21",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“Give full measure and do not be among those who cause loss. Weigh with an accurate balance. Do not deprive people of what is rightfully theirs, and do not spread corruption throughout the land.”\nSurah Ash-Shu'ara, 26:181–183.",
+      "_closed": true
+    },
+    {
+      "id": "life_hiding_defects_22",
+      "type": "mainText",
+      "text": "These verses prohibit diminishing people’s rights. This principle applies not only to the weight or quantity of a product, but also to its quality, condition, and significant characteristics. One may not take full payment while knowingly giving someone less than what was presented or promised."
+    },
+    {
+      "id": "life_hiding_defects_23",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“Woe to those who give less than due—those who, when they take a measure from people, take in full, but when they give by measure or weight to them, they cause loss.”\nSurah Al-Mutaffifin, 83:1–3.",
+      "_closed": true
+    },
+    {
+      "id": "life_hiding_defects_24",
+      "type": "mainText",
+      "text": "These verses condemn double standards: demanding full respect for one’s own rights while reducing the rights of others. Concealing a known defect may be one form of such unjust deprivation."
+    },
+    {
+      "id": "life_hiding_defects_25",
+      "type": "section",
+      "title": "What the Authentic Sunnah Says"
+    },
+    {
+      "id": "life_hiding_defects_26",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ passed by a pile of grain, put his hand into it, and found that it was damp inside. He asked:\n“What is this, O owner of the grain?”\nThe man replied:\n“It was soaked by the rain, O Messenger of Allah.”\nThe Prophet ﷺ then said:\n“Why did you not place it on top so that people could see it? Whoever deceives us is not one of us.”\nSahih Muslim (102).",
+      "_closed": true
+    },
+    {
+      "id": "life_hiding_defects_27",
+      "type": "mainText",
+      "text": "The seller did not deny that the grain was damp, but he had placed it inside the pile so that buyers would not see the defect. This hadith shows that deception may consist not only of spoken lies, but also of deliberately concealing a known defect."
+    },
+    {
+      "id": "life_hiding_defects_28",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ also said:\n“If the seller and the buyer are truthful and clarify everything, their transaction will be blessed. But if they conceal and lie, the blessing of their transaction will be erased.”\nSahih al-Bukhari (2079); Sahih Muslim (1532).",
+      "_closed": true
+    },
+    {
+      "id": "life_hiding_defects_29",
+      "type": "mainText",
+      "text": "This hadith links the barakah of a transaction to two qualities: truthfulness and full disclosure. A seller must not only refrain from making false statements, but must also disclose known circumstances that are of significant importance to the transaction."
+    },
+    {
+      "id": "life_hiding_defects_30",
+      "type": "mainText",
+      "text": "If the seller did not know about a hidden defect, their lack of knowledge should not automatically be treated as deliberate deception. However, once the problem becomes known, they must act truthfully and strive for a fair resolution."
+    },
+    {
+      "id": "life_hiding_defects_31",
+      "type": "mainText",
+      "text": "Complex questions concerning whether a particular defect is significant, whether the seller should have known about it, what rights each party has, whether a return, price reduction, or compensation is appropriate, require consultation with a trustworthy knowledgeable scholar and an appropriately qualified specialist."
+    },
+    {
+      "id": "life_hiding_defects_32",
+      "type": "section",
+      "title": "How the Companions Understood This"
+    },
+    {
+      "id": "life_hiding_defects_33",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that honest trade is impossible without openly disclosing what genuinely affects the transaction. They knew that people’s wealth must not be acquired through deception or by concealing known defects."
+    },
+    {
+      "id": "life_hiding_defects_34",
+      "type": "mainText",
+      "text": "Hakim ibn Hizam رضي الله عنه reported that the Messenger of Allah ﷺ said:"
+    },
+    {
+      "id": "life_hiding_defects_35",
+      "type": "mainText",
+      "text": "“If the seller and the buyer are truthful and clarify everything, their transaction will be blessed. But if they conceal and lie, the blessing of their transaction will be erased.”"
+    },
+    {
+      "id": "life_hiding_defects_36",
+      "type": "mainText",
+      "text": "Sahih al-Bukhari (2079); Sahih Muslim (1532)."
+    },
+    {
+      "id": "life_hiding_defects_37",
+      "type": "mainText",
+      "text": "The Companions understood that the words “clarify everything” refer to circumstances that are relevant to the transaction. This is why truthfulness and openness become a cause of barakah, while concealing a known defect deprives the transaction of blessing."
+    },
+    {
+      "id": "life_hiding_defects_38",
+      "type": "mainText",
+      "text": "Abu Hurayrah رضي الله عنه also reported that when the Messenger of Allah ﷺ discovered damp grain hidden inside a pile, he said:"
+    },
+    {
+      "id": "life_hiding_defects_39",
+      "type": "mainText",
+      "text": "“Why did you not place it on top so that people could see it? Whoever deceives us is not one of us.”"
+    },
+    {
+      "id": "life_hiding_defects_40",
+      "type": "mainText",
+      "text": "Sahih Muslim (102)."
+    },
+    {
+      "id": "life_hiding_defects_41",
+      "type": "mainText",
+      "text": "This hadith shows that a significant defect known to the seller must not be deliberately concealed. The buyer should be able to see anything that may affect their decision."
+    },
+    {
+      "id": "life_hiding_defects_42",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "life_hiding_defects_43",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith, “Whoever deceives us is not one of us,” wrote that it is a stern warning against every form of deception in dealings among Muslims and indicates the prohibition of fraud, concealing defects, and other means of misleading people. See: Sharh Sahih Muslim, commentary on hadiths nos. 101–102."
+    },
+    {
+      "id": "life_hiding_defects_44",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, explaining the hadith about the truthfulness of the seller and buyer, noted that the blessing of a transaction is connected to honesty and the disclosure of known circumstances that affect it. See: Fath al-Bari, commentary on hadith no. 2079."
+    },
+    {
+      "id": "life_hiding_defects_45",
+      "type": "mainText",
+      "text": "It follows from this that a seller is responsible for what they know. Islam prohibits knowingly concealing important information that could influence the buyer’s decision. At the same time, a person does not become a deceiver merely because they were unaware of a hidden defect. However, once the problem is discovered, they are required to act honestly and fairly."
+    },
+    {
+      "id": "life_hiding_defects_46",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "life_hiding_defects_47",
+      "type": "mainText",
+      "text": "Imagine two sellers."
+    },
+    {
+      "id": "life_hiding_defects_48",
+      "type": "mainText",
+      "text": "Both are selling the same product."
+    },
+    {
+      "id": "life_hiding_defects_49",
+      "type": "mainText",
+      "text": "The first knows that there is a serious defect inside it, but deliberately conceals it in order to sell the product more quickly and at a higher price."
+    },
+    {
+      "id": "life_hiding_defects_50",
+      "type": "mainText",
+      "text": "The second carefully inspected the product and found no problem. Later, it becomes clear that there was a hidden manufacturing defect that could not reasonably have been discovered beforehand."
+    },
+    {
+      "id": "life_hiding_defects_51",
+      "type": "mainText",
+      "text": "Outwardly, both situations may end with a complaint from the buyer."
+    },
+    {
+      "id": "life_hiding_defects_52",
+      "type": "mainText",
+      "text": "However, before Allah, there is a fundamental difference between them."
+    },
+    {
+      "id": "life_hiding_defects_53",
+      "type": "mainText",
+      "text": "In the first case, the seller knowingly concealed information that was known to them."
+    },
+    {
+      "id": "life_hiding_defects_54",
+      "type": "mainText",
+      "text": "In the second case, the seller did not know about the problem. If, after discovering it, they do not conceal the truth and try to resolve the matter honestly, their initial lack of knowledge is not, by itself, deception."
+    },
+    {
+      "id": "life_hiding_defects_55",
+      "type": "mainText",
+      "text": "Therefore, Islam evaluates not only the outcome of the transaction, but also the person’s knowledge, intention, and subsequent conduct."
+    },
+    {
+      "id": "life_hiding_defects_56",
+      "type": "section",
+      "title": "Real-Life Examples"
+    },
+    {
+      "id": "life_hiding_defects_57",
+      "type": "mainText",
+      "text": "A car seller knows that the structural parts of the vehicle’s body were damaged in a serious accident and informs the buyer about it."
+    },
+    {
+      "id": "life_hiding_defects_58",
+      "type": "mainText",
+      "text": "A phone seller warns the buyer that the device was previously repaired, if this is known to them."
+    },
+    {
+      "id": "life_hiding_defects_59",
+      "type": "mainText",
+      "text": "A furniture seller discloses that there is a hidden crack inside the structure that affects the strength of the item."
+    },
+    {
+      "id": "life_hiding_defects_60",
+      "type": "mainText",
+      "text": "An online store publishes photographs showing the product’s actual damage, rather than only the most favorable angles."
+    },
+    {
+      "id": "life_hiding_defects_61",
+      "type": "mainText",
+      "text": "After the sale, the seller receives official information from the manufacturer about a hidden manufacturing defect that was previously unknown to them. They do not conceal this information and try to resolve the matter conscientiously within the terms of the contract, the lawful rights of the parties, and the applicable rules."
+    },
+    {
+      "id": "life_hiding_defects_62",
+      "type": "mainText",
+      "text": "The buyer also acts honestly: they do not claim compensation for damage caused by their own actions after the purchase, and they do not try to obtain unjustified compensation."
+    },
+    {
+      "id": "life_hiding_defects_63",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "life_hiding_defects_64",
+      "type": "commonMistake",
+      "text": "Believing that it is enough simply to avoid telling a direct lie."
+    },
+    {
+      "id": "life_hiding_defects_65",
+      "type": "commonMistake",
+      "text": "Deliberately remaining silent about a significant defect because the buyer did not ask about it."
+    },
+    {
+      "id": "life_hiding_defects_66",
+      "type": "commonMistake",
+      "text": "Presenting the product in a way that conceals known defects."
+    },
+    {
+      "id": "life_hiding_defects_67",
+      "type": "commonMistake",
+      "text": "Disguising damage before the sale without informing the buyer."
+    },
+    {
+      "id": "life_hiding_defects_68",
+      "type": "commonMistake",
+      "text": "Treating every seller as a deceiver merely because a previously unknown hidden defect was discovered later."
+    },
+    {
+      "id": "life_hiding_defects_69",
+      "type": "commonMistake",
+      "text": "Demanding a return or compensation, or accusing the other party, without first examining the circumstances."
+    },
+    {
+      "id": "life_hiding_defects_70",
+      "type": "commonMistake",
+      "text": "Issuing categorical religious or legal judgments independently in complex commercial disputes without sufficient knowledge."
+    },
+    {
+      "id": "life_hiding_defects_71",
+      "type": "section",
+      "title": "Check Yourself"
+    },
+    {
+      "id": "life_hiding_defects_72",
+      "type": "questions",
+      "title": "Check Yourself",
+      "text": "Reflect on the following questions.",
+      "items": [
+        "Do I inform the buyer about every significant defect known to me?",
+        "Do I create a more favorable impression of the product than its actual condition justifies?",
+        "Do I conceal information that could reasonably influence the buyer’s decision?",
+        "If I learn after the sale about a previously unknown problem, am I prepared to disclose it honestly?",
+        "Do I accuse another person without sufficient evidence that they truly knew about the defect?",
+        "Do I try to resolve disagreements fairly and calmly?",
+        "Do I consult knowledgeable people when I face complex questions involving contracts, product returns, compensation, or the law?"
+      ]
+    },
+    {
+      "id": "life_hiding_defects_73",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "life_hiding_defects_74",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "During this week, try to carry out the following actions.",
+      "items": [
+        "Before every sale, inspect the product once more and consider whether there are any known defects that must be disclosed.",
+        "Review your product descriptions and make sure they reflect the products’ actual condition.",
+        "If you discover an error or important new information after the sale, do not delay informing the other party honestly.",
+        "Do not use photographs, descriptions, or methods of presenting the product to conceal known defects.",
+        "At the end of each working day, ask yourself: “Was there a moment today when I could have shown greater openness and honesty?”",
+        "Ask Allah to grant you truthfulness, barakah in trade, and protection from treating people unjustly."
+      ]
+    },
+    {
+      "id": "life_hiding_defects_75",
+      "type": "section",
+      "title": "A Brief Summary"
+    },
+    {
+      "id": "life_hiding_defects_76",
+      "type": "mainText",
+      "text": "Remember:"
+    },
+    {
+      "id": "life_hiding_defects_77",
+      "type": "mainText",
+      "text": "✔ Deliberately concealing a known significant defect is a form of deception."
+    },
+    {
+      "id": "life_hiding_defects_78",
+      "type": "mainText",
+      "text": "✔ A seller is required to honestly disclose known information that affects the transaction."
+    },
+    {
+      "id": "life_hiding_defects_79",
+      "type": "mainText",
+      "text": "✔ A previously unknown hidden defect does not, by itself, make the seller a deceiver. However, once it is discovered, the seller must act honestly."
+    },
+    {
+      "id": "life_hiding_defects_80",
+      "type": "mainText",
+      "text": "✔ Truthfulness and openness are causes of barakah in trade."
+    },
+    {
+      "id": "life_hiding_defects_81",
+      "type": "mainText",
+      "text": "✔ Conscientious conduct helps preserve trust between seller and buyer even when difficulties arise."
+    },
+    {
+      "id": "life_hiding_defects_82",
+      "type": "mainText",
+      "text": "✔ General principles include striving for fairness, honestly discussing the problem that has arisen, and respecting the lawful rights of both parties."
+    },
+    {
+      "id": "life_hiding_defects_83",
+      "type": "mainText",
+      "text": "✔ Complex questions involving product returns, compensation, warranty obligations, commercial contracts, legislation, and property disputes require consultation with a trustworthy knowledgeable scholar and an appropriately qualified specialist."
+    }
+  ]
+}

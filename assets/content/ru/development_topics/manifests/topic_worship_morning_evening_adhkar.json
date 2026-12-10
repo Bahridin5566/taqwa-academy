@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_worship_morning_evening_adhkar",
+  "type": "topic",
+  "area": "worship",
+  "title": "Утренние и вечерние азкары",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 32,
+  "contentFile": "worship_morning_evening_adhkar",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

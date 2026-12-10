@@ -1,0 +1,525 @@
+{
+  "lessonId": "topic_character_gossip",
+  "title": "Backbiting",
+  "subtitle": "Backbiting is mentioning something about a person in his absence that he would dislike; a believer protects people's honor and avoids sinful speech.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Hujurat 49:12; Al-Isra 17:36; Al-Mu'minun 23:1-3",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim; Sunan Abu Dawud",
+      "reference": "Muslim 2589; Abu Dawud 4880",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "gossip_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "gossip_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "gossip_why_2",
+      "type": "introduction",
+      "text": "One enjoys talking about others."
+    },
+    {
+      "id": "gossip_why_3",
+      "type": "introduction",
+      "text": "He speaks about people's faults, repeats rumors, discusses the mistakes of acquaintances, and considers it to be ordinary conversation."
+    },
+    {
+      "id": "gossip_why_4",
+      "type": "introduction",
+      "text": "He rarely thinks about how much pain his words may cause."
+    },
+    {
+      "id": "gossip_why_5",
+      "type": "introduction",
+      "text": "Over time, people realize that he talks about everyone behind their backs."
+    },
+    {
+      "id": "gossip_why_6",
+      "type": "introduction",
+      "text": "They stop trusting him and begin to fear that one day they themselves will become the subject of his conversations."
+    },
+    {
+      "id": "gossip_why_7",
+      "type": "introduction",
+      "text": "The other person also knows the faults of people around him."
+    },
+    {
+      "id": "gossip_why_8",
+      "type": "introduction",
+      "text": "But he does not make them the subject of conversation."
+    },
+    {
+      "id": "gossip_why_9",
+      "type": "introduction",
+      "text": "If he cannot help a person improve, he prefers to remain silent."
+    },
+    {
+      "id": "gossip_why_10",
+      "type": "introduction",
+      "text": "He understands that the honor of a Muslim is a precious trust before Allah."
+    },
+    {
+      "id": "gossip_why_11",
+      "type": "introduction",
+      "text": "Which of these two people will people respect?"
+    },
+    {
+      "id": "gossip_why_12",
+      "type": "introduction",
+      "text": "Which one will Allah love?"
+    },
+    {
+      "id": "gossip_why_13",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "gossip_why_14",
+      "type": "introduction",
+      "text": "Avoiding backbiting and protecting the honor of others are among the most beautiful qualities of a believer."
+    },
+    {
+      "id": "gossip_why_15",
+      "type": "introduction",
+      "text": "These qualities strengthen trust, preserve friendships, protect families, and make society purer."
+    },
+    {
+      "id": "gossip_why_16",
+      "type": "introduction",
+      "text": "Backbiting does exactly the opposite."
+    },
+    {
+      "id": "gossip_why_17",
+      "type": "introduction",
+      "text": "It destroys relationships, spreads hatred, creates suspicion, and causes conflicts between people."
+    },
+    {
+      "id": "gossip_why_18",
+      "type": "introduction",
+      "text": "Very often, one careless sentence is enough to destroy a friendship that took years to build—or even to break apart an entire family."
+    },
+    {
+      "id": "gossip_why_19",
+      "type": "introduction",
+      "text": "All of the Prophets guarded their tongues from sin."
+    },
+    {
+      "id": "gossip_why_20",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "gossip_why_21",
+      "type": "introduction",
+      "text": "He forbade people from speaking about others behind their backs, taught Muslims to protect one another's honor, and constantly reminded them that every word will be accounted for before Allah."
+    },
+    {
+      "id": "gossip_why_22",
+      "type": "introduction",
+      "text": "That is why Islam teaches a believer to guard not only his actions, but also his speech."
+    },
+    {
+      "id": "gossip_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what backbiting means in Islam;",
+        "why it is considered one of the major sins;",
+        "how backbiting differs from sincere advice and legitimate warning;",
+        "how backbiting damages society;",
+        "how to develop the habit of speaking only what is beneficial and good."
+      ]
+    },
+    {
+      "id": "gossip_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "gossip_main_1",
+      "type": "mainText",
+      "text": "Backbiting is mentioning something about a person in his absence that he would dislike hearing, even if what is said is true. A believer protects the honor of others, avoids backbiting, and uses his speech only for truth, benefit, and the pleasure of Allah."
+    },
+    {
+      "id": "gossip_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "gossip_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Do not backbite one another. Would one of you like to eat the flesh of his dead brother? You would surely detest it. And fear Allah. Indeed, Allah is the Accepter of repentance, the Most Merciful.\"\nSurah Al-Hujurat, 49:12."
+    },
+    {
+      "id": "gossip_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah compares backbiting to eating the flesh of one's dead brother. It is one of the strongest images in the Qur'an, demonstrating the severity of this sin."
+    },
+    {
+      "id": "gossip_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Do not follow that of which you have no knowledge.\"\nSurah Al-Isra, 17:36."
+    },
+    {
+      "id": "gossip_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA Muslim should not spread rumors or repeat information whose truth he has not verified. Many cases of backbiting begin with unverified information."
+    },
+    {
+      "id": "gossip_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Successful indeed are the believers... who turn away from idle talk.\"\nSurah Al-Mu'minun, 23:1–3."
+    },
+    {
+      "id": "gossip_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nOne of the qualities of successful believers is that they avoid useless and sinful speech. Backbiting is among such speech."
+    },
+    {
+      "id": "gossip_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "gossip_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ asked:\n\"Do you know what backbiting is?\"\nThe Companions replied:\n\"Allah and His Messenger know best.\"\nHe said:\n\"It is mentioning about your brother something that he would dislike.\"\nThey asked:\n\"What if what I say about my brother is actually true?\"\nHe replied:\n\"If what you say is true, then you have backbitten him. If it is not true, then you have slandered him.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2589."
+    },
+    {
+      "id": "gossip_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nMany people think that speaking the truth cannot be sinful. However, the Messenger of Allah ﷺ explained that mentioning a person's real faults behind his back is precisely what backbiting is."
+    },
+    {
+      "id": "gossip_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Barzah Al-Aslami رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"O people who have believed with your tongues while faith has not yet entered your hearts! Do not backbite Muslims and do not search for their faults. Whoever searches for the faults of his brother, Allah will expose his faults. And whoever Allah exposes, He will disgrace him, even if he is inside his own home.\"\nNarrated by:\nImam Abu Dawud, Sunan, Hadith No. 4880."
+    },
+    {
+      "id": "gossip_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nA person who constantly searches for the faults of others and spreads them places himself in great danger. Allah does not love those who violate the honor of their Muslim brothers and sisters."
+    },
+    {
+      "id": "gossip_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "gossip_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Abbas رضي الله عنهما said:\n\"A believer conceals his brother's faults and does not rejoice over his mistakes.\"\nSource:\nThis meaning is found in works on Islamic ethics based on the teachings of the Companions."
+    },
+    {
+      "id": "gossip_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that the honor of a Muslim is inviolable. Instead of exposing people's faults, a believer should conceal them and help others improve themselves."
+    },
+    {
+      "id": "gossip_companion_2",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Malik رضي الله عنه said:\n\"The Messenger of Allah ﷺ never spoke about people behind their backs and never allowed their honor to be violated.\"\nThis meaning is confirmed by numerous authentic reports describing his life."
+    },
+    {
+      "id": "gossip_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Messenger of Allah ﷺ trained his Companions to care not only about their actions but also about the purity of their speech. The honor of a Muslim was a great trust in his eyes."
+    },
+    {
+      "id": "gossip_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "gossip_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "gossip_scholars_2",
+      "type": "quote",
+      "text": "\"Backbiting is prohibited by the unanimous agreement of the Muslim scholars. It is among the major sins, except in the limited situations where the Shariah permits mentioning someone for a legitimate religious benefit.\""
+    },
+    {
+      "id": "gossip_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Riyad As-Salihin* and *Sharh Sahih Muslim* (commentary on the hadith about backbiting)."
+    },
+    {
+      "id": "gossip_scholars_4",
+      "type": "mainText",
+      "text": "These words show that the general principle in Islam is to protect a person's honor."
+    },
+    {
+      "id": "gossip_scholars_5",
+      "type": "mainText",
+      "text": "Exceptions exist only when justice or the protection of others requires it—for example, when giving testimony in court, warning others about clear harm, or seeking help to remove injustice."
+    },
+    {
+      "id": "gossip_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "gossip_scholars_7",
+      "type": "quote",
+      "text": "\"The tongue can inflict wounds upon hearts that are sometimes more painful than wounds caused by weapons.\""
+    },
+    {
+      "id": "gossip_scholars_8",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about the diseases of the heart and the cultivation of noble character."
+    },
+    {
+      "id": "gossip_scholars_9",
+      "type": "mainText",
+      "text": "These words remind us that the harm caused by speech is often far greater than people imagine."
+    },
+    {
+      "id": "gossip_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "gossip_simple_1",
+      "type": "mainText",
+      "text": "In Islam, backbiting (*ghibah*) means mentioning something about a person in his absence that he would dislike if he heard it."
+    },
+    {
+      "id": "gossip_simple_2",
+      "type": "mainText",
+      "text": "If what is said is true, it is backbiting."
+    },
+    {
+      "id": "gossip_simple_3",
+      "type": "mainText",
+      "text": "If what is said is false, it becomes slander, which is an even greater sin."
+    },
+    {
+      "id": "gossip_simple_4",
+      "type": "mainText",
+      "text": "Backbiting may take many forms:"
+    },
+    {
+      "id": "gossip_simple_5",
+      "type": "mainText",
+      "text": "discussing another person's faults;"
+    },
+    {
+      "id": "gossip_simple_6",
+      "type": "mainText",
+      "text": "talking about someone's mistakes;"
+    },
+    {
+      "id": "gossip_simple_7",
+      "type": "mainText",
+      "text": "mocking people behind their backs;"
+    },
+    {
+      "id": "gossip_simple_8",
+      "type": "mainText",
+      "text": "making degrading remarks;"
+    },
+    {
+      "id": "gossip_simple_9",
+      "type": "mainText",
+      "text": "using gestures or expressions to ridicule someone;"
+    },
+    {
+      "id": "gossip_simple_10",
+      "type": "mainText",
+      "text": "spreading rumors or discussing another person's private life."
+    },
+    {
+      "id": "gossip_simple_11",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "gossip_simple_12",
+      "type": "mainText",
+      "text": "does not speak about others without a legitimate reason;"
+    },
+    {
+      "id": "gossip_simple_13",
+      "type": "mainText",
+      "text": "protects the honor of those who are absent;"
+    },
+    {
+      "id": "gossip_simple_14",
+      "type": "mainText",
+      "text": "does not spread rumors;"
+    },
+    {
+      "id": "gossip_simple_15",
+      "type": "mainText",
+      "text": "speaks only what brings benefit;"
+    },
+    {
+      "id": "gossip_simple_16",
+      "type": "mainText",
+      "text": "prefers silence over sinful speech;"
+    },
+    {
+      "id": "gossip_simple_17",
+      "type": "mainText",
+      "text": "remembers that Allah hears every word."
+    },
+    {
+      "id": "gossip_simple_18",
+      "type": "mainText",
+      "text": "Protecting the tongue from backbiting is one of the signs of mature faith."
+    },
+    {
+      "id": "gossip_simple_19",
+      "type": "mainText",
+      "text": "Imagine a clean white sheet of paper."
+    },
+    {
+      "id": "gossip_simple_20",
+      "type": "mainText",
+      "text": "Every kind word is like a beautiful sentence written on it."
+    },
+    {
+      "id": "gossip_simple_21",
+      "type": "mainText",
+      "text": "Every act of backbiting is like a large black stain."
+    },
+    {
+      "id": "gossip_simple_22",
+      "type": "mainText",
+      "text": "Once it appears, it cannot be completely erased."
+    },
+    {
+      "id": "gossip_simple_23",
+      "type": "mainText",
+      "text": "The same is true of a person's reputation."
+    },
+    {
+      "id": "gossip_simple_24",
+      "type": "mainText",
+      "text": "Sometimes only a few careless words are enough to damage it for many years."
+    },
+    {
+      "id": "gossip_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "gossip_life_examples",
+      "type": "list",
+      "items": [
+        "Every kind word is like a beautiful sentence written on it.",
+        "Every act of backbiting is like a large black stain.",
+        "Sometimes only a few careless words are enough to damage it for many years."
+      ]
+    },
+    {
+      "id": "gossip_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "gossip_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"I'm only telling the truth, so it isn't a sin.\" No. As the Messenger of Allah ﷺ explained, mentioning a person's real faults behind his back is exactly what backbiting is."
+    },
+    {
+      "id": "gossip_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"We're just talking about people. There's nothing wrong with that.\" No. If the person would dislike hearing what is being said about him, then it is backbiting, even if the conversation seems ordinary."
+    },
+    {
+      "id": "gossip_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"I only repeated what I heard.\" No. Passing on backbiting also makes a person a participant in the sin. A believer does not spread words that damage another person's honor."
+    },
+    {
+      "id": "gossip_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Everyone talks like this.\" No. The fact that many people commit a sin does not make it permissible. A believer measures his speech by the Qur'an and the Sunnah, not by the habits of society."
+    },
+    {
+      "id": "gossip_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "gossip_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I talk about people when they are absent?",
+        "Would I say these same words if the person were standing in front of me?",
+        "Does anyone truly benefit from my conversations?",
+        "Do I pass on unverified rumors?",
+        "Do I defend the honor of an absent person when others begin to backbite him?"
+      ]
+    },
+    {
+      "id": "gossip_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "gossip_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "If a conversation turns toward speaking about someone who is absent, try to change the subject or gently stop the discussion.",
+        "Before saying anything about another person, ask yourself: \"Will Allah be pleased with these words?\"",
+        "Every evening, write in the app one situation in which you successfully refrained from backbiting or defended another person's honor."
+      ]
+    },
+    {
+      "id": "gossip_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "gossip_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Backbiting is mentioning a person's faults behind his back, even if what is said is true.",
+        "Slander is even more serious because it combines backbiting with lying.",
+        "A believer must protect the honor of his Muslim brothers and sisters just as he protects his own honor.",
+        "The tongue can bring tremendous benefit, but it can also cause tremendous harm.",
+        "The Messenger of Allah ﷺ raised his Companions to speak only words that are truthful, beneficial, and good.",
+        "The more a person guards his tongue for the sake of Allah, the purer his heart becomes, the stronger his relationships grow, and the closer he comes to the mercy and pleasure of his Lord."
+      ]
+    }
+  ]
+}

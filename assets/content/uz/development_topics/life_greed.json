@@ -1,0 +1,243 @@
+{
+  "lessonId": "topic_life_greed",
+  "title": "Baxillik",
+  "subtitle": "Mol-mulkka to‘g‘ri munosabat adolatni saqlashga, oilaviy munosabatlarni mustahkamlashga, nohaqlikning oldini olishga va Alloh ato etgan ne’matlardan mamnun bo‘lishni tarbiyalashga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_greed_1",
+      "type": "section",
+      "title": "Baxillik"
+    },
+    {
+      "id": "life_greed_2",
+      "type": "mainText",
+      "text": "Islom mol-mulkka ehtiyotkorona munosabatda bo‘lishni tarbiyalaydi, ammo baxillikdan ogohlantiradi. Baxillik oqilona tejamkorlik va moliyaviy ehtiyotkorlikdan farq qiladi. Oqilona tejamkorlik ortiqcha xarajat qilmaslikka yordam beradi, moliyaviy ehtiyotkorlik kelajakni rejalashtirish va o‘ylamay tavakkal qilishdan saqlanish imkonini beradi. Baxillik esa insonni molini sarflashi shart bo‘lgan joyda yoki o‘ziga zarar yetkazmasdan yordam bera oladigan o‘rinda uni ushlab qolishga undaydi. Shu bilan birga, Islom kambag‘al insonni uyaltirmaydi: boshqalarga yordam imkoniyatga qarab qilinadi, o‘ziga va ta’minlashga mas’ul bo‘lgan kishilarga qilinadigan majburiy xarajatlar esa o‘z o‘rniga ega."
+    },
+    {
+      "id": "life_greed_3",
+      "type": "mainText",
+      "text": "Muammo inson majburiy xarajatlardan bosh tortganda, oilasiga baxillik qilganda, boshqalarning haqlarini bermaganda, faqat moli kamayib qolishidan qo‘rqib qo‘lidan keladigan yordamni ham rad etganda yoki mol to‘plashni hayotining asosiy maqsadiga aylantirganda boshlanadi. Bunday holat asta-sekin qalbni qotiradi va odamlar o‘rtasidagi ishonchni buzadi."
+    },
+    {
+      "id": "life_greed_4",
+      "type": "mainText",
+      "text": "Yechim majburiy xarajatlar, ixtiyoriy yordam, oqilona tejamkorlik va baxillikni bir-biridan ajrata bilishdir. Mo‘min oilasiga g‘amxo‘rlik qiladi, o‘z majburiyatlarini bajaradi, Alloh bergan rizq uchun shukr qiladi va imkoni yetganicha boshqalarga yordam beradi."
+    },
+    {
+      "id": "life_greed_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_greed_6",
+      "type": "introduction",
+      "text": "Mol-mulkka to‘g‘ri munosabat adolatni saqlashga, oilaviy munosabatlarni mustahkamlashga, nohaqlikning oldini olishga va Alloh ato etgan ne’matlardan mamnun bo‘lishni tarbiyalashga yordam beradi."
+    },
+    {
+      "id": "life_greed_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_greed_8",
+      "type": "mainText",
+      "text": "Mo‘min tejamkor, ammo baxil emas. U o‘z majburiyatlarini bajaradi, molini oqilona boshqaradi va imkoniyatiga qarab Allohning roziligi uchun boshqalarga yordam beradi."
+    },
+    {
+      "id": "life_greed_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_greed_10",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Alloh O‘z fazlidan bergan ne’matlarga baxillik qilayotganlar buni o‘zlari uchun yaxshilik deb o‘ylamasinlar. Aksincha, bu ular uchun yomonroqdir...»\n«Oli Imron» surasi, 3:180.",
+      "_closed": true
+    },
+    {
+      "id": "life_greed_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Kim o‘z nafsining baxilligidan saqlansa, ana o‘shalar najot topuvchilardir.»\n«At-Tag‘obun» surasi, 64:16.",
+      "_closed": true
+    },
+    {
+      "id": "life_greed_12",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Qo‘lingni bo‘yningga bog‘lab ham qo‘yma va uni butunlay ochib ham yuborma. Aks holda malomatga qolasan va muhtoj bo‘lib qolasan.»\n«Al-Isro» surasi, 17:29.",
+      "_closed": true
+    },
+    {
+      "id": "life_greed_13",
+      "type": "mainText",
+      "text": "Bu oyatlar baxillikdan ham, o‘ylamasdan isrof qilishdan ham saqlanishni o‘rgatadi."
+    },
+    {
+      "id": "life_greed_14",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_greed_15",
+      "type": "hadithEvidence",
+      "text": "Jobir ibn Abdulloh رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Zulmdan saqlaninglar... va baxillikdan saqlaninglar. Chunki baxillik sizlardan oldingilarni halok qilgan...»\nSahih Muslim (2578).",
+      "_closed": true
+    },
+    {
+      "id": "life_greed_16",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Eng afzal sadaqa — farovonlikdan berilgan sadaqadir...»\nSahih al-Buxoriy (1426); Sahih Muslim (1034).",
+      "_closed": true
+    },
+    {
+      "id": "life_greed_17",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_greed_18",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari Allohning va bandalarning haqlarini ado etishga intilganlar. Ular mol-mulkni Alloh tomonidan berilgan omonat ne’mat deb bilganlar. Allohning roziligi uchun saxovat ko‘rsatganlar, ammo inson imkoniyatidan ortiq narsani qilishni majburiyat deb hisoblamaganlar."
+    },
+    {
+      "id": "life_greed_19",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_greed_20",
+      "type": "mainText",
+      "text": "Imom an-Navaviy qoralangan baxillik inson berishi yoki yordam qilishi shart bo‘lgan narsani ushlab qolishi ekanini tushuntirgan. Qarang: «Sharh Sahih Muslim», 2578-hadis sharhi."
+    },
+    {
+      "id": "life_greed_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy eng afzal sadaqa inson o‘ziga va ta’minlashi shart bo‘lgan kishilarga zarar yetkazmagan holda berilgan sadaqa ekanini ta’kidlagan. Qarang: «Fath al-Bari», 1426-hadis sharhi."
+    },
+    {
+      "id": "life_greed_22",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_greed_23",
+      "type": "mainText",
+      "text": "Bir inson oilaviy budjetini sinchiklab yuritadi, zarur xarajatlarni qoplaydi, ota-onasiga yordam beradi va ba’zan imkoni yetganicha muhtojlarni qo‘llab-quvvatlaydi. Boshqa bir inson esa mablag‘i bo‘lsa ham, hatto majburiy xarajatlarni ham qilmaydi va har qanday pulni sarflashdan qo‘rqadi. Birinchisi oqilona tejamkorlik qiladi, ikkinchisi esa asta-sekin baxillikka botadi."
+    },
+    {
+      "id": "life_greed_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_greed_25",
+      "type": "commonMistake",
+      "text": "Baxillikni oqilona tejamkorlik bilan adashtirish."
+    },
+    {
+      "id": "life_greed_26",
+      "type": "commonMistake",
+      "text": "Moddiy yordam bera olmagani uchun kambag‘al insonni ayblash."
+    },
+    {
+      "id": "life_greed_27",
+      "type": "commonMistake",
+      "text": "Jamg‘arma qilish uchun majburiy xarajatlarni e’tiborsiz qoldirish."
+    },
+    {
+      "id": "life_greed_28",
+      "type": "commonMistake",
+      "text": "Faqat mol kamayib qolishidan qo‘rqib qo‘lidan keladigan yordamni ham rad etish."
+    },
+    {
+      "id": "life_greed_29",
+      "type": "commonMistake",
+      "text": "Pul miqdorini muvaffaqiyatning asosiy mezoni deb hisoblash."
+    },
+    {
+      "id": "life_greed_30",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_greed_31",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_greed_32",
+      "type": "section",
+      "title": "Majburiy xarajatlarimni ado etyapmanmi?"
+    },
+    {
+      "id": "life_greed_33",
+      "type": "section",
+      "title": "Imkonim yetganicha boshqalarga yordam berayapmanmi?"
+    },
+    {
+      "id": "life_greed_34",
+      "type": "section",
+      "title": "Sarflashim shart bo‘lgan joyda molimni ushlab qolmayapmanmi?"
+    },
+    {
+      "id": "life_greed_35",
+      "type": "section",
+      "title": "Tejamkorlik bilan baxillikning farqini bilamanmi?"
+    },
+    {
+      "id": "life_greed_36",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_greed_37",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Barcha majburiy xarajatlaringiz bajarilganini tekshiring.",
+        "Budjetingizni qayta ko‘rib chiqing va zarur xarajatlarni zarur bo‘lmaganlaridan ajrating.",
+        "Agar imkoningiz bo‘lsa, kimgadir qo‘lingizdan keladigan yordamni ko‘rsating.",
+        "Alloh bergan rizq uchun shukr qiling va Undan sizni baxillikdan asrashini so‘rang."
+      ]
+    },
+    {
+      "id": "life_greed_38",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_greed_39",
+      "type": "mainText",
+      "text": "Islom mol-mulkka oqilona munosabatni o‘rgatadi. Baxillik tejamkorlik, moliyaviy ehtiyotkorlik va mas’uliyatli rejalashtirishdan farq qiladi. Mo‘min majburiy xarajatlarni ado etadi, imkoniyatiga qarab yordam beradi va o‘zi muhtoj bo‘lgan insonlarni kamsitmaydi. Zakot, oilaviy mulkiy majburiyatlar, meros va moliyaviy huquqlar bilan bog‘liq murakkab masalalarda ishonchli, ilmli olim hamda tegishli malakali mutaxassisga murojaat qilish lozim."
+    }
+  ]
+}

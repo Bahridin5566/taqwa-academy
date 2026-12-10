@@ -1,0 +1,10 @@
+{
+  "id": "sleep_three_quls",
+  "type": "collection_reference",
+  "status": "available",
+  "related_collection_id": "three_quls",
+  "context": "before_sleep",
+  "sequence_repeat": 3,
+  "notes": "Перед сном соединить ладони, слегка подуть в них, прочитать суры «Аль-Ихляс», «Аль-Фаляк» и «Ан-Нас», затем протереть доступные части тела. Повторить всю последовательность три раза.",
+  "context_source": "Хадис ‘Аиши رضي الله عنها, аль-Бухари"
+}

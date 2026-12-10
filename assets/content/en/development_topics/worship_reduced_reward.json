@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_reduced_reward",
+  "title": "What Can Reduce the Reward of Worship",
+  "subtitle": "Legal validity and completeness of reward are related but distinct questions. Insincerity, showing off, harming others, reminders after charity, unlawful wealth, and deliberate negligence can damage a deed. Ordinary distraction must not be declared a total nullifier without evidence.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_reduced_reward_1",
+      "type": "introduction",
+      "text": "Legal validity and completeness of reward are related but distinct questions. Insincerity, showing off, harming others, reminders after charity, unlawful wealth, and deliberate negligence can damage a deed. Ordinary distraction must not be declared a total nullifier without evidence."
+    },
+    {
+      "id": "worship_reduced_reward_2",
+      "type": "quranEvidence",
+      "text": "Allah forbids ruining charity through reminders and injury (Al-Baqarah 2:264). Intention is guarded before a deed, sound form and rights during it, and humility afterward. Whether a specific defect invalidates worship is a Hanafi legal question."
+    }
+  ]
+}

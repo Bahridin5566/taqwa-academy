@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_law_compliance",
+  "title": "Qonunga rioya qilish",
+  "subtitle": "Qonunga rioya qilish jamiyatda ishonchni, xavfsizlikni va tartibni mustahkamlaydi, insonlarning huquqlarini himoya qiladi hamda musulmonga o‘z dinining munosib vakili bo‘lishiga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religio‘sReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "so‘rceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "so‘rces": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_law_compliance_1",
+      "type": "section",
+      "title": "Qonunga rioya qilish"
+    },
+    {
+      "id": "life_law_compliance_2",
+      "type": "mainText",
+      "text": "Ba’zilar qonunga rioya qilish faqat davlatga taalluqli bo‘lib, din bilan bog‘liq emas, deb hisoblaydilar. Boshqalar diniy burchlarini ado etadilar, ammo kelishuvlarga, jamoat tartibiga yoki qonuniy talablarga beparvo qaraydilar. Islom insonlarning huquqlarini hurmat qilishni, majburiyatlarni bajarishni va Allohga itoatsizlikka majbur qilmaydigan qonuniy qoidalarga rioya qilishni o‘rgatadi."
+    },
+    {
+      "id": "life_law_compliance_3",
+      "type": "mainText",
+      "text": "Yechim shundaki, shartnomalarni halol va vijdonan bajarish, jamoat tartibiga rioya qilish, qonuniy majburiyatlarni ado etish, atrofdagilarning huquqlarini hurmat qilish hamda qonunni buzish yoki aldov orqali foyda izlamaslik kerak."
+    },
+    {
+      "id": "life_law_compliance_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_law_compliance_5",
+      "type": "introduction",
+      "text": "Qonunga rioya qilish jamiyatda ishonchni, xavfsizlikni va tartibni mustahkamlaydi, insonlarning huquqlarini himoya qiladi hamda musulmonga o‘z dinining munosib vakili bo‘lishiga yordam beradi."
+    },
+    {
+      "id": "life_law_compliance_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_law_compliance_7",
+      "type": "mainText",
+      "text": "Mo‘min qonuniy majburiyatlarni hurmat qiladi, o‘z zimmasidagi burchlarni bajaradi va jamiyatga halol yo‘l bilan foyda keltirishga intiladi."
+    },
+    {
+      "id": "life_law_compliance_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_law_compliance_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Ey imon keltirganlar! Ahdnomalarga vafo qiling.»\n«Al-Moida» surasi, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_law_compliance_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Albatta, Alloh sizlarga omonatlarni o‘z egalariga topshirishingizni va odamlar o‘rtasida hukm qilganingizda adolat bilan hukm qilishingizni buyuradi.»\n«An-Niso» surasi, 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_law_compliance_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Ahdga vafo qiling. Albatta, ahd haqida so‘raladi.»\n«Al-Isro» surasi, 17:34.",
+      "_closed": true
+    },
+    {
+      "id": "life_law_compliance_12",
+      "type": "mainText",
+      "text": "Bu oyatlar ahdlarga vafo qilishga, omonatlarni ado etishga va adolat bilan ish tutishga da’vat etadi."
+    },
+    {
+      "id": "life_law_compliance_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_law_compliance_14",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Amr رضي الله عنهما rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Munofiqning to‘rtta alomati bor... ahd qilsa, uni buzadi...»\nSahih al-Buxoriy (34); Sahih Muslim (58).",
+      "_closed": true
+    },
+    {
+      "id": "life_law_compliance_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Senga omonat topshirgan kishiga omonatini qaytar va senga xiyonat qilgan kishiga xiyonat qilma.»\nSunan at-Termiziy (1264). Hadis hasan.",
+      "_closed": true
+    },
+    {
+      "id": "life_law_compliance_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_law_compliance_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari ahd va shartnomalarni bajarishga jiddiy yondashganlar, bergan va’dalariga vafo qilganlar, omonatlarni egalariga qaytarganlar va insonlar bilan munosabatdagi halollik imonning bir qismi ekanini tushunganlar."
+    },
+    {
+      "id": "life_law_compliance_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_law_compliance_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy majburiyatlarni bajarish va ahdlarga vafo qilish musulmonning muhim vazifalaridan ekanini tushuntirgan. Ibn Hajar al-Asqaloniy esa qonuniy asos bo‘lmagan holda majburiyatlarni buzish og‘ir axloqiy nuqson ekanini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 58-raqamli hadis sharhi; «Fath al-Bari», 34-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_law_compliance_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_law_compliance_21",
+      "type": "mainText",
+      "text": "Qonunga rioya qilish qonuniy majburiyatlarni bajarishni, jamoat tartibini hurmat qilishni, qonuniy shartnomalar shartlariga amal qilishni, majburiy to‘lovlarni halol to‘lashni, yo‘l harakati qoidalariga va boshqa belgilangan me’yorlarga rioya qilishni o‘z ichiga oladi. Agar mamlakat qonuni bilan diniy burch o‘rtasida ehtimoliy ziddiyatga oid murakkab masalalar yuzaga kelsa, bilimli va ishonchli olim hamda malakali yuristga murojaat qilish zarur. Shoshma-shosharlik bilan mustaqil xulosa chiqarmaslik kerak."
+    },
+    {
+      "id": "life_law_compliance_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_law_compliance_23",
+      "type": "mainText",
+      "text": "Xodim mehnat shartnomasi shartlarini vijdonan bajaradi. Haydovchi odamlar xavfsizligini o‘ylab, yo‘l harakati qoidalariga rioya qiladi. Tadbirkor mijoz bilan tuzilgan shartnoma talablarini bajaradi va foyda olish uchun noqonuniy usullardan foydalanmaydi."
+    },
+    {
+      "id": "life_law_compliance_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_law_compliance_25",
+      "type": "commonMistake",
+      "text": "Foyda keltirsa, shartnomani buzish mumkin deb hisoblash."
+    },
+    {
+      "id": "life_law_compliance_26",
+      "type": "commonMistake",
+      "text": "Jamoat tartibi va qonuniy majburiyatlarni e’tiborsiz qoldirish."
+    },
+    {
+      "id": "life_law_compliance_27",
+      "type": "commonMistake",
+      "text": "Nohaqlikni diniy shiorlar bilan oqlashga urinish."
+    },
+    {
+      "id": "life_law_compliance_28",
+      "type": "commonMistake",
+      "text": "Murakkab masalalarda bilimli olim va malakali yuristga murojaat qilmasdan mustaqil xulosa chiqarish."
+    },
+    {
+      "id": "life_law_compliance_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_law_compliance_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_law_compliance_31",
+      "type": "section",
+      "title": "Men shartnomalarim va va’dalarimni bajaramanmi?"
+    },
+    {
+      "id": "life_law_compliance_32",
+      "type": "section",
+      "title": "Atrofdagilarning qonuniy huquqlari va jamoat tartibini hurmat qilamanmi?"
+    },
+    {
+      "id": "life_law_compliance_33",
+      "type": "section",
+      "title": "Qoidalarni buzish menga foyda keltirishi mumkin bo‘lsa ham, halollikni saqlaymanmi?"
+    },
+    {
+      "id": "life_law_compliance_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_law_compliance_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Insonlar oldidagi barcha majburiyatlaringizni vijdonan bajarayotganingizni tekshirib ko‘ring.",
+        "Kundalik hayotda jamoat tartibi va qonuniy qoidalarga rioya qiling.",
+        "Agar bajarilmagan va’da yoki majburiyatni aniqlasangiz, uni tuzatishga harakat qiling.",
+        "Mamlakat qonuni bilan diniy burch o‘rtasidagi munosabatga oid murakkab masala yuzaga kelsa, bilimli olim va malakali yuristga murojaat qiling."
+      ]
+    },
+    {
+      "id": "life_law_compliance_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_law_compliance_37",
+      "type": "mainText",
+      "text": "Islom majburiyatlarga, adolatga va insonlarning huquqlariga hurmat ruhini tarbiyalaydi. Mo‘min qonuniy shartnomalarga rioya qiladi, jamoat tartibini hurmat qiladi, o‘z vazifalarini halol bajaradi va qonunni buzish yoki aldov orqali foyda izlamaydi. Bunday xulq-atvor ishonch va xavfsizlikni mustahkamlaydi hamda Islomning go‘zal axloqining bir qismidir."
+    }
+  ]
+}

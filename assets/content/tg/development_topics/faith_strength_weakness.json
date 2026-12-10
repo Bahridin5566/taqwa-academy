@@ -1,0 +1,830 @@
+{
+  "lessonId": "topic_faith_strength_weakness",
+  "title": "Чаро имон зиёд ва кам мешавад",
+  "subtitle": "Имон бо итоат ба Аллоҳ зиёд ва бо гуноҳу ғафлат кам мешавад — мӯъмин бояд ҳолати дилро назорат кунад.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Anfal 8:2; At-Tawbah 9:124; Al-Fath 48:4",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim; Ibn Abu Shaybah; Ibn al-Mubarak",
+      "reference": "Muslim 2750; Muslim 49",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_strength_weakness_section_why",
+      "type": "section",
+      "title": "Чаро омӯхтани ин мавзӯъ муҳим аст?"
+    },
+    {
+      "id": "faith_strength_weakness_why_1",
+      "type": "introduction",
+      "text": "Ду нафарро тасаввур кунед."
+    },
+    {
+      "id": "faith_strength_weakness_why_2",
+      "type": "introduction",
+      "text": "Ҳар ду худро мусулмон мешуморанд."
+    },
+    {
+      "id": "faith_strength_weakness_why_3",
+      "type": "introduction",
+      "text": "Ҳар ду ба Аллоҳ имон доранд."
+    },
+    {
+      "id": "faith_strength_weakness_why_4",
+      "type": "introduction",
+      "text": "Ҳар ду намоз мехонанд."
+    },
+    {
+      "id": "faith_strength_weakness_why_5",
+      "type": "introduction",
+      "text": "Ҳар ду медонанд, ки Қуръон Каломи Аллоҳ аст."
+    },
+    {
+      "id": "faith_strength_weakness_why_6",
+      "type": "introduction",
+      "text": "Аммо шахси аввал гумон мекунад, ки имон ҳамеша дар як ҳолат мемонад."
+    },
+    {
+      "id": "faith_strength_weakness_why_7",
+      "type": "introduction",
+      "text": "Ӯ пай намебарад, ки ибодат, гуноҳ, муҳит ва тарзи зиндагӣ ба қалби ӯ чӣ гуна таъсир мерасонанд."
+    },
+    {
+      "id": "faith_strength_weakness_why_8",
+      "type": "introduction",
+      "text": "Вақте ки намоз хондан ва Қуръон тиловат кардан барояш осон мешавад, аз худ розӣ мегардад."
+    },
+    {
+      "id": "faith_strength_weakness_why_9",
+      "type": "introduction",
+      "text": "Аммо вақте ки ибодат барояш душвор мешавад, метарсад ва гумон мекунад, ки имонашро комилан аз даст додааст."
+    },
+    {
+      "id": "faith_strength_weakness_why_10",
+      "type": "introduction",
+      "text": "Баъзан ӯ ба гуноҳ идома медиҳад, зеро фикр мекунад, ки гуноҳ ба имонаш таъсир намерасонад."
+    },
+    {
+      "id": "faith_strength_weakness_why_11",
+      "type": "introduction",
+      "text": "Баъзан танҳо ба он такя мекунад, ки як бор имон овардааст, ва дигар ба ҳолати қалби худ аҳамият намедиҳад."
+    },
+    {
+      "id": "faith_strength_weakness_why_12",
+      "type": "introduction",
+      "text": "Шахси дуюм медонад, ки имон зиёд ва кам мешавад."
+    },
+    {
+      "id": "faith_strength_weakness_why_13",
+      "type": "introduction",
+      "text": "Ӯ медонад, ки ибодат имонро қавӣ мегардонад."
+    },
+    {
+      "id": "faith_strength_weakness_why_14",
+      "type": "introduction",
+      "text": "Ӯ медонад, ки гуноҳ, ғафлат ва пайравии доимӣ аз ҳавои нафс имонро заиф месозанд."
+    },
+    {
+      "id": "faith_strength_weakness_why_15",
+      "type": "introduction",
+      "text": "Вақте ки дар худ нерӯи рӯҳонӣ эҳсос мекунад, Аллоҳро шукр мегӯяд ва барои нигоҳ доштани ин ҳолат кӯшиш мекунад."
+    },
+    {
+      "id": "faith_strength_weakness_why_16",
+      "type": "introduction",
+      "text": "Вақте ки заъфро эҳсос мекунад, ноумед намешавад."
+    },
+    {
+      "id": "faith_strength_weakness_why_17",
+      "type": "introduction",
+      "text": "Ӯ сабабро ҷустуҷӯ мекунад."
+    },
+    {
+      "id": "faith_strength_weakness_why_18",
+      "type": "introduction",
+      "text": "Ба намоз, Қуръон, зикр, дуо ва тавба бармегардад."
+    },
+    {
+      "id": "faith_strength_weakness_why_19",
+      "type": "introduction",
+      "text": "Ӯ мефаҳмад, ки ҳолати қалб бе сабаб тағйир намеёбад."
+    },
+    {
+      "id": "faith_strength_weakness_why_20",
+      "type": "introduction",
+      "text": "Кадоме аз ин ду нафар имони худро дурусттар мефаҳмад?"
+    },
+    {
+      "id": "faith_strength_weakness_why_21",
+      "type": "introduction",
+      "text": "Кадоме зудтар хатари рӯҳониро пай мебарад?"
+    },
+    {
+      "id": "faith_strength_weakness_why_22",
+      "type": "introduction",
+      "text": "Кадоме ба давраи заъфи имон муносибати дурусттар мекунад?"
+    },
+    {
+      "id": "faith_strength_weakness_why_23",
+      "type": "introduction",
+      "text": "Кадоме бештар ба қалби худ ғамхорӣ менамояд?"
+    },
+    {
+      "id": "faith_strength_weakness_why_24",
+      "type": "introduction",
+      "text": "Ҷавоб равшан аст."
+    },
+    {
+      "id": "faith_strength_weakness_why_25",
+      "type": "introduction",
+      "text": "Имон ҳолати бетағйир нест. Он бо имон, дониш ва итоат ба Аллоҳ зиёд мешавад ва бо гуноҳ, ғафлат ва дур шудан аз ибодат кам мегардад."
+    },
+    {
+      "id": "faith_strength_weakness_why_26",
+      "type": "introduction",
+      "text": "Ин фаҳмиш ба мӯъмин кӯмак мекунад, ки худро фиреб надиҳад."
+    },
+    {
+      "id": "faith_strength_weakness_why_27",
+      "type": "introduction",
+      "text": "Инсон набояд гумон кунад, ки имонаш новобаста аз тарзи зиндагии ӯ ҳамеша қавӣ мемонад."
+    },
+    {
+      "id": "faith_strength_weakness_why_28",
+      "type": "introduction",
+      "text": "Ба қалб ҳар чизе, ки инсон мебинад, мешунавад, мегӯяд ва анҷом медиҳад, таъсир мерасонад."
+    },
+    {
+      "id": "faith_strength_weakness_why_29",
+      "type": "introduction",
+      "text": "Ҳар як намоз дар қалб асар мегузорад."
+    },
+    {
+      "id": "faith_strength_weakness_why_30",
+      "type": "introduction",
+      "text": "Ҳар як зикри самимӣ асар мегузорад."
+    },
+    {
+      "id": "faith_strength_weakness_why_31",
+      "type": "introduction",
+      "text": "Ҳар як ояти хондашуда асар мегузорад."
+    },
+    {
+      "id": "faith_strength_weakness_why_32",
+      "type": "introduction",
+      "text": "Ҳар як кори нек асар мегузорад."
+    },
+    {
+      "id": "faith_strength_weakness_why_33",
+      "type": "introduction",
+      "text": "Аммо ҳар як гуноҳ низ асар мегузорад."
+    },
+    {
+      "id": "faith_strength_weakness_why_34",
+      "type": "introduction",
+      "text": "Ғафлат асар мегузорад."
+    },
+    {
+      "id": "faith_strength_weakness_why_35",
+      "type": "introduction",
+      "text": "Муҳити бад асар мегузорад."
+    },
+    {
+      "id": "faith_strength_weakness_why_36",
+      "type": "introduction",
+      "text": "Дур мондани тӯлонӣ аз Қуръон ва ибодат низ асар мегузорад."
+    },
+    {
+      "id": "faith_strength_weakness_why_37",
+      "type": "introduction",
+      "text": "Аз ҳамин сабаб мӯъмин танҳо бо гуфтани «дар қалби ман имон ҳаст» қаноат намекунад."
+    },
+    {
+      "id": "faith_strength_weakness_why_38",
+      "type": "introduction",
+      "text": "Ӯ аз худ мепурсад:"
+    },
+    {
+      "id": "faith_strength_weakness_why_39",
+      "type": "introduction",
+      "text": "Имрӯз имони ман дар кадом ҳолат қарор дорад?"
+    },
+    {
+      "id": "faith_strength_weakness_why_40",
+      "type": "introduction",
+      "text": "Чӣ чиз онро қавӣ намуд?"
+    },
+    {
+      "id": "faith_strength_weakness_why_41",
+      "type": "introduction",
+      "text": "Чӣ чиз онро заиф кард?"
+    },
+    {
+      "id": "faith_strength_weakness_why_42",
+      "type": "introduction",
+      "text": "Чӣ чиз маро ба Аллоҳ наздик сохт?"
+    },
+    {
+      "id": "faith_strength_weakness_why_43",
+      "type": "introduction",
+      "text": "Чӣ чиз қалби маро ба ғафлат бурд?"
+    },
+    {
+      "id": "faith_strength_weakness_why_44",
+      "type": "introduction",
+      "text": "Паёмбарон عليهم السلام мардумро танҳо ба эътирофи ҳақ даъват намекарданд."
+    },
+    {
+      "id": "faith_strength_weakness_why_45",
+      "type": "introduction",
+      "text": "Онҳо мардумро ба зиндагӣ кардан мувофиқи ҳақ даъват менамуданд."
+    },
+    {
+      "id": "faith_strength_weakness_why_46",
+      "type": "introduction",
+      "text": "Расули Аллоҳ ﷺ саҳобагонро тавре тарбия мекарданд, ки имон дар сухан, амал, тарс аз Аллоҳ, умед ба Ӯ ва итоат ба Ӯ зоҳир гардад."
+    },
+    {
+      "id": "faith_strength_weakness_why_47",
+      "type": "introduction",
+      "text": "Саҳобагон имонро танҳо як ном намешумориданд."
+    },
+    {
+      "id": "faith_strength_weakness_why_48",
+      "type": "introduction",
+      "text": "Онҳо медонистанд, ки имон ба нигоҳубин, тақвият ва муҳофизат ниёз дорад."
+    },
+    {
+      "id": "faith_strength_weakness_objectives",
+      "type": "lessonObjective",
+      "title": "Пас аз омӯзиши ин мавзуъ шумо мефаҳмед:",
+      "items": [
+        "чаро имон ҳамеша дар як дараҷа намемонад;",
+        "Қуръон ва Суннат бо кадом далелҳо зиёд ва кам шудани имонро тасдиқ мекунанд;",
+        "кадом амалҳо имонро қавӣ мегардонанд;",
+        "чаро гуноҳ ва ғафлат қалбро заиф месозанд;",
+        "ба давраҳои заъфи рӯҳонӣ чӣ гуна дуруст муносибат кардан лозим аст."
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_main",
+      "type": "section",
+      "title": "Андешаи асосӣ"
+    },
+    {
+      "id": "faith_strength_weakness_main_1",
+      "type": "mainText",
+      "text": "Имон — эътиқоди қалб, сухани забон ва амали инсон аст. Он бо итоат ба Аллоҳ, донишҳои судманд ва корҳои солеҳ зиёд мешавад ва бо гуноҳ, ғафлат ва тарки ибодат кам мегардад."
+    },
+    {
+      "id": "faith_strength_weakness_section_quran",
+      "type": "section",
+      "title": "Қуръон чӣ мегӯяд?"
+    },
+    {
+      "id": "faith_strength_weakness_quran_1",
+      "type": "quranEvidence",
+      "text": "Аллоҳ таъоло мефармояд:\n«Мӯъминон танҳо касоне ҳастанд, ки чун номи Аллоҳ ёд шавад, дилҳояшон ба ҳарос меояд ва чун оятҳои Ӯ бар онҳо хонда шавад, имонашон меафзояд ва бар Парвардигори худ таваккул мекунанд.»\nСураи «Ал-Анфол», 8:2."
+    },
+    {
+      "id": "faith_strength_weakness_quran_1_explanation",
+      "type": "mainText",
+      "text": "Аз ин оят чӣ мефаҳмем?\n\nАллоҳ равшан баён кардааст, ки тиловати оятҳои Ӯ имони мӯъминонро зиёд мекунад. Ҳар қадар инсон Қуръонро бо диққат гӯш кунад, дар маъноҳои он андеша намояд ва ба он амал кунад, ҳамон қадар имонаш қавитар мешавад."
+    },
+    {
+      "id": "faith_strength_weakness_quran_2",
+      "type": "quranEvidence",
+      "text": "Аллоҳ таъоло мефармояд:\n«Ҳар гоҳ сурае нозил шавад, баъзе аз онҳо мегӯянд: “Ин сура имони кадоми шуморо зиёд кард?” Аммо касоне, ки имон овардаанд, имонашон зиёд мешавад ва онҳо шод мегарданд.»\nСураи «Ат-Тавба», 9:124."
+    },
+    {
+      "id": "faith_strength_weakness_quran_2_explanation",
+      "type": "mainText",
+      "text": "Аз ин оят чӣ мефаҳмем?\n\nЯк ваҳй метавонад ба қалбҳои гуногун таъсири гуногун расонад. Мӯъмин сухани Аллоҳро қабул мекунад, аз он шод мегардад ва имонаш қавитар мешавад. Аммо қалби ғафлатзада ё бемор метавонад аз он баҳра набарад."
+    },
+    {
+      "id": "faith_strength_weakness_quran_3",
+      "type": "quranEvidence",
+      "text": "Аллоҳ таъоло мефармояд:\n«Ӯст, ки оромишро бар дилҳои мӯъминон фурӯ фиристод, то имоне бар имони худ биафзоянд.»\nСураи «Ал-Фатҳ», 48:4."
+    },
+    {
+      "id": "faith_strength_weakness_quran_3_explanation",
+      "type": "mainText",
+      "text": "Аз ин оят чӣ мефаҳмем?\n\nМӯъминон пеш аз ин низ имон доштанд. Аммо Аллоҳ ба воситаи оромиш, итминон ва таслим имони онҳоро зиёд намуд. Ин оят равшан нишон медиҳад, ки имон метавонад афзоиш ёбад ва устувортар гардад."
+    },
+    {
+      "id": "faith_strength_weakness_section_hadith",
+      "type": "section",
+      "title": "Паёмбари Аллоҳ ﷺ чӣ фармудааст?"
+    },
+    {
+      "id": "faith_strength_weakness_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Аз Ҳанзала ал-Усайдӣ رضي الله عنه ривоят шудааст\nӮ нақл кард, ки рӯзе бо Абу Бакр رضي الله عنه вохӯрд ва аз тағйир ёфтани ҳолати қалби худ шикоят намуд.\nВақте онҳо назди Расули Аллоҳ ﷺ буданд ва пандҳои он ҳазратро дар бораи Биҳишт ва Дӯзах мешуниданд, чунин эҳсос мекарданд, ки гӯё ҳамаи онҳоро бо чашмони худ мебинанд.\nАммо вақте назди аҳли оила ва корҳои дунё бармегаштанд, он ҳолати қавӣ суст мегардид.\nРасули Аллоҳ ﷺ фармуданд:\n«Қасам ба Зоте, ки ҷони ман дар Дасти Ӯст! Агар шумо ҳамеша дар ҳамон ҳолате мемондед, ки назди ман ва ҳангоми зикри Аллоҳ доред, фариштагон дар ҷойҳои хоб ва роҳҳоятон бо шумо даст медоданд. Аммо, эй Ҳанзала, замоне барои ин аст ва замоне барои он.»\nРивоят кардааст:\nИмом Муслим, «Саҳеҳ», ҳадиси №2750."
+    },
+    {
+      "id": "faith_strength_weakness_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Аз ин ҳадис чӣ мефаҳмем?\n\nҲолати қалб метавонад тағйир ёбад. Ҳатто саҳобагон миёни вақти панду насиҳати қавӣ ва корҳои ҳаррӯза фарқ эҳсос мекарданд. Расули Аллоҳ ﷺ онҳоро ба ғафлат даъват накарданд. Балки фаҳмонданд, ки инсон ҳамеша дар як дараҷаи рӯҳонӣ намемонад."
+    },
+    {
+      "id": "faith_strength_weakness_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Аз Абу Саиди Худрӣ رضي الله عنه ривоят шудааст\nРасули Аллоҳ ﷺ фармуданд:\n«Ҳар кас аз шумо кори нописандеро бинад, онро бо дасти худ тағйир диҳад. Агар натавонад, бо забони худ. Агар натавонад, бо қалби худ, ва ин заифтарин дараҷаи имон аст.»\nРивоят кардааст:\nИмом Муслим, «Саҳеҳ», ҳадиси №49."
+    },
+    {
+      "id": "faith_strength_weakness_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Аз ин ҳадис чӣ мефаҳмем?\n\nРасули Аллоҳ ﷺ баён карданд, ки имон дараҷаҳои гуногуни қувват дорад. Ҳар қадар имони инсон қавитар бошад, ҳамон қадар ӯро водор месозад, ки дар доираи тавоноӣ ва мувофиқи қоидаҳои Ислом бо корҳои нописанд муқобилат намояд."
+    },
+    {
+      "id": "faith_strength_weakness_section_companions",
+      "type": "section",
+      "title": "Саҳобагон инро чӣ гуна мефаҳмиданд?"
+    },
+    {
+      "id": "faith_strength_weakness_companion_1",
+      "type": "hadithEvidence",
+      "text": "Аз Абдуллоҳ ибни Масъуд رضي الله عنه ривоят шудааст\nӮ гуфт:\n«Яқин тамоми имон аст ва сабр нисфи имон мебошад.»\nРивоят кардааст:\nИбни Абу Шайба, *«Ал-Мусаннаф»*, ҳадиси №34373."
+    },
+    {
+      "id": "faith_strength_weakness_companion_1_explanation",
+      "type": "mainText",
+      "text": "Аз ин сухан чӣ мефаҳмем?\n\nСаҳобагон медонистанд, ки имон танҳо донистани баъзе ҳақиқатҳо нест. Имон дар ҳолати қалб, сабр, яқин ва итоат ба Аллоҳ зоҳир мешавад. Ҳар қадар яқини инсон қавитар гардад, ҳамон қадар имони ӯ низ зиёд мешавад."
+    },
+    {
+      "id": "faith_strength_weakness_companion_2",
+      "type": "hadithEvidence",
+      "text": "Аз Абу ад-Дарда رضي الله عنه ривоят шудааст\nӮ гуфт:\n«Аз фаҳмиши дурусти дин он аст, ки банда ҳамеша ба имони худ нигоҳ кунад: зиёд мешавад ё кам.»\nРивоят кардааст:\nИбн ал-Муборак, *«Аз-Зуҳд»*, ҳадиси №10."
+    },
+    {
+      "id": "faith_strength_weakness_companion_2_explanation",
+      "type": "mainText",
+      "text": "Аз ин сухан чӣ мефаҳмем?\n\nСаҳобагон ҳамеша ҳолати қалбҳои худро назорат мекарданд. Онҳо фикр намекарданд, ки як бор имон овардан кофӣ аст. Балки ҳамеша ҳолати рӯҳонии худро арзёбӣ намуда, барои қавӣ гардондани имони худ талош мекарданд."
+    },
+    {
+      "id": "faith_strength_weakness_section_scholars",
+      "type": "section",
+      "title": "Уламо чӣ гуна шарҳ додаанд?"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_1",
+      "type": "mainText",
+      "text": "Имом Бухорӣ رحمه الله дар китоби «Саҳеҳ»-и худ боби махсусеро чунин номгузорӣ кардааст:"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_2",
+      "type": "quote",
+      "text": "«Боб: Имон зиёд ва кам мешавад.»"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_3",
+      "type": "importantNote",
+      "text": "Манбаъ: *«Саҳеҳ ал-Бухорӣ», Китоби Имон.*"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_4",
+      "type": "mainText",
+      "text": "Бо чунин унвони боб Имом Бухорӣ ақидаи уламои Аҳли суннат вал-ҷамоатро баён кардааст, ки имон ҳамеша дар як ҳолат намемонад."
+    },
+    {
+      "id": "faith_strength_weakness_scholars_5",
+      "type": "mainText",
+      "text": "Он бо итоат ба Аллоҳ зиёд мешавад ва бо гуноҳ кам мегардад."
+    },
+    {
+      "id": "faith_strength_weakness_scholars_6",
+      "type": "mainText",
+      "text": "Имом Ибни Таймия رحمه الله менависад:"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_7",
+      "type": "quote",
+      "text": "«Имон бо итоат ба Аллоҳ зиёд мешавад ва бо гуноҳ кам мегардад. Ин ақидаи якдилонаи гузаштагони солеҳи ин уммат мебошад.»"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_8",
+      "type": "importantNote",
+      "text": "Манбаъ: *«Маҷмуъ ал-Фатово».*"
+    },
+    {
+      "id": "faith_strength_weakness_scholars_9",
+      "type": "mainText",
+      "text": "Ин суханон нишон медиҳанд, ки зиёд ва кам шудани имон фикри баъзе уламо нест."
+    },
+    {
+      "id": "faith_strength_weakness_scholars_10",
+      "type": "mainText",
+      "text": "Ин эътиқоди наслҳои аввали мусулмонон мебошад."
+    },
+    {
+      "id": "faith_strength_weakness_section_simple",
+      "type": "section",
+      "title": "Шарҳи сода"
+    },
+    {
+      "id": "faith_strength_weakness_simple_1",
+      "type": "mainText",
+      "text": "Зиёд шудани имон маънои онро надорад, ки ҳар як мӯъмин дини наве ба даст меорад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_2",
+      "type": "mainText",
+      "text": "Ин маънои онро дорад, ки имон дар қалби ӯ қавитар, равшантар ва амиқтар мегардад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_3",
+      "type": "mainText",
+      "text": "Инсон бузургии Аллоҳро беҳтар дарк мекунад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_4",
+      "type": "mainText",
+      "text": "Муҳаббати ӯ ба Аллоҳ бештар мешавад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_5",
+      "type": "mainText",
+      "text": "Умеди ӯ ба Аллоҳ зиёд мегардад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_6",
+      "type": "mainText",
+      "text": "Тарси ӯ аз нофармонии Аллоҳ қавитар мешавад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_7",
+      "type": "mainText",
+      "text": "Ибодат барояш осонтар мегардад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_8",
+      "type": "mainText",
+      "text": "Ӯ гуноҳро зудтар тарк мекунад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_9",
+      "type": "mainText",
+      "text": "Озмоишҳоро бо оромии бештар паси сар менамояд."
+    },
+    {
+      "id": "faith_strength_weakness_simple_10",
+      "type": "mainText",
+      "text": "Аллоҳро бештар ёд мекунад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_11",
+      "type": "mainText",
+      "text": "Ба ваъдаҳои Ӯ бештар бовар менамояд."
+    },
+    {
+      "id": "faith_strength_weakness_simple_12",
+      "type": "mainText",
+      "text": "Кам шудани имон маънои онро дорад, ки ин сифатҳо заифтар мешаванд."
+    },
+    {
+      "id": "faith_strength_weakness_simple_13",
+      "type": "mainText",
+      "text": "Намоз ба инсон вазнин менамояд."
+    },
+    {
+      "id": "faith_strength_weakness_simple_14",
+      "type": "mainText",
+      "text": "Хондани Қуръон пайваста ба таъхир гузошта мешавад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_15",
+      "type": "mainText",
+      "text": "Зикр бе таваҷҷуҳ анҷом дода мешавад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_16",
+      "type": "mainText",
+      "text": "Қалб аз панду насиҳат камтар таъсир мегирад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_17",
+      "type": "mainText",
+      "text": "Гуноҳ ночиз менамояд."
+    },
+    {
+      "id": "faith_strength_weakness_simple_18",
+      "type": "mainText",
+      "text": "Инсон ба хашм, ҳасад, ҳавои нафс ва ғафлат зудтар таслим мешавад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_19",
+      "type": "mainText",
+      "text": "Ӯ метавонад ҳанӯз худро мусулмон бидонад, аммо ҳолати имонаш заифтар мегардад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_20",
+      "type": "mainText",
+      "text": "Имон бо сабабҳои зерин зиёд мешавад:"
+    },
+    {
+      "id": "faith_strength_weakness_simple_21",
+      "type": "mainText",
+      "text": "омӯзиши Қуръон ва тафаккур дар маъноҳои он;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_22",
+      "type": "mainText",
+      "text": "шинохтани Аллоҳ тавассути номҳо ва сифатҳои Ӯ;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_23",
+      "type": "mainText",
+      "text": "анҷом додани ибодатҳои фарзӣ ва иловагӣ;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_24",
+      "type": "mainText",
+      "text": "тавбаи самимӣ;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_25",
+      "type": "mainText",
+      "text": "зикр ва дуо;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_26",
+      "type": "mainText",
+      "text": "ҳамнишинӣ бо одамони солеҳ;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_27",
+      "type": "mainText",
+      "text": "тафаккур дар нишонаҳои Аллоҳ;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_28",
+      "type": "mainText",
+      "text": "мубориза бо ҳавои нафс;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_29",
+      "type": "mainText",
+      "text": "тарк кардани гуноҳ барои ризои Аллоҳ;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_30",
+      "type": "mainText",
+      "text": "сабр дар вақти озмоишҳо."
+    },
+    {
+      "id": "faith_strength_weakness_simple_31",
+      "type": "mainText",
+      "text": "Имон бо сабабҳои зерин кам мешавад:"
+    },
+    {
+      "id": "faith_strength_weakness_simple_32",
+      "type": "mainText",
+      "text": "идома додан ба гуноҳ;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_33",
+      "type": "mainText",
+      "text": "беэътиноӣ ба намоз;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_34",
+      "type": "mainText",
+      "text": "дур шудан аз Қуръон;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_35",
+      "type": "mainText",
+      "text": "ғафлат;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_36",
+      "type": "mainText",
+      "text": "муҳити бад;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_37",
+      "type": "mainText",
+      "text": "дилбастагии аз ҳад зиёд ба зиндагии дунё;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_38",
+      "type": "mainText",
+      "text": "пайравӣ аз ҳавои нафс;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_39",
+      "type": "mainText",
+      "text": "ба таъхир гузоштани тавба;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_40",
+      "type": "mainText",
+      "text": "такаббур ва худписандӣ;"
+    },
+    {
+      "id": "faith_strength_weakness_simple_41",
+      "type": "mainText",
+      "text": "муддати дароз дур мондан аз донишҳои судманд ва панду насиҳат."
+    },
+    {
+      "id": "faith_strength_weakness_simple_42",
+      "type": "mainText",
+      "text": "Мӯъмин ҳар рӯз як нерӯи рӯҳониро эҳсос намекунад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_43",
+      "type": "mainText",
+      "text": "Баъзан қалб нарм мешавад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_44",
+      "type": "mainText",
+      "text": "Баъзан парешон мегардад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_45",
+      "type": "mainText",
+      "text": "Баъзан ибодат ба инсон шодии хос мебахшад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_46",
+      "type": "mainText",
+      "text": "Баъзан ӯ ибодатро бо душворӣ анҷом медиҳад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_47",
+      "type": "mainText",
+      "text": "Худи тағйир ёфтани эҳсосот маънои онро надорад, ки инсон аз Ислом хориҷ шудааст."
+    },
+    {
+      "id": "faith_strength_weakness_simple_48",
+      "type": "mainText",
+      "text": "Аммо ин ҳолат бояд ӯро водор созад, ки ба сабабҳои таъсиррасон ба қалб аҳамият диҳад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_49",
+      "type": "mainText",
+      "text": "Хатои асосӣ дар он нест, ки инсон заъфро эҳсос кардааст."
+    },
+    {
+      "id": "faith_strength_weakness_simple_50",
+      "type": "mainText",
+      "text": "Хатари асосӣ ин аст, ки ӯ бо заъф мубориза набарад ва ба дурӣ аз Аллоҳ одат кунад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_51",
+      "type": "mainText",
+      "text": "Тасаввур кунед, ки оташе фурӯзон аст."
+    },
+    {
+      "id": "faith_strength_weakness_simple_52",
+      "type": "mainText",
+      "text": "Агар пайваста ба он ҳезуми хушк андозед, алангаи он бештар ва пурқувваттар мегардад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_53",
+      "type": "mainText",
+      "text": "Агар дигар ба он аҳамият надиҳед, оташ тадриҷан суст мешавад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_54",
+      "type": "mainText",
+      "text": "Агар муддати дароз ҳезум илова нашавад, танҳо ангишт боқӣ мемонад."
+    },
+    {
+      "id": "faith_strength_weakness_simple_55",
+      "type": "mainText",
+      "text": "Имон низ ба ҳамин монанд аст."
+    },
+    {
+      "id": "faith_strength_weakness_simple_56",
+      "type": "mainText",
+      "text": "Намоз, Қуръон, зикр, дониш ва корҳои солеҳ онро пайваста нерӯ мебахшанд."
+    },
+    {
+      "id": "faith_strength_weakness_simple_57",
+      "type": "mainText",
+      "text": "Гуноҳ, ғафлат ва дурӣ аз Аллоҳ онро тадриҷан заиф мегардонанд."
+    },
+    {
+      "id": "faith_strength_weakness_simple_58",
+      "type": "mainText",
+      "text": "Аз ҳамин сабаб қалб ҳамеша ба нигоҳубин ниёз дорад."
+    },
+    {
+      "id": "faith_strength_weakness_section_examples",
+      "type": "section",
+      "title": "Мисолҳои зиндагӣ"
+    },
+    {
+      "id": "faith_strength_weakness_life_examples",
+      "type": "list",
+      "items": [
+        "Агар пайваста ба он ҳезуми хушк андозед, алангаи он бештар ва пурқувваттар мегардад.",
+        "Агар дигар ба он аҳамият надиҳед, оташ тадриҷан суст мешавад.",
+        "Агар муддати дароз ҳезум илова нашавад, танҳо ангишт боқӣ мемонад."
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_mistakes",
+      "type": "section",
+      "title": "Хатоҳои маъмул"
+    },
+    {
+      "id": "faith_strength_weakness_mistake_1",
+      "type": "commonMistake",
+      "text": "Хатои 1. «Имон ҳамеша як хел мемонад ва тағйир намеёбад.» Не. Қуръон ва Суннати саҳеҳ равшан нишон медиҳанд, ки имон зиёд ва кам мешавад. Ин ақидаи саҳобагон ва уламои Аҳли суннат вал-ҷамоат мебошад."
+    },
+    {
+      "id": "faith_strength_weakness_mistake_2",
+      "type": "commonMistake",
+      "text": "Хатои 2. «Агар имонам заиф шавад, пас ман дигар мусулмон нестам.» Не. Ҳар як мӯъмин давраҳои қувват ва заъфи рӯҳониро аз сар мегузаронад. Муҳим он аст, ки инсон дар ин ҳолат намонад ва барои бозгашт ба сӯи Аллоҳ кӯшиш кунад."
+    },
+    {
+      "id": "faith_strength_weakness_mistake_3",
+      "type": "commonMistake",
+      "text": "Хатои 3. «Гуноҳ ба имон ҳеҷ таъсире намерасонад.» Не. Ҳар як гуноҳ дар қалб асар мегузорад. Агар инсон тавба накунад ва гуноҳро идома диҳад, имони ӯ тадриҷан заиф мегардад."
+    },
+    {
+      "id": "faith_strength_weakness_mistake_4",
+      "type": "commonMistake",
+      "text": "Хатои 4. «Барои зиёд шудани имон танҳо дониш кофӣ аст.» Не. Дониши судманд бояд бо ибодат, ихлос ва амал кардан ба он чизе, ки инсон омӯхтааст, ҳамроҳ бошад. Маҳз дониш ва амал якҷоя имонро қавӣ мегардонанд."
+    },
+    {
+      "id": "faith_strength_weakness_section_reflect",
+      "type": "section",
+      "title": "Худро бисанҷ"
+    },
+    {
+      "id": "faith_strength_weakness_reflection",
+      "type": "questions",
+      "title": "Худро бисанҷ",
+      "text": "Бо худ ростқавлона андеша кунед:",
+      "items": [
+        "Оё имрӯз имони ман нисбат ба як соли пеш қавитар шудааст?",
+        "Кадом амалҳо бештар имони маро зиёд мекунанд?",
+        "Кадом одатҳо бештар қалби маро заиф месозанд?",
+        "Вақте ки заъфи рӯҳониро эҳсос мекунам, чӣ кор мекунам?",
+        "Оё ман ба ҳолати қалби худ ҳамон қадар аҳамият медиҳам, ки ба корҳои дунявии худ?"
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_practice",
+      "type": "section",
+      "title": "Машқи ҳафта"
+    },
+    {
+      "id": "faith_strength_weakness_practice",
+      "type": "practice",
+      "title": "Машқи ҳафта",
+      "text": "Ҳар рӯз:",
+      "items": [
+        "Баъд аз ҳар намози фарзӣ ҳадди ақал чанд ояти Қуръонро хонед ва дар маъноҳои онҳо андеша кунед.",
+        "Ҳар рӯз ба хотири Аллоҳ ҳадди ақал як гуноҳ ё як одати бадро тарк намоед, ҳатто агар он хурд ба назар расад.",
+        "Ҳар бегоҳ дар барнома нависед, ки имрӯз чӣ чиз бештар имони шуморо қавӣ кард ва чӣ чиз онро заиф намуд."
+      ]
+    },
+    {
+      "id": "faith_strength_weakness_section_summary",
+      "type": "section",
+      "title": "Хулосаи кӯтоҳ"
+    },
+    {
+      "id": "faith_strength_weakness_summary",
+      "type": "summary",
+      "title": "Хулосаи кӯтоҳ",
+      "text": "Дар хотир доред:",
+      "items": [
+        "Имон бо итоат ба Аллоҳ зиёд мешавад ва бо гуноҳ кам мегардад.",
+        "Қуръон ва Суннати саҳеҳ равшан нишон медиҳанд, ки имон метавонад зиёд ва кам шавад.",
+        "Ҳолати қалб пайваста тағйир меёбад, бинобар ин мӯъмин бояд ҳамеша онро назорат кунад.",
+        "Ҳар як ибодате, ки бо ихлос анҷом дода мешавад, имонро қавӣ мегардонад.",
+        "Тавба, Қуръон, намоз, зикр ва донишҳои судманд муҳимтарин василаҳои зиёд кардани имон мебошанд.",
+        "Ҳар қадар инсон ба имони худ бештар ғамхорӣ намояд, ҳамон қадар робитаи ӯ бо Аллоҳ мустаҳкамтар, қалбаш поктар ва устувории ӯ дар роҳи рост бештар мегардад."
+      ]
+    }
+  ]
+}

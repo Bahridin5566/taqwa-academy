@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_early_morning",
+  "title": "Kunni erta boshlashning foydasi",
+  "subtitle": "Kunni erta boshlash farz vazifalarni xotirjamroq bajarishga, vaqtni yaxshiroq boshqarishga va muhim ishlarni sababsiz kechiktirmaslikka yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_early_morning_1",
+      "type": "section",
+      "title": "Kunni erta boshlashning foydasi"
+    },
+    {
+      "id": "life_early_morning_2",
+      "type": "mainText",
+      "text": "Ba'zilar kunni erta boshlaydilar va muhim ishlarini xotirjam bajarishga ulguradilar. Boshqalar esa zarurat bo‘lmasa ham uyg‘onishni kechiktiradilar, tongdan boshlab shoshiladilar va doimo vaqtni quvib yuradilar. Shu bilan birga, hammaning sharoiti bir xil emas: smenali ish, kasallik, bolalarga qarash va boshqa uzrli sabablar kun tartibini o‘zgartirishi mumkin. Shuning uchun erta uyg‘onishning o‘zi taqvodorlik mezoni emas."
+    },
+    {
+      "id": "life_early_morning_3",
+      "type": "mainText",
+      "text": "Yechim shundan iboratki, imkon qadar kunning dastlabki mavjud soatlarini ibodat va foydali vazifalarga bag‘ishlash, bunda me’yorni saqlash va Allohga shukr qilishni unutmaslik kerak."
+    },
+    {
+      "id": "life_early_morning_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_early_morning_5",
+      "type": "introduction",
+      "text": "Kunni erta boshlash farz vazifalarni xotirjamroq bajarishga, vaqtni yaxshiroq boshqarishga va muhim ishlarni sababsiz kechiktirmaslikka yordam beradi."
+    },
+    {
+      "id": "life_early_morning_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_early_morning_7",
+      "type": "mainText",
+      "text": "Mo‘min barakali vaqtni foyda bilan o‘tkazishga intiladi, ammo sharoiti boshqacha tartibni talab qiladigan insonlarni qoralamaydi. Maqsad erta uyg‘onishning o‘zi emas, balki Allohga ixlos va mas’uliyat bilan ibodat qilishdir."
+    },
+    {
+      "id": "life_early_morning_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_early_morning_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Namozni ado et... va ayniqsa tong paytidagi Qur’on tilovatini. Albatta, tongdagi Qur’on tilovati guvohlik qilinadigan amaldir.»\n«Al-Isro» surasi, 17:78.",
+      "_closed": true
+    },
+    {
+      "id": "life_early_morning_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Parvardigoringni quyosh chiqishidan oldin ham, botishidan oldin ham hamd bilan poklab yod et...»\n«To Ha» surasi, 20:130.",
+      "_closed": true
+    },
+    {
+      "id": "life_early_morning_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«U sizlar uchun kechani libos, uyquni orom, kunduzni esa faoliyat vaqti qildi.»\n«Al-Furqon» surasi, 25:47.",
+      "_closed": true
+    },
+    {
+      "id": "life_early_morning_12",
+      "type": "mainText",
+      "text": "Bu oyatlar tonggi ibodatning qadrini, Allohga shukr qilishni va vaqtni oqilona ishlatishni eslatadi."
+    },
+    {
+      "id": "life_early_morning_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_early_morning_14",
+      "type": "hadithEvidence",
+      "text": "Saxr al-G‘omidiy رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Ey Alloh, ummatimning erta tongdagi vaqtlariga baraka ato et.»\nSunan Abu Dovud (2606). Hadis sahih.",
+      "_closed": true
+    },
+    {
+      "id": "life_early_morning_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Sizlardan biri uxlaganida shayton uning ensasiga uchta tugun tugadi... Agar u uyg‘onsa, Allohni zikr qilsa, tahorat olsa va namoz o‘qisa, tetik va xushkayfiyat bo‘lib tong ottiradi...»\nSahih al-Buxoriy (1142); Sahih Muslim (776).",
+      "_closed": true
+    },
+    {
+      "id": "life_early_morning_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_early_morning_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari tong vaqtining qadrini bilganlar, namozlarni o‘z vaqtida ado etishga harakat qilganlar va kunni Allohga ibodat bilan boshlaganlar. Shu bilan birga, Islom insonlarning imkoniyati va sharoitidan qat’i nazar, hamma uchun bir xil kun tartibini yuklamagan."
+    },
+    {
+      "id": "life_early_morning_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_early_morning_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy uyg‘onish haqidagi hadisni sharhlar ekan, Allohni zikr qilish, tahorat olish va namoz o‘qish insonga kunni ibodat va g‘ayrat bilan boshlashga yordam berishini tushuntirgan. Ibn Hajar al-Asqaloniy esa ushbu hadisni sharhlar ekan, bunday kun boshlanishining ma’naviy foydasini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 776-raqamli hadis sharhi; «Fath al-Bari», 1142-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_early_morning_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_early_morning_21",
+      "type": "mainText",
+      "text": "Kunni erta boshlash ko‘pincha ma’naviy va amaliy foyda keltiradi. Ammo hamma ham bir xil vaqtda erta uyg‘ona olmaydi. Smenali ish, kasallik, kichik bolalarga qarash va boshqa uzrli holatlar oqilona yondashuvni talab qiladi. Eng muhimi, farz amallarni tark etmaslik va mavjud vaqtdan foydali foydalanishdir."
+    },
+    {
+      "id": "life_early_morning_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_early_morning_23",
+      "type": "mainText",
+      "text": "Inson bomdod namozidan keyin xotirjam bir necha sahifa Qur’on tilovat qiladi, so‘ng ishga ketadi. Talaba dars boshlanishidan oldin mavzularini takrorlaydi. Kechasi bolasiga qaragan ota yoki ona zarur darajada dam oladi, ammo farz vazifalarni tark etmaslikka harakat qiladi. Tungi smenada ishlaydigan xodim ibodat va dam olish vaqtini o‘z ish jadvaliga mos ravishda tashkil qiladi."
+    },
+    {
+      "id": "life_early_morning_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_early_morning_25",
+      "type": "commonMistake",
+      "text": "Erta uyg‘onishni taqvodorlikning asosiy belgisi deb hisoblash."
+    },
+    {
+      "id": "life_early_morning_26",
+      "type": "commonMistake",
+      "text": "Odamlarning sharoitini bilmay turib ularni qoralash."
+    },
+    {
+      "id": "life_early_morning_27",
+      "type": "commonMistake",
+      "text": "Zarurat bo‘lmasa ham kech yotish."
+    },
+    {
+      "id": "life_early_morning_28",
+      "type": "commonMistake",
+      "text": "Tonggi vaqtni foydasiz mashg‘ulotlarga sarflash."
+    },
+    {
+      "id": "life_early_morning_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_early_morning_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_early_morning_31",
+      "type": "section",
+      "title": "Kunning dastlabki mavjud soatlarini ibodat va foydali ishlarga sarflayapmanmi?"
+    },
+    {
+      "id": "life_early_morning_32",
+      "type": "section",
+      "title": "O‘z holatimni boshqalarning sharoiti bilan taqqoslamayapmanmi?"
+    },
+    {
+      "id": "life_early_morning_33",
+      "type": "mainText",
+      "text": "Kun tartibim Alloh va insonlar oldidagi mas’uliyatlarimni yaxshiroq bajarishga yordam beryaptimi?"
+    },
+    {
+      "id": "life_early_morning_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_early_morning_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Kunni farz namoz va Allohni zikr qilish bilan boshlang.",
+        "Kuningizning birinchi qismi uchun bitta muhim va foydali ishni rejalashtiring.",
+        "Imkon bo‘lsa, o‘z vaqtida uxlang.",
+        "Agar kun tartibingiz uzrli sabab tufayli boshqacha bo‘lsa, ibodat va dam olishni sharoitingiz imkon bergan darajada oqilona tashkil qiling."
+      ]
+    },
+    {
+      "id": "life_early_morning_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_early_morning_37",
+      "type": "mainText",
+      "text": "Islomda kunni erta boshlashning foydasi faqat vaqtni yaxshi ishlatishda emas, balki avvalo kunni Allohga ibodat va mas’uliyatlarni sidqidildan bajarish bilan boshlashdadir. Mo‘min barakali vaqtni foyda bilan o‘tkazishga intiladi, me’yorni saqlaydi, o‘z sharoitini hisobga oladi va erta uyg‘onishni taqvodorlik mezoniga aylantirmaydi."
+    }
+  ]
+}

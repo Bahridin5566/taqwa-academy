@@ -1,0 +1,485 @@
+{
+  "lessonId": "topic_character_gratitude_people",
+  "title": "Odamlarga minnatdorlik",
+  "subtitle": "Odamlarga minnatdorlik — qilingan yaxshilikni tan olish, unga samimiy minnatdorchilik bildirish va yaxshilikka yaxshilik bilan javob berishdir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Ar-Rahman 55:60; Al-Baqarah 2:83; An-Nahl 16:90",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sunan Abu Dawud; Sunan at-Tirmidhi; As-Sunan al-Kubra",
+      "reference": "Abu Dawud 4811, 1672; At-Tirmidhi 1954; An-Nasa'i 256",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "gratitude_people_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "gratitude_people_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "gratitude_people_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri hamma unga yordam berishga majbur deb o‘ylaydi."
+    },
+    {
+      "id": "gratitude_people_why_3",
+      "type": "introduction",
+      "text": "U kamdan-kam hollarda minnatdorchilik bildiradi, boshqalarning mehnatini qadrlamaydi va o‘zi uchun qilingan yaxshiliklarni tez unutadi."
+    },
+    {
+      "id": "gratitude_people_why_4",
+      "type": "introduction",
+      "text": "Bunday insonga vaqt o‘tishi bilan odamlarning yordam berishga ishtiyoqi kamayadi."
+    },
+    {
+      "id": "gratitude_people_why_5",
+      "type": "introduction",
+      "text": "Oxir-oqibat u atrofdagilarning hurmatini yo‘qotadi va yolg‘iz qoladi."
+    },
+    {
+      "id": "gratitude_people_why_6",
+      "type": "introduction",
+      "text": "Ikkinchi inson esa har qanday yaxshilikni qadrlaydi."
+    },
+    {
+      "id": "gratitude_people_why_7",
+      "type": "introduction",
+      "text": "U ota-onasiga, turmush o‘rtog‘iga, farzandlariga, do‘stlariga, ustozlariga, qo‘shnilariga va unga yaxshilik qilgan har bir insonga minnatdorlik bildiradi."
+    },
+    {
+      "id": "gratitude_people_why_8",
+      "type": "introduction",
+      "text": "U odamlarga minnatdor bo‘lish Allohga shukr qilishning bir qismi ekanini tushunadi."
+    },
+    {
+      "id": "gratitude_people_why_9",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "gratitude_people_why_10",
+      "type": "introduction",
+      "text": "Alloh qaysi birini yaxshi ko‘radi?"
+    },
+    {
+      "id": "gratitude_people_why_11",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "gratitude_people_why_12",
+      "type": "introduction",
+      "text": "Aynan odamlarga minnatdorlik musulmonning eng go‘zal fazilatlaridan biridir."
+    },
+    {
+      "id": "gratitude_people_why_13",
+      "type": "introduction",
+      "text": "U odamlar o‘rtasidagi mehr-muhabbatni mustahkamlaydi, jamiyatni yanada mehribon qiladi hamda insonda kamtarlik va oliyjanoblikni tarbiyalaydi."
+    },
+    {
+      "id": "gratitude_people_why_14",
+      "type": "introduction",
+      "text": "Minnatdorlik faqat \"rahmat\" deyishdan iborat emas."
+    },
+    {
+      "id": "gratitude_people_why_15",
+      "type": "introduction",
+      "text": "Bu yaxshilikni tan olish, insonga hurmat ko‘rsatish va yaxshilikka yaxshilik bilan javob berishga intilishdir."
+    },
+    {
+      "id": "gratitude_people_why_16",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar minnatdor insonlar bo‘lganlar."
+    },
+    {
+      "id": "gratitude_people_why_17",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "gratitude_people_why_18",
+      "type": "introduction",
+      "text": "U zot odamlarga ko‘rsatgan yordami, yaxshiligi va g‘amxo‘rligi uchun doimo minnatdorlik bildirganlar."
+    },
+    {
+      "id": "gratitude_people_why_19",
+      "type": "introduction",
+      "text": "U zot o‘zlariga qilingan yaxshilikni hech qachon unutmaganlar va ummatlarini ham shunga o‘rgatganlar."
+    },
+    {
+      "id": "gratitude_people_why_20",
+      "type": "introduction",
+      "text": "Shuning uchun Islom musulmonni nafaqat Parvardigoriga, balki odamlarga ham minnatdor bo‘lishga tarbiyalaydi."
+    },
+    {
+      "id": "gratitude_people_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun odamlarga minnatdorlik Allohga shukr qilishning bir qismi ekanini;",
+        "Islom noshukrlikka qanday qarashini;",
+        "minnatdorlikni qanday to‘g‘ri izhor qilishni;",
+        "nima uchun minnatdorlik odamlar o‘rtasidagi munosabatlarni mustahkamlashini;",
+        "yaxshilikni ko‘rish va qadrlash odatini qanday rivojlantirishni."
+      ]
+    },
+    {
+      "id": "gratitude_people_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "gratitude_people_main_1",
+      "type": "mainText",
+      "text": "Odamlarga minnatdorlik — bu insonning o‘ziga qilingan yaxshilikni tan olishi, buning uchun samimiy minnatdorlik bildirishi va yaxshilikka yaxshilik bilan javob berishga intilishidir. Odamlarga minnatdorlik Allohga shukr qilishning bir qismi va mo‘minning oliyjanob axloqining belgilaridan biridir."
+    },
+    {
+      "id": "gratitude_people_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "gratitude_people_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Yaxshilikning mukofoti faqat yaxshilikdir.\"\n\"Ar-Rahmon\" surasi, 55:60."
+    },
+    {
+      "id": "gratitude_people_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nIslom yaxshilikka yaxshilik bilan javob berishni o‘rgatadi. Samimiy minnatdorlik ham ana shunday javobning bir ko‘rinishidir."
+    },
+    {
+      "id": "gratitude_people_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Odamlarga yaxshi so‘zlarni ayting.\"\n\"Al-Baqara\" surasi, 2:83."
+    },
+    {
+      "id": "gratitude_people_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nYaxshi so‘zlar go‘zal axloqning bir qismidir. Minnatdorlik so‘zlari esa musulmonning odamlar bilan munosabatlarini bezaydigan eng yaxshi so‘zlardan biridir."
+    },
+    {
+      "id": "gratitude_people_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, Alloh adolatni va yaxshilik qilishni buyuradi...\"\n\"An-Nahl\" surasi, 16:90."
+    },
+    {
+      "id": "gratitude_people_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMinnatdorlik yaxshilik va adolatning ko‘rinishlaridan biridir. Odamlarning yordami va mehnatidan foydalanib, ularning sa'y-harakatlarini tan olmaslik adolatga to‘g‘ri kelmaydi."
+    },
+    {
+      "id": "gratitude_people_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "gratitude_people_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Odamlarga minnatdor bo‘lmagan kishi Allohga ham shukr qilmaydi.\"\nRivoyat qilgan:\nImom Abu Dovud, \"Sunan\", Hadis №4811.\nImom at-Termiziy, \"Sunan\", Hadis №1954 (hadisni hasan va sahih deb baholagan)."
+    },
+    {
+      "id": "gratitude_people_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nOdamlarga minnatdorlik Allohga shukr qilishning bir qismidir. Agar inson doimo odamlardan yaxshilik ko‘rsa, ammo ularga hech qachon minnatdorlik bildirmasa, bu uning Allohga bo‘lgan shukrida ham nuqson borligini ko‘rsatadi."
+    },
+    {
+      "id": "gratitude_people_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Jobir ibn Abdulloh رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kimga yaxshilik qilinsa, u ham shunga munosib javob qaytarsin. Agar bunga qodir bo‘lmasa, uni maqtasin. Chunki kim uni maqtagan bo‘lsa, unga minnatdorlik bildirgan bo‘ladi. Kim yaxshilikni yashirsa, noshukrlik qilgan bo‘ladi.\"\nRivoyat qilgan:\nImom Abu Dovud, \"Sunan\", Hadis №1672.\nImom an-Nasoiy, \"As-Sunan al-Kubra\", Hadis №256."
+    },
+    {
+      "id": "gratitude_people_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nMinnatdorlikning eng yaxshi yo‘li — yaxshilikka yaxshilik bilan javob berishdir. Agar bunga imkon bo‘lmasa, musulmon hech bo‘lmaganda samimiy minnatdorlik bildirishi va yaxshilik qilgan insonni yaxshi so‘zlar bilan eslashi kerak. Bu ham minnatdorlikning bir ko‘rinishidir."
+    },
+    {
+      "id": "gratitude_people_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "gratitude_people_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنهما aytganlar:\n\"Kim odamlarga qilgan yaxshiliklari uchun minnatdor bo‘lmasa, u Allohga ham chin ma'noda shukr qila olmaydi.\"\nManba:\nBu ma'no sahobalarning nasihatlariga asoslangan Islom axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "gratitude_people_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar minnatdorlik yaxshilikni tan olishdan boshlanishini yaxshi tushunganlar. Odamlarga minnatdor bo‘lishni odat qilgan inson Allohga ham chin dildan shukr qilishni osonroq o‘rganadi."
+    },
+    {
+      "id": "gratitude_people_companion_2",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Molik رضي الله عنه aytganlar:\n\"Rasululloh ﷺ o‘zlariga qilingan yaxshilik uchun eng minnatdor inson edilar.\"\nBu ma'no Rasululloh ﷺning hayotlari va odamlar bilan muomalalari haqidagi ko‘plab rivoyatlar bilan tasdiqlanadi."
+    },
+    {
+      "id": "gratitude_people_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nRasululloh ﷺ odamlarning yaxshiligini hech qachon oddiy narsa deb bilmaganlar. U zot eng kichik yordamni ham qadrlaganlar, buning uchun minnatdorlik bildirganlar va yaxshilik qilgan insonlar haqiga duo qilganlar."
+    },
+    {
+      "id": "gratitude_people_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "gratitude_people_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "gratitude_people_scholars_2",
+      "type": "quote",
+      "text": "\"Odamlarga minnatdorlik Islom musulmonni bezashga chaqiradigan eng go‘zal axloqiy fazilatlardan biridir.\""
+    },
+    {
+      "id": "gratitude_people_scholars_3",
+      "type": "mainText",
+      "text": "Manba: Imom an-Navaviyning *\"Odamlarga minnatdor bo‘lmagan kishi Allohga ham shukr qilmaydi\"* hadisi sharhi."
+    },
+    {
+      "id": "gratitude_people_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar minnatdorlik shunchaki yaxshi tarbiya belgisi emasligini ko‘rsatadi."
+    },
+    {
+      "id": "gratitude_people_scholars_5",
+      "type": "mainText",
+      "text": "U musulmonning diniy fazilatlaridan biridir."
+    },
+    {
+      "id": "gratitude_people_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "gratitude_people_scholars_7",
+      "type": "quote",
+      "text": "\"Minnatdor insonning qalbi yaxshilikni ko‘radi, uni unutmaydi va unga yaxshilik bilan javob beradi.\""
+    },
+    {
+      "id": "gratitude_people_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalbni poklash va go‘zal axloqni tarbiyalash haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "gratitude_people_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar minnatdorlik, avvalo, tildan emas, qalbdan boshlanishini eslatadi."
+    },
+    {
+      "id": "gratitude_people_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "gratitude_people_simple_1",
+      "type": "mainText",
+      "text": "Odamlarga minnatdorlik — bu insonga qilingan yaxshilikni e'tirof etish va unga so‘z, amal hamda yaxshi muomala bilan minnatdorlik bildirishdir."
+    },
+    {
+      "id": "gratitude_people_simple_2",
+      "type": "mainText",
+      "text": "Minnatdor inson:"
+    },
+    {
+      "id": "gratitude_people_simple_3",
+      "type": "mainText",
+      "text": "boshqalarning o‘zi uchun qilgan yaxshiliklarini ko‘radi;"
+    },
+    {
+      "id": "gratitude_people_simple_4",
+      "type": "mainText",
+      "text": "odamlarga chin dildan rahmat aytadi;"
+    },
+    {
+      "id": "gratitude_people_simple_5",
+      "type": "mainText",
+      "text": "boshqalarning xizmatini o‘ziniki qilib ko‘rsatmaydi;"
+    },
+    {
+      "id": "gratitude_people_simple_6",
+      "type": "mainText",
+      "text": "yaxshilikka yaxshilik bilan javob beradi;"
+    },
+    {
+      "id": "gratitude_people_simple_7",
+      "type": "mainText",
+      "text": "o‘ziga ko‘rsatilgan yordamni unutmaydi;"
+    },
+    {
+      "id": "gratitude_people_simple_8",
+      "type": "mainText",
+      "text": "hatto eng kichik e'tibor va g‘amxo‘rlikni ham qadrlaydi."
+    },
+    {
+      "id": "gratitude_people_simple_9",
+      "type": "mainText",
+      "text": "Haqiqiy minnatdorlik barcha ne'matlar Allohdan ekanini anglashdan boshlanadi."
+    },
+    {
+      "id": "gratitude_people_simple_10",
+      "type": "mainText",
+      "text": "Ammo Alloh ko‘plab ne'matlarni bizga odamlar orqali yetkazishni iroda qilgan."
+    },
+    {
+      "id": "gratitude_people_simple_11",
+      "type": "mainText",
+      "text": "Shuning uchun odamlarga minnatdorlik bildirish — Alloh ular orqali bergan yaxshilikni tan olishdir."
+    },
+    {
+      "id": "gratitude_people_simple_12",
+      "type": "mainText",
+      "text": "Bog‘ni tasavvur qiling."
+    },
+    {
+      "id": "gratitude_people_simple_13",
+      "type": "mainText",
+      "text": "Agar uni muntazam sug‘orib tursangiz, u yashnaydi va hosil beradi."
+    },
+    {
+      "id": "gratitude_people_simple_14",
+      "type": "mainText",
+      "text": "Agar unga e'tibor bermasangiz, asta-sekin quriydi."
+    },
+    {
+      "id": "gratitude_people_simple_15",
+      "type": "mainText",
+      "text": "Insonlar o‘rtasidagi munosabatlar ham xuddi shunday bog‘ga o‘xshaydi."
+    },
+    {
+      "id": "gratitude_people_simple_16",
+      "type": "mainText",
+      "text": "Minnatdorlik so‘zlari suvga o‘xshaydi."
+    },
+    {
+      "id": "gratitude_people_simple_17",
+      "type": "mainText",
+      "text": "Ular do‘stlikni, mehr-muhabbatni va ishonchni mustahkamlaydi."
+    },
+    {
+      "id": "gratitude_people_simple_18",
+      "type": "mainText",
+      "text": "Noshukrlik esa hatto eng yaxshi munosabatlarni ham asta-sekin buzadi."
+    },
+    {
+      "id": "gratitude_people_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "gratitude_people_life_examples",
+      "type": "list",
+      "items": [
+        "Agar uni muntazam sug‘orib tursangiz, u yashnaydi va hosil beradi.",
+        "Agar unga e'tibor bermasangiz, asta-sekin quriydi.",
+        "Insonlar o‘rtasidagi munosabatlar ham xuddi shunday bog‘ga o‘xshaydi."
+      ]
+    },
+    {
+      "id": "gratitude_people_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "gratitude_people_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"U shunchaki o‘z vazifasini bajardi, unga rahmat aytish shart emas.\" Yo‘q. Hatto inson o‘z vazifasini bajargan bo‘lsa ham, unga minnatdorlik bildirish go‘zal tarbiya va oliyjanob axloq belgisidir."
+    },
+    {
+      "id": "gratitude_people_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Faqat Allohga shukr qilishning o‘zi kifoya.\" Yo‘q. Aynan Alloh bizni odamlarga ham minnatdor bo‘lishga buyurgan. Odamlarga minnatdorlik Allohga bo‘lgan shukrni kamaytirmaydi, balki uning bir qismidir."
+    },
+    {
+      "id": "gratitude_people_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Agar yaxshilikka yaxshilik bilan javob bera olmasam, hech narsa demaganim ma'qul.\" Yo‘q. Rasululloh ﷺ agar inson yaxshilikni qaytara olmasa, hech bo‘lmaganda samimiy minnatdorlik bildirib, yaxshilik qilgan kishini maqtashi kerakligini o‘rgatganlar."
+    },
+    {
+      "id": "gratitude_people_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Faqat katta yaxshiliklar minnatdorlikka loyiq.\" Yo‘q. Mo‘min eng kichik yaxshilikni ham qadrlaydi. Aynan kichik ne'matlar uchun minnatdor bo‘lish qalbni katta ne'matlar uchun ham shukr qilishga o‘rgatadi."
+    },
+    {
+      "id": "gratitude_people_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "gratitude_people_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men odamlarga qilgan yaxshiliklari uchun tez-tez minnatdorlik bildiramanmi?",
+        "Boshqalarning mehnatini qadrlaymanmi yoki uni odatiy hol deb bilamanmi?",
+        "Yaxshilikka yaxshilik bilan javob beramanmi?",
+        "Og‘ir kunlarimda menga yordam bergan insonlarni unutmaganmanmi?",
+        "Allohdan ne'matlar so‘raganim kabi odamlarga ham chin dildan minnatdorlik bildiramanmi?"
+      ]
+    },
+    {
+      "id": "gratitude_people_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "gratitude_people_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Hech bo‘lmaganda bitta insonga, hatto u sizga yillar oldin yaxshilik qilgan bo‘lsa ham, samimiy minnatdorlik bildiring.",
+        "Agar kimdir sizga yordam bersa, faqat \"rahmat\" deyish bilan cheklanib qolmang. Imkon bo‘lsa, yaxshilik bilan javob bering yoki uning haqqiga chin dildan duo qiling.",
+        "Har kuni kechqurun ilovaga bitta holatni yozing: qachon siz biror insonga minnatdorlik bildirdingiz yoki ilgari qadrlamagan bir yaxshilikni payqadingiz."
+      ]
+    },
+    {
+      "id": "gratitude_people_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "gratitude_people_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Odamlarga minnatdorlik Allohga shukr qilishning bir qismidir.",
+        "U yaxshilikni tan olish va buning uchun samimiy minnatdorlik bildirishni anglatadi.",
+        "Minnatdorlik odamlar o‘rtasidagi mehr-muhabbatni, ishonchni va hurmatni mustahkamlaydi.",
+        "Mo‘min nafaqat katta yaxshiliklar, balki eng kichik e'tibor va g‘amxo‘rlik uchun ham minnatdor bo‘ladi.",
+        "Rasululloh ﷺ odamlarning yaxshiligini doimo qadrlaganlar, ularga minnatdorlik bildirganlar va ummatlarini ham shunga o‘rgatganlar.",
+        "Inson Allohning roziligi uchun odamlarga qanchalik ko‘p minnatdorlik bildirsa, uning qalbi shunchalik yumshaydi, odamlar bilan munosabatlari mustahkamlanadi va u Parvardigorining roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "lessonId": "topic_life_savings",
+  "title": "Savings",
+  "subtitle": "Islam permits a person to build reasonable savings for the future needs of their family, provided they are acquired through lawful means and do not become a cause of greed, neglect of obligations, or forgetting Allah. Savings are different from hoarding wealth. A reasonable financial reserve helps a family endure hardships, prepare for major expenses, and protect itself, whereas hoarding stems from fear, excessive attachment to wealth, or stinginess.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_savings_1",
+      "type": "introduction",
+      "text": "Islam permits a person to build reasonable savings for the future needs of their family, provided they are acquired through lawful means and do not become a cause of greed, neglect of obligations, or forgetting Allah. Savings are different from hoarding wealth. A reasonable financial reserve helps a family endure hardships, prepare for major expenses, and protect itself, whereas hoarding stems from fear, excessive attachment to wealth, or stinginess."
+    },
+    {
+      "id": "life_savings_2",
+      "type": "introduction",
+      "text": "Problems arise when a person saves money but neglects obligatory expenses, fails to repay debts, forgets about zakat, fears reasonable spending, or relies only on their savings while forgetting to place their trust in Allah (tawakkul)."
+    },
+    {
+      "id": "life_savings_3",
+      "type": "introduction",
+      "text": "The solution is to establish beneficial goals for saving, fulfill obligations on time, pay zakat when it becomes due, use only lawful financial instruments, and remember that true security comes only by the will of Allah."
+    },
+    {
+      "id": "life_savings_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_savings_5",
+      "type": "introduction",
+      "text": "A proper understanding of savings helps a family face hardships more calmly, avoid unwise debt, and manage the wealth granted by Allah more responsibly."
+    },
+    {
+      "id": "life_savings_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_savings_7",
+      "type": "mainText",
+      "text": "A believer may build a reasonable financial reserve and save for beneficial goals without neglecting their obligations, zakat, trust in Allah, or the prohibition of greed."
+    },
+    {
+      "id": "life_savings_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_savings_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“...Prepare against them whatever force you are able...”\nSurah Al-Anfal, 8:60.",
+      "_closed": true
+    },
+    {
+      "id": "life_savings_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“Take charity from their wealth by which you will purify them and cleanse them...”\nSurah At-Tawbah, 9:103.",
+      "_closed": true
+    },
+    {
+      "id": "life_savings_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“...Whoever puts their trust in Allah, He is sufficient for them.”\nSurah At-Talaq, 65:3.",
+      "_closed": true
+    },
+    {
+      "id": "life_savings_12",
+      "type": "mainText",
+      "text": "These verses teach believers to prepare for the future, purify their wealth through zakat, and not place their hope solely in material means."
+    },
+    {
+      "id": "life_savings_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_savings_14",
+      "type": "mainText",
+      "text": "It is narrated from Umar ibn al-Khattab رضي الله عنه that the Prophet ﷺ sold the property of Banu an-Nadir and set aside a year's supply of food for his family."
+    },
+    {
+      "id": "life_savings_15",
+      "type": "hadithEvidence",
+      "text": "Sahih al-Bukhari (5357).",
+      "_closed": true
+    },
+    {
+      "id": "life_savings_16",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Prophet ﷺ said:\n“Wealth is not diminished by charity...”\nSahih Muslim (2588).",
+      "_closed": true
+    },
+    {
+      "id": "life_savings_17",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_savings_18",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that wealth is a trust from Allah. They prepared for future needs, fulfilled their obligations, spent for good causes, and did not make accumulating wealth the goal of their lives."
+    },
+    {
+      "id": "life_savings_19",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_savings_20",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained that spending wealth for lawful purposes and for the well-being of one's family does not contradict trust in Allah. See: Sharh Sahih Muslim, commentary on Hadith no. 2588."
+    },
+    {
+      "id": "life_savings_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani noted that setting aside provisions for one's family does not contradict tawakkul, provided that the heart relies upon Allah. See: Fath al-Bari, commentary on Hadith no. 5357."
+    },
+    {
+      "id": "life_savings_22",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_savings_23",
+      "type": "mainText",
+      "text": "One family gradually builds a reserve for medical treatment, their children's education, and unexpected expenses, while repaying debts on time and paying zakat when it is due. Another family constantly accumulates money but postpones obligatory expenses, is afraid to help those in need, and lives in continual fear of losing its wealth. The first approach is responsible planning; the second is the danger of hoarding."
+    },
+    {
+      "id": "life_savings_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_savings_25",
+      "type": "commonMistake",
+      "text": "Saving money while neglecting obligatory expenses."
+    },
+    {
+      "id": "life_savings_26",
+      "type": "commonMistake",
+      "text": "Forgetting to pay zakat when it becomes due."
+    },
+    {
+      "id": "life_savings_27",
+      "type": "commonMistake",
+      "text": "Relying only on savings while forgetting Allah."
+    },
+    {
+      "id": "life_savings_28",
+      "type": "commonMistake",
+      "text": "Using prohibited financial instruments."
+    },
+    {
+      "id": "life_savings_29",
+      "type": "commonMistake",
+      "text": "Believing that large savings guarantee security."
+    },
+    {
+      "id": "life_savings_30",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_savings_31",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": []
+    },
+    {
+      "id": "life_savings_32",
+      "type": "section",
+      "title": "Do my savings have a beneficial purpose?"
+    },
+    {
+      "id": "life_savings_33",
+      "type": "mainText",
+      "text": "Am I fulfilling my obligatory expenses and repaying my debts?"
+    },
+    {
+      "id": "life_savings_34",
+      "type": "mainText",
+      "text": "Do I remember to pay zakat when it is due?"
+    },
+    {
+      "id": "life_savings_35",
+      "type": "section",
+      "title": "Have my savings become a source of constant fear or greed?"
+    },
+    {
+      "id": "life_savings_36",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_savings_37",
+      "type": "mainText",
+      "text": "✔ Define the purpose of your savings."
+    },
+    {
+      "id": "life_savings_38",
+      "type": "mainText",
+      "text": "✔ Make sure your obligatory financial responsibilities have been fulfilled."
+    },
+    {
+      "id": "life_savings_39",
+      "type": "mainText",
+      "text": "✔ Assess whether your family needs a reasonable financial reserve."
+    },
+    {
+      "id": "life_savings_40",
+      "type": "mainText",
+      "text": "✔ Thank Allah for the wealth He has given you and renew your intention to use it in lawful ways."
+    },
+    {
+      "id": "life_savings_41",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_savings_42",
+      "type": "mainText",
+      "text": "Islam permits reasonable savings to protect one's family and achieve beneficial goals, but it forbids turning wealth into a source of fear, greed, or false confidence. A believer fulfills their obligations, pays zakat, uses lawful means, and places their trust above all in Allah. Complex matters related to calculating zakat, choosing financial instruments, investments, contracts, and property rights require consultation with a trustworthy and knowledgeable scholar as well as an appropriately qualified specialist."
+    }
+  ]
+}

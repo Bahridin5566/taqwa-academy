@@ -1,0 +1,9 @@
+{
+  "id": "between_adhan_iqamah",
+  "type": "collection",
+  "status": "available",
+  "item_ids": [
+    "after_adhan"
+  ],
+  "notes": "A collection of established supplications between the adhan and iqamah. It does not create new Arabic text or merge the muadhin response with the after-adhan supplication."
+}

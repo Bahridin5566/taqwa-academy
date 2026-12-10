@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_istikhara",
+  "title": "Istixora: qachon va qanday ado etiladi",
+  "subtitle": "Istixora natijasi noma’lum joiz ishda Allohdan yaxshisini tanlashni so‘rashdir. Jobir رضي الله عنه Rasululloh ﷺ ikki rakat va istixora duosini o‘rgatganlarini rivoyat qilgan (Sahih al-Buxoriy, №1166).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_istikhara_1",
+      "type": "introduction",
+      "text": "Istixora natijasi noma’lum joiz ishda Allohdan yaxshisini tanlashni so‘rashdir. Jobir رضي الله عنه Rasululloh ﷺ ikki rakat va istixora duosini o‘rgatganlarini rivoyat qilgan (Sahih al-Buxoriy, №1166)."
+    },
+    {
+      "id": "worship_istikhara_2",
+      "type": "mainText",
+      "text": "Avval harom va farz ajratiladi, ma’lumot yig‘iladi va maslahat qilinadi. Javob albatta tush, rang yoki belgi bo‘lishi shart emas. Tadqiq va istixoradan keyin joiz yo‘l tanlanib, Allohga tavakkul qilinadi. Tafsilot hanafiy tekshiruvda qoladi."
+    }
+  ]
+}

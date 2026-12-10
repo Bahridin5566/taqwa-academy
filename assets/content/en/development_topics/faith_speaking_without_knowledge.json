@@ -1,0 +1,590 @@
+{
+  "lessonId": "topic_faith_speaking_without_knowledge",
+  "title": "The Danger of Speaking About Religion Without Knowledge",
+  "subtitle": "Religious speech can affect people's faith, worship, family, property and rights. Therefore, a beautiful intention and a confident tone are not enough. The transmitter is obliged to distinguish a clear verse or an authentic hadith from his understanding, a general principle from an individual fatwa, and advice from a binding ruling.",
+  "metadata": {
+    "authoringStatus": "machine_translated_draft",
+    "contentReviewStatus": "pending",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "pending_full_native_review",
+    "sourceVerificationStatus": "pending",
+    "version": "2.0.0-draft",
+    "lastUpdated": "2026-08-22",
+    "publicationStatus": "not_connected"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-A'raf 7:33; An-Nahl 16:43 and 16:116; Al-Isra 17:36",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari and Sahih Muslim",
+      "reference": "Sahih al-Bukhari 100; Sahih Muslim 2673 and 2674; Sahih Muslim, Introduction 5 (numbering varies)",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "An-Nawawi, Sharh Sahih Muslim",
+      "reference": "Commentary on Muslim 2673; exact edition references required before publication",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Hajar al-Asqalani, Fath al-Bari",
+      "reference": "Commentary on Sahih al-Bukhari 100; exact edition references required before publication",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "fiqh",
+      "title": "Hanafi legal methodology",
+      "reference": "Qualified Hanafi review required for family, financial, takfir, and individual-fatwa passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_speaking_without_knowledge_001",
+      "type": "section",
+      "title": "Why is it important to study this topic?"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_002",
+      "type": "introduction",
+      "text": "Talking about religion is different from ordinary exchanges of opinions. Words about what Allah has obliged, prohibited, approved or rejected can change a person’s worship, his attitude towards family, property, health and the rights of others. Therefore, good intentions, a confident voice and a large number of subscribers are not enough. Responsibility begins with recognizing the limits of one's own knowledge and being clear about what is a verse, hadith, scholarly opinion, personal advice, or untested speculation."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_003",
+      "type": "introduction",
+      "text": "The danger does not only arise when someone deliberately invents a religious decree. A person may make a mistake due to an inaccurate translation, a quotation taken out of context, ignorance of the disagreement of scientists, confusion of custom with the norm of religion, or transfer of a general answer to a case where details are important. Even a correctly remembered phrase can be used incorrectly. That is why Islamic caution requires checking not only the text, but also the meaning, context, addressee and consequences of the transmission."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_004",
+      "type": "introduction",
+      "text": "The ability to say “I don’t know” does not humiliate a person. It protects his religion and the rights of the questioner. An honest interlocutor can report what he is sure of, name the source, separate the known from the doubtful, and refer a complex question to a competent religious scholar. Such restraint is not equal to indifference: it combines concern for a person with the fear of attributing to Allah something that He did not establish."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_005",
+      "type": "introduction",
+      "text": "This lesson does not teach to remain silent about every clear truth and does not prohibit the transmission of proven knowledge. Its goal is to instill discipline in religious speech: study before answering, checking before publishing, maintaining accuracy in retelling, and stopping where competence ends. The more serious the possible consequences - for example, in matters of faith, divorce, inheritance, debts, treatment or accusing a person of unbelief - the higher the requirement for knowledge and verification."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_006",
+      "type": "lessonObjective",
+      "title": "After studying the topic you will be able to:",
+      "items": [
+        "distinguish clear transmission of text from independent religious decree;",
+        "check the source, translation, context and credibility of the message;",
+        "understand why a general principle is not always the answer to an individual situation;",
+        "recognize dangerous language in social networks and everyday conversations;",
+        "answer honestly when knowledge is limited and make appropriate referrals to a specialist;",
+        "correct your own erroneous publication so as to reduce the harm caused."
+      ]
+    },
+    {
+      "id": "faith_speaking_without_knowledge_007",
+      "type": "section",
+      "title": "Main idea"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_008",
+      "type": "mainText",
+      "text": "It is permissible and useful to talk about religion when a person conveys what has been verified within the limits of his knowledge, does not hide the source and does not pass off the assumption as an established norm. Forbidden self-confidence begins where the unknown appears to be known, probability as certainty, personal impression as a Sharia decision, and the general text as a ready-made fatwa for a specific person."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_009",
+      "type": "mainText",
+      "text": "Religious competence has levels. A Muslim can remind a well-known verse, teach a child what he himself has studied correctly, or share a reliable link. But this does not mean the ability to independently deduce legal norms, evaluate a complex contract, resolve the issue of divorce, or judge the faith of a particular person. Knowledge of one text does not mean knowledge of all related evidence and the rules for their application."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_010",
+      "type": "mainText",
+      "text": "Right speech combines five qualities: knowledge, credibility, clarity, mercy and responsibility for consequences. If there is no knowledge, a person stops. If the source is not verified, it does not distribute the message. If the question is difficult, he explains the limits of the answer. If an error has already occurred, he corrects it openly and tries to convey the correction to the same audience."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_011",
+      "type": "mainText",
+      "text": "You cannot justify inaction by saying “I’m not a scientist” when it comes to the simple responsibility of checking a message before forwarding or removing obvious lies from your page. But one cannot turn the useful desire to learn into the right to answer everything. Maturity is manifested in the ability to distinguish between what a person must learn for himself, what he can safely convey, and what he should leave to specialists."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_012",
+      "type": "section",
+      "title": "Key Differences"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_013",
+      "type": "mainText",
+      "title": "Transfer and output",
+      "text": "The broadcast reports verified text and source. The conclusion states what exactly follows from the body of evidence for a particular issue. The first skill is available to a trained transmitter, the second may require deep knowledge of the Arabic language, the basics of fiqh, hadith, context and recognized methods of scholars."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_014",
+      "type": "mainText",
+      "title": "General principle and individual fatwa",
+      "text": "A general principle explains the direction of religion, such as the duty of justice or the prohibition of harm. An individual fatwa takes into account the facts of a particular case: contract, intent, timing, health, local circumstances, rights of the parties and possible exceptions."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_015",
+      "type": "mainText",
+      "title": "Council and religious ruling",
+      "text": "Advice can be a helpful life suggestion: write down expenses, see a doctor, or calmly discuss a conflict. The resolution answers the question of permissibility, obligatory or invalidity. Advice should not be embellished with the words “Islam demands” unless there is verifiable evidence for such a demand."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_016",
+      "type": "mainText",
+      "title": "Confidence and authenticity",
+      "text": "A confident tone shows the psychological state of the speaker, but not the quality of the evidence. Credibility is determined by the source, the correctness of the transmission, the understanding of scientists and the appropriateness of the situation. A calm “need to check” may be closer to the truth than a categorical answer."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_017",
+      "type": "mainText",
+      "title": "Disagreement and Permissiveness",
+      "text": "The presence of recognized disagreement does not mean that any opinion is correct. It is necessary to find out whether the opinion is truly that of qualified religious scholars, on what evidence it is based and whether it is applicable to the given case. You cannot come up with a convenient option and call it a disagreement."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_018",
+      "type": "section",
+      "title": "What the Qur’an says"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_019",
+      "type": "quranEvidence",
+      "title": "It is prohibited to talk about Allah without knowledge",
+      "text": "Allah lists among the forbidden things “to say about Allah what you do not know” (Al-Araf, 7:33; semantic translation). The verse places religious speech in the realm of responsibility rather than free guesswork. It covers statements about the names and attributes of Allah, what is permitted and forbidden, reward and punishment, and attributing to religion that for which there is no knowledge. It cannot be concluded from the verse that the student is obliged to remain silent about every verified fact; prohibition refers to speech without knowledge and to exceeding its limits."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_020",
+      "type": "quranEvidence",
+      "title": "Don't follow what you don't know about",
+      "text": "Allah said: “Do not follow what you have no knowledge of. Verily, hearing, sight and heart - they will all be asked about this” (Al-Isra, 17:36; semantic translation). Responsibility concerns receiving and transmitting: what a person heard, what he saw, how he understood and why he decided to repeat. A link to someone else's channel does not relieve responsibility if the transmitter could check the message, but preferred speed and efficiency."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_021",
+      "type": "quranEvidence",
+      "title": "Prohibition of arbitrarily declaring what is permitted and prohibited",
+      "text": "Allah warned: “Do not utter lies with your tongues, saying: “This is permitted and this is forbidden,” in order to base a lie on Allah” (An-Nakhl, 16:116; semantic translation). The words “halal” and “haram” carry the weight of a religious ruling. They should not be used as emotional labels for everything a person likes or dislikes. Sometimes the answer is really clear, but sometimes it is necessary to distinguish between the obligatory, the desirable, the permitted, the undesirable, the forbidden, the valid and the invalid."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_022",
+      "type": "quranEvidence",
+      "title": "Appeal to the possessors of knowledge",
+      "text": "Allah said: “Ask the people of knowledge if you do not know” (An-Nakhl, 16:43; meaning translation). The verse simultaneously cultivates the humility of the questioner and the responsibility of the one addressed. It is not enough to find a person with a religious appearance or a popular page. Expertise in a particular area, known reliability, understanding of the question, and ability to explain the evidence and boundaries of the answer should be sought."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_023",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_024",
+      "type": "hadithEvidence",
+      "title": "Answers from ignorant leaders",
+      "text": "The Messenger of Allah ﷺ reported that Allah does not take away knowledge by tearing it out of the hearts of people, but takes it away with the death of scientists. When there are no scientists left, people will elect ignorant leaders; they will be asked, and they will answer without knowledge, they will get lost themselves and mislead others (Sahih al-Bukhari, no. 100; Sahih Muslim, no. 2673). The hadith shows social harm: the mistake of the influential responder is multiplied through the trust of the audience."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_025",
+      "type": "hadithEvidence",
+      "title": "Responsibility for the path of error",
+      "text": "The Prophet ﷺ said that he who calls for error incurs a sin similar to the sins of those who followed him, without reducing their sins (Sahih Muslim, No. 2674; semantic translation). The speech does not mean that any unintentional slip of the tongue automatically makes a person a conscious preacher of error. It requires taking seriously the persistent spread of falsehoods and, once an error is discovered, not limiting ourselves to silent removal if the publication has already influenced others."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_026",
+      "type": "hadithEvidence",
+      "title": "Caution when transmitting messages",
+      "text": "In the preface to “Sahih Muslim” there is a hadith: “It is enough for a man to lie if he tells everything he has heard” (Sahih Muslim, introduction, No. 5 according to common numbering; semantic translation). Not every message heard is false, but the habit of transmitting everything without selection inevitably makes a person a carrier of lies. In the digital environment, this refers to sending cards, short videos, audio recordings and quotes without the original source."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_027",
+      "type": "section",
+      "title": "How the first generations approached knowledge"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_028",
+      "type": "mainText",
+      "text": "The first generations did not consider the number of responses to be a sign of superiority. Books on the ethics of knowledge convey numerous accounts of how knowledgeable people referred questions to each other and were not ashamed to say “I don’t know.” The specific wording of such messages and their chain of transmission require separate verification; therefore, this lesson does not turn popular stories into verbatim quotes without a source. The safe conclusion lies in the principle itself: caution in responding was part of knowledge, not its opposite."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_029",
+      "type": "mainText",
+      "text": "The Companions had direct knowledge of the language of revelation and the circumstances of revelation, but still differed in the number of transmitted answers and could clarify the facts. This reminds the modern reader: closeness to a religious environment, many years of practice, or a good memory do not eliminate the need for verification. If the issue depends on an event, a contract, or the words of a person, the facts are first established and then the rule is discussed."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_030",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_031",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith on the disappearance of knowledge and the responses of ignorant leaders, explains the danger of appointing and recognizing those who do not have the necessary knowledge. For editorial publication, the exact wording should be checked with Sharh Sahih Muslim, a commentary on Hadith No. 2673. The general meaning of the comment is used here, rather than an unverified verbatim quotation."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_032",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Askalani in Fath al-Bari, explaining the hadith of al-Bukhari No. 100, considers the connection between the departure of scholars, the spread of ignorance and the emergence of answers without knowledge. This implication helps explain why an educational platform should show sources and review statuses rather than making it appear as if any well-formatted text has already passed religious approval."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_033",
+      "type": "mainText",
+      "text": "In the Hanafi legal tradition, the answer is not based on a single quotation, but on recognized methodology and consideration of applicable texts, rules and circumstances. Therefore, issues of the validity of marriage, divorce, inheritance, zakat, interest, debts and contracts cannot be resolved in one educational paragraph. A specialist is needed who understands the madhhab, the facts of the particular case and the legal consequences of the answer. Exact Hanafi references for publication must be added and checked by a subject editor."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_034",
+      "type": "section",
+      "title": "Religious message verification method"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_035",
+      "type": "mainText",
+      "title": "Define the type of statement",
+      "text": "First ask: is this a verse, a hadith, the words of a Sahabah, a scholar's opinion, an institutional fatwa, a translation, a personal explanation or a motivational phrase? Until the type of text is determined, it cannot be correctly evaluated. An image with Arabic calligraphy and the name of a famous scientist does not yet prove authorship."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_036",
+      "type": "mainText",
+      "title": "Find the original source",
+      "text": "Look not for another page with the same quotation, but for a book, a recognized text base, or an official publication. For the verse, check the surah and number. For hadith - collection, number, Arabic text and degree. For the words of a scientist - the title of the book and the exact place."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_037",
+      "type": "mainText",
+      "title": "Check the translation",
+      "text": "One Arabic term can have several connotations, and a literal translation sometimes creates a false legal conclusion. Compare several reliable translations and commentary. If you do not speak the language, do not correct specialists on a particular dictionary meaning."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_038",
+      "type": "mainText",
+      "title": "Read the context",
+      "text": "Look at the previous and subsequent lines, the topic of the chapter, and the question the scientist answered. The short passage may describe an exception, convey a rejected opinion, or refer to specific circumstances."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_039",
+      "type": "mainText",
+      "title": "Check the accuracy",
+      "text": "The hadith number by itself does not indicate the degree. The numbering differs in different editions. If the hadith is not found in two Sahihs, provide a verified estimate and do not hide the known disagreement among hadith specialists."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_040",
+      "type": "mainText",
+      "title": "Separate proof from conclusion",
+      "text": "Even reliable text may not prove exactly the conclusion that is written underneath it. Ask whether established scholars have explained the text's relationship to the question and whether there is any other evidence, limitations, or exceptions."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_041",
+      "type": "mainText",
+      "title": "Establish the facts of the case",
+      "text": "In the individual question, write down the exact words, dates, amounts, terms of the contract, health status and rights of the parties. Changing one fact can change the answer. Don’t ask for a fatwa with the wording “my friend did something like this.”"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_042",
+      "type": "mainText",
+      "title": "Check the competence of the respondent",
+      "text": "A good preacher is not necessarily an expert in family law, finance or medicine. Evaluate training, recognition from knowledgeable people, expertise in a particular topic, careful wording, and willingness to say that the issue is outside the scope of expertise."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_043",
+      "type": "mainText",
+      "title": "Assess the possible harm",
+      "text": "Before posting, ask if the message could lead to leaving treatment, breaking up a family, not paying a debt, blaming the person, breaking the law, or despair. The higher the risk, the more stringent the pre-screening required."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_044",
+      "type": "mainText",
+      "title": "Record your level of confidence",
+      "text": "Use honest wording: “the verse says”, “it is reported in an authentic hadith”, “this is how such and such a scientist explained”, “there is recognized disagreement”, “this is practical advice, not a fatwa”, “I was not able to verify.”"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_045",
+      "type": "section",
+      "title": "Life situations"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_046",
+      "type": "mainText",
+      "title": "1. Message about supposedly obligatory worship",
+      "text": "Situation. In family chat, a card is distributed: “Whoever does not read this formula a certain number of times on a given night will lose protection.” The source is not specified, but the design looks religious.\n\nWhy is a hasty response dangerous? By sending the card, a voluntary action may be made to appear obligatory, and a promised reward or threat may be attributed to religion without proof. People will begin to experience unreasonable fear and pass the statement on.\n\nSafe procedure. It is necessary to stop the transfer, find the original source of the formula and proof of the specified time, quantity and promise. If there is no confirmation, one should calmly communicate that a particular statement has not been verified, without ridiculing people's desire to do dhikr."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_047",
+      "type": "importantNote",
+      "title": "Editorial review of case 1",
+      "text": "When analyzing the case of “Report of Alleged Obligatory Worship,” separate the established fact from the paraphrase, name the type of competence required, and write down which statement cannot be published until verified. Then formulate a short answer that helps the person without passing off general study material as an individual fatwa."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_048",
+      "type": "mainText",
+      "title": "2. The question of divorce after a family quarrel",
+      "text": "Situation. A person retells to a friend part of the conversation between the spouses and asks if the divorce has occurred. A friend has heard several lectures and wants to immediately give a categorical answer.\n\nWhy is a hasty response dangerous? In matters of divorce, the exact words, language, intention in some formulations, the condition of the person, the number of previous cases and other details matter. The wrong answer can destroy a family or leave people in forbidden uncertainty.\n\nSafe procedure. You can't guess from the retelling. Verbatim expressions should be written down and contacted by a qualified Hanafi specialist, maintaining confidentiality. Training material may explain the need for testing, but not address the specific case."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_049",
+      "type": "importantNote",
+      "title": "Editorial review of case 2",
+      "text": "When analyzing the case “The issue of divorce after a family quarrel,” separate the established fact from the paraphrase, name the type of competence required and write down which statement cannot be published before verification. Then formulate a short answer that helps the person without passing off general study material as an individual fatwa."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_050",
+      "type": "mainText",
+      "title": "3. Medical treatment and words about weak faith",
+      "text": "Situation. The user claims that dua is enough for a Muslim and that going to a psychiatrist or taking prescribed medication shows weak tawakkul.\n\nWhy is a hasty response dangerous? Such a statement confuses spiritual support with medical direction, may lead to treatment discontinuation, and increases the patient's shame. It also speaks of the state of someone else's faith without knowledge.\n\nSafe procedure. It is necessary to clarify the compatibility of dua, permissible reasons and professional treatment. The decision about medication is made by a qualified physician together with the patient; religious treatment issues are discussed with a knowledgeable scientist who understands the medical facts."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_051",
+      "type": "importantNote",
+      "title": "Editorial review of case 3",
+      "text": "When analyzing the case of “Medical Treatment and Words of Weak Faith,” separate the established fact from the paraphrase, name the type of competence required, and write down which statement cannot be published before verification. Then formulate a short answer that helps the person without passing off general study material as an individual fatwa."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_052",
+      "type": "mainText",
+      "title": "4. Halal financial product",
+      "text": "Situation. In a short video, the author declares a new banking product completely legal because the word “interest” is not used in the advertisement. He doesn't show the contract.\n\nWhy is a hasty response dangerous? The legal assessment depends on the actual terms, fees, penalties, sales, loans, risks and responsibilities of the parties, and not on the name of the product. Viewers can enter into long-term contracts based on advertising wording.\n\nSafe procedure. The complete agreement should be obtained and referred to an expert in Islamic finance and applicable law. While there is no analysis, the honest wording is “not verified”, not “halal” or “haram”."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_053",
+      "type": "mainText",
+      "title": "5. Quote attributed to a famous imam",
+      "text": "Situation. A beautiful statement about the heart is accompanied by the name of Imam Abu Hanifa, but without a book or reference. It coincides with the mood of the author of the publication.\n\nWhy is a hasty response dangerous? Repetition without verification may impute to the scholar words that he did not utter. Even the correct general meaning does not make the attribution reliable.\n\nSafe procedure. You can convey the meaning as your own reminder if it does not contain a controversial statement, but the name of the scientist should be removed until the original source is found. After checking, you need to indicate the book and the exact location, or honestly write that the attribution could not be confirmed."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_054",
+      "type": "mainText",
+      "title": "6. Takfir one act at a time",
+      "text": "Situation. In a dispute, a person sees a forbidden act and immediately calls the perpetrator an unbeliever, referring to the general text about the gravity of the sin.\n\nWhy is a hasty response dangerous? Evaluating an action and making a decision about a specific person are not the same thing. Takfir issues involve conditions, obstacles, fact-finding, and the authority of knowledgeable people; haste affects honor, family and safety.\n\nSafe procedure. You should stop blaming, name the prohibited act only within the limits of verified knowledge, and refer the difficult question to qualified religious scholars. A social network is not a place for judging the faith of a particular person."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_055",
+      "type": "mainText",
+      "title": "7. A child’s answer to a difficult question about predestination",
+      "text": "Situation. The child asks why troubles happen. The adult does not know how to explain, and utters harsh phrases, as if any pain is necessarily a punishment for personal sin.\n\nWhy is a hasty response dangerous? An untested explanation can create a bad opinion of Allah, blame the innocent, and increase fear. Not every test is a punishment, and a person does not know Allah's hidden decision about a particular event.\n\nSafe procedure. We need to recognize the complexity of the issue, talk about wisdom, mercy, testing and the limitations of human knowledge in words that a child can understand, without assigning a specific cause of trouble. Then it is useful to clarify the explanation with a knowledgeable and pedagogically competent person."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_056",
+      "type": "mainText",
+      "title": "8. Inheritance divided according to family custom",
+      "text": "Situation. After the death of a relative, the eldest member of the family declares that the local custom is the Islamic rule, and distributes the property without establishing heirs, debts or a will.\n\nWhy is a hasty response dangerous? The inheritance shares depend on the composition of the heirs and the obligations of the deceased. A mistake appropriates someone else's property and can destroy family relationships for years.\n\nSafe procedure. It is necessary to stop the informal division, make a complete list of assets, debts, expenses and heirs, and then contact a specialist in Islamic inheritance law and local law."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_057",
+      "type": "mainText",
+      "title": "9. A short video with a cropped answer from a scientist",
+      "text": "Situation. Twenty seconds were cut from a long lecture where the scientist says “this is forbidden.” The question, conditions and following explanation are not visible.\n\nWhy is a hasty response dangerous? Editing can change the destination and response area. A categorical phrase could refer to a specific form of transaction or to a case with an additional condition.\n\nSafe procedure. You need to find the full recording, the title of the lesson, the original question and the subsequent explanation. Until then, the video cannot be used as sufficient evidence for someone else's case."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_058",
+      "type": "mainText",
+      "title": "10. Translation of an Arabic word through an automatic service",
+      "text": "Situation. A person enters one Arabic word from a verse into the translator and, based on the first dictionary meaning, rejects the recognized semantic translation.\n\nWhy is a hasty response dangerous? The meaning is determined by grammar, context, usage in the Qur'an and explanations of the language. The automatic option does not show all shades and does not replace tafsir.\n\nSafe procedure. You should compare recognized translations, consult an Arabic tafsir and ask a language specialist. It is useful to indicate your own level: “I am checking the meaning”, and not “all translators have hidden the true meaning.”"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_059",
+      "type": "mainText",
+      "title": "11. Advice to a victim of domestic violence",
+      "text": "Situation. An outsider advises to endure any danger, calls seeking protection disobedience and quotes a general text about preserving the family.\n\nWhy is a hasty response dangerous? This response ignores the threat to life and limb, can keep people in danger, and use religion as a means of control. The general virtues of patience do not negate the prohibition of harm and legal protections.\n\nSafe procedure. In the event of an immediate threat, safety, emergency assistance and competent services are prioritized. Religious rights and further family decisions are discussed confidentially with a qualified religious scholar and subject matter experts."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_060",
+      "type": "mainText",
+      "title": "12. Declaring a drug prohibited by the name of its ingredient",
+      "text": "Situation. The group publishes a list of medications and calls them prohibited without information about the composition, origin of the substance, transformation, dosage, alternative and medical necessity.\n\nWhy is a hasty response dangerous? The patient may suddenly stop life-saving treatment. Legal evaluation of a medical product requires facts from the pharmacist or doctor and religious analysis, not similarity of names.\n\nSafe procedure. You cannot give an individual recommendation for cancellation. You should confirm the ingredients with the manufacturer and your physician, evaluate available alternatives, and refer the facts to a qualified religious scholar."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_061",
+      "type": "mainText",
+      "title": "13. Unknown degree of hadith",
+      "text": "Situation. The author found the hadith in the collection and writes “authentic” because the book is old and he liked the text.\n\nWhy is a hasty response dangerous? The presence of a message in a book does not automatically mean it is accurate. Collections have different conditions, and specialist assessments may vary.\n\nSafe procedure. You need to indicate the collection and number, find the assessment of recognized hadith scholars and honestly report disagreement, if any. Before verification, you cannot build a mandatory norm or a special promise of reward on the message."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_062",
+      "type": "mainText",
+      "title": "14. Reply on behalf of the application",
+      "text": "Situation. The editor of an educational app adds a definitive conclusion because he wants to keep the lesson simple and short, but the source only confirms the general principle.\n\nWhy is a hasty response dangerous? The user perceives neatly formatted material as a verified official answer. Simplification can obscure conditions and create a false sense of religious certainty.\n\nSafe procedure. The editor should separate proof, explanation, and practical advice, add verification status, and explicitly indicate cases requiring a scientist. Simplicity of language should not come at the cost of changing the norm."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_063",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_064",
+      "type": "commonMistake",
+      "text": "Consider sincere intention to be a sufficient substitute for knowledge and verification."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_065",
+      "type": "commonMistake",
+      "text": "Calling personal preference the words “Islam requires” or “according to religion it is forbidden.”"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_066",
+      "type": "commonMistake",
+      "text": "Pass on a quote only because it is repeated often and beautifully formatted."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_067",
+      "type": "commonMistake",
+      "text": "Consider any text from a religious book to be automatically a reliable hadith."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_068",
+      "type": "commonMistake",
+      "text": "Confuse translation, tafsir and independent inference from a single word."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_069",
+      "type": "commonMistake",
+      "text": "Giving an individual fatwa without ascertaining the exact facts and rights of the parties."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_070",
+      "type": "commonMistake",
+      "text": "To hide recognized disagreement and present one opinion as the only one that exists."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_071",
+      "type": "commonMistake",
+      "text": "Looking for the most convenient opinion without understanding its evidence and conditions of application."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_072",
+      "type": "commonMistake",
+      "text": "Evaluate the faith of a particular person based on one action or a cropped video."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_073",
+      "type": "commonMistake",
+      "text": "Advise discontinuation of treatment without a physician and competent religious analysis."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_074",
+      "type": "commonMistake",
+      "text": "Answer divorce, inheritance and financial questions from memory or analogy."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_075",
+      "type": "commonMistake",
+      "text": "Consider popularity, eloquence, or religious appearance as evidence of competence."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_076",
+      "type": "commonMistake",
+      "text": "Silently delete an erroneous publication, although copies of it continue to be distributed."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_077",
+      "type": "commonMistake",
+      "text": "Correcting another by humiliation, ridicule, or public accusation unnecessarily."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_078",
+      "type": "section",
+      "title": "How to correct an error already shared"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_079",
+      "type": "mainText",
+      "title": "Stop further spread",
+      "text": "Delete scheduled posts and ask admins to stop forwarding. Don't expect perfect text correction if the harm continues."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_080",
+      "type": "mainText",
+      "title": "Determine the exact error",
+      "text": "Determine what is incorrect: text, source, translation, degree of hadith, attribution, inference or application to the case. The correction must be specific."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_081",
+      "type": "mainText",
+      "title": "Post a clear confession",
+      "text": "Write down what message was posted, why it is unreliable, and what should be considered correct at the current level of verification. Do not shift responsibility to the person you copied from."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_082",
+      "type": "mainText",
+      "title": "Reach the same audience",
+      "text": "Place the correction there and in a comparable visible manner. If the message went to groups, if possible, send a correction to the same groups."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_083",
+      "type": "mainText",
+      "title": "Restore affected rights",
+      "text": "If the advice resulted in property, family or reputational damage, text alone may not be enough. An apology, restoration of rights and consultation with competent persons are needed."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_084",
+      "type": "mainText",
+      "title": "Change process",
+      "text": "Add a checklist, a second editor, required references, and a sourceVerificationStatus. Repentance involves leaving behind the cause of repeating the mistake as much as possible."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_085",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_086",
+      "type": "questions",
+      "title": "Questions for personal muhasaba",
+      "items": [
+        "Can I tell you the original source of the last religious message I forwarded?",
+        "Am I separating the words of the verse or hadith from my own explanation?",
+        "Am I using the words \"obligatory\", \"haram\" and \"disbelief\" without sufficient knowledge?",
+        "Am I able to calmly say “I don’t know” in front of people who are expecting an answer?",
+        "Do I check the full context of short videos and quotes?",
+        "Am I passing off life advice as a religious decree?",
+        "Do I clarify facts about family, property or health before answering?",
+        "Do I know the competence of the person to whom I refer others?",
+        "How do I correct a message if I find out it was incorrect?",
+        "Is there a post on my page that I have long promised to check?",
+        "Does the desire to appear knowledgeable make you respond faster than knowledge allows?",
+        "Can I name a question that today must be left to a qualified religious scholar?"
+      ]
+    },
+    {
+      "id": "faith_speaking_without_knowledge_087",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_088",
+      "type": "practice",
+      "title": "Seven-Day Religious Speech Discipline Plan",
+      "items": [
+        "Day 1: Review ten recent religious publications or forwards and note where the original source is credited.",
+        "Day 2: Select one verse from the publication, check the surah, number, translation and context against a reliable tafsir.",
+        "Day 3: Select one Hadith, find the collection, number, Arabic text and verified degree.",
+        "Day 4: Rewrite one of your definitive pieces of advice to separate the religious principle from the personal recommendation.",
+        "Day 5: Make a list of three competent people or institutions for matters of aqeedah, Hanafi fiqh and family or financial situations.",
+        "Day 6: If an error is found, post a clear correction and forward it to the original audience.",
+        "Day 7: Do muhasabah: when you said “I don’t know”, what you checked and what process you will change next week."
+      ]
+    },
+    {
+      "id": "faith_speaking_without_knowledge_089",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_090",
+      "type": "summary",
+      "title": "Brief conclusion",
+      "text": "To talk about religion means to be responsible for the source, meaning, context, addressee and consequences. Validated knowledge is communicated clearly and with boundaries. The unknown does not turn into a confident answer. A general principle is not presented as an individual fatwa, and personal advice as a binding ruling. In difficult matters, the believer gathers the facts and turns to a competent religious scholar and, when necessary, to a doctor, lawyer, psychologist or financial specialist. If the error is already widespread, it is corrected openly and attempts are made to restore the affected rights."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_091",
+      "type": "list",
+      "title": "Remember",
+      "items": [
+        "Saying “I don’t know” can be a manifestation of knowledge and fear of God.",
+        "The source should be checked before publication, and not after objections arise.",
+        "The authenticity of the text and the correct application of the text are two separate tests.",
+        "The popularity of the answerer does not replace competence.",
+        "The higher the potential harm, the stricter the preliminary check should be.",
+        "The bug fix should, if possible, reach the same audience.",
+        "The educational topic is not an individual fatwa."
+      ]
+    }
+  ]
+}

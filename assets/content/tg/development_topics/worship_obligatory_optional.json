@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_obligatory_optional",
+  "title": "Мувозинати фарз ва ибодати иловагӣ",
+  "subtitle": "Ибодати иловагӣ қалбро қавӣ мекунад, аммо ҷойи фарз ё ҳуқуқи мардумро намегирад. Дар ҳадиси қудсӣ омадааст, ки наздикшавии дӯстдоштатарин аввал бо амалҳои фарз аст ва баъд бо нафл идома меёбад (Саҳеҳ Бухорӣ, №6502; тарҷумаи маъно).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_obligatory_optional_1",
+      "type": "introduction",
+      "text": "Ибодати иловагӣ қалбро қавӣ мекунад, аммо ҷойи фарз ё ҳуқуқи мардумро намегирад. Дар ҳадиси қудсӣ омадааст, ки наздикшавии дӯстдоштатарин аввал бо амалҳои фарз аст ва баъд бо нафл идома меёбад (Саҳеҳ Бухорӣ, №6502; тарҷумаи маъно)."
+    },
+    {
+      "id": "worship_obligatory_optional_2",
+      "type": "hadithEvidence",
+      "text": "Салмон رضي الله عنه ҳуқуқи Парвардигор, ҷисм ва оиларо ёдовар шуд ва Расули Худо ﷺ сухани ӯро тасдиқ карданд (Саҳеҳ Бухорӣ, №1968). Аввал фарзҳо ва ҳуқуқҳо нигоҳ дошта мешаванд, баъд амали иловагии устувор интихоб мегардад."
+    },
+    {
+      "id": "worship_obligatory_optional_3",
+      "type": "mainText",
+      "text": "Истилоҳҳои фарз, воҷиб, суннати муаккада ва нафл бояд мувофиқи мазҳаби ҳанафӣ аз ҷониби олим санҷида шаванд."
+    }
+  ]
+}

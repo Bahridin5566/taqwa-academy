@@ -1,0 +1,14 @@
+{
+  "id": "after_burial_steadfastness",
+  "status": "available",
+  "source": "Based on the hadith of ‘Uthman ibn ‘Affan رضي الله عنه: after burial the Prophet ﷺ instructed asking forgiveness and steadfastness for the deceased. Abu Dawud; sahih",
+  "notes": "After burial, those present ask Allah to forgive the deceased and make the person steadfast during questioning. The hadith conveys the instruction to ask for these matters rather than one mandatory verbatim formula. The stored Arabic wording is a concise direct expression of that request.",
+  "entries": [
+    {
+      "arabic": "اللَّهُمَّ اغْفِرْ لَهُ، اللَّهُمَّ ثَبِّتْهُ",
+      "transliteration": "Allahummaghfir lahu. Allahumma thabbithu.",
+      "translation": "O Allah, forgive him. O Allah, make him steadfast."
+    }
+  ],
+  "repeat": null
+}

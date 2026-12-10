@@ -1,0 +1,655 @@
+{
+  "lessonId": "topic_faith_live_heart_signs",
+  "title": "Признаки живого сердца и крепкой веры",
+  "subtitle": "Живое сердце любит Аллаха, откликается на истину и быстро кается — крепкий иман проявляется прежде всего в состоянии сердца.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Hadid 57:16; Qaf 50:37; Ar-Ra'd 13:28",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Ibn Abu Shaybah",
+      "reference": "Al-Bukhari 52, 6308; Muslim 1599, 2564; Ibn Abu Shaybah 30384",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; Ibn Taymiyyah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_live_heart_signs_section_why",
+      "type": "section",
+      "title": "Почему важно изучить эту тему"
+    },
+    {
+      "id": "faith_live_heart_signs_why_1",
+      "type": "introduction",
+      "text": "Представьте двух людей."
+    },
+    {
+      "id": "faith_live_heart_signs_why_2",
+      "type": "introduction",
+      "text": "Оба называют себя мусульманами."
+    },
+    {
+      "id": "faith_live_heart_signs_why_3",
+      "type": "introduction",
+      "text": "Оба знают основы Ислама."
+    },
+    {
+      "id": "faith_live_heart_signs_why_4",
+      "type": "introduction",
+      "text": "Оба совершают поклонение."
+    },
+    {
+      "id": "faith_live_heart_signs_why_5",
+      "type": "introduction",
+      "text": "Но сердце первого человека стало черствым."
+    },
+    {
+      "id": "faith_live_heart_signs_why_6",
+      "type": "introduction",
+      "text": "Он редко вспоминает Аллаха."
+    },
+    {
+      "id": "faith_live_heart_signs_why_7",
+      "type": "introduction",
+      "text": "Коран почти не трогает его."
+    },
+    {
+      "id": "faith_live_heart_signs_why_8",
+      "type": "introduction",
+      "text": "Грехи перестали вызывать сожаление."
+    },
+    {
+      "id": "faith_live_heart_signs_why_9",
+      "type": "introduction",
+      "text": "Напоминания не изменяют его."
+    },
+    {
+      "id": "faith_live_heart_signs_why_10",
+      "type": "introduction",
+      "text": "Он постепенно привыкает к беспечности."
+    },
+    {
+      "id": "faith_live_heart_signs_why_11",
+      "type": "introduction",
+      "text": "Второй человек тоже ошибается и совершает грехи."
+    },
+    {
+      "id": "faith_live_heart_signs_why_12",
+      "type": "introduction",
+      "text": "Но его сердце остаётся живым."
+    },
+    {
+      "id": "faith_live_heart_signs_why_13",
+      "type": "introduction",
+      "text": "Когда он слышит аяты Корана, они трогают его душу."
+    },
+    {
+      "id": "faith_live_heart_signs_why_14",
+      "type": "introduction",
+      "text": "Когда он совершает ошибку, он спешит покаяться."
+    },
+    {
+      "id": "faith_live_heart_signs_why_15",
+      "type": "introduction",
+      "text": "Он радуется возможности сделать добро."
+    },
+    {
+      "id": "faith_live_heart_signs_why_16",
+      "type": "introduction",
+      "text": "Он переживает, если упускает поклонение."
+    },
+    {
+      "id": "faith_live_heart_signs_why_17",
+      "type": "introduction",
+      "text": "Он постоянно просит Аллаха укрепить его сердце."
+    },
+    {
+      "id": "faith_live_heart_signs_why_18",
+      "type": "introduction",
+      "text": "Кто из этих двух людей находится в большей безопасности?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_19",
+      "type": "introduction",
+      "text": "Кто быстрее возвращается к Аллаху после ошибки?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_20",
+      "type": "introduction",
+      "text": "Кто легче переносит испытания?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_21",
+      "type": "introduction",
+      "text": "Кто продолжает духовно расти?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_22",
+      "type": "introduction",
+      "text": "Ответ очевиден."
+    },
+    {
+      "id": "faith_live_heart_signs_why_23",
+      "type": "introduction",
+      "text": "Живое сердце — это сердце, наполненное верой, любовью к Аллаху, страхом перед Ним и стремлением повиноваться Ему. Чем живее сердце, тем крепче становится иман и тем легче человеку идти по прямому пути."
+    },
+    {
+      "id": "faith_live_heart_signs_why_24",
+      "type": "introduction",
+      "text": "Ислам уделяет большое внимание не только внешним поступкам человека."
+    },
+    {
+      "id": "faith_live_heart_signs_why_25",
+      "type": "introduction",
+      "text": "Он учит заботиться прежде всего о состоянии сердца."
+    },
+    {
+      "id": "faith_live_heart_signs_why_26",
+      "type": "introduction",
+      "text": "Именно сердце управляет словами и делами."
+    },
+    {
+      "id": "faith_live_heart_signs_why_27",
+      "type": "introduction",
+      "text": "Если сердце становится живым, оно побуждает человека к добру."
+    },
+    {
+      "id": "faith_live_heart_signs_why_28",
+      "type": "introduction",
+      "text": "Если сердце заболевает, человеку становится всё труднее повиноваться Аллаху."
+    },
+    {
+      "id": "faith_live_heart_signs_why_29",
+      "type": "introduction",
+      "text": "Поэтому верующий постоянно следит за своим сердцем."
+    },
+    {
+      "id": "faith_live_heart_signs_why_30",
+      "type": "introduction",
+      "text": "Он старается замечать первые признаки его ослабления."
+    },
+    {
+      "id": "faith_live_heart_signs_why_31",
+      "type": "introduction",
+      "text": "Он не ждёт, пока беспечность полностью овладеет им."
+    },
+    {
+      "id": "faith_live_heart_signs_why_32",
+      "type": "introduction",
+      "text": "Пророки عليهم السلام очищали сердца людей прежде, чем изменялись их поступки."
+    },
+    {
+      "id": "faith_live_heart_signs_why_33",
+      "type": "introduction",
+      "text": "Расули Аллоҳ ﷺ воспитывал своих сподвижников так, чтобы их сердца были наполнены искренностью, богобоязненностью и любовью к Аллаху."
+    },
+    {
+      "id": "faith_live_heart_signs_why_34",
+      "type": "introduction",
+      "text": "Именно поэтому их вера была крепкой даже во время самых тяжёлых испытаний."
+    },
+    {
+      "id": "faith_live_heart_signs_objectives",
+      "type": "lessonObjective",
+      "title": "После изучения этой темы вы узнаете:",
+      "items": [
+        "какие признаки указывают на живое сердце;",
+        "как крепкая вера проявляется в повседневной жизни;",
+        "какие признаки свидетельствуют об ослаблении сердца;",
+        "что помогает сохранить сердце живым;",
+        "как ежедневно заботиться о состоянии своего имана."
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_main",
+      "type": "section",
+      "title": "Основная мысль"
+    },
+    {
+      "id": "faith_live_heart_signs_main_1",
+      "type": "mainText",
+      "text": "Живое сердце — это сердце, которое любит Аллаха, быстро откликается на истину, стремится к поклонению, ненавидит грех и постоянно возвращается к своему Господу. Именно такое сердце является признаком крепкого имана."
+    },
+    {
+      "id": "faith_live_heart_signs_section_quran",
+      "type": "section",
+      "title": "Что говорит Коран"
+    },
+    {
+      "id": "faith_live_heart_signs_quran_1",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Разве не настало время для верующих, чтобы их сердца смирились при поминании Аллаха и при том, что ниспослано из истины?»\nСура «Аль-Хадид», 57:16."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nЖивое сердце смиряется перед словами Аллаха. Если человек долго не испытывает такого состояния, ему следует задуматься о своём духовном положении и чаще обращаться к Корану."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_2",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Поистине, в этом есть напоминание для того, у кого есть сердце, или кто внимательно прислушивается, будучи присутствующим сердцем.»\nСура «Каф», 50:37."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nПользу от напоминаний получает не каждый. Её получает человек с живым и внимательным сердцем, которое готово принимать истину."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_3",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Те, которые уверовали, и чьи сердца успокаиваются при поминании Аллаха. Воистину, поминанием Аллаха успокаиваются сердца.»\nСура «Ар-Ра'д», 13:28."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_3_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nОдним из главных признаков живого сердца является то, что оно находит спокойствие в поминании Аллаха. Чем ближе человек к своему Господу, тем больше внутреннего спокойствия он приобретает."
+    },
+    {
+      "id": "faith_live_heart_signs_section_hadith",
+      "type": "section",
+      "title": "Что сказал Посланник Аллаха ﷺ"
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Передал ан-Ну'ман ибн Башир رضي الله عنه\nПосланник Аллаха ﷺ сказал:\n«Поистине, в теле есть кусочек плоти. Если он будет хорошим, то хорошим станет всё тело. Если же он испортится, то испортится всё тело. Поистине, это — сердце.»\nПередали:\nИмам аль-Бухари, «Сахих», хадис №52.\nИмам Муслим, «Сахих», хадис №1599."
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого хадиса?\n\nВсе поступки человека начинаются с состояния его сердца. Исправляя сердце, человек исправляет свою жизнь. Поэтому забота о сердце является одной из важнейших обязанностей верующего."
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Передал Абу Хурайра رضي الله عنه\nПосланник Аллаха ﷺ сказал:\n«Поистине, Аллах не смотрит ни на ваши тела, ни на ваш внешний вид, но Он смотрит на ваши сердца и ваши дела.»\nПередал:\nИмам Муслим, «Сахих», хадис №2564."
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого хадиса?\n\nСамое ценное перед Аллахом — не внешний вид человека, а состояние его сердца и искренность его дел. Поэтому настоящий успех начинается с очищения сердца и укрепления имана."
+    },
+    {
+      "id": "faith_live_heart_signs_section_companions",
+      "type": "section",
+      "title": "Как понимали это сподвижники"
+    },
+    {
+      "id": "faith_live_heart_signs_companion_1",
+      "type": "hadithEvidence",
+      "text": "Передал Абдуллах ибн Масуд رضي الله عنه\nОн сказал:\n«Поистине, верующий видит свои грехи так, словно сидит у подножия горы и боится, что она упадёт на него. А нечестивец видит свои грехи подобно мухе, которая пролетела перед его носом.»\nПередал:\nИмам аль-Бухари, «Сахих», №6308."
+    },
+    {
+      "id": "faith_live_heart_signs_companion_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого сообщения?\n\nОдним из признаков живого сердца является серьёзное отношение к своим грехам. Чем сильнее иман человека, тем больше он опасается ослушаться Аллаха и тем быстрее стремится к покаянию."
+    },
+    {
+      "id": "faith_live_heart_signs_companion_2",
+      "type": "hadithEvidence",
+      "text": "Передал Али ибн Абу Талиб رضي الله عنه\nОн сказал:\n«Поистине, иман начинается белой точкой в сердце. Когда иман увеличивается, увеличивается и эта белизна, пока всё сердце не станет белым. А лицемерие начинается чёрной точкой. Когда оно усиливается, чернота распространяется, пока всё сердце не станет чёрным.»\nПередал:\nИбн Абу Шайба, *«Аль-Мусаннаф»*, №30384."
+    },
+    {
+      "id": "faith_live_heart_signs_companion_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого сообщения?\n\nСподвижники понимали, что состояние сердца постоянно меняется. Добрые дела укрепляют сердце и наполняют его светом. Грехи же постепенно делают его черствее, если человек не раскаивается."
+    },
+    {
+      "id": "faith_live_heart_signs_section_scholars",
+      "type": "section",
+      "title": "Как объяснили учёные"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_1",
+      "type": "mainText",
+      "text": "Имам Ибн аль-Каййим رحمه الله писал:"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_2",
+      "type": "quote",
+      "text": "«В сердце бывают болезни, и бывают лекарства. Его жизнь — в поминании Аллаха, его пища — в вере, а его исцеление — в искренности и покаянии.»"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_3",
+      "type": "importantNote",
+      "text": "Источник: *«Игасат аль-Лахфан».*"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_4",
+      "type": "mainText",
+      "text": "Эти слова показывают, что сердце нуждается в постоянном духовном питании."
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_5",
+      "type": "mainText",
+      "text": "Если человек перестаёт питать его верой, оно постепенно слабеет."
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_6",
+      "type": "mainText",
+      "text": "Имам Ибн Таймия رحمه الله писал:"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_7",
+      "type": "quote",
+      "text": "«В мире есть Рай. Тот, кто не войдёт в него здесь, не войдёт в Рай Последней жизни.»"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_8",
+      "type": "importantNote",
+      "text": "Источник: *«Маджму' аль-Фатауа».*"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_9",
+      "type": "mainText",
+      "text": "Учёные объясняли, что речь идёт о сладости веры, любви к Аллаху, спокойствии сердца и близости к Нему."
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_10",
+      "type": "mainText",
+      "text": "Это состояние является одним из величайших признаков живого сердца."
+    },
+    {
+      "id": "faith_live_heart_signs_section_simple",
+      "type": "section",
+      "title": "Простое объяснение"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_1",
+      "type": "mainText",
+      "text": "Живое сердце — это не то, которое никогда не ошибается."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_2",
+      "type": "mainText",
+      "text": "Это сердце, которое не перестаёт возвращаться к Аллаху."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_3",
+      "type": "mainText",
+      "text": "Такое сердце быстро принимает истину."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_4",
+      "type": "mainText",
+      "text": "Оно любит слушать Коран."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_5",
+      "type": "mainText",
+      "text": "Оно получает пользу от напоминаний."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_6",
+      "type": "mainText",
+      "text": "Оно радуется поклонению."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_7",
+      "type": "mainText",
+      "text": "Оно испытывает сожаление после греха."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_8",
+      "type": "mainText",
+      "text": "Оно стремится исправиться."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_9",
+      "type": "mainText",
+      "text": "Оно любит праведных людей."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_10",
+      "type": "mainText",
+      "text": "Оно старается избегать всего, что отдаляет от Аллаха."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_11",
+      "type": "mainText",
+      "text": "Признаками живого сердца являются:"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_12",
+      "type": "mainText",
+      "text": "любовь к Аллаху и стремление приблизиться к Нему;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_13",
+      "type": "mainText",
+      "text": "радость от намаза, Корана, зикра и дуа;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_14",
+      "type": "mainText",
+      "text": "сожаление после совершённого греха;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_15",
+      "type": "mainText",
+      "text": "желание покаяться и исправиться;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_16",
+      "type": "mainText",
+      "text": "смирение перед словами Аллаха;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_17",
+      "type": "mainText",
+      "text": "стремление совершать благие дела;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_18",
+      "type": "mainText",
+      "text": "любовь к истине, даже если она против собственных желаний;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_19",
+      "type": "mainText",
+      "text": "желание получать полезные знания;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_20",
+      "type": "mainText",
+      "text": "сострадание к людям;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_21",
+      "type": "mainText",
+      "text": "постоянная забота о чистоте своего сердца."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_22",
+      "type": "mainText",
+      "text": "Если человек замечает в себе эти качества, он должен благодарить Аллаха и просить Его сохранить их."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_23",
+      "type": "mainText",
+      "text": "Если же некоторые из них ослабели, это повод не для отчаяния, а для возвращения к Аллаху."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_24",
+      "type": "mainText",
+      "text": "Сердце может оживать после слабости."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_25",
+      "type": "mainText",
+      "text": "По милости Аллаха оно способно вновь наполниться светом веры."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_26",
+      "type": "mainText",
+      "text": "Представьте здоровое дерево."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_27",
+      "type": "mainText",
+      "text": "Оно получает достаточно воды и солнечного света."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_28",
+      "type": "mainText",
+      "text": "Его листья зелёные."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_29",
+      "type": "mainText",
+      "text": "Оно приносит плоды."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_30",
+      "type": "mainText",
+      "text": "Даже сильный ветер не может легко сломать его."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_31",
+      "type": "mainText",
+      "text": "Но если дерево долго не поливать, оно начинает засыхать."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_32",
+      "type": "mainText",
+      "text": "Сначала это почти незаметно."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_33",
+      "type": "mainText",
+      "text": "Потом листья желтеют."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_34",
+      "type": "mainText",
+      "text": "Затем дерево перестаёт приносить плоды."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_35",
+      "type": "mainText",
+      "text": "Сердце человека похоже на это дерево."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_36",
+      "type": "mainText",
+      "text": "Если оно постоянно питается Кораном, намазом, зикром и искренностью, оно становится сильным и живым."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_37",
+      "type": "mainText",
+      "text": "Если же человек забывает об Аллахе, сердце постепенно теряет свою духовную силу."
+    },
+    {
+      "id": "faith_live_heart_signs_section_examples",
+      "type": "section",
+      "title": "Жизненные примеры"
+    },
+    {
+      "id": "faith_live_heart_signs_life_examples",
+      "type": "list",
+      "items": [
+        "Но если дерево долго не поливать, оно начинает засыхать.",
+        "Если оно постоянно питается Кораном, намазом, зикром и искренностью, оно становится сильным и живым.",
+        "Если же человек забывает об Аллахе, сердце постепенно теряет свою духовную силу."
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_mistakes",
+      "type": "section",
+      "title": "Частые ошибки"
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_1",
+      "type": "commonMistake",
+      "text": "Ошибка 1. «Живое сердце — это сердце, которое никогда не совершает грехов.» Нет. Даже праведные люди могут ошибаться. Главное отличие живого сердца заключается в том, что оно быстро раскаивается и возвращается к Аллаху."
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_2",
+      "type": "commonMistake",
+      "text": "Ошибка 2. «Если во время поклонения я не испытываю сильных чувств, значит, моё сердце мертво.» Нет. Состояние сердца меняется. Верующий продолжает поклоняться Аллаху даже тогда, когда не ощущает особого духовного подъёма."
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_3",
+      "type": "commonMistake",
+      "text": "Ошибка 3. «Достаточно заботиться только о внешних поступках.» Нет. Ислам требует исправлять не только дела, но прежде всего сердце. Именно сердце управляет словами и поступками человека."
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_4",
+      "type": "commonMistake",
+      "text": "Ошибка 4. «Если сердце стало черствее, изменить уже ничего нельзя.» Нет. Аллах открывает дверь покаяния каждому, кто искренне возвращается к Нему. Даже после долгой беспечности сердце может ожить благодаря милости Аллаха."
+    },
+    {
+      "id": "faith_live_heart_signs_section_reflect",
+      "type": "section",
+      "title": "Проверь себя"
+    },
+    {
+      "id": "faith_live_heart_signs_reflection",
+      "type": "questions",
+      "title": "Проверь себя",
+      "text": "Ответьте себе честно:",
+      "items": [
+        "Приносит ли мне намаз внутреннее спокойствие?",
+        "Становится ли моё сердце мягче, когда я читаю или слушаю Коран?",
+        "Испытываю ли я сожаление после совершения греха?",
+        "Стремлюсь ли я чаще вспоминать Аллаха в течение дня?",
+        "Какие признаки живого сердца я замечаю у себя сегодня?"
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_practice",
+      "type": "section",
+      "title": "Практика недели"
+    },
+    {
+      "id": "faith_live_heart_signs_practice",
+      "type": "practice",
+      "title": "Практика недели",
+      "text": "Каждый день:",
+      "items": [
+        "После каждого намаза уделите хотя бы пять минут чтению Корана или спокойному зикру, размышляя о состоянии своего сердца.",
+        "Совершите хотя бы один поступок, который поможет приблизиться к Аллаху: помогите человеку, сделайте скрытую садака или искренне попросите прощения за совершённый грех.",
+        "Каждый вечер записывайте в приложении, что сегодня оживило ваше сердце и что, наоборот, ослабило его."
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_summary",
+      "type": "section",
+      "title": "Краткий итог"
+    },
+    {
+      "id": "faith_live_heart_signs_summary",
+      "type": "summary",
+      "title": "Краткий итог",
+      "text": "Запомните главное:",
+      "items": [
+        "Живое сердце любит Аллаха и стремится повиноваться Ему.",
+        "Крепкий иман проявляется не только в словах, но и в состоянии сердца.",
+        "Коран, намаз, зикр и искреннее покаяние оживляют сердце.",
+        "Грехи, беспечность и длительное удаление от Аллаха делают сердце черствее.",
+        "Верующий постоянно наблюдает за состоянием своего сердца и просит Аллаха укрепить его.",
+        "Чем живее сердце человека, тем сильнее становится его иман, тем легче ему совершать благие дела и тем ближе он становится к довольству Аллаха."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "lessonId": "topic_faith_angels",
+  "title": "Farishtalarga iymon",
+  "subtitle": "Farishtalarga iymon — iymonning olti ruknidan biri: nurdan yaratilgan, Allohga to‘liq itoat qiladigan ulug‘vor bandalar mavjudligiga ishonch.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:285; At-Tahrim 66:6; Fatir 35:1",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Muslim 8, 2996, 654; Al-Bukhari 555; Muslim 632",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; al-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "angels_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "angels_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "angels_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam Allohga imon keltirgan, namoz o‘qiydi va diniga amal qilishga harakat qiladi."
+    },
+    {
+      "id": "angels_why_3",
+      "type": "introduction",
+      "text": "Ammo u farishtalarning mavjudligi haqida deyarli o‘ylamaydi."
+    },
+    {
+      "id": "angels_why_4",
+      "type": "introduction",
+      "text": "U har doim yonida har bir so‘zi va amalini yozib borayotgan farishtalar borligini unutadi."
+    },
+    {
+      "id": "angels_why_5",
+      "type": "introduction",
+      "text": "Yolg‘iz qolganida, uni hech kim ko‘rmayapti, deb o‘ylaydi."
+    },
+    {
+      "id": "angels_why_6",
+      "type": "introduction",
+      "text": "Shuning uchun gunoh qilish, harom so‘zlarni aytish va tavbani kechiktirish unga osonroq bo‘lib qoladi."
+    },
+    {
+      "id": "angels_why_7",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning qalbi o‘z amallariga nisbatan kamroq hushyor bo‘ladi."
+    },
+    {
+      "id": "angels_why_8",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham Allohga ibodat qiladi."
+    },
+    {
+      "id": "angels_why_9",
+      "type": "introduction",
+      "text": "Ammo u farishtalarga Alloh va Uning Rasuli ﷺ o‘rgatganidek imon keltiradi."
+    },
+    {
+      "id": "angels_why_10",
+      "type": "introduction",
+      "text": "U farishtalar Allohning ulug‘ va sharafli maxluqlari ekanini, Unga hech qachon itoatsizlik qilmasliklarini biladi."
+    },
+    {
+      "id": "angels_why_11",
+      "type": "introduction",
+      "text": "U har bir so‘zi va har bir amali yozib borilayotganini doimo eslab yuradi."
+    },
+    {
+      "id": "angels_why_12",
+      "type": "introduction",
+      "text": "Gunoh qilishni xohlaganida, bu ham yozib qo‘yilishini eslaydi."
+    },
+    {
+      "id": "angels_why_13",
+      "type": "introduction",
+      "text": "Yaxshi amal qilganida esa, bu ham yaxshi amallar daftariga yozilishidan umid qiladi."
+    },
+    {
+      "id": "angels_why_14",
+      "type": "introduction",
+      "text": "Shuning uchun u so‘zlariga, amallariga va niyatlariga yanada ehtiyotkor bo‘ladi."
+    },
+    {
+      "id": "angels_why_15",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning taqvosi ortadi, qalbi esa yanada tirik va hushyor bo‘ladi."
+    },
+    {
+      "id": "angels_why_16",
+      "type": "introduction",
+      "text": "Bu ikki kishidan qaysi biri o‘zini yaxshiroq nazorat qiladi?"
+    },
+    {
+      "id": "angels_why_17",
+      "type": "introduction",
+      "text": "Qaysi birining imoni mustahkamroq bo‘ladi?"
+    },
+    {
+      "id": "angels_why_18",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "angels_why_19",
+      "type": "introduction",
+      "text": "Farishtalarga imon keltirish imonning olti ruknidan biri bo‘lib, insonga Allohning ulug‘ligini, o‘z amallari uchun javobgarligini va Qiyomat kunining yaqinligini doimo eslatib turadi."
+    },
+    {
+      "id": "angels_why_20",
+      "type": "introduction",
+      "text": "Farishtalarga imonsiz hech kimning imoni to‘liq bo‘lmaydi."
+    },
+    {
+      "id": "angels_why_21",
+      "type": "introduction",
+      "text": "Farishtalar Alloh tomonidan nurdan yaratilgan g‘aybiy maxluqlardir."
+    },
+    {
+      "id": "angels_why_22",
+      "type": "introduction",
+      "text": "Ularning har biri Alloh bergan vazifani bajaradi va Unga hech qachon itoatsizlik qilmaydi."
+    },
+    {
+      "id": "angels_why_23",
+      "type": "introduction",
+      "text": "Ba'zi farishtalar vahiy olib keladilar, boshqalari insonlarning amallarini yozadilar, ayrimlari Allohning amri bilan insonlarni qo‘riqlaydilar, boshqalari jonlarni oladilar, yana ba'zilari Allohning Arshini ko‘tarib turadilar va tinimsiz Unga ibodat qiladilar."
+    },
+    {
+      "id": "angels_why_24",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar odamlarni farishtalarga imon keltirishga o‘rgatganlar."
+    },
+    {
+      "id": "angels_why_25",
+      "type": "introduction",
+      "text": "Bu haqiqat Rasululloh ﷺning hayotlarida ayniqsa yaqqol ko‘rinadi."
+    },
+    {
+      "id": "angels_why_26",
+      "type": "introduction",
+      "text": "U zot sahobalariga farishtalar, ularning vazifalari va inson hayotidagi o‘rni haqida batafsil ta'lim berganlar."
+    },
+    {
+      "id": "angels_why_27",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni farishtalarning doimiy huzurini eslab yashashga, ularni hurmat qilishga, oshkora ham, yashirin ham gunohlardan tiyilishga va ko‘proq yaxshi amallar qilishga tarbiyalaydi."
+    },
+    {
+      "id": "angels_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun farishtalarga imon imonning ajralmas qismi ekanini;",
+        "farishtalar kim ekanini va qanday sifatlarga ega ekanini;",
+        "Alloh farishtalarga qanday vazifalar yuklaganini;",
+        "Qur'on va Sunnat farishtalar haqida nima deyishini;",
+        "farishtalarga bo‘lgan imon musulmonning xulq-atvoriga qanday ta'sir qilishini."
+      ]
+    },
+    {
+      "id": "angels_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "angels_main_1",
+      "type": "mainText",
+      "text": "Farishtalarga imon — bu Alloh nurdan yaratgan farishtalarning mavjudligiga qat'iy ishonishdir. Ular Allohning sharafli bandalari bo‘lib, Unga hech qachon itoatsizlik qilmaydilar, topshirilgan vazifalarni mukammal bajaradilar va faqat Uning amri bilan ish tutadilar."
+    },
+    {
+      "id": "angels_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "angels_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Payg‘ambar Parvardigoridan unga nozil qilingan narsaga imon keltirdi, mo‘minlar ham. Ularning barchasi Allohga, Uning farishtalariga, Kitoblariga va payg‘ambarlariga imon keltirdilar...\"\n\"Al-Baqara\" surasi, 2:285."
+    },
+    {
+      "id": "angels_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nFarishtalarga imon har bir musulmonning imonining majburiy qismidir."
+    },
+    {
+      "id": "angels_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ular Allohning o‘zlariga bergan amriga itoatsizlik qilmaydilar va buyurilgan barcha ishni bajaradilar.\"\n\"At-Tahrim\" surasi, 66:6."
+    },
+    {
+      "id": "angels_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nFarishtalar hech qachon gunoh qilmaydilar va Allohga to‘liq itoat qiladilar."
+    },
+    {
+      "id": "angels_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Osmonlar va Yerning Yaratguvchisi bo‘lgan Allohga hamd bo‘lsin. U farishtalarni ikki, uch va to‘rt qanotli elchilar qilib yaratdi...\"\n\"Fotir\" surasi, 35:1."
+    },
+    {
+      "id": "angels_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh farishtalarni turli xil qilib yaratgan va ularga vazifalariga mos xususiyatlarni bergan."
+    },
+    {
+      "id": "angels_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "angels_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Xattob رضي الله عنه rivoyat qiladilar:\nJibril haqidagi mashhur hadisda Rasululloh ﷺ dedilar:\n\"Imon — bu Allohga, Uning farishtalariga, Kitoblariga, payg‘ambarlariga, Oxirat kuniga va taqdirning yaxshisi ham, yomoni ham Allohdan ekaniga imon keltirishdir.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №8."
+    },
+    {
+      "id": "angels_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nFarishtalarga imon imonning olti asosiy ruknidan biridir."
+    },
+    {
+      "id": "angels_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Oisha رضي الله عنها rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Farishtalar nurdan yaratildi, jinlar tutunsiz olov alangasidan yaratildi, Odam esa sizlarga bayon qilingan narsadan yaratildi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №2996."
+    },
+    {
+      "id": "angels_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nFarishtalar Allohning nurdan yaratgan maxsus maxluqlari bo‘lib, tabiatan insonlar va jinlardan farq qiladilar."
+    },
+    {
+      "id": "angels_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "angels_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه rivoyat qiladilar:\nU zot aytdilar:\n\"Kim ertaga Alloh bilan musulmon holida uchrashishni istasa, azon aytiladigan namozlarni asrasin. Chunki Alloh Payg‘ambaringiz ﷺ uchun hidoyat yo‘llarini belgilab qo‘ygan.\"\nRivoyat qilganlar:\nImom Muslim, \"Sahih\", hadis №654."
+    },
+    {
+      "id": "angels_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nSahobalar farishtalar mo‘minlar orasida doimo hozir bo‘lishlarini, ibodat joylariga kelishlarini va Allohga itoat qiladigan kishilarni yaxshi ko‘rishlarini tushunganlar. Shuning uchun ular Allohning roziligiga va farishtalarning hurmatiga sazovor bo‘ladigan hayot kechirishga harakat qilganlar."
+    },
+    {
+      "id": "angels_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Farishtalar kechasi va kunduzi sizlarning orangizda navbat bilan bo‘ladilar. Ular bomdod va asr namozlarida bir joyga to‘planadilar. So‘ng kechasi sizlar bilan bo‘lgan farishtalar yuqoriga ko‘tariladilar. Alloh, garchi O‘zi yaxshiroq bilsa ham, ulardan so‘raydi: \"Bandalarimni qanday holatda qoldirdingiz?\" Ular: \"Biz ularni namoz o‘qiyotgan holatda tark etdik va ularning oldiga ham namoz o‘qiyotgan paytlarida keldik\", deb javob beradilar.\"\nRivoyat qilganlar:\nImom Al-Buxoriy, \"Sahih\", hadis №555.\nImom Muslim, \"Sahih\", hadis №632."
+    },
+    {
+      "id": "angels_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nFarishtalar mo‘minlarning ibodatlarini kuzatadilar va Alloh huzurida ularning yaxshi amallariga guvohlik beradilar. Bu musulmonni namozlarini asrashga va doimo ibodatga intilishga undaydi."
+    },
+    {
+      "id": "angels_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "angels_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "angels_scholars_2",
+      "type": "quote",
+      "text": "\"Insonning g‘aybga bo‘lgan imoni qanchalik kuchli bo‘lsa, uning imoni shunchalik mukammal bo‘ladi.\""
+    },
+    {
+      "id": "angels_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Madarij As-Salikin\".*"
+    },
+    {
+      "id": "angels_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar farishtalarga bo‘lgan imon insonning Alloh bergan barcha xabarlarga bo‘lgan ishonchini mustahkamlashini eslatadi."
+    },
+    {
+      "id": "angels_scholars_5",
+      "type": "mainText",
+      "text": "Imom An-Nawaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "angels_scholars_6",
+      "type": "quote",
+      "text": "\"Farishtalarga imon — bu ularning mavjudligiga va Qur'on hamda sahih Sunnatda ular haqida kelgan barcha xabarlarga imon keltirishdir.\""
+    },
+    {
+      "id": "angels_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *Sharh Sahih Muslim.*"
+    },
+    {
+      "id": "angels_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar musulmon farishtalar haqidagi barcha ma'lumotlarni vahiyda qanday kelgan bo‘lsa, shunday qabul qilishini, unga hech narsa qo‘shmasligini va undan hech narsani inkor qilmasligini ko‘rsatadi."
+    },
+    {
+      "id": "angels_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "angels_simple_1",
+      "type": "mainText",
+      "text": "Farishtalar Allohning maxsus yaratgan maxluqlaridir."
+    },
+    {
+      "id": "angels_simple_2",
+      "type": "mainText",
+      "text": "Ular nurdan yaratilgan."
+    },
+    {
+      "id": "angels_simple_3",
+      "type": "mainText",
+      "text": "Biz ularni odatdagi holatda ko‘ra olmaymiz, ammo ular xuddi insonlar va jinlar kabi haqiqatan mavjuddirlar."
+    },
+    {
+      "id": "angels_simple_4",
+      "type": "mainText",
+      "text": "Ular iloh emaslar, mustaqil qudratga ega emaslar va ibodatga loyiq emaslar."
+    },
+    {
+      "id": "angels_simple_5",
+      "type": "mainText",
+      "text": "Ular Allohning itoatkor bandalaridir."
+    },
+    {
+      "id": "angels_simple_6",
+      "type": "mainText",
+      "text": "Farishtalar:"
+    },
+    {
+      "id": "angels_simple_7",
+      "type": "mainText",
+      "text": "hech qachon gunoh qilmaydilar;"
+    },
+    {
+      "id": "angels_simple_8",
+      "type": "mainText",
+      "text": "hech qachon Allohga itoatsizlik qilmaydilar;"
+    },
+    {
+      "id": "angels_simple_9",
+      "type": "mainText",
+      "text": "Uning barcha buyruqlarini so‘zsiz bajaradilar;"
+    },
+    {
+      "id": "angels_simple_10",
+      "type": "mainText",
+      "text": "doimo Allohga ibodat qiladilar;"
+    },
+    {
+      "id": "angels_simple_11",
+      "type": "mainText",
+      "text": "Alloh bergan ulkan qudratga egadirlar;"
+    },
+    {
+      "id": "angels_simple_12",
+      "type": "mainText",
+      "text": "ibodat qilishdan charchamaydilar."
+    },
+    {
+      "id": "angels_simple_13",
+      "type": "mainText",
+      "text": "Har bir farishtaning o‘z vazifasi bor."
+    },
+    {
+      "id": "angels_simple_14",
+      "type": "mainText",
+      "text": "Masalan:"
+    },
+    {
+      "id": "angels_simple_15",
+      "type": "mainText",
+      "text": "Jibril alayhissalom payg‘ambarlarga vahiy olib kelgan;"
+    },
+    {
+      "id": "angels_simple_16",
+      "type": "mainText",
+      "text": "Mikoil alayhissalom Allohning amri bilan yomg‘ir va rizq uchun mas'uldir;"
+    },
+    {
+      "id": "angels_simple_17",
+      "type": "mainText",
+      "text": "Isrofil alayhissalom Allohning amri bilan Surga puflaydi;"
+    },
+    {
+      "id": "angels_simple_18",
+      "type": "mainText",
+      "text": "Malakul-Mavt Allohning amri bilan insonlarning jonini oladi;"
+    },
+    {
+      "id": "angels_simple_19",
+      "type": "mainText",
+      "text": "yozuvchi farishtalar insonning amallarini yozib boradilar;"
+    },
+    {
+      "id": "angels_simple_20",
+      "type": "mainText",
+      "text": "ayrim farishtalar Allohning irodasi bilan insonlarni qo‘riqlaydilar;"
+    },
+    {
+      "id": "angels_simple_21",
+      "type": "mainText",
+      "text": "ba'zi farishtalar esa tinimsiz Allohni tasbeh aytadilar va Uning Arshini ko‘tarib turadilar."
+    },
+    {
+      "id": "angels_simple_22",
+      "type": "mainText",
+      "text": "Mo‘min farishtalarni yaxshi ko‘radi, Alloh ular haqida bildirgan barcha xabarlarga imon keltiradi, ammo faqat Allohga ibodat qiladi."
+    },
+    {
+      "id": "angels_simple_23",
+      "type": "mainText",
+      "text": "Tasavvur qiling, bir inson xonada doimo videokuzatuv ishlayotganini biladi."
+    },
+    {
+      "id": "angels_simple_24",
+      "type": "mainText",
+      "text": "Shunda u har bir so‘zi va har bir amaliga yanada ehtiyotkor bo‘ladi."
+    },
+    {
+      "id": "angels_simple_25",
+      "type": "mainText",
+      "text": "Ammo farishtalarning kuzatuvi bundan ham muhimroqdir."
+    },
+    {
+      "id": "angels_simple_26",
+      "type": "mainText",
+      "text": "Ular Allohning amri bilan insonning nafaqat amallarini, balki har bir so‘zini ham yozib boradilar."
+    },
+    {
+      "id": "angels_simple_27",
+      "type": "mainText",
+      "text": "Buni anglash musulmonga gunohlardan ko‘proq tiyilishga va ezgu amallarni ko‘proq qilishga yordam beradi."
+    },
+    {
+      "id": "angels_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "angels_life_examples",
+      "type": "list",
+      "items": [
+        "Shunda u har bir so‘zi va har bir amaliga yanada ehtiyotkor bo‘ladi.",
+        "Ammo farishtalarning kuzatuvi bundan ham muhimroqdir.",
+        "Ular Allohning amri bilan insonning nafaqat amallarini, balki har bir so‘zini ham yozib boradilar."
+      ]
+    },
+    {
+      "id": "angels_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "angels_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Farishtalar faqat yaxshilik ramzi, ular haqiqiy mavjudot emas.\" Farishtalar Alloh yaratgan haqiqiy maxluqlardir. Ular nurdan yaratilgan va ularga imon keltirish imonning majburiy qismidir."
+    },
+    {
+      "id": "angels_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Farishtalarga ibodat qilish yoki ulardan yordam so‘rash mumkin.\" Farishtalar faqat Allohning bandalaridir. Ular ibodatga loyiq emaslar va duo faqat Allohga qilinadi."
+    },
+    {
+      "id": "angels_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Farishtalar Allohga itoatsizlik qilishlari mumkin.\" Alloh xabar berganki, farishtalar Unga hech qachon itoatsizlik qilmaydilar va doimo Uning amrlarini bajaradilar."
+    },
+    {
+      "id": "angels_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Farishtalarga bo‘lgan imon insonning xulq-atvoriga ta'sir qilmaydi.\" Aksincha, farishtalar har bir so‘z va har bir amalni yozib borayotganini anglash insonni o‘z xatti-harakatlariga yanada mas'uliyat bilan qarashga undaydi."
+    },
+    {
+      "id": "angels_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "angels_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men Qur'on va Sunnat o‘rgatganidek farishtalarga imon keltirganmanmi?",
+        "Har bir so‘zim va amalim yozib borilishini doimo eslaymanmi?",
+        "Farishtalarga bo‘lgan imon meni ko‘proq yaxshi amallar qilishga undaydimi?",
+        "Odamlar ko‘rmayotgan paytda ham gunohlardan tiyilamanmi?",
+        "Alloh meni haqiqiy imonga hidoyat qilgani uchun Unga shukr qilamanmi?"
+      ]
+    },
+    {
+      "id": "angels_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "angels_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Biror gapirish yoki ish qilishdan oldin farishtalar har bir so‘zingiz va har bir amalingizni yozayotganini eslang.",
+        "Bomdod va asr namozlariga alohida e'tibor bering hamda bu vaqtda farishtalar navbat almashishi haqidagi hadisni eslab yuring.",
+        "Har kuni kechqurun ilovaga farishtalarni eslaganingiz sababli gunohdan tiyilganingiz yoki biror yaxshi amal qilganingiz haqidagi bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "angels_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "angels_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Farishtalarga imon imonning olti ruknidan biridir.",
+        "Farishtalar Alloh yaratgan haqiqiy maxluqlar bo‘lib, nurdan yaratilgan va Parvardigorlariga to‘liq itoat qiladilar.",
+        "Har bir farishta Alloh topshirgan vazifani bajaradi va Unga hech qachon itoatsizlik qilmaydi.",
+        "Farishtalar insonlarning so‘zlari va amallarini yozadilar, ayrim ibodatlarda hozir bo‘ladilar va Allohning boshqa ko‘plab amrlarini bajaradilar.",
+        "Rasululloh ﷺ musulmonlarga farishtalar haqida nimaga imon keltirish kerakligini batafsil o‘rgatganlar.",
+        "Inson farishtalarga qanchalik mustahkam imon keltirsa, ularning doimiy huzurini ko‘proq eslasa, yaxshi amallarni ko‘paytirishga va gunohlardan tiyilishga ko‘proq harakat qilsa, chunki hamma narsa Allohning amri bilan yozib borilayotganini bilsa, uning imoni shunchalik mustahkam, amallari shunchalik pok bo‘ladi va u Alloh taoloning roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

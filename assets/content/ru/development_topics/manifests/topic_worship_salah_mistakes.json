@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_worship_salah_mistakes",
+  "type": "topic",
+  "area": "worship",
+  "title": "Частые ошибки в отношении намаза",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 20,
+  "contentFile": "worship_salah_mistakes",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

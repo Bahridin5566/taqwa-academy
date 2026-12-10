@@ -1,0 +1,626 @@
+{
+  "lessonId": "topic_faith_tawakkul_causes",
+  "title": "Tavakkul va sabablarni qo‘llash",
+  "subtitle": "Tavakkul – ruxsat etilgan vositalardan mas’uliyat bilan foydalangan holda qalbning Allohga samimiy ishonchidir. Bu harakatsizlikni anglatmaydi va mas'uliyatni e'tiborsiz qoldirishga yo'l qo'ymaydi. Mo'min davolanadi, ishlaydi, o'rganadi, rejalashtiradi va maslahat beradi, lekin sabablarning o'zini natijaning mustaqil manbai deb hisoblamaydi.",
+  "metadata": {
+    "authoringStatus": "machine_translated_draft",
+    "contentReviewStatus": "pending",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "pending_full_native_review",
+    "sourceVerificationStatus": "pending",
+    "version": "2.0.0-draft",
+    "lastUpdated": "2026-08-22",
+    "publicationStatus": "not_connected"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Ali 'Imran 3:159; An-Nisa 4:71; Al-Anfal 8:2 and 8:60; Yusuf 12:67; At-Talaq 65:3",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim",
+      "reference": "Sahih Muslim 2664",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Jami at-Tirmidhi",
+      "reference": "Jami at-Tirmidhi 2344; graded hasan sahih by at-Tirmidhi",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "An-Nawawi, Sharh Sahih Muslim",
+      "reference": "Commentary on Muslim 2664; exact edition references required",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "medicalLegal",
+      "title": "Professional review",
+      "reference": "Medical, financial, legal, safety, and Hanafi review required for domain-specific passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_tawakkul_causes_001",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o'rganish muhim?"
+    },
+    {
+      "id": "faith_tawakkul_causes_002",
+      "type": "introduction",
+      "text": "Tavakkul – ruxsat etilgan sabablardan mas’uliyat bilan foydalanish bilan qalbning Allohga ishonchidir. Bu harakatsizlik, oilangizni davolash, tayyorlash yoki ta'minlashdan bosh tortishni anglatmaydi. Inson o'z mas'uliyati doirasida harakat qiladi, Allohdan yordam so'raydi va o'z rejasini mustaqil natija manbai deb hisoblamaydi. Sababi kuchli bo'lishi mumkin, ammo uning ta'siri va yakuniy oqibati Allohning nazorati ostidadir."
+    },
+    {
+      "id": "faith_tawakkul_causes_003",
+      "type": "introduction",
+      "text": "Bir ekstremal dangasalik va beparvolikni ishonch deb ataydi. Talaba tayyorlanmaydi, bemor shifokorga e'tibor bermaydi, ota-ona xavf-xatarga e'tibor bermaydi va keyin: \"Men Allohga tavakkal qildim\", deydi. Boshqa ekstremal yurakni faqat pul, mutaxassis, aloqalar yoki prognoz bilan bog'laydi va nazoratni yo'qotganda halokatli qo'rquvni boshdan kechiradi. Ikkala xato ham sababning to'g'ri joylashishini buzadi."
+    },
+    {
+      "id": "faith_tawakkul_causes_004",
+      "type": "introduction",
+      "text": "Islomiy mas'uliyat odamlarning imkoniyatlari va huquqlarini hisobga oladi. O'z ruhiy jasorati niqobi ostida turmush o'rtog'iga, farzandlariga, ishchilariga yoki sheriklariga qo'shimcha xavf tug'dirmaslik kerak. Ba'zida sababni qo'llash oddiygina joiz, ba'zan tavsiya, ba'zan esa hayoti, mulki yoki birovning huquqini saqlab qolish tufayli vojib bo'ladi. Muayyan yuridik daraja vakolatli olim tomonidan faktlarga asoslanib belgilanadi."
+    },
+    {
+      "id": "faith_tawakkul_causes_005",
+      "type": "introduction",
+      "text": "Tavakkul ayniqsa qarordan keyin namoyon bo'ladi. Biror kishi masalani o'rganib, maslahatlashib, mavjud bo'lgan narsani qilsa, u kelajakni to'liq nazorat qila olishiga ishonmasdan, natijani qabul qiladi. U xatosidan saboq oladi, etkazilgan zararni tuzatadi, lekin kafolatlangan muqobil natija haqidagi cheksiz xayol bilan o'zini qiynamaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_006",
+      "type": "lessonObjective",
+      "title": "Mavzuni o'rganganingizdan so'ng, siz:",
+      "items": [
+        "tavakkulni passivlikdan va sabablarga sig'inishdan ajrata olish;",
+        "mas'uliyat sohangizda nima borligini aniqlang;",
+        "ruxsat etilgan va professional asoslangan vositalarni tanlash;",
+        "duo, maslahat, istixora, rejalashtirish va harakatni bog'lash;",
+        "vijdonli harakatdan keyin natijaga to'g'ri munosabatda bo'lish;",
+        "xavf boshqalarning huquqlariga ta'sir qilishini bilish va alohida fatvo yoki professional baholashni talab qiladi."
+      ]
+    },
+    {
+      "id": "faith_tawakkul_causes_007",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_tawakkul_causes_008",
+      "type": "mainText",
+      "text": "Tana joiz sabablarni ishlatadi, lekin qalb Allohga tayanadi. Bu ikki harakat bir-biriga zid emas. Payg'ambarlik etakchiligi foydali narsaga intilish, yordam so'rash va kuchsizlikdan voz kechishni birlashtiradi. Reja mas'uliyatga aylanadi, lekin ibodat ob'ekti yoki kafolatlangan natija va'dasi emas."
+    },
+    {
+      "id": "faith_tawakkul_causes_009",
+      "type": "mainText",
+      "text": "Sabab uchta savol bilan baholanadi: joizmi, haqiqatan ham maqsad bilan bog'liqmi va huquqlarni buzadimi. Yaxshi maqsad harom vositani joiz qilmaydi. Usulning mashhurligi samaradorlikni tasdiqlamaydi va samaradorlikning o'zi ma'naviy va huquqiy chegaralarni bekor qilmaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_010",
+      "type": "mainText",
+      "text": "Taqdirni qabul qilish tahlilni inkor etmaydi. Muvaffaqiyatsiz bo'lganidan so'ng, imonli yomon tayyorgarlikni tan olishi, boshqa birovning huquqini qaytarib olishi va jarayonni o'zgartirishi mumkin. Nima bo'lganini qabul qilish har bir qarorni oqilona deb atashni anglatmaydi; bu allaqachon sodir bo'lgan haqiqat bilan bahslashmaslik va keyingi ruxsat etilgan harakatda darsdan foydalanishni anglatadi."
+    },
+    {
+      "id": "faith_tawakkul_causes_011",
+      "type": "section",
+      "title": "Asosiy tushunchalar"
+    },
+    {
+      "id": "faith_tawakkul_causes_012",
+      "type": "mainText",
+      "title": "Tavakkul",
+      "text": "Ruxsat etilgan vositalardan foydalanishda qalbni Allohga tavakkal qilish, Undan yordam so'rash va Unga tavakkal qilish. Tavakkul ibodat bilan bog'liq bo'lib, mustaqil kuch sifatida sababga ko'chirilmaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_013",
+      "type": "mainText",
+      "title": "Sabab",
+      "text": "Vahiy, tajriba yoki kasbiy bilim orqali natija bilan bog'liq bo'lgan harakat yoki vosita: imtihon bilan mashg'ulot, tiklanish bilan davolash, huquqlarni himoya qilish shartnomasi. Sababi natijani kafolatlamaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_014",
+      "type": "mainText",
+      "title": "Harakatsiz tavakul",
+      "text": "Agar biror kishi mavjud burchni tark etsa va keyin uni ishonch deb atasa, u ruhiy holatni beparvolik bilan aralashtirib yuboradi. Harakat qila olmaslik va mumkin bo'lgan narsani qilishdan ongli ravishda voz kechish turli xil holatlardir."
+    },
+    {
+      "id": "faith_tawakkul_causes_015",
+      "type": "mainText",
+      "title": "Ibodat sabablari",
+      "text": "Yurak pulni, shifokorni, ish beruvchini yoki o'z qobiliyatini mutlaq kafolat deb bilishi mumkin. Buzilishning alomati, ma'lum bir ijodsiz Allohning yordami mumkin emasligiga ishonishdir."
+    },
+    {
+      "id": "faith_tawakkul_causes_016",
+      "type": "mainText",
+      "title": "Ehtiyotkorlik",
+      "text": "Xavfsiz bo'lish qo'rqoq bo'lishni anglatmaydi. Eshikni qulflash, shartnomani tekshirish, kamardan foydalanish, ma'lumotlarni saqlash va tibbiy tavsiyalarga amal qilish mas'uliyatning bir qismi bo'lishi mumkin."
+    },
+    {
+      "id": "faith_tawakkul_causes_017",
+      "type": "mainText",
+      "title": "Natija",
+      "text": "Natija to'liq inson nazorati ostida emas. Mas'uliyat nafaqat tashqi muvaffaqiyatni, balki niyatni, yo'lning joizligini, mavjud harakatlar sifatini va xatolarni tuzatishni baholaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_018",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "faith_tawakkul_causes_019",
+      "type": "quranEvidence",
+      "title": "Maslahat, qaror va umid",
+      "text": "Alloh taolo Payg‘ambarimiz sollallohu alayhi vasallamga mo‘minlar bilan maslahatlashishni va Unga tavakkal qilishga qaror qilgandan so‘ng: “Qachon qaror qabul qilsangiz, Allohga tavakkal qiling” (Oli Imron, 3:159; semantik tarjimasi)ni buyurgan. Mustahkamlik muhim: rahmdil hidoyat, maslahat, qaror va tavakkul. Ishonch muhokama va tanlovni inkor etmaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_020",
+      "type": "quranEvidence",
+      "title": "Ishonganga Alloh kifoya qiladi",
+      "text": "Alloh taolo aytadi: “Kim Allohga tavakkal qilsa, bas, U zot unga kifoyadir” (Taloq, 65:3; semantik tarjima). Oyat qalbni mustahkamlaydi, ayniqsa mavjud imkoniyatlar cheklanganda. U inson tanlagan dunyoviy natijani olishiga yoki har qanday sinovdan qochishiga va'da bermaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_021",
+      "type": "quranEvidence",
+      "title": "Yoqubning ehtiyotkorligi",
+      "text": "Yaqub ʿlyh ạlslạm o‘g‘illariga turli darvozalardan kirishni buyurdi, lekin ularni Allohning hukmidan himoya qila olmasligini, tavakkal qiluvchilar Unga tavakkal qilishlari kerakligini aniq aytdi (Yusuf, 12:67; semantik tarjima). Oyat ehtiyotni uning chegaralarini tan olish bilan bog'laydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_022",
+      "type": "quranEvidence",
+      "title": "Mo'minlarning sifati",
+      "text": "Alloh taolo mo‘minlarni shunday ta’riflaydi: Alloh zikr qilinsa, qalblari titraydi, oyatlar iymonlarini ziyoda qiladi va ular Robbga tavakkal qiladilar (Anfol, 8:2; ma’no tarjimasi). Tavakkul faqat qaror qabul qilish usullari bilan emas, balki tirik iymon va ibodat bilan bog'liq."
+    },
+    {
+      "id": "faith_tawakkul_causes_023",
+      "type": "quranEvidence",
+      "title": "Kerakli himoyani tayyorlang",
+      "text": "Qur’onda ehtiyot choralarini ko'rish va tegishli kontekstda mavjud kuchni tayyorlash amrlari mavjud (An-Niso, 4:71; Al-Anfol, 8:60; semantik tarjimalar). Bu misralarni shaxsiy mojarolarga o'zboshimchalik bilan qo'llash mumkin emas, lekin ular tayyorgarlikning o'zi ishonch bilan mos kelmaydi degan fikrni rad etadi."
+    },
+    {
+      "id": "faith_tawakkul_causes_024",
+      "type": "section",
+      "title": "Sahih sunnat nima deydi"
+    },
+    {
+      "id": "faith_tawakkul_causes_025",
+      "type": "hadithEvidence",
+      "title": "Foydali narsaga intiling",
+      "text": "Rasululloh sollallohu alayhi vasallam: “O‘zingga manfaatli bo‘lgan narsaga harakat qil, Allohdan yordam so‘ra va ojizlik qilma”, dedilar. sodir boʻlganidan soʻng, shaytonga yoʻl ochuvchi alamli “agar boʻlsa”dan ogohlantirdi (Sahih Muslim, No 2664; semantik tarjima). Hadisda harakat, talab, matonat va o‘tmishga to‘g‘ri munosabat mujassamlashgan."
+    },
+    {
+      "id": "faith_tawakkul_causes_026",
+      "type": "hadithEvidence",
+      "title": "Qushlar ovqat uchun tashqariga chiqishadi",
+      "text": "Rasululloh sollallohu alayhi vasallam aytdilar: «Agar odamlar Allohga to'g'ri tavakkal qilsalar, U zot ularga ertalab och uchib, to'yib qaytadigan qushlar kabi rizq berardi (Jomi at-Termiziy, No 2344; at-Termiziy hadisni yaxshi va ishonchli deb atadi). Qush uyada qolmaydi: uning harakati sabab, Alloh taolo rizq beradi."
+    },
+    {
+      "id": "faith_tawakkul_causes_027",
+      "type": "hadithEvidence",
+      "title": "Ruxsat etilgan sabab sifatida davolash",
+      "text": "Rasululloh sollallohu alayhi vasallam davolanishga da'vat etdilar va Alloh kasalliklarga davo yaratganini aytdilar; matn va raqamlash Abu Dovud va at-Termiziy to'plamlarida keltirilgan va nashrdan oldin aniq tahririy tekshirishni talab qiladi. Umumiy tasdiqlangan ma'nosi: tabobatga murojaat qilish tavakkulga zid emas. Muayyan davolash malakali shifokor tomonidan tanlanadi."
+    },
+    {
+      "id": "faith_tawakkul_causes_028",
+      "type": "section",
+      "title": "Olimlar qanday tushuntirganlar"
+    },
+    {
+      "id": "faith_tawakkul_causes_029",
+      "type": "mainText",
+      "text": "Olimlar organlarning harakati va yurakning umidini farqlashdi. Odatiy sababdan foydalanish tavakkulga zarar keltirmaydi, agar kishi uni Allohning irodasiga bog'liq deb hisoblamasa. Ba'zi shaxsiy vaziyatlarda sababdan voz kechish joiz bo'lishi mumkin, lekin majburiyatdan voz kechilganda yoki o'ziga va boshqalarga jiddiy zarar etkazilsa, aybdor yoki taqiqlangan bo'ladi. To'g'ri huquqiy baholash batafsil ma'lumotni talab qiladi."
+    },
+    {
+      "id": "faith_tawakkul_causes_030",
+      "type": "mainText",
+      "text": "Imom an-Navaviy “foydali narsaga intil” hadisi sharifini sharhlar ekan, toat, foydali dunyoviy va diniy amallar, Allohdan madad so‘rash va ojizlikdan voz kechish motivlarini tushuntiradi. Nashr qilish uchun aniq matnni Sharh Sahihi Muslim, 2664-hadis bilan tekshirish kerak."
+    },
+    {
+      "id": "faith_tawakkul_causes_031",
+      "type": "mainText",
+      "text": "Hanafiy mazhabidagi mutaxassis, agar sabab tanlash ta'minot majburiyatlari, birovning mulkiga tavakkal qilish, shartnoma, davolanish, sug'urta, qarz yoki oilaviy qaror bilan bog'liq bo'lsa kerak bo'ladi. Umumiy dars ma'lum bir bemorning protseduraga rozi bo'lishi shartmi yoki tadbirkor umumiy mablag'larni xavf ostiga qo'yish huquqiga egami yoki yo'qligini aniqlamaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_032",
+      "type": "section",
+      "title": "Sababni qanday baholash kerak"
+    },
+    {
+      "id": "faith_tawakkul_causes_033",
+      "type": "mainText",
+      "title": "Ruxsat etilganlik",
+      "text": "Himoya vositasida boshqa birovning huquqlarini aniq taqiqlash yoki buzilishi bo'lmasligi kerak. Yaxshi maqsad yolg'on, poraxo'rlik, jodugarlik, sudxo'rlik yoki tuhmatga yo'l qo'ymaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_034",
+      "type": "mainText",
+      "title": "Maqsadga haqiqiy aloqa",
+      "text": "Aloqa vahiy, doimiy tajriba yoki professional bilim bilan tasdiqlanadi. Xurofot va sehrli tafakkur sabab sifatida isbotlangan aloqasi bo'lmagan narsani nomlaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_035",
+      "type": "mainText",
+      "title": "Proportsionallik",
+      "text": "Xarajat, xavf va yuk kutilgan foyda bilan taqqoslanadi. Oila roziligisiz va tahlilisiz kutilmagan daromad uchun katta xavfga duchor bo'lishi mumkin emas."
+    },
+    {
+      "id": "faith_tawakkul_causes_036",
+      "type": "mainText",
+      "title": "Manbaning malakasi",
+      "text": "Tibbiy samaradorlikni shifokor, loyihani muhandis, shartnomani esa ixtisoslashgan mutaxassislar baholaydi. Diniy joizlik olim bilan aniqlangan faktlar asosida muhokama qilinadi."
+    },
+    {
+      "id": "faith_tawakkul_causes_037",
+      "type": "mainText",
+      "title": "Alternativlar",
+      "text": "Kamroq zararli, qulayroq yoki ruxsat etilgan yo'l bor-yo'qligini tekshiring. Ideal sababning yo'qligi asosli sababning yo'qligini anglatmaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_038",
+      "type": "mainText",
+      "title": "Qaramog'idagi shaxslarning huquqlari",
+      "text": "Er-xotin, bola, xodim, kreditor va sherik huquqlarga ega. Tavakkul nomi bilan ularga shaxsiy tavakkal darajasi yuklanmaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_039",
+      "type": "mainText",
+      "title": "Nazorat qilish imkoniyati",
+      "text": "Sizga nima bog'liqligini yozing: tayyorgarlik, maslahat, muddat, shartnoma, davolanish. Nimaga bog'liq emasligini alohida yozing: boshqa odamning qarori, bozor, ob-havo, yakuniy natija."
+    },
+    {
+      "id": "faith_tawakkul_causes_040",
+      "type": "mainText",
+      "title": "Qayta tiklash rejasi",
+      "text": "Mantiqiy sabab xato xatti-harakatlarini o'z ichiga oladi: zaxiralash, qayta baholash, zararlangan odamlar bilan aloqa qilish va huquqlarni tiklash."
+    },
+    {
+      "id": "faith_tawakkul_causes_041",
+      "type": "section",
+      "title": "Harakatdan oldin, davomida va keyin tavakkul"
+    },
+    {
+      "id": "faith_tawakkul_causes_042",
+      "type": "mainText",
+      "title": "Qaror qabul qilishdan oldin",
+      "text": "Niyatni to'g'rilang, dalillarni to'plang, joizligini tekshiring, maslahat bering, agar kerak bo'lsa, istixora qiling va mumkin bo'lgan yo'lni tanlang. Istixora tadqiqot o'rnini bosa olmaydi va uyqu bilan birga bo'lishi shart emas."
+    },
+    {
+      "id": "faith_tawakkul_causes_043",
+      "type": "mainText",
+      "title": "Harakat paytida",
+      "text": "Allohdan yordam so'rang, rejani samarali bajaring, yangi ma'lumotga e'tibor bering va vositalarni sozlang. Agar maqsad joiz bo'lib qolsa, rejani o'zgartirish iymonning zaifligi emas."
+    },
+    {
+      "id": "faith_tawakkul_causes_044",
+      "type": "mainText",
+      "title": "Natijadan keyin",
+      "text": "Yaxshilik uchun shukr qiling, qiyinchiliklarga sabr qiling, jarayonni baholang va haqiqiy xatoni tuzating. Muvaffaqiyatni faqat o'zingizga bog'lamang va muvaffaqiyatsizlikni yomon umidning avtomatik dalili deb hisoblamang."
+    },
+    {
+      "id": "faith_tawakkul_causes_045",
+      "type": "mainText",
+      "title": "Noaniqlik mavjud bo'lganda",
+      "text": "Ba'zan qaror to'liq ma'lumotsiz qabul qilinishi kerak. Bir kishi etarli tekshirish chegarasini o'rnatadi, oqilona variantni tanlaydi va imkonsiz kafolatni qidirishni to'xtatadi."
+    },
+    {
+      "id": "faith_tawakkul_causes_046",
+      "type": "section",
+      "title": "Turli mas'uliyat sohalarida qo'llash"
+    },
+    {
+      "id": "faith_tawakkul_causes_047",
+      "type": "mainText",
+      "title": "Salomatlik",
+      "text": "Bemor tashxis, davolash usullari, foyda, xavf va muqobil usullarni o'rganadi. U ikkinchi fikrni olishi va olimga diniy savollarni berishi, unga tibbiy faktlar berishi mumkin. Duo, halol matnlardan ruqya va ruhiy yordam davolanishga hamroh bo'lishi mumkin, ammo shifokorsiz retseptni bekor qilish uchun ishlatilmasligi kerak. Shoshilinch tahdid yuzaga kelgan taqdirda, xavfli kechiktirmasdan qaror qabul qilinadi."
+    },
+    {
+      "id": "faith_tawakkul_causes_048",
+      "type": "mainText",
+      "title": "Ruhiy salomatlik",
+      "text": "Anksiyete va kafolatlarga obsesif talablar qo'shimcha ehtiyot choralari sifatida niqoblanishi mumkin. Biror kishi qarorning niyatini, xavfsizligini yoki to'g'riligini cheksiz tekshiradi. Tavakkul bu erda to'liq ishonch hissiga erishish majburiyatini emas, balki sinov va davolanishning kelishilgan chegarasini o'z ichiga oladi. O'z-o'ziga zarar etkazish xavfi mavjud bo'lsa, shoshilinch yordam kerak."
+    },
+    {
+      "id": "faith_tawakkul_causes_049",
+      "type": "mainText",
+      "title": "Mehnat va daromad",
+      "text": "Ishchi ko'nikmalarni rivojlantiradi, shartnomani hurmat qiladi, imkoniyatlarni qidiradi va taqiqlangan daromaddan qochadi. U ish beruvchini merosning yagona manbai deb hisoblamaydi, lekin u ibodat bahonasida mehnat vazifalarini ham buzmaydi. Ishni yo'qotish insonni zaif imonda ayblamaslik uchun sabablar va yordam topishni talab qiladi."
+    },
+    {
+      "id": "faith_tawakkul_causes_050",
+      "type": "mainText",
+      "title": "Tadbirkorlik",
+      "text": "Tadbirkor talabni o'rganadi, hisobni yuritadi, sherikni tekshiradi, shartnoma tuzadi va zaxira tuzadi. Biror kishi uni shaxsan qabul qilishga tayyor bo'lganligi sababli xavf joiz bo'lmaydi: umumiy mablag'lar, qarzlar va xodimlarning huquqlari alohida rozilik va nazoratni talab qiladi. Muvaffaqiyat usulning joizligini isbotlamaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_051",
+      "type": "mainText",
+      "title": "Oila",
+      "text": "Ko'chib o'tish, davolanish, kredit olish yoki katta xarid qilish qarori turmush o'rtog'ingiz bilan muhokama qilinadi va bolalarni hisobga oladi. Bir kishi o'zining diniy e'tiqodni afzal ko'rishini e'lon qila olmaydi va boshqalarning ovoz berish huquqini rad eta olmaydi. Oilaviy maslahat sabab bo'lib, yakuniy natija ruhiy zaiflikda o'zaro ayblovlarsiz qabul qilinadi."
+    },
+    {
+      "id": "faith_tawakkul_causes_052",
+      "type": "mainText",
+      "title": "Ta'lim",
+      "text": "Talaba dastur tanlaydi, talablarni aniqlaydi, vaqt ajratadi va yordam so'raydi. U jiddiyligini isbotlash uchun uyqusiz o'qishga va sog'lig'iga zarar etkazishga majbur emas. Oqilona dam olish sababni qo'llab-quvvatlaydi va kechikish faqat imtihon oldidagi duo tufayli tavakkulga aylanmaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_053",
+      "type": "mainText",
+      "title": "Xavfsizlik",
+      "text": "Tashkilot standartlarga amal qiladi, odamlarni o'qitadi, uskunalarni tekshiradi va xavflarni bildiradi. “Hammasi Allohning qo‘lida” degan gap to‘g‘ri, lekin muhandis, haydovchi, shifokor yoki vasiyning kasbiy mas’uliyatini olib tashlamaydi. Voqea sodir bo'lganidan keyin sabablarni o'rganish taqdirga ishonish bilan mos keladi."
+    },
+    {
+      "id": "faith_tawakkul_causes_054",
+      "type": "mainText",
+      "title": "Jamoat yordami",
+      "text": "Falokat yuz berganda, odamlar duo qiladilar va shu bilan birga evakuatsiya, tibbiy yordam, tasdiqlangan ma'lumotlar va resurslarni taqsimlashni tashkil qiladilar. Siz ruhiy qo'llab-quvvatlash niqobi ostida mish-mishlar yoki sinovdan o'tmagan muolajalarni tarqata olmaysiz. Mutaxassislar bilan muvofiqlashtirish - yurakning muassasalarga bog'liqligi emas, balki sabablardan foydalanish."
+    },
+    {
+      "id": "faith_tawakkul_causes_055",
+      "type": "mainText",
+      "title": "Uzoq muddatli rejalashtirish",
+      "text": "Zaxira, vasiyat hujjatlarini to‘plash, deputat tayyorlash va keksalikka tayyorlash kelajakni bilishga da’vo degani emas. Rejada yuzaga kelishi mumkin bo'lgan holatlar uchun javobgarlik ko'rsatilgan. Qalb o'zgarishga tayyor bo'lib qoladi, chunki hech qanday bashorat Allohning qarorini bog'lamaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_056",
+      "type": "section",
+      "title": "Duo, istixora va maslahat"
+    },
+    {
+      "id": "faith_tawakkul_causes_057",
+      "type": "mainText",
+      "text": "Duo butun jarayonga hamroh bo'ladi: inson qaror qabul qilishdan oldin foydali bilim so'raydi, harakat davomida yordam va samimiylik, natijadan keyin esa - minnatdorchilik, sabr-toqat va to'g'ri dars. Duo Allohni oldindan tanlangan natijani berishga majburlash vositasi sifatida ishlatilmaydi. Inson tinmay halol bo'lgan narsani so'rashi va shu bilan birga yaxshilikning mukammal ilmi Allohnikligini anglashi mumkin."
+    },
+    {
+      "id": "faith_tawakkul_causes_058",
+      "type": "mainText",
+      "text": "Istixora, yaxshilikka ko'maklashishni va zararni kechiktirishni so'raganda, ruxsat etilgan tanlovda o'tkaziladi. U tushni, tasodifiy raqamni yoki birinchi hissiy tebranishlarni vahiyga aylantirmaydi. Faktlar va maslahatlarni to'plagandan so'ng, inson haqiqiy vaziyatlarni kuzatish orqali qaror qabul qilishi va harakat qilishi mumkin. Kengash ham mas'uliyatni o'zgartirmaydi: maslahatchi bilim beradi va qaror qabul qiluvchi uni huquq va faktlar bilan birga hisobga oladi."
+    },
+    {
+      "id": "faith_tawakkul_causes_059",
+      "type": "section",
+      "title": "Hayotiy vaziyatlar"
+    },
+    {
+      "id": "faith_tawakkul_causes_060",
+      "type": "mainText",
+      "title": "1. Imtihonga tayyorgarlik",
+      "text": "Vaziyat. Talaba oz tayyorlaydi va natija faqat Allohga bog'liqligini aytadi.\n\nXato. Natijaning Allohga bog'liqligi haqiqatdir, lekin mavjud ta'lim vositalaridan foydalanish majburiyatini bekor qilmaydi.\n\nMas'uliyatli yo'l. Taqdirni ayblamasdan, reja tuzing, yordam so'rang, etarlicha dam oling, duo qiling va natijani qabul qiling."
+    },
+    {
+      "id": "faith_tawakkul_causes_061",
+      "type": "mainText",
+      "title": "2. Kasallikni davolash",
+      "text": "Vaziyat. Bemor shifokorni umid qilish uchun raqobatchi deb hisoblab, tekshiruvdan bosh tortadi.\n\nXato. Shifokor va davolanish - bu davolanishning mustaqil yaratuvchilari emas, balki sabablardir. Muvaffaqiyatsizlik oila va jamoat xavfsizligiga ta'sir qilishi mumkin.\n\nMas'uliyatli yo'l. Vakolatli tibbiy ko'rikdan o'ting, agar kerak bo'lsa, ikkinchi fikrni oling va muayyan xavflar haqida diniy maslahat oling."
+    },
+    {
+      "id": "faith_tawakkul_causes_062",
+      "type": "mainText",
+      "title": "3. Davolashning samarasizligi",
+      "text": "Vaziyat. Terapiyadan keyin kasallik yo'qolmadi va odam o'zining tavakkuli etarli emas deb qaror qiladi.\n\nXato. Sabab natijani kafolatlamaydi; shifo yo'qligi imonni avtomatik ravishda o'lchamaydi.\n\nMas'uliyatli yo'l. Natijani shifokor bilan muhokama qiling, agar ko'rsatilsa, rejani o'zgartiring, duoni davom ettiring va bemorni ayblamang."
+    },
+    {
+      "id": "faith_tawakkul_causes_063",
+      "type": "mainText",
+      "title": "4. Ish qidirish",
+      "text": "Vaziyat. Ishsiz odam faqat duo qiladi, lekin ko'nikmalarini yangilamaydi yoki murojaat qilmaydi.\n\nXato. Duo - bu ibodat, ammo mavjud qidiruv vositalari mas'uliyatning bir qismi bo'lib qolmoqda.\n\nMas'uliyatli yo'l. Kundalik arizalar sonini aniqlang, ko'nikmalarni oshiring, ulanishlarni joiz foydalaning va Allohdan yaxshi taqdir so'rang."
+    },
+    {
+      "id": "faith_tawakkul_causes_064",
+      "type": "mainText",
+      "title": "5. Ish beruvchining rad etishi",
+      "text": "Vaziyat. Bir necha marta rad etishdan so'ng, inson o'zini Alloh tomonidan tashlab ketilgan deb hisoblaydi.\n\nXato. Ishga qabul qilish natijasi ko'plab yashirin omillarga bog'liq va insonning yakuniy pozitsiyasini oshkor etmaydi.\n\nMas'uliyatli yo'l. Fikr-mulohaza oling, strategiyangizni o'zgartiring, qidiruvingizni kengaytiring va uzoq davom etgan depressiya uchun psixologik yordam so'rang."
+    },
+    {
+      "id": "faith_tawakkul_causes_065",
+      "type": "mainText",
+      "title": "6. Oila byudjeti",
+      "text": "Vaziyat. Turmush o'rtoqlardan biri umumiy zaxirani tavakkul deb atagan holda, tavakkal loyihaga sarflaydi.\n\nXato. Boshqa turmush o'rtog'i va bolalari huquqlarga ega va umumiy xavf shaffoflik va maslahatlashuvni talab qiladi.\n\nMas'uliyatli yo'l. Shartlarni oshkor qiling, byudjetni baholang, rozilik oling va professional moliyaviy va diniy maslahat oling."
+    },
+    {
+      "id": "faith_tawakkul_causes_066",
+      "type": "mainText",
+      "title": "7. O'qimasdan turib kelishuv",
+      "text": "Vaziyat. Tadbirkor Olloh uni yolg‘ondan asraydi, deb hujjatga imzo chekadi.\n\nXato. Ishonchlilik shartlarni tekshirish va noaniqlikdan qochish majburiyatini almashtirmaydi.\n\nMas'uliyatli yo'l. Shartnomani o'qing, advokat va islomiy moliya bo'yicha mutaxassisni jalb qiling, hujjatlarni saqlang va keyin qaror qabul qiling."
+    },
+    {
+      "id": "faith_tawakkul_causes_067",
+      "type": "mainText",
+      "title": "8. Bolalar xavfsizligi",
+      "text": "Vaziyat. Ota-ona Allohning himoyasiga tayanib, taqdim etilgan xavfsizlik moslamasidan foydalanmaydi.\n\nXato. Ko'rinib turgan zararning oldini olish vasiyning zimmasidadir.\n\nMas'uliyatli yo'l. To'liq kafolatning noto'g'ri tuyg'usini yaratmasdan, tasdiqlangan xavfsizlik choralarini qo'llang, bolani o'rgating va duo qiling."
+    },
+    {
+      "id": "faith_tawakkul_causes_068",
+      "type": "mainText",
+      "title": "9. Safar oldidan tashvishlanish",
+      "text": "Vaziyat. Odam cheksiz marshrutni tekshiradi va uydan chiqa olmaydi.\n\nXato. Oqilona tayyorgarlik mutlaq xavfsizlikni izlashga aylandi, bu sabablar ta'minlamaydi.\n\nMas'uliyatli yo'l. Yakuniy nazorat ro'yxatini tuzing, bir marta tekshiring, qolgan noaniqlikni qabul qiling va doimiy tashvish uchun yordam so'rang."
+    },
+    {
+      "id": "faith_tawakkul_causes_069",
+      "type": "mainText",
+      "title": "10. Faktlar o‘rniga istixora",
+      "text": "Vaziyat. Biror kishi g'ayrioddiy tushni kutadi va shartnomaning aniq shartlarini va mutaxassislarning maslahatlarini e'tiborsiz qoldiradi.\n\nXato. Istixora - bu yashirin ilm olish yo'li emas, balki Allohdan yaxshi tanlov so'rashidir.\n\nMas'uliyatli yo'l. Faktlarni o'rganing, maslahatlashing, istixora qiling va uyqu yoki maxsus hissiyotga muhtoj bo'lmasdan harakat qiling."
+    },
+    {
+      "id": "faith_tawakkul_causes_070",
+      "type": "mainText",
+      "title": "11. Muvaffaqiyatsiz biznes",
+      "text": "Vaziyat. Mag'lubiyatdan keyin sherik xatolarni tahlil qilish o'rniga ikkinchisini zaif tavakkulda ayblaydi.\n\nXato. Ma'naviy ayblov boshqaruv faktlarini yashiradi va huquqlarni buzishi mumkin.\n\nMas'uliyatli yo'l. Birovning qalbini o'qimasdan hisob-kitob qiling, qaror va mas'uliyatni belgilang, qarzlarni to'lang va diniy tomonni muhokama qiling."
+    },
+    {
+      "id": "faith_tawakkul_causes_071",
+      "type": "mainText",
+      "title": "12. Tabiiy xavf",
+      "text": "Vaziyat. Oila rasmiy ogohlantirishdan keyin evakuatsiya qilishdan bosh tortadi.\n\nXato. Himoyani qoldirish bolalar va birinchi tibbiy yordam ko'rsatuvchilarni xavf ostiga qo'yishi mumkin.\n\nMas'uliyatli yo'l. Vakolatli xavfsizlik ko'rsatmalariga rioya qiling, kerakli narsalarni oling, duo qiling va evakuatsiyani imonning etishmasligi deb hisoblamang."
+    },
+    {
+      "id": "faith_tawakkul_causes_072",
+      "type": "mainText",
+      "title": "13. Raqamli ma'lumotlarni himoya qilish",
+      "text": "Vaziyat. Tashkilot hech narsa bo'lmasligiga ishonib, zaxira nusxalarini yaratmaydi.\n\nXato. Odamlarning maxfiy ma'lumotlari omonat, mavjud himoya esa professional burchdir.\n\nMas'uliyatli yo'l. Hech qanday tizim mutlaq kafolat emasligini tan olgan holda, ortiqcha ishlarni, ruxsatlarni va tiklash rejasini sozlang."
+    },
+    {
+      "id": "faith_tawakkul_causes_073",
+      "type": "mainText",
+      "title": "14. Xato qilgandan keyin",
+      "text": "Vaziyat. Odam \"agar bo'lsa\" deb takrorlaydi va yana bir kichik tafsilot, albatta, ideal natija berganligini tasavvur qiladi.\n\nXato. Tahlil foydali, ammo kontrafakt kafolati noma'lum va o'z-o'zini jazolashni kuchaytiradi.\n\nMas'uliyatli yo'l. Tasdiqlangan xatoni, o'ziga xos o'zgarishlarni yozing va darsni o'rganganingizdan so'ng samarasiz takrorlashni to'xtating."
+    },
+    {
+      "id": "faith_tawakkul_causes_074",
+      "type": "mainText",
+      "title": "15. Bemor qarindoshiga g'amxo'rlik qilish",
+      "text": "Vaziyat. Valiy dam olishni tavakkulga xiyonat deb biladi va o'zini charchatadi.\n\nXato. G'amxo'rlik qilish qobiliyatini saqlab qolish yukni taqsimlash va tibbiy yordamni talab qiladi.\n\nMas'uliyatli yo'l. Yordam so'rang, smenalarni rejalashtiring, sog'lig'ingizni kuzatib boring va kuchni yo'q qilishni samimiylik bilan aralashtirmang."
+    },
+    {
+      "id": "faith_tawakkul_causes_075",
+      "type": "mainText",
+      "title": "16. Jamoat epidemiyasi",
+      "text": "Vaziyat. Inson har qanday ehtiyot chorasini yaratilishdan qo'rqish deb bilgani uchungina tibbiy choralarni rad etadi.\n\nXato. Qarorlar boshqalarga ta'sir qiladi va ishonchli ma'lumotlar, qonunlar va diniy tahlillarni talab qiladi.\n\nMas'uliyatli yo'l. Mavjud vakolatli maslahatlarga amal qiling va muayyan diniy majburiyatlar bo'yicha maslahatlashing va bilimsiz tibbiy da'volarni tarqatmang."
+    },
+    {
+      "id": "faith_tawakkul_causes_076",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "faith_tawakkul_causes_077",
+      "type": "commonMistake",
+      "text": "Dangasalik va farzlardan voz kechishni tavakkul deng."
+    },
+    {
+      "id": "faith_tawakkul_causes_078",
+      "type": "commonMistake",
+      "text": "Rejalashtirishni zaif imon belgisi deb hisoblash."
+    },
+    {
+      "id": "faith_tawakkul_causes_079",
+      "type": "commonMistake",
+      "text": "Sababni natijaning kafolati sifatida ko'rib chiqing."
+    },
+    {
+      "id": "faith_tawakkul_causes_080",
+      "type": "commonMistake",
+      "text": "Yaxshi maqsadda taqiqlangan doridan foydalaning."
+    },
+    {
+      "id": "faith_tawakkul_causes_081",
+      "type": "commonMistake",
+      "text": "Asossiz shifokor yoki boshqa mutaxassisga murojaat qilishdan bosh torting."
+    },
+    {
+      "id": "faith_tawakkul_causes_082",
+      "type": "commonMistake",
+      "text": "Qaramog'idagi odamlarga shaxsiy xavf tug'dirish."
+    },
+    {
+      "id": "faith_tawakkul_causes_083",
+      "type": "commonMistake",
+      "text": "Istixoradan keyin uxlashni kuting va faktlarga e'tibor bermang."
+    },
+    {
+      "id": "faith_tawakkul_causes_084",
+      "type": "commonMistake",
+      "text": "Kasal yoki ishsiz odamni umidsizlikda ayblash."
+    },
+    {
+      "id": "faith_tawakkul_causes_085",
+      "type": "commonMistake",
+      "text": "Muvaffaqiyatni faqat qobiliyat va aloqalarga bog'lang."
+    },
+    {
+      "id": "faith_tawakkul_causes_086",
+      "type": "commonMistake",
+      "text": "Muvaffaqiyatsizlikdan so'ng, taqdirni qabul qilish niqobi ostida haqiqiy xatolarni rad eting."
+    },
+    {
+      "id": "faith_tawakkul_causes_087",
+      "type": "commonMistake",
+      "text": "Jarayonni tuzatgandan so'ng, o'zingizni cheksiz \"nima bo'lsa\" bilan qiynash."
+    },
+    {
+      "id": "faith_tawakkul_causes_088",
+      "type": "commonMistake",
+      "text": "Cheksiz tekshiruvlar orqali mutlaq xavfsizlikni qidiring."
+    },
+    {
+      "id": "faith_tawakkul_causes_089",
+      "type": "commonMistake",
+      "text": "Rejani o'zgartirishni qat'iyatsizlik deb hisoblang."
+    },
+    {
+      "id": "faith_tawakkul_causes_090",
+      "type": "commonMistake",
+      "text": "Shaffoflik va javobgarlikdan qochish uchun tavakkul qiling."
+    },
+    {
+      "id": "faith_tawakkul_causes_091",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "faith_tawakkul_causes_092",
+      "type": "questions",
+      "title": "Muhasaba uchun savollar",
+      "items": [
+        "Qanday harakat mening javobgarligimdir?",
+        "Tanlangan sabab joizmi?",
+        "Uning nishonga aloqasi tasdiqlanganmi?",
+        "Qaror kimning huquqlari va xavfsizligiga ta'sir qiladi?",
+        "Men malakali odam bilan maslahatlashdimmi?",
+        "Buning sababidan kafolat kutyapmanmi?",
+        "Men diniy so'zlar bilan harakatsizlikni oqlaymanmi?",
+        "Men cheklar orqali mutlaq nazoratni qo'lga kiritishga harakat qilyapmanmi?",
+        "Agar reja ishlamasa nima qilaman?",
+        "Natijadan keyin haqiqiy xatoni qanday tuzataman?",
+        "Men samarasiz \"agar bo'lsa\" ni to'xtata olamanmi?",
+        "Men sa'y-harakatlardan oldin, davomida va keyin Allohdan yordam so'raymanmi?"
+      ]
+    },
+    {
+      "id": "faith_tawakkul_causes_093",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_tawakkul_causes_094",
+      "type": "practice",
+      "title": "Etti kunlik tavakkul qilish",
+      "items": [
+        "1-kun: bitta yechimni tanlang va boshqariladigan va boshqarilmaydigan ajrating.",
+        "2-kun: sababning ruxsat etilganligi va professional asosliligini tekshiring.",
+        "3-kun: Bitta bilimdon maslahat oling va asosiy faktni yozing.",
+        "4-kun: duo bilan birga amalga oshirilishi mumkin bo'lgan aniq qadamni bajaring.",
+        "5-kun: oila, sherik yoki boshqa shaxsning huquqlari buzilganligini tekshiring.",
+        "6-kun: Kafolat talab qilmasdan oqilona zaxira rejasini tayyorlang.",
+        "7-kun: Jarayonga baho bering, xatoni tuzating va natijani ongli ravishda Allohga yetkazing."
+      ]
+    },
+    {
+      "id": "faith_tawakkul_causes_095",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_tawakkul_causes_096",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Tavakkul amal va umidni o‘zida mujassamlashtirgan: inson joiz va asosli sabablarni tanlaydi, vazifalarni ado etadi, maslahatlashib, Allohdan madad so‘raydi, lekin vositani mustaqil kuch yoki kafolat deb hisoblamaydi. Rejalashtirish, davolash, xavfsizlik va professional maslahat mas'uliyatning bir qismi bo'lishi mumkin. Natijadan so'ng, mo'min shukr qiladi, sabr ko'rsatadi, isbotlangan xatoni tuzatadi va \"agar bo'lsa\" samarasiz qoldiradi. Ta'lim tamoyili odamlarning hayoti, sog'lig'i, shartnomalari va huquqlariga ta'sir qiladigan individual fatvoning o'rnini bosmaydi."
+    },
+    {
+      "id": "faith_tawakkul_causes_097",
+      "type": "list",
+      "title": "Eslab qoling",
+      "items": [
+        "Tavakkul harakatsizlik bilan bir xil emas.",
+        "Sabab faqat Allohning irodasi bilan harakat qiladi va natijani kafolatlamaydi.",
+        "Yaxshi maqsad harom vositani joiz qilmaydi.",
+        "Boshqalarning huquqlari shaxsiy xavfni cheklaydi.",
+        "“Istixoro” tadqiqot va maslahat o‘rnini bosmaydi, to‘ldiradi.",
+        "Muvaffaqiyatsizlik o'z-o'zidan imonning zaifligini isbotlamaydi.",
+        "Xatoni tahlil qilgandan so'ng, steril \"agar\" dan voz kechish kerak."
+      ]
+    }
+  ]
+}

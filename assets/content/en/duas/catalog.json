@@ -1,0 +1,1598 @@
+{
+  "version": 1,
+  "duaOfDayPriority": [
+    {
+      "slot": "after_prayer",
+      "itemId": "istighfar_3"
+    },
+    {
+      "slot": "evening",
+      "itemId": "evening_adhkar"
+    },
+    {
+      "slot": "night",
+      "itemId": "before_sleep_dua"
+    },
+    {
+      "slot": "morning",
+      "itemId": "morning_adhkar"
+    },
+    {
+      "slot": "after_waking",
+      "itemId": "after_sleep_dua"
+    },
+    {
+      "slot": "travel",
+      "itemId": "traveler_dua"
+    },
+    {
+      "slot": "mosque",
+      "itemId": "entering_mosque"
+    }
+  ],
+  "sections": [
+    {
+      "id": "favorites",
+      "emoji": "⭐",
+      "title": "Favorites",
+      "kind": "favorites",
+      "items": []
+    },
+    {
+      "id": "morning_evening",
+      "emoji": "🌅",
+      "title": "Morning and evening adhkar",
+      "items": [
+        {
+          "id": "morning_by_allah",
+          "title": "In the morning: By You we enter the morning",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_by_allah",
+          "title": "In the evening: By You we enter the evening",
+          "timeSlots": []
+        },
+        {
+          "id": "sayyidul_istighfar",
+          "title": "The best supplication for forgiveness",
+          "timeSlots": []
+        },
+        {
+          "id": "raditu_billahi",
+          "title": "Contentment with Allah, Islam and the Prophet ﷺ",
+          "timeSlots": []
+        },
+        {
+          "id": "bismillah_protection",
+          "title": "Protection through the Name of Allah",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_evening_afiyah",
+          "title": "Asking for forgiveness and well-being",
+          "timeSlots": []
+        },
+        {
+          "id": "seeking_refuge_from_self",
+          "title": "Refuge from the evil of the self and Satan",
+          "timeSlots": []
+        },
+        {
+          "id": "subhanallah_wa_bihamdihi_100",
+          "title": "Glory and praise be to Allah — 100 times",
+          "timeSlots": []
+        },
+        {
+          "id": "tahlil_100",
+          "title": "Declaration of Allah’s oneness — 100 times",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_beneficial_knowledge",
+          "title": "After the morning prayer: beneficial knowledge and good provision",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_by_your_power",
+          "title": "Entering the morning by Allah’s will",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_dominion_full",
+          "title": "Morning acknowledgment of Allah’s dominion",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_blessings_acknowledgment",
+          "title": "Morning acknowledgment of Allah’s blessings",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_three_surahs",
+          "title": "The three protective surahs in the morning",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_creation_praise",
+          "title": "Morning glorification by the number of creation",
+          "timeSlots": []
+        },
+        {
+          "id": "morning_adhkar",
+          "title": "Morning adhkar",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_by_your_power",
+          "title": "Entering the evening by Allah’s will",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_dominion_full",
+          "title": "Evening acknowledgment of Allah’s dominion",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_blessings_acknowledgment",
+          "title": "Evening acknowledgment of Allah’s blessings",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_three_surahs",
+          "title": "The three protective surahs in the evening",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_creation_protection",
+          "title": "Evening refuge in Allah’s perfect words",
+          "timeSlots": []
+        },
+        {
+          "id": "evening_adhkar",
+          "title": "Evening adhkar",
+          "timeSlots": []
+        },
+        {
+          "id": "ayat_al_kursi",
+          "title": "Ayat al-Kursi",
+          "timeSlots": []
+        },
+        {
+          "id": "three_quls",
+          "title": "The final three surahs of the Quran",
+          "timeSlots": []
+        },
+        {
+          "id": "last_two_ayahs_baqarah",
+          "title": "The final two verses of Surah al-Baqarah",
+          "timeSlots": []
+        },
+        {
+          "id": "daily_essential_duas",
+          "title": "Essential daily duas",
+          "timeSlots": []
+        },
+        {
+          "id": "general_world_hereafter_good",
+          "title": "Good in this world and the Hereafter",
+          "timeSlots": []
+        },
+        {
+          "id": "ask_for_paradise",
+          "title": "Asking for Paradise and refuge from the Fire",
+          "timeSlots": []
+        },
+        {
+          "id": "religion_world_hereafter",
+          "title": "Rectifying religion, life and final return",
+          "timeSlots": []
+        },
+        {
+          "id": "good_ending",
+          "title": "Asking for a good ending",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "after_prayer",
+      "emoji": "🤲",
+      "title": "After prayer",
+      "items": [
+        {
+          "id": "after_prayer_istighfar",
+          "title": "Seeking forgiveness three times after prayer",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tahlil_no_preventer",
+          "title": "Tawhid and acknowledgment of Allah’s dominion after prayer",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tahlil_full_praise",
+          "title": "Complete tawhid remembrance after prayer",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tasbih_33_33_34",
+          "title": "Post-prayer tasbih: 33, 33 and 34",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_tasbih_complete_100",
+          "title": "Post-prayer tasbih completed to one hundred",
+          "timeSlots": []
+        },
+        {
+          "id": "ayat_al_kursi_after_prayer",
+          "title": "Ayat al-Kursi after an obligatory prayer",
+          "timeSlots": []
+        },
+        {
+          "id": "protective_surahs_after_prayer",
+          "title": "Protective surahs after an obligatory prayer",
+          "timeSlots": []
+        },
+        {
+          "id": "after_prayer_refuge_disbelief_poverty_grave",
+          "title": "Refuge from disbelief, poverty and the punishment of the grave",
+          "timeSlots": []
+        },
+        {
+          "id": "fajr_tahlil_ten",
+          "title": "Tenfold tahlil after Fajr",
+          "timeSlots": []
+        },
+        {
+          "id": "maghrib_tahlil_ten",
+          "title": "Tenfold tahlil after Maghrib",
+          "timeSlots": []
+        },
+        {
+          "id": "fajr_beneficial_knowledge_provision_deeds",
+          "title": "Beneficial knowledge, good provision and accepted deeds",
+          "timeSlots": []
+        },
+        {
+          "id": "istighfar_3",
+          "title": "Istighfar (3 times)",
+          "timeSlots": []
+        },
+        {
+          "id": "allahumma_antas_salam",
+          "title": "O Allah, You are Peace",
+          "timeSlots": []
+        },
+        {
+          "id": "subhanallah_33",
+          "title": "SubhanAllah (33)",
+          "timeSlots": []
+        },
+        {
+          "id": "alhamdulillah_33",
+          "title": "Alhamdulillah (33)",
+          "timeSlots": []
+        },
+        {
+          "id": "allahu_akbar_34",
+          "title": "Allahu Akbar (34)",
+          "timeSlots": []
+        },
+        {
+          "id": "la_ilaha_illallah_wahdahu",
+          "title": "None has the right to be worshipped but Allah",
+          "timeSlots": []
+        },
+        {
+          "id": "help_in_worship",
+          "title": "Help in remembrance and worship",
+          "timeSlots": []
+        },
+        {
+          "id": "forgiveness_in_prayer",
+          "title": "Admitting sin and asking forgiveness",
+          "timeSlots": []
+        },
+        {
+          "id": "other_after_prayer_adhkar",
+          "title": "Other adhkar after prayer",
+          "timeSlots": []
+        },
+        {
+          "id": "accept_our_deeds",
+          "title": "Asking Allah to accept worship",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "faith_steadfastness",
+      "emoji": "🕋",
+      "title": "Faith and steadfastness",
+      "items": [
+        {
+          "id": "fear_of_shirk",
+          "title": "Refuge from known and hidden shirk",
+          "timeSlots": []
+        },
+        {
+          "id": "guidance_piety_chastity",
+          "title": "Guidance, piety and contentment",
+          "timeSlots": []
+        },
+        {
+          "id": "purification_of_soul",
+          "title": "Purification of the soul",
+          "timeSlots": []
+        },
+        {
+          "id": "steadfast_heart",
+          "title": "Steadfastness of the heart in religion",
+          "timeSlots": []
+        },
+        {
+          "id": "ask_for_allahs_love",
+          "title": "Asking for Allah’s love",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "character_heart",
+      "emoji": "💚",
+      "title": "Character and the heart",
+      "items": [
+        {
+          "id": "evil_character_actions_desires",
+          "title": "Refuge from evil character, deeds and desires",
+          "timeSlots": []
+        },
+        {
+          "id": "evil_senses_heart_desire",
+          "title": "Refuge from the evil of hearing, sight, tongue and heart",
+          "timeSlots": []
+        },
+        {
+          "id": "hunger_and_treachery",
+          "title": "Refuge from hunger and treachery",
+          "timeSlots": []
+        },
+        {
+          "id": "evil_of_deeds",
+          "title": "Refuge from the evil of past and future deeds",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "before_sleep",
+      "emoji": "🌙",
+      "title": "Before sleep",
+      "items": [
+        {
+          "id": "before_sleep_dua",
+          "title": "Du'a before sleep",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "sleep_ayat_al_kursi",
+          "title": "Ayat al-Kursi before sleep",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "sleep_three_quls",
+          "title": "The final three surahs before sleep",
+          "timeSlots": []
+        },
+        {
+          "id": "sleep_last_ayahs_baqarah",
+          "title": "The final verses of al-Baqarah before sleep",
+          "timeSlots": []
+        },
+        {
+          "id": "waking_at_night_dua",
+          "title": "Supplication upon waking during the night",
+          "timeSlots": []
+        },
+        {
+          "id": "before_sleep",
+          "title": "Before sleeping",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "sleep_surrender",
+          "title": "Entrusting oneself to Allah before sleep",
+          "timeSlots": [
+            "night"
+          ]
+        },
+        {
+          "id": "after_bad_dream",
+          "title": "After a bad dream",
+          "timeSlots": [
+            "night"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after_waking",
+      "emoji": "☀",
+      "title": "After waking",
+      "items": [
+        {
+          "id": "after_sleep_dua",
+          "title": "Supplication after waking",
+          "timeSlots": [
+            "after_waking"
+          ]
+        },
+        {
+          "id": "gratitude_new_life",
+          "title": "Gratitude for renewed life",
+          "timeSlots": []
+        },
+        {
+          "id": "after_waking_adhkar",
+          "title": "Adhkar after waking",
+          "timeSlots": []
+        },
+        {
+          "id": "waking_up",
+          "title": "Upon waking",
+          "timeSlots": [
+            "after_waking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prayer_mosque",
+      "emoji": "🕌",
+      "title": "Prayer and mosque",
+      "items": [
+        {
+          "id": "after_wudu",
+          "title": "After ablution",
+          "timeSlots": []
+        },
+        {
+          "id": "entering_mosque",
+          "title": "Upon entering the mosque",
+          "timeSlots": []
+        },
+        {
+          "id": "leaving_mosque",
+          "title": "Upon leaving the mosque",
+          "timeSlots": []
+        },
+        {
+          "id": "adhan_response",
+          "title": "Response to the muadhin",
+          "timeSlots": []
+        },
+        {
+          "id": "after_adhan",
+          "title": "After the adhan",
+          "timeSlots": []
+        },
+        {
+          "id": "between_adhan_iqamah",
+          "title": "Between the adhan and iqamah",
+          "timeSlots": []
+        },
+        {
+          "id": "iqamah_started",
+          "title": "When the iqamah begins",
+          "timeSlots": []
+        },
+        {
+          "id": "straighten_rows",
+          "title": "Straightening the rows",
+          "timeSlots": []
+        },
+        {
+          "id": "opening_takbir",
+          "title": "Opening takbir of prayer",
+          "timeSlots": []
+        },
+        {
+          "id": "opening_supplication",
+          "title": "Opening supplication of prayer",
+          "timeSlots": []
+        },
+        {
+          "id": "before_wudu",
+          "title": "Before wudu",
+          "timeSlots": []
+        },
+        {
+          "id": "going_to_prayer",
+          "title": "When going out for prayer",
+          "timeSlots": []
+        },
+        {
+          "id": "during_adhan",
+          "title": "While hearing the Adhan",
+          "timeSlots": []
+        },
+        {
+          "id": "prayer_opening_praise",
+          "title": "Opening supplication of prayer",
+          "timeSlots": []
+        },
+        {
+          "id": "prayer_opening_purification",
+          "title": "Opening supplication for purification from sins",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_basic_glorification",
+          "title": "Basic remembrance in bowing",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_forgiveness",
+          "title": "Glorification and forgiveness in bowing and prostration",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_holy_lord",
+          "title": "The Most Holy Lord of the angels and the Spirit",
+          "timeSlots": []
+        },
+        {
+          "id": "rising_from_ruku",
+          "title": "When rising from bowing",
+          "timeSlots": []
+        },
+        {
+          "id": "standing_abundant_praise",
+          "title": "Abundant praise after bowing",
+          "timeSlots": []
+        },
+        {
+          "id": "sujud_basic_glorification",
+          "title": "Basic remembrance in prostration",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_forgiveness",
+          "title": "Glorification and forgiveness in bowing and prostration",
+          "timeSlots": []
+        },
+        {
+          "id": "ruku_sujud_holy_lord",
+          "title": "The Most Holy Lord of the angels and the Spirit",
+          "timeSlots": []
+        },
+        {
+          "id": "sujud_complete_forgiveness",
+          "title": "Comprehensive forgiveness in prostration",
+          "timeSlots": []
+        },
+        {
+          "id": "between_prostrations_full",
+          "title": "Supplication between the two prostrations",
+          "timeSlots": []
+        },
+        {
+          "id": "tashahhud_ibn_masud",
+          "title": "Tashahhud of Ibn Mas‘ud",
+          "timeSlots": []
+        },
+        {
+          "id": "salawat_ibrahimiyya",
+          "title": "Ibrahimic salawat",
+          "timeSlots": []
+        },
+        {
+          "id": "salawat_abu_humayd",
+          "title": "Salawat narrated by Abu Humayd",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_sin_and_debt",
+          "title": "Refuge from sin and overwhelming debt",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_tawhid_forgiveness",
+          "title": "Forgiveness through affirmation of divine oneness",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_greatest_name",
+          "title": "Supplication through Allah’s greatest name",
+          "timeSlots": []
+        },
+        {
+          "id": "before_salam_mannan_paradise",
+          "title": "Asking for Paradise through Allah’s names",
+          "timeSlots": []
+        },
+        {
+          "id": "witr_qunut_hasan",
+          "title": "Witr qunut narrated by Al-Hasan",
+          "timeSlots": []
+        },
+        {
+          "id": "witr_qunut_hanafi",
+          "title": "Witr qunut used in the Hanafi school",
+          "timeSlots": []
+        },
+        {
+          "id": "after_witr_subhanal_malikil_quddus",
+          "title": "After completing Witr",
+          "timeSlots": []
+        },
+        {
+          "id": "four_trials_after_tashahhud",
+          "title": "Refuge from four major trials",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "food_drink",
+      "emoji": "🍽",
+      "title": "Food and drink",
+      "items": [
+        {
+          "id": "before_eating",
+          "title": "Before eating",
+          "timeSlots": []
+        },
+        {
+          "id": "after_eating_provision",
+          "title": "After eating: gratitude for the provision",
+          "timeSlots": []
+        },
+        {
+          "id": "after_eating_abundant_praise",
+          "title": "After eating: abundant and blessed praise",
+          "timeSlots": []
+        },
+        {
+          "id": "after_drinking",
+          "title": "After drinking",
+          "timeSlots": []
+        },
+        {
+          "id": "after_eating",
+          "title": "After eating",
+          "timeSlots": []
+        },
+        {
+          "id": "forgot_bismillah",
+          "title": "If Bismillah was forgotten",
+          "timeSlots": []
+        },
+        {
+          "id": "breaking_fast",
+          "title": "When breaking the fast",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_guests",
+          "title": "A guest’s supplication for the hosts",
+          "timeSlots": []
+        },
+        {
+          "id": "after_meal_treat",
+          "title": "For one who provided food and drink",
+          "timeSlots": []
+        },
+        {
+          "id": "iftar_at_host",
+          "title": "Supplication for hosts after a meal",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "daily_purity",
+      "emoji": "🚿",
+      "title": "Daily life and purity",
+      "items": [
+        {
+          "id": "entering_toilet",
+          "title": "Before entering the toilet",
+          "timeSlots": []
+        },
+        {
+          "id": "leaving_toilet",
+          "title": "After leaving the toilet",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "daily_etiquette",
+      "emoji": "🤝",
+      "title": "Daily etiquette",
+      "items": [
+        {
+          "id": "sneezing_etiquette",
+          "title": "What to say when sneezing",
+          "timeSlots": []
+        },
+        {
+          "id": "anger_refuge",
+          "title": "When angry",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "communication_gatherings",
+      "emoji": "💬",
+      "title": "Communication and gatherings",
+      "items": [
+        {
+          "id": "gathering_expiation",
+          "title": "Expiation for a gathering",
+          "timeSlots": []
+        },
+        {
+          "id": "love_for_allah_response",
+          "title": "Reply to one who loves you for Allah",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "daily_states",
+      "emoji": "🌿",
+      "title": "Everyday situations",
+      "items": [
+        {
+          "id": "hearing_rooster",
+          "title": "Upon hearing a rooster crow",
+          "timeSlots": []
+        },
+        {
+          "id": "hearing_donkey",
+          "title": "Upon hearing a donkey bray",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "emoji": "👕",
+      "title": "Clothing",
+      "items": [
+        {
+          "id": "new_clothes",
+          "title": "When wearing new clothes",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_for_new_clothes",
+          "title": "Supplication for someone wearing new clothes",
+          "timeSlots": []
+        },
+        {
+          "id": "wearing_clothes",
+          "title": "When putting on clothes",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "home_travel",
+      "emoji": "🚶",
+      "title": "Home and travel",
+      "items": [
+        {
+          "id": "leaving_home",
+          "title": "Upon leaving the home",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "entering_home",
+          "title": "Upon entering the home",
+          "timeSlots": []
+        },
+        {
+          "id": "before_travel",
+          "title": "Before travelling",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "travel_dua",
+          "title": "Supplication for travel",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "return_from_travel",
+          "title": "Upon returning from travel",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "stopping_place",
+          "title": "When stopping at a place",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "entering_town",
+          "title": "Upon entering a town or village",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "travel_uphill_downhill",
+          "title": "When ascending and descending during travel",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "traveler_dua",
+          "title": "Supplication of the traveller",
+          "timeSlots": [
+            "travel"
+          ]
+        },
+        {
+          "id": "returning_home",
+          "title": "When returning home",
+          "timeSlots": []
+        },
+        {
+          "id": "new_home",
+          "title": "When settling in a new place",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "emoji": "👨‍👩‍👧",
+      "title": "Family",
+      "items": [
+        {
+          "id": "newlywed_blessing",
+          "title": "Blessing for newlyweds",
+          "timeSlots": []
+        },
+        {
+          "id": "spouse_goodness_and_protection",
+          "title": "Asking for the goodness of one’s spouse",
+          "timeSlots": []
+        },
+        {
+          "id": "before_intimacy",
+          "title": "Before marital intimacy",
+          "timeSlots": []
+        },
+        {
+          "id": "family_comfort_and_leadership",
+          "title": "A righteous family and leadership for the mindful",
+          "timeSlots": []
+        },
+        {
+          "id": "prayer_for_self_and_offspring",
+          "title": "Steadfastness in prayer for oneself and descendants",
+          "timeSlots": []
+        },
+        {
+          "id": "gratitude_and_offspring_righteousness",
+          "title": "Gratitude to Allah and righteousness of descendants",
+          "timeSlots": []
+        },
+        {
+          "id": "submission_and_righteous_descendants",
+          "title": "Submission to Allah and righteous descendants",
+          "timeSlots": []
+        },
+        {
+          "id": "righteous_offspring_zakariyya",
+          "title": "Zakariyya’s prayer for righteous offspring",
+          "timeSlots": []
+        },
+        {
+          "id": "not_left_childless",
+          "title": "Asking not to be left without offspring",
+          "timeSlots": []
+        },
+        {
+          "id": "righteous_child_ibrahim",
+          "title": "Ibrahim’s prayer for a righteous child",
+          "timeSlots": []
+        },
+        {
+          "id": "children_protection_ibrahim",
+          "title": "Protecting children with Allah’s perfect words",
+          "timeSlots": []
+        },
+        {
+          "id": "for_parents",
+          "title": "For parents",
+          "timeSlots": []
+        },
+        {
+          "id": "for_children",
+          "title": "For children",
+          "timeSlots": []
+        },
+        {
+          "id": "for_spouse",
+          "title": "For spouse",
+          "timeSlots": []
+        },
+        {
+          "id": "newborn",
+          "title": "At the birth of a child",
+          "timeSlots": []
+        },
+        {
+          "id": "for_family",
+          "title": "For the family",
+          "timeSlots": []
+        },
+        {
+          "id": "for_relatives",
+          "title": "For relatives",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "work_study",
+      "emoji": "💼",
+      "title": "Work and study",
+      "items": [
+        {
+          "id": "increase_in_knowledge",
+          "title": "Asking for an increase in knowledge",
+          "timeSlots": []
+        },
+        {
+          "id": "fajr_beneficial_knowledge_provision_deeds",
+          "title": "Beneficial knowledge, good provision and accepted deeds",
+          "timeSlots": []
+        },
+        {
+          "id": "refuge_from_useless_knowledge_four",
+          "title": "Refuge from four spiritual harms",
+          "timeSlots": []
+        },
+        {
+          "id": "wisdom_and_righteous_company",
+          "title": "Wisdom and joining the righteous",
+          "timeSlots": []
+        },
+        {
+          "id": "musa_ease_and_eloquence",
+          "title": "Ease in one’s task and clarity of speech",
+          "timeSlots": []
+        },
+        {
+          "id": "truthful_entrance_and_exit",
+          "title": "A truthful entrance, truthful exit and support",
+          "timeSlots": []
+        },
+        {
+          "id": "make_difficulty_easy",
+          "title": "Making difficulty easy",
+          "timeSlots": []
+        },
+        {
+          "id": "before_work",
+          "title": "Before work",
+          "timeSlots": []
+        },
+        {
+          "id": "before_exam",
+          "title": "Before an exam",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbi_zidni_ilma",
+          "title": "Asking for knowledge",
+          "timeSlots": []
+        },
+        {
+          "id": "useful_knowledge",
+          "title": "Useful knowledge",
+          "timeSlots": []
+        },
+        {
+          "id": "refuge_from_useless_knowledge",
+          "title": "Refuge from useless knowledge",
+          "timeSlots": []
+        },
+        {
+          "id": "halal_rizq_work",
+          "title": "Halal provision",
+          "timeSlots": []
+        },
+        {
+          "id": "ease_in_affairs",
+          "title": "Asking for ease in one’s affairs",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "illness_healing",
+      "emoji": "🩺",
+      "title": "Illness and healing",
+      "items": [
+        {
+          "id": "ayyub_affliction_mercy",
+          "title": "Ayyub’s supplication during affliction",
+          "timeSlots": []
+        },
+        {
+          "id": "calamity_dua",
+          "title": "During calamity or loss",
+          "timeSlots": []
+        },
+        {
+          "id": "healing_lord_of_mankind",
+          "title": "Healing from the Lord of mankind",
+          "timeSlots": []
+        },
+        {
+          "id": "ruqyah_in_name_of_allah",
+          "title": "Ruqyah in the Name of Allah",
+          "timeSlots": []
+        },
+        {
+          "id": "body_pain_three_and_seven",
+          "title": "Supplication for pain in the body",
+          "timeSlots": []
+        },
+        {
+          "id": "visit_sick_healing_seven",
+          "title": "Sevenfold supplication when visiting the sick",
+          "timeSlots": []
+        },
+        {
+          "id": "visit_sick_no_harm_purification",
+          "title": "Comforting the sick with hope of purification",
+          "timeSlots": []
+        },
+        {
+          "id": "healing_with_soil_and_saliva",
+          "title": "The transmitted ruqyah involving earth",
+          "timeSlots": []
+        },
+        {
+          "id": "refuge_from_severe_diseases",
+          "title": "Refuge from severe diseases",
+          "timeSlots": []
+        },
+        {
+          "id": "fever_cooling_supplication",
+          "title": "Turning to Allah during fever",
+          "timeSlots": []
+        },
+        {
+          "id": "pain_in_body",
+          "title": "When experiencing bodily pain",
+          "timeSlots": []
+        },
+        {
+          "id": "healing_sick",
+          "title": "Supplication for healing the sick",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_sick_seven_times",
+          "title": "Sevenfold supplication for the sick",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_sick_encouragement",
+          "title": "Words of encouragement for the sick",
+          "timeSlots": []
+        },
+        {
+          "id": "ruqyah_for_illness",
+          "title": "Ruqyah for illness and the evil eye",
+          "timeSlots": []
+        }
+      ],
+      "disclaimer": "Duas and permissible ruqyah are forms of worship and turning to Allah. They do not replace medical examination, do not cancel prescribed treatment, and are not a reason to delay urgent care."
+    },
+    {
+      "id": "funeral_janaza",
+      "emoji": "🕯",
+      "title": "Funeral and janazah",
+      "items": [
+        {
+          "id": "dying_person_shahada",
+          "title": "Prompting the dying person with the testimony of faith",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_living_and_dead",
+          "title": "General supplication in the funeral prayer",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_deceased_full",
+          "title": "Comprehensive supplication for the deceased",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_deceased_protection",
+          "title": "Supplication for the protection of the deceased",
+          "timeSlots": []
+        },
+        {
+          "id": "funeral_child_supplication",
+          "title": "Funeral supplication for a child",
+          "timeSlots": []
+        },
+        {
+          "id": "placing_deceased_in_grave",
+          "title": "When placing the deceased in the grave",
+          "timeSlots": []
+        },
+        {
+          "id": "after_burial_steadfastness",
+          "title": "Asking forgiveness and steadfastness after burial",
+          "timeSlots": []
+        },
+        {
+          "id": "visiting_graves",
+          "title": "Supplication when visiting graves",
+          "timeSlots": []
+        },
+        {
+          "id": "prophetic_condolence",
+          "title": "Prophetic words of condolence",
+          "timeSlots": []
+        },
+        {
+          "id": "general_condolence_prayer",
+          "title": "A concise condolence supplication",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "trials",
+      "emoji": "❤️",
+      "title": "Trials",
+      "items": [
+        {
+          "id": "distress_dua",
+          "title": "During severe distress",
+          "timeSlots": []
+        },
+        {
+          "id": "anxiety_and_debt",
+          "title": "From anxiety, weakness and debt",
+          "timeSlots": []
+        },
+        {
+          "id": "calamity_dua",
+          "title": "Reward during affliction and a better replacement",
+          "timeSlots": []
+        },
+        {
+          "id": "condolence_words",
+          "title": "Words of condolence",
+          "timeSlots": []
+        },
+        {
+          "id": "anxiety",
+          "title": "During anxiety",
+          "timeSlots": []
+        },
+        {
+          "id": "grief",
+          "title": "During grief",
+          "timeSlots": []
+        },
+        {
+          "id": "fear",
+          "title": "During fear",
+          "timeSlots": []
+        },
+        {
+          "id": "illness",
+          "title": "During illness",
+          "timeSlots": []
+        },
+        {
+          "id": "distress",
+          "title": "During severe distress",
+          "timeSlots": []
+        },
+        {
+          "id": "poverty",
+          "title": "During poverty and need",
+          "timeSlots": []
+        },
+        {
+          "id": "debts",
+          "title": "During debt",
+          "timeSlots": []
+        },
+        {
+          "id": "misfortune",
+          "title": "During misfortune",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "emoji": "🌧",
+      "title": "Natural events",
+      "items": [
+        {
+          "id": "during_rain",
+          "title": "During rain",
+          "timeSlots": []
+        },
+        {
+          "id": "when_raining",
+          "title": "When it rains",
+          "timeSlots": []
+        },
+        {
+          "id": "after_rain",
+          "title": "After rainfall",
+          "timeSlots": []
+        },
+        {
+          "id": "strong_wind",
+          "title": "During strong wind",
+          "timeSlots": []
+        },
+        {
+          "id": "thunder_lightning",
+          "title": "During thunder and lightning",
+          "timeSlots": []
+        },
+        {
+          "id": "new_moon",
+          "title": "Upon sighting the new moon",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "protection",
+      "emoji": "🛡",
+      "title": "Protection",
+      "items": [
+        {
+          "id": "from_shaytan",
+          "title": "Protection from Satan",
+          "timeSlots": []
+        },
+        {
+          "id": "from_evil_eye",
+          "title": "Protection from the evil eye",
+          "timeSlots": []
+        },
+        {
+          "id": "from_sorcery",
+          "title": "Protection from sorcery",
+          "timeSlots": []
+        },
+        {
+          "id": "from_harm",
+          "title": "Protection from harm",
+          "timeSlots": []
+        },
+        {
+          "id": "protect_children",
+          "title": "Protection of children",
+          "timeSlots": []
+        },
+        {
+          "id": "protect_property",
+          "title": "Protection of property",
+          "timeSlots": []
+        },
+        {
+          "id": "loss_of_blessings",
+          "title": "Refuge from the loss of blessings and well-being",
+          "timeSlots": []
+        },
+        {
+          "id": "severe_trials_bad_fate",
+          "title": "Refuge from severe trials and an evil outcome",
+          "timeSlots": []
+        },
+        {
+          "id": "laziness_old_age_dajjal_grave",
+          "title": "From laziness, senility and major trials",
+          "timeSlots": []
+        },
+        {
+          "id": "debt_enemy_rejoicing",
+          "title": "From overwhelming debt and enemy rejoicing",
+          "timeSlots": []
+        },
+        {
+          "id": "four_trials_after_tashahhud",
+          "title": "Refuge from four major trials",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "repentance",
+      "emoji": "🤲",
+      "title": "Repentance",
+      "items": [
+        {
+          "id": "istighfar",
+          "title": "Seeking forgiveness",
+          "timeSlots": []
+        },
+        {
+          "id": "yunus_dua",
+          "title": "Du'a of Prophet Yunus",
+          "timeSlots": []
+        },
+        {
+          "id": "forgiveness_sins",
+          "title": "Asking forgiveness for sins",
+          "timeSlots": []
+        },
+        {
+          "id": "repentance_after_mistake",
+          "title": "Repentance after a mistake",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "rizq",
+      "emoji": "💰",
+      "title": "Provision and blessings",
+      "items": [
+        {
+          "id": "need_for_allah_goodness",
+          "title": "Acknowledging one’s need for Allah’s goodness",
+          "timeSlots": []
+        },
+        {
+          "id": "lawful_sufficiency_and_grace",
+          "title": "Sufficiency through the lawful and independence from the unlawful",
+          "timeSlots": []
+        },
+        {
+          "id": "halal_rizq",
+          "title": "Asking for lawful provision",
+          "timeSlots": []
+        },
+        {
+          "id": "barakah",
+          "title": "Asking for blessing",
+          "timeSlots": []
+        },
+        {
+          "id": "ease_debts",
+          "title": "Asking for ease in repaying debt",
+          "timeSlots": []
+        },
+        {
+          "id": "success_trade",
+          "title": "Asking for success in trade",
+          "timeSlots": []
+        },
+        {
+          "id": "blessing_work",
+          "title": "Asking for blessing in work",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "quranic_duas",
+      "emoji": "📖",
+      "title": "Duas from the Qur'an",
+      "items": [
+        {
+          "id": "parents_mercy",
+          "title": "Asking mercy for one’s parents",
+          "timeSlots": []
+        },
+        {
+          "id": "parents_and_believers_forgiveness",
+          "title": "Forgiveness for oneself, parents and believers",
+          "timeSlots": []
+        },
+        {
+          "id": "noah_parents_home_believers",
+          "title": "Nuh’s prayer for parents and believers",
+          "timeSlots": []
+        },
+        {
+          "id": "noah_help_against_denial",
+          "title": "Nuh’s prayer for help against denial",
+          "timeSlots": []
+        },
+        {
+          "id": "noah_blessed_landing",
+          "title": "Nuh’s prayer for a blessed landing",
+          "timeSlots": []
+        },
+        {
+          "id": "solomon_gratitude_parents",
+          "title": "Gratitude for favors upon oneself and one’s parents",
+          "timeSlots": []
+        },
+        {
+          "id": "believers_no_rancor",
+          "title": "Forgiveness for believers and purification of the heart",
+          "timeSlots": []
+        },
+        {
+          "id": "hearts_not_deviate",
+          "title": "Keeping the heart firm after guidance",
+          "timeSlots": []
+        },
+        {
+          "id": "believers_forgiveness_mercy",
+          "title": "Faith, forgiveness and mercy",
+          "timeSlots": []
+        },
+        {
+          "id": "steadfastness_and_victory",
+          "title": "Forgiveness, steadfastness and support",
+          "timeSlots": []
+        },
+        {
+          "id": "reconcile_hearts_and_peace",
+          "title": "Reconciling hearts and the paths of peace",
+          "timeSlots": []
+        },
+        {
+          "id": "guidance_piety_chastity_contentment",
+          "title": "Guidance, piety, chastity and contentment",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_atina",
+          "title": "“Our Lord, grant us good”",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_ghfir_lana",
+          "title": "“Our Lord, forgive us”",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbi_zidni_ilma_quran",
+          "title": "Quranic supplication for increased knowledge",
+          "timeSlots": []
+        },
+        {
+          "id": "prophet_refuge_from_devils",
+          "title": "Refuge from devils’ incitements",
+          "timeSlots": []
+        },
+        {
+          "id": "prophet_judge_with_truth",
+          "title": "Judge with truth",
+          "timeSlots": []
+        },
+        {
+          "id": "isa_table_spread",
+          "title": "Table spread from heaven",
+          "timeSlots": []
+        },
+        {
+          "id": "isa_servants_forgiveness",
+          "title": "Forgiveness for Your servants",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbighfir_li",
+          "title": "“My Lord, forgive and have mercy”",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbishrahli_sadri",
+          "title": "“My Lord, expand my chest”",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbi_inni_lima_anzalta",
+          "title": "“My Lord, I am in need of whatever good You send”",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_la_tuzigh",
+          "title": "“Our Lord, do not let our hearts deviate”",
+          "timeSlots": []
+        },
+        {
+          "id": "rabbana_hablana",
+          "title": "“Our Lord, grant us comfort through our spouses and children”",
+          "timeSlots": []
+        },
+        {
+          "id": "other_quranic_duas",
+          "title": "Other Quranic supplications",
+          "timeSlots": []
+        }
+      ]
+    },
+    {
+      "id": "prophets_duas",
+      "emoji": "👤",
+      "title": "Duas of the prophets",
+      "items": [
+        {
+          "id": "dua_adam",
+          "title": "Supplication of Adam عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_nuh",
+          "title": "Supplication of Noah عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_ibrahim",
+          "title": "Supplications of Abraham عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_musa",
+          "title": "Supplications of Moses عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_yunus",
+          "title": "Supplication of Jonah عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_ayyub",
+          "title": "Supplication of Job عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_zakariya",
+          "title": "Supplications of Zechariah عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_isa",
+          "title": "Supplications of Jesus عليه السلام",
+          "timeSlots": []
+        },
+        {
+          "id": "dua_muhammad",
+          "title": "Supplications of Prophet Muhammad ﷺ",
+          "timeSlots": []
+        }
+      ]
+    }
+  ]
+}

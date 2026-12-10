@@ -1,0 +1,14 @@
+{
+  "id": "gathering_expiation",
+  "status": "available",
+  "source": "Hadith, Abu Dawud, no. 4859; hasan sahih",
+  "notes": "Recite before concluding and leaving a gathering, conversation, lesson or meeting.",
+  "entries": [
+    {
+      "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
+      "transliteration": "Subhanaka Allahumma wa bihamdik. Ash-hadu an la ilaha illa anta. Astaghfiruka wa atubu ilayk.",
+      "translation": "Glory and praise are Yours, O Allah. I bear witness that none has the right to be worshipped except You. I seek Your forgiveness and repent to You."
+    }
+  ],
+  "repeat": 1
+}

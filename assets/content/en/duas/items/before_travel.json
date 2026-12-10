@@ -1,0 +1,10 @@
+{
+  "id": "before_travel",
+  "type": "collection",
+  "status": "available",
+  "item_ids": [
+    "leaving_home",
+    "travel_dua"
+  ],
+  "notes": "A collection of established supplications for leaving home and beginning a journey. Every card retains its own wording, source and repetition count."
+}

@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_tawbah",
+  "title": "Tavba ibodat sifatida",
+  "subtitle": "Tavba gunohni tark etish, pushaymonlik va qaytmaslik azmi bilan Allohga qaytishdir. Inson haqqi buzilgan bo‘lsa, uni tiklash ham zarur. Alloh chin tavbani buyurdi (Tahrim, 66:8) va rahmatidan noumid bo‘lishni man etdi (Zumar, 39:53).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_tawbah_1",
+      "type": "introduction",
+      "text": "Tavba gunohni tark etish, pushaymonlik va qaytmaslik azmi bilan Allohga qaytishdir. Inson haqqi buzilgan bo‘lsa, uni tiklash ham zarur. Alloh chin tavbani buyurdi (Tahrim, 66:8) va rahmatidan noumid bo‘lishni man etdi (Zumar, 39:53)."
+    },
+    {
+      "id": "worship_tawbah_2",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ Alloh bandaning tavbasidan nihoyatda mamnun bo‘lishini bildirganlar (Sahih Muslim, №2747). Zo‘ravonlik, qarz va davomli zararda huquqlar olim va mutaxassis maslahati bilan tiklanadi."
+    }
+  ]
+}

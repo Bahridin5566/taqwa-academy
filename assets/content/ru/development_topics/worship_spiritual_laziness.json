@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_spiritual_laziness",
+  "title": "Как бороться с духовной ленью",
+  "subtitle": "Спад энергии может быть следствием беспорядка, греха, чрезмерной нагрузки, болезни, депрессии или отсутствия понятного распорядка. Нельзя автоматически называть конкретного уставшего человека лицемером. Коран описывает порицаемую лень лицемеров в намазе (Ан-Ниса, 4:142), но применение этого описания к личности требует знания и справедливости.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_spiritual_laziness_1",
+      "type": "introduction",
+      "text": "Спад энергии может быть следствием беспорядка, греха, чрезмерной нагрузки, болезни, депрессии или отсутствия понятного распорядка. Нельзя автоматически называть конкретного уставшего человека лицемером. Коран описывает порицаемую лень лицемеров в намазе (Ан-Ниса, 4:142), но применение этого описания к личности требует знания и справедливости."
+    },
+    {
+      "id": "worship_spiritual_laziness_2",
+      "type": "hadithEvidence",
+      "text": "Пророк ﷺ просил защиты у Аллаха от бессилия и лени (Сахих аль-Бухари, №6369). Он учил брать посильные дела и сохранять постоянство. Начните с обязательного, сна и здоровья; уберите один повторяющийся отвлекающий фактор; свяжите поклонение с устойчивым временем; возвращайтесь после пропуска немедленно, без обещания «начать идеально»."
+    },
+    {
+      "id": "worship_spiritual_laziness_3",
+      "type": "mainText",
+      "text": "Если усталость сопровождается длительной подавленностью, утратой интереса, нарушением сна или мыслями о причинении вреда, необходима профессиональная помощь. Дуа и лечение дополняют друг друга."
+    }
+  ]
+}

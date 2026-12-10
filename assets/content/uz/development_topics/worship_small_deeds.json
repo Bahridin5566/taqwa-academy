@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_small_deeds",
+  "title": "Kichik yaxshi amallarda davomiylik",
+  "subtitle": "Davomiylik — kamdan-kam kuchli boshlanish va uzun uzilishlarsiz, qo‘ldan keladigan yaxshilikni saqlashdir. Kichik amal farzning o‘rnini bosmaydi, ammo muntazam qo‘shimcha ibodat qalb va kun tartibini tarbiyalaydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_small_deeds_1",
+      "type": "introduction",
+      "text": "Davomiylik — kamdan-kam kuchli boshlanish va uzun uzilishlarsiz, qo‘ldan keladigan yaxshilikni saqlashdir. Kichik amal farzning o‘rnini bosmaydi, ammo muntazam qo‘shimcha ibodat qalb va kun tartibini tarbiyalaydi."
+    },
+    {
+      "id": "worship_small_deeds_2",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ Allohga eng sevimli amallar oz bo‘lsa ham davomli ekanini aytganlar (Sahih al-Buxoriy, №6464; Sahih Muslim, №783). Avval majburiy amallar saqlanadi, keyin haqiqatan bajariladigan bitta kichik amal tanlanadi. Uzilishdan so‘ng eng yaqin kichik qadam bilan qaytiladi."
+    }
+  ]
+}

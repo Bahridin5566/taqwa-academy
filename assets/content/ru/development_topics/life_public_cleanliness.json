@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_public_cleanliness",
+  "title": "Чистота общественных мест",
+  "subtitle": "Чистота общественных мест делает жизнь безопаснее и удобнее, укрепляет взаимное уважение и помогает сохранять порядок в обществе.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_public_cleanliness_1",
+      "type": "section",
+      "title": "Чистота общественных мест"
+    },
+    {
+      "id": "life_public_cleanliness_2",
+      "type": "mainText",
+      "text": "Некоторые считают, что чистота общественных мест — забота коммунальных служб, а не каждого человека. Другие соблюдают чистоту дома, но оставляют мусор на улице, портят общее имущество или не задумываются о неудобствах для окружающих. Ислам учит, что забота о чистоте и устранение вреда являются проявлением веры и уважения к людям."
+    },
+    {
+      "id": "life_public_cleanliness_3",
+      "type": "mainText",
+      "text": "Решение состоит в том, чтобы не мусорить, не портить общественное имущество, уважать мечети, парки, подъезды, транспорт и другие общие места, а также по возможности устранять то, что причиняет вред людям."
+    },
+    {
+      "id": "life_public_cleanliness_4",
+      "type": "section",
+      "title": "Почему важно изучать эту тему"
+    },
+    {
+      "id": "life_public_cleanliness_5",
+      "type": "introduction",
+      "text": "Чистота общественных мест делает жизнь безопаснее и удобнее, укрепляет взаимное уважение и помогает сохранять порядок в обществе."
+    },
+    {
+      "id": "life_public_cleanliness_6",
+      "type": "section",
+      "title": "Главная мысль"
+    },
+    {
+      "id": "life_public_cleanliness_7",
+      "type": "mainText",
+      "text": "Верующий заботится о чистоте общих мест, не причиняет вреда окружающим и бережно относится к общественному имуществу."
+    },
+    {
+      "id": "life_public_cleanliness_8",
+      "type": "section",
+      "title": "Что говорит Коран"
+    },
+    {
+      "id": "life_public_cleanliness_9",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«...И не творите нечестия на земле после того, как она приведена в порядок.»\nСура «Аль-Араф», 7:56.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_cleanliness_10",
+      "type": "quranEvidence",
+      "text": "Также Аллах сказал:\n«...Помогайте друг другу в благочестии и богобоязненности и не помогайте друг другу в грехе и вражде.»\nСура «Аль-Маида», 5:2.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_cleanliness_11",
+      "type": "quranEvidence",
+      "text": "Также Аллах сказал:\n«Воистину, Аллах любит кающихся и любит очищающихся.»\nСура «Аль-Бакара», 2:222.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_cleanliness_12",
+      "type": "mainText",
+      "text": "Эти аяты побуждают сохранять порядок, сотрудничать в добрых делах и поддерживать чистоту."
+    },
+    {
+      "id": "life_public_cleanliness_13",
+      "type": "section",
+      "title": "Что говорит достоверная Сунна"
+    },
+    {
+      "id": "life_public_cleanliness_14",
+      "type": "hadithEvidence",
+      "text": "Передаётся от Абу Хурайры رضي الله عنه, что Посланник Аллаха ﷺ сказал:\n«Вера включает более семидесяти ответвлений... и удаление вреда с дороги является одной из ветвей веры.»\nСахих аль-Бухари (9); Сахих Муслим (35).",
+      "_closed": true
+    },
+    {
+      "id": "life_public_cleanliness_15",
+      "type": "hadithEvidence",
+      "text": "Передаётся от Абу Зарра رضي الله عنه, что Посланник Аллаха ﷺ сказал:\n«Мне были показаны деяния моей общины... и я увидел, что удаление вреда с дороги относится к числу добрых дел.»\nСахих Муслим (553).",
+      "_closed": true
+    },
+    {
+      "id": "life_public_cleanliness_16",
+      "type": "section",
+      "title": "Как понимали это сахабы"
+    },
+    {
+      "id": "life_public_cleanliness_17",
+      "type": "mainText",
+      "text": "Сахабы Посланника Аллаха ﷺ понимали, что уважение к людям проявляется не только в словах, но и в заботе об общих местах. Они стремились не причинять неудобств окружающим и поддерживать чистоту, считая это частью благого нрава."
+    },
+    {
+      "id": "life_public_cleanliness_18",
+      "type": "section",
+      "title": "Как объясняли учёные"
+    },
+    {
+      "id": "life_public_cleanliness_19",
+      "type": "mainText",
+      "text": "Имам ан-Навави разъяснял, что устранение вреда с дороги относится к достойным делам, за которые человек получает награду. Ибн Хаджар аль-Аскаляни отмечал, что понятие вреда включает всё, что причиняет людям неудобство или опасность. См.: «Шарх Сахих Муслим», комментарий к хадисам №35 и №553; «Фатх аль-Бари», комментарий к хадису №9."
+    },
+    {
+      "id": "life_public_cleanliness_20",
+      "type": "section",
+      "title": "Простое объяснение"
+    },
+    {
+      "id": "life_public_cleanliness_21",
+      "type": "mainText",
+      "text": "Чистота общественных мест начинается с простых поступков: не бросать мусор, не повреждать имущество, соблюдать порядок в мечети, парке, подъезде, транспорте и других местах общего пользования, а также по возможности убрать то, что может причинить вред людям."
+    },
+    {
+      "id": "life_public_cleanliness_22",
+      "type": "section",
+      "title": "Жизненные примеры"
+    },
+    {
+      "id": "life_public_cleanliness_23",
+      "type": "mainText",
+      "text": "Человек поднимает с дороги предмет, который может стать причиной травмы. Семья после отдыха полностью убирает за собой мусор. Посетитель мечети аккуратно пользуется её имуществом. Пассажир не оставляет мусор в общественном транспорте и бережёт общее имущество."
+    },
+    {
+      "id": "life_public_cleanliness_24",
+      "type": "section",
+      "title": "Частые ошибки"
+    },
+    {
+      "id": "life_public_cleanliness_25",
+      "type": "commonMistake",
+      "text": "Мусорить в общественных местах."
+    },
+    {
+      "id": "life_public_cleanliness_26",
+      "type": "commonMistake",
+      "text": "Портить или небрежно использовать общее имущество."
+    },
+    {
+      "id": "life_public_cleanliness_27",
+      "type": "commonMistake",
+      "text": "Думать, что поддержание чистоты — обязанность только других."
+    },
+    {
+      "id": "life_public_cleanliness_28",
+      "type": "commonMistake",
+      "text": "Создавать неудобства или опасность для окружающих."
+    },
+    {
+      "id": "life_public_cleanliness_29",
+      "type": "section",
+      "title": "Проверь себя"
+    },
+    {
+      "id": "life_public_cleanliness_30",
+      "type": "questions",
+      "title": "Проверь себя",
+      "items": []
+    },
+    {
+      "id": "life_public_cleanliness_31",
+      "type": "section",
+      "title": "Оставляю ли я после себя чистоту?"
+    },
+    {
+      "id": "life_public_cleanliness_32",
+      "type": "section",
+      "title": "Бережно ли отношусь к общественному имуществу?"
+    },
+    {
+      "id": "life_public_cleanliness_33",
+      "type": "section",
+      "title": "Стараюсь ли устранить вред, если могу сделать это безопасно?"
+    },
+    {
+      "id": "life_public_cleanliness_34",
+      "type": "section",
+      "title": "Практика недели"
+    },
+    {
+      "id": "life_public_cleanliness_35",
+      "type": "practice",
+      "title": "Практика недели",
+      "items": [
+        "Уберите мусор или устраните безопасное препятствие в месте общего пользования.",
+        "Следите за чистотой в мечети, подъезде, парке или транспорте.",
+        "Напомните близким о важности бережного отношения к общему имуществу добрым словом.",
+        "Не оставляйте после себя мусор ни в одном общественном месте."
+      ]
+    },
+    {
+      "id": "life_public_cleanliness_36",
+      "type": "section",
+      "title": "Краткий итог"
+    },
+    {
+      "id": "life_public_cleanliness_37",
+      "type": "mainText",
+      "text": "Ислам воспитывает уважение к людям через заботу о чистоте и порядке. Верующий не мусорит, не портит общественное имущество, уважает общие места, по возможности устраняет вред с дороги и стремится сделать окружающую среду чище, безопаснее и удобнее для всех."
+    }
+  ]
+}

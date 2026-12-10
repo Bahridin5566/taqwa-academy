@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_istikhara",
+  "title": "Истихора: кай ва чӣ гуна анҷом диҳем",
+  "subtitle": "Истихора аз Аллоҳ хостани интихоби хайр дар кори ҷоизест, ки натиҷааш номаълум аст. Ҷобир رضي الله عنه хабар дод, ки Расули Худо ﷺ ду ракаат ва дуои истихораро таълим медоданд (Саҳеҳ Бухорӣ, №1166).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_istikhara_1",
+      "type": "introduction",
+      "text": "Истихора аз Аллоҳ хостани интихоби хайр дар кори ҷоизест, ки натиҷааш номаълум аст. Ҷобир رضي الله عنه хабар дод, ки Расули Худо ﷺ ду ракаат ва дуои истихораро таълим медоданд (Саҳеҳ Бухорӣ, №1166)."
+    },
+    {
+      "id": "worship_istikhara_2",
+      "type": "mainText",
+      "text": "Аввал ҳаром ва фарз ҷудо, маълумот ҷамъ ва машварат анҷом дода мешавад. Ҷавоб ҳатман хоб, ранг ё аломат нест. Пас аз таҳқиқ ва истихора инсон роҳи ҷоизро интихоб карда, ба Аллоҳ таваккул мекунад. Тафсилот ҳанафӣ санҷида мешавад."
+    }
+  ]
+}

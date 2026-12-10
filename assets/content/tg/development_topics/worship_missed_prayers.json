@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_missed_prayers",
+  "title": "Намозҳои қазошударо чӣ гуна адо кунем",
+  "subtitle": "Расули Худо ﷺ фармуданд, ки шахси фаромӯшкарда ё хобмонда намозро ҳангоми ба ёд овардан адо кунад (Саҳеҳ Бухорӣ, №597; Саҳеҳ Муслим, №684). Тарки қасдӣ гуноҳи вазнин ва сабаби тавбаи фаврӣ аст; тартиби қазоро олими ҳанафӣ муайян мекунад.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_missed_prayers_1",
+      "type": "introduction",
+      "text": "Расули Худо ﷺ фармуданд, ки шахси фаромӯшкарда ё хобмонда намозро ҳангоми ба ёд овардан адо кунад (Саҳеҳ Бухорӣ, №597; Саҳеҳ Муслим, №684). Тарки қасдӣ гуноҳи вазнин ва сабаби тавбаи фаврӣ аст; тартиби қазоро олими ҳанафӣ муайян мекунад."
+    },
+    {
+      "id": "worship_missed_prayers_2",
+      "type": "mainText",
+      "text": "Аввал панҷ намози ҷорӣ нигоҳ дошта мешавад, сипас қарз ҳисоб ва нақшаи устувор тартиб дода мешавад. Ҳолатҳои хоб, қасд, ҳайз, беморӣ ва беҳушӣ як ҳукм надоранд."
+    }
+  ]
+}

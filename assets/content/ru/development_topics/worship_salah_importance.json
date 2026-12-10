@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_salah_importance",
+  "title": "Значение намаза в жизни мусульманина",
+  "subtitle": "Пять намазов организуют день вокруг поклонения Аллаху, обновляют поминание, учат покорности и удерживают от предосудительного. Аллах установил намаз в определённые времена (Ан-Ниса, 4:103), повелел беречь молитвы (Аль-Бакара, 2:238) и сообщил о его нравственном воздействии (Аль-Анкабут, 29:45).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_salah_importance_1",
+      "type": "introduction",
+      "text": "Пять намазов организуют день вокруг поклонения Аллаху, обновляют поминание, учат покорности и удерживают от предосудительного. Аллах установил намаз в определённые времена (Ан-Ниса, 4:103), повелел беречь молитвы (Аль-Бакара, 2:238) и сообщил о его нравственном воздействии (Аль-Анкабут, 29:45)."
+    },
+    {
+      "id": "worship_salah_importance_2",
+      "type": "hadithEvidence",
+      "text": "В хадисах оставление намаза сопровождается крайне суровыми предупреждениями (Сахих Муслим, №82). Этот материал не выносит такфир конкретным людям: классификация оставления из отрицания или небрежности, условия ответственности и возвращение к намазу требуют квалифицированного ханафитского объяснения."
+    },
+    {
+      "id": "worship_salah_importance_3",
+      "type": "mainText",
+      "text": "Намаз не является перерывом от жизни: он возвращает жизнь к правильному центру. Расписание строится вокруг времени намаза, но учитывает установленные облегчения для болезни, путешествия и иных состояний. Начинающему следует изучить тахарат, условия, обязательные элементы и постепенно исправлять ошибки с учителем."
+    }
+  ]
+}

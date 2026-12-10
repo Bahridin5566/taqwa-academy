@@ -1,0 +1,615 @@
+{
+  "lessonId": "topic_character_listening",
+  "title": "Learning to Listen",
+  "subtitle": "The ability to listen is receiving another person's words with attention, patience, and respect; a believer listens before speaking.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Az-Zumar 39:17-18; Al-A'raf 7:204; Al-Isra 17:36",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6018, 3035; Muslim 47, 2475",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; ash-Shafii",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "listening_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "listening_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "listening_why_2",
+      "type": "introduction",
+      "text": "The first person loves to talk."
+    },
+    {
+      "id": "listening_why_3",
+      "type": "introduction",
+      "text": "As soon as someone begins expressing an idea, he almost immediately interrupts."
+    },
+    {
+      "id": "listening_why_4",
+      "type": "introduction",
+      "text": "He assumes he already knows what the other person is going to say."
+    },
+    {
+      "id": "listening_why_5",
+      "type": "introduction",
+      "text": "While the other person is speaking, he is not really listening—he is only thinking about what he will say next."
+    },
+    {
+      "id": "listening_why_6",
+      "type": "introduction",
+      "text": "If the conversation becomes longer, he quickly loses patience."
+    },
+    {
+      "id": "listening_why_7",
+      "type": "introduction",
+      "text": "As a result, people feel misunderstood and disrespected."
+    },
+    {
+      "id": "listening_why_8",
+      "type": "introduction",
+      "text": "Gradually, they stop sharing their thoughts and problems with him."
+    },
+    {
+      "id": "listening_why_9",
+      "type": "introduction",
+      "text": "The second person also knows how to speak."
+    },
+    {
+      "id": "listening_why_10",
+      "type": "introduction",
+      "text": "But before anything else, he knows how to listen."
+    },
+    {
+      "id": "listening_why_11",
+      "type": "introduction",
+      "text": "He looks attentively at the speaker, does not interrupt, tries to understand the meaning of what is being said, and only then responds."
+    },
+    {
+      "id": "listening_why_12",
+      "type": "introduction",
+      "text": "If something is unclear, he calmly asks clarifying questions."
+    },
+    {
+      "id": "listening_why_13",
+      "type": "introduction",
+      "text": "He does not rush to judge or make hasty conclusions."
+    },
+    {
+      "id": "listening_why_14",
+      "type": "introduction",
+      "text": "After speaking with him, people feel that they have truly been heard."
+    },
+    {
+      "id": "listening_why_15",
+      "type": "introduction",
+      "text": "Which of these two people will earn greater respect?"
+    },
+    {
+      "id": "listening_why_16",
+      "type": "introduction",
+      "text": "To whom will people be more willing to entrust their thoughts and problems?"
+    },
+    {
+      "id": "listening_why_17",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "listening_why_18",
+      "type": "introduction",
+      "text": "The ability to listen is one of the signs of wisdom, maturity, and noble Islamic character."
+    },
+    {
+      "id": "listening_why_19",
+      "type": "introduction",
+      "text": "It helps us understand people, avoid conflicts, make sound decisions, and maintain strong relationships."
+    },
+    {
+      "id": "listening_why_20",
+      "type": "introduction",
+      "text": "Failing to listen produces the opposite result."
+    },
+    {
+      "id": "listening_why_21",
+      "type": "introduction",
+      "text": "It creates misunderstandings, resentment, hasty judgments, and unnecessary arguments."
+    },
+    {
+      "id": "listening_why_22",
+      "type": "introduction",
+      "text": "Very often, people do not quarrel because they have different opinions, but because neither of them was willing to truly listen to the other."
+    },
+    {
+      "id": "listening_why_23",
+      "type": "introduction",
+      "text": "All of the Prophets were excellent listeners."
+    },
+    {
+      "id": "listening_why_24",
+      "type": "introduction",
+      "text": "They listened attentively even to those who were mistaken or spoke unpleasantly."
+    },
+    {
+      "id": "listening_why_25",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "listening_why_26",
+      "type": "introduction",
+      "text": "He listened carefully to people, never humiliated them, did not interrupt them without reason, and responded only after fully understanding what they had said."
+    },
+    {
+      "id": "listening_why_27",
+      "type": "introduction",
+      "text": "Because of this, people felt respected and trusted him deeply."
+    },
+    {
+      "id": "listening_why_28",
+      "type": "introduction",
+      "text": "That is why Islam teaches believers not only to speak well but also to listen attentively."
+    },
+    {
+      "id": "listening_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why listening is considered an important quality of a believer;",
+        "how the Qur'an and the Sunnah teach us to pay careful attention to the words of others;",
+        "the common mistakes that prevent people from listening well;",
+        "why attentive listening strengthens relationships;",
+        "how to become a better listener in a way that benefits people and earns the pleasure of Allah."
+      ]
+    },
+    {
+      "id": "listening_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "listening_main_1",
+      "type": "mainText",
+      "text": "The ability to listen is the capacity to receive another person's words with attention, patience, and respect, seeking to understand their meaning rather than merely preparing a reply. A believer listens before speaking because respecting the speaker is part of noble character."
+    },
+    {
+      "id": "listening_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "listening_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"So give glad tidings to My servants, who listen attentively to what is said and follow the best of it. They are the ones whom Allah has guided, and they are the people of understanding.\"\nSurah Az-Zumar, 39:17–18."
+    },
+    {
+      "id": "listening_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah praises those who first listen carefully and then follow the truth. This is a sign of intelligence and divine guidance."
+    },
+    {
+      "id": "listening_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"When the Qur'an is recited, listen to it attentively and remain silent so that you may receive mercy.\"\nSurah Al-A'raf, 7:204."
+    },
+    {
+      "id": "listening_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nIslam teaches respectful listening, especially when the Word of Allah is being recited. Attentive listening is itself a part of good manners."
+    },
+    {
+      "id": "listening_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Do not pursue that of which you have no knowledge. Indeed, the hearing, the sight, and the heart—all of them will be questioned.\"\nSurah Al-Isra, 17:36."
+    },
+    {
+      "id": "listening_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nHearing is a responsibility. Every person will be accountable before Allah for what they listened to, how they listened, and the conclusions they drew."
+    },
+    {
+      "id": "listening_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "listening_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Whoever believes in Allah and the Last Day should speak what is good or remain silent.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6018.\nImam Muslim, Sahih, Hadith No. 47."
+    },
+    {
+      "id": "listening_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThis hadith teaches not only proper speech but also the importance of listening first and then speaking only what is beneficial."
+    },
+    {
+      "id": "listening_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Jarir ibn Abdullah رضي الله عنه\nHe said:\n\"From the day I accepted Islam, the Messenger of Allah ﷺ never refused to receive me, and whenever he saw me, he greeted me with a smile.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 3035.\nImam Muslim, Sahih, Hadith No. 2475."
+    },
+    {
+      "id": "listening_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe Messenger of Allah ﷺ treated people with attention and respect. Listening to people, giving them your time, and showing sincere interest in them are all part of excellent Islamic character."
+    },
+    {
+      "id": "listening_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "listening_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"Listen carefully before you speak.\"\nSource:\nThis meaning is reported in books on Islamic ethics and the advice of the righteous predecessors."
+    },
+    {
+      "id": "listening_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that attentive listening protects a person from mistakes, injustice, and thoughtless speech. The one who listens first and speaks afterward is more likely to arrive at the truth."
+    },
+    {
+      "id": "listening_companion_2",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abi Talib رضي الله عنه said:\n\"If you have been given two ears and one tongue, then you should listen more than you speak.\"\nSource:\nThis is a well-known saying of Ali رضي الله عنه, widely quoted in books of Islamic wisdom and ethics."
+    },
+    {
+      "id": "listening_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that wisdom begins with attentive listening. A person learns far more by listening than by constantly speaking."
+    },
+    {
+      "id": "listening_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "listening_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "listening_scholars_2",
+      "type": "quote",
+      "text": "\"Correct understanding is achieved through proper listening. Whoever does not listen well will not understand well.\""
+    },
+    {
+      "id": "listening_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Al-Fawa'id.*"
+    },
+    {
+      "id": "listening_scholars_4",
+      "type": "mainText",
+      "text": "These words show that attentive listening is the first step toward correctly understanding the truth."
+    },
+    {
+      "id": "listening_scholars_5",
+      "type": "mainText",
+      "text": "Imam Ash-Shafi'i رحمه الله said:"
+    },
+    {
+      "id": "listening_scholars_6",
+      "type": "quote",
+      "text": "\"I never debated anyone except with the hope that the truth would become clear either through his words or through mine.\""
+    },
+    {
+      "id": "listening_scholars_7",
+      "type": "mainText",
+      "text": "This statement is recorded in books about the life and character of Imam Ash-Shafi'i."
+    },
+    {
+      "id": "listening_scholars_8",
+      "type": "mainText",
+      "text": "It reminds us that the purpose of conversation and discussion is to discover the truth, not merely to prove ourselves right."
+    },
+    {
+      "id": "listening_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "listening_simple_1",
+      "type": "mainText",
+      "text": "Listening is more than simply remaining silent while someone else is speaking."
+    },
+    {
+      "id": "listening_simple_2",
+      "type": "mainText",
+      "text": "It is the conscious act of paying attention to another person's words and sincerely trying to understand their thoughts, feelings, and intentions."
+    },
+    {
+      "id": "listening_simple_3",
+      "type": "mainText",
+      "text": "A true listener does not interrupt without a valid reason."
+    },
+    {
+      "id": "listening_simple_4",
+      "type": "mainText",
+      "text": "He does not rush to conclusions."
+    },
+    {
+      "id": "listening_simple_5",
+      "type": "mainText",
+      "text": "He does not merely search for mistakes in another person's words."
+    },
+    {
+      "id": "listening_simple_6",
+      "type": "mainText",
+      "text": "Instead, he strives to understand the person completely."
+    },
+    {
+      "id": "listening_simple_7",
+      "type": "mainText",
+      "text": "In Islam, the ability to listen is regarded as a sign of wisdom and good character."
+    },
+    {
+      "id": "listening_simple_8",
+      "type": "mainText",
+      "text": "A person who listens well makes fewer mistakes, understands people better, and is more likely to make sound decisions."
+    },
+    {
+      "id": "listening_simple_9",
+      "type": "mainText",
+      "text": "Failing to listen often leads to other problems:"
+    },
+    {
+      "id": "listening_simple_10",
+      "type": "mainText",
+      "text": "hasty conclusions;"
+    },
+    {
+      "id": "listening_simple_11",
+      "type": "mainText",
+      "text": "unjust accusations;"
+    },
+    {
+      "id": "listening_simple_12",
+      "type": "mainText",
+      "text": "conflicts;"
+    },
+    {
+      "id": "listening_simple_13",
+      "type": "mainText",
+      "text": "arrogance;"
+    },
+    {
+      "id": "listening_simple_14",
+      "type": "mainText",
+      "text": "inattentiveness;"
+    },
+    {
+      "id": "listening_simple_15",
+      "type": "mainText",
+      "text": "poor mutual understanding;"
+    },
+    {
+      "id": "listening_simple_16",
+      "type": "mainText",
+      "text": "broken trust."
+    },
+    {
+      "id": "listening_simple_17",
+      "type": "mainText",
+      "text": "Poor listening may appear in different ways:"
+    },
+    {
+      "id": "listening_simple_18",
+      "type": "mainText",
+      "text": "interrupting the speaker;"
+    },
+    {
+      "id": "listening_simple_19",
+      "type": "mainText",
+      "text": "answering before the speaker has finished;"
+    },
+    {
+      "id": "listening_simple_20",
+      "type": "mainText",
+      "text": "thinking only about one's own response;"
+    },
+    {
+      "id": "listening_simple_21",
+      "type": "mainText",
+      "text": "becoming distracted during the conversation;"
+    },
+    {
+      "id": "listening_simple_22",
+      "type": "mainText",
+      "text": "ignoring another person's feelings;"
+    },
+    {
+      "id": "listening_simple_23",
+      "type": "mainText",
+      "text": "believing that only one's own opinion is correct."
+    },
+    {
+      "id": "listening_simple_24",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "listening_simple_25",
+      "type": "mainText",
+      "text": "listens attentively;"
+    },
+    {
+      "id": "listening_simple_26",
+      "type": "mainText",
+      "text": "does not interrupt unnecessarily;"
+    },
+    {
+      "id": "listening_simple_27",
+      "type": "mainText",
+      "text": "remains patient;"
+    },
+    {
+      "id": "listening_simple_28",
+      "type": "mainText",
+      "text": "asks clarifying questions;"
+    },
+    {
+      "id": "listening_simple_29",
+      "type": "mainText",
+      "text": "sincerely tries to understand the other person;"
+    },
+    {
+      "id": "listening_simple_30",
+      "type": "mainText",
+      "text": "responds only after listening completely."
+    },
+    {
+      "id": "listening_simple_31",
+      "type": "mainText",
+      "text": "A good listener understands people better."
+    },
+    {
+      "id": "listening_simple_32",
+      "type": "mainText",
+      "text": "Someone who cannot listen often misunderstands even the most obvious things."
+    },
+    {
+      "id": "listening_simple_33",
+      "type": "mainText",
+      "text": "Imagine a doctor."
+    },
+    {
+      "id": "listening_simple_34",
+      "type": "mainText",
+      "text": "If he prescribes medicine before listening carefully to the patient's symptoms, there is a high chance that he will make the wrong diagnosis."
+    },
+    {
+      "id": "listening_simple_35",
+      "type": "mainText",
+      "text": "But if he first listens attentively, asks the necessary questions, and only then reaches a conclusion, the treatment is far more likely to be correct."
+    },
+    {
+      "id": "listening_simple_36",
+      "type": "mainText",
+      "text": "The same principle applies to everyday life."
+    },
+    {
+      "id": "listening_simple_37",
+      "type": "mainText",
+      "text": "A person who listens carefully understands people better and makes fewer mistakes."
+    },
+    {
+      "id": "listening_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "listening_life_examples",
+      "type": "list",
+      "items": [
+        "If he prescribes medicine before listening carefully to the patient's symptoms, there is a high chance that he will make the wrong diagnosis.",
+        "But if he first listens attentively, asks the necessary questions, and only then reaches a conclusion, the treatment is far more likely to be correct.",
+        "A person who listens carefully understands people better and makes fewer mistakes."
+      ]
+    },
+    {
+      "id": "listening_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "listening_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"I already know what the other person is going to say.\" Very often people make mistakes because they reach conclusions too early. First, let the speaker finish completely."
+    },
+    {
+      "id": "listening_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"While the other person is talking, I'm preparing my reply.\" If a person thinks only about his own response, he is no longer truly listening. As a result, he misses the real meaning of what was said."
+    },
+    {
+      "id": "listening_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"I interrupt because I'm trying to help.\" Even good intentions do not justify constantly interrupting others. First, allow the speaker to express the entire thought."
+    },
+    {
+      "id": "listening_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"I'm not interested in listening to opinions I disagree with.\" A wise person is able to listen calmly even to opinions with which he disagrees. This protects him from injustice and hasty judgments."
+    },
+    {
+      "id": "listening_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "listening_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I let people finish speaking?",
+        "Do I interrupt others unnecessarily?",
+        "Am I genuinely trying to understand the speaker, or am I only preparing my response?",
+        "Do I ask clarifying questions when I do not fully understand?",
+        "After speaking with me, do people feel that they have truly been heard?"
+      ]
+    },
+    {
+      "id": "listening_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "listening_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "During at least one conversation, make a conscious effort not to interrupt until the other person has completely finished speaking.",
+        "Before giving your response, briefly summarize in your own words what you heard to make sure you understood the speaker correctly.",
+        "Every evening, record in the app one situation in which careful listening helped you avoid a mistake, understand someone better, or preserve a good relationship."
+      ]
+    },
+    {
+      "id": "listening_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "listening_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "The ability to listen is the capacity to hear another person with attention, patience, and respect.",
+        "Islam teaches us to listen first, understand second, and speak afterward.",
+        "Careful listening strengthens trust, helps people make sound decisions, and prevents many conflicts.",
+        "A believer does not interrupt unnecessarily and strives to understand the speaker before expressing his own opinion.",
+        "The Messenger of Allah ﷺ demonstrated through his example that showing respect to others begins with listening to them attentively.",
+        "The more a person, for the sake of Allah, develops patience, attentiveness, and respect for the words of others, the wiser his decisions become, the stronger his relationships grow, and the closer he comes to the mercy and pleasure of his Lord."
+      ]
+    }
+  ]
+}

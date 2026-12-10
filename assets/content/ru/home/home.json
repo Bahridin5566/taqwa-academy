@@ -1,0 +1,50 @@
+{
+  "prayerCard": {
+    "title": "Намаз — опора вашего дня",
+    "prayers": [
+      {"id": "fajr", "name": "Фаджр", "fardRakaat": 2},
+      {"id": "dhuhr", "name": "Зухр", "fardRakaat": 4},
+      {"id": "asr", "name": "Аср", "fardRakaat": 4},
+      {"id": "maghrib", "name": "Магриб", "fardRakaat": 3},
+      {"id": "isha", "name": "Иша", "fardRakaat": 4}
+    ],
+    "dailyQuotes": [
+      {
+        "text": "Воистину, намаз предписан верующим в определённые времена.",
+        "source": "Коран, 4:103",
+        "verifiedReference": "Quran 4:103"
+      },
+      {
+        "text": "О верующие! Обращайтесь за помощью к терпению и намазу. Воистину, Аллах — с терпеливыми.",
+        "source": "Коран, 2:153",
+        "verifiedReference": "Quran 2:153"
+      },
+      {
+        "text": "Воистину, намаз удерживает от мерзости и предосудительного.",
+        "source": "Коран, 29:45",
+        "verifiedReference": "Quran 29:45"
+      },
+      {
+        "text": "Совершай намаз ради поминания Меня.",
+        "source": "Коран, 20:14",
+        "verifiedReference": "Quran 20:14"
+      },
+      {
+        "text": "Между человеком и многобожием и неверием — оставление намаза.",
+        "source": "Хадис, Муслим",
+        "verifiedReference": "Hadith Muslim"
+      },
+      {
+        "text": "Самое любимое Аллаху дело — намаз, совершённый вовремя.",
+        "source": "Хадис, аль-Бухари и Муслим",
+        "verifiedReference": "Hadith al-Bukhari and Muslim"
+      }
+    ]
+  },
+  "recommended": [
+    {"type": "topic", "id": "develop_patience"}
+  ],
+  "newMaterials": [
+    {"type": "topic", "id": "develop_patience", "addedAt": "2026-07-13"}
+  ]
+}

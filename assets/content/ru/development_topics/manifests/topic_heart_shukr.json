@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_heart_shukr",
+  "type": "topic",
+  "area": "heart",
+  "title": "Шукр",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 11,
+  "contentFile": "heart_shukr",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

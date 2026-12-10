@@ -1,0 +1,625 @@
+{
+  "lessonId": "topic_character_ingratitude",
+  "title": "Ingratitude",
+  "subtitle": "Ingratitude is failing to value Allah's blessings and people's kindness; a believer thanks Allah for every blessing and shows appreciation to people.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Ibrahim 14:7; Al-Baqara 2:152; Saba 34:13",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sunan Abu Dawud; Sunan at-Tirmidhi; Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Abu Dawud 4811; at-Tirmidhi 1954; Al-Bukhari 4837; Muslim 2820",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; al-Ghazali",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "ingratitude_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "ingratitude_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "ingratitude_why_2",
+      "type": "introduction",
+      "text": "The first person constantly notices only what he does not have."
+    },
+    {
+      "id": "ingratitude_why_3",
+      "type": "introduction",
+      "text": "If he receives ten blessings, he enjoys them only briefly."
+    },
+    {
+      "id": "ingratitude_why_4",
+      "type": "introduction",
+      "text": "But as soon as he loses one of them, he forgets all the others and begins to complain."
+    },
+    {
+      "id": "ingratitude_why_5",
+      "type": "introduction",
+      "text": "He rarely thanks those who have helped him."
+    },
+    {
+      "id": "ingratitude_why_6",
+      "type": "introduction",
+      "text": "He believes that people owe him kindness."
+    },
+    {
+      "id": "ingratitude_why_7",
+      "type": "introduction",
+      "text": "He does not appreciate his health, family, wealth, time, or the opportunity to worship Allah until he loses them."
+    },
+    {
+      "id": "ingratitude_why_8",
+      "type": "introduction",
+      "text": "Gradually, his heart becomes filled with dissatisfaction, and his joy disappears."
+    },
+    {
+      "id": "ingratitude_why_9",
+      "type": "introduction",
+      "text": "The second person also faces hardships."
+    },
+    {
+      "id": "ingratitude_why_10",
+      "type": "introduction",
+      "text": "Yet even during difficult days, he notices the blessings of Allah."
+    },
+    {
+      "id": "ingratitude_why_11",
+      "type": "introduction",
+      "text": "He thanks people for the good they do for him, knowing that this is also part of being grateful to Allah."
+    },
+    {
+      "id": "ingratitude_why_12",
+      "type": "introduction",
+      "text": "He is content with what he has while continuing to strive for something better through lawful means."
+    },
+    {
+      "id": "ingratitude_why_13",
+      "type": "introduction",
+      "text": "He understands that every blessing is a gift from Allah, not merely the result of his own efforts."
+    },
+    {
+      "id": "ingratitude_why_14",
+      "type": "introduction",
+      "text": "Which of these two people will others respect?"
+    },
+    {
+      "id": "ingratitude_why_15",
+      "type": "introduction",
+      "text": "Which one will Allah love?"
+    },
+    {
+      "id": "ingratitude_why_16",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "ingratitude_why_17",
+      "type": "introduction",
+      "text": "Gratitude is one of the greatest signs of a living heart, mature faith, and a proper relationship with Allah and with people."
+    },
+    {
+      "id": "ingratitude_why_18",
+      "type": "introduction",
+      "text": "It brings inner peace, increases happiness, strengthens relationships, and becomes a cause for receiving even more blessings."
+    },
+    {
+      "id": "ingratitude_why_19",
+      "type": "introduction",
+      "text": "Ingratitude does the opposite."
+    },
+    {
+      "id": "ingratitude_why_20",
+      "type": "introduction",
+      "text": "It produces constant dissatisfaction, envy, and complaints, damages relationships, and robs a person of the ability to enjoy life."
+    },
+    {
+      "id": "ingratitude_why_21",
+      "type": "introduction",
+      "text": "Very often, people stop noticing blessings not because they have too few, but because they become accustomed to them."
+    },
+    {
+      "id": "ingratitude_why_22",
+      "type": "introduction",
+      "text": "They begin to treat them as something ordinary."
+    },
+    {
+      "id": "ingratitude_why_23",
+      "type": "introduction",
+      "text": "All of the Prophets were distinguished by their deep gratitude to Allah."
+    },
+    {
+      "id": "ingratitude_why_24",
+      "type": "introduction",
+      "text": "They thanked Him during times of ease as well as during times of hardship."
+    },
+    {
+      "id": "ingratitude_why_25",
+      "type": "introduction",
+      "text": "This was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "ingratitude_why_26",
+      "type": "introduction",
+      "text": "Although Allah had forgiven his past and future sins, he spent long hours standing in prayer at night."
+    },
+    {
+      "id": "ingratitude_why_27",
+      "type": "introduction",
+      "text": "When he was asked why he did so, he replied that he wished to be a grateful servant of Allah."
+    },
+    {
+      "id": "ingratitude_why_28",
+      "type": "introduction",
+      "text": "That is why Islam teaches a believer to recognize Allah's blessings, thank Him for them, and appreciate the kindness shown by other people."
+    },
+    {
+      "id": "ingratitude_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what ingratitude means in Islam;",
+        "why gratitude is one of the greatest forms of worship;",
+        "how ingratitude corrupts the human heart;",
+        "the consequences it brings in this life and the Hereafter;",
+        "how to develop the habit of being grateful to Allah and to people."
+      ]
+    },
+    {
+      "id": "ingratitude_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "ingratitude_main_1",
+      "type": "mainText",
+      "text": "Ingratitude is the failure to appreciate Allah's blessings and the kindness shown by people, forgetting the favors one has received, and taking them for granted. A believer thanks Allah for every blessing and expresses sincere gratitude to people for the good they do."
+    },
+    {
+      "id": "ingratitude_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "ingratitude_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"If you are grateful, I will surely increase you. But if you are ungrateful, indeed My punishment is severe.\"\nSurah Ibrahim, 14:7."
+    },
+    {
+      "id": "ingratitude_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nGratitude becomes a cause for Allah to increase His blessings. Ingratitude deprives a person of blessing and exposes him to the danger of punishment."
+    },
+    {
+      "id": "ingratitude_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Remember Me, and I will remember you. Be grateful to Me and do not be ungrateful.\"\nSurah Al-Baqarah, 2:152."
+    },
+    {
+      "id": "ingratitude_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah directly commands His servants to be grateful and forbids ingratitude."
+    },
+    {
+      "id": "ingratitude_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"And only a few of My servants are truly grateful.\"\nSurah Saba, 34:13."
+    },
+    {
+      "id": "ingratitude_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nTrue gratitude is a rare quality that requires continuous effort and self-discipline."
+    },
+    {
+      "id": "ingratitude_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "ingratitude_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Whoever does not thank people has not thanked Allah.\"\nNarrated by:\nImam Abu Dawud, Sunan, Hadith No. 4811.\nImam At-Tirmidhi, Sunan, Hadith No. 1954 (graded as *hasan sahih*)."
+    },
+    {
+      "id": "ingratitude_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nShowing gratitude to people is part of showing gratitude to Allah. A believer appreciates the kindness others show him and expresses sincere thanks."
+    },
+    {
+      "id": "ingratitude_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Aishah رضي الله عنها\nShe reported that the Messenger of Allah ﷺ would stand in prayer at night until his feet became swollen.\nWhen he was asked:\n\"Why do you do this when Allah has already forgiven your past and future sins?\"\nHe replied:\n\"Should I not be a grateful servant?\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 4837.\nImam Muslim, Sahih, Hadith No. 2820."
+    },
+    {
+      "id": "ingratitude_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nTrue gratitude is expressed not only through words but also through worship, obedience to Allah, and the proper use of the blessings He has bestowed."
+    },
+    {
+      "id": "ingratitude_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "ingratitude_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Abbas رضي الله عنهما said:\n\"Gratitude consists of obeying Allah and acknowledging His blessings.\"\nSource:\nThis meaning is found in works of Qur'anic exegesis explaining the verses about gratitude to Allah."
+    },
+    {
+      "id": "ingratitude_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that gratitude is not merely a matter of words. True gratitude is shown when a person uses Allah's blessings in obedience to Him."
+    },
+    {
+      "id": "ingratitude_companion_2",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abi Talib رضي الله عنه said:\n\"Gratitude for a blessing is the best way to preserve that blessing.\"\nSource:\nThis is a well-known saying of Ali رضي الله عنه, widely quoted in books of Islamic wisdom and ethics."
+    },
+    {
+      "id": "ingratitude_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions believed that gratitude is a cause for preserving and increasing blessings. Ingratitude, on the other hand, leads to losing them."
+    },
+    {
+      "id": "ingratitude_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "ingratitude_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "ingratitude_scholars_2",
+      "type": "quote",
+      "text": "\"Gratitude is built upon three foundations: recognizing the blessing with the heart, praising Allah with the tongue, and using the blessing in obedience to Him.\""
+    },
+    {
+      "id": "ingratitude_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Madarij As-Salikin.*"
+    },
+    {
+      "id": "ingratitude_scholars_4",
+      "type": "mainText",
+      "text": "These words show that gratitude is a state of the heart, an expression of the tongue, and righteous action."
+    },
+    {
+      "id": "ingratitude_scholars_5",
+      "type": "mainText",
+      "text": "Imam Al-Ghazali رحمه الله wrote:"
+    },
+    {
+      "id": "ingratitude_scholars_6",
+      "type": "quote",
+      "text": "\"Every blessing requires gratitude, and the gratitude for every blessing is to use it for the purpose for which Allah has granted it.\""
+    },
+    {
+      "id": "ingratitude_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Ihya' Ulum Ad-Din.*"
+    },
+    {
+      "id": "ingratitude_scholars_8",
+      "type": "mainText",
+      "text": "These words remind us that health, wealth, knowledge, time, and abilities are trusts from Allah and should never be used in disobedience to Him."
+    },
+    {
+      "id": "ingratitude_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "ingratitude_simple_1",
+      "type": "mainText",
+      "text": "Ingratitude is a condition of the heart and a pattern of behavior in which a person fails to appreciate blessings, forgets acts of kindness, and does not express gratitude to Allah or to people."
+    },
+    {
+      "id": "ingratitude_simple_2",
+      "type": "mainText",
+      "text": "Ingratitude is not shown only through words."
+    },
+    {
+      "id": "ingratitude_simple_3",
+      "type": "mainText",
+      "text": "Sometimes a person remains silent but believes in his heart that all his success is entirely his own achievement."
+    },
+    {
+      "id": "ingratitude_simple_4",
+      "type": "mainText",
+      "text": "Sometimes he constantly complains despite possessing countless blessings."
+    },
+    {
+      "id": "ingratitude_simple_5",
+      "type": "mainText",
+      "text": "Sometimes he accepts the help of others but never thanks them."
+    },
+    {
+      "id": "ingratitude_simple_6",
+      "type": "mainText",
+      "text": "It is important to understand that gratitude in Islam has two directions."
+    },
+    {
+      "id": "ingratitude_simple_7",
+      "type": "mainText",
+      "text": "The first is gratitude to Allah for all of His blessings."
+    },
+    {
+      "id": "ingratitude_simple_8",
+      "type": "mainText",
+      "text": "The second is gratitude to people for the good they have done."
+    },
+    {
+      "id": "ingratitude_simple_9",
+      "type": "mainText",
+      "text": "Both forms of gratitude are part of noble character."
+    },
+    {
+      "id": "ingratitude_simple_10",
+      "type": "mainText",
+      "text": "Ingratitude often leads to other sins, including:"
+    },
+    {
+      "id": "ingratitude_simple_11",
+      "type": "mainText",
+      "text": "constant dissatisfaction;"
+    },
+    {
+      "id": "ingratitude_simple_12",
+      "type": "mainText",
+      "text": "unnecessary complaining;"
+    },
+    {
+      "id": "ingratitude_simple_13",
+      "type": "mainText",
+      "text": "envy;"
+    },
+    {
+      "id": "ingratitude_simple_14",
+      "type": "mainText",
+      "text": "arrogance;"
+    },
+    {
+      "id": "ingratitude_simple_15",
+      "type": "mainText",
+      "text": "denying the good done by others;"
+    },
+    {
+      "id": "ingratitude_simple_16",
+      "type": "mainText",
+      "text": "damaging relationships;"
+    },
+    {
+      "id": "ingratitude_simple_17",
+      "type": "mainText",
+      "text": "hardness of heart."
+    },
+    {
+      "id": "ingratitude_simple_18",
+      "type": "mainText",
+      "text": "Ingratitude may appear in many forms:"
+    },
+    {
+      "id": "ingratitude_simple_19",
+      "type": "mainText",
+      "text": "failing to notice Allah's blessings;"
+    },
+    {
+      "id": "ingratitude_simple_20",
+      "type": "mainText",
+      "text": "believing that all success comes solely from oneself;"
+    },
+    {
+      "id": "ingratitude_simple_21",
+      "type": "mainText",
+      "text": "quickly forgetting the kindness shown by others;"
+    },
+    {
+      "id": "ingratitude_simple_22",
+      "type": "mainText",
+      "text": "responding to kindness with harshness;"
+    },
+    {
+      "id": "ingratitude_simple_23",
+      "type": "mainText",
+      "text": "constantly complaining despite having many blessings;"
+    },
+    {
+      "id": "ingratitude_simple_24",
+      "type": "mainText",
+      "text": "using Allah's blessings in sinful ways."
+    },
+    {
+      "id": "ingratitude_simple_25",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "ingratitude_simple_26",
+      "type": "mainText",
+      "text": "thanks Allah for every blessing;"
+    },
+    {
+      "id": "ingratitude_simple_27",
+      "type": "mainText",
+      "text": "thanks people for their kindness;"
+    },
+    {
+      "id": "ingratitude_simple_28",
+      "type": "mainText",
+      "text": "notices even the smallest blessings;"
+    },
+    {
+      "id": "ingratitude_simple_29",
+      "type": "mainText",
+      "text": "does not take blessings for granted;"
+    },
+    {
+      "id": "ingratitude_simple_30",
+      "type": "mainText",
+      "text": "uses Allah's gifts in lawful and beneficial ways;"
+    },
+    {
+      "id": "ingratitude_simple_31",
+      "type": "mainText",
+      "text": "remembers that every good thing comes only through Allah's mercy."
+    },
+    {
+      "id": "ingratitude_simple_32",
+      "type": "mainText",
+      "text": "Gratitude increases blessings."
+    },
+    {
+      "id": "ingratitude_simple_33",
+      "type": "mainText",
+      "text": "Ingratitude causes people to lose appreciation for them."
+    },
+    {
+      "id": "ingratitude_simple_34",
+      "type": "mainText",
+      "text": "Imagine a gardener who is given a fertile piece of land."
+    },
+    {
+      "id": "ingratitude_simple_35",
+      "type": "mainText",
+      "text": "If he takes care of it, waters it, and appreciates this gift, the garden becomes more beautiful and produces more fruit every year."
+    },
+    {
+      "id": "ingratitude_simple_36",
+      "type": "mainText",
+      "text": "But if he neglects it, does nothing but complain, and assumes that the land should produce crops by itself, the garden will gradually wither away."
+    },
+    {
+      "id": "ingratitude_simple_37",
+      "type": "mainText",
+      "text": "The same is true of Allah's blessings."
+    },
+    {
+      "id": "ingratitude_simple_38",
+      "type": "mainText",
+      "text": "Gratitude helps a person recognize them, appreciate them, and use them properly."
+    },
+    {
+      "id": "ingratitude_simple_39",
+      "type": "mainText",
+      "text": "Ingratitude blinds the heart even to the greatest blessings."
+    },
+    {
+      "id": "ingratitude_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "ingratitude_life_examples",
+      "type": "list",
+      "items": [
+        "If he takes care of it, waters it, and appreciates this gift, the garden becomes more beautiful and produces more fruit every year.",
+        "But if he neglects it, does nothing but complain, and assumes that the land should produce crops by itself, the garden will gradually wither away.",
+        "Gratitude helps a person recognize them, appreciate them, and use them properly."
+      ]
+    },
+    {
+      "id": "ingratitude_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "ingratitude_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"I achieved everything entirely by myself.\" Human effort is important, but without Allah's mercy a person would have neither health, nor intellect, nor the opportunities needed to achieve success."
+    },
+    {
+      "id": "ingratitude_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"I will be grateful when I have more.\" Gratitude does not begin after receiving new blessings. Rather, gratitude for the blessings you already have is one of the reasons Allah increases them."
+    },
+    {
+      "id": "ingratitude_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"I thank Allah in my heart; that is enough.\" Gratitude should be expressed not only in the heart but also by the tongue and through righteous actions. Using Allah's blessings for sinful purposes contradicts true gratitude."
+    },
+    {
+      "id": "ingratitude_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"There is no need to thank people because everything comes from Allah.\" Allah has made people the means through which many blessings reach us. Therefore, thanking people is part of thanking Allah."
+    },
+    {
+      "id": "ingratitude_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "ingratitude_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I regularly recognize Allah's blessings in my life?",
+        "Do I sincerely thank people for the good they do for me?",
+        "Do I complain more often than I express gratitude?",
+        "Am I using my knowledge, health, wealth, and time in ways that please Allah?",
+        "If one of the blessings I use every day were taken away today, would I truly realize how great that blessing was?"
+      ]
+    },
+    {
+      "id": "ingratitude_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "ingratitude_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Write down at least five blessings from Allah that you received today, even if they seem ordinary.",
+        "Thank at least one person for a kindness they have shown you, either with sincere words or with a kind action in return.",
+        "Every evening, record in the app one occasion when you expressed gratitude to Allah or to another person not only through words but also through your actions."
+      ]
+    },
+    {
+      "id": "ingratitude_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "ingratitude_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Ingratitude is the failure to appreciate Allah's blessings and the kindness shown by people.",
+        "Islam teaches gratitude to Allah with the heart, the tongue, and righteous deeds, while also encouraging sincere appreciation toward people.",
+        "Gratitude is a cause for increasing blessings, whereas ingratitude deprives a person of blessing (*barakah*) and contentment.",
+        "A believer notices even the smallest blessings and never takes them for granted.",
+        "The Messenger of Allah ﷺ demonstrated through his own life that true gratitude is expressed through worship, obedience to Allah, and kindness toward people.",
+        "The more a person, for the sake of Allah, recognizes His blessings, thanks Him, appreciates the kindness of others, and uses every gift in righteous ways, the more peaceful his heart becomes, the greater the *barakah* in his life, and the closer he comes to the mercy and pleasure of his Lord."
+      ]
+    }
+  ]
+}

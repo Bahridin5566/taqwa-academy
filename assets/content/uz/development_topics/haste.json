@@ -1,0 +1,620 @@
+{
+  "lessonId": "topic_character_haste",
+  "title": "Shoshqaloqlik",
+  "subtitle": "Shoshqaloqlik — vaziyatni yetarlicha o‘ylab chiqmasdan gapirish, hukm chiqarish yoki harakat qilishga shoshilish; mo‘min sabr qiladi, ma'lumotni tekshiradi va his-tuyg‘ularining qarorlarini boshqarishiga yo‘l qo‘ymaydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Hujurat 49:6; Al-Anbiya 21:37; Al Imran 3:159",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Shu'ab al-Iman; Sahih Muslim",
+      "reference": "al-Bayhaqi; Muslim 17",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "haste_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "haste_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "haste_why_2",
+      "type": "introduction",
+      "text": "Birinchisi doimo shoshiladi."
+    },
+    {
+      "id": "haste_why_3",
+      "type": "introduction",
+      "text": "Birovning gapini oxirigacha eshitmasdan turib, darhol xulosa chiqaradi."
+    },
+    {
+      "id": "haste_why_4",
+      "type": "introduction",
+      "text": "Ma'lumotni tekshirmasdan boshqalarga tarqatadi."
+    },
+    {
+      "id": "haste_why_5",
+      "type": "introduction",
+      "text": "Oqibatlarini o‘ylamasdan muhim qarorlar qabul qiladi."
+    },
+    {
+      "id": "haste_why_6",
+      "type": "introduction",
+      "text": "Bahs paytida gapning ma'nosini to‘liq tushunmasdan javob qaytaradi."
+    },
+    {
+      "id": "haste_why_7",
+      "type": "introduction",
+      "text": "Shoshqaloqligi tufayli u tez-tez xato qiladi, aytgan gaplaridan afsuslanadi va atrofidagilarga ozor yetkazadi."
+    },
+    {
+      "id": "haste_why_8",
+      "type": "introduction",
+      "text": "Ikkinchi inson ham ba'zan tez qaror qabul qilishi kerak bo‘lgan vaziyatlarga duch keladi."
+    },
+    {
+      "id": "haste_why_9",
+      "type": "introduction",
+      "text": "Lekin u his-tuyg‘ularining qarorlarini boshqarishiga yo‘l qo‘ymaydi."
+    },
+    {
+      "id": "haste_why_10",
+      "type": "introduction",
+      "text": "Gapirishdan oldin o‘ylaydi."
+    },
+    {
+      "id": "haste_why_11",
+      "type": "introduction",
+      "text": "Hukm chiqarishdan oldin vaziyatni aniqlashtiradi."
+    },
+    {
+      "id": "haste_why_12",
+      "type": "introduction",
+      "text": "Harakat qilishdan oldin oqibatlarini baholaydi."
+    },
+    {
+      "id": "haste_why_13",
+      "type": "introduction",
+      "text": "Agar ish sabrni talab qilsa, u shoshilmaydi."
+    },
+    {
+      "id": "haste_why_14",
+      "type": "introduction",
+      "text": "Agar tez qaror zarur bo‘lsa ham, u xotirjamlik va aqlni saqlashga harakat qiladi."
+    },
+    {
+      "id": "haste_why_15",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "haste_why_16",
+      "type": "introduction",
+      "text": "Alloh qaysi birini sevadi?"
+    },
+    {
+      "id": "haste_why_17",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "haste_why_18",
+      "type": "introduction",
+      "text": "Aynan mulohazakorlik, sabr va ehtiyotkorlik kerak bo‘lgan joyda shoshilmaslik dono inson va yetuk iymonning belgilaridandir."
+    },
+    {
+      "id": "haste_why_19",
+      "type": "introduction",
+      "text": "Bu fazilatlar insonga to‘g‘ri qarorlar qabul qilishga, ko‘plab xatolardan saqlanishga va odamlar bilan yaxshi munosabatlarni saqlab qolishga yordam beradi."
+    },
+    {
+      "id": "haste_why_20",
+      "type": "introduction",
+      "text": "Shoshqaloqlik esa buning aksini qiladi."
+    },
+    {
+      "id": "haste_why_21",
+      "type": "introduction",
+      "text": "U o‘ylamasdan aytilgan so‘zlar, noto‘g‘ri qarorlar, nizolar va afsuslanishlarning sababiga aylanadi."
+    },
+    {
+      "id": "haste_why_22",
+      "type": "introduction",
+      "text": "Ko‘pincha inson to‘g‘ri qarorni bilmagani uchun emas, balki xotirjam o‘ylash uchun o‘ziga vaqt bermagani sababli azob chekadi."
+    },
+    {
+      "id": "haste_why_23",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar hikmat va sabr bilan ish tutganlar."
+    },
+    {
+      "id": "haste_why_24",
+      "type": "introduction",
+      "text": "Ular hech qachon his-tuyg‘ular ta'sirida qaror chiqarmaganlar va bilimsiz holda hukm qilmaganlar."
+    },
+    {
+      "id": "haste_why_25",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "haste_why_26",
+      "type": "introduction",
+      "text": "U zot odamlarni diqqat bilan tinglaganlar, vaziyatni sinchiklab baholaganlar va eng munosib vaqtda qaror qabul qilganlar."
+    },
+    {
+      "id": "haste_why_27",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni his-tuyg‘ularini boshqara oladigan, ma'lumotni tekshiradigan va shoshqaloqlikning hayotini boshqarishiga yo‘l qo‘ymaydigan shaxs qilib tarbiyalaydi."
+    },
+    {
+      "id": "haste_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda shoshqaloqlik nima ekanini;",
+        "nima uchun u ko‘pincha xatolarning sababiga aylanishini;",
+        "qat'iyat bilan shoshqaloqlik o‘rtasidagi farqni;",
+        "shoshqaloqlik inson va jamiyat uchun qanday oqibatlarga olib kelishini;",
+        "sabr, mulohazakorlik va qaror qabul qilishdan oldin o‘ylash odatini qanday rivojlantirishni."
+      ]
+    },
+    {
+      "id": "haste_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "haste_main_1",
+      "type": "mainText",
+      "text": "Shoshqaloqlik — bu vaziyatni yetarlicha o‘ylab chiqmasdan va xulosalarining to‘g‘riligiga ishonch hosil qilmasdan turib gapirish, hukm chiqarish yoki harakat qilishga shoshilishdir. Mo‘min sabr qiladi, ma'lumotni tekshiradi, oqibatlar haqida o‘ylaydi va his-tuyg‘ularining qarorlarini boshqarishiga yo‘l qo‘ymaydi."
+    },
+    {
+      "id": "haste_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "haste_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey iymon keltirganlar! Agar bir fosiq sizlarga biror xabar keltirsa, uni tekshirib ko‘ring. Aks holda bilmagan holda bir qavmga ozor yetkazib, keyin qilgan ishingizdan pushaymon bo‘lib qolishingiz mumkin.\"\n\"Al-Hujurot\" surasi, 49:6."
+    },
+    {
+      "id": "haste_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMo‘min tekshirilmagan ma'lumot asosida qaror qabul qilmaydi. Haqiqatni tekshirish insonni adolatsizlik va afsuslanishdan saqlaydi."
+    },
+    {
+      "id": "haste_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Inson shoshqaloq qilib yaratilgandir...\"\n\"Al-Anbiyo\" surasi, 21:37."
+    },
+    {
+      "id": "haste_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nShoshilish inson tabiatining bir qismidir. Shuning uchun musulmon o‘zini sabr va o‘zini boshqarishga o‘rgatishi kerak."
+    },
+    {
+      "id": "haste_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"...Ular bilan ishlar haqida maslahat qil. Qaror qilganingdan so‘ng esa Allohga tavakkal qil...\"\n\"Oli Imron\" surasi, 3:159."
+    },
+    {
+      "id": "haste_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nIslom avval yaxshilab o‘ylashni, maslahatlashishni, keyin esa Allohga tavakkal qilib harakat qilishni o‘rgatadi."
+    },
+    {
+      "id": "haste_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "haste_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Molik رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Xotirjamlik va mulohazakorlik Allohdandir, shoshqaloqlik esa shaytondandir.\"\nRivoyat qilgan:\nImom al-Bayhaqiy, \"Shu'ab al-Imon\".\nBu hadis boshqa to‘plamlarda ham mulohazakorlikning fazilati haqida tarbiyaviy rivoyat sifatida keltirilgan."
+    },
+    {
+      "id": "haste_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nO‘ylamasdan qilingan shoshqaloqlik ko‘pincha xato va afsuslanishga olib keladi. Mo‘min esa xotirjamlik va vazminlikni afzal ko‘radi."
+    },
+    {
+      "id": "haste_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Ashajj Abdulqays رضي الله عنه haqida rivoyat qilinadi:\nRasululloh ﷺ unga dedilar:\n\"Senda Alloh yaxshi ko‘radigan ikki sifat bor: muloyimlik va mulohazakorlik.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №17."
+    },
+    {
+      "id": "haste_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nAlloh xotirjamlikni saqlaydigan, zaruratsiz shoshilmaydigan va qarorlarini his-tuyg‘ular emas, balki hikmat asosida qabul qiladigan insonni sevadi."
+    },
+    {
+      "id": "haste_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "haste_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Mo‘min gapirishdan oldin o‘ylaydi, munofiq esa o‘ylashdan oldin gapiradi.\"\nManba:\nBu ma'no solih o‘tmishdoshlarning nasihatlariga asoslangan Islom axloqi kitoblarida keltirilgan."
+    },
+    {
+      "id": "haste_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar ko‘p xatolar o‘ylamasdan aytilgan so‘zlardan boshlanishini yaxshi bilganlar. Shuning uchun ular avval o‘ylashni, keyin gapirishni o‘rgatganlar."
+    },
+    {
+      "id": "haste_companion_2",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abu Tolib رضي الله عنه aytganlar:\n\"Shoshqaloqlikning mevasi — afsuslanish, sabrning mevasi esa omonlikdir.\"\nManba:\nBu Ali رضي الله عنهning mashhur hikmatli so‘zlaridan bo‘lib, Islom hikmati va odobi haqidagi ko‘plab kitoblarda keltirilgan."
+    },
+    {
+      "id": "haste_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nXotirjam mulohaza insonni ko‘plab xatolardan saqlaydi. Shoshqaloqlik esa ko‘pincha aytilgan so‘zlar va qilingan ishlar uchun afsuslanishga olib keladi."
+    },
+    {
+      "id": "haste_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "haste_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "haste_scholars_2",
+      "type": "quote",
+      "text": "\"To‘g‘ri yo‘l ravshan bo‘lmaguncha ishlarda shoshilmaslik mustahabdir. Zaruratsiz shoshilish ko‘pincha xatoga olib boradi.\""
+    },
+    {
+      "id": "haste_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"*."
+    },
+    {
+      "id": "haste_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar musulmon avval vaziyatni to‘g‘ri tushunishga, keyin esa qaror qabul qilishga intilishini ko‘rsatadi."
+    },
+    {
+      "id": "haste_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "haste_scholars_6",
+      "type": "quote",
+      "text": "\"Odam bolasining ko‘p xatolari ikki sababdan kelib chiqadi: shoshqaloqlik va mulohaza qilmaslik.\""
+    },
+    {
+      "id": "haste_scholars_7",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb tarbiyasi va qalb kasalliklari haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "haste_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar bir necha daqiqalik xotirjam mulohaza insonni oylar davom etadigan afsuslanishdan saqlab qolishi mumkinligini eslatadi."
+    },
+    {
+      "id": "haste_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "haste_simple_1",
+      "type": "mainText",
+      "text": "Shoshqaloqlik — bu yetarlicha mulohaza qilmasdan, dalillarni tekshirmasdan yoki oqibatlarni baholamasdan qaror qabul qilish, xulosa chiqarish yoki harakat qilish odatidir."
+    },
+    {
+      "id": "haste_simple_2",
+      "type": "mainText",
+      "text": "Har qanday tezkorlik ham kamchilik emas."
+    },
+    {
+      "id": "haste_simple_3",
+      "type": "mainText",
+      "text": "Ba'zan Islom yaxshilik qilishga, muhtojlarga yordam berishga, gunohlardan tavba qilishga va farz amallarni o‘z vaqtida bajarishga shoshilishga undaydi."
+    },
+    {
+      "id": "haste_simple_4",
+      "type": "mainText",
+      "text": "Ammo inson o‘ylamasdan va his-tuyg‘ular ta'sirida ish tutsa, shoshilish qoralanadi."
+    },
+    {
+      "id": "haste_simple_5",
+      "type": "mainText",
+      "text": "Qat'iyat bilan shoshqaloqlikni farqlash muhim."
+    },
+    {
+      "id": "haste_simple_6",
+      "type": "mainText",
+      "text": "Qat'iyatli inson vaziyatni to‘liq tushunganidan keyin tez harakat qiladi."
+    },
+    {
+      "id": "haste_simple_7",
+      "type": "mainText",
+      "text": "Shoshqaloq inson esa vaziyatni anglamasdan turib harakat qiladi."
+    },
+    {
+      "id": "haste_simple_8",
+      "type": "mainText",
+      "text": "Shoshqaloqlik ko‘pincha boshqa gunohlarga olib boradi:"
+    },
+    {
+      "id": "haste_simple_9",
+      "type": "mainText",
+      "text": "nohaq ayblovlar;"
+    },
+    {
+      "id": "haste_simple_10",
+      "type": "mainText",
+      "text": "noto‘g‘ri qarorlar;"
+    },
+    {
+      "id": "haste_simple_11",
+      "type": "mainText",
+      "text": "o‘ylamasdan aytilgan so‘zlar;"
+    },
+    {
+      "id": "haste_simple_12",
+      "type": "mainText",
+      "text": "nizolar;"
+    },
+    {
+      "id": "haste_simple_13",
+      "type": "mainText",
+      "text": "afsuslanish;"
+    },
+    {
+      "id": "haste_simple_14",
+      "type": "mainText",
+      "text": "o‘ziga va boshqalarga zarar yetkazish."
+    },
+    {
+      "id": "haste_simple_15",
+      "type": "mainText",
+      "text": "Shoshqaloqlik quyidagi ko‘rinishlarda namoyon bo‘lishi mumkin:"
+    },
+    {
+      "id": "haste_simple_16",
+      "type": "mainText",
+      "text": "odamning gapini oxirigacha eshitmaslik;"
+    },
+    {
+      "id": "haste_simple_17",
+      "type": "mainText",
+      "text": "to‘liq bo‘lmagan ma'lumot asosida xulosa chiqarish;"
+    },
+    {
+      "id": "haste_simple_18",
+      "type": "mainText",
+      "text": "tekshirilmagan xabarlarni tarqatish;"
+    },
+    {
+      "id": "haste_simple_19",
+      "type": "mainText",
+      "text": "his-tuyg‘ular ta'sirida muhim qarorlar qabul qilish;"
+    },
+    {
+      "id": "haste_simple_20",
+      "type": "mainText",
+      "text": "boshqalarni tez hukm qilish;"
+    },
+    {
+      "id": "haste_simple_21",
+      "type": "mainText",
+      "text": "vaziyat to‘liq oydinlashmasdan harakat qilish."
+    },
+    {
+      "id": "haste_simple_22",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "haste_simple_23",
+      "type": "mainText",
+      "text": "sabrli bo‘ladi;"
+    },
+    {
+      "id": "haste_simple_24",
+      "type": "mainText",
+      "text": "odamlarni diqqat bilan tinglaydi;"
+    },
+    {
+      "id": "haste_simple_25",
+      "type": "mainText",
+      "text": "ma'lumotni tekshiradi;"
+    },
+    {
+      "id": "haste_simple_26",
+      "type": "mainText",
+      "text": "gapirish yoki harakat qilishdan oldin o‘ylaydi;"
+    },
+    {
+      "id": "haste_simple_27",
+      "type": "mainText",
+      "text": "o‘z amallarining oqibatlarini baholaydi;"
+    },
+    {
+      "id": "haste_simple_28",
+      "type": "mainText",
+      "text": "Allohdan to‘g‘ri qaror chiqarishni so‘raydi."
+    },
+    {
+      "id": "haste_simple_29",
+      "type": "mainText",
+      "text": "Sabr va mulohazakorlik foyda keltiradi."
+    },
+    {
+      "id": "haste_simple_30",
+      "type": "mainText",
+      "text": "Shoshqaloqlik esa ko‘pincha afsuslanishga olib keladi."
+    },
+    {
+      "id": "haste_simple_31",
+      "type": "mainText",
+      "text": "Tasavvur qiling, bir haydovchi notanish yo‘lda juda katta tezlikda harakat qilmoqda."
+    },
+    {
+      "id": "haste_simple_32",
+      "type": "mainText",
+      "text": "U yo‘l belgilarini payqamaydi va burilishlarga o‘z vaqtida tayyorlana olmaydi."
+    },
+    {
+      "id": "haste_simple_33",
+      "type": "mainText",
+      "text": "Halokat ehtimoli juda yuqori bo‘ladi."
+    },
+    {
+      "id": "haste_simple_34",
+      "type": "mainText",
+      "text": "Boshqa haydovchi esa xotirjam harakat qiladi."
+    },
+    {
+      "id": "haste_simple_35",
+      "type": "mainText",
+      "text": "U yo‘lni diqqat bilan kuzatadi, xavflarni oldindan sezadi va kerakli vaqtda to‘g‘ri qaror qabul qiladi."
+    },
+    {
+      "id": "haste_simple_36",
+      "type": "mainText",
+      "text": "U manzilga atigi bir necha daqiqa kechroq yetib boradi, ammo xavfsiz yetadi."
+    },
+    {
+      "id": "haste_simple_37",
+      "type": "mainText",
+      "text": "Shoshqaloqlik mana shunday haddan tashqari tez haydashga o‘xshaydi."
+    },
+    {
+      "id": "haste_simple_38",
+      "type": "mainText",
+      "text": "U foydali ko‘rinishi mumkin, ammo ko‘pincha jiddiy xatolarga olib keladi."
+    },
+    {
+      "id": "haste_simple_39",
+      "type": "mainText",
+      "text": "Mulohazakorlik esa insonni ishonch va xavfsizlik bilan maqsadiga yetkazadi."
+    },
+    {
+      "id": "haste_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "haste_life_examples",
+      "type": "list",
+      "items": [
+        "U yo‘l belgilarini payqamaydi va burilishlarga o‘z vaqtida tayyorlana olmaydi.",
+        "U yo‘lni diqqat bilan kuzatadi, xavflarni oldindan sezadi va kerakli vaqtda to‘g‘ri qaror qabul qiladi.",
+        "U manzilga atigi bir necha daqiqa kechroq yetib boradi, ammo xavfsiz yetadi."
+      ]
+    },
+    {
+      "id": "haste_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "haste_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Tez qaror har doim yaxshiroq.\" Har doim emas. Ba'zan tezlik kerak bo‘ladi, ammo ko‘plab muhim qarorlar dalillarni tekshirish va xotirjam mulohazani talab qiladi."
+    },
+    {
+      "id": "haste_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Avval gapiraman, keyin o‘ylayman.\" Ko‘plab nizolar aynan o‘ylamasdan aytilgan so‘zlar sababli boshlanadi. Aytilgan so‘zni tuzatish bir necha soniya jim turishdan ancha qiyin."
+    },
+    {
+      "id": "haste_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Men darrov kim aybdorligini tushundim.\" Ko‘pincha birinchi taassurot noto‘g‘ri bo‘ladi. Mo‘min avval vaziyatni aniqlaydi, keyin xulosa chiqaradi."
+    },
+    {
+      "id": "haste_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Ko‘p o‘ylasak, imkoniyatni boy beramiz.\" Ba'zan haqiqatan ham tez harakat qilish kerak bo‘ladi. Ammo bunday vaziyatlarda ham shoshqaloqlik mulohazakorlikning o‘rnini bosmasligi kerak. Dono inson vaziyatning mohiyatini tushungandan keyingina tez harakat qiladi."
+    },
+    {
+      "id": "haste_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "haste_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men qarorlarni his-tuyg‘ular ta'sirida qabul qilamanmi?",
+        "Biror ma'lumotga ishonishdan yoki uni boshqalarga aytishdan oldin uni tekshiramanmi?",
+        "Odamlarni oxirigacha diqqat bilan tinglay olamanmi?",
+        "Ba'zan shoshilib aytgan gaplarimdan afsuslanamanmi?",
+        "Muhim qarorlar oldidan yetarlicha mulohaza qilish uchun vaqt ajratamanmi?"
+      ]
+    },
+    {
+      "id": "haste_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "haste_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Bahsda javob berishdan yoki xabar yozishdan oldin kamida 10 soniya to‘xtang.",
+        "To‘g‘riligiga ishonch hosil qilmaguningizcha, birorta ham xabarni boshqalarga tarqatmang.",
+        "Har kuni kechqurun ilovaga sabr va mulohaza tufayli shoshma-shosharlik bilan qaror qabul qilishdan, o‘ylamasdan gapirishdan yoki noto‘g‘ri xulosa chiqarishdan saqlanib qolganingiz haqida bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "haste_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "haste_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Shoshqaloqlik — bu yetarlicha o‘ylamasdan gapirish, hukm chiqarish yoki harakat qilish odatidir.",
+        "Islom ma'lumotni tekshirishga, sabr qilishga va ongli ravishda qaror qabul qilishga chaqiradi.",
+        "Qat'iyat shoshqaloqlikdan shunisi bilan farq qiladiki, u his-tuyg‘ularga emas, vaziyatni to‘g‘ri tushunishga asoslanadi.",
+        "Shoshqaloqlik ko‘pincha xatolar, adolatsizlik va afsuslanishlarning sababiga aylanadi.",
+        "Rasululloh ﷺ xotirjamlik va mulohazakorlik Alloh yaxshi ko‘radigan fazilatlar ekanini, o‘ylamasdan shoshilish esa xatolarga olib borishini ta'kidlaganlar.",
+        "Inson Allohning roziligi uchun sabr qilishni, ma'lumotni tekshirishni hamda gapirish va harakat qilishdan oldin o‘ylashni qanchalik ko‘p o‘rgansa, uning qarorlari shunchalik dono bo‘ladi, qalbi xotirjamlashadi va Parvardigorining rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

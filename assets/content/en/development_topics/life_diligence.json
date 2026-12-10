@@ -1,0 +1,471 @@
+{
+  "lessonId": "topic_life_diligence",
+  "title": "Diligence at Work",
+  "subtitle": "Sometimes religiosity is associated only with prayer, fasting, and other well-known acts of worship, while a person's conduct at work is overlooked. As a result, someone may be attentive in the mosque but irresponsible toward their employer, employees, clients, or business partners.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_diligence_1",
+      "type": "section",
+      "title": "Diligence at Work"
+    },
+    {
+      "id": "life_diligence_2",
+      "type": "mainText",
+      "text": "Work occupies a significant part of a person's life. Through it, a person provides for themselves and their family, fulfills contracts, produces goods, provides services, and benefits society. Therefore, the quality of one's work is connected not only to professional reputation but also to responsibility before Allah."
+    },
+    {
+      "id": "life_diligence_3",
+      "type": "mainText",
+      "text": "The problem arises when a person considers it sufficient merely to be present at the workplace or to perform assigned duties only formally. They may arrive late, waste working hours, conceal defects, lower the quality of their work, use someone else's property without permission, or shift their responsibilities onto others."
+    },
+    {
+      "id": "life_diligence_4",
+      "type": "mainText",
+      "text": "Diligence means honestly fulfilling the responsibilities one has accepted, safeguarding what has been entrusted, respecting people's rights, and performing work with the highest quality that one's knowledge, abilities, and agreed conditions allow. This does not require perfection or flawless performance beyond human ability, but it does require sincere effort, responsibility, and the rejection of deliberate negligence."
+    },
+    {
+      "id": "life_diligence_5",
+      "type": "section",
+      "title": "Why It Is Important to Study This Topic"
+    },
+    {
+      "id": "life_diligence_6",
+      "type": "introduction",
+      "text": "Sometimes religiosity is associated only with prayer, fasting, and other well-known acts of worship, while a person's conduct at work is overlooked. As a result, someone may be attentive in the mosque but irresponsible toward their employer, employees, clients, or business partners."
+    },
+    {
+      "id": "life_diligence_7",
+      "type": "introduction",
+      "text": "Another mistake is to judge diligence solely by the visible outcome. A task may appear to be completed, yet it may have been carried out in violation of the agreement, by concealing defects, using poor-quality materials, or submitting false reports."
+    },
+    {
+      "id": "life_diligence_8",
+      "type": "introduction",
+      "text": "Such an attitude harms people, destroys trust, and taints one's earnings with injustice. The solution is to regard one's work responsibilities as a trust for which a person is accountable not only to people but also to Allah."
+    },
+    {
+      "id": "life_diligence_9",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "life_diligence_10",
+      "type": "mainText",
+      "text": "Diligence at work consists of several interconnected qualities."
+    },
+    {
+      "id": "life_diligence_11",
+      "type": "mainText",
+      "text": "A person must clearly understand exactly what they have committed themselves to do. They should not promise what they are incapable of doing or accept conditions that they never intended to fulfill from the outset."
+    },
+    {
+      "id": "life_diligence_12",
+      "type": "mainText",
+      "text": "They must safeguard working time, property, materials, information, and the authority entrusted to them for carrying out their responsibilities. Nothing entrusted to them may be used for personal purposes without permission."
+    },
+    {
+      "id": "life_diligence_13",
+      "type": "mainText",
+      "text": "They must strive for proper quality. If an error, defect, or risk of causing harm is discovered, it must not be deliberately concealed."
+    },
+    {
+      "id": "life_diligence_14",
+      "type": "mainText",
+      "text": "They must also be just. Diligence is required not only from employees but also from employers, managers, clients, and business owners. It is not acceptable to demand that agreed work be completed while simultaneously delaying payment, changing the agreed conditions without consent, or imposing responsibilities that were never agreed upon."
+    },
+    {
+      "id": "life_diligence_15",
+      "type": "mainText",
+      "text": "At the same time, diligence does not mean that a person is obligated to do the impossible, work without rest, or tolerate violations of their rights. Rather, it means honestly carrying out lawful and agreed responsibilities and, when a problem arises, openly communicating it and seeking a just solution."
+    },
+    {
+      "id": "life_diligence_16",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "life_diligence_17",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, Allah commands you to return trusts to their rightful owners, and when you judge between people, to judge with justice.\"\nSurah An-Nisa, 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_diligence_18",
+      "type": "mainText",
+      "text": "Working hours, an organization's property, entrusted funds, documents, and responsibilities are all trusts. A person must deal with them in accordance with the agreement and must not take for themselves anything to which they have no right."
+    },
+    {
+      "id": "life_diligence_19",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Woe to those who give less than due, who, when they take a measure from people, take in full, but when they measure or weigh for them, they give them less.\"\nSurah Al-Mutaffifin, 83:1–3.",
+      "_closed": true
+    },
+    {
+      "id": "life_diligence_20",
+      "type": "mainText",
+      "text": "These verses condemn double standards: demanding one's full rights while diminishing the rights of others. This principle applies not only to trade and weighing, but to every responsibility in which a person receives the agreed payment while intentionally delivering less than what is due."
+    },
+    {
+      "id": "life_diligence_21",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Do not consume one another's wealth unjustly.\"\nSurah Al-Baqarah, 2:188.",
+      "_closed": true
+    },
+    {
+      "id": "life_diligence_22",
+      "type": "mainText",
+      "text": "Receiving payment for work that a person knowingly does not perform, taking someone else's property, or using official authority or workplace privileges without right may all fall under unjust dealings with the property of others."
+    },
+    {
+      "id": "life_diligence_23",
+      "type": "section",
+      "title": "What the Authentic Sunnah Says"
+    },
+    {
+      "id": "life_diligence_24",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ said:\n\"Each of you is a shepherd, and each of you will be questioned about what was entrusted to him.\"\nSahih al-Bukhari (7138); Sahih Muslim (1829).",
+      "_closed": true
+    },
+    {
+      "id": "life_diligence_25",
+      "type": "mainText",
+      "text": "This hadith establishes the general principle of responsibility. A leader is responsible for those under their authority, an employee is responsible for the work entrusted to them, and the owner of property is responsible for how they deal with the rights of others."
+    },
+    {
+      "id": "life_diligence_26",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ also said:\n\"Whoever deceives us is not one of us.\"\nSahih Muslim (101).",
+      "_closed": true
+    },
+    {
+      "id": "life_diligence_27",
+      "type": "mainText",
+      "text": "Deception in work may take the form of false reports, concealing defects in products, exaggerating the amount of work completed, substituting materials, falsifying time records, or deliberately misleading clients and employers."
+    },
+    {
+      "id": "life_diligence_28",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ also said:\n\"The signs of a hypocrite are three: when he speaks, he lies; when he makes a promise, he breaks it; and when he is entrusted, he betrays the trust.\"\nSahih al-Bukhari (33); Sahih Muslim (59).",
+      "_closed": true
+    },
+    {
+      "id": "life_diligence_29",
+      "type": "mainText",
+      "text": "This hadith warns against qualities that are the opposite of diligence: lying, breaking commitments, and betraying trust. Therefore, a Muslim should pay attention not only to the final result of their work but also to the manner in which it is carried out."
+    },
+    {
+      "id": "life_diligence_30",
+      "type": "mainText",
+      "text": "Diligent work requires a clear agreement, honest performance, careful treatment of what has been entrusted, and the correction of mistakes. If complex questions arise regarding work responsibilities, product quality, the responsibilities of the parties, payment, safety, professional standards, or legal matters, one should consult a trustworthy and knowledgeable scholar together with the appropriate qualified specialist."
+    },
+    {
+      "id": "life_diligence_31",
+      "type": "section",
+      "title": "How the Companions Understood This"
+    },
+    {
+      "id": "life_diligence_32",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that trustworthiness, fulfilling obligations, and honestly carrying out entrusted responsibilities are part of one's religious responsibility. They did not separate worship of Allah from treating people justly and fulfilling the responsibilities they had undertaken."
+    },
+    {
+      "id": "life_diligence_33",
+      "type": "mainText",
+      "text": "Abdullah ibn Umar رضي الله عنهما narrated that the Messenger of Allah ﷺ said:"
+    },
+    {
+      "id": "life_diligence_34",
+      "type": "mainText",
+      "text": "\"Each of you is a shepherd, and each of you will be questioned about what was entrusted to him.\""
+    },
+    {
+      "id": "life_diligence_35",
+      "type": "mainText",
+      "text": "Sahih al-Bukhari (7138); Sahih Muslim (1829)."
+    },
+    {
+      "id": "life_diligence_36",
+      "type": "mainText",
+      "text": "The Companions understood this hadith broadly: every entrusted responsibility—whether leadership, property, family, or assigned work—requires accountability before Allah."
+    },
+    {
+      "id": "life_diligence_37",
+      "type": "mainText",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه also narrated that the Messenger of Allah ﷺ said:"
+    },
+    {
+      "id": "life_diligence_38",
+      "type": "mainText",
+      "text": "\"Truthfulness leads to righteousness, and righteousness leads to Paradise. A person continues to speak the truth until he is recorded with Allah as truthful. Lying leads to wickedness, and wickedness leads to the Fire. A person continues to lie until he is recorded with Allah as a liar.\""
+    },
+    {
+      "id": "life_diligence_39",
+      "type": "mainText",
+      "text": "Sahih al-Bukhari (6094); Sahih Muslim (2607)."
+    },
+    {
+      "id": "life_diligence_40",
+      "type": "mainText",
+      "text": "This hadith concerns not only words but also conduct. Diligent work is impossible without truthfulness, and deliberate deception destroys trust between people."
+    },
+    {
+      "id": "life_diligence_41",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "life_diligence_42",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith, \"Each of you is a shepherd…,\" explained that every person is responsible for what has been entrusted to them according to their position and responsibilities. See: Sharh Sahih Muslim, commentary on Hadith no. 1829."
+    },
+    {
+      "id": "life_diligence_43",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, explaining the hadith, \"Whoever deceives us is not one of us,\" wrote that this hadith is a severe warning against every form of deception and concealing the truth in dealings between people. See: Fath al-Bari, commentary on the hadith, \"Whoever deceives us is not one of us.\""
+    },
+    {
+      "id": "life_diligence_44",
+      "type": "mainText",
+      "text": "From this it follows that diligence is manifested not only by the absence of outright deception but also by honestly fulfilling entrusted responsibilities, honoring agreements, respecting the rights of others, and refusing to use trust for personal gain."
+    },
+    {
+      "id": "life_diligence_45",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "life_diligence_46",
+      "type": "mainText",
+      "text": "Imagine two employees."
+    },
+    {
+      "id": "life_diligence_47",
+      "type": "mainText",
+      "text": "Both receive the same salary and hold the same position."
+    },
+    {
+      "id": "life_diligence_48",
+      "type": "mainText",
+      "text": "The first performs their duties only when someone is watching. They often arrive late, hide mistakes, spend working hours on personal matters, and believe that the main thing is to receive their pay."
+    },
+    {
+      "id": "life_diligence_49",
+      "type": "mainText",
+      "text": "The second also receives a salary but understands that their work is a trust. They strive to honor the agreement, acknowledge their mistakes, do not conceal defects, and treat their employer's property with care."
+    },
+    {
+      "id": "life_diligence_50",
+      "type": "mainText",
+      "text": "Outwardly, both may appear equally successful."
+    },
+    {
+      "id": "life_diligence_51",
+      "type": "mainText",
+      "text": "However, before Allah, the value of their work is determined not only by the result but also by honesty, responsibility, and how they treat what has been entrusted to them."
+    },
+    {
+      "id": "life_diligence_52",
+      "type": "mainText",
+      "text": "Diligence begins not when an inspector appears, but when a person realizes that Allah knows everything they do."
+    },
+    {
+      "id": "life_diligence_53",
+      "type": "section",
+      "title": "Real-Life Examples"
+    },
+    {
+      "id": "life_diligence_54",
+      "type": "mainText",
+      "text": "An employee arrives on time, fulfills all of their responsibilities, and does not take credit for someone else's work."
+    },
+    {
+      "id": "life_diligence_55",
+      "type": "mainText",
+      "text": "A manager distributes responsibilities fairly among employees, shows no unjust favoritism, and evaluates work according to established standards."
+    },
+    {
+      "id": "life_diligence_56",
+      "type": "mainText",
+      "text": "A business owner discovers a manufacturing defect and informs the customer about it instead of concealing the known problem for greater profit."
+    },
+    {
+      "id": "life_diligence_57",
+      "type": "mainText",
+      "text": "A construction worker notices an error that could affect the safety of a building. Instead of hiding it, they inform those responsible and ensure that it is corrected."
+    },
+    {
+      "id": "life_diligence_58",
+      "type": "mainText",
+      "text": "A doctor, engineer, teacher, driver, or another professional does not sign documents if they know that the information contained in them is false."
+    },
+    {
+      "id": "life_diligence_59",
+      "type": "mainText",
+      "text": "An employee understands that certain demands from an employer may conflict with the law, the contract, or the rulings of the Shariah. They do not make hasty decisions but clarify the circumstances and, when necessary, consult a trustworthy and knowledgeable scholar together with an appropriately qualified specialist."
+    },
+    {
+      "id": "life_diligence_60",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "life_diligence_61",
+      "type": "commonMistake",
+      "text": "Thinking that simply being present at work is enough."
+    },
+    {
+      "id": "life_diligence_62",
+      "type": "commonMistake",
+      "text": "Hiding mistakes in the hope that no one will discover them."
+    },
+    {
+      "id": "life_diligence_63",
+      "type": "commonMistake",
+      "text": "Using workplace property, materials, vehicles, or equipment for personal purposes without permission."
+    },
+    {
+      "id": "life_diligence_64",
+      "type": "commonMistake",
+      "text": "Intentionally lowering the quality of work while still receiving full payment."
+    },
+    {
+      "id": "life_diligence_65",
+      "type": "commonMistake",
+      "text": "Shifting one's responsibilities onto others without their consent."
+    },
+    {
+      "id": "life_diligence_66",
+      "type": "commonMistake",
+      "text": "Breaking agreements while considering them insignificant."
+    },
+    {
+      "id": "life_diligence_67",
+      "type": "commonMistake",
+      "text": "Demanding honesty from others while excusing one's own negligence."
+    },
+    {
+      "id": "life_diligence_68",
+      "type": "commonMistake",
+      "text": "Making categorical judgments about complex employment, contractual, or legal matters without sufficient knowledge."
+    },
+    {
+      "id": "life_diligence_69",
+      "type": "section",
+      "title": "Self-Assessment"
+    },
+    {
+      "id": "life_diligence_70",
+      "type": "mainText",
+      "text": "Reflect on the following questions."
+    },
+    {
+      "id": "life_diligence_71",
+      "type": "mainText",
+      "text": "Do I perform my work with the same diligence when no one is supervising me?"
+    },
+    {
+      "id": "life_diligence_72",
+      "type": "mainText",
+      "text": "Do I use my working hours honestly?"
+    },
+    {
+      "id": "life_diligence_73",
+      "type": "mainText",
+      "text": "Do I conceal mistakes, defects, or problems that I am obligated to report?"
+    },
+    {
+      "id": "life_diligence_74",
+      "type": "mainText",
+      "text": "Do I treat entrusted property and information with care?"
+    },
+    {
+      "id": "life_diligence_75",
+      "type": "mainText",
+      "text": "Do I violate the rights of my employer, employees, clients, partners, or society?"
+    },
+    {
+      "id": "life_diligence_76",
+      "type": "mainText",
+      "text": "Do I fulfill the promises and conditions that I accepted voluntarily?"
+    },
+    {
+      "id": "life_diligence_77",
+      "type": "mainText",
+      "text": "Am I willing to acknowledge my mistakes and correct them?"
+    },
+    {
+      "id": "life_diligence_78",
+      "type": "mainText",
+      "text": "Do I seek guidance from knowledgeable people when I encounter complex issues related to work, contracts, or the law?"
+    },
+    {
+      "id": "life_diligence_79",
+      "type": "section",
+      "title": "One-Week Practice"
+    },
+    {
+      "id": "life_diligence_80",
+      "type": "practice",
+      "title": "One-Week Practice",
+      "text": "During this week, try to carry out the following actions.",
+      "items": [
+        "Begin each working day with the intention of fulfilling what has been entrusted to you honestly and with excellence.",
+        "Check whether you have developed the habit of wasting working hours.",
+        "If you discover one of your own mistakes, do not conceal it; instead, strive to correct it promptly.",
+        "Treat the property, materials, documents, and information entrusted to you with care.",
+        "At the end of each working day, ask yourself: \"Did I fulfill what was entrusted to me today as honestly as I possibly could?\"",
+        "Thank Allah for the opportunity to work, and ask Him to grant you truthfulness, responsibility, and blessing in your work."
+      ]
+    },
+    {
+      "id": "life_diligence_81",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "life_diligence_82",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember:",
+      "items": [
+        "Diligence is part of Islamic character and responsibility before Allah.",
+        "Honest fulfillment of responsibilities, honoring agreements, and careful treatment of what has been entrusted are signs of trustworthiness.",
+        "Diligence is demonstrated not only by the result but also by the manner in which the work is performed.",
+        "Concealing mistakes, deception, and betraying trust are incompatible with Islamic ethics.",
+        "Responsibility remains even when no one is watching.",
+        "Honest and high-quality work strengthens trust between people and becomes a cause for reward from Allah.",
+        "Complex issues related to employment responsibilities, contracts, professional accountability, legal matters, and the rights of the parties should be referred to a trustworthy and knowledgeable scholar together with an appropriately qualified specialist."
+      ]
+    }
+  ]
+}

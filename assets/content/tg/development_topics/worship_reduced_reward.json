@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_reduced_reward",
+  "title": "Чӣ чиз савоби ибодатро кам мекунад",
+  "subtitle": "Дурустии ибодат ва комилии савоби он як масъала нестанд. Риё, озори мардум, миннат баъд аз садақа, моли ҳаром ва бепарвоии қасдӣ метавонанд ба амал зарар расонанд. Аммо ҳар парешонии фикрро бе далел ботилкунандаи пурра гуфтан дуруст нест.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_reduced_reward_1",
+      "type": "introduction",
+      "text": "Дурустии ибодат ва комилии савоби он як масъала нестанд. Риё, озори мардум, миннат баъд аз садақа, моли ҳаром ва бепарвоии қасдӣ метавонанд ба амал зарар расонанд. Аммо ҳар парешонии фикрро бе далел ботилкунандаи пурра гуфтан дуруст нест."
+    },
+    {
+      "id": "worship_reduced_reward_2",
+      "type": "quranEvidence",
+      "text": "Аллоҳ садақаро бо миннату озор вайрон карданро манъ кард (Ал-Бақара, 2:264). Пеш аз амал ният, дар амал шакли дуруст ва баъд аз амал фурӯтанӣ нигоҳ дошта мешавад. Ботил шудани мушаххаси ибодатро олими ҳанафӣ муайян мекунад."
+    }
+  ]
+}

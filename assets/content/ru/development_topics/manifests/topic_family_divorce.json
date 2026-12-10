@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_family_divorce",
+  "type": "topic",
+  "area": "family",
+  "title": "Развод",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 22,
+  "contentFile": "family_divorce",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

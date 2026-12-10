@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_dua_before_sleep",
+  "title": "Uyqu oldidan duolar",
+  "subtitle": "Uyqu oldidagi duo va zikrlar kunni Allohning zikri bilan yakunlaydi. Tahorat, o‘ng yonboshda yotish va rivoyat qilingan duo Baro ibn Ozib رضي الله عنه hadisida kelgan (Sahih al-Buxoriy, №6311; Sahih Muslim, №2710).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_dua_before_sleep_1",
+      "type": "introduction",
+      "text": "Uyqu oldidagi duo va zikrlar kunni Allohning zikri bilan yakunlaydi. Tahorat, o‘ng yonboshda yotish va rivoyat qilingan duo Baro ibn Ozib رضي الله عنه hadisida kelgan (Sahih al-Buxoriy, №6311; Sahih Muslim, №2710)."
+    },
+    {
+      "id": "worship_dua_before_sleep_2",
+      "type": "hadithEvidence",
+      "text": "Oyatul Kursiy (Sahih al-Buxoriy, №2311), Baqara surasining oxirgi ikki oyati (Sahih al-Buxoriy, №5009; Sahih Muslim, №808) va so‘nggi uch sura (Sahih al-Buxoriy, №5017) manbalarga ega. Arabiy matn va tarjima alohida tekshiriladi."
+    },
+    {
+      "id": "worship_dua_before_sleep_3",
+      "type": "mainText",
+      "text": "Azkor uyqu gigiyenasi va uyqusizlik davosining o‘rnini bosmaydi. Tahorat yoki o‘ng yonboshga qodir bo‘lmagan inson noumid bo‘lmasin."
+    }
+  ]
+}

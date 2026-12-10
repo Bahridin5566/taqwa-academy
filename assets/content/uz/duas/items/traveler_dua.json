@@ -1,0 +1,14 @@
+{
+  "id": "traveler_dua",
+  "status": "available",
+  "source": "Abdulloh ibn Umar رضي الله عنهما hadisidagi sobit safar duosining qismi, Muslim",
+  "notes": "Bu to‘liq safar duosining tasdiqlangan mazmuniy qismidir. Integratsiyadan oldin `travel_dua` tekshirilsin: matn to‘liq bir xil bo‘lsa, nusxa yaratmasdan havola modelidan foydalanilsin.",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ فِي سَفَرِي هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى",
+      "transliteration": "Allahumma inni as’aluka fi safari hadhal-birra wat-taqwa, wa minal-‘amali ma tarda.",
+      "translation": "Ey Alloh, ushbu safarimda Sendan yaxshilik, taqvo va O‘zing rozi bo‘ladigan amallarni so‘rayman."
+    }
+  ]
+}

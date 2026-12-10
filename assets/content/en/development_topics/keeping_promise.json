@@ -1,0 +1,480 @@
+{
+  "lessonId": "topic_character_keeping_promise",
+  "title": "Keeping Promises",
+  "subtitle": "Keeping promises means faithfully fulfilling one's word and obligations before Allah and people.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Isra 17:34; Al-Mu'minun 23:8; Aal 'Imran 3:76",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 33, 34; Muslim 58, 59",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "keeping_promise_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "keeping_promise_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "keeping_promise_why_2",
+      "type": "introduction",
+      "text": "One easily makes promises but often forgets them or does not consider it important to keep them."
+    },
+    {
+      "id": "keeping_promise_why_3",
+      "type": "introduction",
+      "text": "He promises to come but never arrives."
+    },
+    {
+      "id": "keeping_promise_why_4",
+      "type": "introduction",
+      "text": "He promises to repay a debt but keeps delaying it."
+    },
+    {
+      "id": "keeping_promise_why_5",
+      "type": "introduction",
+      "text": "He promises to help but disappears."
+    },
+    {
+      "id": "keeping_promise_why_6",
+      "type": "introduction",
+      "text": "The other person carefully considers every promise before giving it."
+    },
+    {
+      "id": "keeping_promise_why_7",
+      "type": "introduction",
+      "text": "Once he gives his word, he does everything within his ability to fulfill it."
+    },
+    {
+      "id": "keeping_promise_why_8",
+      "type": "introduction",
+      "text": "People trust him."
+    },
+    {
+      "id": "keeping_promise_why_9",
+      "type": "introduction",
+      "text": "They believe his words."
+    },
+    {
+      "id": "keeping_promise_why_10",
+      "type": "introduction",
+      "text": "Which of these two people can truly be relied upon?"
+    },
+    {
+      "id": "keeping_promise_why_11",
+      "type": "introduction",
+      "text": "Which one is beloved to Allah?"
+    },
+    {
+      "id": "keeping_promise_why_12",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "keeping_promise_why_13",
+      "type": "introduction",
+      "text": "Keeping promises is one of the signs of strong faith and noble character."
+    },
+    {
+      "id": "keeping_promise_why_14",
+      "type": "introduction",
+      "text": "A person's value is measured not only by what he says, but by how faithfully he stands by his word."
+    },
+    {
+      "id": "keeping_promise_why_15",
+      "type": "introduction",
+      "text": "All of the Prophets were known for never breaking their promises."
+    },
+    {
+      "id": "keeping_promise_why_16",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "keeping_promise_why_17",
+      "type": "introduction",
+      "text": "Even his enemies called him Al-Amin — \"The Trustworthy\" — because he was always truthful and always fulfilled his commitments."
+    },
+    {
+      "id": "keeping_promise_why_18",
+      "type": "introduction",
+      "text": "That is why Islam teaches that every promise is a responsibility before Allah."
+    },
+    {
+      "id": "keeping_promise_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what keeping promises means in Islam;",
+        "why fulfilling promises is an obligation upon every Muslim;",
+        "how breaking promises destroys trust;",
+        "why Allah loves those who fulfill their commitments;",
+        "how to develop the habit of always keeping your word."
+      ]
+    },
+    {
+      "id": "keeping_promise_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "keeping_promise_main_1",
+      "type": "mainText",
+      "text": "Keeping promises is the quality of faithfully fulfilling one's commitments to Allah and to people. Fulfilling promises strengthens trust, beautifies one's character, and is one of the signs of true faith."
+    },
+    {
+      "id": "keeping_promise_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "keeping_promise_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Fulfill every promise, for indeed every promise will be questioned about.\"\nSurah Al-Isra', 17:34."
+    },
+    {
+      "id": "keeping_promise_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nEvery promise matters before Allah. A person will be questioned not only about his actions but also about the promises he has made."
+    },
+    {
+      "id": "keeping_promise_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"And those who faithfully keep their trusts and their promises.\"\nSurah Al-Mu'minun, 23:8."
+    },
+    {
+      "id": "keeping_promise_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah describes fulfilling trusts and promises as one of the qualities of successful believers. This shows that trustworthiness is an essential part of faith and noble character."
+    },
+    {
+      "id": "keeping_promise_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, whoever fulfills his promise and fears Allah—then surely Allah loves those who are mindful of Him.\"\nSurah Aal 'Imran, 3:76."
+    },
+    {
+      "id": "keeping_promise_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nKeeping promises is closely connected with taqwa (God-consciousness). The more a person realizes his responsibility before Allah, the more faithfully he keeps his word."
+    },
+    {
+      "id": "keeping_promise_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "keeping_promise_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"The signs of a hypocrite are three: when he speaks, he lies; when he makes a promise, he breaks it; and when he is entrusted, he betrays the trust.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 33.\nImam Muslim, Sahih, Hadith No. 59."
+    },
+    {
+      "id": "keeping_promise_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nHabitually breaking promises is one of the characteristics of hypocritical behavior. Therefore, every believer should treat every promise with great seriousness."
+    },
+    {
+      "id": "keeping_promise_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Amr رضي الله عنهما\nThe Messenger of Allah ﷺ said:\n\"Whoever possesses four qualities is a true hypocrite. Whoever possesses one of them has a characteristic of hypocrisy until he abandons it... When he makes a promise, he breaks it.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 34.\nImam Muslim, Sahih, Hadith No. 58."
+    },
+    {
+      "id": "keeping_promise_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nIslam strongly warns against developing the habit of breaking promises. A believer should discipline himself so that people can always trust his word."
+    },
+    {
+      "id": "keeping_promise_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "keeping_promise_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Khattab رضي الله عنه said:\n\"Do not look at how much a person prays or fasts. Rather, look at his truthfulness when he speaks, his faithfulness when he makes a promise, and his honesty when he is entrusted.\"\nSource:\nThis well-known statement of Umar رضي الله عنه is recorded in books on Islamic ethics and early collections of narrations from the Companions."
+    },
+    {
+      "id": "keeping_promise_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that righteousness is not measured only by the amount of worship a person performs. True faith is reflected in truthfulness, trustworthiness, and faithfulness to one's word."
+    },
+    {
+      "id": "keeping_promise_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"The one who cannot be trusted does not possess complete faith, and the one who does not fulfill his commitments does not possess complete religion.\"\nSource:\nThis well-known statement of Ibn Mas'ud رضي الله عنه is recorded in early collections of narrations from the Companions and in books on Islamic ethics."
+    },
+    {
+      "id": "keeping_promise_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nTrustworthiness and fulfilling promises occupy a central place in the life of a Muslim. A person who regularly breaks his commitments destroys people's trust and harms his own religion."
+    },
+    {
+      "id": "keeping_promise_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "keeping_promise_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "keeping_promise_scholars_2",
+      "type": "quote",
+      "text": "\"Fulfilling promises and agreements is among the obligatory moral qualities of a Muslim and is a manifestation of truthfulness and God-consciousness.\""
+    },
+    {
+      "id": "keeping_promise_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim* (his commentary on the hadiths concerning promises and trusts)."
+    },
+    {
+      "id": "keeping_promise_scholars_4",
+      "type": "mainText",
+      "text": "These words remind us that a promise is not merely a formality."
+    },
+    {
+      "id": "keeping_promise_scholars_5",
+      "type": "mainText",
+      "text": "It is a responsibility for which every person will answer before Allah."
+    },
+    {
+      "id": "keeping_promise_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "keeping_promise_scholars_7",
+      "type": "quote",
+      "text": "\"Faithfulness to one's commitments is among the greatest signs of nobility of character and moral excellence.\""
+    },
+    {
+      "id": "keeping_promise_scholars_8",
+      "type": "mainText",
+      "text": "This meaning is based on his writings concerning purification of the soul and Islamic character."
+    },
+    {
+      "id": "keeping_promise_scholars_9",
+      "type": "mainText",
+      "text": "These words show that a person becomes truly trustworthy only when his actions consistently match his words."
+    },
+    {
+      "id": "keeping_promise_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "keeping_promise_simple_1",
+      "type": "mainText",
+      "text": "Keeping promises (wafa' bil-'ahd, الوفاء بالعهد) means fulfilling every promise, agreement, contract, or commitment, provided that it does not conflict with Islamic law."
+    },
+    {
+      "id": "keeping_promise_simple_2",
+      "type": "mainText",
+      "text": "A person who keeps his word:"
+    },
+    {
+      "id": "keeping_promise_simple_3",
+      "type": "mainText",
+      "text": "does not promise what he cannot fulfill;"
+    },
+    {
+      "id": "keeping_promise_simple_4",
+      "type": "mainText",
+      "text": "fulfills his obligations on time;"
+    },
+    {
+      "id": "keeping_promise_simple_5",
+      "type": "mainText",
+      "text": "respects agreements;"
+    },
+    {
+      "id": "keeping_promise_simple_6",
+      "type": "mainText",
+      "text": "does not betray people's trust;"
+    },
+    {
+      "id": "keeping_promise_simple_7",
+      "type": "mainText",
+      "text": "takes responsibility for his words;"
+    },
+    {
+      "id": "keeping_promise_simple_8",
+      "type": "mainText",
+      "text": "considers every promise a responsibility before Allah."
+    },
+    {
+      "id": "keeping_promise_simple_9",
+      "type": "mainText",
+      "text": "Keeping promises begins even before the promise is made."
+    },
+    {
+      "id": "keeping_promise_simple_10",
+      "type": "mainText",
+      "text": "That is why a Muslim thinks carefully before giving his word."
+    },
+    {
+      "id": "keeping_promise_simple_11",
+      "type": "mainText",
+      "text": "Once a promise has been made, he strives to fulfill it as completely as he possibly can."
+    },
+    {
+      "id": "keeping_promise_simple_12",
+      "type": "mainText",
+      "text": "Imagine a bridge."
+    },
+    {
+      "id": "keeping_promise_simple_13",
+      "type": "mainText",
+      "text": "Every day, hundreds of people cross it."
+    },
+    {
+      "id": "keeping_promise_simple_14",
+      "type": "mainText",
+      "text": "They walk across confidently because they trust that the bridge will support them."
+    },
+    {
+      "id": "keeping_promise_simple_15",
+      "type": "mainText",
+      "text": "But if the bridge becomes unreliable, people will no longer dare to cross it."
+    },
+    {
+      "id": "keeping_promise_simple_16",
+      "type": "mainText",
+      "text": "The same is true of a person."
+    },
+    {
+      "id": "keeping_promise_simple_17",
+      "type": "mainText",
+      "text": "When he consistently keeps his promises, people begin to trust him."
+    },
+    {
+      "id": "keeping_promise_simple_18",
+      "type": "mainText",
+      "text": "But when he repeatedly breaks his word, that trust gradually disappears."
+    },
+    {
+      "id": "keeping_promise_simple_19",
+      "type": "mainText",
+      "text": "And losing trust is far easier than rebuilding it."
+    },
+    {
+      "id": "keeping_promise_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "keeping_promise_life_examples",
+      "type": "list",
+      "items": [
+        "They walk across confidently because they trust that the bridge will support them.",
+        "But if the bridge becomes unreliable, people will no longer dare to cross it.",
+        "When he consistently keeps his promises, people begin to trust him."
+      ]
+    },
+    {
+      "id": "keeping_promise_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "keeping_promise_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"If a promise was made jokingly, it does not have to be kept.\" No. A Muslim should treat his words seriously and should not make promises carelessly."
+    },
+    {
+      "id": "keeping_promise_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"I may break a promise if keeping it becomes inconvenient.\" No. If the promise does not conflict with Islamic law and it is possible to fulfill it, a Muslim should make every reasonable effort to keep it."
+    },
+    {
+      "id": "keeping_promise_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"Small promises are not important.\" No. Every promise matters before Allah. A person's reputation and trustworthiness are built through many small promises."
+    },
+    {
+      "id": "keeping_promise_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Good intentions are enough; fulfilling promises is optional.\" No. Good intentions do not remove a person's responsibility for the promises he has made. Islam requires sincere intentions to be accompanied by faithful action."
+    },
+    {
+      "id": "keeping_promise_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "keeping_promise_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I make promises too easily?",
+        "Do I consistently fulfill what I promise?",
+        "If I realize that I cannot keep a promise, do I inform the other person as early as possible?",
+        "Do people trust my word?",
+        "Do I treat every promise as a responsibility before Allah?"
+      ]
+    },
+    {
+      "id": "keeping_promise_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "keeping_promise_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Before making any promise, pause for a few seconds and ask yourself: \"Can I truly fulfill this promise?\"",
+        "Choose one promise or commitment you have previously made and make every effort to fulfill it as soon as possible.",
+        "Every evening, write in the app one occasion when you kept your word or responsibly fulfilled a commitment you had made."
+      ]
+    },
+    {
+      "id": "keeping_promise_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "keeping_promise_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Keeping promises is one of the signs of true faith and noble character.",
+        "Every promise is a responsibility before Allah.",
+        "Breaking promises destroys trust between people.",
+        "Allah loves those who faithfully fulfill their commitments.",
+        "The Messenger of Allah ﷺ was the most trustworthy of people and always remained true to his word.",
+        "The more responsibly a person treats his promises, the stronger people's trust in him becomes, and the closer he comes to earning the pleasure of Allah."
+      ]
+    }
+  ]
+}

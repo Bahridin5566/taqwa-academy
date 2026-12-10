@@ -1,0 +1,19 @@
+{
+  "id": "from_shaytan",
+  "type": "collection",
+  "status": "available",
+  "item_ids": [
+    "anger_refuge",
+    "seeking_refuge_from_self",
+    "ayat_al_kursi_after_prayer",
+    "sleep_ayat_al_kursi",
+    "morning_three_surahs",
+    "evening_three_surahs",
+    "sleep_three_quls",
+    "after_bad_dream"
+  ],
+  "notes": "Танҳо оятҳо, дуо ва азкори собитшударо истифода баред. Тӯморҳо, формулаҳои номаълум ва амалҳои хурофотиро илова накунед.",
+  "item_titles": {
+    "anger_refuge": "Ҳифз аз шайтон ҳангоми хашам"
+  }
+}

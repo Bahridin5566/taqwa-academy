@@ -1,0 +1,157 @@
+{
+  "id": "07-talab-ilm",
+  "number": 7,
+  "partId": 2,
+  "title": "Talab ul-ilm — ilm izlash",
+  "arabicTitle": "طلب العلم",
+  "blocks": [
+    {
+      "type": "subtitle",
+      "text": "Bilimga bo‘lgan ehtiyoj harakat qilishning to‘g‘ri yo‘lidir"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bilimga bo‘lgan ehtiyoj harakatga to‘g‘ri yo‘ldir. Rasululloh sollallohu alayhi vasallam aytdilar:"
+    },
+    {
+      "type": "quote",
+      "text": "“Ilmga intilish har bir musulmonga farzdir”.\n(Ibn Moja)"
+    },
+    {
+      "type": "section",
+      "title": "Bu sifatning mohiyati",
+      "items": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Islom odamlarni ko‘r-ko‘rona ibodat qilishga chaqirmaydi. Harakatdan oldin - ilm. Qaror qabul qilishdan oldin bilim. Etakchilikdan oldin - tushunish. Shuning uchun ham Rasululloh sollallohu alayhi vasallamga nozil qilingan birinchi oyat quyidagicha edi:"
+    },
+    {
+      "type": "quote",
+      "text": "\"Qo‘shiq ayt!\"\nBu tasodif emas edi.\nAlloh taolo Islom ummatiga islohot yo‘li ilm bilan boshlanishini tushuntirmoqchi edi.\nInson Parvardigorini qanchalik tanisa, ibodati shunchalik to‘g‘ri bo‘ladi\nuning axloqi yaxshilanadi."
+    },
+    {
+      "type": "section",
+      "title": "Nima uchun fan keyinroq keladi?",
+      "items": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Ilm ko‘p vaqt talab etadi. Vaqtini boshqara olmagan odam uzluksiz o‘rgana olmaydi. Shu sababdan inson avvalo vaqtning qadrini tushunadi. Keyin u har kuni o‘qish uchun vaqt ajratadi. Katta bilim bir kunda qo‘lga kiritilmaydi. Bu muntazam mashg‘ulotlar natijasidir."
+    },
+    {
+      "type": "section",
+      "title": "Qaysi fan muhimroq?",
+      "items": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Hamma bilim ham qimmatli emas. Islom ilmlarni ahamiyatiga qarab tartibga soladi. Avvalo, Alloh taologa to‘g‘ri ibodat qilish uchun nimalar zarurligini bilish kerak. Fikr. monoteizm. Ibodat huquqshunosligi. Axloq. Qur'on. Sunnat. Undan keyin odamlarga foyda keltiradigan ilmlar keladi. Dori. Muhandislik. Iqtisodiyot. Ta'lim. Texnologiya. Qishloq xo‘jaligi. Biznes. Inson va jamiyatga foyda keltiradigan, shariatga zid bo‘lmagan har qanday ilm islomda qadrlidir. Fan amaliyot uchundir Ba'zilar bilimni faqat bilimini oshirish uchun o‘rganadilar. Lekin Islom bunday ilmni yetarli deb hisoblamaydi. Haqiqiy ilm odamlarni o‘zgartiradi. Agar ilm odob-axloqni yaxshilamasa, insonni Ollohga yaqinlashtirmasa, amalda namoyon bo‘lmasa, u hali o‘z maqsadiga yetmagan bo‘ladi. Shu boisdan ham sahobalar avvaliga bir qancha oyatlarni o‘rganib, so‘ngra ularni hayotda qo‘llaganlar va shundan keyingina boshqa oyatlarni o‘rganishga o‘tganlar."
+    },
+    {
+      "type": "section",
+      "title": "Fanga talabning etishmasligi belgilari",
+      "items": []
+    },
+    {
+      "type": "paragraph",
+      "text": "O‘ylash kerak, agar inson: boshqa hamma narsani biladi deb o‘ylasa; kitob o‘qimaydi; savol berishdan tortinadi; xatolariga e'tibor bermaydi; o‘qishga vaqt ajratmaydi. Bunday odam asta-sekin rivojlanishni to‘xtatadi."
+    },
+    {
+      "type": "section",
+      "title": "Haqiqiy fan talabasining belgilari",
+      "items": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Fan talabasi: har kuni yangi narsalarni o‘rganadi; kamtarlik bilan savollar beradi; bilimlarni harakatga aylantiradi; hech qachon o‘rganishni to‘xtatmaydi; qanchalik ko‘p o‘rgansa, hali ko‘p narsa bilmasligini tushunadi. Bu haqiqiy bilimning belgisidir."
+    },
+    {
+      "type": "section",
+      "title": "O‘qish odatini qanday rivojlantirish mumkin?",
+      "items": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Har kuni o‘qish uchun 20-30 daqiqa vaqt ajrating. Avval diningiz uchun zarur bo‘lgan ilmlarni o‘rganing. Keyin o‘z kasbingiz bo‘yicha mutaxassis bo‘ling. O‘rgangan narsalaringizni tezda qo‘llang. 1. 2. 3. 4. Doim Allohdan foydali ilm so‘rang. Rasululloh sollallohu alayhi vasallam shunday duo qilar edilar:"
+    },
+    {
+      "type": "quote",
+      "text": "“Allohumma inni asaluka ilman nafi’an”.\n“Allohim, sendan foydali ilm so‘rayman”."
+    },
+    {
+      "type": "paragraph",
+      "text": "Umumiy xatolar Birinchi xato. Harakatsiz bilim to‘plash. Amaliyotni o‘zgartirmaydigan fan katta mas'uliyatga olib kelishi mumkin. Ikkinchi xato. Ilmni faqat bahslashish yoki bilimingizni namoyish qilish uchun o‘rganish. Bu samimiylikni buzadi. Uchinchi xato. O‘rganish uchun juda kech deb o‘ylash. Islomda ilm olish umrning oxirigacha davom etadi."
+    },
+    {
+      "type": "questions",
+      "title": "Ko‘rib chiqish uchun savollar",
+      "items": []
+    },
+    {
+      "type": "paragraph",
+      "text": "O‘zingizga halol javob bering:"
+    },
+    {
+      "type": "section",
+      "title": "Bugun men qanday yangi narsani o‘rgandim?",
+      "items": []
+    },
+    {
+      "type": "section",
+      "title": "Mening bilimlarim bugun menga yaxshilik qildimi?",
+      "items": []
+    },
+    {
+      "type": "section",
+      "title": "Har kuni o‘qishga qancha vaqt ajrataman?",
+      "items": []
+    },
+    {
+      "type": "section",
+      "title": "Men hali qanday muhim fanni o‘rganishim kerak?",
+      "items": []
+    },
+    {
+      "type": "section",
+      "title": "Bir yil shunday davom etsam, dono bo‘lamanmi?",
+      "items": []
+    },
+    {
+      "type": "exercise",
+      "title": "Bir hafta davomida mashq qiling",
+      "items": []
+    },
+    {
+      "type": "weekly",
+      "title": "Keyingi haftada:",
+      "items": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Har kuni kamida 30 daqiqa fanni o‘rganing. 5. 1. Foydali kitobni boshlang. Diniy masalani o‘rganing va uni amalda qo‘llang. O‘rgangan narsangizni kimgadir o‘rgating. Har kuni Allohdan foydali ilm so‘rang."
+    },
+    {
+      "type": "summary",
+      "title": "Bobning xulosasi",
+      "items": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Ilm inson yo‘lini yorituvchi chiroqdir. Ammo odam faqat chiroqni qo‘lida ushlab turmasa va harakat qilmasa, u maqsadga erisha olmaydi. Shuning uchun ham bilim va harakat doimo birga bo‘lishi kerak. Insonning ilmi qanchalik ko‘p bo‘lsa, uning tavozu, axloqi, ibodati shunchalik ortishi kerak."
+    },
+    {
+      "type": "remember",
+      "title": "Yodda tuting",
+      "items": []
+    },
+    {
+      "type": "quote",
+      "text": "“Haqiqiy bilim faqat yodlab olinadigan narsa emas, haqiqiy ilm shu\ninson hayotini o‘zgartiradi.\""
+    },
+    {
+      "type": "paragraph",
+      "text": "2. 3. 4. 5."
+    }
+  ]
+}

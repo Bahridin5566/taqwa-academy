@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_following_sunnah",
+  "title": "Ibodatda Sunnatga ergashish",
+  "subtitle": "Ibodat inson shaklini yoqtirgani uchun emas, Alloh uchun xolis bo‘lib, Rasululloh ﷺning ishonchli ko‘rsatmalariga muvofiq bo‘lganda qabul qilinishiga umid qilinadi. Sunnatga ergashish sobit ibodat shaklini o‘rganish va o‘zboshimchalik bilan diniy marosim qo‘shmaslikdir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_following_sunnah_1",
+      "type": "introduction",
+      "text": "Ibodat inson shaklini yoqtirgani uchun emas, Alloh uchun xolis bo‘lib, Rasululloh ﷺning ishonchli ko‘rsatmalariga muvofiq bo‘lganda qabul qilinishiga umid qilinadi. Sunnatga ergashish sobit ibodat shaklini o‘rganish va o‘zboshimchalik bilan diniy marosim qo‘shmaslikdir."
+    },
+    {
+      "id": "worship_following_sunnah_2",
+      "type": "hadithEvidence",
+      "text": "Alloh Rasul ﷺni go‘zal namuna deb atadi (Ahzob, 33:21) va unga itoatni O‘ziga itoat bilan bog‘ladi (Niso, 4:80). Rasululloh ﷺ dinda asosi bo‘lmagan amal rad etilishini aytganlar (Sahih al-Buxoriy, №2697; Sahih Muslim, №1718). Namoz u zot ko‘rsatgan tarzda o‘rganiladi (Sahih al-Buxoriy, №631)."
+    },
+    {
+      "id": "worship_following_sunnah_3",
+      "type": "mainText",
+      "text": "Yangi texnik vosita o‘z-o‘zidan diniy bid’at bo‘lmaydi. Mazhablar tan olgan tafsilotlar farqida ilm va odob saqlanadi. Hanafiy hukmlarni malakali olim ko‘rib chiqishi shart."
+    }
+  ]
+}

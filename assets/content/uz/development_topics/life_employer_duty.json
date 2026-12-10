@@ -1,0 +1,462 @@
+{
+  "lessonId": "topic_life_employer_duty",
+  "title": "Ish beruvchining mas‘uliyati",
+  "subtitle": "Ba’zan inson korxona egasi yoki ish haqini to‘laydigan shaxs bo‘lgani uchun istalgan vaqtda ish sharoitlarini o‘zgartirishga, to‘lovlarni kechiktirishga, kelishuvsiz qo‘shimcha vazifalarni talab qilishga yoki xodimlarga mensimay munosabatda bo‘lishga haqli deb o‘ylaydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_employer_duty_1",
+      "type": "section",
+      "title": "Ish beruvchining mas‘uliyati"
+    },
+    {
+      "id": "life_employer_duty_2",
+      "type": "mainText",
+      "text": "Islomda ish beruvchi nafaqat ishni boshqarish huquqiga ega, balki o‘z rahbarligi ostida bo‘lgan insonlar uchun Alloh oldida ham mas’uldir. Mehnat munosabatlari bir tomonning kuchiga emas, balki shartnoma, omonat, adolat va o‘zaro majburiyatlarni bajarishga asoslanadi."
+    },
+    {
+      "id": "life_employer_duty_3",
+      "type": "mainText",
+      "text": "Muammo ish beruvchi o‘z mavqeidan adolatsiz foydalanganda yuzaga keladi. Bu ish haqini kechiktirish, xodimning roziligisiz mehnat shartlarini o‘zgartirish, shartnomadan tashqari vazifalarni talab qilish, xavfsiz bo‘lmagan mehnat sharoitlarini yaratish, insonning qadr-qimmatini kamsitish yoki bajarib bo‘lmaydigan talablarni qo‘yishda namoyon bo‘lishi mumkin. Ba’zan buning aksi ham bo‘ladi: ish beruvchi haqiqatan ham moliyaviy qiyinchiliklarga, buyurtmalar yo‘qligiga, ishdagi uzilishlarga yoki uning imkoniyatlarini cheklaydigan boshqa holatlarga duch keladi. Shuning uchun har bir vaziyat adolatli baholanishi lozim."
+    },
+    {
+      "id": "life_employer_duty_4",
+      "type": "mainText",
+      "text": "Yechim shundan iboratki, ish beruvchi zimmasiga olgan majburiyatlarini halol ado etsin, xodim esa o‘z majburiyatlarini bajarsin. Shartnoma aniq bo‘lishi, vazifalar tushunarli bo‘lishi, mehnat sharoitlari imkon qadar xavfsiz bo‘lishi va odamlarga hurmat bilan munosabat qilinishi kerak. Agar obyektiv qiyinchiliklar yuzaga kelsa, ularni ochiq tushuntirish, qonuniy yechimlarni izlash va yetarli asos bo‘lmasdan boshqa tomonning huquqlarini buzmaslik lozim."
+    },
+    {
+      "id": "life_employer_duty_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_employer_duty_6",
+      "type": "introduction",
+      "text": "Ba’zan inson korxona egasi yoki ish haqini to‘laydigan shaxs bo‘lgani uchun istalgan vaqtda ish sharoitlarini o‘zgartirishga, to‘lovlarni kechiktirishga, kelishuvsiz qo‘shimcha vazifalarni talab qilishga yoki xodimlarga mensimay munosabatda bo‘lishga haqli deb o‘ylaydi."
+    },
+    {
+      "id": "life_employer_duty_7",
+      "type": "introduction",
+      "text": "Ammo Islomda rahbarlik insonni mas’uliyatdan ozod qilmaydi, aksincha uni yanada oshiradi. Insonga qancha ko‘p hokimiyat va imkoniyat berilgan bo‘lsa, u adolat, shartnomalarga rioya qilish va boshqalarning huquqlarini saqlash borasida shuncha ko‘proq javob beradi."
+    },
+    {
+      "id": "life_employer_duty_8",
+      "type": "introduction",
+      "text": "Shu bilan birga, Islom imkonsiz narsani talab qilmaydi. Agar ish beruvchi haqiqatan ham o‘ziga bog‘liq bo‘lmagan holatlarga duch kelsa, u halol yo‘l tutishi shart: yuzaga kelgan qiyinchiliklar haqida o‘z vaqtida xabar berishi, qonuniy tartiblarga rioya qilishi, xodimlarni chalg‘itmasligi va o‘z majburiyatlarini imkon qadar bajarishga intilishi kerak."
+    },
+    {
+      "id": "life_employer_duty_9",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_employer_duty_10",
+      "type": "mainText",
+      "text": "Ish beruvchining mas’uliyati shartnomani adolat bilan bajarish, xodimlarning qadr-qimmatini hurmat qilish va o‘z majburiyatlarini vijdonan ado etishdan iborat."
+    },
+    {
+      "id": "life_employer_duty_11",
+      "type": "mainText",
+      "text": "Ish beruvchi qonuniy majburiyatlarini o‘z vaqtida bajarishi, kelishilgan mehnat sharoitlarini ta’minlashi, o‘z mavqeidan suiiste’mol qilmasligi va xodimlarning haqiqiy imkoniyatlarini hisobga olishi shart."
+    },
+    {
+      "id": "life_employer_duty_12",
+      "type": "mainText",
+      "text": "Xodim esa, o‘z navbatida, o‘z majburiyatlarini halol bajarishi shart. Adolat faqat bir tomonning emas, balki har ikki tomonning mas’uliyatini talab qiladi."
+    },
+    {
+      "id": "life_employer_duty_13",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_employer_duty_14",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n«Ey iymon keltirganlar! Shartnomalarga vafo qiling».\n«Al-Moida» surasi, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_employer_duty_15",
+      "type": "mainText",
+      "text": "Bu oyat shartnomalarni bajarish majburiy ekanining umumiy qoidasini belgilaydi. Ish beruvchi kelishilgan mehnat sharoitlariga, ish haqi miqdoriga va Shariatga zid bo‘lmagan boshqa qabul qilgan majburiyatlariga rioya qilishi shart."
+    },
+    {
+      "id": "life_employer_duty_16",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo marhamat qiladi:\n«Albatta, Alloh sizlarga omonatlarni o‘z egalariga topshirishingizni va odamlar orasida hukm qilganingizda adolat bilan hukm qilishingizni buyuradi».\n«An-Niso» surasi, 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_employer_duty_17",
+      "type": "mainText",
+      "text": "Odamlarni boshqarish, tashkilotning mol-mulki, vakolatlar va xodimlarning huquqlari omonatdir. Ish beruvchi bularni adolat bilan boshqarishi va odamlarni ularning qonuniy huquqlaridan mahrum qilmasligi shart."
+    },
+    {
+      "id": "life_employer_duty_18",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo marhamat qiladi:\n«Alloh hech bir jonga toqatidan tashqari yuk yuklamaydi».\n«Al-Baqara» surasi, 2:286.",
+      "_closed": true
+    },
+    {
+      "id": "life_employer_duty_19",
+      "type": "mainText",
+      "text": "Bu oyat majburiyatlar insonning haqiqiy imkoniyatlarini hisobga olishi kerakligini eslatadi. Ish beruvchi xodimlardan bajarib bo‘lmaydigan ishni talab qilmasligi kerak. Shu bilan birga, o‘zi ham obyektiv qiyinchiliklarga duch kelganida, imkon qadar o‘z majburiyatlarini bajarishga intilishi lozim."
+    },
+    {
+      "id": "life_employer_duty_20",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_employer_duty_21",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Umar رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Har biringiz cho‘ponsiz va har biringiz o‘z qo‘l ostingizdagilar uchun mas’ulsiz. Rahbar cho‘pondir va o‘z qo‘l ostidagilar uchun mas’uldir…»\nSahih al-Buxoriy (7138); Sahih Muslim (1829).",
+      "_closed": true
+    },
+    {
+      "id": "life_employer_duty_22",
+      "type": "mainText",
+      "text": "Bu hadis rahbarning o‘z boshqaruvi ostidagi insonlar oldidagi mas’uliyati tamoyilini belgilaydi. Rahbarlik nafaqat hokimiyat, balki adolat, g‘amxo‘rlik va halollikni namoyon etish majburiyatidir."
+    },
+    {
+      "id": "life_employer_duty_23",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Abu Hurayra رضي الله عنه rivoyat qilganlar, Payg‘ambar ﷺ dedilar:\n«Boy odamning qarz to‘lovini kechiktirishi zulmdir».\nSahih al-Buxoriy (2400); Sahih Muslim (1564).",
+      "_closed": true
+    },
+    {
+      "id": "life_employer_duty_24",
+      "type": "mainText",
+      "text": "Agar qonuniy to‘lov muddati kelgan bo‘lsa va ish beruvchi uni to‘lashga qodir bo‘lsa, asossiz kechiktirish adolatsizlik hisoblanadi. Agar murakkab holatlar yuzaga kelsa, tomonlar halol muhokama va adolatli yechim topishga intilishlari kerak."
+    },
+    {
+      "id": "life_employer_duty_25",
+      "type": "mainText",
+      "text": "Mehnatni muhofaza qilish, ish haqi miqdori, shartnoma shartlarini o‘zgartirish, kompensatsiyalar, ishdan bo‘shatish, moddiy javobgarlik, ish beruvchining bankrotligi va mehnat qonunchiligi talablariga oid aniq masalalar shartnoma shartlari va ishning holatlariga bog‘liq. Murakkab holatlarda ishonchli, ilmli olimga hamda mehnat huquqi bo‘yicha tegishli malakali mutaxassisga murojaat qilish lozim."
+    },
+    {
+      "id": "life_employer_duty_26",
+      "type": "section",
+      "title": "Rasululloh ﷺning sahobalari buni qanday tushunganlar"
+    },
+    {
+      "id": "life_employer_duty_27",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari odamlarni boshqarish inson Alloh oldida javob beradigan omonat ekanini tushunganlar. Ular hokimiyatni o‘z xohishicha ish tutish huquqi deb emas, balki adolatga rioya qilish, kelishuvlarni bajarish va o‘z mas’uliyati ostida bo‘lganlarning huquqlariga g‘amxo‘rlik qilish majburiyati deb bilganlar."
+    },
+    {
+      "id": "life_employer_duty_28",
+      "type": "mainText",
+      "text": "Abdulloh ibn Umar رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:"
+    },
+    {
+      "id": "life_employer_duty_29",
+      "type": "mainText",
+      "text": "«Har biringiz cho‘ponsiz va har biringiz o‘z qo‘l ostingizdagilar uchun mas’ulsiz. Rahbar cho‘pondir va o‘z qo‘l ostidagilar uchun mas’uldir…»"
+    },
+    {
+      "id": "life_employer_duty_30",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (7138); Sahih Muslim (1829)."
+    },
+    {
+      "id": "life_employer_duty_31",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari bu tamoyil o‘ziga ishonib topshirilgan mas’uliyat doirasidagi har bir rahbarga taalluqli ekanini tushunganlar. Ish beruvchi nafaqat ish natijasi, balki odamlarga adolatli munosabatda bo‘lish va o‘z majburiyatlarini bajarish uchun ham javobgardir."
+    },
+    {
+      "id": "life_employer_duty_32",
+      "type": "mainText",
+      "text": "Shuningdek, Abu Hurayra رضي الله عنه rivoyat qilganlar, Payg‘ambar ﷺ dedilar:"
+    },
+    {
+      "id": "life_employer_duty_33",
+      "type": "mainText",
+      "text": "«Boy odamning qarz to‘lovini kechiktirishi zulmdir»."
+    },
+    {
+      "id": "life_employer_duty_34",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (2400); Sahih Muslim (1564)."
+    },
+    {
+      "id": "life_employer_duty_35",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari, agar inson o‘z majburiyatini bajarishga qodir bo‘lsa, boshqasiga to‘lashi shart bo‘lgan narsani sababsiz kechiktirmasligi kerakligini tushunganlar."
+    },
+    {
+      "id": "life_employer_duty_36",
+      "type": "section",
+      "title": "Olimlar qanday tushuntirganlar"
+    },
+    {
+      "id": "life_employer_duty_37",
+      "type": "mainText",
+      "text": "Imom an-Navaviy rahbarlik va mas’uliyat haqidagi hadisni sharhlab, har bir inson o‘z mavqeiga muvofiq zimmasiga yuklatilgan vazifalarni qanday bajargani haqida so‘ralishini bayon qilgan. Qarang: «Sharh Sahih Muslim», 1829-hadis sharhi."
+    },
+    {
+      "id": "life_employer_duty_38",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy «Har biringiz cho‘ponsiz…» hadisini sharhlab, mas’uliyat insonga ishonib topshirilgan barcha narsani qamrab olishini va uning boshqaruvi ostida bo‘lganlarning manfaatlariga g‘amxo‘rlik qilishni ham o‘z ichiga olishini ta’kidlagan. Qarang: «Fath al-Boriy», 7138-hadis sharhi."
+    },
+    {
+      "id": "life_employer_duty_39",
+      "type": "mainText",
+      "text": "Bundan kelib chiqadiki, odamlarni boshqarish faqat ma’muriy vazifa emas, balki adolat, halollik va shartnomalarga rioya qilishga asoslangan diniy mas’uliyat hamdir."
+    },
+    {
+      "id": "life_employer_duty_40",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_employer_duty_41",
+      "type": "mainText",
+      "text": "Uch nafar ish beruvchini tasavvur qiling."
+    },
+    {
+      "id": "life_employer_duty_42",
+      "type": "mainText",
+      "text": "Birinchisi mehnat sharoitlarini oldindan tushuntiradi, ish haqini o‘z vaqtida to‘laydi, xodimlarga hurmat bilan munosabat qiladi va yuzaga kelgan qiyinchiliklarni adolat bilan hal etishga intiladi."
+    },
+    {
+      "id": "life_employer_duty_43",
+      "type": "mainText",
+      "text": "Ikkinchisi ish sharoitlarini kelishmasdan doimiy ravishda o‘zgartiradi, to‘lash imkoniyati bo‘la turib to‘lovlarni kechiktiradi va shartnomada yo‘q vazifalarni bajarishni talab qiladi."
+    },
+    {
+      "id": "life_employer_duty_44",
+      "type": "mainText",
+      "text": "Uchinchisi vaqtinchalik moliyaviy qiyinchiliklarga duch kelgan. U bu haqda xodimlarga halol xabar beradi, vaziyatni yashirmaydi, qonuniy tartiblarga rioya qiladi va o‘z majburiyatlarini imkon qadar bajarishga intiladi."
+    },
+    {
+      "id": "life_employer_duty_45",
+      "type": "mainText",
+      "text": "Tashqi tomondan, ularning uchalasi ham bir xil miqdordagi xodimlarni boshqarishi mumkin."
+    },
+    {
+      "id": "life_employer_duty_46",
+      "type": "mainText",
+      "text": "Ammo Alloh huzurida ular o‘rtasida katta farq bor."
+    },
+    {
+      "id": "life_employer_duty_47",
+      "type": "mainText",
+      "text": "Birinchisi omonatni ado etadi."
+    },
+    {
+      "id": "life_employer_duty_48",
+      "type": "mainText",
+      "text": "Ikkinchisi o‘z mavqeidan suiiste’mol qiladi."
+    },
+    {
+      "id": "life_employer_duty_49",
+      "type": "mainText",
+      "text": "Uchinchisi qoidabuzarlikni oqlamaydi, balki o‘z imkoniyatlari doirasida adolatli yechimni halol izlaydi."
+    },
+    {
+      "id": "life_employer_duty_50",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_employer_duty_51",
+      "type": "mainText",
+      "text": "Ish beruvchi vazifalar, ish haqi miqdori va mehnat sharoitlarini oldindan tushuntiradi."
+    },
+    {
+      "id": "life_employer_duty_52",
+      "type": "mainText",
+      "text": "Rahbar kelishmovchilik paytida ham xodimlar bilan hurmat bilan gaplashadi."
+    },
+    {
+      "id": "life_employer_duty_53",
+      "type": "mainText",
+      "text": "Vaqtinchalik qiyinchiliklar yuzaga kelganda, ish beruvchi vaziyatni ochiq tushuntiradi va yolg‘on va’dalar bermaydi."
+    },
+    {
+      "id": "life_employer_duty_54",
+      "type": "mainText",
+      "text": "Agar ishni bajarish xavf bilan bog‘liq bo‘lsa, ish beruvchi imkon qadar xavfsizlikni ta’minlash uchun oqilona choralar ko‘radi."
+    },
+    {
+      "id": "life_employer_duty_55",
+      "type": "mainText",
+      "text": "Vazifalar o‘zgarganda, tomonlar yangi shartlarni bir tomonlama majburlab qo‘ymaydi, balki ularni muhokama qiladi."
+    },
+    {
+      "id": "life_employer_duty_56",
+      "type": "mainText",
+      "text": "Agar murakkab nizo yuzaga kelsa, tomonlar hujjatlarga, xotirjam muhokamaga va zarurat tug‘ilganda ishonchli, ilmli olim hamda mehnat huquqi bo‘yicha malakali mutaxassisga murojaat qiladi."
+    },
+    {
+      "id": "life_employer_duty_57",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_employer_duty_58",
+      "type": "commonMistake",
+      "text": "Rahbarlik huquqi shartnomani buzishga imkon beradi deb hisoblash."
+    },
+    {
+      "id": "life_employer_duty_59",
+      "type": "commonMistake",
+      "text": "Vazifalar, ish haqi yoki mehnat sharoitlarini kelishmasdan o‘zgartirish."
+    },
+    {
+      "id": "life_employer_duty_60",
+      "type": "commonMistake",
+      "text": "To‘lash imkoniyati bo‘la turib, ish haqini asossiz ravishda kechiktirish."
+    },
+    {
+      "id": "life_employer_duty_61",
+      "type": "commonMistake",
+      "text": "Qo‘pollik, tahdid yoki adolatsiz ayblovlar bilan xodimlarning qadr-qimmatini kamsitish."
+    },
+    {
+      "id": "life_employer_duty_62",
+      "type": "commonMistake",
+      "text": "Insonning haqiqiy imkoniyatlarini hisobga olmasdan, avvaldan bajarib bo‘lmasligi ma’lum bo‘lgan vazifalarni talab qilish."
+    },
+    {
+      "id": "life_employer_duty_63",
+      "type": "commonMistake",
+      "text": "Vaziyatni halol tushuntirish o‘rniga korxonaning obyektiv qiyinchiliklarini e’tiborsiz qoldirish."
+    },
+    {
+      "id": "life_employer_duty_64",
+      "type": "commonMistake",
+      "text": "Murakkab mehnat masalalari bo‘yicha mustaqil ravishda qat’iy diniy yoki huquqiy hukmlar chiqarish."
+    },
+    {
+      "id": "life_employer_duty_65",
+      "type": "section",
+      "title": "O‘zingizni tekshiring"
+    },
+    {
+      "id": "life_employer_duty_66",
+      "type": "questions",
+      "title": "O‘zingizni tekshiring",
+      "text": "Quyidagi savollar ustida o‘ylab ko‘ring.",
+      "items": []
+    },
+    {
+      "id": "life_employer_duty_67",
+      "type": "section",
+      "title": "Men shartnoma shartlarini xodimlardan talab qilganimdek halol bajaryapmanmi?"
+    },
+    {
+      "id": "life_employer_duty_68",
+      "type": "section",
+      "title": "Men o‘z mavqeimdan suiiste’mol qilmayapmanmi?"
+    },
+    {
+      "id": "life_employer_duty_69",
+      "type": "section",
+      "title": "Men har bir xodimning qadr-qimmatini hurmat qilamanmi?"
+    },
+    {
+      "id": "life_employer_duty_70",
+      "type": "section",
+      "title": "Imkoniyatim bo‘lsa, o‘z majburiyatlarimni o‘z vaqtida bajaryapmanmi?"
+    },
+    {
+      "id": "life_employer_duty_71",
+      "type": "section",
+      "title": "Yuzaga kelayotgan qiyinchiliklarni halol tushuntiryapmanmi?"
+    },
+    {
+      "id": "life_employer_duty_72",
+      "type": "section",
+      "title": "Murakkab mehnat masalalari yuzaga kelganda bilimli insonlarga murojaat qilamanmi?"
+    },
+    {
+      "id": "life_employer_duty_73",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_employer_duty_74",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Ushbu hafta davomida quyidagi ishlarni bajarishga harakat qiling.",
+      "items": [
+        "Mehnat sharoitlari tuzilgan shartnomalarga mos kelishini tekshiring.",
+        "Xodimlar o‘z vazifalari va ish haqi shartlarini aniq tushunishlariga ishonch hosil qiling.",
+        "Agar qarzdorlik yoki hal etilmagan masalalar mavjud bo‘lsa, ularni ochiq va adolatli muhokama qilishga harakat qiling.",
+        "Mehnat xavfsizligi va odamlarga hurmat bilan munosabatda bo‘lishga yetarlicha e’tibor qaratilayotganini baholang.",
+        "Har bir ish kunining oxirida o‘zingizdan so‘rang: «Bugun men o‘z mas’uliyatim ostida bo‘lganlarga nisbatan adolatli bo‘ldimmi?»",
+        "Allohdan rahbarligingizda sizga adolat, hikmat, mas’uliyat va baraka ato etishini so‘rang."
+      ]
+    },
+    {
+      "id": "life_employer_duty_75",
+      "type": "section",
+      "title": "Qisqa xulosa"
+    },
+    {
+      "id": "life_employer_duty_76",
+      "type": "mainText",
+      "text": "Yodda tuting:"
+    },
+    {
+      "id": "life_employer_duty_77",
+      "type": "mainText",
+      "text": "✔ Odamlarni boshqarish Alloh oldidagi omonatdir."
+    },
+    {
+      "id": "life_employer_duty_78",
+      "type": "mainText",
+      "text": "✔ Ish beruvchi shartnomaga rioya qilishi, xodimlarning qadr-qimmatini hurmat qilishi va o‘z majburiyatlarini o‘z vaqtida bajarishi shart."
+    },
+    {
+      "id": "life_employer_duty_79",
+      "type": "mainText",
+      "text": "✔ Xodim ham o‘z majburiyatlarini halol bajarishi shart."
+    },
+    {
+      "id": "life_employer_duty_80",
+      "type": "mainText",
+      "text": "✔ Haqiqiy qiyinchiliklar hisobga olinishi kerak, ammo ular adolatsizlik uchun bahonaga aylanmasligi lozim."
+    },
+    {
+      "id": "life_employer_duty_81",
+      "type": "mainText",
+      "text": "✔ Umumiy tamoyillar adolat, shartnomalarni bajarish, omonatni saqlash, mas’uliyat va har ikki tomonning huquqlarini hurmat qilishdir."
+    },
+    {
+      "id": "life_employer_duty_82",
+      "type": "mainText",
+      "text": "✔ Ish haqi, xavfsizlik, shartnoma shartlarini o‘zgartirish, ishdan bo‘shatish, kompensatsiyalar, moddiy javobgarlik, ish beruvchining bankrotligi va mehnat qonunchiligiga oid murakkab masalalar ishonchli, ilmli olimga hamda mehnat huquqi bo‘yicha tegishli malakali mutaxassisga murojaat qilishni talab qiladi."
+    }
+  ]
+}

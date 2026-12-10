@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_family_hospitality",
+  "type": "topic",
+  "area": "family",
+  "title": "Гостеприимство",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 40,
+  "contentFile": "family_hospitality",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

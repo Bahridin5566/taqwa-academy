@@ -1,0 +1,485 @@
+{
+  "lessonId": "topic_character_gratitude_people",
+  "title": "Gratitude to People",
+  "subtitle": "Gratitude to people means recognizing kindness shown to you, thanking sincerely, and repaying good with good.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Ar-Rahman 55:60; Al-Baqarah 2:83; An-Nahl 16:90",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sunan Abu Dawud; Sunan at-Tirmidhi; As-Sunan al-Kubra",
+      "reference": "Abu Dawud 4811, 1672; At-Tirmidhi 1954; An-Nasa'i 256",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "gratitude_people_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "gratitude_people_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "gratitude_people_why_2",
+      "type": "introduction",
+      "text": "One believes that everyone owes him something."
+    },
+    {
+      "id": "gratitude_people_why_3",
+      "type": "introduction",
+      "text": "He rarely says \"thank you,\" hardly notices the efforts of others, and quickly forgets the good that people have done for him."
+    },
+    {
+      "id": "gratitude_people_why_4",
+      "type": "introduction",
+      "text": "Eventually, people become reluctant to help someone like him."
+    },
+    {
+      "id": "gratitude_people_why_5",
+      "type": "introduction",
+      "text": "Over time, he loses the respect of those around him and finds himself alone."
+    },
+    {
+      "id": "gratitude_people_why_6",
+      "type": "introduction",
+      "text": "The other person appreciates every act of kindness."
+    },
+    {
+      "id": "gratitude_people_why_7",
+      "type": "introduction",
+      "text": "He expresses gratitude to his parents, spouse, children, friends, teachers, neighbors, and everyone who has done something good for him."
+    },
+    {
+      "id": "gratitude_people_why_8",
+      "type": "introduction",
+      "text": "He understands that gratitude toward people is part of gratitude toward Allah."
+    },
+    {
+      "id": "gratitude_people_why_9",
+      "type": "introduction",
+      "text": "Which of these two people will people respect?"
+    },
+    {
+      "id": "gratitude_people_why_10",
+      "type": "introduction",
+      "text": "Which one is beloved to Allah?"
+    },
+    {
+      "id": "gratitude_people_why_11",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "gratitude_people_why_12",
+      "type": "introduction",
+      "text": "Gratitude to people is one of the beautiful qualities of a believer."
+    },
+    {
+      "id": "gratitude_people_why_13",
+      "type": "introduction",
+      "text": "It strengthens love between people, makes society more compassionate, and nurtures humility and noble character."
+    },
+    {
+      "id": "gratitude_people_why_14",
+      "type": "introduction",
+      "text": "Gratitude is not merely saying, \"Thank you.\""
+    },
+    {
+      "id": "gratitude_people_why_15",
+      "type": "introduction",
+      "text": "It is recognizing kindness, honoring the person who showed it, and striving to respond to goodness with goodness."
+    },
+    {
+      "id": "gratitude_people_why_16",
+      "type": "introduction",
+      "text": "All of the Prophets were grateful people."
+    },
+    {
+      "id": "gratitude_people_why_17",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "gratitude_people_why_18",
+      "type": "introduction",
+      "text": "He always expressed gratitude for the help, kindness, and care shown to him."
+    },
+    {
+      "id": "gratitude_people_why_19",
+      "type": "introduction",
+      "text": "He never forgot the good that others had done for him and taught his Ummah to do the same."
+    },
+    {
+      "id": "gratitude_people_why_20",
+      "type": "introduction",
+      "text": "That is why Islam teaches a believer to be grateful not only to his Lord but also to people."
+    },
+    {
+      "id": "gratitude_people_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why gratitude to people is part of gratitude to Allah;",
+        "how Islam views ingratitude;",
+        "how to express gratitude properly;",
+        "why gratitude strengthens relationships between people;",
+        "how to develop the habit of noticing and appreciating the good done by others."
+      ]
+    },
+    {
+      "id": "gratitude_people_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "gratitude_people_main_1",
+      "type": "mainText",
+      "text": "Gratitude to people is the quality by which a person recognizes the good done for him, sincerely expresses appreciation, and strives to respond to kindness with kindness. Gratitude toward people is part of gratitude toward Allah and one of the signs of a believer's noble character."
+    },
+    {
+      "id": "gratitude_people_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "gratitude_people_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Is the reward for goodness anything but goodness?\"\nSurah Ar-Rahman, 55:60."
+    },
+    {
+      "id": "gratitude_people_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nIslam teaches us to respond to kindness with kindness. One form of that response is sincere gratitude."
+    },
+    {
+      "id": "gratitude_people_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Speak kindly to people.\"\nSurah Al-Baqarah, 2:83."
+    },
+    {
+      "id": "gratitude_people_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nKind words are part of noble character. Words of gratitude are among the finest kind words with which a Muslim beautifies his relationships with others."
+    },
+    {
+      "id": "gratitude_people_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, Allah commands justice and excellence...\"\nSurah An-Nahl, 16:90."
+    },
+    {
+      "id": "gratitude_people_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nGratitude is one of the expressions of goodness and justice. It is unjust to benefit from the efforts and assistance of others while refusing to acknowledge their kindness."
+    },
+    {
+      "id": "gratitude_people_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "gratitude_people_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Whoever does not thank people does not thank Allah.\"\nNarrated by:\nImam Abu Dawud, Sunan, Hadith No. 4811.\nImam At-Tirmidhi, Sunan, Hadith No. 1954 (graded as *hasan sahih*)."
+    },
+    {
+      "id": "gratitude_people_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nGratitude toward people is part of gratitude toward Allah. If a person continually receives kindness from others but never thanks them, it reflects a deficiency in his gratitude to his Lord."
+    },
+    {
+      "id": "gratitude_people_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Jabir ibn Abdullah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Whoever receives a favor should repay it with a similar favor. If he is unable to do so, then let him praise the one who did it, for whoever praises him has expressed gratitude. But whoever conceals the favor has shown ingratitude.\"\nNarrated by:\nImam Abu Dawud, Sunan, Hadith No. 1672.\nImam An-Nasa'i, As-Sunan Al-Kubra, Hadith No. 256."
+    },
+    {
+      "id": "gratitude_people_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe best way to express gratitude is to repay kindness with kindness. If that is not possible, a Muslim should at least sincerely thank and praise the person who did him a favor. This, too, is considered an act of gratitude."
+    },
+    {
+      "id": "gratitude_people_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "gratitude_people_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Abbas رضي الله عنهما said:\n\"Whoever is not grateful to people for their kindness cannot truly be grateful to Allah.\"\nSource:\nThis meaning is found in works on Islamic ethics based on the teachings of the Companions."
+    },
+    {
+      "id": "gratitude_people_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that gratitude begins with recognizing the good that others do for us. A person who develops the habit of thanking people finds it easier to become sincerely grateful to his Lord."
+    },
+    {
+      "id": "gratitude_people_companion_2",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Malik رضي الله عنه said:\n\"The Messenger of Allah ﷺ was the most grateful of people for every kindness shown to him.\"\nThis meaning is confirmed by numerous reports describing his life and his dealings with people."
+    },
+    {
+      "id": "gratitude_people_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Messenger of Allah ﷺ never considered people's kindness to be something ordinary. He appreciated even the smallest act of help, thanked those who helped him, and prayed for them."
+    },
+    {
+      "id": "gratitude_people_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "gratitude_people_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "gratitude_people_scholars_2",
+      "type": "quote",
+      "text": "\"Gratitude toward people is among the noble moral qualities with which Islam encourages Muslims to beautify their relationships with others.\""
+    },
+    {
+      "id": "gratitude_people_scholars_3",
+      "type": "importantNote",
+      "text": "Source: Imam An-Nawawi's commentary on the hadith: *\"Whoever does not thank people does not thank Allah.\"*"
+    },
+    {
+      "id": "gratitude_people_scholars_4",
+      "type": "mainText",
+      "text": "These words show that gratitude is not merely a sign of good manners."
+    },
+    {
+      "id": "gratitude_people_scholars_5",
+      "type": "mainText",
+      "text": "It is also one of the religious qualities of a believer."
+    },
+    {
+      "id": "gratitude_people_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "gratitude_people_scholars_7",
+      "type": "quote",
+      "text": "\"The heart of a grateful person notices kindness, remembers it, and responds to it with kindness.\""
+    },
+    {
+      "id": "gratitude_people_scholars_8",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about purification of the heart and the cultivation of noble character."
+    },
+    {
+      "id": "gratitude_people_scholars_9",
+      "type": "mainText",
+      "text": "These words remind us that gratitude begins in the heart before it reaches the tongue."
+    },
+    {
+      "id": "gratitude_people_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "gratitude_people_simple_1",
+      "type": "mainText",
+      "text": "Gratitude to people is recognizing the kindness shown to us and expressing appreciation through words, actions, and good treatment."
+    },
+    {
+      "id": "gratitude_people_simple_2",
+      "type": "mainText",
+      "text": "A grateful person:"
+    },
+    {
+      "id": "gratitude_people_simple_3",
+      "type": "mainText",
+      "text": "notices the good that others do for him;"
+    },
+    {
+      "id": "gratitude_people_simple_4",
+      "type": "mainText",
+      "text": "sincerely thanks people;"
+    },
+    {
+      "id": "gratitude_people_simple_5",
+      "type": "mainText",
+      "text": "does not take credit for the efforts of others;"
+    },
+    {
+      "id": "gratitude_people_simple_6",
+      "type": "mainText",
+      "text": "responds to kindness with kindness;"
+    },
+    {
+      "id": "gratitude_people_simple_7",
+      "type": "mainText",
+      "text": "remembers the help he has received;"
+    },
+    {
+      "id": "gratitude_people_simple_8",
+      "type": "mainText",
+      "text": "appreciates even the smallest acts of care and attention."
+    },
+    {
+      "id": "gratitude_people_simple_9",
+      "type": "mainText",
+      "text": "True gratitude begins with the understanding that every blessing comes from Allah."
+    },
+    {
+      "id": "gratitude_people_simple_10",
+      "type": "mainText",
+      "text": "However, Allah has made people the means through which many of His blessings reach us."
+    },
+    {
+      "id": "gratitude_people_simple_11",
+      "type": "mainText",
+      "text": "Therefore, thanking people means recognizing the blessings that Allah has granted through them."
+    },
+    {
+      "id": "gratitude_people_simple_12",
+      "type": "mainText",
+      "text": "Imagine a garden."
+    },
+    {
+      "id": "gratitude_people_simple_13",
+      "type": "mainText",
+      "text": "If it is watered regularly, it flourishes and bears fruit."
+    },
+    {
+      "id": "gratitude_people_simple_14",
+      "type": "mainText",
+      "text": "But if it is neglected, it gradually withers away."
+    },
+    {
+      "id": "gratitude_people_simple_15",
+      "type": "mainText",
+      "text": "Human relationships are like that garden."
+    },
+    {
+      "id": "gratitude_people_simple_16",
+      "type": "mainText",
+      "text": "Words of gratitude are like water."
+    },
+    {
+      "id": "gratitude_people_simple_17",
+      "type": "mainText",
+      "text": "They strengthen friendship, love, and trust between people."
+    },
+    {
+      "id": "gratitude_people_simple_18",
+      "type": "mainText",
+      "text": "Ingratitude, on the other hand, slowly destroys even the strongest relationships."
+    },
+    {
+      "id": "gratitude_people_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "gratitude_people_life_examples",
+      "type": "list",
+      "items": [
+        "If it is watered regularly, it flourishes and bears fruit.",
+        "But if it is neglected, it gradually withers away.",
+        "They strengthen friendship, love, and trust between people."
+      ]
+    },
+    {
+      "id": "gratitude_people_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "gratitude_people_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"The person was only doing his job, so I don't need to thank him.\" No. Even when someone is simply fulfilling his responsibility, expressing gratitude is a sign of good manners and noble character."
+    },
+    {
+      "id": "gratitude_people_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"It is enough to be grateful only to Allah.\" No. Allah Himself has instructed us to be grateful to people as well. Thanking people does not reduce gratitude to Allah—it is part of it."
+    },
+    {
+      "id": "gratitude_people_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"If I cannot repay a kindness, I shouldn't say anything.\" No. The Messenger of Allah ﷺ taught that if a person cannot repay a favor, he should at least sincerely thank and praise the one who helped him."
+    },
+    {
+      "id": "gratitude_people_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Only great favors deserve gratitude.\" No. A believer appreciates every act of kindness, even the smallest one. Learning to be grateful for small blessings prepares the heart to appreciate greater blessings."
+    },
+    {
+      "id": "gratitude_people_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "gratitude_people_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I regularly thank people for the good they do for me?",
+        "Do I notice the efforts of others, or do I take them for granted?",
+        "Do I repay kindness with kindness?",
+        "Do I remember those who helped me during difficult times?",
+        "Do I thank people as sincerely as I ask Allah for His blessings?"
+      ]
+    },
+    {
+      "id": "gratitude_people_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "gratitude_people_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Sincerely thank at least one person for something good they have done for you, even if it happened years ago.",
+        "If someone helps you, do more than simply say \"thank you.\" If possible, repay the kindness with a good deed or sincerely make du'a for that person.",
+        "Every evening, write in the app one occasion when you expressed gratitude to someone or recognized a kindness that you had previously overlooked."
+      ]
+    },
+    {
+      "id": "gratitude_people_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "gratitude_people_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Gratitude toward people is part of gratitude toward Allah.",
+        "It means recognizing kindness and sincerely appreciating it.",
+        "Gratitude strengthens love, trust, and respect between people.",
+        "A believer is grateful not only for great favors but also for the smallest acts of kindness.",
+        "The Messenger of Allah ﷺ always appreciated the kindness of others, thanked them, and taught his Ummah to do the same.",
+        "The more a person thanks people for the sake of Allah, the softer his heart becomes, the stronger his relationships grow, and the closer he comes to earning the pleasure of his Lord."
+      ]
+    }
+  ]
+}

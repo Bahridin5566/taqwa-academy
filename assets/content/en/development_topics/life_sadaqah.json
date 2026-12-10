@@ -1,0 +1,258 @@
+{
+  "lessonId": "topic_life_sadaqah",
+  "title": "Sadaqah",
+  "subtitle": "Sadaqah is a voluntary charity that a Muslim gives for the sake of Allah’s pleasure. It may be material or non-material: money, food, clothing, beneficial advice, a kind word, practical assistance, or removing something harmful from the road. Especially valuable is the sadaqah that is given sincerely, from lawful wealth, and without seeking people's praise.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_sadaqah_1",
+      "type": "introduction",
+      "text": "Sadaqah is a voluntary charity that a Muslim gives for the sake of Allah’s pleasure. It may be material or non-material: money, food, clothing, beneficial advice, a kind word, practical assistance, or removing something harmful from the road. Especially valuable is the sadaqah that is given sincerely, from lawful wealth, and without seeking people's praise."
+    },
+    {
+      "id": "life_sadaqah_2",
+      "type": "introduction",
+      "text": "Problems arise when a person helps for the sake of fame, donates from an unlawful source, humiliates the recipient, chooses public display over sincere giving, or forgets about those closest to them who are in the greatest need."
+    },
+    {
+      "id": "life_sadaqah_3",
+      "type": "introduction",
+      "text": "The solution is to purify one's intention, use only lawful wealth, treat those in need with respect, give priority to the most pressing need, and strive to benefit others even when one is unable to help financially."
+    },
+    {
+      "id": "life_sadaqah_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_sadaqah_5",
+      "type": "introduction",
+      "text": "A proper understanding of sadaqah nurtures mercy, strengthens brotherhood among people, and helps make helping others a natural part of everyday life."
+    },
+    {
+      "id": "life_sadaqah_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_sadaqah_7",
+      "type": "mainText",
+      "text": "Sadaqah brings benefit when it is given sincerely, from lawful wealth, with respect for the dignity of the recipient, and solely for the sake of Allah’s pleasure."
+    },
+    {
+      "id": "life_sadaqah_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_sadaqah_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“If you disclose your charitable giving, it is good. But if you conceal it and give it to the poor, that is better for you...”\nSurah Al-Baqarah, 2:271.",
+      "_closed": true
+    },
+    {
+      "id": "life_sadaqah_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“You will never attain righteousness until you spend from that which you love...”\nSurah Ali 'Imran, 3:92.",
+      "_closed": true
+    },
+    {
+      "id": "life_sadaqah_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“A kind word and forgiveness are better than charity followed by hurt...”\nSurah Al-Baqarah, 2:263.",
+      "_closed": true
+    },
+    {
+      "id": "life_sadaqah_12",
+      "type": "mainText",
+      "text": "These verses teach sincerity, respect for the dignity of those in need, and the proper attitude toward helping others."
+    },
+    {
+      "id": "life_sadaqah_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_sadaqah_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n“Allah accepts only what is good.”\nSahih Muslim (1015).",
+      "_closed": true
+    },
+    {
+      "id": "life_sadaqah_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Prophet ﷺ said:\n“Every day on which the sun rises, every person should give sadaqah...”",
+      "_closed": false
+    },
+    {
+      "id": "life_sadaqah_16",
+      "type": "mainText",
+      "text": "He then mentioned administering justice, helping a person, speaking a kind word, and removing an obstacle from the road."
+    },
+    {
+      "id": "life_sadaqah_17",
+      "type": "hadithEvidence",
+      "text": "Sahih al-Bukhari (2989); Sahih Muslim (1009).",
+      "_closed": true
+    },
+    {
+      "id": "life_sadaqah_18",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_sadaqah_19",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ sought to help others sincerely, without humiliating those in need or seeking people's praise. They spent their wealth for the sake of Allah and valued every opportunity to benefit others."
+    },
+    {
+      "id": "life_sadaqah_20",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_sadaqah_21",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained that righteous deeds and various forms of helping others are also regarded as sadaqah. See: Sharh Sahih Muslim, commentary on Hadith no. 1009."
+    },
+    {
+      "id": "life_sadaqah_22",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani emphasized the importance of sincerity and ensuring that donated wealth comes from a lawful source. See: Fath al-Bari, commentary on Hadith no. 2989."
+    },
+    {
+      "id": "life_sadaqah_23",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_sadaqah_24",
+      "type": "mainText",
+      "text": "If there is someone nearby who lacks food or medicine, it is wise to help that person first. If you have no money, you can still help with your time, effort, knowledge, kind words, or support. Sometimes it is better to give secretly in order to preserve the recipient's dignity. At other times, public charity may encourage others to do good, provided it is free from showing off."
+    },
+    {
+      "id": "life_sadaqah_25",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_sadaqah_26",
+      "type": "commonMistake",
+      "text": "Giving sadaqah to receive praise."
+    },
+    {
+      "id": "life_sadaqah_27",
+      "type": "commonMistake",
+      "text": "Donating from unlawful wealth."
+    },
+    {
+      "id": "life_sadaqah_28",
+      "type": "commonMistake",
+      "text": "Humiliating or reproaching the recipient."
+    },
+    {
+      "id": "life_sadaqah_29",
+      "type": "commonMistake",
+      "text": "Ignoring the most urgent needs."
+    },
+    {
+      "id": "life_sadaqah_30",
+      "type": "commonMistake",
+      "text": "Thinking that sadaqah is only about giving money."
+    },
+    {
+      "id": "life_sadaqah_31",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_sadaqah_32",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": []
+    },
+    {
+      "id": "life_sadaqah_33",
+      "type": "section",
+      "title": "For whose sake do I give sadaqah?"
+    },
+    {
+      "id": "life_sadaqah_34",
+      "type": "section",
+      "title": "Is the source of my wealth lawful?"
+    },
+    {
+      "id": "life_sadaqah_35",
+      "type": "mainText",
+      "text": "Do I respect the dignity of the person I am helping?"
+    },
+    {
+      "id": "life_sadaqah_36",
+      "type": "mainText",
+      "text": "Do I remember that sadaqah also includes non-material acts of kindness?"
+    },
+    {
+      "id": "life_sadaqah_37",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_sadaqah_38",
+      "type": "mainText",
+      "text": "✔ Help one person in need sincerely for the sake of Allah."
+    },
+    {
+      "id": "life_sadaqah_39",
+      "type": "mainText",
+      "text": "✔ Perform at least one good deed that does not involve money."
+    },
+    {
+      "id": "life_sadaqah_40",
+      "type": "mainText",
+      "text": "✔ Try to keep at least one act of sadaqah private."
+    },
+    {
+      "id": "life_sadaqah_41",
+      "type": "mainText",
+      "text": "✔ Reflect on whose need is currently the greatest."
+    },
+    {
+      "id": "life_sadaqah_42",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_sadaqah_43",
+      "type": "mainText",
+      "text": "Sadaqah is a voluntary act of worship performed sincerely through lawful wealth or through righteous deeds. It requires respect for human dignity, proper prioritization of needs, and purity of intention. Complex questions related to distributing large charitable donations, charitable organizations, property rights, and other special situations require consultation with a trustworthy and knowledgeable scholar as well as an appropriately qualified specialist."
+    }
+  ]
+}

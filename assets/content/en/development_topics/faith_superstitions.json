@@ -1,0 +1,598 @@
+{
+  "lessonId": "topic_faith_superstitions",
+  "title": "Superstitions and False Omens",
+  "subtitle": "Every person wants to avoid harm and attain good. For this reason, many people begin searching for special signs: they fear certain numbers, animals, days, random events, or words they hear, and they connect success or failure to particular objects, places, or people. Gradually, the heart begins to rely not upon Allah, but upon things that possess no independent power whatsoever.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-19"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Yunus 10:107; Al-Araf 7:131; Ya-Sin 36:18-19",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Musnad Ahmad; Sunan Abi Dawud",
+      "reference": "Al-Bukhari 5757, 5776; Muslim 2220, 2224; Ahmad 7045; Abu Dawud 3910",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "An-Nawawi; Ibn Taymiyyah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_superstitions_1",
+      "type": "section",
+      "title": "Why Is This Important?"
+    },
+    {
+      "id": "faith_superstitions_2",
+      "type": "introduction",
+      "text": "Every person wants to avoid harm and attain good. For this reason, many people begin searching for special signs: they fear certain numbers, animals, days, random events, or words they hear, and they connect success or failure to particular objects, places, or people. Gradually, the heart begins to rely not upon Allah, but upon things that possess no independent power whatsoever."
+    },
+    {
+      "id": "faith_superstitions_3",
+      "type": "introduction",
+      "text": "Islam came to free people from such fears. A believer knows that benefit and harm belong to Allah alone. Everything happens according to His decree, and people have been commanded to make use of lawful means, place their reliance upon their Lord, and never tie their destiny to imagined signs or superstitions."
+    },
+    {
+      "id": "faith_superstitions_4",
+      "type": "introduction",
+      "text": "For this reason, it is essential for every Muslim to understand the difference between reasonable caution and superstition, and between a real cause and a false omen. This preserves the purity of tawhid, brings tranquility to the heart, and develops the correct attitude toward life's events."
+    },
+    {
+      "id": "faith_superstitions_5",
+      "type": "section",
+      "title": "What Are Superstitions and False Omens?"
+    },
+    {
+      "id": "faith_superstitions_6",
+      "type": "mainText",
+      "text": "A superstition is the belief that a particular object, number, animal, place, person, time, or event can, by itself, bring good fortune, misfortune, benefit, or harm without any basis established by Allah through the Shariah or through the natural order He created."
+    },
+    {
+      "id": "faith_superstitions_7",
+      "type": "mainText",
+      "text": "A false omen is expecting good or bad outcomes because of a random event or sign to which a person assigns influence without any evidence."
+    },
+    {
+      "id": "faith_superstitions_8",
+      "type": "mainText",
+      "text": "Before Islam, many Arabs would cancel journeys based on the flight of birds, make decisions according to various signs, and build their lives around such beliefs. Islam rejected these ideas and taught people to place their trust in Allah alone."
+    },
+    {
+      "id": "faith_superstitions_9",
+      "type": "mainText",
+      "text": "At the same time, it is important to distinguish between several different things."
+    },
+    {
+      "id": "faith_superstitions_10",
+      "type": "mainText",
+      "text": "Superstition is believing in a connection that does not actually exist between a particular occurrence and future events."
+    },
+    {
+      "id": "faith_superstitions_11",
+      "type": "mainText",
+      "text": "Ordinary causality is the connection that Allah has established in His creation. For example, fire burns, water quenches thirst, and medical treatment may, by Allah's will, become a means of healing."
+    },
+    {
+      "id": "faith_superstitions_12",
+      "type": "mainText",
+      "text": "Scientifically established causality is a relationship confirmed through reliable observation and research. Benefiting from such knowledge is not only permissible but often necessary."
+    },
+    {
+      "id": "faith_superstitions_13",
+      "type": "mainText",
+      "text": "Personal experience is not always evidence. Even if the same outcome follows a particular event several times, this does not necessarily mean there is a genuine pattern. People often remember the coincidences while forgetting the many occasions when nothing happened."
+    },
+    {
+      "id": "faith_superstitions_14",
+      "type": "mainText",
+      "text": "Reasonable caution is different from superstition. For example, following safety regulations, observing preventive measures during illness, exercising care on a dangerous road, or checking that a vehicle is in good condition before traveling are all based on real causes, not on imaginary omens."
+    },
+    {
+      "id": "faith_superstitions_15",
+      "type": "mainText",
+      "text": "Therefore, Islam does not prohibit using causes. Rather, it forbids attributing influence to something that Allah has not granted such influence."
+    },
+    {
+      "id": "faith_superstitions_16",
+      "type": "section",
+      "title": "Why Are Superstitions Dangerous for Faith, the Heart, and One's Actions?"
+    },
+    {
+      "id": "faith_superstitions_17",
+      "type": "mainText",
+      "text": "At first glance, many superstitions appear to be harmless habits. However, over time they gradually begin to control a person's life."
+    },
+    {
+      "id": "faith_superstitions_18",
+      "type": "mainText",
+      "text": "Instead of making decisions based on reason, the Shariah, and reliance upon Allah, a person begins waiting for \"signs,\" fearing coincidences, and searching for hidden meanings where none exist."
+    },
+    {
+      "id": "faith_superstitions_19",
+      "type": "mainText",
+      "text": "As a result, anxiety, doubt, and hesitation develop. Sometimes a person abandons a beneficial action simply because they believe they have seen a bad omen. At other times, they make poor decisions because they trust what they consider to be a \"good sign.\""
+    },
+    {
+      "id": "faith_superstitions_20",
+      "type": "mainText",
+      "text": "The greatest danger is that the heart slowly begins attaching its hope or fear to things that possess no independent power whatsoever."
+    },
+    {
+      "id": "faith_superstitions_21",
+      "type": "mainText",
+      "text": "If someone believes that a certain thing, by itself and independently of Allah's will, brings benefit or harm, then such a belief contradicts correct tawhid."
+    },
+    {
+      "id": "faith_superstitions_22",
+      "type": "mainText",
+      "text": "However, if such thoughts merely come to a person's mind, but they reject them, do not base their decisions upon them, and continue relying upon Allah alone, then they are not sinful merely because of those involuntary feelings. The real danger begins when a person consciously accepts such false beliefs or starts acting according to them."
+    },
+    {
+      "id": "faith_superstitions_23",
+      "type": "mainText",
+      "text": "At the same time, it is not permissible to pass judgment automatically on a particular individual. If someone says something that resembles superstition or commits a questionable act, this does not mean they may immediately be accused of committing a major sin or, even more seriously, judged regarding their faith. Matters of creed require knowledge, understanding of the circumstances, the establishment of proof, and the fulfillment of all the conditions explained by the scholars of Ahl al-Sunnah. Therefore, a Muslim first strives to correct their own heart and treats others with fairness."
+    },
+    {
+      "id": "faith_superstitions_24",
+      "type": "section",
+      "title": "What Does the Qur'an Say About This?"
+    },
+    {
+      "id": "faith_superstitions_25",
+      "type": "mainText",
+      "text": "The Qur'an repeatedly reminds us that all power belongs to Allah alone and that no false omen can alter His decree."
+    },
+    {
+      "id": "faith_superstitions_26",
+      "type": "quranEvidence",
+      "text": "Allah, the Exalted, says:\n\"If Allah touches you with harm, none can remove it except Him. And if He intends good for you, none can repel His bounty.\"\n(Surah Yunus, 10:107)"
+    },
+    {
+      "id": "faith_superstitions_27",
+      "type": "mainText",
+      "text": "This verse teaches that neither objects, nor people, nor random events control our destiny. Allah alone brings benefit and removes harm."
+    },
+    {
+      "id": "faith_superstitions_28",
+      "type": "quranEvidence",
+      "text": "Allah also tells us about the people of Pharaoh, who interpreted their hardships as bad omens connected with Prophet Musa (peace be upon him). Allah rejected this way of thinking and clarified that their fate was in His Hands.\n(Surah Al-A'raf, 7:131)"
+    },
+    {
+      "id": "faith_superstitions_29",
+      "type": "quranEvidence",
+      "text": "Likewise, the people of one town blamed Allah's messengers for bringing them misfortune. The messengers replied that the real cause lay within the people themselves and in their attitude toward the truth.\n(Surah Ya-Sin, 36:18–19)"
+    },
+    {
+      "id": "faith_superstitions_30",
+      "type": "mainText",
+      "text": "These verses demonstrate that people have long attempted to explain events through false omens. The Qur'an, however, returns people to the correct understanding: all events occur according to Allah's decree, while human beings are responsible for their faith, their actions, and their choices."
+    },
+    {
+      "id": "faith_superstitions_31",
+      "type": "section",
+      "title": "What Does the Authentic Sunnah Say About This?"
+    },
+    {
+      "id": "faith_superstitions_32",
+      "type": "mainText",
+      "text": "The Messenger of Allah ﷺ firmly purified the beliefs of Muslims from every form of superstition."
+    },
+    {
+      "id": "faith_superstitions_33",
+      "type": "hadithEvidence",
+      "text": "He taught that false omens possess no independent power and should never determine a believer's decisions.\n(Sahih al-Bukhari, no. 5757; Sahih Muslim, no. 2220)"
+    },
+    {
+      "id": "faith_superstitions_34",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ also explained that if such thoughts enter a person's mind, they should not allow them to govern their decisions. A believer should continue with any lawful action while placing reliance upon Allah, not upon imagined signs.\n(Musnad Ahmad, no. 7045; Sunan Abu Dawud, no. 3910)"
+    },
+    {
+      "id": "faith_superstitions_35",
+      "type": "hadithEvidence",
+      "text": "Another authentic narration states that the Messenger of Allah ﷺ loved good words and optimism. This was not superstition or belief in omens. Rather, it is a form of positive expectation that strengthens hope in Allah's mercy without attaching the future to imaginary signs.\n(Sahih al-Bukhari, no. 5776; Sahih Muslim, no. 2224)"
+    },
+    {
+      "id": "faith_superstitions_36",
+      "type": "mainText",
+      "text": "Thus, the Sunnah teaches a Muslim to live according to two essential principles: making use of lawful means while placing complete reliance upon Allah alone, never allowing superstitions or false omens to govern the heart or one's decisions."
+    },
+    {
+      "id": "faith_superstitions_37",
+      "type": "section",
+      "title": "How Did the Companions of the Messenger of Allah ﷺ Respond to Bad Omens?"
+    },
+    {
+      "id": "faith_superstitions_38",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ were raised upon pure tawhid. They understood that nothing could bring benefit or harm except by Allah's permission. Therefore, they did not abandon lawful actions because of bad omens, nor did they tie their destiny to signs or superstitions."
+    },
+    {
+      "id": "faith_superstitions_39",
+      "type": "mainText",
+      "text": "If feelings of anxiety arose in their hearts, they did not submit to them. Instead, they strengthened their reliance upon Allah, turned to Him in supplication, asked Him for blessing, and continued with their lawful affairs."
+    },
+    {
+      "id": "faith_superstitions_40",
+      "type": "mainText",
+      "text": "They made use of real causes: they prepared for journeys, took the necessary provisions with them, sought treatment when ill, and consulted people of knowledge and experience. Yet they never regarded these means as independent of Allah's will."
+    },
+    {
+      "id": "faith_superstitions_41",
+      "type": "mainText",
+      "text": "This attitude combined two essential principles: a person does everything within their lawful means while entrusting the outcome entirely to their Lord."
+    },
+    {
+      "id": "faith_superstitions_42",
+      "type": "section",
+      "title": "How Have the Scholars Explained This?"
+    },
+    {
+      "id": "faith_superstitions_43",
+      "type": "mainText",
+      "text": "The scholars of Ahl al-Sunnah explained that superstition is among the diseases of the heart because it causes a person to attach hope and fear to things to which Allah has given no independent power."
+    },
+    {
+      "id": "faith_superstitions_44",
+      "type": "mainText",
+      "text": "Imam al-Nawawi, in his commentary on the hadiths concerning bad omens, explained that a Muslim should not abandon a lawful action because of such feelings. If a person continues with their task while relying upon Allah, then they have not submitted to these whispers."
+    },
+    {
+      "id": "faith_superstitions_45",
+      "type": "mainText",
+      "text": "Shaykh al-Islam Ibn Taymiyyah also explained that many false omens exist only in people's imagination. The heart remembers occasions when events happened to coincide and forgets the many times when nothing followed. Thus, such beliefs are strengthened not by evidence but by human fears."
+    },
+    {
+      "id": "faith_superstitions_46",
+      "type": "mainText",
+      "text": "The scholars also emphasized an important distinction."
+    },
+    {
+      "id": "faith_superstitions_47",
+      "type": "mainText",
+      "text": "If a physician warns about a high risk of complications based on knowledge and experience, this is not superstition."
+    },
+    {
+      "id": "faith_superstitions_48",
+      "type": "mainText",
+      "text": "If an engineer forbids using a structurally unsafe bridge, this is not superstition."
+    },
+    {
+      "id": "faith_superstitions_49",
+      "type": "mainText",
+      "text": "If meteorologists warn of a severe storm and someone postpones their journey, this is not belief in omens but the proper use of available information."
+    },
+    {
+      "id": "faith_superstitions_50",
+      "type": "mainText",
+      "text": "However, if a decision is made solely because \"today is an unlucky day,\" \"a black cat crossed the road,\" \"a certain person entered the house first,\" or \"I had a bad dream,\" then the decision is based on an entirely different foundation."
+    },
+    {
+      "id": "faith_superstitions_51",
+      "type": "mainText",
+      "text": "Islam calls people to rely on knowledge, evidence, and lawful means—not on imaginary connections."
+    },
+    {
+      "id": "faith_superstitions_52",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "faith_superstitions_53",
+      "type": "mainText",
+      "text": "Imagine a pair of scales."
+    },
+    {
+      "id": "faith_superstitions_54",
+      "type": "mainText",
+      "text": "On one side are knowledge, experience, the advice of qualified experts, the Shariah, and genuine causes."
+    },
+    {
+      "id": "faith_superstitions_55",
+      "type": "mainText",
+      "text": "On the other side are fears, coincidences, rumors, assumptions, and superstitions."
+    },
+    {
+      "id": "faith_superstitions_56",
+      "type": "mainText",
+      "text": "A believer makes decisions based on the first side, not the second."
+    },
+    {
+      "id": "faith_superstitions_57",
+      "type": "mainText",
+      "text": "At the same time, even the most reliable means do not guarantee outcomes by themselves. They are only means that Allah has placed within His creation."
+    },
+    {
+      "id": "faith_superstitions_58",
+      "type": "mainText",
+      "text": "Therefore, the correct approach is:"
+    },
+    {
+      "id": "faith_superstitions_59",
+      "type": "mainText",
+      "text": "Use lawful means + seek Allah's help + rely upon Him + accept His decree."
+    },
+    {
+      "id": "faith_superstitions_60",
+      "type": "section",
+      "title": "Examples from Everyday Life"
+    },
+    {
+      "id": "faith_superstitions_61",
+      "type": "subtitle",
+      "text": "In Family Life"
+    },
+    {
+      "id": "faith_superstitions_62",
+      "type": "mainText",
+      "text": "Some people believe that a wedding should not be held during a certain month or on a particular day because the marriage will supposedly become unhappy."
+    },
+    {
+      "id": "faith_superstitions_63",
+      "type": "mainText",
+      "text": "If this belief is based only on traditional superstitions, it has no foundation in Islam."
+    },
+    {
+      "id": "faith_superstitions_64",
+      "type": "mainText",
+      "text": "However, if a family postpones the wedding because guests cannot attend, because of financial difficulties, or for other genuine reasons, this is ordinary planning—not superstition."
+    },
+    {
+      "id": "faith_superstitions_65",
+      "type": "subtitle",
+      "text": "During Illness"
+    },
+    {
+      "id": "faith_superstitions_66",
+      "type": "mainText",
+      "text": "A person reads online that a certain object or practice is \"guaranteed to bring healing,\" even though neither the Shariah nor medical science confirms this."
+    },
+    {
+      "id": "faith_superstitions_67",
+      "type": "mainText",
+      "text": "Such trust is dangerous."
+    },
+    {
+      "id": "faith_superstitions_68",
+      "type": "mainText",
+      "text": "Seeking medical care, undergoing examinations, following prescribed treatment, and observing the recommendations of qualified healthcare professionals are all lawful means that a Muslim should use."
+    },
+    {
+      "id": "faith_superstitions_69",
+      "type": "subtitle",
+      "text": "At Work"
+    },
+    {
+      "id": "faith_superstitions_70",
+      "type": "mainText",
+      "text": "Before an important job interview, someone hears unpleasant news and decides it is a bad omen, so they cancel the interview."
+    },
+    {
+      "id": "faith_superstitions_71",
+      "type": "mainText",
+      "text": "This is an example of a false omen."
+    },
+    {
+      "id": "faith_superstitions_72",
+      "type": "mainText",
+      "text": "It is entirely different if they become ill, are unprepared, or officially learn that the interview has been postponed. In that case, the decision is based on real circumstances."
+    },
+    {
+      "id": "faith_superstitions_73",
+      "type": "subtitle",
+      "text": "In Business"
+    },
+    {
+      "id": "faith_superstitions_74",
+      "type": "mainText",
+      "text": "A business owner refuses to sign a profitable contract simply because they dislike the date or the room number."
+    },
+    {
+      "id": "faith_superstitions_75",
+      "type": "mainText",
+      "text": "This has nothing to do with Islam."
+    },
+    {
+      "id": "faith_superstitions_76",
+      "type": "mainText",
+      "text": "However, if careful review of the documents reveals serious legal risks or signs of fraud, declining the agreement is an example of reasonable caution."
+    },
+    {
+      "id": "faith_superstitions_77",
+      "type": "subtitle",
+      "text": "While Traveling"
+    },
+    {
+      "id": "faith_superstitions_78",
+      "type": "mainText",
+      "text": "Before setting out, someone witnesses a traffic accident and decides not to travel."
+    },
+    {
+      "id": "faith_superstitions_79",
+      "type": "mainText",
+      "text": "If the only reason for canceling the trip is the belief that it is a bad omen, this is incorrect."
+    },
+    {
+      "id": "faith_superstitions_80",
+      "type": "mainText",
+      "text": "However, if the road is actually closed, the weather has become dangerous, the vehicle is unsafe, or official warnings have been issued, postponing the journey is a wise decision."
+    },
+    {
+      "id": "faith_superstitions_81",
+      "type": "subtitle",
+      "text": "During Pregnancy and Concerning Children"
+    },
+    {
+      "id": "faith_superstitions_82",
+      "type": "mainText",
+      "text": "People sometimes claim that a pregnant woman should not look at certain things, leave the house on particular days, or buy baby items before the child is born, otherwise misfortune will occur."
+    },
+    {
+      "id": "faith_superstitions_83",
+      "type": "mainText",
+      "text": "Such claims are often part of popular superstition and have no basis in the Shariah."
+    },
+    {
+      "id": "faith_superstitions_84",
+      "type": "mainText",
+      "text": "If, however, a physician recommends certain restrictions because of the mother's or the baby's health, those recommendations should be followed because they are based on professional knowledge."
+    },
+    {
+      "id": "faith_superstitions_85",
+      "type": "subtitle",
+      "text": "Messages on the Internet"
+    },
+    {
+      "id": "faith_superstitions_86",
+      "type": "mainText",
+      "text": "Messages sometimes circulate saying:"
+    },
+    {
+      "id": "faith_superstitions_87",
+      "type": "mainText",
+      "text": "\"Forward this to ten people and you will receive good news.\""
+    },
+    {
+      "id": "faith_superstitions_88",
+      "type": "mainText",
+      "text": "\"If you do not forward it, misfortune will befall you.\""
+    },
+    {
+      "id": "faith_superstitions_89",
+      "type": "mainText",
+      "text": "\"Today is a special day—something terrible will certainly happen.\""
+    },
+    {
+      "id": "faith_superstitions_90",
+      "type": "mainText",
+      "text": "Such messages possess no power whatsoever."
+    },
+    {
+      "id": "faith_superstitions_91",
+      "type": "mainText",
+      "text": "A Muslim does not base decisions on such messages and does not spread material founded upon fear and superstition."
+    },
+    {
+      "id": "faith_superstitions_92",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "faith_superstitions_93",
+      "type": "commonMistake",
+      "text": "Looking for hidden signs in every coincidence."
+    },
+    {
+      "id": "faith_superstitions_94",
+      "type": "commonMistake",
+      "text": "Making decisions based on fear instead of reason and the Shariah."
+    },
+    {
+      "id": "faith_superstitions_95",
+      "type": "commonMistake",
+      "text": "Abandoning lawful actions because of bad omens."
+    },
+    {
+      "id": "faith_superstitions_96",
+      "type": "commonMistake",
+      "text": "Confusing real causes with superstitions."
+    },
+    {
+      "id": "faith_superstitions_97",
+      "type": "commonMistake",
+      "text": "Completely ignoring genuine risks while saying, \"I simply rely upon Allah.\""
+    },
+    {
+      "id": "faith_superstitions_98",
+      "type": "commonMistake",
+      "text": "Assuming that every positive expectation is itself a superstition.\nOn the contrary, the Messenger of Allah ﷺ loved good words and optimism. If someone hears encouraging words, feels hopeful because of them, and at the same time understands that everything depends solely upon Allah, this is not superstition. Such positive encouragement does not become an independent cause of future events and does not replace reliance upon Allah."
+    },
+    {
+      "id": "faith_superstitions_99",
+      "type": "commonMistake",
+      "text": "Hastily judging specific individuals by accusing them of major sins or disbelief because of certain statements or actions.\nMany people repeat traditional expressions out of habit or ignorance. Therefore, knowledge, clarification, and fairness must come first. Matters of creed cannot be decided hastily or without fulfilling the conditions explained by the scholars of Islam."
+    },
+    {
+      "id": "faith_superstitions_100",
+      "type": "section",
+      "title": "Self-Reflection"
+    },
+    {
+      "id": "faith_superstitions_101",
+      "type": "questions",
+      "title": "Self-Reflection",
+      "items": [
+        "Do any superstitions or supposed signs cause me to change my plans?",
+        "Do I fear certain numbers, days, animals, or random events?",
+        "Can I distinguish between real causes and baseless fears?",
+        "Before making important decisions, do I turn to Allah, or do I spend more time searching for \"signs\"?",
+        "Do I share messages that spread superstitious fear?",
+        "Can I both make use of lawful means and place complete reliance upon Allah?",
+        "Am I quick to judge other people without knowing their beliefs or circumstances?"
+      ]
+    },
+    {
+      "id": "faith_superstitions_102",
+      "type": "section",
+      "title": "One Week of Practice"
+    },
+    {
+      "id": "faith_superstitions_103",
+      "type": "practice",
+      "title": "One Week of Practice",
+      "text": "During the coming week, try to do the following.",
+      "items": [
+        "Before every important decision, ask yourself: \"Is my decision based on knowledge, real causes, and lawful means, or only on fear of a supposed omen?\"",
+        "If you feel affected by what seems to be a bad omen, do not allow it to change your decision. Turn to Allah in supplication, strengthen your reliance upon Him, and continue with your lawful action.",
+        "Every day, remember at least one occasion when Allah helped you despite your fears. This strengthens reliance upon Him and weakens the influence of baseless anxieties.",
+        "If you receive a message containing superstitious promises or threats, do not forward it. Instead, remind yourself and others that benefit and harm belong to Allah alone.",
+        "Before going to sleep, reflect on your day and ask yourself: \"Today, were my decisions guided by knowledge and reliance upon Allah, or by random fears?\""
+      ]
+    },
+    {
+      "id": "faith_superstitions_104",
+      "type": "section",
+      "title": "Conclusion"
+    },
+    {
+      "id": "faith_superstitions_105",
+      "type": "mainText",
+      "text": "Superstitions seem insignificant only until a person realizes how gradually they begin controlling thoughts, decisions, and emotions. Islam frees the believer from this dependence and directs the heart toward Allah alone."
+    },
+    {
+      "id": "faith_superstitions_106",
+      "type": "mainText",
+      "text": "A Muslim does not live in a world ruled by random signs. A Muslim lives in a world governed by Allah."
+    },
+    {
+      "id": "faith_superstitions_107",
+      "type": "mainText",
+      "text": "For this reason, a believer considers real causes, listens to knowledgeable professionals, practices reasonable caution, but never attributes independent power to these means. They know that success comes only by Allah's will and that every trial occurs only by His permission."
+    },
+    {
+      "id": "faith_superstitions_108",
+      "type": "mainText",
+      "text": "When the heart becomes filled with correct reliance upon Allah, dependence on superstitions, false omens, and baseless fears disappears. In their place come tranquility, confidence, sincerity, and contentment with Allah's decree."
+    },
+    {
+      "id": "faith_superstitions_109",
+      "type": "mainText",
+      "text": "Such a heart endures trials more patiently, makes wiser decisions, and holds more firmly to true tawhid."
+    }
+  ]
+}

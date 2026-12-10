@@ -1,0 +1,238 @@
+{
+  "lessonId": "topic_life_usury",
+  "title": "Ribo va sudxo‘rlik",
+  "subtitle": "Riboning umumiy taqiqini tushunish taqvoni saqlashga, mol-mulkni haromdan himoya qilishga va moliyaviy munosabatlarni adolat asosida qurishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_usury_1",
+      "type": "section",
+      "title": "Ribo va sudxo‘rlik"
+    },
+    {
+      "id": "life_usury_2",
+      "type": "mainText",
+      "text": "Ribo (sudxo‘rlik) Islomdagi eng og‘ir haromlardan biridir. U Shariat tomonidan taqiqlangan nohaq orttirish bilan bog‘liq. Savdodan farqli o‘laroq, unda tovar yoki xizmatlar tomonlarning o‘zaro roziligi va tadbirkorlik tavakkalini qabul qilgan holda ayirboshlanadi. Qarz esa yordam berish va berilgan mablag‘ni qaytarib olish uchun mo‘ljallangan bo‘lib, harom daromad olish uchun emas. Shuning uchun savdo bilan ribo bir xil narsa emas."
+    },
+    {
+      "id": "life_usury_3",
+      "type": "mainText",
+      "text": "Muammolar inson har qanday yo‘l bilan foyda topishga intilganda, halol savdo bilan harom riboni farqlamaganida, mazmuni tushunarsiz shartnomalarni imzolaganida yoki bu taqiqka yengil qaraganida yuzaga keladi."
+    },
+    {
+      "id": "life_usury_4",
+      "type": "mainText",
+      "text": "Yechim Shariatning umumiy tamoyillarini o‘rganish, halol daromad yo‘llarini tanlash, shartnomalarga diqqat bilan yondashish va ilmsiz holda shubhali qarorlar chiqarishdan tiyilishdan iborat."
+    },
+    {
+      "id": "life_usury_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_usury_6",
+      "type": "introduction",
+      "text": "Riboning umumiy taqiqini tushunish taqvoni saqlashga, mol-mulkni haromdan himoya qilishga va moliyaviy munosabatlarni adolat asosida qurishga yordam beradi."
+    },
+    {
+      "id": "life_usury_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_usury_8",
+      "type": "mainText",
+      "text": "Mo‘min ribodan tiyiladi, halol savdoga intiladi va haromligi noma’lum bo‘lgan moliyaviy munosabatlarga kirishmaydi."
+    },
+    {
+      "id": "life_usury_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_usury_10",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Alloh savdoni halol, riboni esa harom qildi.»\n«Al-Baqara» surasi, 2:275.",
+      "_closed": true
+    },
+    {
+      "id": "life_usury_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Ey iymon keltirganlar! Agar chin mo‘min bo‘lsangiz, Allohdan qo‘rqingiz va ribodan qolgan narsani tark etingiz.»\n«Al-Baqara» surasi, 2:278.",
+      "_closed": true
+    },
+    {
+      "id": "life_usury_12",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Agar bunday qilmasangiz, Alloh va Uning Rasulidan bo‘ladigan urushni biling...»\n«Al-Baqara» surasi, 2:279.",
+      "_closed": true
+    },
+    {
+      "id": "life_usury_13",
+      "type": "mainText",
+      "text": "Bu oyatlar halol savdo bilan harom ribo o‘rtasidagi farqni aniq ko‘rsatadi va bu gunohning og‘irligi haqida ogohlantiradi."
+    },
+    {
+      "id": "life_usury_14",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_usury_15",
+      "type": "hadithEvidence",
+      "text": "Jobir رضي الله عنه rivoyat qilganlar:\n«Rasululloh ﷺ ribo oluvchini, uni to‘lovchini, bitimni yozuvchini va uning ikki guvohini la’natladilar hamda: “Ularning barchasi barobardir”, dedilar.»\nSahih Muslim (1598).",
+      "_closed": true
+    },
+    {
+      "id": "life_usury_16",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Payg‘ambar ﷺ dedilar:\n«Yetti halok qiluvchi gunohdan saqlaninglar...»\nU zot ular qatorida riboni ham zikr qildilar.\nSahih al-Buxoriy (2766); Sahih Muslim (89).",
+      "_closed": true
+    },
+    {
+      "id": "life_usury_17",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_usury_18",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari ribo taqiqiga jiddiy munosabatda bo‘lganlar, shubhali mulkiy munosabatlardan saqlanishga harakat qilganlar va halol savdoga amal qilganlar."
+    },
+    {
+      "id": "life_usury_19",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_usury_20",
+      "type": "mainText",
+      "text": "Imom an-Navaviy ribo taqiqining og‘irligini va undan voz kechishning vojibligini tushuntirgan. Qarang: «Sharh Sahih Muslim», 1598-hadis sharhi."
+    },
+    {
+      "id": "life_usury_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy katta gunohlar va ribo taqiqi haqidagi hadislarni batafsil sharhlagan. Qarang: «Fath al-Bari», 2766-hadis sharhi."
+    },
+    {
+      "id": "life_usury_22",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_usury_23",
+      "type": "mainText",
+      "text": "Savdo tovar yoki xizmatlarni ayirboshlashga asoslanadi va tadbirkorlik tavakkalini o‘z ichiga oladi. Qarz esa vaqtinchalik yordam berish va keyinchalik qarzni qaytarish uchun mo‘ljallangan. Shu sababli har qanday foydani savdo yoki har qanday shartnomani ilmsiz holda halol deb hisoblash mumkin emas. Murakkab moliyaviy hujjatlarni imzolashdan oldin ularning mazmunini diqqat bilan o‘rganish va maslahat olish foydalidir. Muayyan bank mahsulotlari, kreditlar, investitsiyalar yoki boshqa moliyaviy shartnomalar haqida mustaqil ravishda diniy hukm chiqarmaslik kerak."
+    },
+    {
+      "id": "life_usury_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_usury_25",
+      "type": "commonMistake",
+      "text": "Savdo bilan riboni bir xil deb hisoblash."
+    },
+    {
+      "id": "life_usury_26",
+      "type": "commonMistake",
+      "text": "Shartlarini tushunmasdan shartnomalarni imzolash."
+    },
+    {
+      "id": "life_usury_27",
+      "type": "commonMistake",
+      "text": "Har qanday yo‘l bilan foyda izlash."
+    },
+    {
+      "id": "life_usury_28",
+      "type": "commonMistake",
+      "text": "Ilmsiz holda diniy hukm berish yoki qabul qilish."
+    },
+    {
+      "id": "life_usury_29",
+      "type": "commonMistake",
+      "text": "Muayyan moliyaviy mahsulotlarni o‘zboshimchalik bilan halol yoki harom deb e’lon qilish."
+    },
+    {
+      "id": "life_usury_30",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_usury_31",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_usury_32",
+      "type": "section",
+      "title": "Men halol daromad topishga intilamanmi?"
+    },
+    {
+      "id": "life_usury_33",
+      "type": "section",
+      "title": "Shartnomalarni imzolashdan oldin ularning shartlarini o‘rganamanmi?"
+    },
+    {
+      "id": "life_usury_34",
+      "type": "section",
+      "title": "Moliyaviy masalalarni tushunmaganimda tushuntirish so‘rab murojaat qilamanmi?"
+    },
+    {
+      "id": "life_usury_35",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_usury_36",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "«Al-Baqara» surasidagi ribo taqiqi haqidagi oyatlarni o‘qing.",
+        "Amaldagi shartnomalaringizning shartlarini tushunayotganingizni tekshiring.",
+        "Mazmunini tushunmaydigan moliyaviy hujjatlarni imzolamang.",
+        "Agar murakkab masala yuzaga kelsa, ishonchli, ilmli olim va malakali moliyaviy-huquqiy mutaxassisga murojaat qiling."
+      ]
+    },
+    {
+      "id": "life_usury_37",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_usury_38",
+      "type": "mainText",
+      "text": "Ribo Islomdagi eng og‘ir haromlardan biridir. Savdo esa Shariat talablariga rioya qilingan holda aslida haloldir. Mo‘min harom daromaddan tiyiladi, moliyaviy majburiyatlariga mas’uliyat bilan yondashadi va murakkab shartnomalar haqida shoshma-shosharlik bilan xulosa chiqarmaydi. Har bir muayyan bank mahsuloti, moliyaviy shartnoma, investitsiya loyihasi yoki boshqa murakkab mulkiy masala bo‘yicha ishonchli, ilmli olim hamda tegishli malakali moliyaviy-huquqiy mutaxassisga murojaat qilish zarur."
+    }
+  ]
+}

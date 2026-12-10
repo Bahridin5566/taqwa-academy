@@ -1,0 +1,595 @@
+{
+  "lessonId": "topic_character_stubbornness",
+  "title": "Stubbornness",
+  "subtitle": "Stubbornness is refusing to accept the truth or admit one's mistake despite clear evidence; a believer loves the truth more than his own opinion and is not ashamed to correct his mistakes.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqara 2:206; Az-Zumar 39:17-18; Al-Isra 17:37",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim; Sunan at-Tirmidhi",
+      "reference": "Muslim 91; at-Tirmidhi 1977",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "stubbornness_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "stubbornness_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "stubbornness_why_2",
+      "type": "introduction",
+      "text": "The first is very stubborn."
+    },
+    {
+      "id": "stubbornness_why_3",
+      "type": "introduction",
+      "text": "Even when he realizes that he is wrong, he refuses to admit it."
+    },
+    {
+      "id": "stubbornness_why_4",
+      "type": "introduction",
+      "text": "He finds it difficult to accept advice, change his opinion, or apologize."
+    },
+    {
+      "id": "stubbornness_why_5",
+      "type": "introduction",
+      "text": "He continues arguing simply because he does not want to appear defeated."
+    },
+    {
+      "id": "stubbornness_why_6",
+      "type": "introduction",
+      "text": "Sometimes he rejects the truth simply because it comes from someone he dislikes."
+    },
+    {
+      "id": "stubbornness_why_7",
+      "type": "introduction",
+      "text": "As a result, he repeats the same mistakes over and over again."
+    },
+    {
+      "id": "stubbornness_why_8",
+      "type": "introduction",
+      "text": "The second person can also make mistakes."
+    },
+    {
+      "id": "stubbornness_why_9",
+      "type": "introduction",
+      "text": "However, when clear evidence is presented to him, he is not ashamed to admit that he was wrong."
+    },
+    {
+      "id": "stubbornness_why_10",
+      "type": "introduction",
+      "text": "If he realizes his mistake, he appreciates the advice, corrects himself, and does not consider this humiliating."
+    },
+    {
+      "id": "stubbornness_why_11",
+      "type": "introduction",
+      "text": "For him, following the truth is more important than proving himself right at any cost."
+    },
+    {
+      "id": "stubbornness_why_12",
+      "type": "introduction",
+      "text": "Which of these two people will others respect?"
+    },
+    {
+      "id": "stubbornness_why_13",
+      "type": "introduction",
+      "text": "Which one will Allah love?"
+    },
+    {
+      "id": "stubbornness_why_14",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "stubbornness_why_15",
+      "type": "introduction",
+      "text": "Humility before the truth and the willingness to abandon one's mistakes are signs of strong character and mature faith."
+    },
+    {
+      "id": "stubbornness_why_16",
+      "type": "introduction",
+      "text": "These qualities help a person continue growing, maintain healthy relationships, and draw closer to the pleasure of Allah."
+    },
+    {
+      "id": "stubbornness_why_17",
+      "type": "introduction",
+      "text": "Stubbornness does exactly the opposite."
+    },
+    {
+      "id": "stubbornness_why_18",
+      "type": "introduction",
+      "text": "It closes the heart to the truth, destroys relationships, prevents personal growth, and makes a person a prisoner of his own ego."
+    },
+    {
+      "id": "stubbornness_why_19",
+      "type": "introduction",
+      "text": "Very often, stubbornness is caused not by a lack of knowledge but by pride."
+    },
+    {
+      "id": "stubbornness_why_20",
+      "type": "introduction",
+      "text": "A person becomes more concerned with protecting his ego than accepting the truth."
+    },
+    {
+      "id": "stubbornness_why_21",
+      "type": "introduction",
+      "text": "All of the Prophets accepted the truth and called people to follow it."
+    },
+    {
+      "id": "stubbornness_why_22",
+      "type": "introduction",
+      "text": "They never rejected what was right simply because it came from someone else."
+    },
+    {
+      "id": "stubbornness_why_23",
+      "type": "introduction",
+      "text": "This was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "stubbornness_why_24",
+      "type": "introduction",
+      "text": "He always accepted the truth, listened to sincere advice, and taught his Companions to correct their mistakes without stubbornness or arrogance."
+    },
+    {
+      "id": "stubbornness_why_25",
+      "type": "introduction",
+      "text": "That is why Islam teaches a believer to love the truth more than his own opinion and to abandon his mistakes as soon as the truth becomes clear."
+    },
+    {
+      "id": "stubbornness_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what stubbornness means in Islam;",
+        "why it is often connected to pride;",
+        "the consequences stubbornness has for individuals and society;",
+        "how standing firm upon the truth differs from sinful stubbornness;",
+        "how to develop humility before the truth and the willingness to admit your mistakes."
+      ]
+    },
+    {
+      "id": "stubbornness_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "stubbornness_main_1",
+      "type": "mainText",
+      "text": "Stubbornness is refusing to accept the truth or admit one's mistake despite clear evidence. A believer loves the truth more than his own opinion, accepts sincere advice, and is never ashamed to correct his mistakes for the sake of Allah."
+    },
+    {
+      "id": "stubbornness_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "stubbornness_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"When it is said to him, 'Fear Allah,' pride drives him further into sin...\"\nSurah Al-Baqarah, 2:206."
+    },
+    {
+      "id": "stubbornness_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nOne of the main causes of stubbornness is pride. A person rejects advice not because it is false, but because he does not want to admit that he was wrong."
+    },
+    {
+      "id": "stubbornness_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Give good news to My servants who listen attentively to what is said and follow the best of it. They are the ones whom Allah has guided, and they are the people of understanding.\"\nSurah Az-Zumar, 39:17–18."
+    },
+    {
+      "id": "stubbornness_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA believer listens carefully to advice and follows what is true. He does not reject the truth simply because it conflicts with his previous opinion."
+    },
+    {
+      "id": "stubbornness_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Do not walk upon the earth arrogantly. Indeed, you can neither split the earth nor reach the height of the mountains.\"\nSurah Al-Isra, 17:37."
+    },
+    {
+      "id": "stubbornness_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nArrogance does not befit a servant of Allah. Humility opens the heart to the truth, while pride leads to stubbornness."
+    },
+    {
+      "id": "stubbornness_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "stubbornness_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Arrogance is rejecting the truth and looking down on people.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 91."
+    },
+    {
+      "id": "stubbornness_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nRejecting the truth after it has become clear is one of the signs of arrogance. That is why stubbornness is often the result of pride."
+    },
+    {
+      "id": "stubbornness_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"A believer is not one who constantly argues, curses others, speaks indecently, or behaves in a harsh manner.\"\nNarrated by:\nImam At-Tirmidhi, Sunan, Hadith No. 1977 (*graded hasan*)."
+    },
+    {
+      "id": "stubbornness_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nA believer does not seek to win every argument. For him, good character and following the truth are more important than proving himself right at any cost."
+    },
+    {
+      "id": "stubbornness_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "stubbornness_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Khattab رضي الله عنه said:\n\"May Allah have mercy on the person who shows me my faults.\"\nSource:\nThis is a well-known statement of the Rightly Guided Caliph Umar رضي الله عنه and is widely quoted in books on Islamic ethics."
+    },
+    {
+      "id": "stubbornness_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions did not consider admitting their mistakes to be humiliating. They appreciated sincere advice because it helped them become better and draw closer to the pleasure of Allah."
+    },
+    {
+      "id": "stubbornness_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"Follow the truth, even if it is against yourself.\"\nSource:\nThis meaning is found in works on Islamic ethics and the teachings of the righteous predecessors."
+    },
+    {
+      "id": "stubbornness_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nFor the Companions, the truth was more valuable than personal pride. Whenever they realized that the truth was on the other side, they were willing to abandon their own opinion."
+    },
+    {
+      "id": "stubbornness_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "stubbornness_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "stubbornness_scholars_2",
+      "type": "quote",
+      "text": "\"When the truth becomes clear to a person, it becomes obligatory for him to accept it and abandon his previous opinion. Persisting after clear evidence has appeared is not permissible.\""
+    },
+    {
+      "id": "stubbornness_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim*."
+    },
+    {
+      "id": "stubbornness_scholars_4",
+      "type": "mainText",
+      "text": "These words show that the honor of a Muslim does not lie in always being right, but in always following the truth."
+    },
+    {
+      "id": "stubbornness_scholars_5",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "stubbornness_scholars_6",
+      "type": "quote",
+      "text": "\"Nothing benefits the heart more than humility before the truth, and nothing harms it more than pride that causes a person to reject it.\""
+    },
+    {
+      "id": "stubbornness_scholars_7",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about the diseases of the heart and the purification of the soul."
+    },
+    {
+      "id": "stubbornness_scholars_8",
+      "type": "mainText",
+      "text": "These words remind us that stubbornness harms the stubborn person before it harms anyone else, because it deprives him of the opportunity to improve himself."
+    },
+    {
+      "id": "stubbornness_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "stubbornness_simple_1",
+      "type": "mainText",
+      "text": "Stubbornness is the deliberate refusal to abandon an incorrect opinion, action, or decision after the truth has become clear."
+    },
+    {
+      "id": "stubbornness_simple_2",
+      "type": "mainText",
+      "text": "It is usually driven by pride, ego, or the desire to always be right."
+    },
+    {
+      "id": "stubbornness_simple_3",
+      "type": "mainText",
+      "text": "It is important to distinguish stubbornness from steadfastness."
+    },
+    {
+      "id": "stubbornness_simple_4",
+      "type": "mainText",
+      "text": "Remaining firm upon the truth, even under pressure, is praiseworthy."
+    },
+    {
+      "id": "stubbornness_simple_5",
+      "type": "mainText",
+      "text": "However, clinging to an error after clear evidence has appeared is stubbornness."
+    },
+    {
+      "id": "stubbornness_simple_6",
+      "type": "mainText",
+      "text": "Stubbornness often leads to other sins, including:"
+    },
+    {
+      "id": "stubbornness_simple_7",
+      "type": "mainText",
+      "text": "arrogance;"
+    },
+    {
+      "id": "stubbornness_simple_8",
+      "type": "mainText",
+      "text": "injustice;"
+    },
+    {
+      "id": "stubbornness_simple_9",
+      "type": "mainText",
+      "text": "constant arguments;"
+    },
+    {
+      "id": "stubbornness_simple_10",
+      "type": "mainText",
+      "text": "refusing sincere advice;"
+    },
+    {
+      "id": "stubbornness_simple_11",
+      "type": "mainText",
+      "text": "blaming others instead of admitting one's own mistakes;"
+    },
+    {
+      "id": "stubbornness_simple_12",
+      "type": "mainText",
+      "text": "destroying trust and relationships."
+    },
+    {
+      "id": "stubbornness_simple_13",
+      "type": "mainText",
+      "text": "Stubbornness may appear in many forms:"
+    },
+    {
+      "id": "stubbornness_simple_14",
+      "type": "mainText",
+      "text": "denying obvious facts;"
+    },
+    {
+      "id": "stubbornness_simple_15",
+      "type": "mainText",
+      "text": "refusing to admit one's mistakes;"
+    },
+    {
+      "id": "stubbornness_simple_16",
+      "type": "mainText",
+      "text": "refusing to apologize;"
+    },
+    {
+      "id": "stubbornness_simple_17",
+      "type": "mainText",
+      "text": "constantly justifying one's own actions;"
+    },
+    {
+      "id": "stubbornness_simple_18",
+      "type": "mainText",
+      "text": "arguing for the sake of winning rather than discovering the truth;"
+    },
+    {
+      "id": "stubbornness_simple_19",
+      "type": "mainText",
+      "text": "rejecting beneficial advice simply because it came from someone else."
+    },
+    {
+      "id": "stubbornness_simple_20",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "stubbornness_simple_21",
+      "type": "mainText",
+      "text": "loves the truth more than his own opinion;"
+    },
+    {
+      "id": "stubbornness_simple_22",
+      "type": "mainText",
+      "text": "admits his mistakes;"
+    },
+    {
+      "id": "stubbornness_simple_23",
+      "type": "mainText",
+      "text": "appreciates sincere advice;"
+    },
+    {
+      "id": "stubbornness_simple_24",
+      "type": "mainText",
+      "text": "corrects his shortcomings;"
+    },
+    {
+      "id": "stubbornness_simple_25",
+      "type": "mainText",
+      "text": "does not consider admitting a mistake humiliating;"
+    },
+    {
+      "id": "stubbornness_simple_26",
+      "type": "mainText",
+      "text": "remembers that only Allah is free from all error."
+    },
+    {
+      "id": "stubbornness_simple_27",
+      "type": "mainText",
+      "text": "Humility before the truth elevates a person."
+    },
+    {
+      "id": "stubbornness_simple_28",
+      "type": "mainText",
+      "text": "Stubbornness keeps him trapped in error."
+    },
+    {
+      "id": "stubbornness_simple_29",
+      "type": "mainText",
+      "text": "Imagine a traveler who has lost his way."
+    },
+    {
+      "id": "stubbornness_simple_30",
+      "type": "mainText",
+      "text": "Someone shows him the correct direction."
+    },
+    {
+      "id": "stubbornness_simple_31",
+      "type": "mainText",
+      "text": "But he replies:"
+    },
+    {
+      "id": "stubbornness_simple_32",
+      "type": "mainText",
+      "text": "\"I will continue on my own path because I don't want to admit that I was wrong.\""
+    },
+    {
+      "id": "stubbornness_simple_33",
+      "type": "mainText",
+      "text": "As a result, he moves even farther away from his destination."
+    },
+    {
+      "id": "stubbornness_simple_34",
+      "type": "mainText",
+      "text": "Stubbornness works in exactly the same way."
+    },
+    {
+      "id": "stubbornness_simple_35",
+      "type": "mainText",
+      "text": "It causes a person to cling to a mistake even after the correct path has become obvious."
+    },
+    {
+      "id": "stubbornness_simple_36",
+      "type": "mainText",
+      "text": "Humility before the truth, on the other hand, allows a person to correct himself quickly and continue moving forward."
+    },
+    {
+      "id": "stubbornness_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "stubbornness_life_examples",
+      "type": "list",
+      "items": [
+        "\"I will continue on my own path because I don't want to admit that I was wrong.\"",
+        "As a result, he moves even farther away from his destination.",
+        "It causes a person to cling to a mistake even after the correct path has become obvious."
+      ]
+    },
+    {
+      "id": "stubbornness_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "stubbornness_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"If I admit my mistake, people will stop respecting me.\" No. People usually respect those who honestly admit their mistakes and correct them far more than those who stubbornly deny them."
+    },
+    {
+      "id": "stubbornness_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"I must always defend my opinion.\" Not always. If it becomes clear that your opinion is wrong, continuing to defend it is no longer a matter of principle—it is stubbornness."
+    },
+    {
+      "id": "stubbornness_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"I won't accept advice from this person because I don't like him.\" The truth does not depend on who says it. A believer accepts beneficial advice regardless of the person who gives it."
+    },
+    {
+      "id": "stubbornness_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"I've already made my decision, so I can't change it.\" If it becomes clear that the decision was wrong, changing it is a sign of wisdom, not weakness."
+    },
+    {
+      "id": "stubbornness_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "stubbornness_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Is it easy for me to admit my mistakes?",
+        "Do I thank people for sincere and beneficial advice?",
+        "Am I willing to change my opinion when I see convincing evidence?",
+        "Do I sometimes argue simply to win?",
+        "Do I love the truth more than my own pride?"
+      ]
+    },
+    {
+      "id": "stubbornness_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "stubbornness_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "If someone points out one of your mistakes, do not justify yourself immediately. First, calmly consider whether there is truth in what they are saying.",
+        "At least once this week, consciously admit a small mistake and thank the person who helped you recognize it.",
+        "Every evening, write in the app one situation in which you overcame stubbornness, accepted sincere advice, or changed your opinion after clear evidence became apparent."
+      ]
+    },
+    {
+      "id": "stubbornness_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "stubbornness_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Stubbornness is refusing to accept the truth or admit one's mistake despite clear evidence.",
+        "Islam teaches believers to love the truth more than their own opinions.",
+        "Standing firm upon the truth differs from stubbornness because it is based on evidence rather than pride.",
+        "Pride is often the root cause of stubbornness and prevents a person from correcting himself.",
+        "The Messenger of Allah ﷺ taught that rejecting the truth is one of the signs of arrogance.",
+        "The more a person humbles himself before the truth for the sake of Allah, admits his mistakes, and accepts sincere advice, the faster he grows, the purer his heart becomes, and the closer he comes to the wisdom, mercy, and pleasure of his Lord."
+      ]
+    }
+  ]
+}

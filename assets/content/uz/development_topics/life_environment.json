@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_environment",
+  "title": "Atrof-muhitga g‘amxo‘rlik",
+  "subtitle": "Atrof-muhitga g‘amxo‘rlik mas’uliyatni, Allohning ne’matlari uchun shukr qilishni, insonlarni hurmat qilishni hamda tartib va poklikni saqlashga intilishni tarbiyalaydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religio‘sReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "so‘rceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "so‘rces": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_environment_1",
+      "type": "section",
+      "title": "Atrof-muhitga g‘amxo‘rlik"
+    },
+    {
+      "id": "life_environment_2",
+      "type": "mainText",
+      "text": "Ba’zilar atrof-muhitga g‘amxo‘rlik din bilan bog‘liq emas, deb hisoblaydilar. Boshqalar tabiat haqida gapiradilar, ammo o‘zlari isrofgarchilikka, atrofni ifloslantirishga yoki hayvonlarga shafqatsiz munosabatda bo‘lishga yo‘l qo‘yadilar. Islom inson yer yuzidagi xalifa ekanini o‘rgatadi. Shuning uchun u yer ne’matlaridan mas’uliyat bilan foydalanishi va zarar yetkazmasligi kerak."
+    },
+    {
+      "id": "life_environment_3",
+      "type": "mainText",
+      "text": "Yechim shundaki, suvga, hayvonlarga, o‘simliklarga va jamoat resurslariga ehtiyotkorlik bilan munosabatda bo‘lish, isrofgarchilikdan saqlanish, tozalikni asrash va atrofdagilarga zarar yetkazmaslik kerak."
+    },
+    {
+      "id": "life_environment_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_environment_5",
+      "type": "introduction",
+      "text": "Atrof-muhitga g‘amxo‘rlik mas’uliyatni, Allohning ne’matlari uchun shukr qilishni, insonlarni hurmat qilishni hamda tartib va poklikni saqlashga intilishni tarbiyalaydi."
+    },
+    {
+      "id": "life_environment_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_environment_7",
+      "type": "mainText",
+      "text": "Mo‘min Allohning ne’matlaridan oqilona foydalanadi, isrofgarchilik va zarar yetkazishdan tiyiladi hamda atrof-muhitni munosib holatda saqlashga intiladi."
+    },
+    {
+      "id": "life_environment_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_environment_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Parvardigoring farishtalarga: “Men yer yuzida xalifa yarataman”, degan edi.»\n«Al-Baqara» surasi, 2:30.",
+      "_closed": true
+    },
+    {
+      "id": "life_environment_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Mevalari pishganida ulardan yenglar, hosil yig‘ilgan kuni haqqini beringlar, ammo isrof qilmanglar. Albatta, U isrof qiluvchilarni sevmaydi.»\n«Al-An’om» surasi, 6:141.",
+      "_closed": true
+    },
+    {
+      "id": "life_environment_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Yer isloh qilinganidan keyin unda buzg‘unchilik qilmang.»\n«Al-A’rof» surasi, 7:56.",
+      "_closed": true
+    },
+    {
+      "id": "life_environment_12",
+      "type": "mainText",
+      "text": "Bu oyatlar insonning mas’uliyatini eslatadi, isrofgarchilikni taqiqlaydi hamda buzg‘unchilik va zarar tarqatmaslikka da’vat etadi."
+    },
+    {
+      "id": "life_environment_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_environment_14",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Molik رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Agar bir musulmon daraxt eksa yoki ekin eksa va undan inson, qush yoki hayvon yesa, bu uning uchun sadaqa bo‘ladi.»\nSahih al-Buxoriy (2320); Sahih Muslim (1553).",
+      "_closed": true
+    },
+    {
+      "id": "life_environment_15",
+      "type": "hadithEvidence",
+      "text": "Ibn Umar رضي الله عنهما rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Bir ayol qamab qo‘ygan mushugi o‘lg‘nicha unga qaramaganligi sababli azoblandi...»\nSahih al-Buxoriy (3318); Sahih Muslim (2242).",
+      "_closed": true
+    },
+    {
+      "id": "life_environment_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_environment_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari mol-mulk, yer, suv va hayvonlar Allohning omonati ekanini tushunganlar. Ular sababsiz zarar yetkazmaslikka harakat qilganlar, foydalanayotgan narsalariga ehtiyotkorlik bilan munosabatda bo‘lganlar va Allohning maxluqotlariga mehribonlikni taqvoning bir qismi deb bilganlar."
+    },
+    {
+      "id": "life_environment_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_environment_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy hayvonlarga rahm-shafqat haqidagi hadislarni sharhlar ekan, shafqatsiz munosabatni taqiqlash shar’iy asos bo‘lmasa, barcha hayvonlarga taalluqli ekanini tushuntirgan. Ibn Hajar al-Asqaloniy esa daraxt va o‘simlik ekish hamda undan insonlar va hayvonlarning foyda olishi savobi davom etadigan yaxshi amallardan ekanini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 2242-raqamli hadis sharhi; «Fath al-Bari», 2320-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_environment_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_environment_21",
+      "type": "mainText",
+      "text": "Atrof-muhitga g‘amxo‘rlik oddiy ishlardan boshlanadi: suvni zaruratsiz sarflamaslik, jamoat joylarini iflos qilmaslik, o‘simliklarga ehtiyotkorlik bilan munosabatda bo‘lish, hayvonlarga mehr-shafqat bilan muomala qilish, jamoat resurslaridan tejamkorlik bilan foydalanish va boshqalar foydalanadigan mulkni buzmaslik."
+    },
+    {
+      "id": "life_environment_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_environment_23",
+      "type": "mainText",
+      "text": "Inson foydalanib bo‘lgach, suvni yopadi va ortiqcha sarfga yo‘l qo‘ymaydi. Oila tabiat qo‘ynida dam olgandan so‘ng axlatni yig‘ishtirib ketadi. Hayvon egasi unga zarur parvarishni ta’minlaydi. Uy aholisi umumiy mulkka ehtiyotkorlik bilan munosabatda bo‘lib, hovli tozaligini saqlaydi."
+    },
+    {
+      "id": "life_environment_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_environment_25",
+      "type": "commonMistake",
+      "text": "Atrof-muhitga g‘amxo‘rlik Islom axloqiga taalluqli emas, deb hisoblash."
+    },
+    {
+      "id": "life_environment_26",
+      "type": "commonMistake",
+      "text": "Suv va boshqa resurslarni isrofgarchilik bilan sarflash."
+    },
+    {
+      "id": "life_environment_27",
+      "type": "commonMistake",
+      "text": "Hayvonlarga shafqatsiz munosabatda bo‘lish yoki ularga befarq qarash."
+    },
+    {
+      "id": "life_environment_28",
+      "type": "commonMistake",
+      "text": "Jamoat mulkiga zarar yetkazish yoki ortidan axlat qoldirish."
+    },
+    {
+      "id": "life_environment_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_environment_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_environment_31",
+      "type": "section",
+      "title": "Suv va boshqa resurslarga ehtiyotkorlik bilan munosabatda bo‘lamanmi?"
+    },
+    {
+      "id": "life_environment_32",
+      "type": "section",
+      "title": "Hayvonlarga, o‘simliklarga yoki jamoat mulkiga zarar yetkazmayapmanmi?"
+    },
+    {
+      "id": "life_environment_33",
+      "type": "section",
+      "title": "Borgan joylarimni o‘zimdan keyin toza qoldiramanmi?"
+    },
+    {
+      "id": "life_environment_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_environment_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Kundalik hayotingizda suvdan tejamkorlik bilan foydalaning.",
+        "Odamlar foydalanadigan joydagi axlatni yig‘ishtiring.",
+        "Imkon bo‘lsa, biror hayvonga g‘amxo‘rlik qiling yoki o‘simlik eking.",
+        "Sizda isrofgarchilikka yoki umumiy mulkka zarar yetkazishga olib keladigan odatlar yo‘qligini tekshiring."
+      ]
+    },
+    {
+      "id": "life_environment_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_environment_37",
+      "type": "mainText",
+      "text": "Islom atrof-muhitga mas’uliyatli munosabatni tarbiyalaydi. Mo‘min yer yuzidagi ne’matlar Allohning omonati ekanini unutmaydi, isrofgarchilik va zarar yetkazishdan tiyiladi, suvga, hayvonlarga, o‘simliklarga va jamoat resurslariga ehtiyotkorlik bilan munosabatda bo‘ladi hamda odamlarga foyda keltirish va o‘zini o‘rab turgan muhitga g‘amxo‘rlik qilishga intiladi."
+    }
+  ]
+}

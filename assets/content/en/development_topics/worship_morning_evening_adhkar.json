@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_morning_evening_adhkar",
+  "title": "Morning and Evening Adhkar",
+  "subtitle": "Adhkar are transmitted words of remembrance, supplication, praise, seeking forgiveness, and protection. Allah commands remembrance morning and evening (Al-Ahzab 33:41–42).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_morning_evening_adhkar_1",
+      "type": "introduction",
+      "text": "Adhkar are transmitted words of remembrance, supplication, praise, seeking forgiveness, and protection. Allah commands remembrance morning and evening (Al-Ahzab 33:41–42)."
+    },
+    {
+      "id": "worship_morning_evening_adhkar_2",
+      "type": "hadithEvidence",
+      "text": "The Sunnah contains formulas with distinct times, counts, and merits. Sayyid al-Istighfar is reported in Sahih al-Bukhari, no. 6306. Every Arabic text, vowel mark, count, reference, and grading must be checked separately."
+    },
+    {
+      "id": "worship_morning_evening_adhkar_3",
+      "type": "mainText",
+      "text": "Begin with a small verified set and understand its meaning. Missing it does not doom the day, and no formula should be marketed as an automatic guarantee of physical safety. Time boundaries and legal details require review."
+    }
+  ]
+}

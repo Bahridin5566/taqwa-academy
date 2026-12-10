@@ -1,0 +1,14 @@
+{
+  "id": "maghrib_tahlil_ten",
+  "status": "available",
+  "source": "Narrated by at-Tirmidhi and other collections in reports on remembrance after Maghrib; assessments of individual transmission chains differ",
+  "notes": "Recite ten times after Maghrib. It has the same Arabic wording as the Fajr card but remains separate because it belongs to a distinct prayer context.",
+  "repeat": 10,
+  "entries": [
+    {
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "transliteration": "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, yuhyi wa yumit, wa huwa ‘ala kulli shay’in qadir.",
+      "translation": "None has the right to be worshipped except Allah alone, without partner. To Him belong dominion and praise. He gives life and causes death, and He has power over all things."
+    }
+  ]
+}

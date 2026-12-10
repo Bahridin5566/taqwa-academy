@@ -1,0 +1,22 @@
+{
+  "id": "daily_essential_duas",
+  "type": "collection",
+  "status": "available",
+  "item_ids": [
+    "waking_up",
+    "before_wudu",
+    "after_wudu",
+    "entering_toilet",
+    "leaving_toilet",
+    "leaving_home",
+    "entering_mosque",
+    "before_eating",
+    "after_eating_provision",
+    "sayyidul_istighfar",
+    "evening_by_allah",
+    "entering_home",
+    "before_sleep_dua",
+    "sleep_surrender"
+  ],
+  "notes": ""
+}

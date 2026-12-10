@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_family_property_disputes",
+  "type": "topic",
+  "area": "family",
+  "title": "Семейные имущественные споры",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 8,
+  "contentFile": "family_property_disputes",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

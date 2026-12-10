@@ -1,0 +1,650 @@
+{
+  "lessonId": "topic_faith_quran_strengthens",
+  "title": "Чӣ гуна Қуръон имонро қавӣ мегардонад",
+  "subtitle": "Қуръон — Каломи Аллоҳ аст: хондани пайваста бо тафаккур қалбро зинда мекунад, яқинро қавӣ мегардонад ва мӯъминро ба розии Парвардигор ҳидоят мекунад.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Yunus 10:57; Al-Isra 17:9; Al-Anfal 8:2",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Musnad Ahmad",
+      "reference": "Muslim 804; Al-Bukhari 5027; Ahmad 23482",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; An-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_quran_strengthens_section_why",
+      "type": "section",
+      "title": "Чаро омӯхтани ин мавзӯъ муҳим аст?"
+    },
+    {
+      "id": "faith_quran_strengthens_why_1",
+      "type": "introduction",
+      "text": "Ду нафарро тасаввур кунед."
+    },
+    {
+      "id": "faith_quran_strengthens_why_2",
+      "type": "introduction",
+      "text": "Ҳар ду ба Аллоҳ имон доранд."
+    },
+    {
+      "id": "faith_quran_strengthens_why_3",
+      "type": "introduction",
+      "text": "Ҳар ду намоз мехонанд."
+    },
+    {
+      "id": "faith_quran_strengthens_why_4",
+      "type": "introduction",
+      "text": "Ҳар ду Қуръонро китоби муқаддас медонанд."
+    },
+    {
+      "id": "faith_quran_strengthens_why_5",
+      "type": "introduction",
+      "text": "Аммо шахси аввал Қуръонро хеле кам мекушояд."
+    },
+    {
+      "id": "faith_quran_strengthens_why_6",
+      "type": "introduction",
+      "text": "Ӯ онро танҳо дар баъзе мавридҳои махсус мехонад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_7",
+      "type": "introduction",
+      "text": "Баъзан мехонад, вале дар бораи маънои оятҳо андеша намекунад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_8",
+      "type": "introduction",
+      "text": "Аз ҳамин сабаб қалбаш хеле кам тағйир меёбад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_9",
+      "type": "introduction",
+      "text": "Ҳангоми озмоишҳо зуд ба изтироб меафтад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_10",
+      "type": "introduction",
+      "text": "Вақте шубҳае пайдо мешавад, дар дилаш такягоҳи устувор намеёбад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_11",
+      "type": "introduction",
+      "text": "Шахси дуюм бошад, пайваста ба Қуръон рӯ меорад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_12",
+      "type": "introduction",
+      "text": "Ӯ онро бо диққат мехонад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_13",
+      "type": "introduction",
+      "text": "Дар маъноҳои оятҳо андеша мекунад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_14",
+      "type": "introduction",
+      "text": "Кӯшиш менамояд, ки ба дастурҳои онҳо амал кунад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_15",
+      "type": "introduction",
+      "text": "Ҳангоми озмоишҳо ваъдаҳои Аллоҳро ба ёд меорад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_16",
+      "type": "introduction",
+      "text": "Вақте тарс пайдо мешавад, дар Каломи Парвардигораш оромӣ меёбад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_17",
+      "type": "introduction",
+      "text": "Вақте хато мекунад, Қуръон ӯро ба тавба даъват мекунад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_18",
+      "type": "introduction",
+      "text": "Вақте заиф мешавад, Қуръон дар дилаш умедро зинда месозад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_19",
+      "type": "introduction",
+      "text": "Кадоме аз ин ду нафар аз ҷиҳати рӯҳонӣ қавитар хоҳад буд?"
+    },
+    {
+      "id": "faith_quran_strengthens_why_20",
+      "type": "introduction",
+      "text": "Кадоме дар баробари озмоишҳо устувортар мемонад?"
+    },
+    {
+      "id": "faith_quran_strengthens_why_21",
+      "type": "introduction",
+      "text": "Кадоме дар ҳолати душвор роҳи дурустро зудтар меёбад?"
+    },
+    {
+      "id": "faith_quran_strengthens_why_22",
+      "type": "introduction",
+      "text": "Ҷавоб равшан аст."
+    },
+    {
+      "id": "faith_quran_strengthens_why_23",
+      "type": "introduction",
+      "text": "Қуръон яке аз бузургтарин василаҳои қавӣ гардондани имон аст. Ҳар қадар инсон онро бештар бихонад, дар маъноҳояш андеша намояд ва ба дастурҳояш амал кунад, ҳамон қадар имонаш устувортар ва наздикиаш ба Аллоҳ бештар мегардад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_24",
+      "type": "introduction",
+      "text": "Аллоҳ Қуръонро танҳо барои тиловати зебо нозил накардааст."
+    },
+    {
+      "id": "faith_quran_strengthens_why_25",
+      "type": "introduction",
+      "text": "Ӯ онро ҳамчун роҳнамои зиндагӣ нозил кардааст."
+    },
+    {
+      "id": "faith_quran_strengthens_why_26",
+      "type": "introduction",
+      "text": "Ҳамчун шифои қалбҳо."
+    },
+    {
+      "id": "faith_quran_strengthens_why_27",
+      "type": "introduction",
+      "text": "Ҳамчун нур."
+    },
+    {
+      "id": "faith_quran_strengthens_why_28",
+      "type": "introduction",
+      "text": "Ҳамчун раҳмат барои мӯъминон."
+    },
+    {
+      "id": "faith_quran_strengthens_why_29",
+      "type": "introduction",
+      "text": "Аз ҳамин сабаб ҳар як мӯъмин ба пайванди доимӣ бо Китоби Аллоҳ ниёз дорад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_30",
+      "type": "introduction",
+      "text": "Қуръон қалбро пок месозад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_31",
+      "type": "introduction",
+      "text": "Эътиқодро ислоҳ мекунад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_32",
+      "type": "introduction",
+      "text": "Сабрро қавӣ мегардонад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_33",
+      "type": "introduction",
+      "text": "Умед мебахшад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_34",
+      "type": "introduction",
+      "text": "Ҳақро аз ботил ҷудо карданро меомӯзонад."
+    },
+    {
+      "id": "faith_quran_strengthens_why_35",
+      "type": "introduction",
+      "text": "Расули Аллоҳ ﷺ саҳобагонро пеш аз ҳама бо Қуръон тарбия мекарданд."
+    },
+    {
+      "id": "faith_quran_strengthens_why_36",
+      "type": "introduction",
+      "text": "Онҳо оятҳоро танҳо азёд намекарданд."
+    },
+    {
+      "id": "faith_quran_strengthens_why_37",
+      "type": "introduction",
+      "text": "Маънои онҳоро мефаҳмиданд."
+    },
+    {
+      "id": "faith_quran_strengthens_why_38",
+      "type": "introduction",
+      "text": "Дар бораи онҳо андеша мекарданд."
+    },
+    {
+      "id": "faith_quran_strengthens_why_39",
+      "type": "introduction",
+      "text": "Ба онҳо амал менамуданд."
+    },
+    {
+      "id": "faith_quran_strengthens_why_40",
+      "type": "introduction",
+      "text": "Аз ҳамин сабаб имони онҳо пайваста қавитар мегардид."
+    },
+    {
+      "id": "faith_quran_strengthens_objectives",
+      "type": "lessonObjective",
+      "title": "Пас аз омӯзиши ин мавзуъ шумо мефаҳмед:",
+      "items": [
+        "чаро Қуръон яке аз муҳимтарин манбаъҳои қавӣ гардидани имон аст;",
+        "тиловат ва тафаккур дар Қуръон чӣ гуна қалбро тағйир медиҳанд;",
+        "чаро танҳо хондан бидуни фаҳм кофӣ нест;",
+        "Қуръон дар мӯъмин кадом сифатҳоро парвариш медиҳад;",
+        "чӣ гуна Қуръонро ба қисми доимии зиндагии худ табдил додан мумкин аст."
+      ]
+    },
+    {
+      "id": "faith_quran_strengthens_section_main",
+      "type": "section",
+      "title": "Андешаи асосӣ"
+    },
+    {
+      "id": "faith_quran_strengthens_main_1",
+      "type": "mainText",
+      "text": "Қуръон имонро қавӣ мегардонад, зеро он Каломи Аллоҳ аст. Он қалбро зинда мекунад, яқинро меафзояд, оромӣ мебахшад, ахлоқро ислоҳ менамояд ва инсонро ба сӯи он чи Аллоҳ дӯст медорад, роҳнамоӣ мекунад."
+    },
+    {
+      "id": "faith_quran_strengthens_section_quran",
+      "type": "section",
+      "title": "Қуръон чӣ мегӯяд?"
+    },
+    {
+      "id": "faith_quran_strengthens_quran_1",
+      "type": "quranEvidence",
+      "text": "Аллоҳ таъоло мефармояд:\n«Эй мардум! Ба ростӣ, барои шумо аз ҷониби Парвардигоратон панде, шифое барои он чи дар дилҳост, роҳнамоӣ ва раҳмате барои мӯъминон омадааст.»\nСураи «Юнус», 10:57."
+    },
+    {
+      "id": "faith_quran_strengthens_quran_1_explanation",
+      "type": "mainText",
+      "text": "Аз ин оят чӣ мефаҳмем?\n\nАллоҳ Қуръонро шифои қалбҳо номидааст. Он шубҳа, ғафлат ва заъфи рӯҳониро бартараф мекунад, агар инсон бо ихлос ба он рӯ оварад."
+    },
+    {
+      "id": "faith_quran_strengthens_quran_2",
+      "type": "quranEvidence",
+      "text": "Аллоҳ таъоло мефармояд:\n«Ба ростӣ, ин Қуръон ба роҳе ҳидоят мекунад, ки устувортар ва дурусттар аст...»\nСураи «Ал-Исро», 17:9."
+    },
+    {
+      "id": "faith_quran_strengthens_quran_2_explanation",
+      "type": "mainText",
+      "text": "Аз ин оят чӣ мефаҳмем?\n\nҚуръон дурусттарин роҳро ба инсон нишон медиҳад. Вақте мӯъмин аз роҳнамоии он пайравӣ мекунад, имонаш қавӣ мегардад ва қарорҳои дурусттар мегирад."
+    },
+    {
+      "id": "faith_quran_strengthens_quran_3",
+      "type": "quranEvidence",
+      "text": "Аллоҳ таъоло мефармояд:\n«Ва чун оятҳои Ӯ бар онҳо хонда шавад, имонашон зиёд мегардад...»\nСураи «Ал-Анфол», 8:2."
+    },
+    {
+      "id": "faith_quran_strengthens_quran_3_explanation",
+      "type": "mainText",
+      "text": "Аз ин оят чӣ мефаҳмем?\n\nХуди Аллоҳ хабар додааст, ки оятҳои Ӯ имони мӯъминонро зиёд мекунанд. Аз ҳамин сабаб тиловати пайвастаи Қуръон ва тафаккур дар он аз муҳимтарин сабабҳои қавӣ гардидани имон мебошад."
+    },
+    {
+      "id": "faith_quran_strengthens_section_hadith",
+      "type": "section",
+      "title": "Паёмбари Аллоҳ ﷺ чӣ фармудааст?"
+    },
+    {
+      "id": "faith_quran_strengthens_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Аз Абу Умома رضي الله عنه ривоят шудааст\nРасули Аллоҳ ﷺ фармуданд:\n«Қуръонро бихонед, зеро дар Рӯзи қиёмат он барои хонандагони худ шафоат мекунад.»\nРивоят кардааст:\nИмом Муслим, «Саҳеҳ», ҳадиси №804."
+    },
+    {
+      "id": "faith_quran_strengthens_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Аз ин ҳадис чӣ мефаҳмем?\n\nТиловати Қуръон на танҳо дар зиндагии дунё фоида меорад. Бо иҷозати Аллоҳ, Қуръон дар Рӯзи қиёмат барои касоне шафоат мекунад, ки онро мехонданд ва ба дастурҳояш амал менамуданд."
+    },
+    {
+      "id": "faith_quran_strengthens_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Аз Усмон ибни Аффон رضي الله عنه ривоят шудааст\nРасули Аллоҳ ﷺ фармуданд:\n«Беҳтарини шумо касест, ки Қуръонро меомӯзад ва ба дигарон меомӯзонад.»\nРивоят кардааст:\nИмом Бухорӣ, «Саҳеҳ», ҳадиси №5027."
+    },
+    {
+      "id": "faith_quran_strengthens_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Аз ин ҳадис чӣ мефаҳмем?\n\nОмӯхтани Қуръон аз беҳтарин машғулиятҳои мӯъмин мебошад. Ҳар қадар инсон ба Китоби Аллоҳ наздиктар шавад, ҳамон қадар имонаш қавитар ва фоидаи ӯ барои дигарон бештар мегардад."
+    },
+    {
+      "id": "faith_quran_strengthens_section_companions",
+      "type": "section",
+      "title": "Саҳобагон инро чӣ гуна мефаҳмиданд?"
+    },
+    {
+      "id": "faith_quran_strengthens_companion_1",
+      "type": "hadithEvidence",
+      "text": "Аз Абдуллоҳ ибни Масъуд رضي الله عنه ривоят шудааст\nӮ гуфт:\n«Ҳар гоҳ мо даҳ ояти Қуръонро меомӯхтем, то маънои онҳоро нафаҳмем ва ба онҳо амал накунем, ба даҳ ояти дигар намегузаштем.»\nРивоят кардааст:\nИмом Аҳмад, *«Ал-Муснад»*, ҳадиси №23482. Асли ин хабар ҳамчунин дар китобҳои тафсир ва фазоили Қуръон оварда шудааст."
+    },
+    {
+      "id": "faith_quran_strengthens_companion_1_explanation",
+      "type": "mainText",
+      "text": "Аз ин сухан чӣ мефаҳмем?\n\nСаҳобагон танҳо барои зиёд хондани Қуръон талош намекарданд. Барои онҳо муҳимтар аз ҳама фаҳмидани Каломи Аллоҳ ва амал кардан ба он буд. Маҳз ҳамин тарзи омӯзиш имони онҳоро рӯз ба рӯз қавитар мегардонд."
+    },
+    {
+      "id": "faith_quran_strengthens_companion_2",
+      "type": "hadithEvidence",
+      "text": "Аз Абу Абдурраҳмон ас-Суламӣ رحمه الله ривоят шудааст\nӮ гуфт:\n«Он саҳобагоне, ки ба мо Қуръон меомӯзонданд, нақл мекарданд, ки онҳо аз Расули Аллоҳ ﷺ даҳ оят мегирифтанд ва то маънои онҳоро нафаҳманд ва ба онҳо амал накунанд, ба даҳ ояти дигар намегузаштанд.»\nРивоят кардааст:\nИмом Аҳмад, *«Ал-Муснад»*, ҳадиси №23482."
+    },
+    {
+      "id": "faith_quran_strengthens_companion_2_explanation",
+      "type": "mainText",
+      "text": "Аз ин сухан чӣ мефаҳмем?\n\nНасли беҳтарин Қуръонро тадриҷан меомӯхт. Онҳо хондан, фаҳмидан ва амал карданро бо ҳам пайваст мекарданд. Аз ҳамин сабаб Қуръон қалбҳои онҳоро дигаргун сохт ва имонашонро бисёр устувор гардонд."
+    },
+    {
+      "id": "faith_quran_strengthens_section_scholars",
+      "type": "section",
+      "title": "Уламо чӣ гуна шарҳ додаанд?"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_1",
+      "type": "mainText",
+      "text": "Имом Ибни ал-Қаййим رحمه الله навиштааст:"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_2",
+      "type": "quote",
+      "text": "«Ҳеҷ чиз барои қалб аз хондани Қуръон бо тафаккур ва фаҳми амиқи маъноҳои он судмандтар нест.»"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_3",
+      "type": "importantNote",
+      "text": "Манбаъ: *«Мифтаҳ Дор ас-Саода».*"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_4",
+      "type": "mainText",
+      "text": "Ин суханон хотиррасон мекунанд, ки танҳо тиловат кофӣ нест."
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_5",
+      "type": "mainText",
+      "text": "Таъсири ҳақиқӣ замоне ба вуҷуд меояд, ки инсон дар Каломи Аллоҳ андеша намояд."
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_6",
+      "type": "mainText",
+      "text": "Имом Нававӣ رحمه الله навиштааст:"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_7",
+      "type": "quote",
+      "text": "«Бояд ба тиловати Қуръон аҳамияти махсус дода, онро пайваста хонда ва одобҳои тиловати онро риоя намуд.»"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_8",
+      "type": "importantNote",
+      "text": "Манбаъ: *«Ат-Тибён фи одоб ҳамалат ал-Қуръон».*"
+    },
+    {
+      "id": "faith_quran_strengthens_scholars_9",
+      "type": "mainText",
+      "text": "Пайванди доимӣ бо Қуръон қалбро тадриҷан қавӣ мегардонад ва ба инсон барои устувор мондан дар роҳи рост кӯмак мекунад."
+    },
+    {
+      "id": "faith_quran_strengthens_section_simple",
+      "type": "section",
+      "title": "Шарҳи сода"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_1",
+      "type": "mainText",
+      "text": "Қуръон пеш аз ҳама ба қалби инсон муроҷиат мекунад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_2",
+      "type": "mainText",
+      "text": "Он бузургии Аллоҳро ба ёд меорад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_3",
+      "type": "mainText",
+      "text": "Аз раҳмати Ӯ хабар медиҳад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_4",
+      "type": "mainText",
+      "text": "Аз гуноҳ ҳушдор медиҳад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_5",
+      "type": "mainText",
+      "text": "Сабрро меомӯзонад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_6",
+      "type": "mainText",
+      "text": "Аз паёмбарон عليهم السلام ва бандагони солеҳ намунаҳо меорад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_7",
+      "type": "mainText",
+      "text": "Ба бисёр саволҳои зиндагӣ ҷавоб медиҳад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_8",
+      "type": "mainText",
+      "text": "Вақте инсон Қуръонро пайваста ва бо тафаккур мехонад, қалбаш тадриҷан тағйир меёбад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_9",
+      "type": "mainText",
+      "text": "Ӯ бештар ба Аллоҳ таваккул мекунад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_10",
+      "type": "mainText",
+      "text": "Озмоишҳоро осонтар таҳаммул менамояд."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_11",
+      "type": "mainText",
+      "text": "Ба мушкилот бо оромии бештар муносибат мекунад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_12",
+      "type": "mainText",
+      "text": "Ба корҳои нек майли бештар пайдо мекунад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_13",
+      "type": "mainText",
+      "text": "Аз гуноҳ бештар дурӣ меҷӯяд."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_14",
+      "type": "mainText",
+      "text": "Қуръон имонро бо ин роҳҳо қавӣ мегардонад:"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_15",
+      "type": "mainText",
+      "text": "тафаккур дар маъноҳои оятҳо;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_16",
+      "type": "mainText",
+      "text": "шинохтани номҳо ва сифатҳои Аллоҳ;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_17",
+      "type": "mainText",
+      "text": "ёдоварӣ аз Рӯзи қиёмат;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_18",
+      "type": "mainText",
+      "text": "қиссаҳои паёмбарон ва солеҳон;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_19",
+      "type": "mainText",
+      "text": "ваъдаи подош барои корҳои нек;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_20",
+      "type": "mainText",
+      "text": "ҳушдор аз оқибати гуноҳ;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_21",
+      "type": "mainText",
+      "text": "омӯзиши ахлоқи дуруст;"
+    },
+    {
+      "id": "faith_quran_strengthens_simple_22",
+      "type": "mainText",
+      "text": "ёдоварии доимӣ аз мақсади зиндагӣ."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_23",
+      "type": "mainText",
+      "text": "Агар инсон Қуръонро танҳо бо забон бихонад, вале қалбаш ҳозир набошад, фоидааш камтар мешавад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_24",
+      "type": "mainText",
+      "text": "Ҳар қадар инсон Каломи Аллоҳро амиқтар фаҳмад ва ба он бештар амал кунад, ҳамон қадар имонаш қавитар мегардад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_25",
+      "type": "mainText",
+      "text": "Шахсеро тасаввур кунед, ки ҳар рӯз оби тоза менӯшад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_26",
+      "type": "mainText",
+      "text": "Бадани ӯ он чизеро мегирад, ки барои зиндагӣ зарур аст."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_27",
+      "type": "mainText",
+      "text": "Аммо агар муддати дароз беоб монад, тадриҷан қувваташ кам мешавад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_28",
+      "type": "mainText",
+      "text": "Қалб низ ҳамин гуна аст."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_29",
+      "type": "mainText",
+      "text": "Қуръон ғизои рӯҳонии мӯъмин мебошад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_30",
+      "type": "mainText",
+      "text": "Вақте инсон онро пайваста мехонад ва дар маънои он андеша мекунад, қалбаш қувват мегирад."
+    },
+    {
+      "id": "faith_quran_strengthens_simple_31",
+      "type": "mainText",
+      "text": "Агар бошад, ки муддати дароз аз Қуръон дур монад, қалб тадриҷан заиф мешавад."
+    },
+    {
+      "id": "faith_quran_strengthens_section_examples",
+      "type": "section",
+      "title": "Мисолҳои зиндагӣ"
+    },
+    {
+      "id": "faith_quran_strengthens_life_examples",
+      "type": "list",
+      "items": [
+        "Бадани ӯ он чизеро мегирад, ки барои зиндагӣ зарур аст.",
+        "Аммо агар муддати дароз беоб монад, тадриҷан қувваташ кам мешавад.",
+        "Вақте инсон онро пайваста мехонад ва дар маънои он андеша мекунад, қалбаш қувват мегирад."
+      ]
+    },
+    {
+      "id": "faith_quran_strengthens_section_mistakes",
+      "type": "section",
+      "title": "Хатоҳои маъмул"
+    },
+    {
+      "id": "faith_quran_strengthens_mistake_1",
+      "type": "commonMistake",
+      "text": "Хатои 1. «Танҳо хондани Қуръон кофист, ҳатто агар маънояшро нафаҳмам.» Не. Худи тиловат савоб дорад. Аммо фаҳмидан ва тафаккур таъсири Қуръонро ба қалб хеле бештар мегардонад."
+    },
+    {
+      "id": "faith_quran_strengthens_mistake_2",
+      "type": "commonMistake",
+      "text": "Хатои 2. «Қуръон танҳо имони уламоро қавӣ мегардонад.» Не. Қуръон барои ҳамаи мӯъминон нозил шудааст. Ҳар кас ба андозаи ихлоси худ аз Китоби Аллоҳ баҳра мегирад."
+    },
+    {
+      "id": "faith_quran_strengthens_mistake_3",
+      "type": "commonMistake",
+      "text": "Хатои 3. «Агар ҳар рӯз кам бихонам, фоида надорад.» Не. Беҳтарин амал он аст, ки пайваста анҷом дода шавад, ҳатто агар кам бошад. Ҳар рӯз хондани чанд оят аз баъзан хондани ҳаҷми зиёди Қуръон беҳтар аст."
+    },
+    {
+      "id": "faith_quran_strengthens_mistake_4",
+      "type": "commonMistake",
+      "text": "Хатои 4. «Ба Қуръон танҳо ҳангоми мушкилӣ муроҷиат кардан лозим аст.» Не. Мӯъмин ҳамеша бо Қуръон зиндагӣ мекунад. Он гоҳ ҳангоми озмоишҳо қалби ӯ аллакай бо Каломи Аллоҳ нерӯ гирифтааст."
+    },
+    {
+      "id": "faith_quran_strengthens_section_reflect",
+      "type": "section",
+      "title": "Худро бисанҷ"
+    },
+    {
+      "id": "faith_quran_strengthens_reflection",
+      "type": "questions",
+      "title": "Худро бисанҷ",
+      "text": "Бо худ ростқавлона андеша кунед:",
+      "items": [
+        "Оё ман ҳар рӯз Қуръон мехонам?",
+        "Оё дар маънои оятҳои хондаам тафаккур мекунам?",
+        "Оё кӯшиш мекунам онҳоро дар зиндагии худ амалӣ намоям?",
+        "Қуръон дар қалби ман чӣ тағйироте ба вуҷуд овардааст?",
+        "Чӣ чиз маро аз пайванди бештар бо Китоби Аллоҳ бозмедорад?"
+      ]
+    },
+    {
+      "id": "faith_quran_strengthens_section_practice",
+      "type": "section",
+      "title": "Машқи ҳафта"
+    },
+    {
+      "id": "faith_quran_strengthens_practice",
+      "type": "practice",
+      "title": "Машқи ҳафта",
+      "text": "Ҳар рӯз:",
+      "items": [
+        "Ҳадди ақал даҳ ояти Қуръонро бо тарҷума бихонед ва барои фаҳмидани маънои онҳо андеша кунед.",
+        "Як оятро интихоб намуда, кӯшиш кунед дастури онро дар ҳамон рӯз дар амал татбиқ намоед.",
+        "Ҳар бегоҳ дар барнома нависед, ки имрӯз кадом оят бештар ба қалби шумо таъсир расонд ва аз он чӣ омӯхтед."
+      ]
+    },
+    {
+      "id": "faith_quran_strengthens_section_summary",
+      "type": "section",
+      "title": "Хулосаи кӯтоҳ"
+    },
+    {
+      "id": "faith_quran_strengthens_summary",
+      "type": "summary",
+      "title": "Хулосаи кӯтоҳ",
+      "text": "Дар хотир доред:",
+      "items": [
+        "Қуръон муҳимтарин манбаи қавӣ гардидани имон мебошад.",
+        "Тиловати Қуръон бояд бо тафаккур ва амал кардан ба дастурҳои он ҳамроҳ бошад.",
+        "Каломи Аллоҳ қалбро зинда мекунад, яқинро меафзояд ва оромӣ мебахшад.",
+        "Пайванди доимӣ бо Қуръон барои сабр дар озмоишҳо ва дурӣ аз гуноҳ кӯмак мекунад.",
+        "Наслҳои беҳтарин имони худро бо хондан, фаҳмидан ва амал кардан ба Қуръон қавӣ мегардониданд.",
+        "Ҳар қадар инсон бо ихлос ва тафаккур бештар ба Китоби Аллоҳ рӯ оварад, ҳамон қадар имонаш устувортар, қалбаш поктар ва наздикиаш ба ризои Аллоҳ бештар мегардад."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "lessonId": "topic_character_hilm",
+  "title": "Muloyimlik",
+  "subtitle": "Muloyimlik — odamlar bilan muomala qilishda mehribonlik, xotirjamlik va hikmat.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Aal 'Imran 3:159; Ta-Ha 20:44; Fussilat 41:34",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim",
+      "reference": "Muslim 2592, 2593",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; an-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "hilm_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "hilm_why_1",
+      "type": "introduction",
+      "text": "Tasavvur qiling, ikki kishi bor."
+    },
+    {
+      "id": "hilm_why_2",
+      "type": "introduction",
+      "text": "Ikkalasi ham haqiqatni odamlarga yetkazishni istaydi."
+    },
+    {
+      "id": "hilm_why_3",
+      "type": "introduction",
+      "text": "Ikkalasi ham ilmga ega."
+    },
+    {
+      "id": "hilm_why_4",
+      "type": "introduction",
+      "text": "Ikkalasi ham odamlarga yaxshilikni chin dildan xohlaydi."
+    },
+    {
+      "id": "hilm_why_5",
+      "type": "introduction",
+      "text": "Ammo ulardan biri qo‘pol, keskin va odamlarni kamsitib gapiradi."
+    },
+    {
+      "id": "hilm_why_6",
+      "type": "introduction",
+      "text": "Ikkinchisi esa xotirjam, hurmat bilan va mehribonlik ila so‘zlaydi."
+    },
+    {
+      "id": "hilm_why_7",
+      "type": "introduction",
+      "text": "Birinchi odamdan odamlar uzoqlashadi."
+    },
+    {
+      "id": "hilm_why_8",
+      "type": "introduction",
+      "text": "Ikkinchisini esa diqqat bilan tinglaydilar."
+    },
+    {
+      "id": "hilm_why_9",
+      "type": "introduction",
+      "text": "Ularning orasidagi farq — muloyimlik."
+    },
+    {
+      "id": "hilm_why_10",
+      "type": "introduction",
+      "text": "Muloyimlik zaiflik emas."
+    },
+    {
+      "id": "hilm_why_11",
+      "type": "introduction",
+      "text": "Bu haqiqatdan voz kechish ham emas."
+    },
+    {
+      "id": "hilm_why_12",
+      "type": "introduction",
+      "text": "Bu hammaga yoqishga urinish ham emas."
+    },
+    {
+      "id": "hilm_why_13",
+      "type": "introduction",
+      "text": "Muloyimlik — bu haqiqatni odamlarga shunday yetkazish qobiliyatiki, ular undan uzoqlashmasin, aksincha unga yaqinlashsin."
+    },
+    {
+      "id": "hilm_why_14",
+      "type": "introduction",
+      "text": "Aynan shunday fazilat Rasululloh ﷺning go‘zal axloqlaridan biri edi."
+    },
+    {
+      "id": "hilm_why_15",
+      "type": "introduction",
+      "text": "Hatto odamlar unga ozor berganlarida, haqorat qilganlarida yoki da'vatini rad etganlarida ham, u zot sabrni, rahm-shafqatni va muloyimlikni tark etmaganlar."
+    },
+    {
+      "id": "hilm_why_16",
+      "type": "introduction",
+      "text": "Shuning uchun Islom mo‘minning kuchi faqat haqiqatni aytishda emas, balki uni qanday aytishida ham namoyon bo‘lishini o‘rgatadi."
+    },
+    {
+      "id": "hilm_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda muloyimlik nimani anglatishini;",
+        "nima uchun Alloh muloyimlikni sevishini;",
+        "muloyimlikning zaiflikdan farqini;",
+        "muloyimlik oila, ish va Islomga da'vatda qanday foyda berishini;",
+        "o‘zingizda muloyim fe'l-atvorni qanday tarbiyalashni."
+      ]
+    },
+    {
+      "id": "hilm_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "hilm_main_1",
+      "type": "mainText",
+      "text": "Muloyimlik — bu odamlar bilan muomala qilishda mehribonlik, xotirjamlik va hikmatni namoyon etadigan oliyjanob fazilatdir. U insonning barcha amallarini bezaydi, haqiqatni qabul qilishni osonlashtiradi va Alloh eng yaxshi ko‘radigan sifatlardan biridir."
+    },
+    {
+      "id": "hilm_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "hilm_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Allohning rahmati sababli sen ularga muloyim bo‘lding. Agar qo‘pol va bag‘ri tosh bo‘lganingda, ular albatta atrofingdan tarqalib ketgan bo‘lardilar.\"\n\"Oli Imron\" surasi, 3:159."
+    },
+    {
+      "id": "hilm_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh odamlarning Rasululloh ﷺni sevishlarining eng muhim sabablaridan birini bayon qilmoqda. Bu — u zotning muloyimliklari edi. Hatto haqiqatning o‘zi ham qo‘pollik bilan yetkazilsa, odamlar uni rad etishlari mumkin."
+    },
+    {
+      "id": "hilm_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh Muso va Horun عليهما السلامga marhamat qildi:\n\"Unga muloyim so‘z aytinglar. Balki u eslatma olar yoki qo‘rqar.\"\n\"To-Ha\" surasi, 20:44."
+    },
+    {
+      "id": "hilm_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nBu buyruq tarixdagi eng zolim va mutakabbir insonlardan biri bo‘lgan Fir'avn haqida aytilgan. Agar Alloh hatto unga ham muloyim gapirishni buyurgan bo‘lsa, musulmon oddiy insonlarga bundan ham ko‘proq muloyimlik bilan muomala qilishi lozim."
+    },
+    {
+      "id": "hilm_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Yomonlikni eng yaxshi usul bilan daf et. Shunda sen bilan o‘rtasida adovat bo‘lgan kishi go‘yo yaqin do‘stga aylanadi.\"\n\"Fussilat\" surasi, 41:34."
+    },
+    {
+      "id": "hilm_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMuloyimlik va yaxshilik inson qalbini o‘zgartirishga qodir. Ba'zan xotirjam javob eng kuchli dalillardan ham ko‘proq ta'sir qiladi."
+    },
+    {
+      "id": "hilm_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "hilm_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Oisha رضي الله عنها rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Albatta, Alloh muloyimdir va muloyimlikni sevadi. U muloyimlik uchun shunday narsalarni ato etadiki, qo‘pollik uchun va boshqa hech bir sifat uchun bermaydi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №2593."
+    },
+    {
+      "id": "hilm_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nMuloyimlik — Allohning O‘zi sevadigan fazilatdir. Shuning uchun muloyimlikni namoyon qilgan inson Allohning alohida yordami va barakasiga sazovor bo‘ladi."
+    },
+    {
+      "id": "hilm_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Jarir ibn Abdulloh رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kim muloyimlikdan mahrum bo‘lsa, barcha yaxshiliklardan mahrum bo‘ladi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №2592."
+    },
+    {
+      "id": "hilm_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nMuloyimlikning yo‘qligi insonni ko‘plab yaxshiliklardan mahrum qiladi. Qo‘pollik munosabatlarni buzadi, odamlarni uzoqlashtiradi va ko‘pincha nizolarga sabab bo‘ladi. Muloyimlik esa qalblarni ochadi, ishonchni mustahkamlaydi va haqiqatni odamlarga yetkazishni osonlashtiradi."
+    },
+    {
+      "id": "hilm_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "hilm_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Mo‘min qo‘pol, shafqatsiz va uyatsiz so‘zlarni aytuvchi bo‘lmaydi.\"\nBu hikmatning ma'nosi mo‘minning go‘zal axloqi haqidagi ko‘plab rivoyatlar va Rasululloh ﷺning hadislariga mos keladi."
+    },
+    {
+      "id": "hilm_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar qo‘pollik mukammal islomiy axloq bilan mos kelmasligini yaxshi tushunganlar. Haqiqatni himoya qilayotgan paytlarida ham ular odamlarga hurmat bilan munosabatda bo‘lganlar va hech kimni kamsitmaganlar. Ular uchun muloyimlik zaiflik emas, balki kuchning belgisi edi."
+    },
+    {
+      "id": "hilm_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه aytganlar:\n\"Kuch qo‘pollikda deb o‘ylamang. Haqiqiy kuch insonning o‘zini boshqara olishidadir.\"\nManba:\nBu Umar رضي الله عنهning mashhur hikmatli so‘zi bo‘lib, Islom axloqiga oid kitoblar va ilk asarlar to‘plamlarida keltirilgan."
+    },
+    {
+      "id": "hilm_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nHaqiqatan kuchli inson boshqalarni bosib qo‘yadigan kishi emas. Kuchli inson — Allohning roziligi uchun o‘z so‘zlarini, his-tuyg‘ularini va xatti-harakatlarini boshqara oladigan kishidir."
+    },
+    {
+      "id": "hilm_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "hilm_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "hilm_scholars_2",
+      "type": "quote",
+      "text": "\"Muloyimlik ilmni bezaydi, Allohga da'vatni bezaydi va insonning axloqini bezaydi. Agar muloyimlik biror ishdan ketadigan bo‘lsa, o‘sha ish xunuk bo‘lib qoladi.\""
+    },
+    {
+      "id": "hilm_scholars_3",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb tarbiyasi va Islom axloqiga bag‘ishlangan asarlariga asoslanadi."
+    },
+    {
+      "id": "hilm_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar shuni ko‘rsatadiki, to‘g‘ri so‘zlar ham muloyimliksiz ko‘pincha o‘z ta'sirini yo‘qotadi."
+    },
+    {
+      "id": "hilm_scholars_5",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "hilm_scholars_6",
+      "type": "quote",
+      "text": "\"Muloyimlik — bu maqtovga sazovor fazilat bo‘lib, odamlarga mehribonlik bilan muomala qilishni, yengillikni va foydasi ko‘proq bo‘lgan joylarda qo‘pollikdan voz kechishni anglatadi.\""
+    },
+    {
+      "id": "hilm_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* (muloyimlik haqidagi hadislarga sharhlari)."
+    },
+    {
+      "id": "hilm_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar muloyimlik hikmatning bir ko‘rinishi ekanini eslatadi."
+    },
+    {
+      "id": "hilm_scholars_9",
+      "type": "mainText",
+      "text": "U adolatni bekor qilmaydi, balki uni eng to‘g‘ri usul bilan yetkazishga yordam beradi."
+    },
+    {
+      "id": "hilm_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "hilm_simple_1",
+      "type": "mainText",
+      "text": "Muloyimlik (rifq, الرفق) — bu vaziyat qo‘pollikka undayotgan paytda ham odamlarga mehribonlik, xotirjamlik va hurmat bilan munosabatda bo‘lish qobiliyatidir."
+    },
+    {
+      "id": "hilm_simple_2",
+      "type": "mainText",
+      "text": "Muloyimlik prinsiplardan voz kechishni anglatmaydi."
+    },
+    {
+      "id": "hilm_simple_3",
+      "type": "mainText",
+      "text": "U prinsiplarni to‘g‘ri usul bilan yetkazishni anglatadi."
+    },
+    {
+      "id": "hilm_simple_4",
+      "type": "mainText",
+      "text": "Muloyim inson:"
+    },
+    {
+      "id": "hilm_simple_5",
+      "type": "mainText",
+      "text": "xotirjam va hurmat bilan gapiradi;"
+    },
+    {
+      "id": "hilm_simple_6",
+      "type": "mainText",
+      "text": "odamlarni kamsitmaydi;"
+    },
+    {
+      "id": "hilm_simple_7",
+      "type": "mainText",
+      "text": "g‘azabini boshqara oladi;"
+    },
+    {
+      "id": "hilm_simple_8",
+      "type": "mainText",
+      "text": "xatolarni qo‘polliksiz tuzatadi;"
+    },
+    {
+      "id": "hilm_simple_9",
+      "type": "mainText",
+      "text": "boshqalarning kamchiliklariga sabr bilan munosabatda bo‘ladi;"
+    },
+    {
+      "id": "hilm_simple_10",
+      "type": "mainText",
+      "text": "bahsda g‘olib chiqishni emas, insonga foyda yetkazishni maqsad qiladi."
+    },
+    {
+      "id": "hilm_simple_11",
+      "type": "mainText",
+      "text": "Haqiqiy muloyimlik kuchli fe'l-atvordan kelib chiqadi."
+    },
+    {
+      "id": "hilm_simple_12",
+      "type": "mainText",
+      "text": "Faqat o‘zini boshqara oladigan inson boshqalar jahli chiqqan paytda ham xotirjam bo‘la oladi."
+    },
+    {
+      "id": "hilm_simple_13",
+      "type": "mainText",
+      "text": "Ikki shifokorni tasavvur qiling."
+    },
+    {
+      "id": "hilm_simple_14",
+      "type": "mainText",
+      "text": "Ikkalasi ham bir xil dorini tavsiya qiladi."
+    },
+    {
+      "id": "hilm_simple_15",
+      "type": "mainText",
+      "text": "Birinchisi qo‘pol, jahldor va takabburlik bilan gapiradi."
+    },
+    {
+      "id": "hilm_simple_16",
+      "type": "mainText",
+      "text": "Ikkinchisi esa xotirjam, hurmat bilan va g‘amxo‘rlik bilan muomala qiladi."
+    },
+    {
+      "id": "hilm_simple_17",
+      "type": "mainText",
+      "text": "Dori bir xil."
+    },
+    {
+      "id": "hilm_simple_18",
+      "type": "mainText",
+      "text": "Ammo bemorlar ikkinchi shifokorga ko‘proq ishonadilar."
+    },
+    {
+      "id": "hilm_simple_19",
+      "type": "mainText",
+      "text": "Haqiqat bilan ham xuddi shunday."
+    },
+    {
+      "id": "hilm_simple_20",
+      "type": "mainText",
+      "text": "Haqiqatning o‘zi go‘zaldir."
+    },
+    {
+      "id": "hilm_simple_21",
+      "type": "mainText",
+      "text": "Ammo uni qanday yetkazish inson qalbini ochishi ham, yopishi ham mumkin."
+    },
+    {
+      "id": "hilm_simple_22",
+      "type": "mainText",
+      "text": "Muloyimlik haqiqatni qalbga yetkazadi."
+    },
+    {
+      "id": "hilm_simple_23",
+      "type": "mainText",
+      "text": "Qo‘pollik esa ko‘pincha odamni eng to‘g‘ri so‘zlarni ham rad etishga majbur qiladi."
+    },
+    {
+      "id": "hilm_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "hilm_life_examples",
+      "type": "list",
+      "items": [
+        "Birinchisi qo‘pol, jahldor va takabburlik bilan gapiradi.",
+        "Ikkinchisi esa xotirjam, hurmat bilan va g‘amxo‘rlik bilan muomala qiladi.",
+        "Ammo bemorlar ikkinchi shifokorga ko‘proq ishonadilar."
+      ]
+    },
+    {
+      "id": "hilm_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "hilm_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Agar men haqiqatni gapirayotgan bo‘lsam, uni qo‘pol aytishim mumkin.\" Yo‘q. Islom nafaqat haqiqatni aytishni, balki uni hikmat va muloyimlik bilan aytishni ham o‘rgatadi."
+    },
+    {
+      "id": "hilm_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Muloyimlik zaiflik belgisidir.\" Yo‘q. Muloyim bo‘lish uchun g‘azabga berilishdan ko‘ra ko‘proq kuch kerak. O‘zini boshqarish boshqalarni boshqarishdan qiyinroqdir."
+    },
+    {
+      "id": "hilm_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Qattiqqo‘llik har doim samaraliroq.\" Yo‘q. Ko‘p hollarda aynan muloyimlik insonning nasihatni qabul qilishiga va o‘zini tuzatishiga sabab bo‘ladi. Qattiqqo‘llik faqat haqiqatan zarur bo‘lgan va Shariatga muvofiq bo‘lgan joydagina qo‘llaniladi."
+    },
+    {
+      "id": "hilm_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Agar inson xato qilsa, uni darhol qattiq tanbeh berish kerak.\" Yo‘q. Rasululloh ﷺ avvalo insonni o‘rgatishga, uning holatini tushunishga harakat qilar, so‘ngra uning xatosini eng hikmatli yo‘l bilan tuzatar edilar."
+    },
+    {
+      "id": "hilm_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "hilm_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men odatda o‘zimga qo‘shilmaydigan odamlar bilan qanday gaplashaman?",
+        "Bahs paytida xotirjam qolish men uchun osonmi?",
+        "Odamlarning xatolarini hurmat bilan tuzatamanmi yoki jahlim bilanmi?",
+        "Yaqinlarim mendan ko‘proq mehribon so‘zlarni eshitadilarmi yoki qo‘pol tanqidnimi?",
+        "Mening muomala uslubim odamlarni Allohga yaqinlashtiryaptimi?"
+      ]
+    },
+    {
+      "id": "hilm_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "hilm_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Jahlingiz chiqqan paytda javob berishdan oldin bir necha soniya to‘xtang va shu gapni yanada muloyimroq aytish mumkinmi, deb o‘ylang.",
+        "Har kuni hech bo‘lmaganda bitta insonga Allohning roziligi uchun samimiy maqtov yoki yaxshi so‘z ayting.",
+        "Har kuni kechqurun ilovaga muloyimlik nizoning oldini olgan yoki insonlar bilan munosabatingizni yaxshilagan bitta vaziyatni yozib boring."
+      ]
+    },
+    {
+      "id": "hilm_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "hilm_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Muloyimlik — Alloh eng yaxshi ko‘radigan fazilatlardan biridir.",
+        "U haqiqatda sobit turishga zid emas, balki uni yanada go‘zal qiladi.",
+        "Rasululloh ﷺ insonlar bilan muomalada muloyimlikning eng go‘zal namunasi edilar.",
+        "Muloyimlik qalblarni ochadi, ishonchni mustahkamlaydi va haqiqatni qabul qilishni osonlashtiradi.",
+        "Qo‘pollik ko‘pincha xatolarni tuzatishdan ko‘ra munosabatlarni buzadi.",
+        "O‘zida muloyimlikni tarbiyalagan inson odamlarga ham, Allohning roziligiga ham yaqinroq bo‘ladi."
+      ]
+    }
+  ]
+}

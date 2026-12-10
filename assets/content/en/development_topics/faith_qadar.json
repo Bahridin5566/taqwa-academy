@@ -1,0 +1,575 @@
+{
+  "lessonId": "topic_faith_qadar",
+  "title": "Belief in Divine Decree",
+  "subtitle": "Belief in Divine Decree is one of the six pillars of iman: conviction that Allah knows and has decreed all things, while human beings choose and remain accountable.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Qamar 54:49; Al-Hadid 57:22; Al-Baqarah 2:286",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim",
+      "reference": "Muslim 8; Muslim 2664",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_qadar_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "faith_qadar_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "faith_qadar_why_2",
+      "type": "introduction",
+      "text": "The first person believes in Allah, performs the prayers, and considers himself a Muslim."
+    },
+    {
+      "id": "faith_qadar_why_3",
+      "type": "introduction",
+      "text": "However, he does not properly understand Divine Decree."
+    },
+    {
+      "id": "faith_qadar_why_4",
+      "type": "introduction",
+      "text": "When hardship strikes, he blames people or circumstances and even asks himself, \"Why did this happen to me?\""
+    },
+    {
+      "id": "faith_qadar_why_5",
+      "type": "introduction",
+      "text": "If he experiences failure, he falls into despair."
+    },
+    {
+      "id": "faith_qadar_why_6",
+      "type": "introduction",
+      "text": "If he succeeds, he believes that everything was achieved solely through his own abilities."
+    },
+    {
+      "id": "faith_qadar_why_7",
+      "type": "introduction",
+      "text": "Over time, his heart becomes restless, and his faith weakens."
+    },
+    {
+      "id": "faith_qadar_why_8",
+      "type": "introduction",
+      "text": "The second person also worships Allah."
+    },
+    {
+      "id": "faith_qadar_why_9",
+      "type": "introduction",
+      "text": "But he firmly believes in Divine Decree."
+    },
+    {
+      "id": "faith_qadar_why_10",
+      "type": "introduction",
+      "text": "He knows that Allah has perfect knowledge of everything that has happened, everything that is happening, and everything that will happen."
+    },
+    {
+      "id": "faith_qadar_why_11",
+      "type": "introduction",
+      "text": "He understands that everything occurs only by Allah's knowledge, wisdom, and will."
+    },
+    {
+      "id": "faith_qadar_why_12",
+      "type": "introduction",
+      "text": "At the same time, he knows that Allah has commanded people to strive, make choices, and be responsible for their actions."
+    },
+    {
+      "id": "faith_qadar_why_13",
+      "type": "introduction",
+      "text": "When he faces trials, he remains patient and hopes for Allah's reward."
+    },
+    {
+      "id": "faith_qadar_why_14",
+      "type": "introduction",
+      "text": "When success comes, he thanks Allah and does not become arrogant."
+    },
+    {
+      "id": "faith_qadar_why_15",
+      "type": "introduction",
+      "text": "When he makes a mistake, he repents, corrects himself, and continues moving forward."
+    },
+    {
+      "id": "faith_qadar_why_16",
+      "type": "introduction",
+      "text": "Over time, his heart becomes filled with peace, trust in Allah, and confidence."
+    },
+    {
+      "id": "faith_qadar_why_17",
+      "type": "introduction",
+      "text": "Which of these two people will find it easier to endure life's trials?"
+    },
+    {
+      "id": "faith_qadar_why_18",
+      "type": "introduction",
+      "text": "Whose faith will become stronger?"
+    },
+    {
+      "id": "faith_qadar_why_19",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "faith_qadar_why_20",
+      "type": "introduction",
+      "text": "Belief in Divine Decree is one of the six pillars of Iman. It teaches believers to trust Allah, accept His decree, and at the same time make every lawful effort available to them."
+    },
+    {
+      "id": "faith_qadar_why_21",
+      "type": "introduction",
+      "text": "Allah possesses perfect knowledge of everything."
+    },
+    {
+      "id": "faith_qadar_why_22",
+      "type": "introduction",
+      "text": "Nothing happens without His knowledge and His will."
+    },
+    {
+      "id": "faith_qadar_why_23",
+      "type": "introduction",
+      "text": "However, Allah has given human beings intellect, the ability to choose, and has commanded them to perform righteous deeds and avoid sins."
+    },
+    {
+      "id": "faith_qadar_why_24",
+      "type": "introduction",
+      "text": "Therefore, a Muslim never uses Divine Decree as an excuse for wrongdoing."
+    },
+    {
+      "id": "faith_qadar_why_25",
+      "type": "introduction",
+      "text": "Instead, the believer strives to do what is right and then accepts every outcome as part of Allah's perfect wisdom."
+    },
+    {
+      "id": "faith_qadar_why_26",
+      "type": "introduction",
+      "text": "Every Prophet taught their people the correct understanding of Divine Decree."
+    },
+    {
+      "id": "faith_qadar_why_27",
+      "type": "introduction",
+      "text": "They worked hard, called people to the truth, patiently endured hardships, and placed complete trust in Allah."
+    },
+    {
+      "id": "faith_qadar_why_28",
+      "type": "introduction",
+      "text": "This was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "faith_qadar_why_29",
+      "type": "introduction",
+      "text": "Although he placed perfect trust in Allah, he took every necessary precaution, prepared for difficulties, consulted his Companions, and worked diligently."
+    },
+    {
+      "id": "faith_qadar_why_30",
+      "type": "introduction",
+      "text": "By doing so, he demonstrated that belief in Divine Decree never means passivity."
+    },
+    {
+      "id": "faith_qadar_why_31",
+      "type": "introduction",
+      "text": "Therefore, Islam nurtures believers who work diligently, make use of lawful means, place their trust in Allah, and peacefully accept whatever Allah has decreed."
+    },
+    {
+      "id": "faith_qadar_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why belief in Divine Decree is an essential part of Iman;",
+        "what Divine Decree means in Islam;",
+        "how to combine trust in Allah with personal effort;",
+        "what the Qur'an and the Sunnah teach about Divine Decree;",
+        "how belief in Divine Decree helps believers endure life's trials."
+      ]
+    },
+    {
+      "id": "faith_qadar_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "faith_qadar_main_1",
+      "type": "mainText",
+      "text": "Belief in Divine Decree (Al-Qadar) is the firm conviction that Allah knows everything in advance, that everything has been written by His command, that everything occurs by His will, and that He is the Creator of all things. At the same time, human beings have the choice granted to them by Allah, are responsible for their actions, and are obligated to strive for righteousness while placing their trust in Him."
+    },
+    {
+      "id": "faith_qadar_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "faith_qadar_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, We have created everything according to Divine Decree.\"\nSurah Al-Qamar, 54:49."
+    },
+    {
+      "id": "faith_qadar_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nEverything happens according to Allah's wise decree."
+    },
+    {
+      "id": "faith_qadar_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"No disaster strikes upon the earth or within yourselves except that it is written in a Record before We bring it into existence. Indeed, that is easy for Allah.\"\nSurah Al-Hadid, 57:22."
+    },
+    {
+      "id": "faith_qadar_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah knows every event before it occurs, and this knowledge should strengthen the believer's peace and trust in Him."
+    },
+    {
+      "id": "faith_qadar_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Allah does not burden any soul beyond its capacity.\"\nSurah Al-Baqarah, 2:286."
+    },
+    {
+      "id": "faith_qadar_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nEvery trial is within a person's ability to bear, and with Allah's help they can endure it patiently."
+    },
+    {
+      "id": "faith_qadar_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "faith_qadar_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Umar ibn Al-Khattab رضي الله عنه\nIn the famous Hadith of Jibril, the Messenger of Allah ﷺ said:\n\"Iman is to believe in Allah, His angels, His Books, His Messengers, the Last Day, and Divine Decree, both its good and its difficult aspects.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 8."
+    },
+    {
+      "id": "faith_qadar_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nBelief in Divine Decree is one of the six essential pillars of Iman."
+    },
+    {
+      "id": "faith_qadar_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Strive for what benefits you, seek Allah's help, and do not give up. If something happens to you, do not say, 'If only I had done such-and-such...' Rather say, 'This is the decree of Allah, and He does whatever He wills.' For the words 'if only' open the door to Satan.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2664."
+    },
+    {
+      "id": "faith_qadar_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nA Muslim must make every lawful effort, seek Allah's help, and, after events have unfolded, accept Allah's decree without falling into useless regret."
+    },
+    {
+      "id": "faith_qadar_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "faith_qadar_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Abbas رضي الله عنه\nHe said:\n\"Everything happens according to Allah's Divine Decree, even a person's intellect and understanding.\"\nSource:\nThis understanding is narrated from Ibn Abbas رضي الله عنه in the classical books of Islamic creed and Tafsir."
+    },
+    {
+      "id": "faith_qadar_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions firmly believed that everything happens according to Allah's knowledge and wisdom. However, this never prevented them from working hard, performing righteous deeds, or taking responsibility for their own actions."
+    },
+    {
+      "id": "faith_qadar_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"The strong believer is better and more beloved to Allah than the weak believer, although there is good in both. Strive for what benefits you, seek Allah's help, and do not give up...\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2664."
+    },
+    {
+      "id": "faith_qadar_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe Companions understood that belief in Divine Decree never meant remaining passive. They worked diligently, made use of every lawful means, and at the same time placed complete trust in Allah."
+    },
+    {
+      "id": "faith_qadar_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "faith_qadar_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Taymiyyah رحمه الله wrote:"
+    },
+    {
+      "id": "faith_qadar_scholars_2",
+      "type": "quote",
+      "text": "\"Divine Decree is not an excuse for abandoning Allah's commands or committing what He has forbidden.\""
+    },
+    {
+      "id": "faith_qadar_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Majmu' Al-Fatawa.*"
+    },
+    {
+      "id": "faith_qadar_scholars_4",
+      "type": "mainText",
+      "text": "These words show that every person is obligated to obey Allah and has no right to justify sins by appealing to Divine Decree."
+    },
+    {
+      "id": "faith_qadar_scholars_5",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "faith_qadar_scholars_6",
+      "type": "quote",
+      "text": "\"Trust in Allah does not contradict making use of lawful means. Rather, abandoning the means contradicts both the Shari'ah and wisdom.\""
+    },
+    {
+      "id": "faith_qadar_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Zad Al-Ma'ad.*"
+    },
+    {
+      "id": "faith_qadar_scholars_8",
+      "type": "mainText",
+      "text": "These words remind us that true Tawakkul is always accompanied by proper effort and responsible action."
+    },
+    {
+      "id": "faith_qadar_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "faith_qadar_simple_1",
+      "type": "mainText",
+      "text": "Divine Decree (Al-Qadar) is one of the pillars of Iman."
+    },
+    {
+      "id": "faith_qadar_simple_2",
+      "type": "mainText",
+      "text": "A Muslim believes that everything that happens is known to Allah."
+    },
+    {
+      "id": "faith_qadar_simple_3",
+      "type": "mainText",
+      "text": "Allah has complete knowledge of the past, the present, and the future."
+    },
+    {
+      "id": "faith_qadar_simple_4",
+      "type": "mainText",
+      "text": "Nothing is hidden from His knowledge."
+    },
+    {
+      "id": "faith_qadar_simple_5",
+      "type": "mainText",
+      "text": "Islam teaches that belief in Divine Decree includes four essential principles:"
+    },
+    {
+      "id": "faith_qadar_simple_6",
+      "type": "mainText",
+      "text": "Allah knows everything."
+    },
+    {
+      "id": "faith_qadar_simple_7",
+      "type": "mainText",
+      "text": "Allah has written everything in the Preserved Tablet (Al-Lawh Al-Mahfuz)."
+    },
+    {
+      "id": "faith_qadar_simple_8",
+      "type": "mainText",
+      "text": "Everything happens only by Allah's will."
+    },
+    {
+      "id": "faith_qadar_simple_9",
+      "type": "mainText",
+      "text": "Allah is the Creator of everything that exists."
+    },
+    {
+      "id": "faith_qadar_simple_10",
+      "type": "mainText",
+      "text": "At the same time, human beings are not forced into their actions."
+    },
+    {
+      "id": "faith_qadar_simple_11",
+      "type": "mainText",
+      "text": "Allah has given them intellect, free choice, and has commanded them to obey His guidance."
+    },
+    {
+      "id": "faith_qadar_simple_12",
+      "type": "mainText",
+      "text": "Therefore, every person is accountable for the choices they make."
+    },
+    {
+      "id": "faith_qadar_simple_13",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "faith_qadar_simple_14",
+      "type": "mainText",
+      "text": "works hard and makes use of lawful means;"
+    },
+    {
+      "id": "faith_qadar_simple_15",
+      "type": "mainText",
+      "text": "asks Allah for help;"
+    },
+    {
+      "id": "faith_qadar_simple_16",
+      "type": "mainText",
+      "text": "places trust in Him;"
+    },
+    {
+      "id": "faith_qadar_simple_17",
+      "type": "mainText",
+      "text": "never uses Divine Decree to justify sins;"
+    },
+    {
+      "id": "faith_qadar_simple_18",
+      "type": "mainText",
+      "text": "peacefully accepts whatever has already happened."
+    },
+    {
+      "id": "faith_qadar_simple_19",
+      "type": "mainText",
+      "text": "This proper understanding of Divine Decree fills the heart with tranquility and helps believers remain balanced during both times of joy and times of hardship."
+    },
+    {
+      "id": "faith_qadar_simple_20",
+      "type": "mainText",
+      "text": "Imagine a farmer."
+    },
+    {
+      "id": "faith_qadar_simple_21",
+      "type": "mainText",
+      "text": "He knows that the harvest ultimately depends upon Allah's will."
+    },
+    {
+      "id": "faith_qadar_simple_22",
+      "type": "mainText",
+      "text": "Yet he does not sit and wait."
+    },
+    {
+      "id": "faith_qadar_simple_23",
+      "type": "mainText",
+      "text": "He plows the land, plants the seeds, waters the crops, and does everything within his ability."
+    },
+    {
+      "id": "faith_qadar_simple_24",
+      "type": "mainText",
+      "text": "After that, he accepts whatever result Allah decrees, knowing that the final outcome belongs to Him alone."
+    },
+    {
+      "id": "faith_qadar_simple_25",
+      "type": "mainText",
+      "text": "A Muslim should act in exactly the same way."
+    },
+    {
+      "id": "faith_qadar_simple_26",
+      "type": "mainText",
+      "text": "The believer must use every lawful means, work diligently, ask Allah for help, and then peacefully accept whatever outcome Allah has decreed."
+    },
+    {
+      "id": "faith_qadar_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "faith_qadar_life_examples",
+      "type": "list",
+      "items": [
+        "He knows that the harvest ultimately depends upon Allah's will.",
+        "He plows the land, plants the seeds, waters the crops, and does everything within his ability.",
+        "After that, he accepts whatever result Allah decrees, knowing that the final outcome belongs to Him alone."
+      ]
+    },
+    {
+      "id": "faith_qadar_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "faith_qadar_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"If everything has already been decreed, there is no need to do anything.\" Allah has commanded people to work, use lawful means, and fulfill their responsibilities. Divine Decree is never an excuse for laziness or inaction."
+    },
+    {
+      "id": "faith_qadar_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"I committed a sin because it was decreed for me.\" Human beings make choices and are accountable for their actions. Therefore, they should repent instead of using Divine Decree to justify their sins."
+    },
+    {
+      "id": "faith_qadar_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"If I succeeded, it was entirely because of my own abilities.\" Every ability, opportunity, and success is a blessing from Allah. Therefore, believers thank Allah and never become arrogant."
+    },
+    {
+      "id": "faith_qadar_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Every hardship means that Allah does not love me.\" Trials are part of Allah's Divine Decree. Through them, Allah purifies believers, elevates their rank, and tests their patience and sincerity."
+    },
+    {
+      "id": "faith_qadar_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "faith_qadar_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I make every lawful effort before placing my trust in Allah?",
+        "Do I peacefully accept what has already happened?",
+        "Do I avoid using Divine Decree as an excuse for my mistakes?",
+        "Do I thank Allah for every success?",
+        "Does my belief in Divine Decree help me remain calm during hardships?"
+      ]
+    },
+    {
+      "id": "faith_qadar_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "faith_qadar_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Before beginning any important task, do everything within your ability, then ask Allah for help and place your trust in Him.",
+        "If something unpleasant happens, do not say, \"If only I had done this...\" Instead, say: \"This is the decree of Allah, and He does whatever He wills.\"",
+        "Every evening, record in the app one trial that you accepted with patience and one blessing or success for which you thanked Allah."
+      ]
+    },
+    {
+      "id": "faith_qadar_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "faith_qadar_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Belief in Divine Decree is one of the six pillars of Iman.",
+        "Allah knows everything in advance, everything has been written by His command, everything happens by His will, and He is the Creator of all things.",
+        "Human beings have the ability to choose, are accountable for their actions, and are obligated to make use of lawful means.",
+        "Divine Decree is never an excuse for sin or inaction.",
+        "True trust in Allah is always accompanied by hard work, responsible effort, and fulfilling one's obligations.",
+        "The better a believer understands Allah's Divine Decree, the more peacefully they endure hardships, sincerely thank Allah for blessings, worry less about what has already passed, and the stronger their Iman, Tawakkul, and contentment with Allah's decree become."
+      ]
+    }
+  ]
+}

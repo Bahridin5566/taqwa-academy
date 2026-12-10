@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_salah_importance",
+  "title": "Namozning musulmon hayotidagi ahamiyati",
+  "subtitle": "Besh vaqt namoz kunni Allohga ibodat atrofida tartiblaydi, zikrni yangilaydi va yomonlikdan qaytaradi. Alloh namozni belgilangan vaqtlarda farz qildi (Niso, 4:103) va uni asrashni buyurdi (Baqara, 2:238).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_salah_importance_1",
+      "type": "introduction",
+      "text": "Besh vaqt namoz kunni Allohga ibodat atrofida tartiblaydi, zikrni yangilaydi va yomonlikdan qaytaradi. Alloh namozni belgilangan vaqtlarda farz qildi (Niso, 4:103) va uni asrashni buyurdi (Baqara, 2:238)."
+    },
+    {
+      "id": "worship_salah_importance_2",
+      "type": "hadithEvidence",
+      "text": "Hadislar namozni tark etish haqida qattiq ogohlantiradi (Sahih Muslim, №82), ammo bu matn muayyan shaxsni kofir deb hukm qilmaydi. Tafsilot hanafiy olim tomonidan tekshiriladi."
+    }
+  ]
+}

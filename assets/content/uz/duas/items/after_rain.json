@@ -1,0 +1,14 @@
+{
+  "id": "after_rain",
+  "status": "available",
+  "source": "Hadis, al-Buxoriy va Muslim",
+  "notes": "Yomg‘irdan keyin Allohning fazli va rahmatini tan olish uchun aytiladi.",
+  "entries": [
+    {
+      "arabic": "مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ",
+      "transliteration": "Mutirna bifadlillahi wa rahmatih.",
+      "translation": "Allohning fazli va rahmati bilan bizga yomg‘ir yog‘di."
+    }
+  ],
+  "repeat": 1
+}

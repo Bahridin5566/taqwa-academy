@@ -1,0 +1,418 @@
+{
+  "lessonId": "topic_life_employer_duty",
+  "title": "Employer's Responsibility",
+  "subtitle": "Sometimes a person believes that because they own a business or pay wages, they have the right to change working conditions at any time, delay payments, demand additional duties without agreement, or treat employees dismissively.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_employer_duty_1",
+      "type": "section",
+      "title": "Employer’s Responsibility"
+    },
+    {
+      "id": "life_employer_duty_2",
+      "type": "mainText",
+      "text": "In Islam, an employer holds not only the right to manage work but also responsibility before Allah for the people under their supervision. Employment relationships are built not on the power of one party, but on agreement, trust, justice, and the mutual fulfillment of obligations."
+    },
+    {
+      "id": "life_employer_duty_3",
+      "type": "mainText",
+      "text": "The problem arises when an employer uses their position unjustly. This may take the form of delaying wages, changing conditions without the employee’s consent, requiring duties beyond the contract, creating unsafe working conditions, humiliating a person’s dignity, or imposing demands that cannot be fulfilled. Sometimes the opposite situation also occurs: the employer genuinely faces financial difficulties, a lack of orders, disruptions in work, or other circumstances that limit their ability. Therefore, every situation requires a fair assessment."
+    },
+    {
+      "id": "life_employer_duty_4",
+      "type": "mainText",
+      "text": "The solution is for the employer to fulfill the obligations they have undertaken honestly, and for the employee to fulfill theirs. The contract should be clear, duties should be understandable, working conditions should be as safe as realistically possible, and people should be treated with respect. If objective difficulties arise, they should be explained openly, lawful ways of resolving them should be sought, and the rights of the other party should not be violated without sufficient grounds."
+    },
+    {
+      "id": "life_employer_duty_5",
+      "type": "section",
+      "title": "Why It Is Important to Study This Topic"
+    },
+    {
+      "id": "life_employer_duty_6",
+      "type": "introduction",
+      "text": "Sometimes a person believes that because they own a business or pay wages, they have the right to change working conditions at any time, delay payments, demand additional duties without agreement, or treat employees dismissively."
+    },
+    {
+      "id": "life_employer_duty_7",
+      "type": "introduction",
+      "text": "But in Islam, leadership does not free a person from responsibility; it increases it. The more authority and ability a person is given, the greater the accountability for justice, honoring agreements, and safeguarding the rights of others."
+    },
+    {
+      "id": "life_employer_duty_8",
+      "type": "introduction",
+      "text": "At the same time, Islam does not demand the impossible. If an employer encounters circumstances that are genuinely beyond their control, they are required to act honestly: to report the difficulties in a timely manner, follow lawful procedures, avoid misleading employees, and strive to fulfill their obligations as far as possible."
+    },
+    {
+      "id": "life_employer_duty_9",
+      "type": "section",
+      "title": "Main Idea"
+    },
+    {
+      "id": "life_employer_duty_10",
+      "type": "mainText",
+      "text": "An employer’s responsibility lies in fulfilling the contract fairly, respecting the dignity of employees, and conscientiously carrying out their duties."
+    },
+    {
+      "id": "life_employer_duty_11",
+      "type": "mainText",
+      "text": "The employer is required to fulfill lawful obligations on time, provide the agreed working conditions, avoid abusing their position, and take the actual capabilities of employees into account."
+    },
+    {
+      "id": "life_employer_duty_12",
+      "type": "mainText",
+      "text": "The employee, in turn, is required to fulfill their duties honestly. Justice requires responsibility from both parties, not only one."
+    },
+    {
+      "id": "life_employer_duty_13",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "life_employer_duty_14",
+      "type": "quranEvidence",
+      "text": "Allah said:\n“O you who believe! Fulfill your contracts.”\nSurah Al-Ma'idah, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_employer_duty_15",
+      "type": "mainText",
+      "text": "This verse establishes the general principle that contracts must be fulfilled. The employer is required to observe the agreed working conditions, the amount of payment, and other obligations they have accepted, provided that these do not conflict with Shariah."
+    },
+    {
+      "id": "life_employer_duty_16",
+      "type": "quranEvidence",
+      "text": "Allah also said:\n“Indeed, Allah commands you to return trusts to their rightful owners and, when you judge between people, to judge with justice.”\nSurah An-Nisa, 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_employer_duty_17",
+      "type": "mainText",
+      "text": "Leadership over people, the organization’s property, authority, and the rights of employees are all trusts. The employer is required to manage them justly and not deprive people of their lawful rights."
+    },
+    {
+      "id": "life_employer_duty_18",
+      "type": "quranEvidence",
+      "text": "Allah also said:\n“Allah does not burden a soul beyond its capacity.”\nSurah Al-Baqarah, 2:286.",
+      "_closed": true
+    },
+    {
+      "id": "life_employer_duty_19",
+      "type": "mainText",
+      "text": "This verse reminds us that obligations should take actual ability into account. An employer should not demand the impossible from employees, but when the employer themselves faces objective difficulties, they should also strive to fulfill their obligations to the extent of their ability."
+    },
+    {
+      "id": "life_employer_duty_20",
+      "type": "section",
+      "title": "What the Authentic Sunnah Says"
+    },
+    {
+      "id": "life_employer_duty_21",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Umar رضي الله عنه narrated that the Messenger of Allah ﷺ said:\n“Each of you is a shepherd, and each of you is responsible for those under your care. The ruler is a shepherd and is responsible for those under his care…”\nSahih al-Bukhari (7138); Sahih Muslim (1829).",
+      "_closed": true
+    },
+    {
+      "id": "life_employer_duty_22",
+      "type": "mainText",
+      "text": "This hadith establishes the principle that a leader is responsible for those under their authority. Leadership is not only authority, but also the duty to show justice, care, and honesty."
+    },
+    {
+      "id": "life_employer_duty_23",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayrah رضي الله عنه also narrated that the Prophet ﷺ said:\n“A wealthy person who delays repayment of a debt acts unjustly.”\nSahih al-Bukhari (2400); Sahih Muslim (1564).",
+      "_closed": true
+    },
+    {
+      "id": "life_employer_duty_24",
+      "type": "mainText",
+      "text": "If the time for a lawful payment has arrived and the employer is able to make it, an unjustified delay is a form of injustice. If complex circumstances arise, both parties should strive for honest discussion and a fair solution."
+    },
+    {
+      "id": "life_employer_duty_25",
+      "type": "mainText",
+      "text": "Specific questions concerning occupational safety, the amount of pay, changes to contract terms, compensation, dismissal, financial liability, employer bankruptcy, and the requirements of labor law depend on the terms of the agreement and the circumstances of the case. In complex cases, a trustworthy, knowledgeable scholar and an appropriately qualified specialist in labor law should be consulted."
+    },
+    {
+      "id": "life_employer_duty_26",
+      "type": "section",
+      "title": "How the Companions Understood This"
+    },
+    {
+      "id": "life_employer_duty_27",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that leading people is a trust for which a person will answer before Allah. They did not regard authority as a right to act according to one’s own wishes, but as a duty to uphold justice, fulfill agreements, and care for the rights of those under one’s responsibility."
+    },
+    {
+      "id": "life_employer_duty_28",
+      "type": "mainText",
+      "text": "Abdullah ibn Umar رضي الله عنه narrated that the Messenger of Allah ﷺ said:"
+    },
+    {
+      "id": "life_employer_duty_29",
+      "type": "mainText",
+      "text": "“Each of you is a shepherd, and each of you is responsible for those under your care. The ruler is a shepherd and is responsible for those under his care…”"
+    },
+    {
+      "id": "life_employer_duty_30",
+      "type": "mainText",
+      "text": "Sahih al-Bukhari (7138); Sahih Muslim (1829)."
+    },
+    {
+      "id": "life_employer_duty_31",
+      "type": "mainText",
+      "text": "The Companions understood that this principle applies to every leader within the limits of the responsibility entrusted to them. An employer is responsible not only for the outcome of the work, but also for treating people justly and fulfilling their own obligations."
+    },
+    {
+      "id": "life_employer_duty_32",
+      "type": "mainText",
+      "text": "Abu Hurayrah رضي الله عنه also narrated that the Prophet ﷺ said:"
+    },
+    {
+      "id": "life_employer_duty_33",
+      "type": "mainText",
+      "text": "“A wealthy person who delays repayment of a debt acts unjustly.”"
+    },
+    {
+      "id": "life_employer_duty_34",
+      "type": "mainText",
+      "text": "Sahih al-Bukhari (2400); Sahih Muslim (1564)."
+    },
+    {
+      "id": "life_employer_duty_35",
+      "type": "mainText",
+      "text": "The Companions understood that if a person is able to fulfill an obligation, they should not delay without reason what they are required to pay to another person."
+    },
+    {
+      "id": "life_employer_duty_36",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "life_employer_duty_37",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith about leadership and responsibility, explained that every person will be questioned about the fulfillment of the duties placed upon them according to their position. See: Sharh Sahih Muslim, commentary on hadith no. 1829."
+    },
+    {
+      "id": "life_employer_duty_38",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, explaining the hadith, “Each of you is a shepherd…,” stated that responsibility extends to everything entrusted to a person and includes caring for the interests of those under their authority. See: Fath al-Bari, commentary on hadith no. 7138."
+    },
+    {
+      "id": "life_employer_duty_39",
+      "type": "mainText",
+      "text": "It follows from this that managing people is not merely an administrative function, but also a religious responsibility founded on justice, honesty, and the fulfillment of contracts."
+    },
+    {
+      "id": "life_employer_duty_40",
+      "type": "section",
+      "title": "Simple Explanation"
+    },
+    {
+      "id": "life_employer_duty_41",
+      "type": "mainText",
+      "text": "Imagine three employers."
+    },
+    {
+      "id": "life_employer_duty_42",
+      "type": "mainText",
+      "text": "The first explains the working conditions in advance, pays wages on time, treats employees respectfully, and tries to resolve difficulties fairly when they arise."
+    },
+    {
+      "id": "life_employer_duty_43",
+      "type": "mainText",
+      "text": "The second constantly changes working conditions without agreement, delays payments despite being able to pay, and requires duties that are not included in the contract."
+    },
+    {
+      "id": "life_employer_duty_44",
+      "type": "mainText",
+      "text": "The third has encountered temporary financial difficulties. They inform employees honestly, do not conceal the situation, follow lawful procedures, and strive to fulfill their obligations as far as possible."
+    },
+    {
+      "id": "life_employer_duty_45",
+      "type": "mainText",
+      "text": "Outwardly, all three may supervise the same number of employees."
+    },
+    {
+      "id": "life_employer_duty_46",
+      "type": "mainText",
+      "text": "Yet before Allah, there is a great difference between them."
+    },
+    {
+      "id": "life_employer_duty_47",
+      "type": "mainText",
+      "text": "The first fulfills the trust."
+    },
+    {
+      "id": "life_employer_duty_48",
+      "type": "mainText",
+      "text": "The second abuses their position."
+    },
+    {
+      "id": "life_employer_duty_49",
+      "type": "mainText",
+      "text": "The third does not use the difficulty to justify wrongdoing, but honestly seeks a fair solution within their ability."
+    },
+    {
+      "id": "life_employer_duty_50",
+      "type": "section",
+      "title": "Life Examples"
+    },
+    {
+      "id": "life_employer_duty_51",
+      "type": "mainText",
+      "text": "An employer explains duties, the amount of pay, and working conditions in advance."
+    },
+    {
+      "id": "life_employer_duty_52",
+      "type": "mainText",
+      "text": "A manager speaks respectfully to employees even during disagreements."
+    },
+    {
+      "id": "life_employer_duty_53",
+      "type": "mainText",
+      "text": "When temporary difficulties arise, the employer explains the situation openly and does not make false promises."
+    },
+    {
+      "id": "life_employer_duty_54",
+      "type": "mainText",
+      "text": "If the work involves risk, the employer takes reasonable measures to ensure safety as far as possible."
+    },
+    {
+      "id": "life_employer_duty_55",
+      "type": "mainText",
+      "text": "When duties change, both parties discuss the new conditions rather than imposing them unilaterally."
+    },
+    {
+      "id": "life_employer_duty_56",
+      "type": "mainText",
+      "text": "If a complex dispute arises, the parties refer to the documents, hold a calm discussion, and, when necessary, consult a trustworthy, knowledgeable scholar and a qualified specialist in labor law."
+    },
+    {
+      "id": "life_employer_duty_57",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "life_employer_duty_58",
+      "type": "commonMistake",
+      "text": "Believing that the right to lead permits a person to violate the contract."
+    },
+    {
+      "id": "life_employer_duty_59",
+      "type": "commonMistake",
+      "text": "Changing duties, pay, or working conditions without agreement."
+    },
+    {
+      "id": "life_employer_duty_60",
+      "type": "commonMistake",
+      "text": "Unjustifiably delaying wages despite being able to pay them."
+    },
+    {
+      "id": "life_employer_duty_61",
+      "type": "commonMistake",
+      "text": "Humiliating employees through harshness, threats, or unjust accusations."
+    },
+    {
+      "id": "life_employer_duty_62",
+      "type": "commonMistake",
+      "text": "Demanding tasks that are clearly impossible without considering a person’s actual ability."
+    },
+    {
+      "id": "life_employer_duty_63",
+      "type": "commonMistake",
+      "text": "Ignoring the business’s objective difficulties instead of explaining the situation honestly."
+    },
+    {
+      "id": "life_employer_duty_64",
+      "type": "commonMistake",
+      "text": "Issuing categorical religious or legal judgments independently on complex employment matters."
+    },
+    {
+      "id": "life_employer_duty_65",
+      "type": "section",
+      "title": "Check Yourself"
+    },
+    {
+      "id": "life_employer_duty_66",
+      "type": "questions",
+      "title": "Check Yourself",
+      "text": "Reflect on the following questions.",
+      "items": [
+        "Do I fulfill the terms of the contract as honestly as I expect employees to fulfill them?",
+        "Do I abuse my position?",
+        "Do I respect the dignity of every employee?",
+        "Do I fulfill my obligations on time when I am able to do so?",
+        "Do I explain arising difficulties honestly?",
+        "Do I consult knowledgeable people when complex employment issues arise?"
+      ]
+    },
+    {
+      "id": "life_employer_duty_67",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "life_employer_duty_68",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "During this week, try to carry out the following actions.",
+      "items": [
+        "Check whether the working conditions correspond to the contracts that have been concluded.",
+        "Make sure employees clearly understand their duties and the terms of payment.",
+        "If there are outstanding debts or unresolved issues, try to discuss them openly and fairly.",
+        "Assess whether sufficient attention is being given to workplace safety and respectful treatment of people.",
+        "At the end of each working day, ask yourself: “Was I fair today to those under my responsibility?”",
+        "Ask Allah to grant you justice, wisdom, responsibility, and barakah in your leadership."
+      ]
+    },
+    {
+      "id": "life_employer_duty_69",
+      "type": "section",
+      "title": "Brief Conclusion"
+    },
+    {
+      "id": "life_employer_duty_70",
+      "type": "summary",
+      "title": "Brief Conclusion",
+      "text": "Remember:",
+      "items": [
+        "Leading people is a trust before Allah.",
+        "An employer is required to honor the contract, respect the dignity of employees, and fulfill obligations on time.",
+        "An employee is also required to fulfill their duties honestly.",
+        "Genuine difficulties should be taken into account, but they must not become an excuse for injustice.",
+        "The general principles are justice, fulfillment of contracts, preservation of trust, responsibility, and respect for the rights of both parties.",
+        "Complex questions concerning pay, safety, changes to contract terms, dismissal, compensation, financial liability, employer bankruptcy, and labor law require consultation with a trustworthy, knowledgeable scholar and an appropriately qualified specialist in labor law."
+      ]
+    }
+  ]
+}

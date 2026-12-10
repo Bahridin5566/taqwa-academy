@@ -1,0 +1,245 @@
+{
+  "lessonId": "topic_life_time_value",
+  "title": "The Value of Time",
+  "subtitle": "A proper attitude toward time helps strengthen faith, fulfill responsibilities, maintain order in life, and make use of opportunities before they are gone.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_time_value_1",
+      "type": "section",
+      "title": "The Value of Time"
+    },
+    {
+      "id": "life_time_value_2",
+      "type": "mainText",
+      "text": "Time is one of the greatest blessings of Allah and an amanah for which every person will be held accountable. It cannot be brought back, bought, or stored. Every day offers new opportunities to draw closer to Allah, benefit other people, correct mistakes, and perform righteous deeds."
+    },
+    {
+      "id": "life_time_value_3",
+      "type": "mainText",
+      "text": "Problems begin when a person postpones good deeds until \"later,\" wastes hours and days without benefit, becomes absorbed in constant entertainment, or believes that there is still plenty of time ahead."
+    },
+    {
+      "id": "life_time_value_4",
+      "type": "mainText",
+      "text": "The solution is to recognize the value of every day, set the right priorities, worship regularly, and devote time to family, work, seeking knowledge, and rest without wastefulness or excess."
+    },
+    {
+      "id": "life_time_value_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_time_value_6",
+      "type": "introduction",
+      "text": "A proper attitude toward time helps strengthen faith, fulfill responsibilities, maintain order in life, and make use of opportunities before they are gone."
+    },
+    {
+      "id": "life_time_value_7",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_time_value_8",
+      "type": "mainText",
+      "text": "A believer regards time as an amanah from Allah and strives to use it for what brings benefit in this world and in the Hereafter."
+    },
+    {
+      "id": "life_time_value_9",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_time_value_10",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"By Time! Indeed, mankind is in loss, except those who have believed, done righteous deeds, encouraged one another to the truth, and encouraged one another to patience.\"\nSurah Al-'Asr, 103:1–3.",
+      "_closed": true
+    },
+    {
+      "id": "life_time_value_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"And it is He who made the night and the day succeed one another for whoever wishes to remember or wishes to be grateful.\"\nSurah Al-Furqan, 25:62.",
+      "_closed": true
+    },
+    {
+      "id": "life_time_value_12",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"And do not obey the one whose heart We have made heedless of Our remembrance, who follows his own desires and whose affair has gone to ruin.\"\nSurah Al-Kahf, 18:28.",
+      "_closed": true
+    },
+    {
+      "id": "life_time_value_13",
+      "type": "mainText",
+      "text": "These verses remind us that success is not determined by the number of years a person lives, but by faith, righteous deeds, and the wise use of time."
+    },
+    {
+      "id": "life_time_value_14",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_time_value_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Ibn Abbas رضي الله عنهما that the Prophet ﷺ said:\n\"There are two blessings concerning which many people are at a loss: health and free time.\"\nSahih al-Bukhari (6412).",
+      "_closed": true
+    },
+    {
+      "id": "life_time_value_16",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abdullah ibn Mas'ud رضي الله عنه that the Prophet ﷺ said:\n\"The feet of the son of Adam will not move on the Day of Resurrection until he is asked... about his life and how he spent it...\"\nSunan at-Tirmidhi (2417). The hadith is authentic.",
+      "_closed": true
+    },
+    {
+      "id": "life_time_value_17",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_time_value_18",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ valued their time, striving to excel one another in righteous deeds, seeking knowledge, worship, and serving people, knowing that missed opportunities never return."
+    },
+    {
+      "id": "life_time_value_19",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_time_value_20",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained the importance of preserving one's life and using it in obedience to Allah. See: Riyad as-Salihin, the chapter on hastening to righteous deeds."
+    },
+    {
+      "id": "life_time_value_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, commenting on the hadith about health and free time, explained that many people recognize the value of these blessings only after they have lost them. See: Fath al-Bari, commentary on Hadith no. 6412."
+    },
+    {
+      "id": "life_time_value_22",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_time_value_23",
+      "type": "mainText",
+      "text": "Valuing time does not mean living without rest or constantly feeling guilty. Islam teaches balance: fulfilling one's responsibilities, worshipping Allah, working, resting, giving attention to one's family, and caring for one's health. A day that has been wasted should not lead to despair. What matters is to repent sincerely, correct oneself, and make better use of the next day."
+    },
+    {
+      "id": "life_time_value_24",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_time_value_25",
+      "type": "mainText",
+      "text": "A student sets aside time every day for study and reading the Qur'an. A parent does not postpone spending time with their children. An employee performs their duties honestly and does not waste working hours. A person limits aimless scrolling through social media, making more time for beneficial activities."
+    },
+    {
+      "id": "life_time_value_26",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_time_value_27",
+      "type": "commonMistake",
+      "text": "Constantly postponing good deeds."
+    },
+    {
+      "id": "life_time_value_28",
+      "type": "commonMistake",
+      "text": "Wasting time without benefit."
+    },
+    {
+      "id": "life_time_value_29",
+      "type": "commonMistake",
+      "text": "Neglecting responsibilities for the sake of entertainment."
+    },
+    {
+      "id": "life_time_value_30",
+      "type": "commonMistake",
+      "text": "Falling into despair over past mistakes instead of correcting them."
+    },
+    {
+      "id": "life_time_value_31",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_time_value_32",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I use my time consciously?",
+        "Does my daily routine include time for worship, family, work, and seeking knowledge?"
+      ]
+    },
+    {
+      "id": "life_time_value_33",
+      "type": "section",
+      "title": "What can I improve today?"
+    },
+    {
+      "id": "life_time_value_34",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_time_value_35",
+      "type": "mainText",
+      "text": "✔ Every evening, review how you spent your time."
+    },
+    {
+      "id": "life_time_value_36",
+      "type": "mainText",
+      "text": "✔ Set aside time each day for the Qur'an, dhikr, or beneficial knowledge."
+    },
+    {
+      "id": "life_time_value_37",
+      "type": "mainText",
+      "text": "✔ Eliminate at least one unproductive habit that wastes your time."
+    },
+    {
+      "id": "life_time_value_38",
+      "type": "mainText",
+      "text": "✔ Plan and complete one good deed that you have been postponing for a long time."
+    },
+    {
+      "id": "life_time_value_39",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_time_value_40",
+      "type": "mainText",
+      "text": "Time is an amanah from Allah and an opportunity to draw closer to Him through faith, worship, and beneficial deeds. A believer values every day, avoids extremes, does not lose hope over what has already been missed, and strives to make the best use of the present in pursuit of the pleasure of Allah."
+    }
+  ]
+}

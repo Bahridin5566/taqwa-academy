@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_online_words",
+  "title": "Internetdagi so‘zlar uchun mas‘uliyat",
+  "subtitle": "Internetdagi mas’uliyatli muloqot insonlarning sha’nini himoya qiladi, ishonchni mustahkamlaydi, nizolarni kamaytiradi va zamonaviy texnologiyalardan yaxshilik yo‘lida foydalanishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religio‘sReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "so‘rceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "so‘rces": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_online_words_1",
+      "type": "section",
+      "title": "Internetdagi so‘zlar uchun mas‘uliyat"
+    },
+    {
+      "id": "life_online_words_2",
+      "type": "mainText",
+      "text": "Ko‘pchilik internetdagi xabarlar, izohlar va postlar yuzma-yuz aytilgan so‘zlarga qaraganda kamroq ahamiyatga ega, deb o‘ylaydi. Boshqalar qo‘pollikni, g‘iybatni, tuhmatni, boshqalarning sirlarini oshkor qilishni yoki haqoratni anonimlik bilan oqlaydilar. Ammo Islom inson og‘zidan chiqqan ham, yozgan ham har bir so‘zi uchun javobgar ekanini o‘rgatadi, u ovoz chiqarib aytilganmi yoki raqamli shaklda e’lon qilinganmi — farqi yo‘q."
+    },
+    {
+      "id": "life_online_words_3",
+      "type": "mainText",
+      "text": "Yechim shundaki, faqat haqiqat va foyda keltiradigan narsani yozish, mish-mishlarni tarqatmaslik, tekshirilmagan yoki boshqalarning shaxsiy ma’lumotlarini yubormaslik, odamlarni haqorat qilmaslik va raqamli yozuv Alloh oldidagi mas’uliyatni bekor qilmasligini yodda tutish kerak."
+    },
+    {
+      "id": "life_online_words_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_online_words_5",
+      "type": "introduction",
+      "text": "Internetdagi mas’uliyatli muloqot insonlarning sha’nini himoya qiladi, ishonchni mustahkamlaydi, nizolarni kamaytiradi va zamonaviy texnologiyalardan yaxshilik yo‘lida foydalanishga yordam beradi."
+    },
+    {
+      "id": "life_online_words_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_online_words_7",
+      "type": "mainText",
+      "text": "Mo‘min internetdagi so‘zlari uchun ham kundalik hayotdagi so‘zlari kabi javobgardir."
+    },
+    {
+      "id": "life_online_words_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_online_words_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Inson biror so‘zni aytmas ekan, uning huzurida uni yozishga tayyor kuzatuvchi bo‘ladi.»\n«Qof» surasi, 50:18.",
+      "_closed": true
+    },
+    {
+      "id": "life_online_words_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...O‘zing bilmagan narsaga ergashma...»\n«Al-Isro» surasi, 17:36.",
+      "_closed": true
+    },
+    {
+      "id": "life_online_words_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Bir-biringizni g‘iybat qilmang...»\n«Al-Hujurot» surasi, 49:12.",
+      "_closed": true
+    },
+    {
+      "id": "life_online_words_12",
+      "type": "mainText",
+      "text": "Bu oyatlar har bir so‘z hisobga olinishini eslatadi, tekshirilmagan ma’lumotni tarqatishni taqiqlaydi va g‘iybatdan ogohlantiradi."
+    },
+    {
+      "id": "life_online_words_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_online_words_14",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Kim Allohga va Oxirat kuniga iymon keltirgan bo‘lsa, yaxshi so‘z gapirsin yoki sukut saqlasin.»\nSahih al-Buxoriy (6018); Sahih Muslim (47).",
+      "_closed": true
+    },
+    {
+      "id": "life_online_words_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Albatta, inson ba’zan bir so‘zni unga ahamiyat bermagan holda aytadi, ammo o‘sha so‘z sababli Sharq bilan G‘arb orasidagi masofadan ham uzoqroq joyga — Do‘zaxga qulaydi.»\nSahih al-Buxoriy (6478); Sahih Muslim (2988).",
+      "_closed": true
+    },
+    {
+      "id": "life_online_words_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_online_words_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari til inson uchun ulkan yaxshilik ham, katta zarar ham keltirishi mumkinligini tushunganlar. Ular so‘zlarida ehtiyotkor bo‘lganlar, g‘iybatdan, yolg‘on ayblovlardan va boshqalarga zarar yetkazishi mumkin bo‘lgan sirlarni oshkor qilishdan saqlanganlar."
+    },
+    {
+      "id": "life_online_words_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_online_words_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy insonning so‘zlari haqidagi hadislarni sharhlar ekan, hatto inson ahamiyat bermagan birgina so‘z ham og‘ir oqibatlarga olib kelishi mumkinligini yozgan. Ibn Hajar al-Asqaloniy esa tilni har qanday harom va shubhali narsalardan asrash zarurligini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 47 va 2988-raqamli hadislar sharhi; «Fath al-Bari», 6018 va 6478-raqamli hadislar sharhi."
+    },
+    {
+      "id": "life_online_words_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_online_words_21",
+      "type": "mainText",
+      "text": "Internet Islom hukmlarini o‘zgartirmaydi. Izoh, xabar, post, qayta yuborish yoki anonim yozuv ham insonning o‘z so‘zlari hisoblanadi. Faqat bular ekran orqali amalga oshirilgani uchun g‘iybat, tuhmat, haqorat, boshqalarning sirlarini oshkor qilish yoki tekshirilmagan ma’lumotlarni tarqatish joiz bo‘lib qolmaydi."
+    },
+    {
+      "id": "life_online_words_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_online_words_23",
+      "type": "mainText",
+      "text": "Inson xabarni qayta yuborishdan oldin uning to‘g‘riligini tekshiradi. Foydalanuvchi boshqa bir inson kamsitilayotgan muhokamada qatnashishdan bosh tortadi. Administrator haqoratli izohlarni o‘chiradi. Do‘st shaxsiy yozishmalarni uning ishtirokchisining ruxsatisiz e’lon qilmaydi."
+    },
+    {
+      "id": "life_online_words_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_online_words_25",
+      "type": "commonMistake",
+      "text": "Anonimlik mas’uliyatdan ozod qiladi, deb hisoblash."
+    },
+    {
+      "id": "life_online_words_26",
+      "type": "commonMistake",
+      "text": "Tekshirilmagan xabarlar va mish-mishlarni qayta yuborish."
+    },
+    {
+      "id": "life_online_words_27",
+      "type": "commonMistake",
+      "text": "Izohlarda odamlarni haqorat qilish."
+    },
+    {
+      "id": "life_online_words_28",
+      "type": "commonMistake",
+      "text": "Boshqalarning suratlari, yozishmalari yoki shaxsiy ma’lumotlarini ruxsatsiz e’lon qilish."
+    },
+    {
+      "id": "life_online_words_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_online_words_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_online_words_31",
+      "type": "section",
+      "title": "Ma’lumotni e’lon qilish yoki qayta yuborishdan oldin uni tekshiramanmi?"
+    },
+    {
+      "id": "life_online_words_32",
+      "type": "section",
+      "title": "Mening izohlarim foyda keltiradimi yoki zarar?"
+    },
+    {
+      "id": "life_online_words_33",
+      "type": "section",
+      "title": "Insonning sha’ni, qadr-qimmati va uning sirlarini saqlash huquqini buzmayapmanmi?"
+    },
+    {
+      "id": "life_online_words_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_online_words_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Har bir postni e’lon qilishdan oldin o‘zingizdan so‘rang: bu foyda keltiradimi?",
+        "Agar xabarning ishonchliligiga amin bo‘lmasangiz, uni qayta yubormang.",
+        "Sahifalaringizdan odamlarga zarar yoki ranj yetkazishi mumkin bo‘lgan narsalarni o‘chirib tashlang.",
+        "Internetdan yaxshi so‘zlar, foydali ilm va yaxshilikni eslatish uchun foydalaning."
+      ]
+    },
+    {
+      "id": "life_online_words_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_online_words_37",
+      "type": "mainText",
+      "text": "Islom insonni har bir so‘zi uchun javobgar qiladi, u og‘zaki aytilgan bo‘ladimi yoki internetda e’lon qilingan bo‘ladimi — farqi yo‘q. Mo‘min g‘iybatdan, tuhmatdan, haqoratdan, boshqalarning sirlarini oshkor qilishdan va mas’uliyatsiz qayta yuborishlardan saqlanadi hamda raqamli yozuv uni Alloh oldidagi javobgarlikdan ozod qilmasligini yaxshi biladi."
+    }
+  ]
+}

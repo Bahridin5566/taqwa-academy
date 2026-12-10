@@ -1,0 +1,14 @@
+{
+  "id": "bismillah_protection",
+  "status": "available",
+  "source": "Hadith, at-Tirmidhi, No. 3388; hasan",
+  "notes": "Recite three times in the morning and three times in the evening.",
+  "repeat": 3,
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ",
+      "transliteration": "Bismillahilladhi la yadurru ma‘asmihi shay’un fil-ardi wa la fis-sama’i, wa Huwas-Sami‘ul-‘Alim.",
+      "translation": "In the Name of Allah, with whose Name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing."
+    }
+  ]
+}

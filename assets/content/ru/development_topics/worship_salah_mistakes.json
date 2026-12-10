@@ -1,0 +1,65 @@
+{
+  "lessonId": "topic_worship_salah_mistakes",
+  "title": "Частые ошибки в отношении намаза",
+  "subtitle": "Ошибки бывают до намаза, внутри него и в отношении к нему. До намаза человек может неверно определить время, пренебречь очищением или откладывать до последней минуты. Внутри — спешить, не сохранять спокойствие, неправильно читать обязательное или следовать васвасе. После — повторять без основания, гордиться или унижать других.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_salah_mistakes_1",
+      "type": "section",
+      "title": "Частые ошибки в отношении намаза"
+    },
+    {
+      "id": "worship_salah_mistakes_2",
+      "type": "introduction",
+      "text": "Ошибки бывают до намаза, внутри него и в отношении к нему. До намаза человек может неверно определить время, пренебречь очищением или откладывать до последней минуты. Внутри — спешить, не сохранять спокойствие, неправильно читать обязательное или следовать васвасе. После — повторять без основания, гордиться или унижать других."
+    },
+    {
+      "id": "worship_salah_mistakes_3",
+      "type": "hadithEvidence",
+      "text": "Пророк ﷺ велел человеку, плохо совершившему намаз, вернуться и научил его спокойствию в положениях (Сахих аль-Бухари, №757; Сахих Муслим, №397). Он предупреждал о краже из намаза через неполные поясные и земные поклоны; точную ссылку и степень проверить до публикации."
+    },
+    {
+      "id": "worship_salah_mistakes_4",
+      "type": "mainText",
+      "text": "Не каждая ошибка имеет одно последствие. Одни не влияют на действительность, другие требуют саджда ас-сахв, повторения или восполнения. Намеренность, забывчивость и сомнение различаются. Полный перечень без ханафитского рецензента публиковать нельзя."
+    },
+    {
+      "id": "worship_salah_mistakes_5",
+      "type": "summary",
+      "text": "Практика: изучайте намаз с учителем; исправляйте одну ошибку за раз; не наблюдайте за окружающими ради осуждения; при сомнении применяйте установленное правило, а не ощущение.",
+      "title": "Summary",
+      "items": [
+        "Практика: изучайте намаз с учителем; исправляйте одну ошибку за раз; не наблюдайте за окружающими ради осуждения; при сомнении применяйте установленное правило, а не ощущение."
+      ]
+    }
+  ]
+}

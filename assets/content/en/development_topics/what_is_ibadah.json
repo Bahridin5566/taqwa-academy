@@ -1,0 +1,470 @@
+{
+  "lessonId": "topic_worship_what_is_ibadah",
+  "title": "What Is Worship?",
+  "subtitle": "Worship is the purpose of a Muslim's life and appears in every deed performed for Allah's pleasure.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Adh-Dhariyat 51:56; Al-An'am 6:162; Al-Baqarah 2:21",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari, Sahih Muslim, Sunan at-Tirmidhi",
+      "reference": "Al-Bukhari 1, 7372; Muslim 19, 1907, 1006; At-Tirmidhi 2516",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; An-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "ibadah_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "ibadah_why_1",
+      "type": "introduction",
+      "text": "Every person dedicates their life to something."
+    },
+    {
+      "id": "ibadah_why_2",
+      "type": "introduction",
+      "text": "Some live for wealth."
+    },
+    {
+      "id": "ibadah_why_3",
+      "type": "introduction",
+      "text": "Others pursue power and status."
+    },
+    {
+      "id": "ibadah_why_4",
+      "type": "introduction",
+      "text": "Some devote their lives to family, worldly pleasures, or the praise of people."
+    },
+    {
+      "id": "ibadah_why_5",
+      "type": "introduction",
+      "text": "But a Muslim knows that the true purpose of his existence is to worship Allah."
+    },
+    {
+      "id": "ibadah_why_6",
+      "type": "introduction",
+      "text": "When a person correctly understands the meaning of worship, his entire life can become an act of worship. His work, family life, rest, helping others, seeking knowledge, and even sleeping can become a source of reward from Allah."
+    },
+    {
+      "id": "ibadah_why_7",
+      "type": "introduction",
+      "text": "However, if someone thinks that worship consists only of prayer and fasting, they deprive themselves of the immense goodness that Allah has made available to every believer."
+    },
+    {
+      "id": "ibadah_why_8",
+      "type": "introduction",
+      "text": "For this reason, a proper understanding of worship transforms a person's entire life."
+    },
+    {
+      "id": "ibadah_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what the word worship ('ibadah) means;",
+        "why Allah created mankind;",
+        "which actions are considered acts of worship;",
+        "why worship is not limited to prayer and fasting;",
+        "how to turn ordinary daily activities into acts of worship for Allah."
+      ]
+    },
+    {
+      "id": "ibadah_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "ibadah_main_1",
+      "type": "mainText",
+      "text": "Worship ('ibadah) includes every inward and outward statement and action that Allah loves and is pleased with, provided that it is performed sincerely for His sake and in accordance with the Sunnah of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "ibadah_main_2",
+      "type": "mainText",
+      "text": "This understanding is established by the Qur'an, the authentic Sunnah, and the understanding of the scholars of Ahl as-Sunnah."
+    },
+    {
+      "id": "ibadah_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "ibadah_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"I did not create the jinn and mankind except that they should worship Me.\"\nSurah Adh-Dhariyat, 51:56."
+    },
+    {
+      "id": "ibadah_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThis is one of the most important verses explaining the purpose of human existence. Allah clearly states that the primary purpose of our creation is to worship Him. This does not mean that a person should spend all of their time in the mosque. Rather, it means that their entire life should be devoted to seeking Allah's pleasure."
+    },
+    {
+      "id": "ibadah_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Say: Indeed, my prayer, my sacrifice, my living and my dying are for Allah, Lord of the worlds.\"\nSurah Al-An'am, 6:162."
+    },
+    {
+      "id": "ibadah_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah does not divide a person's life into \"religious\" and \"worldly\" parts. A true Muslim dedicates not only his prayer but his entire life to Allah. Therefore, work, family life, raising children, business, and even rest can become acts of worship if they are done seeking Allah's pleasure."
+    },
+    {
+      "id": "ibadah_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O mankind! Worship your Lord, Who created you and those before you, so that you may become mindful of Him.\"\nSurah Al-Baqarah, 2:21."
+    },
+    {
+      "id": "ibadah_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe Qur'an's very first call to all humanity is to worship Allah alone. It is through worship that a person attains taqwa (God-consciousness), which is the foundation of success in this world and salvation in the Hereafter."
+    },
+    {
+      "id": "ibadah_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "ibadah_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Umar ibn al-Khattab رضي الله عنه:\nThe Messenger of Allah ﷺ said:\n\"Indeed, actions are judged only by intentions, and every person shall have only what he intended...\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 1.\nImam Muslim, Sahih, Hadith No. 1907."
+    },
+    {
+      "id": "ibadah_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe very same action can either be an act of worship or simply an ordinary activity. If a person works to earn lawful income for his family while seeking Allah's reward, then his work becomes an act of worship. However, if his intention is purely worldly, his reward with Allah is reduced or may not exist at all."
+    },
+    {
+      "id": "ibadah_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Dharr رضي الله عنه:\nThe Messenger of Allah ﷺ said:\n\"Even your intimate relations with your spouse are an act of charity.\"\nThe Companions asked:\n\"O Messenger of Allah, does one of us satisfy his desire and still receive a reward?\"\nHe ﷺ replied:\n\"If he were to satisfy it through what is unlawful, would he not bear a sin? Likewise, when he fulfills it through what is lawful, he receives a reward.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 1006."
+    },
+    {
+      "id": "ibadah_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThis hadith demonstrates how comprehensive the concept of worship is. Even a person's natural human needs become acts of worship when they are fulfilled in a lawful manner while seeking the pleasure of Allah."
+    },
+    {
+      "id": "ibadah_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "ibadah_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Mu'adh ibn Jabal رضي الله عنه\nWhen the Messenger of Allah ﷺ sent him to Yemen, he said:\n\"Let the first thing to which you call them be the worship of Allah alone...\"\nIn another narration:\n\"...let the first thing to which you invite them be the testimony that none has the right to be worshipped except Allah.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 7372.\nImam Muslim, Sahih, Hadith No. 19."
+    },
+    {
+      "id": "ibadah_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe Messenger of Allah ﷺ did not begin his call with prayer, zakah, or other obligations. He first instructed Mu'adh to call people to the correct worship of Allah alone. This shows that every act of worship is accepted only after a person has correct faith and true Tawhid."
+    },
+    {
+      "id": "ibadah_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Abbas رضي الله عنهما\nThe Messenger of Allah ﷺ said:\n\"Be mindful of Allah, and He will protect you. Be mindful of Allah, and you will find Him before you...\"\nNarrated by:\nImam At-Tirmidhi, Sunan, Hadith No. 2516.\nClassified as authentic (Sahih)."
+    },
+    {
+      "id": "ibadah_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\n\"Be mindful of Allah\" does not mean protecting Allah. Rather, it means safeguarding His commands, fulfilling His obligations, and staying away from what He has forbidden. Therefore, worship is not merely a collection of rituals; it is continuous obedience to Allah in every aspect of life."
+    },
+    {
+      "id": "ibadah_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "ibadah_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Taymiyyah رحمه الله gave one of the most well-known definitions of worship."
+    },
+    {
+      "id": "ibadah_scholars_2",
+      "type": "mainText",
+      "text": "He wrote:"
+    },
+    {
+      "id": "ibadah_scholars_3",
+      "type": "quote",
+      "text": "\"Worship is a comprehensive term that includes everything Allah loves and is pleased with, whether statements or actions, outward or inward.\""
+    },
+    {
+      "id": "ibadah_scholars_4",
+      "type": "importantNote",
+      "text": "Source: Al-'Ubudiyyah."
+    },
+    {
+      "id": "ibadah_scholars_5",
+      "type": "mainText",
+      "text": "This definition has been accepted by many scholars of Ahl as-Sunnah and is considered one of the most complete explanations of worship."
+    },
+    {
+      "id": "ibadah_scholars_6",
+      "type": "mainText",
+      "text": "According to this definition, worship includes:"
+    },
+    {
+      "id": "ibadah_scholars_7",
+      "type": "mainText",
+      "text": "the actions of the heart (love of Allah, fear of Him, hope in Him, sincerity, tawakkul, and others);"
+    },
+    {
+      "id": "ibadah_scholars_8",
+      "type": "mainText",
+      "text": "the actions of the tongue (dhikr, recitation of the Qur'an, supplication, calling people to goodness);"
+    },
+    {
+      "id": "ibadah_scholars_9",
+      "type": "mainText",
+      "text": "the actions of the body (prayer, fasting, zakah, Hajj, helping others, honoring one's parents, and many other righteous deeds)."
+    },
+    {
+      "id": "ibadah_scholars_10",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله explained that a sincere intention can transform ordinary permissible actions into acts of worship if they are performed seeking Allah's pleasure."
+    },
+    {
+      "id": "ibadah_scholars_11",
+      "type": "mainText",
+      "text": "For example:"
+    },
+    {
+      "id": "ibadah_scholars_12",
+      "type": "mainText",
+      "text": "working to provide lawful sustenance for one's family;"
+    },
+    {
+      "id": "ibadah_scholars_13",
+      "type": "mainText",
+      "text": "resting in order to regain strength for worship;"
+    },
+    {
+      "id": "ibadah_scholars_14",
+      "type": "mainText",
+      "text": "sleeping with the intention of waking up for Fajr prayer;"
+    },
+    {
+      "id": "ibadah_scholars_15",
+      "type": "mainText",
+      "text": "seeking beneficial knowledge."
+    },
+    {
+      "id": "ibadah_scholars_16",
+      "type": "mainText",
+      "text": "With the proper intention, all of these actions become acts of worship."
+    },
+    {
+      "id": "ibadah_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "ibadah_simple_1",
+      "type": "mainText",
+      "text": "The Arabic word 'ibadah (العبادة) comes from the root ع ب د, which conveys the meanings of servitude, submission, humility, and obedience."
+    },
+    {
+      "id": "ibadah_simple_2",
+      "type": "mainText",
+      "text": "Therefore, worship is not merely performing religious rituals."
+    },
+    {
+      "id": "ibadah_simple_3",
+      "type": "mainText",
+      "text": "It is not only prayer."
+    },
+    {
+      "id": "ibadah_simple_4",
+      "type": "mainText",
+      "text": "It is not only fasting."
+    },
+    {
+      "id": "ibadah_simple_5",
+      "type": "mainText",
+      "text": "It is not only reciting the Qur'an."
+    },
+    {
+      "id": "ibadah_simple_6",
+      "type": "mainText",
+      "text": "Worship is a life completely devoted to obeying Allah."
+    },
+    {
+      "id": "ibadah_simple_7",
+      "type": "mainText",
+      "text": "When a person sincerely worships his Lord, he strives to do everything that Allah loves and avoids everything that Allah has forbidden."
+    },
+    {
+      "id": "ibadah_simple_8",
+      "type": "mainText",
+      "text": "For this reason, worship is not confined to the mosque. It is also manifested at home, at work, while traveling, within the family, and in one's dealings with other people."
+    },
+    {
+      "id": "ibadah_simple_9",
+      "type": "mainText",
+      "text": "Imagine a tree."
+    },
+    {
+      "id": "ibadah_simple_10",
+      "type": "mainText",
+      "text": "Its roots are hidden beneath the ground."
+    },
+    {
+      "id": "ibadah_simple_11",
+      "type": "mainText",
+      "text": "They cannot be seen."
+    },
+    {
+      "id": "ibadah_simple_12",
+      "type": "mainText",
+      "text": "Yet those roots nourish the entire tree."
+    },
+    {
+      "id": "ibadah_simple_13",
+      "type": "mainText",
+      "text": "If the roots are healthy, the tree grows."
+    },
+    {
+      "id": "ibadah_simple_14",
+      "type": "mainText",
+      "text": "If the roots dry up, the tree dies, even if it still appears green on the outside."
+    },
+    {
+      "id": "ibadah_simple_15",
+      "type": "mainText",
+      "text": "Worship is like those roots."
+    },
+    {
+      "id": "ibadah_simple_16",
+      "type": "mainText",
+      "text": "Prayer, fasting, zakah, charity, and other righteous deeds are the fruits of the tree."
+    },
+    {
+      "id": "ibadah_simple_17",
+      "type": "mainText",
+      "text": "All of them receive their nourishment from the roots of love for Allah, sincerity, and obedience to Him."
+    },
+    {
+      "id": "ibadah_simple_18",
+      "type": "mainText",
+      "text": "The more sincere a person's worship is, the more blessed his life becomes."
+    },
+    {
+      "id": "ibadah_simple_19",
+      "type": "mainText",
+      "text": "That is why Allah first reforms the heart before reforming a person's actions."
+    },
+    {
+      "id": "ibadah_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "ibadah_life_examples",
+      "type": "list",
+      "items": [
+        "A person works in a lawful way to provide for his family while seeking Allah's pleasure. Such an ordinary deed becomes an act of worship.",
+        "A person rests in order to regain strength for prayer and other duties. Even rest can become worship with the right intention.",
+        "Before an important task, a person renews his intention and says to himself: \"I am doing this seeking Allah's pleasure.\" In this way, daily life becomes worship."
+      ]
+    },
+    {
+      "id": "ibadah_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "ibadah_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"Worship is only prayer.\" No. Prayer is only one of the many forms of worship."
+    },
+    {
+      "id": "ibadah_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"Work and family life are not acts of worship.\" No. If a person works lawfully, provides for their family for the sake of Allah, raises their children, and fulfills their responsibilities seeking Allah's pleasure, all of these become acts of worship."
+    },
+    {
+      "id": "ibadah_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"Sincerity alone is enough; following the Sunnah is not necessary.\" No. Every act of worship is accepted only when two conditions are fulfilled: sincerity for Allah alone; conformity with the Sunnah of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "ibadah_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Worship only takes place in the mosque.\" No. A Muslim worships Allah everywhere: at home, at work, while traveling, within the family, in society, provided that everything is done for Allah's sake and within the limits of what is lawful."
+    },
+    {
+      "id": "ibadah_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "ibadah_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Why do I live?",
+        "Which of my daily activities are already acts of worship?",
+        "Which ordinary activities could become worship if I corrected my intention?",
+        "Do I fulfill my duties toward Allah merely out of habit, or consciously and sincerely?",
+        "What is preventing me from worshipping Allah better today?"
+      ]
+    },
+    {
+      "id": "ibadah_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "ibadah_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Before beginning any important task, renew your intention by saying to yourself: \"I am doing this seeking the pleasure of Allah.\"",
+        "Try to transform at least three ordinary daily activities (work, helping your family, studying, or resting) into acts of worship by correcting your intention.",
+        "Every evening, write down in the app one action that became an act of worship because of your sincere intention."
+      ]
+    },
+    {
+      "id": "ibadah_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "ibadah_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Worship is the purpose for which mankind was created.",
+        "Worship includes every statement and action that Allah loves.",
+        "Prayer, fasting, and zakah are only part of worship.",
+        "A sincere intention transforms many permissible actions into acts of worship.",
+        "Worship is accepted only when it is performed sincerely and in accordance with the Sunnah.",
+        "A true Muslim worships Allah not only in the mosque but through every aspect of his life."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "develop_patience",
+  "type": "topic",
+  "area": "character",
+  "title": "Сабр",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 1,
+  "contentFile": "sabr",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": "05-sabr",
+    "readingTimeMinutes": 25
+  },
+  "locale": "ru",
+  "sourceLocale": "ru"
+}

@@ -1,0 +1,545 @@
+{
+  "lessonId": "topic_character_lying",
+  "title": "Yolg‘gon",
+  "subtitle": "Yolg‘on — ataylab noto‘g‘ri gapirish yoki odamlarni chalg‘itish; mo‘min barcha so‘z va amallarida rostgo‘ylikka intiladi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "At-Tawbah 9:119; Ghafir 40:28; Al-Isra 17:36",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Sunan at-Tirmidhi",
+      "reference": "Al-Bukhari 6094, 33; Muslim 2607, 59; At-Tirmidhi 1973",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lying_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "lying_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "lying_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri yolg‘on gapirishni odat qilgan."
+    },
+    {
+      "id": "lying_why_3",
+      "type": "introduction",
+      "text": "U foyda olish uchun aldaydi, o‘zini yolg‘on bilan oqlaydi, haqiqatni yashiradi, va'dalarini buzadi va kichik yolg‘on hech kimga zarar yetkazmaydi, deb o‘ylaydi."
+    },
+    {
+      "id": "lying_why_4",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan odamlar unga ishonmay qo‘yadilar."
+    },
+    {
+      "id": "lying_why_5",
+      "type": "introduction",
+      "text": "Hatto u rost gapirganda ham, boshqalar uning so‘zlariga shubha bilan qaraydilar."
+    },
+    {
+      "id": "lying_why_6",
+      "type": "introduction",
+      "text": "Ikkinchi inson esa faqat rost gapiradi."
+    },
+    {
+      "id": "lying_why_7",
+      "type": "introduction",
+      "text": "Ba'zan bu unga qiyin bo‘ladi."
+    },
+    {
+      "id": "lying_why_8",
+      "type": "introduction",
+      "text": "Ba'zan rostgo‘ylik unga pul, vaqt yoki shaxsiy manfaatidan voz kechishga to‘g‘ri keladi."
+    },
+    {
+      "id": "lying_why_9",
+      "type": "introduction",
+      "text": "Ammo u Alloh uning har bir so‘zini bilishini unutmaydi."
+    },
+    {
+      "id": "lying_why_10",
+      "type": "introduction",
+      "text": "Shuning uchun u manfaatni yo‘qotishni afzal ko‘radi, ammo Parvardigorining roziligini yo‘qotishni istamaydi."
+    },
+    {
+      "id": "lying_why_11",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "lying_why_12",
+      "type": "introduction",
+      "text": "Alloh qaysi biridan rozi bo‘ladi?"
+    },
+    {
+      "id": "lying_why_13",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "lying_why_14",
+      "type": "introduction",
+      "text": "Aynan rostgo‘ylik va yolg‘ondan tiyilish musulmonning eng ulug‘ fazilatlaridan biridir."
+    },
+    {
+      "id": "lying_why_15",
+      "type": "introduction",
+      "text": "Ular ishonchni mustahkamlaydi, oilalarni asraydi, halol savdoni ta'minlaydi va sog‘lom jamiyatni barpo etadi."
+    },
+    {
+      "id": "lying_why_16",
+      "type": "introduction",
+      "text": "Yolg‘on esa buning aksini qiladi."
+    },
+    {
+      "id": "lying_why_17",
+      "type": "introduction",
+      "text": "U ishonchni yo‘q qiladi, shubhalarni tug‘diradi, do‘stlikni buzadi va ko‘plab gunohlarga sabab bo‘ladi."
+    },
+    {
+      "id": "lying_why_18",
+      "type": "introduction",
+      "text": "Ko‘pincha bitta yolg‘on ikkinchisini, keyin uchinchisini talab qiladi va inson asta-sekin o‘z yolg‘onlari ichida adashib qoladi."
+    },
+    {
+      "id": "lying_why_19",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar mutlaqo rostgo‘y insonlar bo‘lganlar."
+    },
+    {
+      "id": "lying_why_20",
+      "type": "introduction",
+      "text": "Shuning uchun odamlar ularga hatto payg‘ambarlikdan oldin ham ishonishgan."
+    },
+    {
+      "id": "lying_why_21",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "lying_why_22",
+      "type": "introduction",
+      "text": "Vahiy nozil bo‘lishidan oldin ham Makka ahli u zotni \"As-Sodiq\" (Rostgo‘y) va \"Al-Amin\" (Ishonchli) deb atagan."
+    },
+    {
+      "id": "lying_why_23",
+      "type": "introduction",
+      "text": "Hatto dushmanlari ham u zotning rostgo‘yligini tan olganlar."
+    },
+    {
+      "id": "lying_why_24",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni har qanday vaziyatda rost gapirishga tarbiyalaydi, faqat Shariatning o‘zi kattaroq zararning oldini olish maqsadida haqiqatni yashirish yoki kinoyali so‘z ishlatishga ruxsat bergan ayrim cheklangan holatlar bundan mustasnodir."
+    },
+    {
+      "id": "lying_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun rostgo‘ylik iymonning asosi ekanini;",
+        "nima uchun yolg‘on katta gunohlardan biri ekanini;",
+        "yolg‘on ishonchni qanday buzishini;",
+        "yolg‘onning qanday turlari mavjudligini;",
+        "o‘zingizda doimo rost gapirish odatini qanday shakllantirishni."
+      ]
+    },
+    {
+      "id": "lying_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "lying_main_1",
+      "type": "mainText",
+      "text": "Yolg‘on — bu ataylab haqiqatga zid gapirish, haqiqatni yashirish yoki odamlarni chalg‘itishdir. Mo‘min barcha so‘zlari va amallarida rostgo‘y bo‘lishga intiladi, chunki rostgo‘ylik yaxshilik va Allohning roziligiga olib boradi, yolg‘on esa gunohga, ishonchni yo‘qotishga va jazoga olib boradi."
+    },
+    {
+      "id": "lying_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "lying_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey iymon keltirganlar! Allohdan qo‘rqinglar va rostgo‘ylar bilan birga bo‘linglar.\"\n\"At-Tavba\" surasi, 9:119."
+    },
+    {
+      "id": "lying_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh mo‘minlarga rostgo‘y insonlar bilan birga bo‘lishni buyuradi. Rostgo‘ylik Parvardigoridan qo‘rqadigan insonlarning sifatidir."
+    },
+    {
+      "id": "lying_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, Alloh haddidan oshuvchi va yolg‘onchini hidoyat qilmaydi.\"\n\"G‘ofir\" surasi, 40:28."
+    },
+    {
+      "id": "lying_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nDoimiy yolg‘on insonni Allohning hidoyatidan mahrum qiladi. Yolg‘onchi asta-sekin haqiqatdan uzoqlashadi."
+    },
+    {
+      "id": "lying_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"O‘zing bilmagan narsaga ergashma. Albatta, quloq, ko‘z va qalb — bularning barchasi haqida so‘raladi.\"\n\"Al-Isro\" surasi, 17:36."
+    },
+    {
+      "id": "lying_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMusulmon aniq bilmagan narsani gapirmasligi kerak. Mish-mishlar, taxminlar va tasdiqlanmagan ma'lumotlarni tarqatish ham yolg‘onga sabab bo‘lishi mumkin."
+    },
+    {
+      "id": "lying_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "lying_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Albatta, rostgo‘ylik yaxshilikka olib boradi, yaxshilik esa Jannatga olib boradi. Inson rost gapirishda davom etadi, oxiri Alloh huzurida juda rostgo‘y deb yoziladi. Albatta, yolg‘on fujurga olib boradi, fujur esa Do‘zaxga olib boradi. Inson yolg‘on gapirishda davom etadi, oxiri Alloh huzurida yolg‘onchi deb yoziladi.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №6094.\nImom Muslim, \"Sahih\", Hadis №2607."
+    },
+    {
+      "id": "lying_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nRostgo‘ylik ham, yolg‘on ham insonning fe'l-atvorini shakllantiradi. Har bir aytilgan so‘z insonni yoki yaxshilikka, yoki gunohga yaqinlashtiradi."
+    },
+    {
+      "id": "lying_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Munofiqning belgisi uchta: gapirsa yolg‘on gapiradi, va'da bersa va'dasini buzadi, omonat topshirilsa xiyonat qiladi.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №33.\nImom Muslim, \"Sahih\", Hadis №59."
+    },
+    {
+      "id": "lying_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nYolg‘on munofiqlikning eng xavfli belgilaridan biridir. Inson o‘z yolg‘onini kichik deb hisoblasa ham, doimiy yolg‘on uning axloqini va odamlarning unga bo‘lgan ishonchini buzadi."
+    },
+    {
+      "id": "lying_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "lying_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Mo‘min rostgo‘ylikni tanlaydi, hatto u qiyin tuyulsa ham, chunki u rostgo‘ylikning oqibati yolg‘onning oqibatidan yaxshiroq ekanini biladi.\"\nManba:\nBu ma'no sahobalarning nasihatlariga asoslangan Islom axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "lying_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar yolg‘on ba'zan vaqtinchalik foyda keltirishi mumkinligini yaxshi tushunganlar. Ammo bu foyda tez orada yo‘qoladi, odamlarning ishonchi va Allohning roziligi esa uzoq vaqtga yo‘qotilishi mumkin."
+    },
+    {
+      "id": "lying_companion_2",
+      "type": "hadithEvidence",
+      "text": "Oisha رضي الله عنها aytganlar:\n\"Rasululloh ﷺ uchun yolg‘ondan ko‘ra yoqimsizroq xulq yo‘q edi. Agar biror kishi u zotning huzurlarida yolg‘on gapirsa, u zot o‘sha odam tavba qilganini bilmagunlaricha bu holat qalblaridan chiqmas edi.\"\nRivoyat qilgan:\nImom at-Termiziy, \"Sunan\", Hadis №1973 (*hasan*)."
+    },
+    {
+      "id": "lying_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nYolg‘on Rasululloh ﷺ nazdida juda yomon illat edi. Ammo agar inson chin dildan tavba qilib, o‘zini tuzatsa, bu u zotning tashvishlarini yo‘qotar edi."
+    },
+    {
+      "id": "lying_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "lying_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "lying_scholars_2",
+      "type": "quote",
+      "text": "\"Rostgo‘ylik barcha yaxshi fazilatlarning asosidir, yolg‘on esa ko‘pgina yomonliklarning ildizidir.\""
+    },
+    {
+      "id": "lying_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* (rostgo‘ylik va yolg‘on haqidagi hadis sharhi)."
+    },
+    {
+      "id": "lying_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar rostgo‘ylik barcha go‘zal axloqning poydevori ekanini ko‘rsatadi."
+    },
+    {
+      "id": "lying_scholars_5",
+      "type": "mainText",
+      "text": "Rost gapirishga odatlangan inson halol, adolatli va ishonchli bo‘lishni ham osonroq o‘rganadi."
+    },
+    {
+      "id": "lying_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "lying_scholars_7",
+      "type": "quote",
+      "text": "\"Til qalbning tarjimonidir. Agar qalb haqiqat bilan to‘lgan bo‘lsa, til ham rost gapiradi. Agar qalb buzilgan bo‘lsa, yolg‘on albatta tilda ham namoyon bo‘ladi.\""
+    },
+    {
+      "id": "lying_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb tarbiyasi va nafsni poklash haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "lying_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar yolg‘on avvalo tildan emas, balki qalb holatidan boshlanishini eslatadi."
+    },
+    {
+      "id": "lying_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "lying_simple_1",
+      "type": "mainText",
+      "text": "Yolg‘on — bu boshqa insonni aldash maqsadida haqiqatga mos kelmaydigan narsani ataylab aytishdir."
+    },
+    {
+      "id": "lying_simple_2",
+      "type": "mainText",
+      "text": "Yolg‘on faqat so‘z bilan bo‘lmaydi."
+    },
+    {
+      "id": "lying_simple_3",
+      "type": "mainText",
+      "text": "U quyidagi ko‘rinishlarda ham namoyon bo‘lishi mumkin:"
+    },
+    {
+      "id": "lying_simple_4",
+      "type": "mainText",
+      "text": "yolg‘on va'dalar berish;"
+    },
+    {
+      "id": "lying_simple_5",
+      "type": "mainText",
+      "text": "savdo-sotiqda aldash;"
+    },
+    {
+      "id": "lying_simple_6",
+      "type": "mainText",
+      "text": "muhim ma'lumotlarni yashirish;"
+    },
+    {
+      "id": "lying_simple_7",
+      "type": "mainText",
+      "text": "tasdiqlanmagan xabarlarni tarqatish;"
+    },
+    {
+      "id": "lying_simple_8",
+      "type": "mainText",
+      "text": "yolg‘on guvohlik berish;"
+    },
+    {
+      "id": "lying_simple_9",
+      "type": "mainText",
+      "text": "riyokorlik va haqiqatda mavjud bo‘lmagan narsani ko‘rsatishga urinish."
+    },
+    {
+      "id": "lying_simple_10",
+      "type": "mainText",
+      "text": "Rostgo‘y inson:"
+    },
+    {
+      "id": "lying_simple_11",
+      "type": "mainText",
+      "text": "faqat haqiqat deb bilgan narsasini gapiradi;"
+    },
+    {
+      "id": "lying_simple_12",
+      "type": "mainText",
+      "text": "shaxsiy foydasi uchun haqiqatni buzib ko‘rsatmaydi;"
+    },
+    {
+      "id": "lying_simple_13",
+      "type": "mainText",
+      "text": "xatolarini tan oladi;"
+    },
+    {
+      "id": "lying_simple_14",
+      "type": "mainText",
+      "text": "va'dalariga vafo qiladi;"
+    },
+    {
+      "id": "lying_simple_15",
+      "type": "mainText",
+      "text": "odamlarni aldamaydi;"
+    },
+    {
+      "id": "lying_simple_16",
+      "type": "mainText",
+      "text": "har bir so‘zi farishtalar tomonidan yozib borilishini unutmaydi."
+    },
+    {
+      "id": "lying_simple_17",
+      "type": "mainText",
+      "text": "Rostgo‘ylik qo‘pollik degani emas."
+    },
+    {
+      "id": "lying_simple_18",
+      "type": "mainText",
+      "text": "Ba'zan haqiqatni muloyimlik va hikmat bilan aytish kerak."
+    },
+    {
+      "id": "lying_simple_19",
+      "type": "mainText",
+      "text": "Ammo u baribir haqiqat bo‘lib qolishi lozim."
+    },
+    {
+      "id": "lying_simple_20",
+      "type": "mainText",
+      "text": "Toza oynani tasavvur qiling."
+    },
+    {
+      "id": "lying_simple_21",
+      "type": "mainText",
+      "text": "U toza bo‘lsa, oldidagi hamma narsani aniq aks ettiradi."
+    },
+    {
+      "id": "lying_simple_22",
+      "type": "mainText",
+      "text": "Ammo oyna kir bilan qoplansa, tasvir buzilib ko‘rinadi."
+    },
+    {
+      "id": "lying_simple_23",
+      "type": "mainText",
+      "text": "Rostgo‘ylik toza oynaga o‘xshaydi."
+    },
+    {
+      "id": "lying_simple_24",
+      "type": "mainText",
+      "text": "U insonga voqelikni qanday bo‘lsa, shunday ko‘rishga yordam beradi."
+    },
+    {
+      "id": "lying_simple_25",
+      "type": "mainText",
+      "text": "Yolg‘on esa inson qalbini xuddi kir oynani qoplagani kabi asta-sekin qoplaydi."
+    },
+    {
+      "id": "lying_simple_26",
+      "type": "mainText",
+      "text": "Vaqt o‘tishi bilan inson uchun haqiqatni o‘z uydirmalaridan ajratish tobora qiyinlashadi."
+    },
+    {
+      "id": "lying_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "lying_life_examples",
+      "type": "list",
+      "items": [
+        "U toza bo‘lsa, oldidagi hamma narsani aniq aks ettiradi.",
+        "Ammo oyna kir bilan qoplansa, tasvir buzilib ko‘rinadi.",
+        "U insonga voqelikni qanday bo‘lsa, shunday ko‘rishga yordam beradi."
+      ]
+    },
+    {
+      "id": "lying_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "lying_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Bu kichkina yolg‘on edi, hech kimga zarar qilmaydi.\" Yo‘q. Doimiy yolg‘onchilarning aksariyati aynan \"kichkina yolg‘on\"dan boshlagan. Kichik yolg‘on asta-sekin katta yolg‘onni odatga aylantiradi."
+    },
+    {
+      "id": "lying_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Agar yolg‘on foyda keltirsa, demak u oqlanadi.\" Har doim ham emas. Islomda asos — rostgo‘ylikdir. Istisnolar faqat Shariat aniq ruxsat bergan holatlarda mavjud, masalan, odamlarni yarashtirish, er-xotin o‘rtasida oilani saqlash maqsadida yoki urush vaqtida, bu sahih hadislarda bayon qilingan."
+    },
+    {
+      "id": "lying_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Agar haqiqatning bir qismini yashirsam, bu yolg‘on hisoblanmaydi.\" Har doim ham emas. Agar inson boshqasini chalg‘itish maqsadida muhim ma'lumotni ataylab yashirsa, bu ham aldashning bir turidir."
+    },
+    {
+      "id": "lying_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Men yaxshi maqsad uchun yolg‘on gapirdim.\" Yaxshi maqsad har doim ham harom vositani oqlamaydi. Mo‘min avval maqsadiga erishishning halol yo‘lini izlaydi, keyin esa shu yo‘l bilan harakat qiladi."
+    },
+    {
+      "id": "lying_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "lying_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men har doim rost gapiramanmi, hatto bu menga foydasiz bo‘lsa ham?",
+        "Ba'zan voqealarni bo‘rttirib yuboramanmi yoki muhim haqiqatlarni yashiramanmi?",
+        "Va'dalarimga vafo qilamanmi?",
+        "Biror xabarni boshqalarga yuborishdan oldin uni tekshiramanmi?",
+        "Agar odamlar mening barcha so‘zlarim va amallarimni bilsalar, menga ishonarmidilar?"
+      ]
+    },
+    {
+      "id": "lying_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "lying_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Nutqingizni kuzating va hatto eng kichik yolg‘ondan ham ongli ravishda voz keching.",
+        "Agar xato qilsangiz, o‘zingizni yolg‘on bilan oqlamang. Uni halol tan oling va tuzatishga harakat qiling.",
+        "Har kuni kechqurun ilovaga bir holatni yozing: qachon sizga rost gapirish qiyin bo‘lgan, ammo Allohning roziligi uchun baribir rostgo‘ylikni tanlagansiz."
+      ]
+    },
+    {
+      "id": "lying_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "lying_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Yolg‘on ishonchni, munosabatlarni va insonning axloqini buzadi.",
+        "Rostgo‘ylik yaxshilikning asosi va mo‘minning eng muhim fazilatlaridan biridir.",
+        "Hatto kichik yolg‘on ham asta-sekin xavfli odatga aylanadi.",
+        "Musulmon so‘zida, va'dasida, savdosida, guvohligida va barcha ishlarida halol va rostgo‘y bo‘lishi shart.",
+        "Rasululloh ﷺ payg‘ambarlikdan oldin ham mutlaq rostgo‘yliklari bilan mashhur edilar va ummatlarini haqiqatni sevishga tarbiya qildilar.",
+        "Inson Allohning roziligi uchun qanchalik ko‘p rost gapirsa, uning qalbi shunchalik poklanadi, odamlarning unga bo‘lgan ishonchi shunchalik mustahkamlanadi va u Parvardigorining rahmati hamda roziligiga shunchalik yaqinlashadi."
+      ]
+    }
+  ]
+}

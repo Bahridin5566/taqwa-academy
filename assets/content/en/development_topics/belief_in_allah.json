@@ -1,0 +1,485 @@
+{
+  "lessonId": "topic_faith_belief_in_allah",
+  "title": "Belief in Allah",
+  "subtitle": "Belief in Allah is the first and greatest pillar of iman and the foundation of all religion.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:163; Al-Anbiya 21:25; Ta Ha 20:8",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari, Sahih Muslim, Sunan Ibn Majah",
+      "reference": "Al-Bukhari 8, 7372; Muslim 16, 19; Ibn Majah (various chains)",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Abu Hanifah; Ibn Taymiyyah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "belief_allah_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "belief_allah_why_1",
+      "type": "introduction",
+      "text": "Imagine a person who knows many Islamic rulings, performs the prayers regularly, fasts, and does many righteous deeds."
+    },
+    {
+      "id": "belief_allah_why_2",
+      "type": "introduction",
+      "text": "But if he does not correctly understand who Allah is, whom he worships, and for whom he lives, then the very foundation of his religion is in danger."
+    },
+    {
+      "id": "belief_allah_why_3",
+      "type": "introduction",
+      "text": "For this reason, every prophet began his mission not with laws, morals, or rituals."
+    },
+    {
+      "id": "belief_allah_why_4",
+      "type": "introduction",
+      "text": "They all began with the same message:"
+    },
+    {
+      "id": "belief_allah_why_5",
+      "type": "introduction",
+      "text": "\"Worship Allah alone. You have no true deity except Him.\""
+    },
+    {
+      "id": "belief_allah_why_6",
+      "type": "introduction",
+      "text": "Belief in Allah is not merely acknowledging that He exists."
+    },
+    {
+      "id": "belief_allah_why_7",
+      "type": "introduction",
+      "text": "Even many of the polytheists during the lifetime of the Prophet ﷺ admitted that Allah was the Creator of the heavens and the earth."
+    },
+    {
+      "id": "belief_allah_why_8",
+      "type": "introduction",
+      "text": "Yet that alone was not enough to save them."
+    },
+    {
+      "id": "belief_allah_why_9",
+      "type": "introduction",
+      "text": "True faith requires more than recognizing Allah's existence."
+    },
+    {
+      "id": "belief_allah_why_10",
+      "type": "introduction",
+      "text": "It requires worshipping Him alone, loving Him above everything else, fearing Him, placing one's hope only in Him, and putting complete trust in Him."
+    },
+    {
+      "id": "belief_allah_why_11",
+      "type": "introduction",
+      "text": "Belief in Allah is the foundation of all the other pillars of iman."
+    },
+    {
+      "id": "belief_allah_why_12",
+      "type": "introduction",
+      "text": "When this foundation is strong, every aspect of a person's life becomes stronger."
+    },
+    {
+      "id": "belief_allah_why_13",
+      "type": "introduction",
+      "text": "When it weakens, the rest of his religion gradually weakens as well."
+    },
+    {
+      "id": "belief_allah_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what belief in Allah truly means;",
+        "what aspects belief in Allah includes;",
+        "why acknowledging Allah's existence alone is not sufficient;",
+        "how belief in Allah influences everyday life;",
+        "how to strengthen your relationship with Allah every day."
+      ]
+    },
+    {
+      "id": "belief_allah_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "belief_allah_main_1",
+      "type": "mainText",
+      "text": "Belief in Allah is the firm conviction that Allah alone is the only Lord, the only One worthy of worship, and the Possessor of the Most Beautiful Names and Perfect Attributes. This belief is reflected in loving Allah, fearing Him, hoping in Him, relying upon Him, and worshipping Him sincerely alone."
+    },
+    {
+      "id": "belief_allah_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "belief_allah_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"And your God is One God. There is no deity worthy of worship except Him, the Most Merciful, the Especially Merciful.\"\nSurah Al-Baqarah, 2:163."
+    },
+    {
+      "id": "belief_allah_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe greatest truth of the entire religion is Tawhid—the Oneness of Allah. There is only one true God worthy of worship. For the establishment of this truth, Allah sent every prophet."
+    },
+    {
+      "id": "belief_allah_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"We did not send any messenger before you except that We revealed to him: 'There is no deity worthy of worship except Me, so worship Me alone.'\"\nSurah Al-Anbiya, 21:25."
+    },
+    {
+      "id": "belief_allah_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAlthough the prophets were sent to different nations and at different times, their message was always the same. They first called people to worship Allah alone. This demonstrates that belief in Allah is the central purpose of every divine revelation."
+    },
+    {
+      "id": "belief_allah_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"He is Allah. There is no deity worthy of worship except Him. To Him belong the Most Beautiful Names.\"\nSurah Ta-Ha, 20:8."
+    },
+    {
+      "id": "belief_allah_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah possesses the Most Beautiful Names and the Perfect Attributes. The more a person learns about Allah's Names, the stronger his love, fear, hope, and reliance upon his Lord become. Knowing Allah is one of the greatest means of strengthening one's faith."
+    },
+    {
+      "id": "belief_allah_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "belief_allah_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Umar رضي الله عنهما\nThe Messenger of Allah ﷺ said:\n\"Islam is built upon five: testifying that there is no deity worthy of worship except Allah and that Muhammad is the Messenger of Allah; establishing the prayer; giving zakah; performing Hajj; and fasting during Ramadan.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 8.\nImam Muslim, Sahih, Hadith No. 16."
+    },
+    {
+      "id": "belief_allah_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe very first pillar of Islam is the testimony of Tawhid. This shows that belief in Allah is the foundation not only of iman but of every act of worship. Without it, no righteous deed has its true value before Allah."
+    },
+    {
+      "id": "belief_allah_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Mu'adh ibn Jabal رضي الله عنه\nWhen the Messenger of Allah ﷺ sent him to Yemen, he said:\n\"Let the first thing to which you invite them be the testimony that there is no deity worthy of worship except Allah...\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 7372.\nImam Muslim, Sahih, Hadith No. 19."
+    },
+    {
+      "id": "belief_allah_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nEven when teaching people about Islam, the Prophet ﷺ always began with belief in Allah. Only after a person's belief in Tawhid became firmly established did he teach them prayer, zakah, and the remaining obligations. This demonstrates the correct order for learning and practicing the religion."
+    },
+    {
+      "id": "belief_allah_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "belief_allah_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Abbas رضي الله عنهما\nHe said:\n\"When the Messenger of Allah ﷺ sent Mu'adh to Yemen, he instructed him to begin by calling the people to Tawhid before teaching them the other obligations of Islam.\"\nThis meaning is based on the hadith of Mu'adh رضي الله عنه.\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 7372.\nImam Muslim, Sahih, Hadith No. 19."
+    },
+    {
+      "id": "belief_allah_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this narration?\n\nThe Companions clearly understood that correcting a person's belief must always come before correcting his actions. They never began their call with secondary issues. They first established belief in Allah within people's hearts, and only afterward taught them the remaining obligations of Islam."
+    },
+    {
+      "id": "belief_allah_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nHe said:\n\"We learned iman before we learned the Qur'an. Then we learned the Qur'an, and through it our iman increased.\"\nNarrated by:\nIbn Majah, Sunan (through several chains of transmission).\nThe meaning of this narration has been widely cited by scholars when explaining the proper methodology of nurturing faith."
+    },
+    {
+      "id": "belief_allah_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this narration?\n\nFor the Companions, knowing Allah was the foundation of all knowledge. They understood that studying the Qur'an brings its true benefit only when it helps a person know his Lord better and strengthens his faith in Him."
+    },
+    {
+      "id": "belief_allah_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "belief_allah_scholars_1",
+      "type": "mainText",
+      "text": "Imam Abu Hanifah رحمه الله wrote:"
+    },
+    {
+      "id": "belief_allah_scholars_2",
+      "type": "quote",
+      "text": "\"Allah is One—not in the sense of number, but in the sense that He has no partner.\""
+    },
+    {
+      "id": "belief_allah_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Al-Fiqh Al-Akbar.*"
+    },
+    {
+      "id": "belief_allah_scholars_4",
+      "type": "mainText",
+      "text": "These words explain the foundation of Islamic Tawhid."
+    },
+    {
+      "id": "belief_allah_scholars_5",
+      "type": "mainText",
+      "text": "Allah alone is unique in His Lordship, His exclusive right to be worshipped, and His Most Beautiful Names and Perfect Attributes."
+    },
+    {
+      "id": "belief_allah_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Taymiyyah رحمه الله wrote:"
+    },
+    {
+      "id": "belief_allah_scholars_7",
+      "type": "quote",
+      "text": "\"The foundation of worship is complete love for Allah together with complete humility before Him.\""
+    },
+    {
+      "id": "belief_allah_scholars_8",
+      "type": "importantNote",
+      "text": "Source: *Al-'Ubudiyyah.*"
+    },
+    {
+      "id": "belief_allah_scholars_9",
+      "type": "mainText",
+      "text": "This means that belief in Allah is not limited to acknowledging His existence."
+    },
+    {
+      "id": "belief_allah_scholars_10",
+      "type": "mainText",
+      "text": "It is demonstrated through love, obedience, fear, hope, and complete reliance upon Him."
+    },
+    {
+      "id": "belief_allah_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "belief_allah_simple_1",
+      "type": "mainText",
+      "text": "Belief in Allah is the first and greatest pillar of iman."
+    },
+    {
+      "id": "belief_allah_simple_2",
+      "type": "mainText",
+      "text": "It includes the firm conviction that:"
+    },
+    {
+      "id": "belief_allah_simple_3",
+      "type": "mainText",
+      "text": "Allah alone is the Creator of everything that exists;"
+    },
+    {
+      "id": "belief_allah_simple_4",
+      "type": "mainText",
+      "text": "Allah alone governs and controls the entire universe;"
+    },
+    {
+      "id": "belief_allah_simple_5",
+      "type": "mainText",
+      "text": "Allah alone deserves every act of worship;"
+    },
+    {
+      "id": "belief_allah_simple_6",
+      "type": "mainText",
+      "text": "all the Most Beautiful Names and Perfect Attributes belong exclusively to Him;"
+    },
+    {
+      "id": "belief_allah_simple_7",
+      "type": "mainText",
+      "text": "nothing and no one resembles Allah, and nothing can ever be compared to Him."
+    },
+    {
+      "id": "belief_allah_simple_8",
+      "type": "mainText",
+      "text": "Therefore, belief in Allah is not merely knowledge."
+    },
+    {
+      "id": "belief_allah_simple_9",
+      "type": "mainText",
+      "text": "It is a complete way of life."
+    },
+    {
+      "id": "belief_allah_simple_10",
+      "type": "mainText",
+      "text": "A person who truly believes in Allah begins to see the world differently."
+    },
+    {
+      "id": "belief_allah_simple_11",
+      "type": "mainText",
+      "text": "He understands that everything happens by Allah's will and power."
+    },
+    {
+      "id": "belief_allah_simple_12",
+      "type": "mainText",
+      "text": "He knows that all help comes only from Allah."
+    },
+    {
+      "id": "belief_allah_simple_13",
+      "type": "mainText",
+      "text": "He thanks Allah during times of ease and remains patient during times of hardship."
+    },
+    {
+      "id": "belief_allah_simple_14",
+      "type": "mainText",
+      "text": "He strives to earn Allah's pleasure more than the praise of people."
+    },
+    {
+      "id": "belief_allah_simple_15",
+      "type": "mainText",
+      "text": "Imagine a person caught in the middle of a violent storm at sea."
+    },
+    {
+      "id": "belief_allah_simple_16",
+      "type": "mainText",
+      "text": "Huge waves surround him."
+    },
+    {
+      "id": "belief_allah_simple_17",
+      "type": "mainText",
+      "text": "He realizes that no human being has the power to save him."
+    },
+    {
+      "id": "belief_allah_simple_18",
+      "type": "mainText",
+      "text": "At that moment, his entire heart turns only to his Creator."
+    },
+    {
+      "id": "belief_allah_simple_19",
+      "type": "mainText",
+      "text": "He sincerely asks only Allah for help."
+    },
+    {
+      "id": "belief_allah_simple_20",
+      "type": "mainText",
+      "text": "This is how the heart of a believer should be—not only during hardship, but throughout every day of life."
+    },
+    {
+      "id": "belief_allah_simple_21",
+      "type": "mainText",
+      "text": "When a person truly knows his Lord, he no longer fears people more than he fears Allah."
+    },
+    {
+      "id": "belief_allah_simple_22",
+      "type": "mainText",
+      "text": "He no longer places his future solely in wealth, status, or human connections."
+    },
+    {
+      "id": "belief_allah_simple_23",
+      "type": "mainText",
+      "text": "He knows that everything is in Allah's Hands."
+    },
+    {
+      "id": "belief_allah_simple_24",
+      "type": "mainText",
+      "text": "As a result, his heart becomes peaceful, and his worship becomes more sincere."
+    },
+    {
+      "id": "belief_allah_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "belief_allah_life_examples",
+      "type": "list",
+      "items": [
+        "He realizes that no human being has the power to save him.",
+        "At that moment, his entire heart turns only to his Creator.",
+        "This is how the heart of a believer should be—not only during hardship, but throughout every day of life."
+      ]
+    },
+    {
+      "id": "belief_allah_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "belief_allah_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"It is enough simply to believe that Allah exists.\" No. Even many of the polytheists during the lifetime of the Prophet ﷺ acknowledged Allah's existence. True faith requires worshipping Allah alone."
+    },
+    {
+      "id": "belief_allah_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"It is acceptable to direct supplication to anyone as long as the intention is good.\" No. Every supplication that is an act of worship must be directed to Allah alone."
+    },
+    {
+      "id": "belief_allah_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"It is enough to love Allah only in the heart.\" No. True love for Allah is demonstrated by obeying Him, following His commands, and avoiding sin."
+    },
+    {
+      "id": "belief_allah_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Reliance upon Allah means doing nothing.\" No. True tawakkul means taking all lawful means while placing complete trust in Allah for the outcome."
+    },
+    {
+      "id": "belief_allah_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "belief_allah_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Whom do I turn to first when I face difficulties?",
+        "Whose displeasure do I fear more—the people's or Allah's?",
+        "Do I truly rely upon Allah in the affairs of my life?",
+        "How well do I know Allah's Most Beautiful Names and Perfect Attributes?",
+        "Do I seek Allah's pleasure more than the praise of people?"
+      ]
+    },
+    {
+      "id": "belief_allah_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "belief_allah_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Learn one of Allah's Most Beautiful Names, understand its meaning, and reflect on how it appears in your life.",
+        "After every obligatory prayer, sincerely make this supplication: \"O Allah, strengthen my faith in You, increase my love for You, and make me among Your sincere servants.\"",
+        "Every evening, write in the app one moment in which you consciously relied upon Allah, trusted Him, or gave up a sin for His sake."
+      ]
+    },
+    {
+      "id": "belief_allah_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "belief_allah_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Belief in Allah is the first and greatest pillar of iman.",
+        "It includes belief in Allah's Oneness, His Lordship, His exclusive right to be worshipped, and His Most Beautiful Names and Perfect Attributes.",
+        "Acknowledging Allah's existence alone is not enough—He alone must be worshipped.",
+        "The better a person knows Allah, the stronger his love, fear, hope, and reliance upon Him become.",
+        "Every prophet began his mission by calling people to belief in Allah.",
+        "Knowing Allah is the foundation of a successful life in this world and eternal salvation in the Hereafter."
+      ]
+    }
+  ]
+}

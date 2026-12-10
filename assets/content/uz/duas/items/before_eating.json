@@ -1,0 +1,14 @@
+{
+  "id": "before_eating",
+  "status": "available",
+  "source": "Hadis, al-Buxoriy, № 5376; Muslim",
+  "notes": "Ovqatni boshlashdan oldin aytiladi. O‘ng qo‘l bilan yeyish va umumiy idishning o‘ziga yaqin tomonidan olish kerak.",
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ",
+      "transliteration": "Bismillah.",
+      "translation": "Allohning nomi bilan."
+    }
+  ],
+  "repeat": 1
+}

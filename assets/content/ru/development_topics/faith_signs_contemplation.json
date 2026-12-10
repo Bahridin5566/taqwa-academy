@@ -1,0 +1,655 @@
+{
+  "lessonId": "topic_faith_signs_contemplation",
+  "title": "Размышление над знамениями Аллаха",
+  "subtitle": "Размышление над знамениями Аллаха — это внимательное наблюдение за Его творениями и деяниями, которое приводит человека к познанию величия Аллаха, укреплению имана и благодарности Ему.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Ali 'Imran 3:190; Adh-Dhariyat 51:20-21",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 183, 1042; Muslim 763",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; Ibn Kathir",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_signs_contemplation_section_why",
+      "type": "section",
+      "title": "Почему важно изучить эту тему"
+    },
+    {
+      "id": "faith_signs_contemplation_why_1",
+      "type": "introduction",
+      "text": "Представьте двух людей."
+    },
+    {
+      "id": "faith_signs_contemplation_why_2",
+      "type": "introduction",
+      "text": "Оба видят небо, солнце, дождь, горы и смену времён года."
+    },
+    {
+      "id": "faith_signs_contemplation_why_3",
+      "type": "introduction",
+      "text": "Оба замечают устройство собственного тела и события своей жизни."
+    },
+    {
+      "id": "faith_signs_contemplation_why_4",
+      "type": "introduction",
+      "text": "Но первый человек воспринимает всё это как нечто обычное."
+    },
+    {
+      "id": "faith_signs_contemplation_why_5",
+      "type": "introduction",
+      "text": "Он видит творения, но редко вспоминает о Творце."
+    },
+    {
+      "id": "faith_signs_contemplation_why_6",
+      "type": "introduction",
+      "text": "Он пользуется благами, но не задумывается, Кто их даровал."
+    },
+    {
+      "id": "faith_signs_contemplation_why_7",
+      "type": "introduction",
+      "text": "Поэтому его знания почти не влияют на сердце."
+    },
+    {
+      "id": "faith_signs_contemplation_why_8",
+      "type": "introduction",
+      "text": "Второй человек смотрит на мир внимательнее."
+    },
+    {
+      "id": "faith_signs_contemplation_why_9",
+      "type": "introduction",
+      "text": "Порядок небес напоминает ему о могуществе Аллаха."
+    },
+    {
+      "id": "faith_signs_contemplation_why_10",
+      "type": "introduction",
+      "text": "Дождь напоминает о Его милости."
+    },
+    {
+      "id": "faith_signs_contemplation_why_11",
+      "type": "introduction",
+      "text": "Собственная слабость напоминает о нужде в Нём."
+    },
+    {
+      "id": "faith_signs_contemplation_why_12",
+      "type": "introduction",
+      "text": "Каждое знамение усиливает его благодарность, смирение и веру."
+    },
+    {
+      "id": "faith_signs_contemplation_why_13",
+      "type": "introduction",
+      "text": "Кто из этих двух людей лучше узнаёт своего Господа?"
+    },
+    {
+      "id": "faith_signs_contemplation_why_14",
+      "type": "introduction",
+      "text": "Кто чаще благодарит Аллаха?"
+    },
+    {
+      "id": "faith_signs_contemplation_why_15",
+      "type": "introduction",
+      "text": "Кто видит в окружающем мире руководство для сердца?"
+    },
+    {
+      "id": "faith_signs_contemplation_why_16",
+      "type": "introduction",
+      "text": "Ответ очевиден."
+    },
+    {
+      "id": "faith_signs_contemplation_why_17",
+      "type": "introduction",
+      "text": "Размышление над знамениями Аллаха — это внимательное наблюдение за Его творениями и деяниями, которое приводит человека к познанию величия Аллаха, укреплению имана и благодарности Ему."
+    },
+    {
+      "id": "faith_signs_contemplation_why_18",
+      "type": "introduction",
+      "text": "Аллах создал мир не бессмысленно."
+    },
+    {
+      "id": "faith_signs_contemplation_why_19",
+      "type": "introduction",
+      "text": "Небеса и земля наполнены знамениями."
+    },
+    {
+      "id": "faith_signs_contemplation_why_20",
+      "type": "introduction",
+      "text": "Они указывают на мудрость, могущество, знание и милость Творца."
+    },
+    {
+      "id": "faith_signs_contemplation_why_21",
+      "type": "introduction",
+      "text": "Но увидеть знамение глазами недостаточно."
+    },
+    {
+      "id": "faith_signs_contemplation_why_22",
+      "type": "introduction",
+      "text": "Нужно постараться понять, на что оно указывает."
+    },
+    {
+      "id": "faith_signs_contemplation_why_23",
+      "type": "introduction",
+      "text": "Верующий размышляет не ради пустого любопытства."
+    },
+    {
+      "id": "faith_signs_contemplation_why_24",
+      "type": "introduction",
+      "text": "Он размышляет, чтобы лучше познать Аллаха."
+    },
+    {
+      "id": "faith_signs_contemplation_why_25",
+      "type": "introduction",
+      "text": "Чтобы заметить Его милость."
+    },
+    {
+      "id": "faith_signs_contemplation_why_26",
+      "type": "introduction",
+      "text": "Чтобы укрепить убеждённость."
+    },
+    {
+      "id": "faith_signs_contemplation_why_27",
+      "type": "introduction",
+      "text": "Чтобы исправить свою жизнь."
+    },
+    {
+      "id": "faith_signs_contemplation_why_28",
+      "type": "introduction",
+      "text": "Посланник Аллаха ﷺ побуждал людей видеть в явлениях природы знамения Аллаха, а не связывать их с суевериями."
+    },
+    {
+      "id": "faith_signs_contemplation_why_29",
+      "type": "introduction",
+      "text": "Пророки عليهم السلام обращали внимание людей на небеса, землю, человека и историю прежних народов."
+    },
+    {
+      "id": "faith_signs_contemplation_objectives",
+      "type": "lessonObjective",
+      "title": "После изучения этой темы вы узнаете:",
+      "items": [
+        "что означает размышление над знамениями Аллаха;",
+        "какие знамения окружают человека каждый день;",
+        "как размышление укрепляет иман;",
+        "чем полезное размышление отличается от пустого наблюдения;",
+        "как превратить обычные события в напоминание об Аллахе."
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_main",
+      "type": "section",
+      "title": "Основная мысль"
+    },
+    {
+      "id": "faith_signs_contemplation_main_1",
+      "type": "mainText",
+      "text": "Размышление над знамениями Аллаха — это путь от наблюдения за творениями к познанию Творца. Оно укрепляет уверенность в мудрости, могуществе и милости Аллаха и побуждает человека поклоняться Ему осознанно."
+    },
+    {
+      "id": "faith_signs_contemplation_section_quran",
+      "type": "section",
+      "title": "Что говорит Коран"
+    },
+    {
+      "id": "faith_signs_contemplation_quran_1",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Воистину, в сотворении небес и земли и в смене ночи и дня заключены знамения для обладающих разумом.»\nСура «Аль Имран», 3:190. ([Quran.com][1])"
+    },
+    {
+      "id": "faith_signs_contemplation_quran_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nАллах призывает разумного человека не просто смотреть на окружающий мир, а размышлять над его устройством. Порядок творения указывает на величие, мудрость и могущество Творца."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_2",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«На земле есть знамения для убеждённых.»\nСура «Аз-Зарият», 51:20. ([Quran.com][2])"
+    },
+    {
+      "id": "faith_signs_contemplation_quran_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nЗнамения Аллаха находятся не только в далёких небесах. Земля, по которой человек ходит каждый день, наполнена доказательствами Его мудрости и милости."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_3",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«А также в вас самих. Неужели вы не видите?»\nСура «Аз-Зарият», 51:21. ([Quran.com][2])"
+    },
+    {
+      "id": "faith_signs_contemplation_quran_3_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nСам человек является великим знамением Аллаха. Устройство тела, разум, чувства и жизнь должны побуждать его признать могущество Творца и благодарить Его."
+    },
+    {
+      "id": "faith_signs_contemplation_section_hadith",
+      "type": "section",
+      "title": "Что сказал Посланник Аллаха ﷺ"
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Передал Абдуллах ибн Аббас رضي الله عنهما\nОн рассказал, что Посланник Аллаха ﷺ проснулся ночью, посмотрел на небо и прочитал последние аяты суры «Аль Имран», начинающиеся словами:\n«Воистину, в сотворении небес и земли и в смене ночи и дня заключены знамения для обладающих разумом.»\nПосле этого он совершил омовение и встал на ночной намаз.\nПередали:\nИмам аль-Бухари, «Сахих», хадис №183.\nИмам Муслим, «Сахих», хадис №763. ([Sunnah][3])"
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого хадиса?\n\nПосланник Аллаха ﷺ соединял размышление над творением с чтением Корана и поклонением. Настоящее размышление не заканчивается только мыслью — оно приближает человека к Аллаху и побуждает его поклоняться."
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Передал Абдуллах ибн Умар رضي الله عنهما\nПосланник Аллаха ﷺ сказал:\n«Солнце и луна являются двумя знамениями из знамений Аллаха. Они не затмеваются из-за смерти или рождения кого-либо. Когда вы увидите это, совершайте намаз.»\nПередал:\nИмам аль-Бухари, «Сахих», хадис №1042. ([Sunnah][4])"
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого хадиса?\n\nПосланник Аллаха ﷺ отверг суеверное объяснение природного явления. Он научил мусульман видеть в нём знамение Аллаха, вспоминать своего Господа и обращаться к Нему с поклонением. [1]: https://quran.com/ali-imran/190-193?utm_source=chatgpt.com \"Surah Ali 'Imran Ayahs 190-193 - Read, Listen, Translation, ...\" [2]: https://quran.com/adh-dhariyat/20-21?utm_source=chatgpt.com \"Surah Adh-Dhariyat Ayahs 20-21\" [3]: https://sunnah.com/bukhari%3A183?utm_source=chatgpt.com \"Sahih al-Bukhari 183 - Ablutions (Wudu') - كتاب الوضوء\" [4]: https://sunnah.com/search?q=eclipse+sign&utm_source=chatgpt.com \"Search Results - eclipse sign (page 1)\""
+    },
+    {
+      "id": "faith_signs_contemplation_section_companions",
+      "type": "section",
+      "title": "Как понимали это сподвижники"
+    },
+    {
+      "id": "faith_signs_contemplation_companion_1",
+      "type": "hadithEvidence",
+      "text": "Передал Абдуллах ибн Аббас رضي الله عنهما\nОн сказал:\n«Кто размышляет над творением Аллаха, тот приходит к познанию Его величия.»\nЭто высказывание передаётся в книгах по тафсиру и разъяснениям слов сподвижников."
+    },
+    {
+      "id": "faith_signs_contemplation_companion_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этих слов?\n\nСподвижники не смотрели на окружающий мир как на случайное стечение обстоятельств. Каждое творение помогало им ещё больше узнать Аллаха и укрепить свою убеждённость."
+    },
+    {
+      "id": "faith_signs_contemplation_companion_2",
+      "type": "hadithEvidence",
+      "text": "Передал Абдуллах ибн Мас'уд رضي الله عنه\nОн сказал:\n«Не приносит пользы чтение Корана без размышления над ним, так же как нет пользы в поклонении без понимания.»\nЭто известное высказывание приводится в трудах ранних исламских учёных."
+    },
+    {
+      "id": "faith_signs_contemplation_companion_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этих слов?\n\nРазмышление занимает важное место в жизни мусульманина. Оно необходимо не только при чтении Корана, но и при наблюдении за знамениями Аллаха в окружающем мире. Именно размышление делает знания живыми и влияет на сердце."
+    },
+    {
+      "id": "faith_signs_contemplation_section_scholars",
+      "type": "section",
+      "title": "Как объяснили учёные"
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_1",
+      "type": "mainText",
+      "text": "Имам Ибн аль-Каййим رحمه الله сказал:"
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_2",
+      "type": "quote",
+      "text": "«Размышление — это ключ к оживлению сердца. Оно раскрывает человеку мудрость Аллаха в Его творении и увеличивает любовь к Нему.»"
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_3",
+      "type": "importantNote",
+      "text": "Источник: *«Мифтах Дар ас-Са'ада».*"
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_4",
+      "type": "mainText",
+      "text": "Эти слова показывают, что размышление — это не просто работа разума."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_5",
+      "type": "mainText",
+      "text": "Это поклонение сердца, которое укрепляет веру."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_6",
+      "type": "mainText",
+      "text": "Имам Ибн Касир رحمه الله, комментируя слова Аллаха о сотворении небес и земли, писал:"
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_7",
+      "type": "quote",
+      "text": "«Эти аяты побуждают людей размышлять о творении Аллаха, поскольку в нём содержатся ясные доказательства Его могущества, мудрости и единственности.»"
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_8",
+      "type": "importantNote",
+      "text": "Источник: *«Тафсир Ибн Касир»* к суре «Аль Имран», 3:190."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_9",
+      "type": "mainText",
+      "text": "Настоящее размышление всегда приводит человека к признанию величия Аллаха."
+    },
+    {
+      "id": "faith_signs_contemplation_section_simple",
+      "type": "section",
+      "title": "Простое объяснение"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_1",
+      "type": "mainText",
+      "text": "Слово «знамение» указывает на то, что ведёт к пониманию более великой истины."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_2",
+      "type": "mainText",
+      "text": "Знамения Аллаха бывают двух видов."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_3",
+      "type": "mainText",
+      "text": "Первый вид — аяты Корана."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_4",
+      "type": "mainText",
+      "text": "Это слова Аллаха, которые наставляют человека и объясняют истину."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_5",
+      "type": "mainText",
+      "text": "Второй вид — знамения в творении."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_6",
+      "type": "mainText",
+      "text": "К ним относятся:"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_7",
+      "type": "mainText",
+      "text": "небеса и земля;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_8",
+      "type": "mainText",
+      "text": "солнце, луна и звёзды;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_9",
+      "type": "mainText",
+      "text": "смена дня и ночи;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_10",
+      "type": "mainText",
+      "text": "дождь и оживление земли;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_11",
+      "type": "mainText",
+      "text": "горы, моря, растения и животные;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_12",
+      "type": "mainText",
+      "text": "устройство человеческого тела;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_13",
+      "type": "mainText",
+      "text": "рождение, жизнь, старение и смерть;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_14",
+      "type": "mainText",
+      "text": "события истории;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_15",
+      "type": "mainText",
+      "text": "милости и испытания в жизни человека."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_16",
+      "type": "mainText",
+      "text": "Полезное размышление не ограничивается удивлением."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_17",
+      "type": "mainText",
+      "text": "Человек спрашивает себя:"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_18",
+      "type": "mainText",
+      "text": "Кто создал это?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_19",
+      "type": "mainText",
+      "text": "На какую мудрость это указывает?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_20",
+      "type": "mainText",
+      "text": "Какую милость Аллаха я вижу?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_21",
+      "type": "mainText",
+      "text": "Чему это должно меня научить?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_22",
+      "type": "mainText",
+      "text": "Например, порядок во Вселенной напоминает о совершенном знании Аллаха."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_23",
+      "type": "mainText",
+      "text": "Оживление сухой земли напоминает о воскресении после смерти."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_24",
+      "type": "mainText",
+      "text": "Слабость человеческого тела напоминает, что человек нуждается в своём Господе."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_25",
+      "type": "mainText",
+      "text": "Разнообразие творений указывает на безграничную мудрость Аллаха."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_26",
+      "type": "mainText",
+      "text": "Такое размышление:"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_27",
+      "type": "mainText",
+      "text": "укрепляет убеждённость;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_28",
+      "type": "mainText",
+      "text": "увеличивает благодарность;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_29",
+      "type": "mainText",
+      "text": "развивает смирение;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_30",
+      "type": "mainText",
+      "text": "помогает переносить испытания;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_31",
+      "type": "mainText",
+      "text": "защищает от беспечности;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_32",
+      "type": "mainText",
+      "text": "побуждает к поклонению."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_33",
+      "type": "mainText",
+      "text": "Представьте часы."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_34",
+      "type": "mainText",
+      "text": "Если человек увидит сложный механизм часов, он сразу поймёт, что их изготовил мастер."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_35",
+      "type": "mainText",
+      "text": "Никто не скажет, что часы появились сами собой."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_36",
+      "type": "mainText",
+      "text": "Теперь посмотрите на человеческий глаз."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_37",
+      "type": "mainText",
+      "text": "Он намного сложнее любых часов."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_38",
+      "type": "mainText",
+      "text": "Посмотрите на сердце."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_39",
+      "type": "mainText",
+      "text": "На мозг."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_40",
+      "type": "mainText",
+      "text": "На смену дня и ночи."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_41",
+      "type": "mainText",
+      "text": "На миллионы звёзд."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_42",
+      "type": "mainText",
+      "text": "Разве всё это могло появиться без Творца?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_43",
+      "type": "mainText",
+      "text": "Поэтому верующий, размышляя над творением, ещё сильнее убеждается в существовании, могуществе и мудрости Аллаха."
+    },
+    {
+      "id": "faith_signs_contemplation_section_examples",
+      "type": "section",
+      "title": "Жизненные примеры"
+    },
+    {
+      "id": "faith_signs_contemplation_life_examples",
+      "type": "list",
+      "items": [
+        "Порядок творения указывает на мудрость и могущество Аллаха — размышление превращает обычное наблюдение в укрепление веры.",
+        "Знамения видны не только в природе, но и в собственной жизни верующего, если он смотрит сердцем, а не только глазами.",
+        "Настоящее размышление ведёт к благодарности, смирению и поклонению, а не к пустому любованию."
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_mistakes",
+      "type": "section",
+      "title": "Частые ошибки"
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_1",
+      "type": "commonMistake",
+      "text": "Ошибка 1. «Размышление — это занятие только для учёных.» Нет. Аллах обращается ко всем людям. Каждый человек может размышлять над небом, дождём, своим телом и милостями Аллаха."
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_2",
+      "type": "commonMistake",
+      "text": "Ошибка 2. «Достаточно просто любоваться природой.» Нет. Любование становится поклонением только тогда, когда оно приводит к воспоминанию об Аллахе и благодарности Ему."
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_3",
+      "type": "commonMistake",
+      "text": "Ошибка 3. «Все события происходят случайно.» Нет. Верующий убеждён, что всё происходит по мудрости и предопределению Аллаха. Даже испытания несут в себе уроки и пользу."
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_4",
+      "type": "commonMistake",
+      "text": "Ошибка 4. «Размышление не связано с поклонением.» Нет. Истинное размышление всегда усиливает поклонение. Оно побуждает человека чаще делать дуа, благодарить Аллаха, совершать намаз и сторониться грехов."
+    },
+    {
+      "id": "faith_signs_contemplation_section_reflect",
+      "type": "section",
+      "title": "Проверь себя"
+    },
+    {
+      "id": "faith_signs_contemplation_reflection",
+      "type": "questions",
+      "title": "Проверь себя",
+      "text": "Честно ответьте на эти вопросы:",
+      "items": [
+        "Замечаю ли я знамения Аллаха в окружающем мире?",
+        "Размышляю ли я над тем, что вижу каждый день?",
+        "Помогают ли мне жизненные события становиться ближе к Аллаху?",
+        "Благодарю ли я Аллаха, замечая Его милости?",
+        "Стало ли моё размышление причиной укрепления моего имана?"
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_practice",
+      "type": "section",
+      "title": "Практика недели"
+    },
+    {
+      "id": "faith_signs_contemplation_practice",
+      "type": "practice",
+      "title": "Практика недели",
+      "text": "Каждый день выполняйте три задания:",
+      "items": [
+        "Выберите одно знамение Аллаха вокруг себя (небо, дерево, дождь, своё тело, восход солнца) и уделите несколько минут размышлению о том, что оно говорит вам о могуществе и милости Аллаха.",
+        "Прочитайте один аят Корана, говорящий о творении Аллаха, и подумайте, как он связан с тем, что вы наблюдали сегодня.",
+        "Каждый вечер записывайте в приложении одно знамение Аллаха, которое вы заметили в течение дня, и какой урок оно укрепило в вашем сердце."
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_summary",
+      "type": "section",
+      "title": "Краткий итог"
+    },
+    {
+      "id": "faith_signs_contemplation_summary",
+      "type": "summary",
+      "title": "Краткий итог",
+      "text": "Запомните главное:",
+      "items": [
+        "Весь окружающий мир наполнен знамениями Аллаха.",
+        "Размышление над ними укрепляет иман и приближает человека к своему Господу.",
+        "Настоящее размышление приводит к благодарности, смирению и поклонению.",
+        "Пророки ﷺ, сподвижники и учёные постоянно призывали людей смотреть на творение как на доказательство величия Аллаха.",
+        "Верующий видит знамения Аллаха не только в природе, но и в собственной жизни.",
+        "Чем чаще человек размышляет над знамениями Аллаха с искренним сердцем, тем глубже становится его вера, тем сильнее его любовь к Аллаху и тем осознаннее становится его поклонение."
+      ]
+    }
+  ]
+}

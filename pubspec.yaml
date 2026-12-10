@@ -1,0 +1,86 @@
+name: taqwa_academy
+description: "T- Academy — Knowledge for Faith and Life"
+publish_to: 'none'
+version: 100.9.1+1011
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  shared_preferences: ^2.5.3
+  google_fonts: ^6.2.1
+  adhan_dart: ^2.0.1
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  lat_lng_to_timezone: ^0.2.0
+  timezone: ^0.10.1
+  flutter_local_notifications: ^19.5.0
+  permission_handler: ^12.0.3
+  http: ^1.4.0
+  crypto: ^3.0.6
+  package_info_plus: ^9.0.1
+  in_app_update: ^4.2.5
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  sqflite_common_ffi: ^2.3.6
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/branding/
+    - assets/book/
+    - assets/book/chapters/
+    - assets/content/tg/encyclopedia_character/
+    - assets/content/ru/encyclopedia_character/
+    - assets/content/ru/encyclopedia_character/lessons/
+    - assets/content/en/encyclopedia_character/
+    - assets/content/en/encyclopedia_character/lessons/
+    - assets/content/uz/encyclopedia_character/
+    - assets/content/uz/encyclopedia_character/lessons/
+    - assets/content/tg/prayer_step_by_step/
+    - assets/content/tg/prayer_step_by_step/lessons/
+    - assets/content/tg/prayer_step_by_step/modules/
+    - assets/content/ru/prayer_step_by_step/
+    - assets/content/ru/prayer_step_by_step/lessons/
+    - assets/content/ru/prayer_step_by_step/modules/
+    - assets/content/en/prayer_step_by_step/
+    - assets/content/en/prayer_step_by_step/lessons/
+    - assets/content/en/prayer_step_by_step/modules/
+    - assets/content/uz/prayer_step_by_step/
+    - assets/content/uz/prayer_step_by_step/lessons/
+    - assets/content/uz/prayer_step_by_step/modules/
+    - assets/content/ru/development_topics/
+    - assets/content/ru/development_topics/manifests/
+    - assets/content/en/development_topics/
+    - assets/content/en/development_topics/manifests/
+    - assets/content/tg/development_topics/
+    - assets/content/tg/development_topics/manifests/
+    - assets/content/uz/development_topics/
+    - assets/content/uz/development_topics/manifests/
+    - assets/content/ru/home/
+    - assets/content/en/home/
+    - assets/content/tg/home/
+    - assets/content/uz/home/
+    - assets/content/ru/duas/
+    - assets/content/ru/duas/items/
+    - assets/content/en/duas/
+    - assets/content/en/duas/items/
+    - assets/content/tg/duas/
+    - assets/content/tg/duas/items/
+    - assets/content/uz/duas/
+    - assets/content/uz/duas/items/
+    - assets/standards/terminology.json

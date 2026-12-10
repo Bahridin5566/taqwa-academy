@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_small_deeds",
+  "title": "Consistency in Small Good Deeds",
+  "subtitle": "Consistency means preserving manageable good without rare bursts followed by long collapse. A small deed never replaces an obligation, but regular voluntary practice trains the heart and builds a sustainable routine.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_small_deeds_1",
+      "type": "introduction",
+      "text": "Consistency means preserving manageable good without rare bursts followed by long collapse. A small deed never replaces an obligation, but regular voluntary practice trains the heart and builds a sustainable routine."
+    },
+    {
+      "id": "worship_small_deeds_2",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ taught that the deeds most beloved to Allah are those maintained consistently, even when small (Sahih al-Bukhari, no. 6464; Sahih Muslim, no. 783). Obligations come first; then a person selects one realistic practice. After interruption, the answer is a calm return through the nearest small step, not abandoning everything."
+    }
+  ]
+}

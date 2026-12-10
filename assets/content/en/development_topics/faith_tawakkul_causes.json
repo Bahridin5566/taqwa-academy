@@ -1,0 +1,626 @@
+{
+  "lessonId": "topic_faith_tawakkul_causes",
+  "title": "Tawakkul and Taking the Means",
+  "subtitle": "Tawakkul is the sincere trust of the heart in Allah while using permitted means responsibly. It does not mean inaction and does not allow neglect of responsibilities. A believer is treated, works, studies, plans and consults, but does not consider the reasons themselves as an independent source of the result.",
+  "metadata": {
+    "authoringStatus": "machine_translated_draft",
+    "contentReviewStatus": "pending",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "pending_full_native_review",
+    "sourceVerificationStatus": "pending",
+    "version": "2.0.0-draft",
+    "lastUpdated": "2026-08-22",
+    "publicationStatus": "not_connected"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Ali 'Imran 3:159; An-Nisa 4:71; Al-Anfal 8:2 and 8:60; Yusuf 12:67; At-Talaq 65:3",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim",
+      "reference": "Sahih Muslim 2664",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Jami at-Tirmidhi",
+      "reference": "Jami at-Tirmidhi 2344; graded hasan sahih by at-Tirmidhi",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "An-Nawawi, Sharh Sahih Muslim",
+      "reference": "Commentary on Muslim 2664; exact edition references required",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "medicalLegal",
+      "title": "Professional review",
+      "reference": "Medical, financial, legal, safety, and Hanafi review required for domain-specific passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_tawakkul_causes_001",
+      "type": "section",
+      "title": "Why is it important to study this topic?"
+    },
+    {
+      "id": "faith_tawakkul_causes_002",
+      "type": "introduction",
+      "text": "Tawakkul is the trust of the heart in Allah with the responsible use of permitted reasons. It does not mean inaction, refusal to treat, prepare, or provide for your family. A person acts within the limits of his responsibility, asks for help from Allah and does not consider his own plan to be an independent source of results. The cause may be strong, but its effect and final outcome are under the control of Allah."
+    },
+    {
+      "id": "faith_tawakkul_causes_003",
+      "type": "introduction",
+      "text": "One extreme calls laziness and negligence trust. The student does not prepare, the patient ignores the doctor, the parent ignores the danger and then says: “I put my trust in Allah.” The other extreme connects the heart only with money, a specialist, connections or a forecast and experiences destructive fear when losing control. Both errors violate the correct location of the cause."
+    },
+    {
+      "id": "faith_tawakkul_causes_004",
+      "type": "introduction",
+      "text": "Islamic responsibility takes into account the capabilities and rights of people. Additional risk should not be forced upon a spouse, children, employees, or partners under the guise of one's own spiritual courage. Sometimes the use of a reason is simply permissible, sometimes recommended, and sometimes obligatory due to the preservation of life, property or someone else's right. The specific legal degree will be determined by a competent scholar based on the facts."
+    },
+    {
+      "id": "faith_tawakkul_causes_005",
+      "type": "introduction",
+      "text": "Tawakkul especially manifests itself after a decision. When a person has studied the issue, consulted and done what is reasonably available, he accepts the outcome without the belief that he could completely control the future. He learns from the mistake, corrects the harm caused, but does not torment himself with an endless fantasy of a guaranteed alternative outcome."
+    },
+    {
+      "id": "faith_tawakkul_causes_006",
+      "type": "lessonObjective",
+      "title": "After studying the topic you will be able to:",
+      "items": [
+        "distinguish tawakkul from passivity and from worship of reasons;",
+        "determine what is in your area of ​​responsibility;",
+        "choose permitted and professionally justified means;",
+        "connect dua, advice, istikhara, planning and action;",
+        "treat the result correctly after a conscientious effort;",
+        "know when a risk affects the rights of others and requires a separate fatwa or professional assessment."
+      ]
+    },
+    {
+      "id": "faith_tawakkul_causes_007",
+      "type": "section",
+      "title": "Main idea"
+    },
+    {
+      "id": "faith_tawakkul_causes_008",
+      "type": "mainText",
+      "text": "The body uses permissible reasons, but the heart relies on Allah. These two movements are not contradictory. Prophetic leadership combines the desire for what is useful, the request for help, and the refusal of powerlessness. The plan becomes a responsibility, but not an object of worship or a promise of a guaranteed outcome."
+    },
+    {
+      "id": "faith_tawakkul_causes_009",
+      "type": "mainText",
+      "text": "A reason is assessed by three questions: whether it is permissible, whether it is truly related to the purpose, and whether it violates rights. A good goal does not make a forbidden means permissible. The popularity of a method does not prove effectiveness, and effectiveness in itself does not abolish moral and legal boundaries."
+    },
+    {
+      "id": "faith_tawakkul_causes_010",
+      "type": "mainText",
+      "text": "Acceptance of predestination does not negate analysis. After failure, the believer can admit poor preparation, reclaim someone else's right, and change the process. Accepting what happened does not mean calling every decision wise; this means not arguing with the reality that has already occurred and using the lesson in the next permitted action."
+    },
+    {
+      "id": "faith_tawakkul_causes_011",
+      "type": "section",
+      "title": "Key Concepts"
+    },
+    {
+      "id": "faith_tawakkul_causes_012",
+      "type": "mainText",
+      "title": "Tawakkul",
+      "text": "Trusting the heart in Allah, asking for His help and relying on Him when using permitted means. Tawakkul relates to worship and is not transferred to the cause as an independent force."
+    },
+    {
+      "id": "faith_tawakkul_causes_013",
+      "type": "mainText",
+      "title": "Cause",
+      "text": "An action or means that, by revelation, experience, or professional knowledge, is associated with an outcome: training with an exam, treatment with recovery, contract with the protection of rights. The reason does not guarantee the outcome."
+    },
+    {
+      "id": "faith_tawakkul_causes_014",
+      "type": "mainText",
+      "title": "Tawakul without action",
+      "text": "If a person abandons an available duty and then calls it trust, he confuses a spiritual state with negligence. The inability to act and the conscious refusal to do what is feasible are different states."
+    },
+    {
+      "id": "faith_tawakkul_causes_015",
+      "type": "mainText",
+      "title": "Worship reasons",
+      "text": "The heart may regard money, a doctor, an employer, or one's own ability as an absolute guarantee. A sign of distortion is the belief that without a specific creation, Allah’s help is impossible."
+    },
+    {
+      "id": "faith_tawakkul_causes_016",
+      "type": "mainText",
+      "title": "Precaution",
+      "text": "Being safe doesn't necessarily mean being cowardly. Locking the door, checking the contract, using a belt, storing data and following medical advice may be part of the responsibility."
+    },
+    {
+      "id": "faith_tawakkul_causes_017",
+      "type": "mainText",
+      "title": "Result",
+      "text": "The outcome is not completely under human control. Responsibility evaluates intention, the permissibility of the path, the quality of the effort available and the correction of mistakes, not just external success."
+    },
+    {
+      "id": "faith_tawakkul_causes_018",
+      "type": "section",
+      "title": "What the Qur’an says"
+    },
+    {
+      "id": "faith_tawakkul_causes_019",
+      "type": "quranEvidence",
+      "title": "Advice, decision and hope",
+      "text": "Allah commanded the Prophet ﷺ to consult with the believers, and after making a decision to trust in Him: “When you make a decision, trust in Allah” (Al Imran, 3:159; semantic translation). Consistency is important: compassionate guidance, advice, decision and tawakkul. Trust does not negate discussion and choice."
+    },
+    {
+      "id": "faith_tawakkul_causes_020",
+      "type": "quranEvidence",
+      "title": "Allah is sufficient for the one who trusts",
+      "text": "Allah said: “Whoever trusts in Allah, He is sufficient for him” (At-Talaq, 65:3; semantic translation). The verse strengthens the heart, especially when available resources are limited. He does not promise that a person will obtain exactly the chosen worldly outcome or avoid every test."
+    },
+    {
+      "id": "faith_tawakkul_causes_021",
+      "type": "quranEvidence",
+      "title": "Yakub's caution",
+      "text": "Yaqub عليه السلام ordered his sons to enter through different gates, but clearly said that he could not protect them from the decision of Allah and that those who trust should trust in Him (Yusuf, 12:67; semantic translation). The verse connects precaution with recognition of its limitations."
+    },
+    {
+      "id": "faith_tawakkul_causes_022",
+      "type": "quranEvidence",
+      "title": "Quality of Believers",
+      "text": "Allah describes the believers: when Allah is mentioned, their hearts tremble, the verses increase their faith, and they trust in the Lord (Al-Anfal, 8:2; semantic translation). Tawakkul is associated with living faith and worship, and not just with decision-making techniques."
+    },
+    {
+      "id": "faith_tawakkul_causes_023",
+      "type": "quranEvidence",
+      "title": "Prepare the necessary protection",
+      "text": "The Quran contains commands to take precautions and prepare available force in the appropriate context (An-Nisa, 4:71; Al-Anfal, 8:60; semantic translations). These verses cannot be arbitrarily applied to private conflicts, but they refute the idea that preparation in itself is incompatible with trust."
+    },
+    {
+      "id": "faith_tawakkul_causes_024",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "faith_tawakkul_causes_025",
+      "type": "hadithEvidence",
+      "title": "Strive for the useful",
+      "text": "The Prophet ﷺ said: “Strive for what benefits you, ask Allah for help and do not show powerlessness”; after what happened, he warned against the painful “if only”, which opens the way to the shaitan (Sahih Muslim, No. 2664; semantic translation). The hadith combines effort, request, perseverance and the right attitude towards the past."
+    },
+    {
+      "id": "faith_tawakkul_causes_026",
+      "type": "hadithEvidence",
+      "title": "Birds go out for food",
+      "text": "The Prophet ﷺ said: if people trusted in Allah properly, He would provide them with food like birds that fly out hungry in the morning and return full (Jami at-Tirmidhi, No. 2344; at-Tirmidhi called the hadith good and reliable). The bird does not remain in the nest: its movement is the cause, and Allah provides food."
+    },
+    {
+      "id": "faith_tawakkul_causes_027",
+      "type": "hadithEvidence",
+      "title": "Treatment as a permitted reason",
+      "text": "The Prophet ﷺ encouraged treatment and reported that Allah created a cure for diseases; the wording and numbering are conveyed in the collections of Abu Dawud and at-Tirmidhi and require precise editorial verification before publication. The general confirmed meaning: turning to medicine does not contradict tawakkul. The specific treatment is selected with a qualified physician."
+    },
+    {
+      "id": "faith_tawakkul_causes_028",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "faith_tawakkul_causes_029",
+      "type": "mainText",
+      "text": "Scientists distinguished between the action of the organs and the hope of the heart. Using an ordinary reason does not harm tawakkul if a person does not consider it independent of the will of Allah. Waiver of reason may be permissible in some personal circumstances, but becomes blameworthy or prohibited when a duty is abandoned or significant harm is created to oneself and others. An accurate legal assessment requires detail."
+    },
+    {
+      "id": "faith_tawakkul_causes_030",
+      "type": "mainText",
+      "text": "Commenting on the hadith “strive for what is useful,” Imam an-Nawawi explains the motivation for obedience, useful worldly and religious deeds, seeking help from Allah and renouncing powerlessness. For publication, the exact wording should be checked with Sharh Sahih Muslim, Hadith No. 2664."
+    },
+    {
+      "id": "faith_tawakkul_causes_031",
+      "type": "mainText",
+      "text": "A Hanafi specialist is needed where the choice of reason is related to maintenance responsibilities, risk to someone else's property, contract, treatment, insurance, debt or family decision. The general lesson does not establish whether a particular patient is obligated to consent to a procedure or whether the entrepreneur has the right to risk general funds."
+    },
+    {
+      "id": "faith_tawakkul_causes_032",
+      "type": "section",
+      "title": "How to assess the cause"
+    },
+    {
+      "id": "faith_tawakkul_causes_033",
+      "type": "mainText",
+      "title": "Permissibility",
+      "text": "The remedy must not contain an explicit prohibition or violation of someone else's rights. A good purpose does not permit deception, bribery, witchcraft, usury, or slander."
+    },
+    {
+      "id": "faith_tawakkul_causes_034",
+      "type": "mainText",
+      "title": "Real connection to purpose",
+      "text": "The connection is confirmed by revelation, enduring experience, or professional knowledge. Superstition and magical thinking name something for which there is no proven connection as a cause."
+    },
+    {
+      "id": "faith_tawakkul_causes_035",
+      "type": "mainText",
+      "title": "Proportionality",
+      "text": "Cost, risk and burden are compared with expected benefits. A family cannot be exposed to enormous risk for an unlikely gain without consent and analysis."
+    },
+    {
+      "id": "faith_tawakkul_causes_036",
+      "type": "mainText",
+      "title": "Competence of the source",
+      "text": "Medical effectiveness is assessed by a doctor, the design by an engineer, and the contract by specialized specialists. Religious permissibility is discussed with the scientist based on established facts."
+    },
+    {
+      "id": "faith_tawakkul_causes_037",
+      "type": "mainText",
+      "title": "Alternatives",
+      "text": "Check to see if there is a less harmful, more accessible or more permissible path. The absence of an ideal cause does not mean the absence of a reasonable cause."
+    },
+    {
+      "id": "faith_tawakkul_causes_038",
+      "type": "mainText",
+      "title": "Rights of dependent people",
+      "text": "Spouse, child, employee, creditor and partner have rights. A personal level of risk is not imposed on them under the name of tawakkul."
+    },
+    {
+      "id": "faith_tawakkul_causes_039",
+      "type": "mainText",
+      "title": "Possibility of control",
+      "text": "Write down what depends on you: preparation, consultation, deadline, contract, treatment. Separately write down what does not depend on: the decision of another person, the market, the weather, the final outcome."
+    },
+    {
+      "id": "faith_tawakkul_causes_040",
+      "type": "mainText",
+      "title": "Remediation plan",
+      "text": "Reasonable cause includes error actions: reserve, re-evaluate, communicate to affected people, and restore rights."
+    },
+    {
+      "id": "faith_tawakkul_causes_041",
+      "type": "section",
+      "title": "Tawakkul before, during and after action"
+    },
+    {
+      "id": "faith_tawakkul_causes_042",
+      "type": "mainText",
+      "title": "Before the decision",
+      "text": "Correct the intention, collect facts, check permissibility, consult, if necessary, perform istikhara and choose the feasible path. Istikhara does not replace research and is not necessarily accompanied by sleep."
+    },
+    {
+      "id": "faith_tawakkul_causes_043",
+      "type": "mainText",
+      "title": "During action",
+      "text": "Ask Allah for help, carry out the plan efficiently, notice new information and adjust the means. Changing a plan is not a weakness of faith if the goal remains permissible."
+    },
+    {
+      "id": "faith_tawakkul_causes_044",
+      "type": "mainText",
+      "title": "After the result",
+      "text": "Give thanks for the good, be patient with difficulties, evaluate the process and correct the real mistake. Do not attribute success only to yourself and do not consider failure as automatic evidence of bad hope."
+    },
+    {
+      "id": "faith_tawakkul_causes_045",
+      "type": "mainText",
+      "title": "When there is uncertainty",
+      "text": "Sometimes a decision must be made without complete information. A person sets a sufficient verification threshold, chooses a reasonable option and stops looking for an impossible guarantee."
+    },
+    {
+      "id": "faith_tawakkul_causes_046",
+      "type": "section",
+      "title": "Application in different areas of responsibility"
+    },
+    {
+      "id": "faith_tawakkul_causes_047",
+      "type": "mainText",
+      "title": "Health",
+      "text": "The patient learns the diagnosis, treatment options, benefits, risks, and alternatives. He can get a second opinion and ask religious questions of the scientist, giving him medical facts. Dua, ruqya from halal texts and spiritual support may accompany treatment, but should not be used to cancel a prescription without a doctor. In the event of an urgent threat, a decision is made without dangerous delay."
+    },
+    {
+      "id": "faith_tawakkul_causes_048",
+      "type": "mainText",
+      "title": "Mental health",
+      "text": "Anxiety and obsessive demands for guarantees may masquerade as additional precautions. A person endlessly checks the intention, safety or correctness of a decision. Tawakkul here involves an agreed upon limit of testing and treatment, rather than an obligation to achieve a sense of complete certainty. If there is a threat of self-harm, urgent help is needed."
+    },
+    {
+      "id": "faith_tawakkul_causes_049",
+      "type": "mainText",
+      "title": "Labor and earnings",
+      "text": "The worker develops skills, honors the contract, seeks opportunities, and avoids prohibited income. He does not consider the employer the only source of inheritance, but he also does not violate work duties under the pretext of worship. Losing a job requires finding reasons and support, not blaming the person for having weak faith."
+    },
+    {
+      "id": "faith_tawakkul_causes_050",
+      "type": "mainText",
+      "title": "Entrepreneurship",
+      "text": "The entrepreneur studies demand, keeps records, checks the partner, draws up an agreement and creates a reserve. A risk does not become permissible just because a person is willing to accept it personally: shared funds, debts and employee rights require separate consent and control. Success does not prove the permissibility of the method."
+    },
+    {
+      "id": "faith_tawakkul_causes_051",
+      "type": "mainText",
+      "title": "Family",
+      "text": "The decision to move, undergo treatment, take out a loan or make a major purchase is discussed with your spouse and takes children into account. One person cannot declare his preference to be a religious belief and deny others the right to vote. Family advice is the reason, and the final outcome is accepted without mutual accusations of spiritual weakness."
+    },
+    {
+      "id": "faith_tawakkul_causes_052",
+      "type": "mainText",
+      "title": "Education",
+      "text": "The student chooses a program, clarifies the requirements, allocates time and asks for help. He is not obliged to study without sleep and harm his health in order to prove his seriousness. Reasonable rest supports the cause, and procrastination does not turn into tawakkul just because of dua before an exam."
+    },
+    {
+      "id": "faith_tawakkul_causes_053",
+      "type": "mainText",
+      "title": "Safety",
+      "text": "The organization follows standards, trains people, inspects equipment, and communicates risks. The statement “everything is in the hands of Allah” is true, but does not remove the professional responsibility of the engineer, driver, doctor or guardian. After an incident, investigation of the causes is compatible with the belief in predestination."
+    },
+    {
+      "id": "faith_tawakkul_causes_054",
+      "type": "mainText",
+      "title": "Public assistance",
+      "text": "When there is a disaster, people make dua and at the same time organize evacuation, medical assistance, verified information and distribution of resources. You cannot spread rumors or untested treatments under the guise of spiritual support. Coordination with specialists is the use of reasons, not the dependence of the heart on institutions."
+    },
+    {
+      "id": "faith_tawakkul_causes_055",
+      "type": "mainText",
+      "title": "Long-term planning",
+      "text": "Accumulating a reserve, testamentary documents, training a deputy and preparing for old age do not mean a claim to knowledge of the future. The plan expresses responsibility for probable circumstances. The heart remains ready to change because no forecast binds the decision of Allah."
+    },
+    {
+      "id": "faith_tawakkul_causes_056",
+      "type": "section",
+      "title": "Du‘a, istikhara, and consultation"
+    },
+    {
+      "id": "faith_tawakkul_causes_057",
+      "type": "mainText",
+      "text": "Dua accompanies the entire process: a person asks for useful knowledge before making a decision, help and sincerity during the action, and after the result - gratitude, patience and the right lesson. Dua is not used as a means to force Allah to give a pre-chosen outcome. A person can persistently ask for what is permitted and at the same time recognize that perfect knowledge of good belongs to Allah."
+    },
+    {
+      "id": "faith_tawakkul_causes_058",
+      "type": "mainText",
+      "text": "Istikhara is performed in a permitted choice, when a person asks to facilitate the good and delay the harm. It does not turn a dream, a random number, or the first emotional fluctuation into a revelation. After collecting facts and advice, a person can make a decision and move by observing the actual circumstances. The council also does not shift responsibility: the consultant provides knowledge, and the decision maker takes it into account along with the rights and facts."
+    },
+    {
+      "id": "faith_tawakkul_causes_059",
+      "type": "section",
+      "title": "Life situations"
+    },
+    {
+      "id": "faith_tawakkul_causes_060",
+      "type": "mainText",
+      "title": "1. Preparation for the exam",
+      "text": "Situation. The student prepares little and says that the result depends only on Allah.\n\nError. The dependence of the result on Allah is true, but it does not cancel the obligation to use available educational means.\n\nThe responsible way. Make a plan, seek help, get enough rest, make dua and accept the result without blaming predestination."
+    },
+    {
+      "id": "faith_tawakkul_causes_061",
+      "type": "mainText",
+      "title": "2. Treatment of the disease",
+      "text": "Situation. The patient refuses the examination, considering the doctor a competitor to hope.\n\nError. The doctor and the treatment are the causes, not the independent creators of healing. Failure may affect family and public safety.\n\nThe responsible way. Get competent medical evaluation, a second opinion if necessary, and religious advice about specific risks."
+    },
+    {
+      "id": "faith_tawakkul_causes_062",
+      "type": "mainText",
+      "title": "3. Ineffective treatment",
+      "text": "Situation. After therapy, the disease did not go away, and the person decides that his tawakkul was insufficient.\n\nError. Reason does not guarantee result; lack of healing does not automatically measure faith.\n\nThe responsible way. Discuss the result with the doctor, change the plan if indicated, continue the dua and do not blame the patient."
+    },
+    {
+      "id": "faith_tawakkul_causes_063",
+      "type": "mainText",
+      "title": "4. Job search",
+      "text": "Situation. An unemployed person only makes dua but does not update skills or apply.\n\nError. Dua is worship, but available search tools remain part of the responsibility.\n\nThe responsible way. Determine the daily number of applications, improve skills, use connections permissibly and ask Allah for a good destiny."
+    },
+    {
+      "id": "faith_tawakkul_causes_064",
+      "type": "mainText",
+      "title": "5. Refusal by the employer",
+      "text": "Situation. After several refusals, a person considers himself abandoned by Allah.\n\nError. The hiring outcome depends on many hidden factors and does not reveal the final position of the person.\n\nThe responsible way. Get feedback, adjust your strategy, expand your search, and seek psychological help for prolonged depression."
+    },
+    {
+      "id": "faith_tawakkul_causes_065",
+      "type": "mainText",
+      "title": "6. Family budget",
+      "text": "Situation. One spouse spends the common reserve on a risky project without consent, calling it tawakkul.\n\nError. The other spouse and children have rights, and the overall risk requires transparency and consultation.\n\nThe responsible way. Disclose terms, evaluate budget, obtain consent and professional financial and religious advice."
+    },
+    {
+      "id": "faith_tawakkul_causes_066",
+      "type": "mainText",
+      "title": "7. Agreement without reading",
+      "text": "Situation. The businessman signs the document, claiming that Allah will protect him from deception.\n\nError. Reliance does not replace the verification of conditions and the duty to avoid ambiguity.\n\nThe responsible way. Read the contract, engage a lawyer and Islamic finance specialist, save the documents and then make a decision."
+    },
+    {
+      "id": "faith_tawakkul_causes_067",
+      "type": "mainText",
+      "title": "8. Child safety",
+      "text": "Situation. The parent does not use the provided safety device, relying on the protection of Allah.\n\nError. Preventing foreseeable harm is the responsibility of the guardian.\n\nThe responsible way. Use proven safety measures, teach the child and make dua, without creating a false sense of complete guarantee."
+    },
+    {
+      "id": "faith_tawakkul_causes_068",
+      "type": "mainText",
+      "title": "9. Anxiety before the trip",
+      "text": "Situation. The person endlessly checks the route and is unable to leave the house.\n\nError. Reasonable preparation has become a search for absolute security, which reasons do not provide.\n\nThe responsible way. Establish a final checklist, check once, accept residual uncertainty and seek help for persistent anxiety."
+    },
+    {
+      "id": "faith_tawakkul_causes_069",
+      "type": "mainText",
+      "title": "10. Istikhara instead of facts",
+      "text": "Situation. A person expects an unusual dream and ignores the explicit terms of the contract and the advice of specialists.\n\nError. Istikhara is a request from Allah for a good choice, and not a way to obtain secret knowledge.\n\nThe responsible way. Research facts, consult, perform istikhara and act without the need for sleep or special sensation."
+    },
+    {
+      "id": "faith_tawakkul_causes_070",
+      "type": "mainText",
+      "title": "11. Unsuccessful business",
+      "text": "Situation. After a loss, the partner accuses the other of weak tawakkul instead of analyzing mistakes.\n\nError. Spiritual blame hides managerial facts and can violate rights.\n\nThe responsible way. Hold an account, establish decisions and responsibilities, repay debts and discuss the religious side without reading someone else's heart."
+    },
+    {
+      "id": "faith_tawakkul_causes_071",
+      "type": "mainText",
+      "title": "12. Natural danger",
+      "text": "Situation. The family refuses to evacuate after an official warning.\n\nError. Leaving protection available may put children and first responders at risk.\n\nThe responsible way. Follow competent safety instructions, take necessary things, make dua and do not consider evacuation a lack of faith."
+    },
+    {
+      "id": "faith_tawakkul_causes_072",
+      "type": "mainText",
+      "title": "13. Digital data protection",
+      "text": "Situation. The organization does not make backups, trusting that nothing will happen.\n\nError. Confidential data of people is amanat, and the available protection is a professional duty.\n\nThe responsible way. Set up redundancies, accesses, and a recovery plan, while recognizing that no system is an absolute guarantee."
+    },
+    {
+      "id": "faith_tawakkul_causes_073",
+      "type": "mainText",
+      "title": "14. After making a mistake",
+      "text": "Situation. The person repeats “if only” and imagines that another small detail would certainly have given the ideal result.\n\nError. The analysis is useful, but the counterfactual guarantee is unknown and increases self-punishment.\n\nThe responsible way. Write down the confirmed error, the specific change, and stop the fruitless repetition after learning the lesson."
+    },
+    {
+      "id": "faith_tawakkul_causes_074",
+      "type": "mainText",
+      "title": "15. Caring for a sick relative",
+      "text": "Situation. The guardian considers rest a betrayal of tawakkul and drives himself to exhaustion.\n\nError. Maintaining the ability to care requires load sharing and medical support.\n\nThe responsible way. Ask for help, plan shifts, monitor your health and do not confuse the destruction of strength with sincerity."
+    },
+    {
+      "id": "faith_tawakkul_causes_075",
+      "type": "mainText",
+      "title": "16. Public epidemic",
+      "text": "Situation. Man rejects medical measures only because he considers any precaution to be fear of creation.\n\nError. Decisions affect others and require reliable data, law and religious analysis.\n\nThe responsible way. Follow current competent advice and consult for specific religious obligations, and do not disseminate medical claims without knowledge."
+    },
+    {
+      "id": "faith_tawakkul_causes_076",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "faith_tawakkul_causes_077",
+      "type": "commonMistake",
+      "text": "Call laziness and refusal of duties tawakkul."
+    },
+    {
+      "id": "faith_tawakkul_causes_078",
+      "type": "commonMistake",
+      "text": "Considering planning a sign of weak faith."
+    },
+    {
+      "id": "faith_tawakkul_causes_079",
+      "type": "commonMistake",
+      "text": "Consider the reason as a guarantee of the result."
+    },
+    {
+      "id": "faith_tawakkul_causes_080",
+      "type": "commonMistake",
+      "text": "Use a forbidden drug for a good purpose."
+    },
+    {
+      "id": "faith_tawakkul_causes_081",
+      "type": "commonMistake",
+      "text": "Refuse to see a doctor or other specialist without justification."
+    },
+    {
+      "id": "faith_tawakkul_causes_082",
+      "type": "commonMistake",
+      "text": "Imposing personal risk on dependent people."
+    },
+    {
+      "id": "faith_tawakkul_causes_083",
+      "type": "commonMistake",
+      "text": "Wait for sleep after istikhara and ignore the facts."
+    },
+    {
+      "id": "faith_tawakkul_causes_084",
+      "type": "commonMistake",
+      "text": "Blaming a sick or unemployed person for lack of hope."
+    },
+    {
+      "id": "faith_tawakkul_causes_085",
+      "type": "commonMistake",
+      "text": "Attribute success only to abilities and connections."
+    },
+    {
+      "id": "faith_tawakkul_causes_086",
+      "type": "commonMistake",
+      "text": "After failure, deny real mistakes under the guise of accepting predestination."
+    },
+    {
+      "id": "faith_tawakkul_causes_087",
+      "type": "commonMistake",
+      "text": "Tormenting yourself with endless “what ifs” after fixing the process."
+    },
+    {
+      "id": "faith_tawakkul_causes_088",
+      "type": "commonMistake",
+      "text": "Seek absolute security through endless checks."
+    },
+    {
+      "id": "faith_tawakkul_causes_089",
+      "type": "commonMistake",
+      "text": "Consider a change of plan as a lack of persistence."
+    },
+    {
+      "id": "faith_tawakkul_causes_090",
+      "type": "commonMistake",
+      "text": "Use tawakkul to avoid transparency and accountability."
+    },
+    {
+      "id": "faith_tawakkul_causes_091",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "faith_tawakkul_causes_092",
+      "type": "questions",
+      "title": "Questions for muhasaba",
+      "items": [
+        "What action is truly my responsibility?",
+        "Is the chosen reason permissible?",
+        "Has her connection to the target been confirmed?",
+        "Whose rights and safety are affected by the decision?",
+        "Have I consulted a competent person?",
+        "Am I expecting a warranty from the reason?",
+        "Am I justifying inaction using religious words?",
+        "Am I trying to gain absolute control through checks?",
+        "What will I do if the plan doesn't work?",
+        "How do I correct a real error after the result?",
+        "Am I able to stop the fruitless “if only”?",
+        "Do I ask Allah for help before, during and after the effort?"
+      ]
+    },
+    {
+      "id": "faith_tawakkul_causes_093",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "faith_tawakkul_causes_094",
+      "type": "practice",
+      "title": "Seven-day tawakkul practice",
+      "items": [
+        "Day 1: choose one solution and separate controllable and uncontrollable.",
+        "Day 2: check the permissibility and professional validity of the reason.",
+        "Day 3: Get one piece of knowledgeable advice and write down a key fact.",
+        "Day 4: perform a specific feasible step, accompanying it with a dua.",
+        "Day 5: check whether the rights of the family, partner or other person have been violated.",
+        "Day 6: Prepare a reasonable backup plan without requiring a guarantee.",
+        "Day 7: Evaluate the process, correct the mistake and consciously convey the result to Allah."
+      ]
+    },
+    {
+      "id": "faith_tawakkul_causes_095",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "faith_tawakkul_causes_096",
+      "type": "summary",
+      "title": "Brief conclusion",
+      "text": "Tawakkul combines action and hope: a person chooses permissible and reasonable reasons, fulfills duties, consults and asks for Allah's help, but does not consider the means to be an independent force or guarantee. Planning, treatment, safety and professional advice may be part of the responsibility. After the result, the believer gives thanks, shows patience, corrects the proven error and leaves the fruitless “if only”. The teaching principle does not replace an individual fatwa where life, health, contracts and rights of people are affected."
+    },
+    {
+      "id": "faith_tawakkul_causes_097",
+      "type": "list",
+      "title": "Remember",
+      "items": [
+        "Tawakkul is not the same as inaction.",
+        "The cause acts only by the will of Allah and does not guarantee the outcome.",
+        "A good goal does not make a forbidden means permissible.",
+        "The rights of others limit personal risk.",
+        "Istikhara complements research and advice, not replaces it.",
+        "Failure does not automatically prove weakness of faith.",
+        "After analyzing the error, the sterile “if” should be abandoned."
+      ]
+    }
+  ]
+}

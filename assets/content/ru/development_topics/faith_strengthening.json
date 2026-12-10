@@ -1,0 +1,585 @@
+{
+  "lessonId": "topic_faith_strengthening",
+  "title": "Как укреплять иман",
+  "subtitle": "Укрепление имана — ежедневная забота о сердце через поклонение, знание, зикр и отказ от грехов, ведь вера усиливается и ослабевает.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Anfal 8:2; Ar-Ra'd 13:28",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Sunan at-Tirmidhi; Al-Tabarani",
+      "reference": "Al-Bukhari 9, 6308; Muslim 35; At-Tirmidhi 2140",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_strengthening_section_why",
+      "type": "section",
+      "title": "Почему важно изучить эту тему"
+    },
+    {
+      "id": "faith_strengthening_why_1",
+      "type": "introduction",
+      "text": "Представьте двух людей."
+    },
+    {
+      "id": "faith_strengthening_why_2",
+      "type": "introduction",
+      "text": "Первый человек верит в Аллаха, совершает намаз и считает себя мусульманином."
+    },
+    {
+      "id": "faith_strengthening_why_3",
+      "type": "introduction",
+      "text": "Но он думает, что иман всегда остаётся одинаковым."
+    },
+    {
+      "id": "faith_strengthening_why_4",
+      "type": "introduction",
+      "text": "Он редко читает Коран, мало поминает Аллаха, не стремится получать знания и не следит за своим сердцем."
+    },
+    {
+      "id": "faith_strengthening_why_5",
+      "type": "introduction",
+      "text": "Постепенно его поклонение становится привычкой."
+    },
+    {
+      "id": "faith_strengthening_why_6",
+      "type": "introduction",
+      "text": "Во время испытаний он быстро теряет терпение."
+    },
+    {
+      "id": "faith_strengthening_why_7",
+      "type": "introduction",
+      "text": "Перед соблазнами ему трудно устоять."
+    },
+    {
+      "id": "faith_strengthening_why_8",
+      "type": "introduction",
+      "text": "Со временем он замечает, что радость поклонения исчезла, а сердце стало черствее."
+    },
+    {
+      "id": "faith_strengthening_why_9",
+      "type": "introduction",
+      "text": "Другой человек также поклоняется Аллаху."
+    },
+    {
+      "id": "faith_strengthening_why_10",
+      "type": "introduction",
+      "text": "Но он знает, что иман может усиливаться и ослабевать."
+    },
+    {
+      "id": "faith_strengthening_why_11",
+      "type": "introduction",
+      "text": "Поэтому он постоянно заботится о своём сердце."
+    },
+    {
+      "id": "faith_strengthening_why_12",
+      "type": "introduction",
+      "text": "Он регулярно читает Коран, размышляет над его смыслами, совершает зикр, делает дуа, посещает собрания знаний и старается совершать больше добрых дел."
+    },
+    {
+      "id": "faith_strengthening_why_13",
+      "type": "introduction",
+      "text": "Когда чувствует ослабление имана, он не оставляет ситуацию без внимания."
+    },
+    {
+      "id": "faith_strengthening_why_14",
+      "type": "introduction",
+      "text": "Он ищет причины, которые помогут ему приблизиться к Аллаху."
+    },
+    {
+      "id": "faith_strengthening_why_15",
+      "type": "introduction",
+      "text": "Во время испытаний его сердце остаётся спокойнее."
+    },
+    {
+      "id": "faith_strengthening_why_16",
+      "type": "introduction",
+      "text": "Во время поклонения он ощущает больше искренности."
+    },
+    {
+      "id": "faith_strengthening_why_17",
+      "type": "introduction",
+      "text": "Со временем его любовь к Аллаху становится сильнее, а вера — крепче."
+    },
+    {
+      "id": "faith_strengthening_why_18",
+      "type": "introduction",
+      "text": "Кто из этих двух людей сможет сохранить свою веру до конца жизни?"
+    },
+    {
+      "id": "faith_strengthening_why_19",
+      "type": "introduction",
+      "text": "Чей иман окажется сильнее?"
+    },
+    {
+      "id": "faith_strengthening_why_20",
+      "type": "introduction",
+      "text": "Ответ очевиден."
+    },
+    {
+      "id": "faith_strengthening_why_21",
+      "type": "introduction",
+      "text": "Иман не остаётся неизменным. Он увеличивается благодаря повиновению Аллаху и уменьшается из-за грехов и небрежности. Поэтому каждый мусульманин должен постоянно заботиться об укреплении своей веры."
+    },
+    {
+      "id": "faith_strengthening_why_22",
+      "type": "introduction",
+      "text": "Аллах создал сердца изменчивыми."
+    },
+    {
+      "id": "faith_strengthening_why_23",
+      "type": "introduction",
+      "text": "Поэтому верующий не должен быть уверен, что его сегодняшнего состояния достаточно навсегда."
+    },
+    {
+      "id": "faith_strengthening_why_24",
+      "type": "introduction",
+      "text": "Он постоянно просит Аллаха укрепить его сердце."
+    },
+    {
+      "id": "faith_strengthening_why_25",
+      "type": "introduction",
+      "text": "Он знает, что даже самые лучшие люди часто обращались к Аллаху с мольбой о стойкости."
+    },
+    {
+      "id": "faith_strengthening_why_26",
+      "type": "introduction",
+      "text": "Все пророки уделяли большое внимание укреплению имана."
+    },
+    {
+      "id": "faith_strengthening_why_27",
+      "type": "introduction",
+      "text": "Они постоянно поминали Аллаха, обращались к Нему с мольбами, терпели испытания и никогда не прекращали поклонение."
+    },
+    {
+      "id": "faith_strengthening_why_28",
+      "type": "introduction",
+      "text": "Особенно это проявилось в жизни Посланника Аллаха ﷺ."
+    },
+    {
+      "id": "faith_strengthening_why_29",
+      "type": "introduction",
+      "text": "Несмотря на то что он был лучшим из людей, он много поклонялся Аллаху, часто просил укрепить своё сердце и побуждал своих сподвижников постоянно обновлять свой иман."
+    },
+    {
+      "id": "faith_strengthening_why_30",
+      "type": "introduction",
+      "text": "Поэтому Ислам воспитывает человека, который ежедневно заботится о состоянии своего сердца и стремится сделать свою веру сильнее."
+    },
+    {
+      "id": "faith_strengthening_objectives",
+      "type": "lessonObjective",
+      "title": "После изучения этой темы вы узнаете:",
+      "items": [
+        "почему иман может усиливаться и ослабевать;",
+        "какие дела больше всего укрепляют веру;",
+        "что говорит Коран и Сунна об увеличении имана;",
+        "какие причины ослабляют сердце;",
+        "как ежедневно укреплять свою связь с Аллахом."
+      ]
+    },
+    {
+      "id": "faith_strengthening_section_main",
+      "type": "section",
+      "title": "Основная мысль"
+    },
+    {
+      "id": "faith_strengthening_main_1",
+      "type": "mainText",
+      "text": "Укрепление имана — это постоянная забота о своём сердце через поклонение Аллаху, изучение Его религии, выполнение обязательных и добровольных поклонений, отказ от грехов и стремление жить так, чтобы с каждым днём становиться ближе к Аллаху."
+    },
+    {
+      "id": "faith_strengthening_section_quran",
+      "type": "section",
+      "title": "Что говорит Коран"
+    },
+    {
+      "id": "faith_strengthening_quran_1",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Когда читаются Его аяты, это увеличивает их веру...»\nСура «Аль-Анфаль», 8:2."
+    },
+    {
+      "id": "faith_strengthening_quran_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nЧтение и размышление над Кораном увеличивают иман верующего."
+    },
+    {
+      "id": "faith_strengthening_quran_2",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Верующим является только тот, чьё сердце испытывает страх, когда поминают Аллаха...»\nСура «Аль-Анфаль», 8:2."
+    },
+    {
+      "id": "faith_strengthening_quran_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nПоминание Аллаха оживляет сердце и укрепляет веру."
+    },
+    {
+      "id": "faith_strengthening_quran_3",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Воистину, посредством поминания Аллаха сердца находят успокоение.»\nСура «Ар-Ра'д», 13:28."
+    },
+    {
+      "id": "faith_strengthening_quran_3_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого аята?\n\nИстинное спокойствие сердца приходит через постоянный зикр и близость к Аллаху."
+    },
+    {
+      "id": "faith_strengthening_section_hadith",
+      "type": "section",
+      "title": "Что сказал Посланник Аллаха ﷺ"
+    },
+    {
+      "id": "faith_strengthening_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Передал Абу Хурайра رضي الله عنه\nПосланник Аллаха ﷺ сказал:\n«Иман включает более семидесяти (или более шестидесяти) ответвлений. Самое высокое из них — слова: \"Нет божества, кроме Аллаха\", а самое низкое — убрать с дороги то, что причиняет вред. И стыдливость — одна из ветвей имана.»\nПередали:\nИмам аль-Бухари, «Сахих», хадис №9.\nИмам Муслим, «Сахих», хадис №35."
+    },
+    {
+      "id": "faith_strengthening_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого хадиса?\n\nИман проявляется во многих словах, поступках и качествах человека. Каждое благое дело способствует его укреплению."
+    },
+    {
+      "id": "faith_strengthening_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Передал Анас ибн Малик رضي الله عنه\nПосланник Аллаха ﷺ часто обращался к Аллаху с такой мольбой:\n«О Переворачивающий сердца, укрепи моё сердце в Твоей религии.»\nПередал:\nИмам ат-Тирмизи, «Сунан», хадис №2140.\nХадис признан достоверным рядом учёных."
+    },
+    {
+      "id": "faith_strengthening_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого хадиса?\n\nДаже Посланник Аллаха ﷺ постоянно просил Аллаха укрепить его сердце. Это показывает, насколько важно каждому мусульманину заботиться о состоянии своего имана."
+    },
+    {
+      "id": "faith_strengthening_section_companions",
+      "type": "section",
+      "title": "Как понимали это сподвижники"
+    },
+    {
+      "id": "faith_strengthening_companion_1",
+      "type": "hadithEvidence",
+      "text": "Передал Абдуллах ибн Масуд رضي الله عنه\nОн говорил:\n«Поистине, верующий видит свои грехи так, словно сидит у подножия горы и боится, что она обрушится на него.»\nПередал:\nИмам аль-Бухари, «Сахих», хадис №6308."
+    },
+    {
+      "id": "faith_strengthening_companion_1_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого сообщения?\n\nСахабы постоянно следили за состоянием своего сердца. Чем сильнее становился их иман, тем больше они боялись ослушаться Аллаха и тем быстрее приносили покаяние."
+    },
+    {
+      "id": "faith_strengthening_companion_2",
+      "type": "hadithEvidence",
+      "text": "Передал Абу Хурайра رضي الله عنه\nПосланник Аллаха ﷺ сказал:\n«Поистине, иман изнашивается в сердце так же, как изнашивается одежда. Поэтому просите Аллаха обновить иман в ваших сердцах.»\nПередал:\nАт-Табарани в *«Аль-Му'джам аль-Аусат»*.\nХадис признан хорошим (хасан) рядом современных учёных."
+    },
+    {
+      "id": "faith_strengthening_companion_2_explanation",
+      "type": "mainText",
+      "text": "Что мы понимаем из этого хадиса?\n\nСподвижники понимали, что иман нуждается в постоянном обновлении. Поэтому они регулярно совершали поклонение, читали Коран, поминали Аллаха и просили Его укрепить их веру."
+    },
+    {
+      "id": "faith_strengthening_section_scholars",
+      "type": "section",
+      "title": "Как объяснили учёные"
+    },
+    {
+      "id": "faith_strengthening_scholars_1",
+      "type": "mainText",
+      "text": "Имам Ибн Таймия رحمه الله писал:"
+    },
+    {
+      "id": "faith_strengthening_scholars_2",
+      "type": "quote",
+      "text": "«Иман увеличивается благодаря повиновению Аллаху и уменьшается из-за ослушания.»"
+    },
+    {
+      "id": "faith_strengthening_scholars_3",
+      "type": "importantNote",
+      "text": "Источник: *«Маджму' аль-Фатава».*"
+    },
+    {
+      "id": "faith_strengthening_scholars_4",
+      "type": "mainText",
+      "text": "Эти слова отражают убеждение учёных Ахлю-с-Сунна валь-Джама'а о том, что иман не остаётся неизменным."
+    },
+    {
+      "id": "faith_strengthening_scholars_5",
+      "type": "mainText",
+      "text": "Имам Ибн аль-Каййим رحمه الله писал:"
+    },
+    {
+      "id": "faith_strengthening_scholars_6",
+      "type": "quote",
+      "text": "«Самое полезное для сердца — постоянное чтение Корана с размышлением, поминание Аллаха, искреннее покаяние и удаление от грехов.»"
+    },
+    {
+      "id": "faith_strengthening_scholars_7",
+      "type": "importantNote",
+      "text": "Источник: *«Аль-Фаваид».*"
+    },
+    {
+      "id": "faith_strengthening_scholars_8",
+      "type": "mainText",
+      "text": "Эти слова показывают, что укрепление имана требует постоянной духовной работы над собой."
+    },
+    {
+      "id": "faith_strengthening_section_simple",
+      "type": "section",
+      "title": "Простое объяснение"
+    },
+    {
+      "id": "faith_strengthening_simple_1",
+      "type": "mainText",
+      "text": "Иман не является неизменным."
+    },
+    {
+      "id": "faith_strengthening_simple_2",
+      "type": "mainText",
+      "text": "Он увеличивается благодаря покорности Аллаху и уменьшается из-за ослушания."
+    },
+    {
+      "id": "faith_strengthening_simple_3",
+      "type": "mainText",
+      "text": "Чем чаще человек вспоминает Аллаха, читает Коран, совершает благие дела и избегает грехов, тем крепче становится его вера."
+    },
+    {
+      "id": "faith_strengthening_simple_4",
+      "type": "mainText",
+      "text": "Основными средствами укрепления имана являются:"
+    },
+    {
+      "id": "faith_strengthening_simple_5",
+      "type": "mainText",
+      "text": "чтение и размышление над Кораном;"
+    },
+    {
+      "id": "faith_strengthening_simple_6",
+      "type": "mainText",
+      "text": "совершение обязательных намазов вовремя;"
+    },
+    {
+      "id": "faith_strengthening_simple_7",
+      "type": "mainText",
+      "text": "дополнительные виды поклонения;"
+    },
+    {
+      "id": "faith_strengthening_simple_8",
+      "type": "mainText",
+      "text": "частый зикр и дуа;"
+    },
+    {
+      "id": "faith_strengthening_simple_9",
+      "type": "mainText",
+      "text": "получение полезных исламских знаний;"
+    },
+    {
+      "id": "faith_strengthening_simple_10",
+      "type": "mainText",
+      "text": "общение с праведными людьми;"
+    },
+    {
+      "id": "faith_strengthening_simple_11",
+      "type": "mainText",
+      "text": "размышление о творениях Аллаха;"
+    },
+    {
+      "id": "faith_strengthening_simple_12",
+      "type": "mainText",
+      "text": "покаяние после каждого греха."
+    },
+    {
+      "id": "faith_strengthening_simple_13",
+      "type": "mainText",
+      "text": "Одновременно существуют причины, которые ослабляют иман:"
+    },
+    {
+      "id": "faith_strengthening_simple_14",
+      "type": "mainText",
+      "text": "постоянное совершение грехов;"
+    },
+    {
+      "id": "faith_strengthening_simple_15",
+      "type": "mainText",
+      "text": "пренебрежение намазом;"
+    },
+    {
+      "id": "faith_strengthening_simple_16",
+      "type": "mainText",
+      "text": "чрезмерная любовь к мирской жизни;"
+    },
+    {
+      "id": "faith_strengthening_simple_17",
+      "type": "mainText",
+      "text": "пустые развлечения;"
+    },
+    {
+      "id": "faith_strengthening_simple_18",
+      "type": "mainText",
+      "text": "плохое окружение;"
+    },
+    {
+      "id": "faith_strengthening_simple_19",
+      "type": "mainText",
+      "text": "небрежность в поминании Аллаха."
+    },
+    {
+      "id": "faith_strengthening_simple_20",
+      "type": "mainText",
+      "text": "Верующий постоянно следит за состоянием своего сердца."
+    },
+    {
+      "id": "faith_strengthening_simple_21",
+      "type": "mainText",
+      "text": "Если он замечает ослабление веры, то не откладывает исправление."
+    },
+    {
+      "id": "faith_strengthening_simple_22",
+      "type": "mainText",
+      "text": "Он возвращается к Корану, поклонению и покаянию."
+    },
+    {
+      "id": "faith_strengthening_simple_23",
+      "type": "mainText",
+      "text": "Представьте костёр."
+    },
+    {
+      "id": "faith_strengthening_simple_24",
+      "type": "mainText",
+      "text": "Если регулярно подкладывать в него дрова, он будет гореть ярко и долго."
+    },
+    {
+      "id": "faith_strengthening_simple_25",
+      "type": "mainText",
+      "text": "Если же перестать заботиться о нём, огонь постепенно ослабнет, а затем совсем погаснет."
+    },
+    {
+      "id": "faith_strengthening_simple_26",
+      "type": "mainText",
+      "text": "Так же происходит и с иманом."
+    },
+    {
+      "id": "faith_strengthening_simple_27",
+      "type": "mainText",
+      "text": "Добрые дела, чтение Корана, зикр, знания и поклонение постоянно питают сердце."
+    },
+    {
+      "id": "faith_strengthening_simple_28",
+      "type": "mainText",
+      "text": "Грехи, беспечность и любовь к мирскому постепенно ослабляют веру."
+    },
+    {
+      "id": "faith_strengthening_simple_29",
+      "type": "mainText",
+      "text": "Поэтому иман нуждается в ежедневной заботе."
+    },
+    {
+      "id": "faith_strengthening_section_examples",
+      "type": "section",
+      "title": "Жизненные примеры"
+    },
+    {
+      "id": "faith_strengthening_life_examples",
+      "type": "list",
+      "items": [
+        "Если регулярно подкладывать в него дрова, он будет гореть ярко и долго.",
+        "Если же перестать заботиться о нём, огонь постепенно ослабнет, а затем совсем погаснет.",
+        "Добрые дела, чтение Корана, зикр, знания и поклонение постоянно питают сердце."
+      ]
+    },
+    {
+      "id": "faith_strengthening_section_mistakes",
+      "type": "section",
+      "title": "Частые ошибки"
+    },
+    {
+      "id": "faith_strengthening_mistake_1",
+      "type": "commonMistake",
+      "text": "Ошибка 1. «Если я уже уверовал, мой иман всегда останется сильным.» Иман увеличивается и уменьшается. Поэтому его необходимо постоянно укреплять."
+    },
+    {
+      "id": "faith_strengthening_mistake_2",
+      "type": "commonMistake",
+      "text": "Ошибка 2. «Для укрепления имана достаточно только знаний.» Знания очень важны. Но настоящий иман укрепляется тогда, когда знания сопровождаются поклонением, добрыми делами и искренностью."
+    },
+    {
+      "id": "faith_strengthening_mistake_3",
+      "type": "commonMistake",
+      "text": "Ошибка 3. «Несколько небольших грехов не повлияют на мою веру.» Каждый грех оставляет след в сердце. Если человек не кается, сердце постепенно становится менее восприимчивым к истине."
+    },
+    {
+      "id": "faith_strengthening_mistake_4",
+      "type": "commonMistake",
+      "text": "Ошибка 4. «Когда почувствую вдохновение, тогда и займусь поклонением.» Укрепление имана требует постоянства. Именно регулярные дела, даже небольшие, наиболее любимы Аллаху."
+    },
+    {
+      "id": "faith_strengthening_section_reflect",
+      "type": "section",
+      "title": "Проверь себя"
+    },
+    {
+      "id": "faith_strengthening_reflection",
+      "type": "questions",
+      "title": "Проверь себя",
+      "text": "Подумайте честно:",
+      "items": [
+        "Забочусь ли я ежедневно о состоянии своего имана?",
+        "Читаю ли я Коран с размышлением?",
+        "Совершаю ли я зикр каждый день?",
+        "Какие грехи больше всего ослабляют моё сердце?",
+        "Что я могу изменить уже сегодня, чтобы стать ближе к Аллаху?"
+      ]
+    },
+    {
+      "id": "faith_strengthening_section_practice",
+      "type": "section",
+      "title": "Практика недели"
+    },
+    {
+      "id": "faith_strengthening_practice",
+      "type": "practice",
+      "title": "Практика недели",
+      "text": "Каждый день:",
+      "items": [
+        "Прочитайте хотя бы несколько аятов Корана с переводом и размышлением над их смыслом.",
+        "Выделите время для ежедневного зикра и искреннего дуа с просьбой укрепить ваш иман.",
+        "Каждый вечер записывайте в приложении одно дело, которое укрепило вашу веру сегодня, и одну привычку, от которой вы решили отказаться ради довольства Аллаха."
+      ]
+    },
+    {
+      "id": "faith_strengthening_section_summary",
+      "type": "section",
+      "title": "Краткий итог"
+    },
+    {
+      "id": "faith_strengthening_summary",
+      "type": "summary",
+      "title": "Краткий итог",
+      "text": "Запомните главное:",
+      "items": [
+        "Иман увеличивается благодаря повиновению Аллаху и уменьшается из-за грехов.",
+        "Чтение Корана, зикр, намаз, знания, покаяние и добрые дела являются важнейшими средствами укрепления веры.",
+        "Грехи, беспечность, любовь к мирскому и плохое окружение ослабляют сердце.",
+        "Даже Посланник Аллаха ﷺ постоянно просил Аллаха укрепить его сердце.",
+        "Забота об имане должна быть ежедневной обязанностью каждого мусульманина.",
+        "Чем чаще человек обращается к Аллаху, читает Коран, совершает благие дела, очищает своё сердце от грехов и постоянно работает над собой, тем крепче становится его иман, искреннее поклонение, чище сердце и ближе он становится к милости и довольству Всевышнего Аллаха."
+      ]
+    }
+  ]
+}

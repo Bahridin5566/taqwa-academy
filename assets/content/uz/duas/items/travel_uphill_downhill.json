@@ -1,0 +1,20 @@
+{
+  "id": "travel_uphill_downhill",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "اللَّهُ أَكْبَرُ",
+      "transliteration": "Allahu Akbar.",
+      "translation": "Alloh Buyukdir.",
+      "source": "Hadis, al-Buxoriy",
+      "notes": "Safarda balandlikka ko‘tarilganda aytiladi."
+    },
+    {
+      "arabic": "سُبْحَانَ اللَّهِ",
+      "transliteration": "Subhanallah.",
+      "translation": "Alloh barcha nuqsonlardan pokdir.",
+      "source": "Hadis, al-Buxoriy",
+      "notes": "Safarda balandlikdan tushganda aytiladi."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_sadaqah",
+  "title": "Sadaqa va yashirin xayriya",
+  "subtitle": "Sadaqa zakotdan kengroq bo‘lib, ixtiyoriy moddiy yordam va ko‘plab yaxshiliklarni qamrab oladi. Alloh oshkora ehsonni yaxshi, kambag‘alga yashirin berishni esa yaxshiroq deb bayon qildi (Baqara, 2:271).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_sadaqah_1",
+      "type": "introduction",
+      "text": "Sadaqa zakotdan kengroq bo‘lib, ixtiyoriy moddiy yordam va ko‘plab yaxshiliklarni qamrab oladi. Alloh oshkora ehsonni yaxshi, kambag‘alga yashirin berishni esa yaxshiroq deb bayon qildi (Baqara, 2:271)."
+    },
+    {
+      "id": "worship_sadaqah_2",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ sadaqasini juda yashirgan insonni Qiyomat kuni soyalanadiganlar orasida zikr qilganlar (Sahih al-Buxoriy, №1423; Sahih Muslim, №1031). Yordam oluvchining qadrini tushirmasin va zararli ishni moliyalashtirmasin."
+    }
+  ]
+}

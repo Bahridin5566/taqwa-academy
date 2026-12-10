@@ -1,0 +1,252 @@
+{
+  "lessonId": "topic_life_procrastination",
+  "title": "Overcoming Procrastination",
+  "subtitle": "The ability to fulfill responsibilities on time helps strengthen self-discipline, preserve people's trust, reduce disorder in life, and make better use of time.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_procrastination_1",
+      "type": "section",
+      "title": "Overcoming Procrastination"
+    },
+    {
+      "id": "life_procrastination_2",
+      "type": "mainText",
+      "text": "Postponing important tasks without a valid reason gradually deprives a person of benefit, leads to neglected responsibilities, and increases inner anxiety. Islam calls people to use their time wisely and not delay good deeds when they have the opportunity to do them. At the same time, it is important to distinguish laziness and unjustified procrastination from necessary rest, illness, fatigue, or genuine life limitations."
+    },
+    {
+      "id": "life_procrastination_3",
+      "type": "mainText",
+      "text": "Problems begin when a person constantly tells themselves, \"I'll do it later,\" postpones worship, work, study, or caring for their family, then feels guilty and continues delaying even further."
+    },
+    {
+      "id": "life_procrastination_4",
+      "type": "mainText",
+      "text": "The solution is to begin with manageable steps, complete obligatory duties first, avoid waiting for perfect conditions, and seek Allah's help."
+    },
+    {
+      "id": "life_procrastination_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_procrastination_6",
+      "type": "introduction",
+      "text": "The ability to fulfill responsibilities on time helps strengthen self-discipline, preserve people's trust, reduce disorder in life, and make better use of time."
+    },
+    {
+      "id": "life_procrastination_7",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_procrastination_8",
+      "type": "mainText",
+      "text": "A believer does not delay good deeds without a valid reason, but neither does he demand the impossible from himself. He strives to do what he is able to do today, relying on Allah's help."
+    },
+    {
+      "id": "life_procrastination_9",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_procrastination_10",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Then, when you have finished one task, devote yourself diligently to the next. And turn your longing to your Lord.\"\nSurah Ash-Sharh, 94:7–8.",
+      "_closed": true
+    },
+    {
+      "id": "life_procrastination_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Race toward forgiveness from your Lord...\"\nSurah Al-Hadid, 57:21.",
+      "_closed": true
+    },
+    {
+      "id": "life_procrastination_12",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...So compete with one another in good deeds.\"\nSurah Al-Baqarah, 2:148.",
+      "_closed": true
+    },
+    {
+      "id": "life_procrastination_13",
+      "type": "mainText",
+      "text": "These verses encourage believers not to delay good deeds, to make use of opportunities, and not to postpone beneficial actions without a valid reason."
+    },
+    {
+      "id": "life_procrastination_14",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_procrastination_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"Strive for what benefits you, seek Allah's help, and do not give up.\"\nSahih Muslim (2664).",
+      "_closed": true
+    },
+    {
+      "id": "life_procrastination_16",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Ibn Abbas رضي الله عنهما that the Prophet ﷺ said:\n\"There are two blessings that many people waste: health and free time.\"\nSahih al-Bukhari (6412).",
+      "_closed": true
+    },
+    {
+      "id": "life_procrastination_17",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_procrastination_18",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ were eager to make immediate use of opportunities for worship and good deeds whenever they arose, knowing that life and time are limited."
+    },
+    {
+      "id": "life_procrastination_19",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_procrastination_20",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith, \"Strive for what benefits you...,\" explained the necessity of making use of beneficial means, exerting sincere effort, and placing one's trust in Allah. See: Sharh Sahih Muslim, commentary on Hadith no. 2664."
+    },
+    {
+      "id": "life_procrastination_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, explaining the hadith about health and free time, noted that many people only come to appreciate these blessings after they have lost them. See: Fath al-Bari, commentary on Hadith no. 6412."
+    },
+    {
+      "id": "life_procrastination_22",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_procrastination_23",
+      "type": "mainText",
+      "text": "Not every postponed task is a sign of laziness. Sometimes a person genuinely needs rest, medical treatment, recovery, or the assistance of others. However, if postponing tasks becomes a habitual pattern without a valid reason, it is beneficial to begin with one small, achievable action and then continue gradually."
+    },
+    {
+      "id": "life_procrastination_24",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_procrastination_25",
+      "type": "mainText",
+      "text": "A student begins preparing for an exam with just twenty minutes instead of making endless promises to start tomorrow. An employee responds to an important email immediately rather than leaving it unanswered for several days. A parent makes time for their child today instead of waiting until \"life becomes less busy.\" After recovering from illness, a person gradually returns to their responsibilities without demanding the impossible from themselves."
+    },
+    {
+      "id": "life_procrastination_26",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_procrastination_27",
+      "type": "commonMistake",
+      "text": "Constantly postponing important tasks."
+    },
+    {
+      "id": "life_procrastination_28",
+      "type": "commonMistake",
+      "text": "Waiting for perfect conditions."
+    },
+    {
+      "id": "life_procrastination_29",
+      "type": "commonMistake",
+      "text": "Confusing necessary rest with laziness."
+    },
+    {
+      "id": "life_procrastination_30",
+      "type": "commonMistake",
+      "text": "Putting yourself down instead of making calm, steady improvements."
+    },
+    {
+      "id": "life_procrastination_31",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_procrastination_32",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": []
+    },
+    {
+      "id": "life_procrastination_33",
+      "type": "section",
+      "title": "Which important tasks am I postponing without a valid reason?"
+    },
+    {
+      "id": "life_procrastination_34",
+      "type": "section",
+      "title": "What can I accomplish today?"
+    },
+    {
+      "id": "life_procrastination_35",
+      "type": "mainText",
+      "text": "Can I distinguish between laziness, illness, and genuine limitations?"
+    },
+    {
+      "id": "life_procrastination_36",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_procrastination_37",
+      "type": "mainText",
+      "text": "✔ Begin each day with one small beneficial task."
+    },
+    {
+      "id": "life_procrastination_38",
+      "type": "mainText",
+      "text": "✔ Complete your obligatory responsibilities before secondary ones."
+    },
+    {
+      "id": "life_procrastination_39",
+      "type": "mainText",
+      "text": "✔ If you are tired or ill, recover through permissible means, then return to your responsibilities gradually."
+    },
+    {
+      "id": "life_procrastination_40",
+      "type": "mainText",
+      "text": "✔ Every evening, thank Allah for what you were able to accomplish and calmly plan the following day."
+    },
+    {
+      "id": "life_procrastination_41",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_procrastination_42",
+      "type": "mainText",
+      "text": "Overcoming procrastination is not about striving for perfection but about using time more responsibly. A believer does not excuse laziness, nor does he fall into self-contempt. He takes manageable steps, seeks Allah's help, evaluates his abilities wisely, and strives to fulfill his responsibilities and perform good deeds without unnecessary delay."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_worship_udhiyah",
+  "type": "topic",
+  "area": "worship",
+  "title": "Курбан и смысл жертвоприношения",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 29,
+  "contentFile": "worship_udhiyah",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

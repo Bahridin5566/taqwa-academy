@@ -1,0 +1,231 @@
+{
+  "lessonId": "topic_life_public_cleanliness",
+  "title": "Cleanliness of Public Places",
+  "subtitle": "Clean public places make life safer and more comfortable, strengthen mutual respect, and help maintain order in society.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_public_cleanliness_1",
+      "type": "section",
+      "title": "Cleanliness of Public Places"
+    },
+    {
+      "id": "life_public_cleanliness_2",
+      "type": "mainText",
+      "text": "Some people believe that keeping public places clean is the responsibility of municipal services rather than of every individual. Others keep their homes clean but leave litter in the streets, damage public property, or fail to consider the inconvenience they cause others. Islam teaches that caring for cleanliness and removing harm are expressions of faith and respect for people."
+    },
+    {
+      "id": "life_public_cleanliness_3",
+      "type": "mainText",
+      "text": "The solution is to refrain from littering, avoid damaging public property, respect mosques, parks, apartment entrances, public transportation, and other shared places, and, whenever possible, remove anything that may cause harm to people."
+    },
+    {
+      "id": "life_public_cleanliness_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_public_cleanliness_5",
+      "type": "introduction",
+      "text": "Clean public places make life safer and more comfortable, strengthen mutual respect, and help maintain order in society."
+    },
+    {
+      "id": "life_public_cleanliness_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_public_cleanliness_7",
+      "type": "mainText",
+      "text": "A believer cares for the cleanliness of shared places, does not harm others, and treats public property with care."
+    },
+    {
+      "id": "life_public_cleanliness_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_public_cleanliness_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"...And do not spread corruption on the earth after it has been set right.\"\nSurah Al-A'raf, 7:56.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_cleanliness_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...Cooperate with one another in righteousness and piety, and do not cooperate in sin and aggression.\"\nSurah Al-Ma'idah, 5:2.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_cleanliness_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Indeed, Allah loves those who constantly repent and loves those who purify themselves.\"\nSurah Al-Baqarah, 2:222.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_cleanliness_12",
+      "type": "mainText",
+      "text": "These verses encourage maintaining order, cooperating in good deeds, and preserving cleanliness."
+    },
+    {
+      "id": "life_public_cleanliness_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_public_cleanliness_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"Faith has more than seventy branches... and removing something harmful from the road is one of the branches of faith.\"\nSahih al-Bukhari (9); Sahih Muslim (35).",
+      "_closed": true
+    },
+    {
+      "id": "life_public_cleanliness_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Dharr رضي الله عنه that the Messenger of Allah ﷺ said:\n\"The deeds of my nation were shown to me... and I saw that removing something harmful from the road is among the good deeds.\"\nSahih Muslim (553).",
+      "_closed": true
+    },
+    {
+      "id": "life_public_cleanliness_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_public_cleanliness_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that respect for people is shown not only through words but also through caring for shared places. They strove not to inconvenience others, maintained cleanliness, and regarded this as part of noble character."
+    },
+    {
+      "id": "life_public_cleanliness_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_public_cleanliness_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained that removing harm from the road is among the virtuous deeds for which a person receives reward. Ibn Hajar al-Asqalani noted that the concept of harm includes everything that causes inconvenience or danger to people. See: Sharh Sahih Muslim, commentary on Hadiths no. 35 and no. 553; Fath al-Bari, commentary on Hadith no. 9."
+    },
+    {
+      "id": "life_public_cleanliness_20",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_public_cleanliness_21",
+      "type": "mainText",
+      "text": "Keeping public places clean begins with simple actions: do not litter, do not damage property, maintain order in mosques, parks, apartment entrances, public transportation, and other shared places, and, whenever possible, remove anything that may cause harm to people."
+    },
+    {
+      "id": "life_public_cleanliness_22",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_public_cleanliness_23",
+      "type": "mainText",
+      "text": "A person removes an object from the road that could cause an injury. A family cleans up all of its litter after spending time outdoors. A visitor to the mosque treats its property with care. A passenger does not leave litter on public transportation and looks after shared property."
+    },
+    {
+      "id": "life_public_cleanliness_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_public_cleanliness_25",
+      "type": "commonMistake",
+      "text": "Littering in public places."
+    },
+    {
+      "id": "life_public_cleanliness_26",
+      "type": "commonMistake",
+      "text": "Damaging or carelessly using public property."
+    },
+    {
+      "id": "life_public_cleanliness_27",
+      "type": "commonMistake",
+      "text": "Thinking that maintaining cleanliness is someone else's responsibility."
+    },
+    {
+      "id": "life_public_cleanliness_28",
+      "type": "commonMistake",
+      "text": "Creating inconvenience or danger for others."
+    },
+    {
+      "id": "life_public_cleanliness_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_public_cleanliness_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I leave places clean after I have been there?",
+        "Do I treat public property with care?",
+        "Do I try to remove harm when I can do so safely?"
+      ]
+    },
+    {
+      "id": "life_public_cleanliness_31",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_public_cleanliness_32",
+      "type": "mainText",
+      "text": "✔ Remove litter or eliminate a safe obstacle in a shared public place."
+    },
+    {
+      "id": "life_public_cleanliness_33",
+      "type": "mainText",
+      "text": "✔ Pay attention to cleanliness in the mosque, apartment entrance, park, or public transportation."
+    },
+    {
+      "id": "life_public_cleanliness_34",
+      "type": "mainText",
+      "text": "✔ Remind your family and friends, with kind words, of the importance of treating public property with care."
+    },
+    {
+      "id": "life_public_cleanliness_35",
+      "type": "mainText",
+      "text": "✔ Do not leave litter behind in any public place."
+    },
+    {
+      "id": "life_public_cleanliness_36",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_public_cleanliness_37",
+      "type": "mainText",
+      "text": "Islam teaches respect for people through caring for cleanliness and order. A believer does not litter, does not damage public property, respects shared places, removes harm from the road whenever possible, and strives to make the environment cleaner, safer, and more comfortable for everyone."
+    }
+  ]
+}

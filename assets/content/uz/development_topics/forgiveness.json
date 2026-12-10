@@ -1,0 +1,485 @@
+{
+  "lessonId": "topic_character_forgiveness",
+  "title": "Kechirimlilik",
+  "subtitle": "Kechirimlilik — Allohning roziligi uchun shaxsiy intiqomdan voz kechish va qalbdan nafratni tozalashdir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Nur 24:22; Ash-Shura 42:40; Al-A'raf 7:199",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Muslim 2588; Al-Bukhari 3560, 6038; Muslim 2327, 2309",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "forgiveness_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "forgiveness_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "forgiveness_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri yillar davomida xafagarchilikni qalbida saqlaydi."
+    },
+    {
+      "id": "forgiveness_why_3",
+      "type": "introduction",
+      "text": "U o‘ziga qilingan yomonliklarni doimo eslaydi, odamlarni kechira olmaydi va qasos olishni orzu qiladi."
+    },
+    {
+      "id": "forgiveness_why_4",
+      "type": "introduction",
+      "text": "Natijada uning qalbi g‘azab, g‘am va nafrat bilan to‘lib boradi."
+    },
+    {
+      "id": "forgiveness_why_5",
+      "type": "introduction",
+      "text": "Ikkinchi kishi ham adolatsizlik va og‘riqqa duch keladi."
+    },
+    {
+      "id": "forgiveness_why_6",
+      "type": "introduction",
+      "text": "Ammo u Allohning roziligi uchun kechirishga harakat qiladi."
+    },
+    {
+      "id": "forgiveness_why_7",
+      "type": "introduction",
+      "text": "U yomonlikni oqlamaydi, lekin qalbini nafratdan ozod qiladi va oxirgi hukmni Allohga topshiradi."
+    },
+    {
+      "id": "forgiveness_why_8",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "forgiveness_why_9",
+      "type": "introduction",
+      "text": "Alloh qaysi birini yaxshi ko‘radi?"
+    },
+    {
+      "id": "forgiveness_why_10",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "forgiveness_why_11",
+      "type": "introduction",
+      "text": "Aynan kechirimlilik (afv) mo‘minning eng go‘zal fazilatlaridan biridir."
+    },
+    {
+      "id": "forgiveness_why_12",
+      "type": "introduction",
+      "text": "U qalbni poklaydi, odamlar o‘rtasidagi munosabatlarni mustahkamlaydi va insonga ichki xotirjamlik beradi."
+    },
+    {
+      "id": "forgiveness_why_13",
+      "type": "introduction",
+      "text": "Kechirimlilik zaiflik yoki adolatsizlikka rozi bo‘lish degani emas."
+    },
+    {
+      "id": "forgiveness_why_14",
+      "type": "introduction",
+      "text": "Haqiqiy kechirimlilik — bu Allohning roziligi uchun shaxsiy qasosdan ixtiyoriy ravishda voz kechishdir, agar bu yaxshilikka olib kelsa va yangi adolatsizlikka sabab bo‘lmasa."
+    },
+    {
+      "id": "forgiveness_why_15",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar oliyjanob va kechirimli bo‘lganlar."
+    },
+    {
+      "id": "forgiveness_why_16",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yorqin namoyon bo‘lgan."
+    },
+    {
+      "id": "forgiveness_why_17",
+      "type": "introduction",
+      "text": "Ko‘p haqoratlar, zulmlar va ozorlarga qaramay, u zot ko‘p marta dushmanlarini kechirganlar, ularning isloh bo‘lishini va hidoyat topishini istaganlar."
+    },
+    {
+      "id": "forgiveness_why_18",
+      "type": "introduction",
+      "text": "Shuning uchun Islom mo‘minning qalbi nafrat va qasos istagi bilan to‘lmasligi kerakligini o‘rgatadi."
+    },
+    {
+      "id": "forgiveness_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda kechirimlilik nimani anglatishini;",
+        "nima uchun Alloh kechiradigan insonlarni sevishini;",
+        "kechirimlilik bilan zaiflik o‘rtasidagi farqni;",
+        "qachon kechirish jazolashdan afzal ekanini;",
+        "qanday qilib samimiy kechirish fazilatini rivojlantirishni."
+      ]
+    },
+    {
+      "id": "forgiveness_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "forgiveness_main_1",
+      "type": "mainText",
+      "text": "Kechirimlilik (afv) — bu insonning Allohning roziligi uchun shaxsiy xafagarchilik va qasos olish istagidan ixtiyoriy ravishda voz kechishi, qalbini nafratdan poklashi va yaxshilik bo‘lgan joyda rahm-shafqat ko‘rsatishidir. Kechirimlilik kuchli iymon, oliyjanob axloq va Allohning adolatiga tavakkal qilishning belgisidir."
+    },
+    {
+      "id": "forgiveness_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "forgiveness_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ular kechirsinlar va bag‘rikeng bo‘lsinlar. Axir sizlar Alloh sizlarni mag‘firat qilishini istamaysizlarmi? Alloh Mag‘firatli va Mehribondir.\"\n\"An-Nur\" surasi, 24:22."
+    },
+    {
+      "id": "forgiveness_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAllohning mag‘firatini umid qilish bizni boshqalarni ham kechirishga undashi kerak. Kim Alloh uchun kechirsa, Uning mag‘firatidan umid qiladi."
+    },
+    {
+      "id": "forgiveness_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Yomonlikning jazosi o‘ziga o‘xshash yomonlikdir. Ammo kim kechirsa va yarashsa, uning mukofoti Allohning huzuridadir.\"\n\"Ash-Shuro\" surasi, 42:40."
+    },
+    {
+      "id": "forgiveness_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nIslom insonning adolat talab qilish huquqini tan oladi. Ammo kechirish va yarashish, agar ular haqiqatan ham yaxshilikka olib kelsa, yanada afzal bo‘lib, Alloh huzurida ulkan mukofotga sabab bo‘ladi."
+    },
+    {
+      "id": "forgiveness_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Kechirimli bo‘l, yaxshilikka buyur va johillardan yuz o‘gir.\"\n\"Al-A'rof\" surasi, 7:199."
+    },
+    {
+      "id": "forgiveness_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMo‘min har bir qo‘pollikka qo‘pollik bilan javob bermasligi kerak. Bag‘rikenglik, yaxshilik va behuda tortishuvlardan chetlashish oliyjanob axloq belgilaridir."
+    },
+    {
+      "id": "forgiveness_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "forgiveness_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Sadaqa molni kamaytirmaydi. Alloh kechiradigan bandasining faqat izzatini ziyoda qiladi. Kim Alloh uchun kamtarlik qilsa, Alloh uni yuksaltiradi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №2588."
+    },
+    {
+      "id": "forgiveness_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nKo‘pchilik kechirish insonni xor qiladi deb o‘ylaydi. Aslida esa Alloh O‘zi uchun kechirgan kishining martabasi va izzatini oshirishni va'da qilgan."
+    },
+    {
+      "id": "forgiveness_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Oisha رضي الله عنها rivoyat qiladilar:\nU kishi aytdilar:\n\"Rasululloh ﷺ hech qachon o‘z shaxslari uchun qasos olmaganlar. Faqat Allohning harom qilgan chegaralari buzilganidagina ularni himoya qilganlar.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №3560.\nImom Muslim, \"Sahih\", Hadis №2327."
+    },
+    {
+      "id": "forgiveness_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nRasululloh ﷺ shaxsiy xafagarchilik asosida ish tutmaganlar. O‘zlariga qilingan ozorlarni kechirganlar, ammo dinni va Alloh belgilagan chegaralarni qat'iyat bilan himoya qilganlar. Bu bizga shaxsiy xafagarchilik bilan haqiqat va adolatni himoya qilish masalalarini bir-biridan ajratishni o‘rgatadi."
+    },
+    {
+      "id": "forgiveness_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "forgiveness_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Umar رضي الله عنهما aytganlar:\n\"Odamlarning eng yaxshisi — jazolashga qodir bo‘la turib, boshqalardan oldin kechiradigan kishidir.\"\nManba:\nBu ma'no sahobalarning nasihatlariga asoslangan Islom axloqi va nafs tarbiyasi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "forgiveness_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar haqiqiy kechirim inson jazolash imkoniyatiga ega bo‘lsa ham, Allohning roziligi uchun qasosdan voz kechganida namoyon bo‘lishini yaxshi tushunganlar. Ana shunday kechirim zaiflik emas, balki kuch belgisidir."
+    },
+    {
+      "id": "forgiveness_companion_2",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Molik رضي الله عنه rivoyat qiladilar:\nU kishi aytdilar:\n\"Men Rasululloh ﷺga o‘n yil xizmat qildim. U zot menga biror marta ham: 'Nega bunday qilding?' yoki: 'Nega bunday qilmading?' demaganlar.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №6038.\nImom Muslim, \"Sahih\", Hadis №2309."
+    },
+    {
+      "id": "forgiveness_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nRasululloh ﷺ odamlarga oliyjanoblik, sabr va kechirim bilan muomala qilganlar. U zotning go‘zal muomalalari odamlarni qattiqqo‘llik va doimiy tanbehlardan ko‘ra kuchliroq tarbiyalagan."
+    },
+    {
+      "id": "forgiveness_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "forgiveness_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "forgiveness_scholars_2",
+      "type": "quote",
+      "text": "\"Kechirim faqat islohotga olib keladigan va yangi adolatsizlikka sabab bo‘lmaydigan holatda maqtovga loyiqdir.\""
+    },
+    {
+      "id": "forgiveness_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* (kechirim va go‘zal axloq haqidagi hadislarga yozilgan sharh)."
+    },
+    {
+      "id": "forgiveness_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar Islom oqilona kechirimga chaqirishini ko‘rsatadi."
+    },
+    {
+      "id": "forgiveness_scholars_5",
+      "type": "mainText",
+      "text": "Kechirim yomonlikni rag‘batlantirmasligi va boshqalarning qonuniy huquqlarini poymol qilmasligi kerak."
+    },
+    {
+      "id": "forgiveness_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "forgiveness_scholars_7",
+      "type": "quote",
+      "text": "\"Kim Alloh uchun kechirsa, boshqasini ozod qilishdan oldin o‘z qalbini ozod qiladi.\""
+    },
+    {
+      "id": "forgiveness_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalbni poklash va qalb kasalliklari haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "forgiveness_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar nafrat va adovat, avvalo, insonning o‘ziga zarar yetkazishini eslatadi."
+    },
+    {
+      "id": "forgiveness_scholars_10",
+      "type": "mainText",
+      "text": "Kechirim esa qalbni poklaydi va unga xotirjamlik baxsh etadi."
+    },
+    {
+      "id": "forgiveness_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "forgiveness_simple_1",
+      "type": "mainText",
+      "text": "Kechirimlilik (al-'afw, العفو) — bu Allohning roziligi uchun shaxsiy qasosdan voz kechish va qalbni xafagarchilik hamda nafratdan ozod qilishdir."
+    },
+    {
+      "id": "forgiveness_simple_2",
+      "type": "mainText",
+      "text": "Kechirimli inson:"
+    },
+    {
+      "id": "forgiveness_simple_3",
+      "type": "mainText",
+      "text": "har bir xafagarchilik uchun qasos olishni istamaydi;"
+    },
+    {
+      "id": "forgiveness_simple_4",
+      "type": "mainText",
+      "text": "qalbida nafratni saqlamaydi;"
+    },
+    {
+      "id": "forgiveness_simple_5",
+      "type": "mainText",
+      "text": "boshqalarning isloh bo‘lishini xohlaydi;"
+    },
+    {
+      "id": "forgiveness_simple_6",
+      "type": "mainText",
+      "text": "g‘azabini jilovlay oladi;"
+    },
+    {
+      "id": "forgiveness_simple_7",
+      "type": "mainText",
+      "text": "oxirgi hukmni Allohga topshiradi;"
+    },
+    {
+      "id": "forgiveness_simple_8",
+      "type": "mainText",
+      "text": "agar bu adolatsizlikka olib kelmasa, tinchlik va yaxshi munosabatlarni saqlashga intiladi."
+    },
+    {
+      "id": "forgiveness_simple_9",
+      "type": "mainText",
+      "text": "Kechirimlilik adolatdan voz kechish degani emas."
+    },
+    {
+      "id": "forgiveness_simple_10",
+      "type": "mainText",
+      "text": "Ba'zan adolatni tiklash zarur bo‘ladi."
+    },
+    {
+      "id": "forgiveness_simple_11",
+      "type": "mainText",
+      "text": "Ammo bunday holatlarda ham Islom zulm, haddan oshish va yomon niyatdan qaytaradi."
+    },
+    {
+      "id": "forgiveness_simple_12",
+      "type": "mainText",
+      "text": "Haqiqiy kechirimlilik insonning o‘zi ham Allohning kechirimiga muhtoj ekanini anglashidan tug‘iladi."
+    },
+    {
+      "id": "forgiveness_simple_13",
+      "type": "mainText",
+      "text": "Tasavvur qiling, bir inson yelkasida og‘ir toshlar solingan qopni ko‘tarib yuribdi."
+    },
+    {
+      "id": "forgiveness_simple_14",
+      "type": "mainText",
+      "text": "Har bir qadam tashlagan sayin unga yanada og‘irlashadi."
+    },
+    {
+      "id": "forgiveness_simple_15",
+      "type": "mainText",
+      "text": "Ammo qopni yerga qo‘yishi bilan darhol yengillikni his qiladi."
+    },
+    {
+      "id": "forgiveness_simple_16",
+      "type": "mainText",
+      "text": "Xafagarchilik va adovat ham xuddi shunday."
+    },
+    {
+      "id": "forgiveness_simple_17",
+      "type": "mainText",
+      "text": "Inson ularni qalbida qancha uzoq saqlasa, hayoti shuncha og‘irlashadi."
+    },
+    {
+      "id": "forgiveness_simple_18",
+      "type": "mainText",
+      "text": "Kechirim o‘tmishni o‘zgartirmaydi."
+    },
+    {
+      "id": "forgiveness_simple_19",
+      "type": "mainText",
+      "text": "Ammo u insonni uzoq vaqt davomida ezib kelgan ichki yukdan ozod qiladi."
+    },
+    {
+      "id": "forgiveness_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "forgiveness_life_examples",
+      "type": "list",
+      "items": [
+        "Ammo qopni yerga qo‘yishi bilan darhol yengillikni his qiladi.",
+        "Inson ularni qalbida qancha uzoq saqlasa, hayoti shuncha og‘irlashadi.",
+        "Ammo u insonni uzoq vaqt davomida ezib kelgan ichki yukdan ozod qiladi."
+      ]
+    },
+    {
+      "id": "forgiveness_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "forgiveness_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Kechirish — bu zaiflik.\" Yo‘q. Kechirish uchun qasos olishdan ko‘ra ko‘proq kuch kerak bo‘ladi. Shuning uchun Alloh O‘zi uchun kechirgan kishiga izzat va yuksak martaba va'da qilgan."
+    },
+    {
+      "id": "forgiveness_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Adolatsizlik davom etsa ham, doimo kechirish kerak.\" Yo‘q. Islom insonning adolat talab qilishi va o‘z huquqlarini himoya qilishiga ruxsat beradi. Kechirim faqat yaxshilikka olib keladigan va yomonlikning davom etishiga sabab bo‘lmaydigan holatda maqtovga loyiqdir."
+    },
+    {
+      "id": "forgiveness_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Agar kechirgan bo‘lsam, hammasini unutishim va yana o‘sha insonga to‘liq ishonishim kerak.\" Yo‘q. Kechirish va ishonch bir xil narsa emas. Insonni Alloh uchun kechirish mumkin, ammo uning xulqi o‘zgarmagan bo‘lsa, oqilona ehtiyotkorlikni saqlash ham to‘g‘ri bo‘ladi."
+    },
+    {
+      "id": "forgiveness_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Men kechira olmayman, chunki xafagarchiligim juda katta.\" Bu tabiiy tuyg‘u. Ammo mo‘min qalbini poklash uchun harakat qiladi, Allohdan yordam so‘raydi va o‘zi ham Allohning kechirimiga muhtoj ekanini unutmaydi."
+    },
+    {
+      "id": "forgiveness_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "forgiveness_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Shaxsiy xafagarchiliklar uchun odamlarni oson kechiramanmi?",
+        "Eski adovatlarni qalbimda saqlaymanmi?",
+        "Odamlarning isloh bo‘lishini xohlaymanmi yoki faqat jazolanishini istaymanmi?",
+        "Allohning roziligi uchun qasosdan voz kecha olamanmi?",
+        "O‘zim ham doimo Allohning mag‘firatiga muhtoj ekanimni eslaymanmi?"
+      ]
+    },
+    {
+      "id": "forgiveness_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "forgiveness_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Sizni xafa qilgan bir insonni eslang va Allohdan qalbingizni adovatdan poklashini hamda sizga O‘zi rozi bo‘ladigan yo‘lni tanlashni nasib etishini chin dildan so‘rang.",
+        "Agar kimdir sizga nisbatan xato qilsa, avval g‘azabingizni jilovlang, keyin esa o‘ylab ko‘ring: qaysi biri yaxshiroq — kechirishmi yoki adolat bilan, zulm va adovatsiz o‘z haqqingizni talab qilishmi.",
+        "Har kuni kechqurun ilovaga qasos olishdan voz kechganingiz, kimnidir kechirganingiz yoki hech bo‘lmaganda Allohning roziligi uchun qalbingizni adovatdan saqlab qolganingiz haqida bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "forgiveness_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "forgiveness_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Kechirimlilik — bu Allohning roziligi uchun shaxsiy qasosdan ixtiyoriy ravishda voz kechishdir.",
+        "U zaiflik emas, balki kuchli iymon va oliyjanob axloq belgisidir.",
+        "Islom kechirishni yaxshilikka olib keladigan va yangi adolatsizlikka sabab bo‘lmaydigan holatlarda tavsiya qiladi.",
+        "Kechirim, avvalo, kechirayotgan insonning qalbini poklaydi.",
+        "Rasululloh ﷺ insonlarning eng oliyjanoblari edilar. U zot shaxsiy xafagarchiliklarni kechirganlar, ammo din va adolatni himoya qilishda qat'iy bo‘lganlar.",
+        "Inson Alloh uchun qanchalik ko‘p kechirsa, uning qalbi shunchalik poklanadi, ruhi shunchalik xotirjam bo‘ladi va Allohning mag‘firati hamda rahmatidan umidi yanada ortadi."
+      ]
+    }
+  ]
+}

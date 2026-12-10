@@ -1,0 +1,14 @@
+{
+  "id": "newlywed_blessing",
+  "status": "available",
+  "source": "Abu Hurayra رضي الله عنه hadisi, at-Tirmiziy, № 1091; Abu Dovud va Ibn Majah; yaxshi va sahih",
+  "notes": "Kishini nikohi bilan tabriklaganda aytiladi. Bu duo faqat ko‘p farzand tilashga qaratilgan johiliyat davridagi tabrik o‘rniga kelgan.",
+  "entries": [
+    {
+      "arabic": "بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
+      "transliteration": "Barakallahu laka, wa baraka ‘alayka, wa jama‘a baynakuma fi khayr.",
+      "translation": "Alloh senga baraka bersin, ustingga barakasini yog‘dirsin va ikkovingizni yaxshilikda birlashtirsin."
+    }
+  ],
+  "repeat": 1
+}

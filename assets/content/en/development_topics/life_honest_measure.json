@@ -1,0 +1,495 @@
+{
+  "lessonId": "topic_life_honest_measure",
+  "title": "Honest Weights and Measures",
+  "subtitle": "Some people believe that a small discrepancy does not matter, especially if the buyer does not notice it. Others justify inaccuracy by saying, “Everyone does it,” or that the difference is insignificant.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_honest_measure_1",
+      "type": "section",
+      "title": "Honest Weights and Measures"
+    },
+    {
+      "id": "life_honest_measure_2",
+      "type": "mainText",
+      "text": "Trade cannot exist without trust. When a person buys a product, they expect to receive exactly the quantity, volume, weight, quality, and specifications for which they are paying. Therefore, the seller’s duty is not limited to avoiding deception in words; it also includes measuring, weighing, counting, and stating the product’s actual qualities honestly."
+    },
+    {
+      "id": "life_honest_measure_3",
+      "type": "mainText",
+      "text": "The problem arises when a seller deliberately reduces the weight, volume, or quantity of a product, uses inaccurate measuring instruments, conceals the product’s true specifications, or claims qualities that do not actually exist. In the modern world, this concerns more than kilograms and liters. It also applies to length, area, power, capacity, performance, composition, service life, included components, package contents, and other characteristics that influence the buyer’s decision."
+    },
+    {
+      "id": "life_honest_measure_4",
+      "type": "mainText",
+      "text": "Sometimes the violation is not obvious: the package appears full, but contains less product; an instrument shows an incorrect weight; product specifications are exaggerated in advertising; the actual scope of a service is less than what was promised; or the quantity of a product is stated inaccurately. All of this can violate the buyer’s rights."
+    },
+    {
+      "id": "life_honest_measure_5",
+      "type": "section",
+      "title": "Why It Is Important to Study This Topic"
+    },
+    {
+      "id": "life_honest_measure_6",
+      "type": "introduction",
+      "text": "Some people believe that a small discrepancy does not matter, especially if the buyer does not notice it. Others justify inaccuracy by saying, “Everyone does it,” or that the difference is insignificant."
+    },
+    {
+      "id": "life_honest_measure_7",
+      "type": "introduction",
+      "text": "However, Islam teaches respect for people’s property rights regardless of the amount involved. Trust in trade is built precisely on the assurance that the seller will not reduce what they are obliged to provide."
+    },
+    {
+      "id": "life_honest_measure_8",
+      "type": "introduction",
+      "text": "Dishonest weights and measures cause financial harm, destroy trust between people, lead to disputes, and may make one’s earnings unlawful or doubtful."
+    },
+    {
+      "id": "life_honest_measure_9",
+      "type": "introduction",
+      "text": "The solution is to use properly functioning measuring instruments, check their accuracy regularly, state the quantity and characteristics of the product honestly, correct discovered errors promptly, and never profit from another person’s lack of knowledge."
+    },
+    {
+      "id": "life_honest_measure_10",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "life_honest_measure_11",
+      "type": "mainText",
+      "text": "Every seller is obliged to give the buyer exactly what was promised and paid for."
+    },
+    {
+      "id": "life_honest_measure_12",
+      "type": "mainText",
+      "text": "This applies not only to weight and volume, but also to every measurable characteristic of a product or service: quantity, length, area, power, capacity, performance, composition, included components, service life, and other essential qualities."
+    },
+    {
+      "id": "life_honest_measure_13",
+      "type": "mainText",
+      "text": "It is unacceptable to deliberately reduce the quantity of a product, use defective or intentionally miscalibrated measuring instruments, exaggerate product specifications, or conceal the actual figures."
+    },
+    {
+      "id": "life_honest_measure_14",
+      "type": "mainText",
+      "text": "At the same time, an accidental technical error or defect that a person genuinely did not know about and could not reasonably have discovered does not, by itself, make that person a deceiver. However, once the problem is discovered, they are obliged to correct the error, tell the truth, and seek a fair solution."
+    },
+    {
+      "id": "life_honest_measure_15",
+      "type": "mainText",
+      "text": "The buyer is also obliged to act honestly. They must not substitute the product, alter measurement results, demand more than the quantity paid for, or exploit another person’s mistake for personal gain."
+    },
+    {
+      "id": "life_honest_measure_16",
+      "type": "mainText",
+      "text": "Thus, honest weights and measures protect the rights of both parties: the seller delivers exactly what was promised, and the buyer demands only what they are genuinely entitled to receive."
+    },
+    {
+      "id": "life_honest_measure_17",
+      "type": "section",
+      "title": "What the Qur’an Says"
+    },
+    {
+      "id": "life_honest_measure_18",
+      "type": "quranEvidence",
+      "text": "Allah said:\n“Give full measure and do not be among those who cause loss. Weigh with an accurate balance. Do not diminish what belongs to people, and do not spread corruption on earth by acting wickedly.”\nSurah Ash-Shu‘ara, 26:181–183.",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_measure_19",
+      "type": "mainText",
+      "text": "These verses establish a general principle of justice in trade. They prohibit diminishing people’s rights and require accuracy in measurement. This principle applies not only to weight and volume, but also to any characteristics of a product or service that form part of the transaction."
+    },
+    {
+      "id": "life_honest_measure_20",
+      "type": "quranEvidence",
+      "text": "Allah also said:\n“Woe to those who give less than due, who, when they take a measure from people, take in full, but when they measure or weigh for them, cause them loss.”\nSurah Al-Mutaffifin, 83:1–3.",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_measure_21",
+      "type": "mainText",
+      "text": "These verses condemn a double standard: a person demands that their own rights be fulfilled completely, while diminishing the rights of others. This applies to every case in which a buyer receives less than what they paid for, whether this concerns weight, volume, quantity, or other essential characteristics of the product."
+    },
+    {
+      "id": "life_honest_measure_22",
+      "type": "quranEvidence",
+      "text": "Allah also said:\n“O you who believe! Do not consume one another’s wealth unlawfully, but only through trade conducted by mutual consent.”\nSurah An-Nisa, 4:29.",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_measure_23",
+      "type": "mainText",
+      "text": "True mutual consent is possible only when both parties know exactly what the subject of the transaction is. If the seller deliberately reduces the quantity of the product or misrepresents its essential characteristics, such conduct contradicts the meaning of honest trade."
+    },
+    {
+      "id": "life_honest_measure_24",
+      "type": "section",
+      "title": "What the Authentic Sunnah Says"
+    },
+    {
+      "id": "life_honest_measure_25",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ passed by a heap of grain, put his hand inside it, and found moisture. He asked:\n“What is this, owner of the grain?”\nThe man replied:\n“It was affected by the rain, O Messenger of Allah.”\nHe then said:\n“Why did you not place it on top so that people could see it? Whoever deceives us is not one of us.”\nSahih Muslim (102).",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_measure_26",
+      "type": "mainText",
+      "text": "Although this hadith concerns a concealed defect in a product, its general meaning extends to every method of misleading a buyer, including dishonestly stating the quantity, weight, volume, or other essential characteristics of a product."
+    },
+    {
+      "id": "life_honest_measure_27",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ also said:\n“If the seller and the buyer are truthful and explain everything, their transaction will be blessed. But if they conceal and lie, the blessing of their transaction will be erased.”\nSahih al-Bukhari (2079); Sahih Muslim (1532).",
+      "_closed": true
+    },
+    {
+      "id": "life_honest_measure_28",
+      "type": "mainText",
+      "text": "This hadith connects the barakah of trade with two qualities: truthfulness and clear disclosure. Therefore, the seller is obliged to speak honestly not only about defects in the product, but also about all of its essential characteristics, including quantity, weight, volume, and other indicators that influence the buyer’s decision."
+    },
+    {
+      "id": "life_honest_measure_29",
+      "type": "mainText",
+      "text": "If an error in measurement occurred unintentionally and the seller genuinely did not know about it, it cannot automatically be regarded as deliberate deception. However, once the error is discovered, the seller is obliged to correct it, tell the truth, and seek a fair solution."
+    },
+    {
+      "id": "life_honest_measure_30",
+      "type": "mainText",
+      "text": "Complex questions concerning permissible measurement tolerances, technical standards, commercial contracts, the calibration and verification of measuring instruments, consumer protection, legislation, and property disputes require consultation with a trustworthy knowledgeable scholar and an appropriately qualified specialist."
+    },
+    {
+      "id": "life_honest_measure_31",
+      "type": "section",
+      "title": "How the Companions Understood This"
+    },
+    {
+      "id": "life_honest_measure_32",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that justice in trade is impossible without complete honesty in measuring and weighing. They knew that reducing what rightfully belongs to people is an act of injustice, even if the buyer does not notice it immediately."
+    },
+    {
+      "id": "life_honest_measure_33",
+      "type": "mainText",
+      "text": "Hakim ibn Hizam رضي الله عنه narrated that the Messenger of Allah ﷺ said:"
+    },
+    {
+      "id": "life_honest_measure_34",
+      "type": "mainText",
+      "text": "“If the seller and the buyer are truthful and explain everything, their transaction will be blessed. But if they conceal and lie, the blessing of their transaction will be erased.”"
+    },
+    {
+      "id": "life_honest_measure_35",
+      "type": "mainText",
+      "text": "Sahih al-Bukhari (2079); Sahih Muslim (1532)."
+    },
+    {
+      "id": "life_honest_measure_36",
+      "type": "mainText",
+      "text": "The Companions understood that truthfulness includes not only one's words but also the honest fulfillment of the transaction itself. If a person is promised a specific weight, volume, quantity, or other essential characteristics of a product, they must receive exactly that."
+    },
+    {
+      "id": "life_honest_measure_37",
+      "type": "mainText",
+      "text": "Abu Hurayrah رضي الله عنه also narrated that when the Messenger of Allah ﷺ discovered damp grain hidden inside a heap, he said:"
+    },
+    {
+      "id": "life_honest_measure_38",
+      "type": "mainText",
+      "text": "“Why did you not place it on top so that people could see it? Whoever deceives us is not one of us.”"
+    },
+    {
+      "id": "life_honest_measure_39",
+      "type": "mainText",
+      "text": "Sahih Muslim (102)."
+    },
+    {
+      "id": "life_honest_measure_40",
+      "type": "mainText",
+      "text": "This hadith shows that a buyer must not be misled by the outward appearance of a product, its hidden qualities, or false information regarding its quantity, quality, or other essential characteristics."
+    },
+    {
+      "id": "life_honest_measure_41",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "life_honest_measure_42",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith, “Whoever deceives us is not one of us,” wrote that it is a severe warning against every form of deception in dealings among Muslims and indicates the prohibition of fraud, concealing defects, and other methods of misleading people. See: Sharh Sahih Muslim, commentary on Hadiths no. 101–102."
+    },
+    {
+      "id": "life_honest_measure_43",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, explaining the hadith about the truthfulness of the seller and the buyer, noted that the blessing of a transaction is connected to honesty and the clear disclosure of known circumstances that affect it. See: Fath al-Bari, commentary on Hadith no. 2079."
+    },
+    {
+      "id": "life_honest_measure_44",
+      "type": "mainText",
+      "text": "From this, it follows that the seller is obliged to fulfill the terms of the transaction honestly and not diminish the buyer's rights in weight, volume, quantity, or any other characteristics of the product. If an error occurred unintentionally, it should be corrected honestly and fairly once it is discovered."
+    },
+    {
+      "id": "life_honest_measure_45",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "life_honest_measure_46",
+      "type": "mainText",
+      "text": "Imagine two sellers."
+    },
+    {
+      "id": "life_honest_measure_47",
+      "type": "mainText",
+      "text": "Both sell the same product."
+    },
+    {
+      "id": "life_honest_measure_48",
+      "type": "mainText",
+      "text": "The first deliberately adjusts the scales so that the buyer receives slightly less than the quantity paid for, hoping that no one will notice."
+    },
+    {
+      "id": "life_honest_measure_49",
+      "type": "mainText",
+      "text": "The second uses properly functioning equipment and checks its accuracy regularly. Later, it becomes clear that the measuring instrument unexpectedly failed. The seller immediately stops using it, informs customers about the problem, and strives to correct the consequences."
+    },
+    {
+      "id": "life_honest_measure_50",
+      "type": "mainText",
+      "text": "Outwardly, both situations may result in the buyer receiving an incorrect quantity of the product."
+    },
+    {
+      "id": "life_honest_measure_51",
+      "type": "mainText",
+      "text": "However, before Allah there is a fundamental difference between them."
+    },
+    {
+      "id": "life_honest_measure_52",
+      "type": "mainText",
+      "text": "In the first case, the person knowingly violated another person's rights."
+    },
+    {
+      "id": "life_honest_measure_53",
+      "type": "mainText",
+      "text": "In the second case, the error occurred without any intention to deceive. Once it is discovered, honesty requires correcting the situation rather than concealing the problem."
+    },
+    {
+      "id": "life_honest_measure_54",
+      "type": "mainText",
+      "text": "Therefore, Islam evaluates not only the outcome itself, but also a person's intention, knowledge, and subsequent response to the discovered error."
+    },
+    {
+      "id": "life_honest_measure_55",
+      "type": "section",
+      "title": "Real-Life Examples"
+    },
+    {
+      "id": "life_honest_measure_56",
+      "type": "mainText",
+      "text": "A vegetable seller regularly checks the accuracy of the scales and immediately fixes any defect that is discovered."
+    },
+    {
+      "id": "life_honest_measure_57",
+      "type": "mainText",
+      "text": "A store honestly states the actual weight of the package instead of rounding it in its own favor."
+    },
+    {
+      "id": "life_honest_measure_58",
+      "type": "mainText",
+      "text": "A manufacturer accurately reports the true battery capacity, device performance, and other technical specifications without artificially exaggerating them."
+    },
+    {
+      "id": "life_honest_measure_59",
+      "type": "mainText",
+      "text": "An online store lists the actual contents of the package and does not use photographs that create the impression that items are included when they are not."
+    },
+    {
+      "id": "life_honest_measure_60",
+      "type": "mainText",
+      "text": "A service provider informs customers in advance about the actual scope of work, completion time, and existing limitations, without promising what cannot be delivered."
+    },
+    {
+      "id": "life_honest_measure_61",
+      "type": "mainText",
+      "text": "The buyer also acts honestly: they do not attempt to alter measurement results, demand more than the quantity paid for, or exploit an obvious mistake made by the seller for personal gain."
+    },
+    {
+      "id": "life_honest_measure_62",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "life_honest_measure_63",
+      "type": "commonMistake",
+      "text": "Believing it is acceptable to reduce the weight, volume, or quantity of a product slightly if the buyer does not notice."
+    },
+    {
+      "id": "life_honest_measure_64",
+      "type": "commonMistake",
+      "text": "Intentionally using inaccurate or defective measuring instruments."
+    },
+    {
+      "id": "life_honest_measure_65",
+      "type": "commonMistake",
+      "text": "Exaggerating a product's technical specifications in advertising or descriptions."
+    },
+    {
+      "id": "life_honest_measure_66",
+      "type": "commonMistake",
+      "text": "Displaying a package configuration that does not match what the buyer will actually receive."
+    },
+    {
+      "id": "life_honest_measure_67",
+      "type": "commonMistake",
+      "text": "Thinking that a minor violation does not matter."
+    },
+    {
+      "id": "life_honest_measure_68",
+      "type": "commonMistake",
+      "text": "Taking advantage of another person's technical error for personal gain."
+    },
+    {
+      "id": "life_honest_measure_69",
+      "type": "commonMistake",
+      "text": "Issuing definitive religious or legal rulings on complex commercial disputes without sufficient knowledge."
+    },
+    {
+      "id": "life_honest_measure_70",
+      "type": "section",
+      "title": "Self-Assessment"
+    },
+    {
+      "id": "life_honest_measure_71",
+      "type": "mainText",
+      "text": "Reflect on the following questions."
+    },
+    {
+      "id": "life_honest_measure_72",
+      "type": "mainText",
+      "text": "Do I check whether my measuring instruments are functioning properly?"
+    },
+    {
+      "id": "life_honest_measure_73",
+      "type": "mainText",
+      "text": "Does the buyer receive exactly the quantity that was paid for?"
+    },
+    {
+      "id": "life_honest_measure_74",
+      "type": "section",
+      "title": "Do the product descriptions and specifications correspond to reality?"
+    },
+    {
+      "id": "life_honest_measure_75",
+      "type": "mainText",
+      "text": "Am I creating a false impression about the product's characteristics?"
+    },
+    {
+      "id": "life_honest_measure_76",
+      "type": "mainText",
+      "text": "Do I correct errors immediately after discovering them?"
+    },
+    {
+      "id": "life_honest_measure_77",
+      "type": "mainText",
+      "text": "Do I avoid benefiting from another person's mistakes for my own advantage?"
+    },
+    {
+      "id": "life_honest_measure_78",
+      "type": "mainText",
+      "text": "Do I consult knowledgeable people when I face complex questions related to measurements, contracts, legislation, or property disputes?"
+    },
+    {
+      "id": "life_honest_measure_79",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "life_honest_measure_80",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Throughout this week, try to do the following:",
+      "items": [
+        "Check the accuracy of the scales, measuring instruments, and accounting software you use.",
+        "Compare your product descriptions with their actual characteristics.",
+        "Make sure that photographs, packaging, and advertising do not create a false impression.",
+        "If you discover an error in the quantity, weight, volume, or characteristics of a product, correct it without delay and honestly inform others about it.",
+        "At the end of each working day, ask yourself: “Did every customer today receive exactly what they paid for?”",
+        "Ask Allah to grant you honesty, barakah in your trade, and protection from violating the rights of others."
+      ]
+    },
+    {
+      "id": "life_honest_measure_81",
+      "type": "section",
+      "title": "A Brief Summary"
+    },
+    {
+      "id": "life_honest_measure_82",
+      "type": "mainText",
+      "text": "Remember:"
+    },
+    {
+      "id": "life_honest_measure_83",
+      "type": "mainText",
+      "text": "✔ Honest weights and measures are an obligation upon every Muslim."
+    },
+    {
+      "id": "life_honest_measure_84",
+      "type": "mainText",
+      "text": "✔ This principle applies not only to weight and volume, but to all essential characteristics of a product or service."
+    },
+    {
+      "id": "life_honest_measure_85",
+      "type": "mainText",
+      "text": "✔ Deliberately reducing the quantity of a product or misrepresenting its characteristics is a form of deception."
+    },
+    {
+      "id": "life_honest_measure_86",
+      "type": "mainText",
+      "text": "✔ An accidental error does not, by itself, make a person a deceiver, but once it is discovered, they are obliged to act honestly."
+    },
+    {
+      "id": "life_honest_measure_87",
+      "type": "mainText",
+      "text": "✔ Truthfulness, accuracy, and openness are causes of barakah in trade."
+    },
+    {
+      "id": "life_honest_measure_88",
+      "type": "mainText",
+      "text": "✔ The general principles are justice, respect for people's property rights, and the conscientious fulfillment of the terms of every transaction."
+    },
+    {
+      "id": "life_honest_measure_89",
+      "type": "mainText",
+      "text": "✔ Complex questions concerning permissible measurement tolerances, technical standards, commercial contracts, legislation, consumer protection, and property disputes require consultation with a trustworthy knowledgeable scholar and an appropriately qualified specialist."
+    }
+  ]
+}

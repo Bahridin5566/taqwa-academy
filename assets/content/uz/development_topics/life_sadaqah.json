@@ -1,0 +1,249 @@
+{
+  "lessonId": "topic_life_sadaqah",
+  "title": "Sadaqa",
+  "subtitle": "Sadaqa — musulmon Allohning roziligi uchun beradigan ixtiyoriy ehsondir. U moddiy ham, nomoddiy ham bo‘lishi mumkin: pul, oziq-ovqat, kiyim-kechak, foydali maslahat, yaxshi so‘z, amaliy yordam yoki yo‘ldan odamlarga zarar yetkazadigan narsani olib tashlash. Ayniqsa, ixlos bilan, halol mol-dunyodan va odamlarning maqtovini istamasdan berilgan sadaqa eng qadrli hisoblanadi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_sadaqah_1",
+      "type": "introduction",
+      "text": "Sadaqa — musulmon Allohning roziligi uchun beradigan ixtiyoriy ehsondir. U moddiy ham, nomoddiy ham bo‘lishi mumkin: pul, oziq-ovqat, kiyim-kechak, foydali maslahat, yaxshi so‘z, amaliy yordam yoki yo‘ldan odamlarga zarar yetkazadigan narsani olib tashlash. Ayniqsa, ixlos bilan, halol mol-dunyodan va odamlarning maqtovini istamasdan berilgan sadaqa eng qadrli hisoblanadi."
+    },
+    {
+      "id": "life_sadaqah_2",
+      "type": "introduction",
+      "text": "Muammolar inson shuhrat uchun yordam berganda, harom manbadan ehson qilganda, oluvchini kamsitganda, ixlosli yordam o‘rniga ko‘z-ko‘z qilishni tanlaganda yoki yonidagi eng muhtoj insonlarni unutganda yuzaga keladi."
+    },
+    {
+      "id": "life_sadaqah_3",
+      "type": "introduction",
+      "text": "Yechim niyatni poklash, faqat halol mol-dunyodan foydalanish, muhtojga hurmat bilan munosabatda bo‘lish, eng muhim ehtiyojni tanlash va pul bilan yordam berish imkoniyati bo‘lmasa ham foyda keltirishga intilishdir."
+    },
+    {
+      "id": "life_sadaqah_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_sadaqah_5",
+      "type": "introduction",
+      "text": "Sadaqani to‘g‘ri tushunish rahm-shafqatni rivojlantiradi, odamlar o‘rtasidagi birodarlikni mustahkamlaydi va yordam berishni kundalik hayotning bir qismiga aylantiradi."
+    },
+    {
+      "id": "life_sadaqah_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_sadaqah_7",
+      "type": "mainText",
+      "text": "Sadaqa ixlos bilan, halol mol-dunyodan, insonning sha’ni va qadr-qimmatini hurmat qilgan holda hamda Allohning roziligi uchun qilingandagina haqiqiy foyda keltiradi."
+    },
+    {
+      "id": "life_sadaqah_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_sadaqah_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Agar sadaqalarni oshkora bersangiz, bu yaxshi. Ammo ularni yashirib, kambag‘allarga bersangiz, bu sizlar uchun yanada yaxshiroqdir...»\n«Al-Baqara» surasi, 2:271.",
+      "_closed": true
+    },
+    {
+      "id": "life_sadaqah_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«O‘zingiz yaxshi ko‘rgan narsalardan infoq qilmaguningizcha, yaxshilikka erisha olmaysiz...»\n«Oli Imron» surasi, 3:92.",
+      "_closed": true
+    },
+    {
+      "id": "life_sadaqah_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Yaxshi so‘z va kechirim ortidan ozor keladigan sadaqadan yaxshiroqdir...»\n«Al-Baqara» surasi, 2:263.",
+      "_closed": true
+    },
+    {
+      "id": "life_sadaqah_12",
+      "type": "mainText",
+      "text": "Bu oyatlar ixlosni, muhtojning sha’ni va qadr-qimmatini hurmat qilishni hamda yordamga to‘g‘ri munosabatni o‘rgatadi."
+    },
+    {
+      "id": "life_sadaqah_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_sadaqah_14",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Alloh faqat pok narsani qabul qiladi.»\nSahih Muslim (1015).",
+      "_closed": true
+    },
+    {
+      "id": "life_sadaqah_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Payg‘ambar ﷺ dedilar:\n«Quyosh chiqqan har bir kunda har bir inson sadaqa qilishi lozim...»",
+      "_closed": false
+    },
+    {
+      "id": "life_sadaqah_16",
+      "type": "mainText",
+      "text": "So‘ng u zot adolat qilishni, insonga yordam berishni, yaxshi so‘zni va yo‘ldan to‘siqni olib tashlashni zikr qildilar."
+    },
+    {
+      "id": "life_sadaqah_17",
+      "type": "hadithEvidence",
+      "text": "Sahih al-Buxoriy (2989); Sahih Muslim (1009).",
+      "_closed": true
+    },
+    {
+      "id": "life_sadaqah_18",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_sadaqah_19",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari ixlos bilan yordam berishga, muhtojlarni kamsitmaslikka va odamlarning maqtovini kutmaslikka intilganlar. Ular mol-dunyolarini Alloh yo‘lida sarflaganlar va boshqalarga foyda yetkazishning har qanday imkoniyatini qadrlaganlar."
+    },
+    {
+      "id": "life_sadaqah_20",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_sadaqah_21",
+      "type": "mainText",
+      "text": "Imom an-Navaviy yaxshi amallar va turli ko‘rinishdagi yordamlar ham sadaqa hisoblanishini tushuntirgan. Qarang: «Sharh Sahih Muslim», 1009-hadis sharhi."
+    },
+    {
+      "id": "life_sadaqah_22",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy ehson qilishda ixlos va molning halol manbadan bo‘lishi muhimligini ta’kidlagan. Qarang: «Fath al-Bari», 2989-hadis sharhi."
+    },
+    {
+      "id": "life_sadaqah_23",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_sadaqah_24",
+      "type": "mainText",
+      "text": "Agar yoningizda oziq-ovqat yoki dori-darmonga muhtoj inson bo‘lsa, avvalo unga yordam berish maqsadga muvofiqdir. Agar pul bo‘lmasa, vaqt, mehnat, bilim, yaxshi so‘z yoki qo‘llab-quvvatlash bilan yordam berish mumkin. Ba’zan muhtojning sha’ni va qadr-qimmatini saqlash uchun yordamni yashirin qilish afzal bo‘ladi. Ba’zan esa, agar unda riyo bo‘lmasa, ochiq yordam boshqalarni ham yaxshilik qilishga undashi mumkin."
+    },
+    {
+      "id": "life_sadaqah_25",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_sadaqah_26",
+      "type": "commonMistake",
+      "text": "Sadaqani odamlarning maqtovi uchun berish."
+    },
+    {
+      "id": "life_sadaqah_27",
+      "type": "commonMistake",
+      "text": "Harom mol-dunyodan ehson qilish."
+    },
+    {
+      "id": "life_sadaqah_28",
+      "type": "commonMistake",
+      "text": "Oluvchini kamsitish yoki malomat qilish."
+    },
+    {
+      "id": "life_sadaqah_29",
+      "type": "commonMistake",
+      "text": "Eng dolzarb ehtiyojlarni e’tiborsiz qoldirish."
+    },
+    {
+      "id": "life_sadaqah_30",
+      "type": "commonMistake",
+      "text": "Sadaqa faqat pul berishdan iborat deb hisoblash."
+    },
+    {
+      "id": "life_sadaqah_31",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_sadaqah_32",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_sadaqah_33",
+      "type": "section",
+      "title": "Men sadaqani kimning roziligi uchun qilaman?"
+    },
+    {
+      "id": "life_sadaqah_34",
+      "type": "section",
+      "title": "Mol-dunyomning manbai halolmi?"
+    },
+    {
+      "id": "life_sadaqah_35",
+      "type": "section",
+      "title": "Yordam berayotgan insonning sha’ni va qadr-qimmatini hurmat qilamanmi?"
+    },
+    {
+      "id": "life_sadaqah_36",
+      "type": "section",
+      "title": "Nomoddiy sadaqani unutmayapmanmi?"
+    },
+    {
+      "id": "life_sadaqah_37",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_sadaqah_38",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Bir muhtoj insonga Allohning roziligi uchun ixlos bilan yordam bering.",
+        "Pul bilan bog‘liq bo‘lmagan kamida bitta yaxshi amalni bajaring.",
+        "Hech bo‘lmaganda bitta sadaqangizni sir saqlashga harakat qiling.",
+        "Hozir kimning ehtiyoji eng katta ekanini o‘ylab ko‘ring."
+      ]
+    },
+    {
+      "id": "life_sadaqah_39",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_sadaqah_40",
+      "type": "mainText",
+      "text": "Sadaqa — halol mol-dunyodan yoki yaxshi amallar orqali ixlos bilan ado etiladigan ixtiyoriy ibodatdir. U insonning sha’ni va qadr-qimmatini hurmat qilishni, ustuvor ehtiyojlarni to‘g‘ri belgilashni va pok niyatni talab qiladi. Katta ehsonlarni taqsimlash, xayriya jamg‘armalari, mulkiy huquqlar va boshqa alohida holatlarga oid murakkab masalalarda ishonchli, ilmli olim hamda tegishli malakali mutaxassisga murojaat qilish lozim."
+    }
+  ]
+}

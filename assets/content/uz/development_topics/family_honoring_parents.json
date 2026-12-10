@@ -1,0 +1,704 @@
+{
+  "lessonId": "topic_family_honoring_parents",
+  "title": "Ota-onaga yaxshilik va hurmat",
+  "subtitle": "Alloh taolo insonga hayotning o‘zidan keyin ato etgan eng ulug‘ ne’matlardan biri ota-onadir. Alloh ularni dunyoga kelishimiz, tarbiya topishimiz, parvarish qilinishimiz va voyaga yetishimizga sabab qilgan. Hatto ota-ona mukammal inson bo‘lmagan taqdirda ham, ularning ota-ona bo‘lishining o‘zi Allohning buyuk ne’matidir. Inson bu ne’mat uchun shukr qilishi lozim.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-20"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "family_honoring_parents_1",
+      "type": "section",
+      "title": "Ota-onaga yaxshilik va hurmat"
+    },
+    {
+      "id": "family_honoring_parents_2",
+      "type": "section",
+      "title": "Kirish"
+    },
+    {
+      "id": "family_honoring_parents_3",
+      "type": "introduction",
+      "text": "Alloh taolo insonga hayotning o‘zidan keyin ato etgan eng ulug‘ ne’matlardan biri ota-onadir. Alloh ularni dunyoga kelishimiz, tarbiya topishimiz, parvarish qilinishimiz va voyaga yetishimizga sabab qilgan. Hatto ota-ona mukammal inson bo‘lmagan taqdirda ham, ularning ota-ona bo‘lishining o‘zi Allohning buyuk ne’matidir. Inson bu ne’mat uchun shukr qilishi lozim."
+    },
+    {
+      "id": "family_honoring_parents_4",
+      "type": "introduction",
+      "text": "Bugungi kunda ko‘plab oilalar jiddiy sinovlarga duch kelmoqda. Ba’zi farzandlar mustaqil bo‘lgach, ota-onasini unutib qo‘yadi. Boshqalar esa munosabatni faqat moddiy yordam bilan cheklab, yaxshi so‘z, hurmat va e’tiborni unutadi. Buning aksi bo‘lgan holatlar ham uchraydi: ba’zan ota-onalar adolatsizlik qiladi, farzandlariga ozor yetkazadi yoki dinimizga zid bo‘lgan narsani talab qiladi. Shu sababli Islomda ota-onaga yaxshilik va hurmat nimani anglatishini hamda uning chegaralari qayerda ekanini tushunish juda muhim."
+    },
+    {
+      "id": "family_honoring_parents_5",
+      "type": "introduction",
+      "text": "Islom bir vaqtning o‘zida ikki buyuk tamoyilni o‘rgatadi: ota-onaga chuqur hurmat va faqat Allohgagina mutlaq itoat. Bu ikki tamoyil bir-biriga zid emas, balki bir-birini to‘ldiradi."
+    },
+    {
+      "id": "family_honoring_parents_6",
+      "type": "section",
+      "title": "Mavzuning ma’nosi va chegaralari"
+    },
+    {
+      "id": "family_honoring_parents_7",
+      "type": "mainText",
+      "text": "Ota-onaga yaxshilik qilish (birr al-volidayn) — bu Allohning roziligi uchun ularga hurmat, mehribonlik, minnatdorlik, muloyimlik, sabr va g‘amxo‘rlik bilan munosabatda bo‘lishga samimiy intilishdir."
+    },
+    {
+      "id": "family_honoring_parents_8",
+      "type": "mainText",
+      "text": "Bu faqat so‘zlarda emas, balki amallarda ham namoyon bo‘ladi:"
+    },
+    {
+      "id": "family_honoring_parents_9",
+      "type": "mainText",
+      "text": "ular bilan hurmat bilan gaplashish;"
+    },
+    {
+      "id": "family_honoring_parents_10",
+      "type": "mainText",
+      "text": "ehtiyojlarida yordam berish;"
+    },
+    {
+      "id": "family_honoring_parents_11",
+      "type": "mainText",
+      "text": "qarilik chog‘ida ularga g‘amxo‘rlik qilish;"
+    },
+    {
+      "id": "family_honoring_parents_12",
+      "type": "mainText",
+      "text": "qilgan mehnatlari uchun minnatdor bo‘lish;"
+    },
+    {
+      "id": "family_honoring_parents_13",
+      "type": "mainText",
+      "text": "ular uchun duo qilish;"
+    },
+    {
+      "id": "family_honoring_parents_14",
+      "type": "mainText",
+      "text": "ular yaxshi ko‘rgan qarindoshlik aloqalarini saqlash;"
+    },
+    {
+      "id": "family_honoring_parents_15",
+      "type": "mainText",
+      "text": "ularga ortiqcha ozor yetkazadigan har qanday narsadan tiyilish."
+    },
+    {
+      "id": "family_honoring_parents_16",
+      "type": "mainText",
+      "text": "Ammo ota-onaga yaxshilik qilish inson ular uchun gunoh qilishi yoki Alloh belgilagan adolat va huquqlarning buzilishiga rozi bo‘lishi kerak degani emas. Agar ota-ona Allohga itoatsizlik qilishni buyursa, musulmon bu borada ularga itoat qilmaydi. Shunga qaramay, imkon qadar ularga hurmat va yaxshilik bilan munosabatda bo‘lishni davom ettiradi."
+    },
+    {
+      "id": "family_honoring_parents_17",
+      "type": "mainText",
+      "text": "Shuningdek, ota-onaga hurmat inson o‘z hayotiga tahdid, og‘ir zo‘ravonlik yoki boshqa xavfli holatlarga chidashi kerakligini anglatmaydi. Bunday vaziyatlarda hurmatni saqlagan holda, xavfsizlik, sog‘liq, ruhiy holat yoki huquqiy masalalar bilan bog‘liq bo‘lsa, ishonchli olim va tegishli malakali mutaxassisga murojaat qilish lozim."
+    },
+    {
+      "id": "family_honoring_parents_18",
+      "type": "section",
+      "title": "Nima uchun bu muhim?"
+    },
+    {
+      "id": "family_honoring_parents_19",
+      "type": "introduction",
+      "text": "Qur’onda Allohga yolg‘iz ibodat qilish amridan keyin bir necha bor darhol ota-onaga yaxshilik qilish zikr qilinadi. Bu ularning Islomdagi nihoyatda ulug‘ maqomini ko‘rsatadi."
+    },
+    {
+      "id": "family_honoring_parents_20",
+      "type": "introduction",
+      "text": "Insonning ota-onasiga bo‘lgan munosabati uning Allohga shukr qilishining eng muhim ko‘rinishlaridan biridir. Chunki shukr qiluvchi banda nafaqat Yaratuvchisiga, balki Alloh ne’matini yetkazishga sabab qilgan insonlarga ham minnatdor bo‘ladi."
+    },
+    {
+      "id": "family_honoring_parents_21",
+      "type": "introduction",
+      "text": "Ota-onaga yaxshilik qilish qalbni kibru havo, noshukrlik va qattiqqo‘llikdan poklaydi. U tavoze’, sabr, rahm-shafqat va boshqalarning yaxshiligini qadrlash fazilatlarini tarbiyalaydi."
+    },
+    {
+      "id": "family_honoring_parents_22",
+      "type": "introduction",
+      "text": "Farzandlarning ota-onaga bo‘lgan munosabati butun oilaning muhitiga ham ta’sir qiladi. Kichiklar kattalarga hurmatni ko‘rsa, avlodlar orasida ishonch, mehr va o‘zaro qo‘llab-quvvatlash mustahkamlanadi. Ota-onalar qarib, zaiflashganlarida esa, aynan shu paytda farzandlarning bir vaqtlar o‘zlari olgan g‘amxo‘rlik uchun haqiqiy minnatdorligi namoyon bo‘ladi."
+    },
+    {
+      "id": "family_honoring_parents_23",
+      "type": "section",
+      "title": "Qur’on nima deydi?"
+    },
+    {
+      "id": "family_honoring_parents_24",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n«Rabbingiz faqat Ungagina ibodat qilishingizni va ota-onaga yaxshilik qilishingizni amr etdi. Agar ulardan biri yoki ikkalasi sening huzuringda keksalikka yetsalar, ularga hatto: “Uf!” ham deme, ularga baqirma va ularga hurmatli so‘z ayt. Ularga mehr bilan kamtarlik qanotini past tut va: “Parvardigorim! Ular meni go‘dakligimda tarbiya qilganlaridek, Sen ham ularga rahm qilgin”, deb ayt».\n(«Al-Isro» surasi, 17:23–24)",
+      "_closed": true
+    },
+    {
+      "id": "family_honoring_parents_25",
+      "type": "mainText",
+      "text": "Bu oyatlar ota-onaga munosabat haqidagi eng mukammal ko‘rsatmalardan biridir. Alloh nafaqat qo‘pollik va haqoratni, balki eng kichik norozilik ifodasini ham man qiladi. Buning o‘rniga muloyim gapirishni, kamtarlik ko‘rsatishni va ota-ona uchun doimo samimiy duo qilishni buyuradi."
+    },
+    {
+      "id": "family_honoring_parents_26",
+      "type": "quranEvidence",
+      "text": "Yana Alloh taolo marhamat qiladi:\n«Biz insonga ota-onasiga yaxshilik qilishni vasiyat qildik. Onasi uni zaiflik ustiga zaiflik bilan ko‘tardi va uni sutdan ajratish ikki yilda bo‘ldi. Menga va ota-onangga shukr qil. Qaytish faqat Mening huzurimgadir».\n(«Luqmon» surasi, 31:14)",
+      "_closed": true
+    },
+    {
+      "id": "family_honoring_parents_27",
+      "type": "mainText",
+      "text": "Bu oyat insonni, ayniqsa onaning boshidan kechiradigan ulkan mashaqqatlarini eslatadi. Shu sababli ota-onaga shukr qilish faqat so‘z bilan emas, balki hurmat, g‘amxo‘rlik va yaxshi amallar bilan namoyon bo‘lishi kerak."
+    },
+    {
+      "id": "family_honoring_parents_28",
+      "type": "quranEvidence",
+      "text": "Shu bilan birga Alloh muhim bir chegarani ham belgilaydi:\n«Agar ular seni o‘zing bilmagan narsani Menga sherik qilishga majburlashga urinsalar, ularga itoat etma. Ammo dunyoda ular bilan yaxshi muomalada bo‘l».\n(«Luqmon» surasi, 31:15)",
+      "_closed": true
+    },
+    {
+      "id": "family_honoring_parents_29",
+      "type": "mainText",
+      "text": "Hatto ota-ona shirkka yoki Allohga itoatsizlikka da’vat qilsa ham, musulmon bu borada ularga itoat qilmaydi. Ammo rad etish qo‘pollik, tahqirlash yoki hurmatli munosabatni uzishga aylanmasligi kerak. Islom bir vaqtning o‘zida Allohga sadoqatni ham, ota-onaga nisbatan go‘zal xulqni ham saqlashni talab qiladi."
+    },
+    {
+      "id": "family_honoring_parents_30",
+      "type": "section",
+      "title": "Sahih Sunnat nima deydi?"
+    },
+    {
+      "id": "family_honoring_parents_31",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ dan so‘raldi:\n«Allohga eng sevimli amal qaysi?»\nU zot javob berdilar:\n«Namozni o‘z vaqtida o‘qish».\nSo‘rashdi:\n«Keyin qaysi?»\nU zot dedilar:\n«Ota-onaga yaxshilik qilish».\nYana so‘rashdi:\n«Keyin qaysi?»\nU zot javob berdilar:\n«Alloh yo‘lida jihod qilish».\n(Sahih al-Buxoriy, № 527; Sahih Muslim, № 85)",
+      "_closed": true
+    },
+    {
+      "id": "family_honoring_parents_32",
+      "type": "mainText",
+      "text": "Bu hadis ota-onaga yaxshilik qilishning naqadar ulug‘ maqomga ega ekanini ko‘rsatadi. Eng buyuk farz amallardan biri bo‘lgan farz namozdan keyin Rasululloh ﷺ darhol ota-onaga yaxshilik qilishni zikr qilganlar."
+    },
+    {
+      "id": "family_honoring_parents_33",
+      "type": "hadithEvidence",
+      "text": "Boshqa bir hadisda Rasululloh ﷺ shunday deganlar:\n«Xor bo‘lsin, xor bo‘lsin, xor bo‘lsin kishi — ota-onasidan biri yoki ikkalasi qarilik yoshiga yetganini ko‘rib, ular sababli Jannatga kira olmagan bo‘lsa».\n(Sahih Muslim, № 2551)",
+      "_closed": true
+    },
+    {
+      "id": "family_honoring_parents_34",
+      "type": "mainText",
+      "text": "Ota-onaning qariligi nafaqat sinov, balki ularga sabr bilan g‘amxo‘rlik qilish, hurmat ko‘rsatish va xizmat qilish orqali Allohning roziligiga yaqinlashish imkoniyatidir."
+    },
+    {
+      "id": "family_honoring_parents_35",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, bir kishi Rasululloh ﷺ huzurlariga kelib jihodga chiqish uchun ruxsat so‘radi. Rasululloh ﷺ undan:\n«Ota-onang tirikmi?»\ndeb so‘radilar.\nU:\n«Ha», dedi.\nShunda Rasululloh ﷺ:\n«Unday bo‘lsa, ularga xizmat qilishda bor kuchingni sarf et», dedilar.\n(Sahih al-Buxoriy, № 3004; Sahih Muslim, № 2549)",
+      "_closed": true
+    },
+    {
+      "id": "family_honoring_parents_36",
+      "type": "mainText",
+      "text": "Bu hadis ayrim holatlarda ota-onaga g‘amxo‘rlik qilish shunchalik ulug‘ ahamiyatga ega bo‘lishi mumkinki, u boshqa buyuk ibodat turlaridan ayrimlariga ustun qo‘yilishini ko‘rsatadi."
+    },
+    {
+      "id": "family_honoring_parents_37",
+      "type": "mainText",
+      "text": "Bu ko‘rsatmalarning barchasi shuni aniq ko‘rsatadiki, ota-onaga yaxshilik qilish shunchaki yaxshi odat yoki odob belgisi emas. Bu Alloh uchun qilinadigan ulug‘ ibodat bo‘lib, Shariat belgilagan chegaralar doirasida ixlos, sabr, minnatdorlik va ularga nisbatan doimiy yaxshi muomalani talab qiladi."
+    },
+    {
+      "id": "family_honoring_parents_38",
+      "type": "section",
+      "title": "Rasululloh ﷺ, u zotning oilalari va sahobalarning yondashuvi"
+    },
+    {
+      "id": "family_honoring_parents_39",
+      "type": "mainText",
+      "text": "Rasululloh ﷺ ota-onaga yaxshilik qilishni shunchaki tashqi odob sifatida emas, balki doimiy ezgulik sifatida o‘rgatganlar: e’tibor, yordam, sabr, aloqani saqlash va muloyim muomala."
+    },
+    {
+      "id": "family_honoring_parents_40",
+      "type": "mainText",
+      "text": "Asmo binti Abu Bakr roziyallohu anho mushrika bo‘lib qolayotgan va uning huzuriga kelgan onasi haqida so‘raganida, Rasululloh ﷺ unga onasi bilan aloqani saqlash va unga yaxshilik qilishni buyurdilar. Bu shuni ko‘rsatadiki, e’tiqoddagi farqning o‘zi ota-onaga yaxshi munosabatda bo‘lish majburiyatini bekor qilmaydi. Kufr yoki gunohda ularga itoat qilish mumkin emas, ammo qarindoshlik aloqasi, adolat va go‘zal xulq saqlanishi lozim. (Sahih al-Buxoriy, № 2620; Sahih Muslim, № 1003)"
+    },
+    {
+      "id": "family_honoring_parents_41",
+      "type": "mainText",
+      "text": "Abu Hurayra roziyallohu anhu onalarini Islomga da’vat qilar edilar. Bir kuni undan o‘zlariga juda og‘ir botgan so‘zlarni eshitdilar. U zot onalariga haqorat bilan javob bermadilar va qasos olishga urinmadilar. Rasululloh ﷺ huzurlariga kelib, onalarining hidoyati uchun duo qilishlarini so‘radilar. Rasululloh ﷺ Allohdan unga hidoyat so‘radilar va keyinchalik u Islomni qabul qildi. Bu sahih rivoyat og‘ir kelishmovchilik paytida ham inson tilini haqoratdan tiyishi, Allohga duo qilishi va vaziyatni halol yo‘l bilan tuzatishga intilishi kerakligini o‘rgatadi. (Sahih Muslim, № 2491)"
+    },
+    {
+      "id": "family_honoring_parents_42",
+      "type": "mainText",
+      "text": "Rasululloh ﷺ onaning haqqini alohida ta’kidlaganlar. U zotdan kim insonning eng yaxshi muomalasiga ko‘proq haqli ekani so‘ralganda, uch marta onani, so‘ng otani va undan keyin eng yaqin qarindoshlarni zikr qilganlar. Bu onaning odatda homiladorlik, tug‘ruq, emizish, uyqusiz tunlar va parvarishdagi alohida mashaqqatlarni boshidan kechirishi bilan bog‘liq. Biroq bu hadis otaning haqqini kamaytirmaydi: Rasululloh ﷺ onadan keyin otani aniq zikr qilganlar. (Sahih al-Buxoriy, № 5971; Sahih Muslim, № 2548)"
+    },
+    {
+      "id": "family_honoring_parents_43",
+      "type": "mainText",
+      "text": "Bir kishi hijrat va jihod uchun safarga chiqib, Allohning ajrini istaganida, Rasululloh ﷺ uning ota-onasi tirikmi, deb so‘radilar. Ularning tirik ekanini bilib, unga qaytib, ota-onasiga yaxshilik qilishni buyurdilar. Bu shuni ko‘rsatadiki, inson uzoqda buyuk amallarni izlab, yonida turgan vazifani qo‘ldan boy berishi mumkin. Ba’zan haqiqiy ibodat shov-shuvli amal emas, balki keksa otaga yoki charchagan onaga har kuni g‘amxo‘rlik qilishdir. (Sahih Muslim, № 2549)"
+    },
+    {
+      "id": "family_honoring_parents_44",
+      "type": "mainText",
+      "text": "Sahobalarning yondashuvi imonda sobitlik bilan oilaviy munosabatlarda muloyimlikni birlashtirishga asoslangan edi. Ular ota-onaga yaxshilik qilishni gunohga ruxsat deb bilmas edilar, ammo diniy yoki boshqa kelishmovchilikni qo‘pollik, kibr yoki qarindoshlik aloqasini uzish uchun bahona ham qilmas edilar."
+    },
+    {
+      "id": "family_honoring_parents_45",
+      "type": "section",
+      "title": "Ulamolarning ishonchli tushuntirishi"
+    },
+    {
+      "id": "family_honoring_parents_46",
+      "type": "mainText",
+      "text": "Ulamolar ota-onaga yaxshilik qilish Shariat e’tirof etgan va ularning maqomi hamda haqiqiy ehtiyojiga mos keladigan barcha ezguliklarni qamrab olishini tushuntirganlar: muloyim so‘z, zaruratda moddiy yordam, shaxsiy ishtirok, kasallik va qarilikda parvarish, ularning sha’nini himoya qilish va fe’l-atvoridagi qiyinchiliklarga sabr qilish."
+    },
+    {
+      "id": "family_honoring_parents_47",
+      "type": "mainText",
+      "text": "Yaxshilik faqat ochiq aytilgan iltimoslarni bajarish bilan cheklanmaydi. Ba’zan ota-ona uyalganidan hech narsa so‘ramaydi, holbuki ularga qiyin bo‘ladi. Shu sababli e’tiborli o‘g‘il yoki qiz ularning ehtiyojlarini o‘zi payqaydi: dori-darmon, oziq-ovqat, ta’mir, shifokorga borish, yolg‘izlik yoki xotirjam suhbatga ehtiyoj."
+    },
+    {
+      "id": "family_honoring_parents_48",
+      "type": "mainText",
+      "text": "Shu bilan birga, ota-onaga itoat mutlaq emas. Mutlaq itoat faqat Allohga xosdir. Ota-onaga halol va oqilona ishlarda, ayniqsa ularning iltimosi o‘zlariga foyda keltirib, farzandga yoki boshqalarga nohaq zarar yetkazmasa, itoat qilinadi."
+    },
+    {
+      "id": "family_honoring_parents_49",
+      "type": "mainText",
+      "text": "Agar ota-ona farz ibodatni tark etishni, harom ish qilishni, aldovda qatnashishni, halol nikohni adolatli sababsiz buzishni, birovning molini o‘zlashtirishni yoki kimgadir zarar yetkazishni talab qilsa, bunday talabni bajarish joiz emas. Biroq rad etish imkon qadar sokin va hurmatli bo‘lishi kerak."
+    },
+    {
+      "id": "family_honoring_parents_50",
+      "type": "mainText",
+      "text": "Ota-onaning har bir iltimosi o‘z-o‘zidan diniy majburiyatga aylanmaydi. Iltimosning mazmuni, maqsadi, farzandning imkoniyati, uning turmush o‘rtog‘i, farzandlari, sog‘lig‘i, mol-mulki va boshqa majburiyatlariga ta’siri hisobga olinishi kerak. Shu bois murakkab vaziyatlarni faqat hissiyot yoki umumiy iboralar bilan hal qilib bo‘lmaydi. Ba’zan barcha holatlarni to‘liq eshitadigan ishonchli olimning batafsil tushuntirishi zarur bo‘ladi."
+    },
+    {
+      "id": "family_honoring_parents_51",
+      "type": "mainText",
+      "text": "Shuningdek, hurmat bilan nazoratsiz itoatni farqlash kerak. Islom ota-onaga farzandning turmush o‘rtog‘ini haqorat qilish, voyaga yetgan farzandning oilasini buzish, uning molini tortib olish, hayotining har bir tomonini boshqarish yoki aybdorlik hissi orqali doimiy majburlash huquqini bermaydi. Ota-onaning haqqi buyuk, ammo u adolatsizlikni adolatga, haromni halolga aylantirmaydi."
+    },
+    {
+      "id": "family_honoring_parents_52",
+      "type": "section",
+      "title": "Sodda tushuntirish"
+    },
+    {
+      "id": "family_honoring_parents_53",
+      "type": "mainText",
+      "text": "Ota-onaga yaxshilik qilish — bugungi kuching ularning sen uchun ko‘targan zaifligi ortidan kelganini, ularning zaifligi esa ko‘pincha sen kuchga to‘lgan paytda boshlanishini yodda tutishdir."
+    },
+    {
+      "id": "family_honoring_parents_54",
+      "type": "mainText",
+      "text": "Sen kichik bo‘lganingda ular bir narsani senga ko‘p marta takrorlagan, yig‘ingga, kasalligingga, xatolaringga va ularga qaramligingga sabr qilgan. Ular qariganda sekinlik, unutuvchanlik, takroriy savollar, xavotir yoki tez jahllanish paydo bo‘lishi mumkin. Hurmat ularni yuk deb bilmaslik va zaifligi uchun kamsitmaslikda namoyon bo‘ladi."
+    },
+    {
+      "id": "family_honoring_parents_55",
+      "type": "mainText",
+      "text": "Ammo hurmat vijdon, aql va mas’uliyatdan voz kechish degani emas. Ota yoki onaga: «Men sizni yaxshi ko‘raman va hurmat qilaman, ammo Alloh man qilgan yoki nohaq zarar yetkazadigan ishni qila olmayman», deb aytish mumkin. Bunday rad etish qo‘pollik va kibrsiz bo‘lsa, hurmatsizlik sanalmaydi."
+    },
+    {
+      "id": "family_honoring_parents_56",
+      "type": "mainText",
+      "text": "Ba’zan inson: «Men ularga pul beraman, demak hamma vazifamni bajardim», deb o‘ylaydi. Ammo ota-onaga telefon qo‘ng‘irog‘i, ziyorat, sabrli suhbat yoki unutilmaganini his qilish puldan muhimroq bo‘lishi mumkin."
+    },
+    {
+      "id": "family_honoring_parents_57",
+      "type": "mainText",
+      "text": "Boshqa bir kishi: «Ota-onam xato qilgan, shuning uchun men ularga hech narsa qarzdor emasman», deydi. Ota-onaning xatolari og‘ir bo‘lishi va farzandning og‘rig‘ini inkor etib bo‘lmasligi mumkin. Ammo zarardan himoyalanish bilan qasosni farqlash kerak. Zarur chegaralarni belgilash, xavfli xatti-harakatni qo‘llab-quvvatlamaslik va shu bilan birga imkon qadar hurmat hamda halol yaxshilikni saqlab qolish mumkin."
+    },
+    {
+      "id": "family_honoring_parents_58",
+      "type": "section",
+      "title": "Oilaviy misollar"
+    },
+    {
+      "id": "family_honoring_parents_59",
+      "type": "section",
+      "title": "Keksa ota-ona bir narsani qayta-qayta takrorlaydi"
+    },
+    {
+      "id": "family_honoring_parents_60",
+      "type": "mainText",
+      "text": "O‘g‘il ishdan charchab kelgan. Otasi u ko‘p marta eshitgan hikoyani yana aytmoqda. O‘g‘il jahli chiqib:"
+    },
+    {
+      "id": "family_honoring_parents_61",
+      "type": "mainText",
+      "text": "«Buni yuz marta aytgansiz. Qachongacha takrorlaysiz?» deydi."
+    },
+    {
+      "id": "family_honoring_parents_62",
+      "type": "mainText",
+      "text": "Muammo o‘g‘ilning charchaganida emas — uning charchog‘i haqiqiy. Muammo shundaki, u charchog‘ini otasini kamsitishga aylantirdi."
+    },
+    {
+      "id": "family_honoring_parents_63",
+      "type": "mainText",
+      "text": "Yaxshiroq yo‘l — muloyim eshitish, mavzuni o‘zgartirish yoki hurmat bilan:"
+    },
+    {
+      "id": "family_honoring_parents_64",
+      "type": "mainText",
+      "text": "«Dada, bugun juda charchadim. Biroz dam olay, keyin xotirjam gaplashamiz», deyishdir."
+    },
+    {
+      "id": "family_honoring_parents_65",
+      "type": "mainText",
+      "text": "Hurmat cheksiz kuch talab qilmaydi. U ortiqcha ozor bermaslikni talab qiladi."
+    },
+    {
+      "id": "family_honoring_parents_66",
+      "type": "section",
+      "title": "Ota-ona yordamga muhtoj, ammo so‘rashga uyaladi"
+    },
+    {
+      "id": "family_honoring_parents_67",
+      "type": "mainText",
+      "text": "Ona yolg‘iz yashaydi va hammasi yaxshi ekanini aytadi. Qizi ba’zan pul yuboradi, ammo oylar davomida uning sog‘ligi va kundalik ehtiyojlari haqida so‘ramaydi."
+    },
+    {
+      "id": "family_honoring_parents_68",
+      "type": "mainText",
+      "text": "Moddiy yordam foydali, ammo shaxsiy e’tibor o‘rnini bosa olmaydi. Balki ona shikoyat qilishni yoki yuk bo‘lib qolishni istamayotgandir."
+    },
+    {
+      "id": "family_honoring_parents_69",
+      "type": "mainText",
+      "text": "Yechim — iltimosni kutmasdan muntazam so‘rash:"
+    },
+    {
+      "id": "family_honoring_parents_70",
+      "type": "mainText",
+      "text": "«Hozir o‘zingizga nima qilish qiyin? Dori olib berish, shifokorga birga borish yoki uy ishlarida yordam kerakmi?»"
+    },
+    {
+      "id": "family_honoring_parents_71",
+      "type": "section",
+      "title": "Ota-ona halol qarordan voz kechishni talab qiladi"
+    },
+    {
+      "id": "family_honoring_parents_72",
+      "type": "mainText",
+      "text": "Voyaga yetgan o‘g‘il halol kasbni tanlagan yoki ish uchun boshqa joyga ko‘chmoqchi. Ota-onasi faqat bu qaror oilaviy odat yoki qarindoshlarning fikriga mos kelmagani uchun qarshi chiqmoqda."
+    },
+    {
+      "id": "family_honoring_parents_73",
+      "type": "mainText",
+      "text": "O‘g‘il ularni kamsitib: «Bu mening hayotim, sizlarning ahamiyatingiz yo‘q», demasligi kerak. Biroq ota-onaning har qanday noroziligi halol qarorni o‘z-o‘zidan harom qilmaydi."
+    },
+    {
+      "id": "family_honoring_parents_74",
+      "type": "mainText",
+      "text": "U ularning xavotirini eshitishi, unda haqiqiy foyda bor-yo‘qligini tekshirishi, rejasini tushuntirishi, oqilona maslahatlarni qabul qilishi va tashvishlarini kamaytirishga harakat qilishi lozim. Masala murakkab bo‘lib, diniy majburiyatlar yoki tomonlarning jiddiy huquqlariga taalluqli bo‘lsa, ishonchli olimga murojaat qilish kerak."
+    },
+    {
+      "id": "family_honoring_parents_75",
+      "type": "section",
+      "title": "Ota yoki ona gunohda ishtirok etishni talab qiladi"
+    },
+    {
+      "id": "family_honoring_parents_76",
+      "type": "mainText",
+      "text": "Ota o‘g‘lidan hujjatlardagi aldovni yashirishni, yolg‘on guvohlik berishni yoki birovning molini o‘zlashtirishga yordam berishni so‘raydi."
+    },
+    {
+      "id": "family_honoring_parents_77",
+      "type": "mainText",
+      "text": "O‘g‘il bu talabni bajarishga haqli emas. Ammo haqorat bilan javob bermasligi kerak."
+    },
+    {
+      "id": "family_honoring_parents_78",
+      "type": "mainText",
+      "text": "U shunday deyishi mumkin:"
+    },
+    {
+      "id": "family_honoring_parents_79",
+      "type": "mainText",
+      "text": "«Men sizni hurmat qilaman va halol ishda yordam berishga tayyorman, ammo bu ishda qatnasha olmayman, chunki bu gunoh va birovning haqqini buzishdir»."
+    },
+    {
+      "id": "family_honoring_parents_80",
+      "type": "mainText",
+      "text": "So‘ng u muammoni qonuniy yo‘l bilan hal qilishni taklif qilishi mumkin."
+    },
+    {
+      "id": "family_honoring_parents_81",
+      "type": "section",
+      "title": "Ona bilan kelinning o‘rtasida doimiy mojaro bor"
+    },
+    {
+      "id": "family_honoring_parents_82",
+      "type": "mainText",
+      "text": "Ona o‘g‘lidan har doim uning tarafini olishni talab qiladi, hatto u kelinini nohaq haqorat qilganida ham. Xotin esa eri onasi bilan aloqani butunlay uzishini talab qiladi."
+    },
+    {
+      "id": "family_honoring_parents_83",
+      "type": "mainText",
+      "text": "Agar o‘g‘il o‘ylamasdan bir tomonning yonini olsa, boshqasiga zulm qilishi mumkin. Onaga hurmat xotinning haqoratlanishiga yo‘l qo‘yishni anglatmaydi. Xotinni himoya qilish ham onaga qo‘pollik qilish yoki zaruratsiz qarindoshlik aloqasini uzishga ruxsat bermaydi."
+    },
+    {
+      "id": "family_honoring_parents_84",
+      "type": "mainText",
+      "text": "Yechim — haqoratni aniq to‘xtatish, bir tomonning ortidan ikkinchisiga uni yomonlamaslik, birga yashash mojaroni kuchaytirsa turar joy yoki muloqotni ajratish va xotirjam aloqa qoidalarini belgilashdir. Og‘ir ziddiyatda adolatli vositachi, oilaviy mutaxassis va ishonchli olimni jalb qilish foydali bo‘ladi."
+    },
+    {
+      "id": "family_honoring_parents_85",
+      "type": "section",
+      "title": "Ota yoki ona tajovuzkorlik yoki zo‘ravonlik ko‘rsatadi"
+    },
+    {
+      "id": "family_honoring_parents_86",
+      "type": "mainText",
+      "text": "Oilada tahdid, jismoniy zo‘ravonlik, og‘ir ruhiy bosim, qaramlik yoki xavfli xatti-harakat bo‘lishi mumkin. Jabrlangan odamdan ota-onaga hurmat bahonasida xavf ichida qolishni talab qilib bo‘lmaydi."
+    },
+    {
+      "id": "family_honoring_parents_87",
+      "type": "mainText",
+      "text": "Bunday vaziyatda masofani oshirish, aloqani cheklash, tajovuzkor odam bilan yolg‘iz qolmaslik va himoya so‘rab murojaat qilish joiz, ba’zan esa zarur bo‘ladi. Tahdid turiga qarab ishonchli olim, huquqni muhofaza qiluvchi yoki ijtimoiy xizmatlar, shifokor yoxud ruhiy salomatlik mutaxassisidan yordam so‘rash kerak."
+    },
+    {
+      "id": "family_honoring_parents_88",
+      "type": "mainText",
+      "text": "Chegaralar qo‘yilganda ham maqsad qasos yoki kamsitish bo‘lmasligi lozim. Maqsad zarar to‘xtashi va adolat saqlanishidir."
+    },
+    {
+      "id": "family_honoring_parents_89",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "family_honoring_parents_90",
+      "type": "section",
+      "title": "Pul hamma narsaning o‘rnini bosadi, deb o‘ylash"
+    },
+    {
+      "id": "family_honoring_parents_91",
+      "type": "mainText",
+      "text": "Inson ota-onaning xarajatlarini qoplaydi, ammo ular bilan qo‘pol gaplashadi, ziyorat qilmaydi va ahvolini so‘ramaydi. Moddiy yordam yaxshilikning faqat bir qismidir."
+    },
+    {
+      "id": "family_honoring_parents_92",
+      "type": "section",
+      "title": "Begonalar bilan muloyim, ota-ona bilan qo‘pol bo‘lish"
+    },
+    {
+      "id": "family_honoring_parents_93",
+      "type": "mainText",
+      "text": "Ba’zan inson rahbar, mijoz va do‘stlari bilan sabrli, ammo uyda ona yoki otasiga ovozini ko‘taradi. Bu muammo har doim fe’l-atvorda emas, balki inson kimga ozor yetkazishni o‘ziga joiz deb bilishida ekanini ko‘rsatadi."
+    },
+    {
+      "id": "family_honoring_parents_94",
+      "type": "section",
+      "title": "Qilgan yordamini yuziga solish"
+    },
+    {
+      "id": "family_honoring_parents_95",
+      "type": "mainText",
+      "text": "«Men sizlarni boqaman», «Mensiz uddalay olmas edingiz» yoki «Sizlar uchun qancha ish qilganimga qarang» kabi so‘zlar ota-onaning qadr-qimmatini sindiradi va yaxshi amalning ixlosiga zarar yetkazishi mumkin."
+    },
+    {
+      "id": "family_honoring_parents_96",
+      "type": "section",
+      "title": "Turmush o‘rtog‘idan o‘z ota-onasi oldidagi barcha vazifalarni bajarishni talab qilish"
+    },
+    {
+      "id": "family_honoring_parents_97",
+      "type": "mainText",
+      "text": "O‘g‘il o‘z ota-onasini hurmat qilishga o‘zi mas’ul. U ularning barcha parvarishini xotinining zimmasiga yuklab, keyin uni hurmatsizlikda ayblamasligi kerak. Xotinning ixtiyoriy yordami yaxshilikdir, ammo majburlash va tahqirlash joiz emas."
+    },
+    {
+      "id": "family_honoring_parents_98",
+      "type": "mainText",
+      "text": "Xuddi shuningdek, ayolning o‘zi ota-onasiga e’tibor va yordam bera olsa, erini ular bilan aloqadagi yagona vositaga aylantirmasligi kerak."
+    },
+    {
+      "id": "family_honoring_parents_99",
+      "type": "section",
+      "title": "Ayblanishdan qo‘rqib gunohda itoat qilish"
+    },
+    {
+      "id": "family_honoring_parents_100",
+      "type": "mainText",
+      "text": "Ba’zilar ota yoki onaga har qanday rad javobi hurmatsizlik bo‘ladi, deb qo‘rqadi. Ammo oilaviy bosim tufayli harom ish halol bo‘lib qolmaydi."
+    },
+    {
+      "id": "family_honoring_parents_101",
+      "type": "section",
+      "title": "Chegarani qasosga aylantirish"
+    },
+    {
+      "id": "family_honoring_parents_102",
+      "type": "mainText",
+      "text": "Inson zarardan himoyalanish uchun masofaga muhtoj bo‘lishi mumkin, ammo uni ota-onani sukut bilan jazolash, zarur yordamdan mahrum qilish yoki qarindoshlar oldida kamsitish vositasiga aylantiradi. Xavfsiz chegara zararni to‘xtatishga qaratilishi kerak, qasosga emas."
+    },
+    {
+      "id": "family_honoring_parents_103",
+      "type": "section",
+      "title": "Ota-onaning har bir maslahatini aralashuv deb bilish"
+    },
+    {
+      "id": "family_honoring_parents_104",
+      "type": "mainText",
+      "text": "Ba’zan voyaga yetgan farzand mustaqilligini isbotlash uchun hatto oqilona gapni ham rad etadi. Yetuklik avtomatik qarshilikda emas, balki foydali maslahat bilan nohaq bosimni xotirjam farqlay olishdadir."
+    },
+    {
+      "id": "family_honoring_parents_105",
+      "type": "section",
+      "title": "Ota-onani boshqalar bilan solishtirish"
+    },
+    {
+      "id": "family_honoring_parents_106",
+      "type": "mainText",
+      "text": "«Boshqalarning ota-onasi yaxshiroq» yoki «Sizlar men uchun hech narsa qilmagansizlar» kabi iboralar juda og‘riqli bo‘lishi mumkin. O‘tmishda haqiqiy kamchiliklar bo‘lgan taqdirda ham, ular haqoratli solishtirishlarsiz, halol va xotirjam muhokama qilinishi kerak."
+    },
+    {
+      "id": "family_honoring_parents_107",
+      "type": "section",
+      "title": "Yaxshilikni ota-onaning qariligigacha kechiktirish"
+    },
+    {
+      "id": "family_honoring_parents_108",
+      "type": "mainText",
+      "text": "Ba’zilar faqat og‘ir kasallikdan keyin e’tibor bera boshlaydi. Ammo suhbatlashish, kechirim so‘rash, xizmat qilish va ularni xursand etish imkoniyati kutilmaganda yo‘qolishi mumkin."
+    },
+    {
+      "id": "family_honoring_parents_109",
+      "type": "section",
+      "title": "O‘zini tekshirish"
+    },
+    {
+      "id": "family_honoring_parents_110",
+      "type": "questions",
+      "title": "O‘zini tekshirish",
+      "items": [
+        "Men ota-onam bilan fikri men uchun muhim bo‘lgan odam bilan gaplashgandek hurmatli ohangda gaplashamanmi?",
+        "Noroziligimni xo‘rsinish, keskin ishora, bepisand sukut yoki masxara bilan ko‘rsatmayapmanmi?"
+      ]
+    },
+    {
+      "id": "family_honoring_parents_111",
+      "type": "section",
+      "title": "Ota-onam hozir aslida nimaga muhtojligini bilamanmi?"
+    },
+    {
+      "id": "family_honoring_parents_112",
+      "type": "section",
+      "title": "Ular so‘rashga majbur bo‘lishidan oldin yordam beramanmi?"
+    },
+    {
+      "id": "family_honoring_parents_113",
+      "type": "section",
+      "title": "Ularga bergan pulim yoki qilgan xizmatlarimni yuziga solmayapmanmi?"
+    },
+    {
+      "id": "family_honoring_parents_114",
+      "type": "section",
+      "title": "Eski ranjishlardan doimiy qo‘polligimni oqlash uchun foydalanmayapmanmi?"
+    },
+    {
+      "id": "family_honoring_parents_115",
+      "type": "section",
+      "title": "Gunoh ishni haqorat va kibrsiz, xotirjam rad eta olamanmi?"
+    },
+    {
+      "id": "family_honoring_parents_116",
+      "type": "mainText",
+      "text": "Ota-onamning turmush o‘rtog‘im, farzandlarim yoki boshqalarning huquqlariga nohaq aralashishiga yo‘l qo‘ymayapmanmi?"
+    },
+    {
+      "id": "family_honoring_parents_117",
+      "type": "mainText",
+      "text": "Shaxsiy chegara degan nom ostida oddiy xudbinlik va yordam berishni istamaslikni yashirmayapmanmi?"
+    },
+    {
+      "id": "family_honoring_parents_118",
+      "type": "mainText",
+      "text": "Hurmat degan nom ostida mutaxassislar aralashuvini talab qiladigan xavfli zo‘ravonlikka chidab yurmayapmanmi?"
+    },
+    {
+      "id": "family_honoring_parents_119",
+      "type": "section",
+      "title": "Ota-onam uchun ularning huzurida ham, yo‘qligida ham duo qilamanmi?"
+    },
+    {
+      "id": "family_honoring_parents_120",
+      "type": "mainText",
+      "text": "Agar ota-onam vafot etgan bo‘lsa, ularni duoda eslaymanmi va halol qarindoshlik aloqalarini saqlaymanmi?"
+    },
+    {
+      "id": "family_honoring_parents_121",
+      "type": "section",
+      "title": "Bir haftalik amaliyot"
+    },
+    {
+      "id": "family_honoring_parents_122",
+      "type": "practice",
+      "title": "Bir haftalik amaliyot",
+      "text": "Bu hafta davomida quyidagi amallarni bajarishga harakat qiling.",
+      "items": [
+        "Har kuni ota-onangiz uchun samimiy duo qiling: «Parvardigorim! Ular meni go‘dakligimda tarbiya qilganlaridek, Sen ham ularga rahm qilgin». («Al-Isro» surasi, 17:24)",
+        "Ota-onangizga faqat muammoni hal qilish uchun emas, suhbat va e’tibor uchun qo‘ng‘iroq qiling yoki ziyoratiga boring.",
+        "Ularga bitta aniq savol bering: «Bu hafta sizlar uchun nima qila olaman?»",
+        "Uzoq vaqtdan beri ortga surib kelayotgan bitta foydali iltimosni, agar u halol va qo‘lingizdan kelsa, bajaring.",
+        "Bir kun davomida ular bilan gaplashganda ovozingiz, yuz ifodangiz va harakatlaringizga alohida e’tibor bering.",
+        "Otangiz siz uchun qilgan bitta aniq yaxshilikni va onangiz qilgan bitta yaxshilikni eslang. Allohga shukr qiling va imkon bo‘lsa, buni ularning o‘ziga ham ayting.",
+        "Orangizda taranglik bo‘lsa, butun munosabat tarixini bitta suhbatda hal qilishga urinmang. Bir sokin qadamdan boshlang: salom, qisqa qo‘ng‘iroq, yordam yoki keskin javobdan tiyilish.",
+        "Agar ota-onangiz harom ishni talab qilsa, bahs va haqoratsiz hurmat bilan rad etish iborasini oldindan tayyorlab qo‘ying.",
+        "Munosabat zo‘ravonlik, tahdid, og‘ir qaramlik yoki ruhiy kasallik bilan bog‘liq bo‘lsa, bu muammo bilan yolg‘iz qolmang. Ishonchli olim va tegishli malakali mutaxassisga murojaat qiling.",
+        "Har kun oxirida o‘zingizdan so‘rang: «Bugungi qaysi amalim Allohning roziligi uchun ota-onamni xursand qilishi mumkin edi va qaysi amalim ularga ortiqcha ozor yetkazishi mumkin edi?»"
+      ]
+    },
+    {
+      "id": "family_honoring_parents_123",
+      "type": "section",
+      "title": "Xulosa"
+    },
+    {
+      "id": "family_honoring_parents_124",
+      "type": "mainText",
+      "text": "Ota-onaga yaxshilik va hurmat imon hamda go‘zal xulqning eng ulug‘ ko‘rinishlaridan biridir. U chiroyli so‘zlar bilan emas, kundalik xatti-harakat bilan sinaladi: ovoz, sabr, g‘amxo‘rlik, o‘z vaqtida yordam, minnatdorlik va kelishmovchilik paytida ham hurmatni saqlay olish bilan."
+    },
+    {
+      "id": "family_honoring_parents_125",
+      "type": "mainText",
+      "text": "Ota-ona xatosiz emas. Ular xato qilishi, adolatsizlik qilishi va noto‘g‘ri qarorlar qabul qilishi mumkin. Islom yomonlikni yaxshilik deb atashni va gunohda qatnashishni buyurmaydi. Ammo hatto rad etish va chegaralarni belgilash ham kibr va qasosga emas, taqvo, adolat va rahm-shafqatga asoslanishi kerakligini o‘rgatadi."
+    },
+    {
+      "id": "family_honoring_parents_126",
+      "type": "mainText",
+      "text": "Ba’zan hurmat halol iltimosni itoat bilan bajarishni anglatadi. Ba’zan — kasal ota yoki onaga uzoq muddat qarashni. Ba’zan — achchiq so‘zni kechirishni. Ba’zan — gunohni xotirjam rad etishni. Ba’zan esa — xavfsiz masofa belgilash, mutaxassislarni jalb qilish va zo‘ravonlikning davom etishiga yo‘l qo‘ymaslikni anglatadi."
+    },
+    {
+      "id": "family_honoring_parents_127",
+      "type": "mainText",
+      "text": "Har bir inson Alloh huzurida o‘z amallari uchun javobgardir. Ota-onaning xatolari farzandning qo‘polligini oqlamaydi, ota-onaning huquqlari esa farzandga nisbatan adolatsizlikni joiz qilmaydi."
+    },
+    {
+      "id": "family_honoring_parents_128",
+      "type": "mainText",
+      "text": "Ota-ona tirik ekan, insonda ularga foyda yetkazish, kechirim so‘rash, munosabatni tuzatish va Allohning ajriga erishish imkoniyati bor. Ular vafot etgach esa duo, yaxshi amallar, halol majburiyatlarni bajarish va qarindoshlik aloqalarini saqlash qoladi."
+    },
+    {
+      "id": "family_honoring_parents_129",
+      "type": "mainText",
+      "text": "Ota-onaga munosabatimiz odamlar oldidagi og‘ir majburiyat emas, balki Alloh uchun ongli ibodat bo‘lsin. Hurmatimiz faqat oson paytda emas, ayniqsa sabr, kamtarlik va qalb pokligi talab qilinadigan paytda namoyon bo‘lsin."
+    }
+  ]
+}

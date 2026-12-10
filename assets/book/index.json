@@ -1,0 +1,165 @@
+{
+  "chapters": [
+    {
+      "id": "intro",
+      "number": 0,
+      "partId": 0,
+      "title": "Муқаддима",
+      "arabicTitle": ""
+    },
+    {
+      "id": "01-sidq",
+      "number": 1,
+      "partId": 1,
+      "title": "Сидқ",
+      "arabicTitle": "الصدق"
+    },
+    {
+      "id": "02-haya",
+      "number": 2,
+      "partId": 1,
+      "title": "Ҳаё",
+      "arabicTitle": "الحياء"
+    },
+    {
+      "id": "03-muhasaba",
+      "number": 3,
+      "partId": 1,
+      "title": "Муҳосаба",
+      "arabicTitle": "المحاسبة"
+    },
+    {
+      "id": "04-jihad-nafs",
+      "number": 4,
+      "partId": 1,
+      "title": "Ҷиҳодун-нафс",
+      "arabicTitle": "جهاد النفس"
+    },
+    {
+      "id": "05-sabr",
+      "number": 5,
+      "partId": 1,
+      "title": "Сабр",
+      "arabicTitle": "الصبر"
+    },
+    {
+      "id": "06-hifz-vaqt",
+      "number": 6,
+      "partId": 2,
+      "title": "Ҳифзул-вақт",
+      "arabicTitle": "حفظ الوقت"
+    },
+    {
+      "id": "07-talab-ilm",
+      "number": 7,
+      "partId": 2,
+      "title": "Талабул-илм",
+      "arabicTitle": "طلب العلم"
+    },
+    {
+      "id": "08-kasb-halol",
+      "number": 8,
+      "partId": 2,
+      "title": "Касбул-ҳалол",
+      "arabicTitle": "كسب الحلال"
+    },
+    {
+      "id": "09-amanat",
+      "number": 9,
+      "partId": 3,
+      "title": "Амонат",
+      "arabicTitle": "الأمانة"
+    },
+    {
+      "id": "10-adl",
+      "number": 10,
+      "partId": 3,
+      "title": "Адл",
+      "arabicTitle": "العدل"
+    },
+    {
+      "id": "11-rahmat",
+      "number": 11,
+      "partId": 3,
+      "title": "Раҳмат",
+      "arabicTitle": "الرحمة"
+    },
+    {
+      "id": "12-hilm",
+      "number": 12,
+      "partId": 3,
+      "title": "Ҳилм",
+      "arabicTitle": "الحلم"
+    },
+    {
+      "id": "13-tavazo",
+      "number": 13,
+      "partId": 3,
+      "title": "Тавозӯъ",
+      "arabicTitle": "التواضع"
+    },
+    {
+      "id": "14-afv",
+      "number": 14,
+      "partId": 3,
+      "title": "Афв",
+      "arabicTitle": "العفو"
+    },
+    {
+      "id": "15-isor",
+      "number": 15,
+      "partId": 3,
+      "title": "Исор",
+      "arabicTitle": "الإيثار"
+    },
+    {
+      "id": "16-husnuz-zan",
+      "number": 16,
+      "partId": 3,
+      "title": "Ҳуснуз-зан",
+      "arabicTitle": "حسن الظن"
+    },
+    {
+      "id": "17-silatur-rahim",
+      "number": 17,
+      "partId": 3,
+      "title": "Силатур-раҳим",
+      "arabicTitle": "صلة الرحم"
+    },
+    {
+      "id": "18-tavakkul",
+      "number": 18,
+      "partId": 4,
+      "title": "Таваккул",
+      "arabicTitle": "التوكل"
+    },
+    {
+      "id": "19-shukr",
+      "number": 19,
+      "partId": 4,
+      "title": "Шукр",
+      "arabicTitle": "الشكر"
+    },
+    {
+      "id": "20-rizo",
+      "number": 20,
+      "partId": 4,
+      "title": "Ризо",
+      "arabicTitle": "الرضا"
+    },
+    {
+      "id": "21-muhabbat",
+      "number": 21,
+      "partId": 4,
+      "title": "Муҳаббат",
+      "arabicTitle": "المحبة"
+    },
+    {
+      "id": "conclusion",
+      "number": 22,
+      "partId": 0,
+      "title": "Хотима",
+      "arabicTitle": ""
+    }
+  ]
+}

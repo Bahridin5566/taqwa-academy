@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_sadaqah",
+  "title": "Sadaqah and Hidden Charity",
+  "subtitle": "Sadaqah is broader than zakat and includes voluntary financial help and many forms of goodness. Allah states that public charity is good while hidden giving to the poor is better for the giver (Al-Baqarah 2:271).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_sadaqah_1",
+      "type": "introduction",
+      "text": "Sadaqah is broader than zakat and includes voluntary financial help and many forms of goodness. Allah states that public charity is good while hidden giving to the poor is better for the giver (Al-Baqarah 2:271)."
+    },
+    {
+      "id": "worship_sadaqah_2",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ included a person who conceals charity among those shaded on the Day of Resurrection (Sahih al-Bukhari, no. 1423; Sahih Muslim, no. 1031). Aid must preserve dignity, avoid funding harm, and never replace obligatory family maintenance or debt."
+    }
+  ]
+}

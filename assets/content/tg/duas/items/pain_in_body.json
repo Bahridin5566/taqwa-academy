@@ -1,0 +1,22 @@
+{
+  "id": "pain_in_body",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ",
+      "transliteration": "Bismillah.",
+      "translation": "Ба номи Аллоҳ.",
+      "source": "Ҳадис, Муслим, № 2202",
+      "notes": "Дастро бар ҷойи дард гузошта, ин калимаҳоро се маротиба бигӯед.",
+      "repeat": 3
+    },
+    {
+      "arabic": "أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+      "transliteration": "A‘udhu billahi wa qudratihi min sharri ma ajidu wa uhadhir.",
+      "translation": "Аз бадии он чӣ эҳсос мекунам ва аз он чӣ метарсам, ба Аллоҳ ва қудрати Ӯ паноҳ мебарам.",
+      "source": "Ҳадис, Муслим, № 2202",
+      "notes": "Пас аз се маротиба гуфтани «Бисмиллоҳ» ин дуоро ҳафт маротиба бихонед.",
+      "repeat": 7
+    }
+  ]
+}

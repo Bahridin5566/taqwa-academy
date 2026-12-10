@@ -1,0 +1,20 @@
+{
+  "id": "travel_uphill_downhill",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "اللَّهُ أَكْبَرُ",
+      "transliteration": "Allahu Akbar.",
+      "translation": "Аллах Велик.",
+      "source": "Хадис, аль-Бухари",
+      "notes": "Произносится при подъёме на высоту во время путешествия."
+    },
+    {
+      "arabic": "سُبْحَانَ اللَّهِ",
+      "transliteration": "Subhanallah.",
+      "translation": "Пречист Аллах.",
+      "source": "Хадис, аль-Бухари",
+      "notes": "Произносится при спуске с высоты во время путешествия."
+    }
+  ]
+}

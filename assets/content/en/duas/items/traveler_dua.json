@@ -1,0 +1,14 @@
+{
+  "id": "traveler_dua",
+  "status": "available",
+  "source": "Part of the established travel supplication from the hadith of ‘Abdullah ibn ‘Umar رضي الله عنهما, Muslim",
+  "notes": "This is an approved thematic portion of the complete travel supplication. Before integration, inspect `travel_dua`: if the full wording matches, use a reference rather than creating a duplicate.",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ فِي سَفَرِي هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى",
+      "transliteration": "Allahumma inni as’aluka fi safari hadhal-birra wat-taqwa, wa minal-‘amali ma tarda.",
+      "translation": "O Allah, I ask You during this journey of mine for righteousness, piety and deeds with which You are pleased."
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "lessonId": "topic_life_helping_hardship",
+  "title": "Helping Someone in Difficulty",
+  "subtitle": "Helping people strengthens brotherhood, relieves suffering, nurtures compassion, and makes society safer and more united.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_helping_hardship_1",
+      "type": "section",
+      "title": "Helping Someone in Difficulty"
+    },
+    {
+      "id": "life_helping_hardship_2",
+      "type": "mainText",
+      "text": "Every person may face illness, loss, debt, family problems, loneliness, or other serious trials. Sometimes people walk past another person's hardship because they do not want to get involved, while at other times they promise things they cannot fulfill. Islam teaches believers to show mercy, support those in need, and help them according to their ability while preserving their dignity."
+    },
+    {
+      "id": "life_helping_hardship_3",
+      "type": "mainText",
+      "text": "The solution is to listen attentively, offer practical help, avoid humiliating the person, refrain from revealing their private matters without necessity, and, when the situation requires it, help them seek assistance from a doctor, lawyer, psychologist, social services, or emergency services. One should never promise what cannot be fulfilled."
+    },
+    {
+      "id": "life_helping_hardship_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_helping_hardship_5",
+      "type": "introduction",
+      "text": "Helping people strengthens brotherhood, relieves suffering, nurtures compassion, and makes society safer and more united."
+    },
+    {
+      "id": "life_helping_hardship_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_helping_hardship_7",
+      "type": "mainText",
+      "text": "A believer sincerely and wisely strives to ease another person's hardship within the limits of their ability."
+    },
+    {
+      "id": "life_helping_hardship_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_helping_hardship_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"...Help one another in righteousness and piety, but do not help one another in sin and transgression...\"\nSurah Al-Ma'idah, 5:2.",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_hardship_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"They give food, despite their love for it, to the needy, the orphan, and the captive.\"\nSurah Al-Insan, 76:8.",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_hardship_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...And do good. Indeed, Allah loves those who do good.\"\nSurah Al-Baqarah, 2:195.",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_hardship_12",
+      "type": "mainText",
+      "text": "These verses encourage believers to help others, perform acts of kindness, and support those in need."
+    },
+    {
+      "id": "life_helping_hardship_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_helping_hardship_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Ibn Umar رضي الله عنهما that the Messenger of Allah ﷺ said:\n\"Allah helps His servant as long as the servant helps his brother.\"\nSahih al-Bukhari (2442); Sahih Muslim (2580).",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_hardship_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n\"Whoever relieves a believer of one of the hardships of this world, Allah will relieve him of one of the hardships of the Day of Resurrection.\"\nSahih Muslim (2699).",
+      "_closed": true
+    },
+    {
+      "id": "life_helping_hardship_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_helping_hardship_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ were eager to support those in need. They shared their wealth, helped with both words and actions, and regarded caring for people as part of worshipping Allah. They helped sincerely without seeking to humiliate those they assisted."
+    },
+    {
+      "id": "life_helping_hardship_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_helping_hardship_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained that helping people is among the greatest righteous deeds for which Allah has promised a reward. Ibn Hajar al-Asqalani emphasized the importance of supporting those in need and protecting their dignity. See: Sharh Sahih Muslim, commentary on Hadith no. 2699; Fath al-Bari, commentary on Hadith no. 2442."
+    },
+    {
+      "id": "life_helping_hardship_20",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_helping_hardship_21",
+      "type": "mainText",
+      "text": "Helping someone does not always mean giving money. Sometimes a person needs attentive listening, sound advice, help in finding a solution, accompaniment to a doctor, assistance with documents, food, transportation, or care. At the same time, it is important to recognize the limits of one's own abilities. If there is a threat to life, violence, serious illness, or complex legal issues, doctors, lawyers, or emergency services should be contacted without delay."
+    },
+    {
+      "id": "life_helping_hardship_22",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_helping_hardship_23",
+      "type": "mainText",
+      "text": "A person listens calmly to a friend without interrupting. Neighbors collect food for a family affected by illness. A relative helps an elderly person get to a doctor's appointment. An acquaintance helps someone find a qualified lawyer without making unrealistic promises."
+    },
+    {
+      "id": "life_helping_hardship_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_helping_hardship_25",
+      "type": "commonMistake",
+      "text": "Helping for the sake of praise or personal gain."
+    },
+    {
+      "id": "life_helping_hardship_26",
+      "type": "commonMistake",
+      "text": "Humiliating a person by reminding them of the help that was given."
+    },
+    {
+      "id": "life_helping_hardship_27",
+      "type": "commonMistake",
+      "text": "Promising to solve a problem without having the ability to do so."
+    },
+    {
+      "id": "life_helping_hardship_28",
+      "type": "commonMistake",
+      "text": "Ignoring the need for professional medical, legal, or emergency assistance."
+    },
+    {
+      "id": "life_helping_hardship_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_helping_hardship_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Am I willing to listen attentively to someone in need?",
+        "Do I help sincerely without compromising the person's dignity?",
+        "Do I recognize when professional assistance is necessary?"
+      ]
+    },
+    {
+      "id": "life_helping_hardship_31",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_helping_hardship_32",
+      "type": "mainText",
+      "text": "✔ Listen attentively to someone who is currently going through a difficult time."
+    },
+    {
+      "id": "life_helping_hardship_33",
+      "type": "mainText",
+      "text": "✔ Perform one genuine act of kindness for someone in need."
+    },
+    {
+      "id": "life_helping_hardship_34",
+      "type": "mainText",
+      "text": "✔ Protect a person's privacy unless disclosure is necessary for their safety."
+    },
+    {
+      "id": "life_helping_hardship_35",
+      "type": "mainText",
+      "text": "✔ If a situation is beyond your abilities, help the person contact the appropriate professionals."
+    },
+    {
+      "id": "life_helping_hardship_36",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_helping_hardship_37",
+      "type": "mainText",
+      "text": "Islam teaches believers to help those in difficulty with sincerity, mercy, and respect. A believer listens attentively, provides practical assistance according to their ability, protects the dignity of the person in need, does not make promises they cannot fulfill, and, when necessary, helps the person seek assistance from doctors, lawyers, or emergency services while seeking the pleasure of Allah and the benefit of others."
+    }
+  ]
+}

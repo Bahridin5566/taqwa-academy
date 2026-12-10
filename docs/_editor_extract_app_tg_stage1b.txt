@@ -1,0 +1,181 @@
+# Этап 1б — роҳи сабр (tg)
+
+# Калидҳо: 156
+
+
+## A. Сарлавҳа ва вазъият
+
+patienceGoalHeaderDesc	Кори амалии сабр дар ибодат, муносибатҳо ва мушкилотиҳо.
+patienceGoalAreaLabel	Соҳа: Ахлоқ
+patienceGoalReadingTime	Тақрибан 12 дақиқа хондан
+patiencePracticeStatusNone	Машқ интихоб нашудааст
+patiencePracticeStatusActive	Машқ: {practice}
+patienceWhatIsSabrTitle	Сабр чист
+patienceWhatIsSabrBody	Сабр дар ислом — нигоҳ доштани огоҳонаи худ аз реаксияи нодуруст пеши Аллоҳ ва одамон. Ин сустӣ ё набудани эҳсосот нест. Одам бо сабр асабонӣ, хастагӣ ё таъсирро мебинад ва ҷавоберо интихоб мекунад, ки ҳудуди шариатро вайрон накунад ва наздиконро осеб нарасонад. /  / Сабр маънои беамалӣ надорад. Агар ҳақро дифоъ кардан, ба мазлум кӯмак кардан ё хато ислоҳ кардан мумкин бошад — бояд инро оромона анҷом дод. /  / Сабр маънои хомӯшӣ пеши ноинсофӣ вақте ки сухан зарур аст, нест. Баъзан ҷавоби сабр — гуфтани ҳақ дар вақти мувофиқ ё баромадан аз баҳси вайронкунанда аст. /  / Сабр доимӣ будан дар ибодат, канора гирифтан аз гуноҳ, сабр дар офатҳо ва нигоҳ доштани рафтори дуруст дар асабонӣ — ҳамаи ин ҷузъҳои сабр ҳастанд. /  / Ин материал ба ҳамин шакл фоидаовар аст. Шумо метавонед бехудуд хонед ва ба мисолҳо баргардед — ҳатто бе қайди ҳаррӯза.
+openFullSabrChapter	Кушодани боби пурраи сабр
+patienceWhyImportantTitle	Чаро ин муҳим аст
+patienceLifeExamplesTitle	Сабр дар зиндагӣ чӣ гуна зоҳир мешавад
+patienceMistakesTitle	Хатоҳои маъмул
+patiencePracticeTodayTitle	Машқи имрӯз
+patienceChangePractice	Тағйири машқ
+patienceSelfAssessmentTitle	Худсанҷии ман
+patienceSelfAssessmentEmpty	Ҳанӯз пур нашудааст
+patienceSelfAssessmentDraft	Нусхаи хом
+patienceSelfAssessmentFilled	Пур шудааст
+patienceMyNotesTitle	Сабтҳои ман
+patienceMyWorkTitle	Кори ман
+patienceStageUnderstand	Фаҳмидан
+patienceStageAware	Огоҳ шудан
+patienceStagePractice	Интихоби машқ
+patienceStageDaily	Машқи ҳаррӯза
+patienceStageFinal	Худароҳбинии ниҳоӣ
+patienceStageContinue	Идома
+
+## B. Чаро муҳим / мисолҳо / хатоҳо
+
+patienceWhyImportant1	Кӯмак мекунад одамонро бо суханони шитоб осеб нарасонед.
+patienceWhyImportant2	Кӯмак мекунад бе хашм қарор гиред.
+patienceWhyImportant3	Доимӣ будан дар ибодатро мустаҳкам мекунад.
+patienceWhyImportant4	Кӯмак мекунад мушкилотиҳоро бе ноумедӣ бардошт кунед.
+patienceWhyImportant5	Муносибатҳои оилавиро ҳифз мекунад.
+patienceWhyImportant6	Омӯзонидани ҷавоб на додан ба бадӣ бо бадӣ.
+patienceLifeEx1Situation	Вақте шуморо қатъ мекунанд
+patienceLifeEx1Response	Танаффус кунед, гӯш диҳед ва ором ҷавоб диҳед.
+patienceLifeEx2Situation	Вақте наздикон сахт сухан мегӯянд
+patienceLifeEx2Response	Бо ҳамон овоз ҷавоб надиҳед; дардро бигӯед, вале на хурдан.
+patienceLifeEx3Situation	Вақте кор суст пеш меравад
+patienceLifeEx3Response	Ба ҳамкорон сахтӣ накунед; қадами навбатиро бе ҳаросӣ гиред.
+patienceLifeEx4Situation	Вақте натиҷаро интизор мешавед
+patienceLifeEx4Response	Кӯшишро идома диҳед ва ба Аллоҳ таваккул кунед.
+patienceLifeEx5Situation	Вақте вазифа душвор аст
+patienceLifeEx5Response	Аз хурд оғоз кунед ва аз хастагӣ даст накашед.
+patienceLifeEx6Situation	Вақте мехоҳед груб ҷавоб диҳед
+patienceLifeEx6Response	Боздоред, суханони нармтар интихоб кунед.
+patienceLifeEx7Situation	Вақте бояд аз гуноҳ канора гиред
+patienceLifeEx7Response	Як бор худро нигоҳ доред ва пагоҳ такрор кунед.
+patienceLifeEx8Situation	Вақте офат дароз мешавад
+patienceLifeEx8Response	Аллоҳро айбдор накунед; дастгирӣ ҷӯед.
+patienceMistake1	Сабрро бо пассивият омехтан.
+patienceMistake1Fix	Сабр — интихоби амали дуруст аст, на беамалӣ.
+patienceMistake2	Аз берун сабр, вале бо сухан осеб расондан.
+patienceMistake2Fix	Назар ба овоз ва ибора, на танҳо хомӯшӣ.
+patienceMistake3	Асабониро баҳонаи грубӣ донистан.
+patienceMistake3Fix	Асабонӣ шарҳ медиҳад, вале ҷавоби тезро ҳаққонӣ намекунад.
+patienceMistake4	Тағйири фаврии ахлоқро интизор шудан.
+patienceMistake4Fix	Бо қадамҳои хурд кор кунед ва пешрафтро қайд кунед.
+patienceMistake5	«Сабр»-ро барои ҳал на кардани мушкилот истифода бурдан.
+patienceMistake5Fix	Сабрро аз гуфтугӯи зарурӣ ҷудо кунед.
+patienceMistake6	Аз дигарон сабр талаб кардан, вале барои худ кор накардан.
+patienceMistake6Fix	Аз реаксияи худ оғоз кунед.
+
+## C. Машқҳо (интихоб ва 7 рӯз)
+
+choosePractice	Машқ интихоб кунед
+choosePracticeSubtitle	Як машқро барои 7 рӯзи оянда интихоб кунед
+startSevenDayPractice	Оғози машқи 7-рӯза
+dailyPracticeTitle	Машқи ҳаррӯза
+goToPracticeSelection	Машқро интихоб кунед
+noActivePracticeTitle	Машқ интихоб нашудааст
+noActivePracticeMessage	Аввал машқро дар роҳи «Сабртар шудан» интихоб кунед.
+markPracticeDone	Иҷрошударо қайд кунед
+todayPracticeLabel	Имрӯз: {practice}
+dayOf	Рӯзи {current} аз {total} рӯз
+daysMarked	{marked} аз {total} рӯз қайд шуд
+debugAdvanceDay	Debug: рӯзи навбатӣ
+practicePauseBeforeResponseTitle	Танаффус пеш аз ҷавоб
+practicePauseBeforeResponseDesc	Вақте хашм пайдо мешавад, танаффуси кӯтоҳ кунед ва фавран ҷавоб надиҳед
+practiceObserveTriggerTitle	Сабаби бесабрӣро мушоҳида кунед
+practiceObserveTriggerDesc	Як бор дар рӯз қайд кунед, ки чӣ бесабрӣ овард, чӣ фикр пайдо шуд ва чӣ кардед
+practiceChooseCalmActionTitle	Амали ором интихоб кунед
+practiceChooseCalmActionDesc	Дар як вазъияти душвор ба ҷои реаксияи тез, ҷавоби ором интихоб кунед
+practicePauseSuitsFor	Барои касе, ки тез ё беандеша ҷавоб медиҳад.
+practicePauseWhatToDo	Пеш аз ҷавоб танаффуси кӯтоҳ кунед, аввалин сухани ба забон омадагиро нагӯед ва ибораи оромтар интихоб кунед.
+practicePauseDoesNotMean	Хомӯш мондан пеши ноинсофӣ ё аз гуфтугӯи зарурӣ канора рафтан.
+practiceObserveSuitsFor	Барои касе, ки намефаҳмад, чаро асабонӣ мешавад.
+practiceObserveWhatToDo	Як бор дар рӯз қайд кунед: чӣ рӯй дод, кадом фикр пайдо шуд, чӣ ҳис кардед, чӣ гуна ҷавоб додед ва чӣ гуна метавонист беҳтар кунед.
+practiceObserveDoesNotMean	Мушоҳида маънои сафед кардани хатоҳои худро надорад.
+practiceCalmSuitsFor	Барои касе, ки аллакай асабониро мушоҳида мекунад, вале мехоҳад реаксияро тағйир диҳад.
+practiceCalmWhatToDo	Дар як вазъияти душвор амали оромро қасдан интихоб кунед: нармтар гуфтан, ҷавобро ба таъхир гузоштан, аз баҳс баромадан, бе хурдан шарҳ додан ё хатои худро эътироф кардан.
+practiceCalmDoesNotMean	Оромӣ маънои заъф ё даст кашидан аз ҳақро надорад.
+practiceDailyActionLabel	Вазифаи имрӯз
+practiceDailyReminder	Имрӯз кӯшиш кунед, ки машқи интихобкардаатонро ҳадди ақал як бор дар амал истифода баред.
+
+## D. Худсанҷӣ ва ёддоштҳо
+
+openSelfAssessment	Кушодани худсанҷӣ
+reflectionQuestionOfDay	Саволи имрӯз
+reflectionHint	Бо забони худ нависед...
+optionalNoteLabel	Қайди кӯтоҳ (ихтиёрӣ)
+selfReflectionSubtitle	Ҷавобҳои шумо танҳо дар ҳамин дастгоҳ нигоҳ дошта мешаванд.
+skipReflection	Аз тафаккур гузаштан
+saveDraft	Нусхаи хом нигоҳ доштан
+saveReflections	Ёддоштҳоро нигоҳ доштан
+reflectionDateLabel	Сабт аз {date}
+viewAllNotes	Ҳамаи сабтҳо
+noReflectionsEmptyMessage	Сабтҳои шахсии шумо пас аз иҷрои машқ дар ин ҷо пайдо мешаванд.
+noReflectionsEmptyTitle	Ҳанӯз сабтҳо нест
+noReflectionsYet	Ҳанӯз ёддошт нест
+yourReflections	Ёддоштҳои шумо
+personalConclusionLabel	Хулосаи шахсӣ
+editReflection	Таҳрири ёддошт
+deleteReflection	Нест кардани ёддошт
+deleteReflectionMessage	Ин ёддошт аз дастгоҳ нест мешавад.
+deleteNote	Нест кардан
+skipQuestion	Гузаронидан
+
+## E. Саволҳои худсанҷӣ (рӯзҳо)
+
+patienceAware1	Дар кадом вазъиятҳо ман зиёдтар сабрро аз даст медиҳам?
+patienceAware2	Бо кӣ ман зиёдтар сахтӣ нишон медиҳам?
+patienceAware3	Ман одатан дар лаҳзаи асабонӣ чӣ мегӯям ё мекунам?
+patienceAware4	Реаксияи ман ба дигарон чӣ таъсир мерасонад?
+patienceAware5	Ман пас аз таркиши асабонӣ зиёдтар аз чӣ афсӯс мехӯрам?
+patienceAware6	Ман дар ҳафтаи оянда чиро мехоҳам тағйир диҳам?
+patienceDailyDay1	Имрӯз дар кадом вазъият барои ман душвортар буд, ки оромӣ нигоҳ дорам?
+patienceDailyDay2	Кадом фикрро пеш аз реаксияи тез мушоҳида кардам?
+patienceDailyDay3	Бо кӣ барои ман хусусан душвор аст, ки сабр кунам?
+patienceDailyDay4	Чӣ ба ман кӯмак кард, ки ҳадди ақал як бор боздорам?
+patienceDailyDay5	Куҷо хомӯшии ман фоидаовар буд ва куҷо бояд оромона сухан мегуфтам?
+patienceDailyDay6	Оё пеши кӣ бояд узр хоҳам?
+patienceDailyDay7	Кадом реаксияро мехоҳам пас аз анҷоми ин роҳ идома диҳам?
+patienceFinal1	Дар кадом вазъиятҳо ман зудтар бесабрӣро мушоҳида кардам?
+patienceFinal2	Оё ҳадди ақал як бор реаксияи тезро боздоштам?
+patienceFinal3	Чӣ ба ман зиёдтар кӯмак кард?
+patienceFinal4	Пеши кӣ бояд рафтори худро ислоҳ кунам?
+patienceFinal5	Кадом машқро мехоҳам идома диҳам?
+patienceFinal6	Кадом қадами оянда барои ман воқеӣ аст?
+patienceReadFocus1	Сабр аз пассивият чӣ гуна фарқ мекунад?
+patienceReadFocus2	Дар кадом вазъиятҳо сабр амал аст?
+patienceReadFocus3	Чӣ ба одам кӯмак мекунад, ки зуд ҷавоб надиҳад?
+patienceReadFocus4	Сабр бо таваккул ба Аллоҳ чӣ гуна пайванд дорад?
+finalReviewQuestionsTitle	Саволҳои ниҳоӣ
+
+## F. Маводи марбут (энсиклопедия)
+
+relatedMaterialsTitle	Маводи марбут
+relatedMaterials	Маводи марбут
+relatedChapterSabr	Сабр
+relatedChapterSabrDesc	Асоси сабр: нигоҳ доштан аз реаксияи нодуруст.
+relatedChapterHilm	Ҳилм
+relatedChapterHilmDesc	Нармӣ ва худдорӣ.
+relatedChapterTawakkul	Таваккул
+relatedChapterTawakkulDesc	Таваккул ба Аллоҳ пас аз амали дуруст.
+relatedChapterShukr	Шукр
+relatedChapterShukrDesc	Дидани неъматҳо ҳатто дар вазъияти душвор.
+relatedChapterRizo	Ризо
+relatedChapterRizoDesc	Қабули тақдир бе тарк кардани кӯшиш.
+openChapter	Кушодани боб
+returnToSabrChapter	Ба боби сабр баргаштан
+
+## G. Хулосаи роҳ ва идома
+
+pathSummaryTitle	Хулоса
+pathStartedOn	Оғоз: {date}
+pathCompletedLabel	Ба анҷом расид
+continueDevelopmentOptions	Қадами навбатӣ
+repeatPractice	Машқро такрор кардан
+chooseAnotherPractice	Машқи дигарро интихоб кунед
+finishPath	Роҳро ба анҷом расонед
+resetPathTitle	Бозсозии роҳ
+resetPathMessage	Тамоми пешрафти ин роҳ аз дастгоҳ нест мешавад. Идома?
+resetPathConfirm	Бозсозӣ

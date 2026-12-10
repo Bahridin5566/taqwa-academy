@@ -1,0 +1,243 @@
+{
+  "lessonId": "topic_life_fair_competition",
+  "title": "Zarar yetkazmaydigan raqobat",
+  "subtitle": "Halol raqobat ishonchni mustahkamlaydi, bozorni rivojlantiradi va jamiyatga foyda keltiradi. Nohalol raqobat esa munosabatlarni buzadi, barakahni yo‘qotadi va odamlarga zarar yetkazadi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_fair_competition_1",
+      "type": "section",
+      "title": "Zarar yetkazmaydigan raqobat"
+    },
+    {
+      "id": "life_fair_competition_2",
+      "type": "mainText",
+      "text": "Islom halol raqobatni taqiqlamaydi. Aksincha, yaxshiroq ishlashga intilish, sifatli mahsulot, yaxshi xizmat va adolatli narx taklif qilish odamlarga foyda keltiradi. Biroq raqobat tuhmat, aldov, sabotaj, raqiblarni noqonuniy ravishda siqib chiqarish, yashirin til biriktirish yoki boshqalarning huquqlarini buzish bilan kechsa, gunohga aylanadi."
+    },
+    {
+      "id": "life_fair_competition_3",
+      "type": "mainText",
+      "text": "Muammo g‘alaba qozonish istagi Allohning roziligidan ustun bo‘lib qolganda yuzaga keladi. Shunda inson yolg‘on mish-mishlarni tarqatadi, mahsulotining nuqsonlarini yashiradi, boshqalarning obro‘siga putur yetkazadi, kelishuvlarni buzadi yoki ustunlikka erishish uchun harom yo‘llardan foydalanadi."
+    },
+    {
+      "id": "life_fair_competition_4",
+      "type": "mainText",
+      "text": "Yechim faqat halol yo‘llar bilan raqobat qilishdir: sifatni yaxshilash, kasbiy mahoratni oshirish, narxni qonuniy yo‘llar bilan pasaytirish, shartnomalarga rioya qilish va boshqalarning huquqlarini hurmat qilish. Xaridorlarni jalb qilish maqsadida narxni odatiy tarzda pasaytirishning o‘zi taqiqlanmagan, agar u aldov, adolatsizlik yoki boshqalarning huquqlarini buzish bilan bog‘liq bo‘lmasa."
+    },
+    {
+      "id": "life_fair_competition_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_fair_competition_6",
+      "type": "introduction",
+      "text": "Halol raqobat ishonchni mustahkamlaydi, bozorni rivojlantiradi va jamiyatga foyda keltiradi. Nohalol raqobat esa munosabatlarni buzadi, barakahni yo‘qotadi va odamlarga zarar yetkazadi."
+    },
+    {
+      "id": "life_fair_competition_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_fair_competition_8",
+      "type": "mainText",
+      "text": "Mo‘min boshqalarga zarar yetkazish orqali emas, balki halolligi bilan eng yaxshi bo‘lishga intiladi."
+    },
+    {
+      "id": "life_fair_competition_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_fair_competition_10",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n«...Yaxshilik va taqvoda bir-biringizga yordam bering, gunoh va adovatda esa bir-biringizga yordam bermang.»\n«Al-Moida» surasi, 5:2.",
+      "_closed": true
+    },
+    {
+      "id": "life_fair_competition_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo marhamat qiladi:\n«Bir-biringizning mol-mulkini nohaq yo‘l bilan yemang.»\n«Al-Baqara» surasi, 2:188.",
+      "_closed": true
+    },
+    {
+      "id": "life_fair_competition_12",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo marhamat qiladi:\n«Har bir tuhmatchi va ayb izlovchining holiga voy!»\n«Al-Humaza» surasi, 104:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_fair_competition_13",
+      "type": "mainText",
+      "text": "Bu oyatlar adolatsizlikni, tuhmatni va boshqalarning mol-mulkini nohaq egallashni taqiqlaydi."
+    },
+    {
+      "id": "life_fair_competition_14",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_fair_competition_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Bir-biringizga hasad qilmanglar, bir-biringiz uchun narxni aldov yo‘li bilan oshirmanglar, bir-biringizga nafrat qilmanglar... va bir-biringizning savdosini buzib qo‘ymanglar.»\nSahih Muslim (2564).",
+      "_closed": true
+    },
+    {
+      "id": "life_fair_competition_16",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Abdulloh ibn Umar رضي الله عنه rivoyat qilganlar, Payg‘ambar ﷺ dedilar:\n«Bir-biringizning savdosini buzib qo‘ymanglar.»\nSahih al-Buxoriy (2140); Sahih Muslim (1412).",
+      "_closed": true
+    },
+    {
+      "id": "life_fair_competition_17",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_fair_competition_18",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari savdoda halollikka intilganlar, zulmdan saqlanganlar va bozorning boshqa ishtirokchilari huquqlarini hurmat qilganlar. Ular foyda gunohni oqlamasligini yaxshi tushunganlar."
+    },
+    {
+      "id": "life_fair_competition_19",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_fair_competition_20",
+      "type": "mainText",
+      "text": "Imom an-Navaviy boshqaning savdosini buzishni taqiqlovchi hadisni sharhlar ekan, bu taqiq odamlar o‘rtasidagi adolatsizlik va zararning oldini olishga qaratilganini bayon qilgan. Qarang: «Sharh Sahih Muslim», 1412-hadis sharhi."
+    },
+    {
+      "id": "life_fair_competition_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy «Fath al-Bari»da 2140-hadisni sharhlar ekan, Shariat adovat va huquqlarning buzilishiga olib boradigan savdo usullarini taqiqlashini ta’kidlagan."
+    },
+    {
+      "id": "life_fair_competition_22",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_fair_competition_23",
+      "type": "mainText",
+      "text": "Bir tadbirkor mahsulot sifatini yaxshilaydi, xarajatlarni kamaytiradi va xaridorlarga yanada qulay narx taklif qiladi. Boshqasi esa raqibi haqida yolg‘on mish-mishlar tarqatadi va uning bitimlarini barbod qilishga urinadi. Birinchisi halol raqobat qiladi, ikkinchisi esa adolatsizlik qiladi."
+    },
+    {
+      "id": "life_fair_competition_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_fair_competition_25",
+      "type": "commonMistake",
+      "text": "Raqiblarga tuhmat qilish."
+    },
+    {
+      "id": "life_fair_competition_26",
+      "type": "commonMistake",
+      "text": "Boshqalarning ishiga yoki bitimlariga sabotaj qilish."
+    },
+    {
+      "id": "life_fair_competition_27",
+      "type": "commonMistake",
+      "text": "Ustunlikka erishish uchun xaridorlarni aldash."
+    },
+    {
+      "id": "life_fair_competition_28",
+      "type": "commonMistake",
+      "text": "Noqonuniy til biriktirish."
+    },
+    {
+      "id": "life_fair_competition_29",
+      "type": "commonMistake",
+      "text": "Har qanday narx pasaytirishni taqiqlangan deb hisoblash."
+    },
+    {
+      "id": "life_fair_competition_30",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_fair_competition_31",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_fair_competition_32",
+      "type": "section",
+      "title": "Ustunlikka halol yo‘l bilan erishyapmanmi?"
+    },
+    {
+      "id": "life_fair_competition_33",
+      "type": "section",
+      "title": "Raqiblarimga zarar yetkazmayapmanmi?"
+    },
+    {
+      "id": "life_fair_competition_34",
+      "type": "section",
+      "title": "Raqobat paytida ham adolatni saqlayapmanmi?"
+    },
+    {
+      "id": "life_fair_competition_35",
+      "type": "section",
+      "title": "Harom foydadan voz kechishga tayyormanmi?"
+    },
+    {
+      "id": "life_fair_competition_36",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_fair_competition_37",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Raqobat usullaringizni baholang.",
+        "Mish-mishlar, tuhmat va har qanday nohalol usullardan voz keching.",
+        "Mahsulot yoki xizmat sifati qanday yaxshilanishi mumkinligi haqida o‘ylang.",
+        "Kelishuvlarga rioya qiling va bozorning boshqa ishtirokchilari huquqlarini hurmat qiling."
+      ]
+    },
+    {
+      "id": "life_fair_competition_38",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_fair_competition_39",
+      "type": "mainText",
+      "text": "Islom sifat, foyda va adolatga asoslangan halol raqobatni rag‘batlantiradi, biroq odamlarga tuhmat, sabotaj, til biriktirish, aldov va raqiblarni noqonuniy ravishda siqib chiqarish orqali zarar yetkazishni taqiqlaydi. Monopoliyaga qarshi qonunchilik, tijorat shartnomalari, raqobat huquqi va ayrim savdo amaliyotlari bilan bog‘liq murakkab masalalarda ishonchli, ilmli olimga hamda malakali yuristga murojaat qilish lozim."
+    }
+  ]
+}

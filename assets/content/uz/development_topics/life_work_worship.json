@@ -1,0 +1,538 @@
+{
+  "lessonId": "topic_life_work_worship",
+  "title": "Mehnat ibodat sifatida",
+  "subtitle": "Voyaga yetgan odamlarning aksariyati hayotining katta qismini mehnat bilan o‘tkazadi. Ular mahsulot ishlab chiqaradi, hosil yetishtiradi, savdo qiladi, quradi, ta’lim beradi, davolaydi, odamlar va yuklarni tashiydi, xizmat ko‘rsatadi, tashkilotlarni boshqaradi yoki oilasiga g‘amxo‘rlik qiladi. Mehnat insonga o‘zini va yaqinlarini ta’minlash, jamiyatga foyda keltirish hamda o‘z qadr-qimmatini saqlashga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_work_worship_1",
+      "type": "section",
+      "title": "Mehnat ibodat sifatida"
+    },
+    {
+      "id": "life_work_worship_2",
+      "type": "mainText",
+      "text": "Voyaga yetgan odamlarning aksariyati hayotining katta qismini mehnat bilan o‘tkazadi. Ular mahsulot ishlab chiqaradi, hosil yetishtiradi, savdo qiladi, quradi, ta’lim beradi, davolaydi, odamlar va yuklarni tashiydi, xizmat ko‘rsatadi, tashkilotlarni boshqaradi yoki oilasiga g‘amxo‘rlik qiladi. Mehnat insonga o‘zini va yaqinlarini ta’minlash, jamiyatga foyda keltirish hamda o‘z qadr-qimmatini saqlashga yordam beradi."
+    },
+    {
+      "id": "life_work_worship_3",
+      "type": "mainText",
+      "text": "Biroq shunchaki band bo‘lishning o‘zi hali ibodat degani emas. Inson halol rizq topish va odamlarga foyda keltirish uchun mehnat qilishi ham mumkin, taqiqlangan sohada ishlashi, aldashi, shartnomalarni buzishi, vazifalariga beparvo qarashi yoki faqat maqtov va boshqalardan ustun bo‘lishga intilishi ham mumkin."
+    },
+    {
+      "id": "life_work_worship_4",
+      "type": "mainText",
+      "text": "Ba’zan odamlar: «Har qanday ish — ibodat», deydilar. Bunday ibora izohga muhtoj. Agar faoliyatning o‘zi joiz bo‘lsa, insonning niyati to‘g‘ri bo‘lsa va vazifalar vijdonan bajarilsa, mehnat ibodatga aylanishi mumkin. Agar esa ish harom bilan bog‘liq bo‘lsa yoki adolatsizlik bilan kechsa, yaxshi niyat uni joiz qilib qo‘ymaydi."
+    },
+    {
+      "id": "life_work_worship_5",
+      "type": "mainText",
+      "text": "Shuning uchun musulmon oddiy mehnat qaysi shartlarda ma’naviy qiymat kasb etishi va Alloh huzurida savobga sabab bo‘lishini tushunishi muhim."
+    },
+    {
+      "id": "life_work_worship_6",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim"
+    },
+    {
+      "id": "life_work_worship_7",
+      "type": "mainText",
+      "text": "Ba’zi odamlar hayotni «diniy» va «oddiy» qismlarga ajratadilar. Ular faqat namoz, ro‘za, Qur’on tilovati va boshqa mashhur ibodat turlarini ibodat deb biladilar, mehnatni esa faqat pul topish vositasi sifatida qabul qiladilar."
+    },
+    {
+      "id": "life_work_worship_8",
+      "type": "mainText",
+      "text": "Shu sababli inson ish joyida Allohni unutishi, masjidda tiyiladigan narsalarga ishda yo‘l qo‘yishi va o‘z mehnatining sifatini diniy mas’uliyat bilan bog‘lamasligi mumkin."
+    },
+    {
+      "id": "life_work_worship_9",
+      "type": "mainText",
+      "text": "Yana bir haddan oshish — har qanday kasbiy faoliyatni, uning joizligi, insonning niyati va xulq-atvoridan qat’i nazar, ibodat deb e’lon qilishdir. Shunda diniy so‘zlar bilan beparvolik, aldov, odamlarning huquqlarini buzish yoki ochiqdan-ochiq harom sohada ishlash oqlana boshlaydi."
+    },
+    {
+      "id": "life_work_worship_10",
+      "type": "mainText",
+      "text": "To‘g‘ri tushuncha imon bilan kundalik hayotni birlashtirishga yordam beradi. Musulmon Allohga belgilangan ibodat turlari bilan ibodat qiladi va ayni paytda to‘g‘ri niyat hamda vijdonlilik orqali joiz kundalik ishlarni savob manbaiga aylantirishga intiladi."
+    },
+    {
+      "id": "life_work_worship_11",
+      "type": "section",
+      "title": "Asosiy fikr"
+    },
+    {
+      "id": "life_work_worship_12",
+      "type": "mainText",
+      "text": "Inson foydali ish bilan band bo‘lgani yoki maosh olayotgani uchungina mehnat avtomatik ravishda ibodatga aylanmaydi."
+    },
+    {
+      "id": "life_work_worship_13",
+      "type": "mainText",
+      "text": "Joiz mehnat ibodatga aylanishi uchun uchta asosiy shart zarur."
+    },
+    {
+      "id": "life_work_worship_14",
+      "type": "mainText",
+      "text": "Birinchisi — ishning o‘zi va daromad topish usuli joiz bo‘lishi kerak."
+    },
+    {
+      "id": "life_work_worship_15",
+      "type": "mainText",
+      "text": "Alloh taqiqlagan narsa orqali Unga yaqinlashib bo‘lmaydi. Yaxshi niyat harom faoliyatni, aldovni, birovning molini o‘zlashtirishni yoki majburiyatlarni buzishni ibodatga aylantirmaydi."
+    },
+    {
+      "id": "life_work_worship_16",
+      "type": "mainText",
+      "text": "Ikkinchisi — niyat to‘g‘ri bo‘lishi kerak."
+    },
+    {
+      "id": "life_work_worship_17",
+      "type": "mainText",
+      "text": "Inson o‘zini va oilasini halol yo‘l bilan ta’minlashni, zaruratsiz odamlardan so‘ramaslikni, qaramog‘idagilar oldidagi vazifasini bajarishni, jamiyatga foyda keltirishni va daromadining bir qismini xayrli ishlarga sarflashni niyat qilishi mumkin."
+    },
+    {
+      "id": "life_work_worship_18",
+      "type": "mainText",
+      "text": "Shu bilan birga, inson tabiiy ravishda maosh, foyda, kasbiy rivojlanish va turmush sharoitini yaxshilashni istashi mumkin. Joiz dunyoviy manfaatga erishish to‘g‘ri niyatga zid emas. Muhimi, bu manfaat harom yo‘l bilan qo‘lga kiritilmasin va Alloh oldidagi mas’uliyatni chetga surib qo‘ymasin."
+    },
+    {
+      "id": "life_work_worship_19",
+      "type": "mainText",
+      "text": "Uchinchisi — ish vijdonan bajarilishi kerak."
+    },
+    {
+      "id": "life_work_worship_20",
+      "type": "mainText",
+      "text": "To‘g‘ri niyat kechikish, beparvolik, bajarilmagan vazifalar, yolg‘on hisobotlar, ishni munosib tarzda bajarish imkoniyati bo‘la turib sifatsiz bajarish yoki birovning molidan ruxsatsiz foydalanishni oqlamaydi."
+    },
+    {
+      "id": "life_work_worship_21",
+      "type": "mainText",
+      "text": "Demak, joizlik faoliyatning chegaralarini belgilaydi, niyat unga ma’naviy ma’no beradi, vijdonlilik esa niyatning rostligini amalda tasdiqlaydi."
+    },
+    {
+      "id": "life_work_worship_22",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_work_worship_23",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Namoz ado etilgach, yer yuziga tarqalinglar, Allohning fazlini izlanglar va najot topishingiz uchun Allohni ko‘p zikr qilinglar.»\n«Al-Jumu’a» surasi, 62:10.",
+      "_closed": true
+    },
+    {
+      "id": "life_work_worship_24",
+      "type": "mainText",
+      "text": "Bu oyat ibodat bilan rizq izlash bir-biriga qarama-qarshi emasligini ko‘rsatadi. Namozni ado etgach, inson Allohni eslashda davom etgan holda halol rizq izlash uchun yo‘lga chiqishi mumkin."
+    },
+    {
+      "id": "life_work_worship_25",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«U sizlar uchun yerni bo‘ysundirgan Zotdir. Bas, uning kengliklarida yuringlar va Uning rizqidan yenglar. Qayta tirilish ham Uning huzurigadir.»\n«Al-Mulk» surasi, 67:15.",
+      "_closed": true
+    },
+    {
+      "id": "life_work_worship_26",
+      "type": "mainText",
+      "text": "Insonga joiz sabablarni ishga solish, mehnat qilish va rizq izlash buyurilgan. Shu bilan birga, rizqni oxir-oqibat Alloh berishini va qaytish Uning huzuriga bo‘lishini esda tutishi kerak."
+    },
+    {
+      "id": "life_work_worship_27",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Alloh senga bergan narsalar bilan oxirat diyorini istagin, ammo bu dunyodagi nasibangni ham unutma. Alloh senga yaxshilik qilganidek, sen ham yaxshilik qil. Yer yuzida buzg‘unchilik qilishga intilma. Albatta, Alloh buzg‘unchilarni sevmaydi.»\n«Al-Qasas» surasi, 28:77.",
+      "_closed": true
+    },
+    {
+      "id": "life_work_worship_28",
+      "type": "mainText",
+      "text": "Bu oyat muvozanatni saqlashga o‘rgatadi: dunyoviy imkoniyatlardan oxirat yo‘lida foydalanish, joiz ehtiyojlarni rad etmaslik va farovonlikka intilishni adolatsizlik manbaiga aylantirmaslik."
+    },
+    {
+      "id": "life_work_worship_29",
+      "type": "section",
+      "title": "Sahih Sunnat nima deydi"
+    },
+    {
+      "id": "life_work_worship_30",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ aytdilar:\n«Albatta, amallar niyatlarga bog‘liqdir va har bir kishiga niyat qilgan narsasi beriladi.»\nSahih al-Buxoriy (1); Sahih Muslim (1907).",
+      "_closed": true
+    },
+    {
+      "id": "life_work_worship_31",
+      "type": "mainText",
+      "text": "Bu hadis tashqi ko‘rinishda bir xil bo‘lgan amallar nega Alloh huzurida turli qiymatga ega bo‘lishi mumkinligini tushunish uchun asosdir. Bir inson faqat dunyoviy manfaat uchun ishlaydi, boshqasi esa halol daromad topish bilan birga o‘z vazifalarini bajarish va odamlarga foyda keltirishni niyat qiladi."
+    },
+    {
+      "id": "life_work_worship_32",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ yana aytdilar:\n«Hech kim o‘z qo‘li mehnati bilan topgan taomidan yaxshiroq taom yemagan. Allohning payg‘ambari Dovud ham o‘z qo‘li bilan topgan narsasidan yer edi.»\nSahih al-Buxoriy (2072).",
+      "_closed": true
+    },
+    {
+      "id": "life_work_worship_33",
+      "type": "mainText",
+      "text": "Bu hadis halol va mustaqil mehnatning fazilatini ko‘rsatadi. Biroq u pul uchun qilinadigan har qanday amal yaxshi bo‘lib qoladi, degani emas. Gap joiz va halol daromad haqida bormoqda."
+    },
+    {
+      "id": "life_work_worship_34",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ yana aytdilar:\n«Agar musulmon Allohning savobini umid qilib oilasiga nafaqa qilsa, bu uning uchun sadaqa hisoblanadi.»\nSahih al-Buxoriy (55); Sahih Muslim (1002).",
+      "_closed": true
+    },
+    {
+      "id": "life_work_worship_35",
+      "type": "mainText",
+      "text": "Oilani ta’minlash kundalik vazifadir, ammo Allohning roziligini ko‘zlash niyati tufayli u savobga sabab bo‘ladi."
+    },
+    {
+      "id": "life_work_worship_36",
+      "type": "mainText",
+      "text": "Demak, mehnat joiz bo‘lsa, to‘g‘ri niyat bilan qilinsa hamda aldovsiz, adolatsizliksiz va odamlarning huquqlariga beparvo bo‘lmasdan bajarilsa, ibodatga aylanishi mumkin."
+    },
+    {
+      "id": "life_work_worship_37",
+      "type": "mainText",
+      "text": "Muayyan kasbning joizligi, mehnat shartnomasi shartlari, korporativ majburiyatlar, soliqqa tortish, moliya, intellektual mulk yoki qonunchilik bilan bog‘liq murakkab masalalar yuzaga kelsa, ishonchli va bilimli olimga hamda tegishli sohaning malakali mutaxassisiga murojaat qilish lozim."
+    },
+    {
+      "id": "life_work_worship_38",
+      "type": "section",
+      "title": "Rasululloh ﷺning sahobalari buni qanday tushunganlar"
+    },
+    {
+      "id": "life_work_worship_39",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari joiz mehnatni imonga to‘sqinlik deb bilmaganlar. Ular savdo-sotiq, dehqonchilik, hunarmandchilik va boshqa foydali ishlar bilan shug‘ullanganlar hamda ayni paytda Alloh oldidagi mas’uliyatlarini saqlaganlar."
+    },
+    {
+      "id": "life_work_worship_40",
+      "type": "mainText",
+      "text": "Oisha رضي الله عنها rivoyat qilganlar: Abu Bakr as-Siddiq رضي الله عنه xalifa bo‘lganlarida, shunday deganlar:"
+    },
+    {
+      "id": "life_work_worship_41",
+      "type": "mainText",
+      "text": "«Qavmim mening kasbim oilamni ta’minlab kelganini biladi. Endi men musulmonlarning ishlari bilan bandman. Shuning uchun Abu Bakrning oilasi ushbu moldan ta’minlanadi, u esa musulmonlarga xizmat qilish uchun mehnat qiladi.»"
+    },
+    {
+      "id": "life_work_worship_42",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (2070)."
+    },
+    {
+      "id": "life_work_worship_43",
+      "type": "mainText",
+      "text": "Bu rivoyat Abu Bakr رضي الله عنه oilasini o‘z mehnati bilan ta’minlaganini, jamoat mas’uliyatini zimmasiga olganidan keyin esa shaxsiy daromadini musulmonlarga xizmat qilgani uchun unga tegishli bo‘lgan ta’minotdan aniq ajratganini ko‘rsatadi."
+    },
+    {
+      "id": "life_work_worship_44",
+      "type": "mainText",
+      "text": "Ibn Abbos رضي الله عنهما musulmonlar dastlab haj paytida savdo qilishdan xavotirlanganlarini, toki quyidagi oyat nozil bo‘lguniga qadar shunday bo‘lganini xabar qilganlar:"
+    },
+    {
+      "id": "life_work_worship_45",
+      "type": "mainText",
+      "text": "«Rabbingizning fazlini izlashingizda sizlarga gunoh yo‘q.»"
+    },
+    {
+      "id": "life_work_worship_46",
+      "type": "mainText",
+      "text": "«Al-Baqara» surasi, 2:198; Sahih al-Buxoriy (1770)."
+    },
+    {
+      "id": "life_work_worship_47",
+      "type": "mainText",
+      "text": "Bu joiz daromad ibodatga zid emasligini ko‘rsatadi, agar inson Alloh belgilagan vazifalar va chegaralarga rioya qilsa."
+    },
+    {
+      "id": "life_work_worship_48",
+      "type": "mainText",
+      "text": "Sahobalarning tushunchasi har qanday bandlik avtomatik ravishda ibodat hisoblanadi, degan ma’noda bo‘lmagan. Ular mehnatni joizlik, mas’uliyat, huquqlarga rioya qilish va Allohdan qo‘rqish bilan bog‘laganlar."
+    },
+    {
+      "id": "life_work_worship_49",
+      "type": "section",
+      "title": "Olimlar qanday tushuntirganlar"
+    },
+    {
+      "id": "life_work_worship_50",
+      "type": "mainText",
+      "text": "Imom an-Navaviy «Amallar niyatlarga bog‘liq» hadisini sharhlar ekan, amallarni baholash va savob olishda niyatning ahamiyatini tushuntirgan. Qarang: «Sharh Sahih Muslim», 1907-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_work_worship_51",
+      "type": "mainText",
+      "text": "Ibn Rajab al-Hanbaliy niyat ibodatni oddiy amaldan ajratishini va amal qanday maqsadlar uchun bajarilayotganini farqlash imkonini berishini tushuntirgan. Qarang: «Jomi’ al-ulum va-l-hikam», birinchi hadis sharhi."
+    },
+    {
+      "id": "life_work_worship_52",
+      "type": "mainText",
+      "text": "Bundan kelib chiqadiki, uyqu, ovqatlanish, dam olish, ta’lim olish va mehnat joiz bo‘lsa hamda inson ular yordamida vazifalarini bajarish va yaxshilik qilish uchun kuch olishni niyat qilsa, savob keltirishi mumkin. Ammo shunchaki yaxshi niyatni tilga olish harom faoliyatni to‘g‘rilamaydi va vazifalarni vijdonan bajarishning o‘rnini bosmaydi."
+    },
+    {
+      "id": "life_work_worship_53",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_work_worship_54",
+      "type": "mainText",
+      "text": "Bir xil joiz ishni bajarayotgan ikki xodimni tasavvur qiling."
+    },
+    {
+      "id": "life_work_worship_55",
+      "type": "mainText",
+      "text": "Birinchisi faqat maosh uchun keladi. U zarur minimumni bajaradi, hech kim ko‘rmayotganda esa vazifalariga beparvo qaraydi."
+    },
+    {
+      "id": "life_work_worship_56",
+      "type": "mainText",
+      "text": "Ikkinchisi ham maosh olishni istaydi, ammo shu bilan birga oilasini halol ta’minlashni, odamlarga qaram bo‘lmaslikni, shartnomani bajarishni va foyda keltirishni niyat qiladi. U ish vaqtini ehtiyot qiladi, birovning narsasini o‘zlashtirmaydi va vazifalarini sifatli bajarishga harakat qiladi."
+    },
+    {
+      "id": "life_work_worship_57",
+      "type": "mainText",
+      "text": "Tashqi tomondan ikkalasi ham bir joyda ishlaydi va bir xil haq oladi."
+    },
+    {
+      "id": "life_work_worship_58",
+      "type": "mainText",
+      "text": "Ammo ularning niyatlari va xulq-atvori turlicha."
+    },
+    {
+      "id": "life_work_worship_59",
+      "type": "mainText",
+      "text": "Ikkinchi xodimning to‘g‘ri niyati uning joiz mehnatini ibodatga aylantirishi mumkin. Lekin savob faqat qalbdagi fikrlarga bog‘liq emas: uning amallari bildirgan niyatiga mos bo‘lishi kerak."
+    },
+    {
+      "id": "life_work_worship_60",
+      "type": "mainText",
+      "text": "Mehnatning ibodat bo‘lishi ish paytida doimo diniy so‘zlarni aytib turish degani emas. Bu Allohni eslash, joiz chegaralarga rioya qilish, vazifalarni halol bajarish va yaxshi maqsadga intilish deganidir."
+    },
+    {
+      "id": "life_work_worship_61",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_work_worship_62",
+      "type": "mainText",
+      "text": "Ota yoki ona oilasini joiz oziq-ovqat, uy-joy, davolanish va ta’lim bilan ta’minlash uchun mehnat qiladi. Ular Alloh oldidagi vazifalarini bajarish niyatini yangilaydilar va harom daromaddan saqlanadilar."
+    },
+    {
+      "id": "life_work_worship_63",
+      "type": "mainText",
+      "text": "Xodim topshirilgan ishni doimiy nazoratsiz ham sifatli bajaradi, chunki uni faqat rahbar emas, Alloh ham ko‘rib turganini tushunadi."
+    },
+    {
+      "id": "life_work_worship_64",
+      "type": "mainText",
+      "text": "Tadbirkor foydali mahsulot ishlab chiqaradi, xodimlarning mehnat haqini halol to‘laydi va mahsulotdagi o‘ziga ma’lum nuqsonlarni yashirmaydi. Uning foydaga intilishi, vosita va usullar joiz bo‘lib qolgan ekan, ibodatga zid emas."
+    },
+    {
+      "id": "life_work_worship_65",
+      "type": "mainText",
+      "text": "Shifokor, o‘qituvchi, usta yoki haydovchi kasbiy vazifalar va xavfsizlik qoidalariga beparvo bo‘lmagan holda odamlarga haqiqiy foyda keltirishga harakat qiladi."
+    },
+    {
+      "id": "life_work_worship_66",
+      "type": "mainText",
+      "text": "Inson uy-ro‘zg‘or ishlari bilan shug‘ullanadi, ovqat tayyorlaydi, bolalar yoki keksa qarindoshlarga g‘amxo‘rlik qiladi. Agar bu ishlar vazifalarni bajarish va Allohning roziligini ko‘zlab qilinsa, ular uchun maosh to‘lanmasa ham savob manbaiga aylanishi mumkin."
+    },
+    {
+      "id": "life_work_worship_67",
+      "type": "mainText",
+      "text": "Xodim o‘z lavozimi alohida bir shubhali amalni o‘z ichiga olishini aniqlaydi. U butun kasb haqida shoshilinch hukm chiqarmaydi, balki holatni o‘rganadi va ishonchli olim hamda tegishli soha mutaxassisiga murojaat qiladi."
+    },
+    {
+      "id": "life_work_worship_68",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_work_worship_69",
+      "type": "commonMistake",
+      "text": "Har qanday ish avtomatik ravishda ibodat deb hisoblash."
+    },
+    {
+      "id": "life_work_worship_70",
+      "type": "commonMistake",
+      "text": "Yaxshi niyat harom kasb yoki nohalol daromad topish usulini joiz qilib qo‘yadi, deb o‘ylash."
+    },
+    {
+      "id": "life_work_worship_71",
+      "type": "commonMistake",
+      "text": "Yaxshi niyatlarni tilga olish, ammo mehnat vazifalarini bajarmaslik."
+    },
+    {
+      "id": "life_work_worship_72",
+      "type": "commonMistake",
+      "text": "Maosh yoki foydaga intilishni ixlos bilan mos kelmaydi, deb hisoblash."
+    },
+    {
+      "id": "life_work_worship_73",
+      "type": "commonMistake",
+      "text": "Ish bilan bandlikni bahona qilib namoz va boshqa vazifalarga beparvo qarash."
+    },
+    {
+      "id": "life_work_worship_74",
+      "type": "commonMistake",
+      "text": "Ish vaqti, jihozlar yoki ish beruvchining mol-mulkidan ruxsatsiz shaxsiy maqsadlarda foydalanish."
+    },
+    {
+      "id": "life_work_worship_75",
+      "type": "commonMistake",
+      "text": "Faqat haq to‘lanadigan mehnatni foydali deb bilish hamda joiz uy mehnati va oilaga g‘amxo‘rlikni kam baholash."
+    },
+    {
+      "id": "life_work_worship_76",
+      "type": "commonMistake",
+      "text": "Yetarli bilimsiz murakkab kasblar va shartnomalar haqida qat’iy hukmlar chiqarish."
+    },
+    {
+      "id": "life_work_worship_77",
+      "type": "section",
+      "title": "O‘zingizni tekshiring"
+    },
+    {
+      "id": "life_work_worship_78",
+      "type": "questions",
+      "title": "O‘zingizni tekshiring",
+      "text": "Quyidagi savollar ustida o‘ylab ko‘ring.",
+      "items": []
+    },
+    {
+      "id": "life_work_worship_79",
+      "type": "section",
+      "title": "Mening ishim va daromad topish usulim joizmi?"
+    },
+    {
+      "id": "life_work_worship_80",
+      "type": "section",
+      "title": "Ish kunini qanday niyat bilan boshlayman?"
+    },
+    {
+      "id": "life_work_worship_81",
+      "type": "section",
+      "title": "O‘zimni va mas’ul bo‘lgan kishilarimni halol ta’minlashga intilyapmanmi?"
+    },
+    {
+      "id": "life_work_worship_82",
+      "type": "section",
+      "title": "Hech kim nazorat qilmayotganda ham vazifalarimni vijdonan bajaryapmanmi?"
+    },
+    {
+      "id": "life_work_worship_83",
+      "type": "mainText",
+      "text": "Ish beruvchi, xodimlar, mijozlar, hamkorlar yoki jamiyatning huquqlarini buzmayapmanmi?"
+    },
+    {
+      "id": "life_work_worship_84",
+      "type": "section",
+      "title": "Ishim farz ibodatlarga va oilaga g‘amxo‘rlik qilishga xalal bermayaptimi?"
+    },
+    {
+      "id": "life_work_worship_85",
+      "type": "mainText",
+      "text": "Qobiliyatlarimni haqiqiy foyda uchun ishlatyapmanmi yoki faqat e’tirof va ustunlik uchunmi?"
+    },
+    {
+      "id": "life_work_worship_86",
+      "type": "mainText",
+      "text": "Murakkab diniy, moliyaviy yoki huquqiy masalalarga duch kelganimda bilimli kishilarga murojaat qilyapmanmi?"
+    },
+    {
+      "id": "life_work_worship_87",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_work_worship_88",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Ushbu hafta davomida quyidagi ishlarni bajarishga harakat qiling.",
+      "items": [
+        "Ishni boshlashdan oldin halol rizq topish, vazifalarni bajarish va foyda keltirish niyatingizni yangilang.",
+        "Ba’zan beparvo bajaradigan bitta ish vazifangizni tanlang va uni tuzatishga harakat qiling.",
+        "Birovning vaqti, mol-mulki, materiallari yoki ma’lumotidan ruxsatsiz foydalanmayotganingizni tekshiring.",
+        "Ish farz namozni o‘tkazib yuborishga yoki oila oldidagi aniq vazifalarga beparvo bo‘lishga sabab bo‘lmasligini kuzating.",
+        "Har bir ish kunining oxirida o‘zingizdan so‘rang: «Bugun ishimdagi qaysi narsa niyatimga mos bo‘ldi va qaysi narsa tuzatishga muhtoj?»",
+        "Mehnat qilish imkoniyati uchun Allohga shukr qiling va Undan sizga joiz, pok va barakali rizq berishini so‘rang."
+      ]
+    },
+    {
+      "id": "life_work_worship_89",
+      "type": "section",
+      "title": "Qisqa xulosa"
+    },
+    {
+      "id": "life_work_worship_90",
+      "type": "mainText",
+      "text": "Yodda tuting:"
+    },
+    {
+      "id": "life_work_worship_91",
+      "type": "mainText",
+      "text": "✔ Har qanday ish avtomatik ravishda ibodatga aylanmaydi."
+    },
+    {
+      "id": "life_work_worship_92",
+      "type": "mainText",
+      "text": "✔ Mehnat joiz bo‘lsa, to‘g‘ri niyat bilan bajarilsa va vijdonan ado etilsa, ibodatga aylanishi mumkin."
+    },
+    {
+      "id": "life_work_worship_93",
+      "type": "mainText",
+      "text": "✔ Yaxshi niyat harom faoliyat, aldov yoki odamlarning huquqlarini buzishni oqlamaydi."
+    },
+    {
+      "id": "life_work_worship_94",
+      "type": "mainText",
+      "text": "✔ Halol maosh olish va oilaning hayotini yaxshilash istagi ibodatga zid emas."
+    },
+    {
+      "id": "life_work_worship_95",
+      "type": "mainText",
+      "text": "✔ Mehnat sifati, shartnomalarga rioya qilish va boshqalarning huquqlarini hurmat qilish diniy mas’uliyatning bir qismidir."
+    },
+    {
+      "id": "life_work_worship_96",
+      "type": "mainText",
+      "text": "✔ Kundalik mehnat orqali inson Allohning roziligiga intilsa va niyatini amallari bilan tasdiqlasa, u savob keltirishi mumkin."
+    },
+    {
+      "id": "life_work_worship_97",
+      "type": "mainText",
+      "text": "✔ Kasblar, shartnomalar, moliya va huquq bilan bog‘liq murakkab masalalarda ishonchli va bilimli olimga hamda tegishli sohaning malakali mutaxassisiga murojaat qilish zarur."
+    }
+  ]
+}

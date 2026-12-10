@@ -1,0 +1,498 @@
+{
+  "lessonId": "topic_life_diligence",
+  "title": "Mehnatda vijdonlilik",
+  "subtitle": "Ba’zan dindorlik faqat namoz, ro‘za va boshqa mashhur ibodat turlari bilan bog‘lanadi, insonning ish joyidagi xulq-atvoriga esa e’tibor berilmaydi. Natijada u masjidda e’tiborli bo‘lishi, ammo ish beruvchi, xodimlar, mijozlar yoki hamkorlar oldida mas’uliyatsiz bo‘lishi mumkin.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_diligence_1",
+      "type": "section",
+      "title": "Mehnatda vijdonlilik"
+    },
+    {
+      "id": "life_diligence_2",
+      "type": "mainText",
+      "text": "Mehnat inson hayotining katta qismini egallaydi. U orqali inson o‘zini va oilasini ta’minlaydi, shartnomalarni bajaradi, mahsulot ishlab chiqaradi, xizmat ko‘rsatadi va jamiyatga foyda keltiradi. Shuning uchun mehnat sifati nafaqat kasbiy obro‘, balki Alloh oldidagi mas’uliyat bilan ham bog‘liqdir."
+    },
+    {
+      "id": "life_diligence_3",
+      "type": "mainText",
+      "text": "Muammo shunda yuzaga keladiki, inson ish joyida shunchaki bo‘lishni yoki topshirilgan vazifani faqat yuzaki bajarishni yetarli deb hisoblaydi. U kechikishi, ish vaqtini behuda sarflashi, kamchiliklarni yashirishi, sifatni pasaytirishi, boshqalarning mol-mulkidan ruxsatsiz foydalanishi yoki o‘z vazifalarini boshqalarga yuklashi mumkin."
+    },
+    {
+      "id": "life_diligence_4",
+      "type": "mainText",
+      "text": "Mehnatda vijdonlilik degani inson zimmasiga olgan vazifani halol bajarishi, o‘ziga ishonib topshirilgan narsani asrashi, odamlarning huquqlariga rioya qilishi hamda bilim, imkoniyat va kelishilgan shartlar ruxsat bergan darajada ishni sifatli bajarishidir. Bu mutlaqo xatosiz yoki erishib bo‘lmaydigan darajadagi mukammallikni talab qilmaydi, ammo samimiy sa’y-harakatni, mas’uliyatni va ongli ravishdagi beparvolikdan voz kechishni talab qiladi."
+    },
+    {
+      "id": "life_diligence_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_diligence_6",
+      "type": "introduction",
+      "text": "Ba’zan dindorlik faqat namoz, ro‘za va boshqa mashhur ibodat turlari bilan bog‘lanadi, insonning ish joyidagi xulq-atvoriga esa e’tibor berilmaydi. Natijada u masjidda e’tiborli bo‘lishi, ammo ish beruvchi, xodimlar, mijozlar yoki hamkorlar oldida mas’uliyatsiz bo‘lishi mumkin."
+    },
+    {
+      "id": "life_diligence_7",
+      "type": "introduction",
+      "text": "Yana bir xato — vijdonlilikni faqat tashqi natija bilan baholashdir. Ish tugallangandek ko‘rinishi mumkin, ammo u shartnomani buzish, kamchiliklarni yashirish, sifatsiz materiallardan foydalanish yoki yolg‘on hisobotlar bilan bajarilgan bo‘lishi mumkin."
+    },
+    {
+      "id": "life_diligence_8",
+      "type": "introduction",
+      "text": "Bunday munosabat odamlarga zarar yetkazadi, ishonchni yemiradi va daromadni adolatsizlik bilan bulg‘aydi. To‘g‘ri yechim — ish vazifasini inson nafaqat odamlar, balki Alloh oldida ham javobgar bo‘lgan omonat deb qabul qilishdir."
+    },
+    {
+      "id": "life_diligence_9",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_diligence_10",
+      "type": "mainText",
+      "text": "Mehnatda vijdonlilik o‘zaro bog‘liq bo‘lgan bir necha fazilatlardan iborat."
+    },
+    {
+      "id": "life_diligence_11",
+      "type": "mainText",
+      "text": "Inson aynan nimani bajarishga zimmasiga olganini aniq tushunishi kerak. U bajara olmaydigan narsani va’da qilishi yoki boshidan rioya qilish niyati bo‘lmagan shartlarni qabul qilishi mumkin emas."
+    },
+    {
+      "id": "life_diligence_12",
+      "type": "mainText",
+      "text": "U ish vaqtini, mol-mulkni, materiallarni, ma’lumotlarni va vazifalarni bajarish uchun o‘ziga topshirilgan vakolatlarni asrashi kerak. Ishonib topshirilgan hech bir narsadan ruxsatsiz shaxsiy maqsadlarda foydalanish mumkin emas."
+    },
+    {
+      "id": "life_diligence_13",
+      "type": "mainText",
+      "text": "U ishni tegishli sifatda bajarishga intilishi kerak. Agar xato, nuqson yoki zarar yetkazish xavfi aniqlansa, ularni ataylab yashirish mumkin emas."
+    },
+    {
+      "id": "life_diligence_14",
+      "type": "mainText",
+      "text": "Shuningdek, u adolatli bo‘lishi kerak. Vijdonlilik nafaqat xodimdan, balki ish beruvchi, rahbar, buyurtmachi va biznes egasidan ham talab qilinadi. Kelishilgan ishni talab qilib, ayni paytda to‘lovni kechiktirish, shartlarni roziliksiz o‘zgartirish yoki oldindan kelishilmagan vazifalarni yuklash mumkin emas."
+    },
+    {
+      "id": "life_diligence_15",
+      "type": "mainText",
+      "text": "Shu bilan birga, vijdonlilik inson bajarib bo‘lmaydigan ishni bajarishga, dam olmasdan ishlashga yoki o‘z huquqlari buzilishiga chidashga majbur degani emas. U halol va kelishilgan vazifalarni sidqidildan bajarishni, muammo yuzaga kelganda esa uni ochiq aytib, adolatli yechim izlashni anglatadi."
+    },
+    {
+      "id": "life_diligence_16",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_diligence_17",
+      "type": "quranEvidence",
+      "text": "Alloh taolo dedi:\n«Albatta, Alloh sizlarga omonatlarni o‘z egalariga topshirishingizni va odamlar orasida hukm qilganingizda adolat bilan hukm qilishingizni buyuradi.»\n«An-Niso» surasi, 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_diligence_18",
+      "type": "mainText",
+      "text": "Ish vaqti, tashkilotning mol-mulki, topshirilgan mablag‘lar, hujjatlar va vazifalar omonat hisoblanadi. Inson ular bilan shartnomaga muvofiq muomala qilishi va o‘zining haqqi bo‘lmagan narsani o‘zlashtirmasligi kerak."
+    },
+    {
+      "id": "life_diligence_19",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo dedi:\n«O‘lchov va vazndan urib qoluvchilarga halokat bo‘lsin! Ular odamlardan o‘lchab olganlarida to‘liq oladilar, ammo odamlarga o‘lchab yoki tortib berganlarida kam beradilar.»\n«Al-Mutaffifin» surasi, 83:1–3.",
+      "_closed": true
+    },
+    {
+      "id": "life_diligence_20",
+      "type": "mainText",
+      "text": "Bu oyatlar ikki xil mezonni qoralaydi: o‘zi uchun hamma narsani to‘liq talab qilish, ammo boshqalarning haqqini kamaytirish. Bu qoida nafaqat savdo va taroziga, balki inson kelishilgan haqni oladigan, ammo ataylab lozim bo‘lganidan kamroq ish bajaradigan har qanday vazifaga ham taalluqlidir."
+    },
+    {
+      "id": "life_diligence_21",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo dedi:\n«Bir-biringizning mol-mulklaringizni nohaq yo‘l bilan yemang.»\n«Al-Baqara» surasi, 2:188.",
+      "_closed": true
+    },
+    {
+      "id": "life_diligence_22",
+      "type": "mainText",
+      "text": "Inson ataylab bajarmaydigan ish uchun haq olishi, boshqalarning mol-mulkini o‘zlashtirishi yoki xizmat imkoniyatlaridan haqqisiz foydalanishi odamlarning mol-mulkiga nisbatan adolatsiz munosabatga kirishi mumkin."
+    },
+    {
+      "id": "life_diligence_23",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_diligence_24",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ dedilar:\n«Har biringiz qo‘riqchisiz va har biringiz o‘zingizga ishonib topshirilgan narsa haqida so‘ralasiz.»\nSahih al-Buxoriy (7138); Sahih Muslim (1829).",
+      "_closed": true
+    },
+    {
+      "id": "life_diligence_25",
+      "type": "mainText",
+      "text": "Bu hadis mas’uliyatning umumiy qoidasini belgilaydi. Rahbar boshqarayotgan kishilar uchun, xodim o‘ziga topshirilgan ish uchun, mol-mulk egasi esa boshqalarning huquqlariga qanday munosabatda bo‘lishi uchun javobgardir."
+    },
+    {
+      "id": "life_diligence_26",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Rasululloh ﷺ dedilar:\n«Kim bizni aldasa, u bizdan emas.»\nSahih Muslim (101).",
+      "_closed": true
+    },
+    {
+      "id": "life_diligence_27",
+      "type": "mainText",
+      "text": "Mehnatdagi aldov yolg‘on hisobotlarda, mahsulotdagi nuqsonni yashirishda, bajarilgan ish hajmini oshirib ko‘rsatishda, materiallarni almashtirishda, ish vaqtini noto‘g‘ri hisobga olishda yoki mijoz va ish beruvchini ataylab chalg‘itishda namoyon bo‘lishi mumkin."
+    },
+    {
+      "id": "life_diligence_28",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ yana dedilar:\n«Munofiqning alomatlari uchta: gapirganda yolg‘on gapiradi, va’da berganda va’dasiga xilof qiladi va unga omonat topshirilganda xiyonat qiladi.»\nSahih al-Buxoriy (33); Sahih Muslim (59).",
+      "_closed": true
+    },
+    {
+      "id": "life_diligence_29",
+      "type": "mainText",
+      "text": "Bu hadis vijdonlilikka zid bo‘lgan sifatlar — yolg‘on, majburiyatlarni buzish va omonatga xiyonat qilish haqida ogohlantiradi. Shuning uchun musulmon nafaqat ishning natijasiga, balki u qanday yo‘l bilan bajarilayotganiga ham e’tibor berishi kerak."
+    },
+    {
+      "id": "life_diligence_30",
+      "type": "mainText",
+      "text": "Vijdonan bajarilgan mehnat aniq shartnomani, halol ijroni, omonatga ehtiyotkorona munosabatni va xatolarni tuzatishni talab qiladi. Agar mehnat vazifalari, mahsulot sifati, tomonlarning mas’uliyati, to‘lov, xavfsizlik, kasbiy standartlar yoki qonunchilik bilan bog‘liq murakkab masalalar yuzaga kelsa, ishonchli va bilimli olimga hamda tegishli sohaning malakali mutaxassisiga murojaat qilish lozim."
+    },
+    {
+      "id": "life_diligence_31",
+      "type": "section",
+      "title": "Rasululloh ﷺning sahobalari buni qanday tushunganlar"
+    },
+    {
+      "id": "life_diligence_32",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari omonat, majburiyatlar va topshirilgan vazifani halol bajarish diniy mas’uliyatning bir qismi ekanini tushunganlar. Ular Allohga ibodatni odamlarga adolatli munosabatda bo‘lish va zimmalariga olgan vazifalarni bajarishdan ajratmaganlar."
+    },
+    {
+      "id": "life_diligence_33",
+      "type": "mainText",
+      "text": "Abdulloh ibn Umar رضي الله عنهما rivoyat qilganlar: Rasululloh ﷺ dedilar:"
+    },
+    {
+      "id": "life_diligence_34",
+      "type": "mainText",
+      "text": "«Har biringiz qo‘riqchisiz va har biringiz o‘zingizga ishonib topshirilgan narsa haqida so‘ralasiz.»"
+    },
+    {
+      "id": "life_diligence_35",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (7138); Sahih Muslim (1829)."
+    },
+    {
+      "id": "life_diligence_36",
+      "type": "mainText",
+      "text": "Sahobalar bu hadisni keng ma’noda tushunganlar: ishonib topshirilgan har qanday vazifa — rahbarlik, mol-mulk, oila yoki topshirilgan ish bo‘ladimi — Alloh oldidagi mas’uliyatni talab qiladi."
+    },
+    {
+      "id": "life_diligence_37",
+      "type": "mainText",
+      "text": "Shuningdek, Abdulloh ibn Mas’ud رضي الله عنه rivoyat qilganlar: Rasululloh ﷺ dedilar:"
+    },
+    {
+      "id": "life_diligence_38",
+      "type": "mainText",
+      "text": "«Rostgo‘ylik yaxshilikka yetaklaydi, yaxshilik esa Jannatga yetaklaydi. Inson rost gapirishda davom etadi, hatto Alloh huzurida rostgo‘y deb yoziladi. Yolg‘on esa fujurga yetaklaydi, fujur esa Do‘zaxga yetaklaydi. Inson yolg‘on gapirishda davom etadi, hatto Alloh huzurida yolg‘onchi deb yoziladi.»"
+    },
+    {
+      "id": "life_diligence_39",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (6094); Sahih Muslim (2607)."
+    },
+    {
+      "id": "life_diligence_40",
+      "type": "mainText",
+      "text": "Bu hadis nafaqat so‘zlarga, balki xulq-atvorga ham taalluqlidir. Vijdonli mehnat rostgo‘yliksiz bo‘lishi mumkin emas, ongli ravishdagi aldov esa odamlar orasidagi ishonchni buzadi."
+    },
+    {
+      "id": "life_diligence_41",
+      "type": "section",
+      "title": "Olimlar qanday tushuntirganlar"
+    },
+    {
+      "id": "life_diligence_42",
+      "type": "mainText",
+      "text": "Imom an-Navaviy «Har biringiz qo‘riqchisiz...» hadisini sharhlar ekan, har bir inson o‘z mavqei va vazifasiga muvofiq o‘ziga ishonib topshirilgan narsa uchun javobgar ekanini tushuntirgan. Qarang: «Sharh Sahih Muslim», 1829-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_diligence_43",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy «Kim bizni aldasa, u bizdan emas» hadisini sharhlar ekan, bu hadis odamlar o‘rtasidagi munosabatlarda har qanday aldov va haqiqatni yashirishdan qattiq ogohlantirish ekanini yozgan. Qarang: «Fath al-Boriy», «Kim bizni aldasa, u bizdan emas» hadisi sharhi."
+    },
+    {
+      "id": "life_diligence_44",
+      "type": "mainText",
+      "text": "Bundan kelib chiqadiki, vijdonlilik faqat ochiq aldovning yo‘qligida emas, balki topshirilgan vazifani halol bajarishda, shartnomalarga rioya qilishda, odamlarning huquqlarini hurmat qilishda va ishonchdan shaxsiy manfaat uchun foydalanmaslikda namoyon bo‘ladi."
+    },
+    {
+      "id": "life_diligence_45",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_diligence_46",
+      "type": "mainText",
+      "text": "Ikki xodimni tasavvur qiling."
+    },
+    {
+      "id": "life_diligence_47",
+      "type": "mainText",
+      "text": "Ikkalasi ham bir xil maosh oladi va bir xil lavozimda ishlaydi."
+    },
+    {
+      "id": "life_diligence_48",
+      "type": "mainText",
+      "text": "Birinchisi vazifalarini faqat uni kuzatishganda bajaradi. U tez-tez kechikadi, xatolarini yashiradi, ish vaqtini shaxsiy ishlarga sarflaydi va eng muhimi haq olish deb hisoblaydi."
+    },
+    {
+      "id": "life_diligence_49",
+      "type": "mainText",
+      "text": "Ikkinchisi ham maosh oladi, ammo o‘z ishini omonat deb tushunadi. U shartnomaga rioya qilishga, xatolarini tan olishga, kamchiliklarni yashirmaslikka va ish beruvchining mol-mulkiga ehtiyotkorlik bilan munosabatda bo‘lishga harakat qiladi."
+    },
+    {
+      "id": "life_diligence_50",
+      "type": "mainText",
+      "text": "Tashqi tomondan ikkalasi ham birdek muvaffaqiyatli ko‘rinishi mumkin."
+    },
+    {
+      "id": "life_diligence_51",
+      "type": "mainText",
+      "text": "Ammo Alloh huzurida ularning mehnati faqat natija bilan emas, balki halollik, mas’uliyat va omonatga bo‘lgan munosabat bilan baholanadi."
+    },
+    {
+      "id": "life_diligence_52",
+      "type": "mainText",
+      "text": "Vijdonlilik tekshiruvchi kelganida emas, balki inson Alloh uning qilayotgan barcha ishlarini bilishini anglaganida boshlanadi."
+    },
+    {
+      "id": "life_diligence_53",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_diligence_54",
+      "type": "mainText",
+      "text": "Xodim ishga vaqtida keladi, vazifalarini to‘liq bajaradi va boshqalarning qilgan ishini o‘ziga nisbat bermaydi."
+    },
+    {
+      "id": "life_diligence_55",
+      "type": "mainText",
+      "text": "Rahbar vazifalarni xodimlar o‘rtasida halol taqsimlaydi, adolatsiz tarafkashlik qilmaydi va mehnatni belgilangan mezonlar asosida baholaydi."
+    },
+    {
+      "id": "life_diligence_56",
+      "type": "mainText",
+      "text": "Tadbirkor ishlab chiqarishdagi nuqsonni aniqlaydi va ko‘proq foyda olish uchun ma’lum muammoni yashirmasdan, bu haqda xaridorga xabar beradi."
+    },
+    {
+      "id": "life_diligence_57",
+      "type": "mainText",
+      "text": "Quruvchi obyekt xavfsizligiga ta’sir qilishi mumkin bo‘lgan xatoni payqaydi. Uni yashirish o‘rniga mas’ul shaxslarga xabar beradi va uni tuzatishga erishadi."
+    },
+    {
+      "id": "life_diligence_58",
+      "type": "mainText",
+      "text": "Shifokor, muhandis, o‘qituvchi, haydovchi yoki boshqa mutaxassis hujjatlardagi ma’lumotlar haqiqatga mos kelmasligini bilsa, ularga imzo chekmaydi."
+    },
+    {
+      "id": "life_diligence_59",
+      "type": "mainText",
+      "text": "Xodim ish beruvchining ayrim talablari qonunchilikka, shartnomaga yoki Shariat me’yorlariga zid bo‘lishi mumkinligini tushunadi. U shoshma-shosharlik bilan qaror chiqarmaydi, balki vaziyatni aniqlashtiradi va zarur bo‘lsa, ishonchli va bilimli olim hamda tegishli sohaning malakali mutaxassisiga murojaat qiladi."
+    },
+    {
+      "id": "life_diligence_60",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_diligence_61",
+      "type": "commonMistake",
+      "text": "Ish joyida shunchaki bo‘lishning o‘zi kifoya, deb hisoblash."
+    },
+    {
+      "id": "life_diligence_62",
+      "type": "commonMistake",
+      "text": "Hech kim bilmaydi, degan umidda xatolarni yashirish."
+    },
+    {
+      "id": "life_diligence_63",
+      "type": "commonMistake",
+      "text": "Ishdagi mol-mulk, materiallar, transport yoki jihozlardan ruxsatsiz shaxsiy maqsadlarda foydalanish."
+    },
+    {
+      "id": "life_diligence_64",
+      "type": "commonMistake",
+      "text": "To‘liq haqni olgan holda ish sifatini ataylab pasaytirish."
+    },
+    {
+      "id": "life_diligence_65",
+      "type": "commonMistake",
+      "text": "O‘z vazifalarini boshqalarning roziligisiz ularga yuklash."
+    },
+    {
+      "id": "life_diligence_66",
+      "type": "commonMistake",
+      "text": "Kelishuvlarni ahamiyatsiz deb hisoblab buzish."
+    },
+    {
+      "id": "life_diligence_67",
+      "type": "commonMistake",
+      "text": "Boshqalardan halollikni talab qilib, o‘z beparvoligini oqlash."
+    },
+    {
+      "id": "life_diligence_68",
+      "type": "commonMistake",
+      "text": "Murakkab mehnat, shartnoma yoki huquqiy masalalar haqida yetarli bilimga ega bo‘lmasdan qat’iy hukmlar chiqarish."
+    },
+    {
+      "id": "life_diligence_69",
+      "type": "section",
+      "title": "O‘zingizni tekshiring"
+    },
+    {
+      "id": "life_diligence_70",
+      "type": "questions",
+      "title": "O‘zingizni tekshiring",
+      "text": "Quyidagi savollar ustida o‘ylab ko‘ring.",
+      "items": []
+    },
+    {
+      "id": "life_diligence_71",
+      "type": "section",
+      "title": "Hech kim meni nazorat qilmayotganda ham ishimni xuddi shunday vijdonan bajaryapmanmi?"
+    },
+    {
+      "id": "life_diligence_72",
+      "type": "section",
+      "title": "Ish vaqtidan halol foydalanayapmanmi?"
+    },
+    {
+      "id": "life_diligence_73",
+      "type": "section",
+      "title": "Xabar berishim kerak bo‘lgan xato, nuqson yoki muammolarni yashirmayapmanmi?"
+    },
+    {
+      "id": "life_diligence_74",
+      "type": "mainText",
+      "text": "O‘zimga ishonib topshirilgan mol-mulk va ma’lumotlarga ehtiyotkorlik bilan munosabatda bo‘layapmanmi?"
+    },
+    {
+      "id": "life_diligence_75",
+      "type": "mainText",
+      "text": "Ish beruvchi, xodimlar, mijozlar, hamkorlar yoki jamiyatning huquqlarini buzmayapmanmi?"
+    },
+    {
+      "id": "life_diligence_76",
+      "type": "section",
+      "title": "Ixtiyoriy ravishda qabul qilgan va’dalarim va shartlarimni bajarayapmanmi?"
+    },
+    {
+      "id": "life_diligence_77",
+      "type": "section",
+      "title": "Xatomni tan olishga va uni tuzatishga tayyormanmi?"
+    },
+    {
+      "id": "life_diligence_78",
+      "type": "mainText",
+      "text": "Mehnat, shartnomalar yoki qonunchilik bilan bog‘liq murakkab masalalarga duch kelganimda bilimli kishilarga murojaat qilayapmanmi?"
+    },
+    {
+      "id": "life_diligence_79",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_diligence_80",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Ushbu hafta davomida quyidagi ishlarni bajarishga harakat qiling.",
+      "items": [
+        "Har kuni ishni o‘zingizga ishonib topshirilgan vazifani halol va sifatli bajarish niyati bilan boshlang.",
+        "Ish vaqtini behuda sarflash odatingiz bor-yo‘qligini tekshiring.",
+        "Agar o‘z xatoyingizni aniqlasangiz, uni yashirmang, balki imkon qadar tezroq tuzatishga harakat qiling.",
+        "Sizga ishonib topshirilgan mol-mulk, materiallar, hujjatlar va ma’lumotlarga ehtiyotkorlik bilan munosabatda bo‘ling.",
+        "Har bir ish kunining oxirida o‘zingizdan so‘rang: «Bugun menga ishonib topshirilgan vazifani imkonim boricha halol bajardimmi?»",
+        "Mehnat qilish imkoniyati uchun Allohga shukr qiling va Undan sizga rostgo‘ylik, mas’uliyat va ishingizda baraka ato etishini so‘rang."
+      ]
+    },
+    {
+      "id": "life_diligence_81",
+      "type": "section",
+      "title": "Qisqa xulosa"
+    },
+    {
+      "id": "life_diligence_82",
+      "type": "mainText",
+      "text": "Yodda tuting:"
+    },
+    {
+      "id": "life_diligence_83",
+      "type": "mainText",
+      "text": "✔ Vijdonlilik islomiy axloq va Alloh oldidagi mas’uliyatning bir qismidir."
+    },
+    {
+      "id": "life_diligence_84",
+      "type": "mainText",
+      "text": "✔ Vazifalarni halol bajarish, shartnomalarga rioya qilish va ishonib topshirilgan narsaga ehtiyotkorlik bilan munosabatda bo‘lish ishonchlilik belgilaridir."
+    },
+    {
+      "id": "life_diligence_85",
+      "type": "mainText",
+      "text": "✔ Vijdonlilik faqat natijada emas, balki ishni qanday bajarishda ham namoyon bo‘ladi."
+    },
+    {
+      "id": "life_diligence_86",
+      "type": "mainText",
+      "text": "✔ Xatolarni yashirish, aldov va ishonchga xiyonat qilish islomiy axloqqa zid."
+    },
+    {
+      "id": "life_diligence_87",
+      "type": "mainText",
+      "text": "✔ Hech kim nazorat qilmayotgan paytda ham mas’uliyat saqlanib qoladi."
+    },
+    {
+      "id": "life_diligence_88",
+      "type": "mainText",
+      "text": "✔ Halol va sifatli mehnat odamlar o‘rtasidagi ishonchni mustahkamlaydi hamda Alloh huzurida savob olishga sabab bo‘ladi."
+    },
+    {
+      "id": "life_diligence_89",
+      "type": "mainText",
+      "text": "✔ Mehnat vazifalari, shartnomalar, kasbiy mas’uliyat, qonunchilik va tomonlarning huquqlari bilan bog‘liq murakkab masalalarda ishonchli va bilimli olimga hamda tegishli sohaning malakali mutaxassisiga murojaat qilish zarur."
+    }
+  ]
+}

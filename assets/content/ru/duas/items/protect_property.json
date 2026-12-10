@@ -1,0 +1,13 @@
+{
+  "id": "protect_property",
+  "type": "collection",
+  "status": "available",
+  "item_ids": [
+    "entering_home",
+    "leaving_home",
+    "stopping_place",
+    "new_home",
+    "from_harm"
+  ],
+  "notes": "Дуа не отменяет необходимость запирать имущество, соблюдать пожарную безопасность, выполнять условия хранения и использовать законные средства защиты."
+}

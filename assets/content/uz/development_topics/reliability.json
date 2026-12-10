@@ -1,0 +1,520 @@
+{
+  "lessonId": "topic_character_reliability",
+  "title": "Ishonchlilik",
+  "subtitle": "Ishonchlilik — Alloh va odamlar topshirgan har bir amanatni halol saqlashdir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Nisa 4:58; Al-Anfal 8:27; Al-Ahzab 33:72",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sunan Abu Dawud; Sunan at-Tirmidhi; Musnad Ahmad; Shu'ab al-Iman",
+      "reference": "Abu Dawud 3534; At-Tirmidhi 1264; Ahmad 12383",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "reliability_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "reliability_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "reliability_why_2",
+      "type": "introduction",
+      "text": "Ulardan biriga bemalol pulni, hujjatlarni, muhim ishni yoki hatto oilaviy sirni ham ishonib topshirish mumkin."
+    },
+    {
+      "id": "reliability_why_3",
+      "type": "introduction",
+      "text": "U hech qachon aldamaydi, birovning haqqini o‘zlashtirmaydi va ishonchni oqlaydi."
+    },
+    {
+      "id": "reliability_why_4",
+      "type": "introduction",
+      "text": "Ikkinchi kishi esa odamlarga bildirilgan ishonchni tez-tez buzadi."
+    },
+    {
+      "id": "reliability_why_5",
+      "type": "introduction",
+      "text": "Hatto kichik bir vazifani ham unga topshirish qiyin, chunki hech kim uni halol va vijdonan bajarishiga ishonmaydi."
+    },
+    {
+      "id": "reliability_why_6",
+      "type": "introduction",
+      "text": "Odamlar qaysi biriga ko‘proq ishonadilar?"
+    },
+    {
+      "id": "reliability_why_7",
+      "type": "introduction",
+      "text": "Alloh qaysi birini yaxshi ko‘radi?"
+    },
+    {
+      "id": "reliability_why_8",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "reliability_why_9",
+      "type": "introduction",
+      "text": "Aynan ishonchlilik musulmonning eng muhim fazilatlaridan biridir."
+    },
+    {
+      "id": "reliability_why_10",
+      "type": "introduction",
+      "text": "Odamlar o‘rtasidagi ishonch, mustahkam oilalar, muvaffaqiyatli biznes va sog‘lom jamiyat aynan shu fazilat ustiga quriladi."
+    },
+    {
+      "id": "reliability_why_11",
+      "type": "introduction",
+      "text": "Ishonchlilik bo‘lmasa, na do‘stlik, na hamkorlik va na o‘zaro hurmat saqlanib qoladi."
+    },
+    {
+      "id": "reliability_why_12",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar o‘zlarining mutlaq ishonchliliklari bilan mashhur bo‘lganlar."
+    },
+    {
+      "id": "reliability_why_13",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yorqin namoyon bo‘lgan."
+    },
+    {
+      "id": "reliability_why_14",
+      "type": "introduction",
+      "text": "Payg‘ambarlikdan oldin ham Makka ahli u zotni Al-Amin — \"Ishonchli\" deb ataganlar."
+    },
+    {
+      "id": "reliability_why_15",
+      "type": "introduction",
+      "text": "Hatto dushmanlari ham o‘z qimmatbaho narsalarini u zotning huzurlarida saqlaganlar, chunki ular Rasululloh ﷺ hech qachon ishonchga xiyonat qilmasliklarini bilganlar."
+    },
+    {
+      "id": "reliability_why_16",
+      "type": "introduction",
+      "text": "Shuning uchun Islom o‘rgatadiki, ishonchlilik shunchaki yaxshi fazilat emas."
+    },
+    {
+      "id": "reliability_why_17",
+      "type": "introduction",
+      "text": "Bu Alloh oldidagi mas'uliyatdir."
+    },
+    {
+      "id": "reliability_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda ishonchlilik nimani anglatishini;",
+        "nima uchun omonatni saqlash musulmonning burchi ekanini;",
+        "omonatning qanday turlari mavjudligini;",
+        "nima uchun ishonchga xiyonat qilish og‘ir gunohlardan biri ekanini;",
+        "qanday qilib o‘zingizda haqiqiy ishonchlilik fazilatini tarbiyalashni."
+      ]
+    },
+    {
+      "id": "reliability_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "reliability_main_1",
+      "type": "mainText",
+      "text": "Ishonchlilik — bu inson Alloh va odamlar tomonidan unga ishonib topshirilgan barcha omonatlarni halol saqlashi, o‘z vazifalarini vijdonan bajarishi va hech qachon o‘ziga bildirilgan ishonchga ataylab xiyonat qilmasligidir. Ishonchlilik haqiqiy iymon va go‘zal axloqning eng muhim belgilaridan biridir."
+    },
+    {
+      "id": "reliability_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "reliability_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, Alloh sizlarga omonatlarni o‘z egalariga topshirishingizni buyuradi...\"\n\"An-Niso\" surasi, 4:58."
+    },
+    {
+      "id": "reliability_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh har qanday omonatni halol ravishda egasiga qaytarishni buyuradi. Bu mol-mulkka, vazifalarga, mas'uliyatlarga va barcha boshqa omonatlarga taalluqlidir."
+    },
+    {
+      "id": "reliability_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey iymon keltirganlar! Allohga va Rasulga xiyonat qilmanglar hamda o‘zingizga ishonib topshirilgan omonatlarga bila turib xiyonat qilmanglar.\"\n\"Al-Anfol\" surasi, 8:27."
+    },
+    {
+      "id": "reliability_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nOmonatga xiyonat qilish katta gunohdir. Mo‘min o‘ziga bildirilgan ishonchning har qanday ko‘rinishdagi xiyonatidan saqlanishi kerak."
+    },
+    {
+      "id": "reliability_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Biz omonatni osmonlarga, yerga va tog‘larga taklif qildik. Ular uni ko‘tarishdan bosh tortdilar va undan qo‘rqdilar. Uni esa inson zimmasiga oldi...\"\n\"Al-Ahzob\" surasi, 33:72."
+    },
+    {
+      "id": "reliability_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh inson zimmasiga yuklangan mas'uliyatning naqadar ulkan ekanini ko‘rsatmoqda. Har bir inson Parvardigor unga ishonib topshirgan barcha omonatlar uchun javobgardir."
+    },
+    {
+      "id": "reliability_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "reliability_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Senga omonat topshirgan kishiga omonatini qaytar va senga xiyonat qilgan kishiga sen xiyonat qilma.\"\nRivoyat qilgan:\nImom Abu Dovud, \"Sunan\", Hadis №3534.\nImom at-Termiziy, \"Sunan\", Hadis №1264."
+    },
+    {
+      "id": "reliability_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nMusulmon boshqalarning xulq-atvoridan qat'i nazar halol va ishonchli bo‘lib qolishi shart. Kimdir bizga xiyonat qilgani bizga ham xiyonat qilish huquqini bermaydi."
+    },
+    {
+      "id": "reliability_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Molik رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Ishonib bo‘lmaydigan kishining iymoni komil emas. Ahdiga vafo qilmaydigan kishining dini ham komil emas.\"\nRivoyat qilgan:\nImom Ahmad, \"Musnad\", Hadis №12383.\nAl-Bayhaqiy, \"Shu'ab al-Iman\"."
+    },
+    {
+      "id": "reliability_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nIshonchlilik shu qadar muhimki, Rasululloh ﷺ uni iymonning komilligi bilan bog‘laganlar. Inson qanchalik ishonchli bo‘lsa, uning iymoni shunchalik kuchli va odamlarning unga bo‘lgan ishonchi shunchalik mustahkam bo‘ladi."
+    },
+    {
+      "id": "reliability_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "reliability_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه aytganlar:\n\"Agar inson ishonchli bo‘lsa, uning iymoni yanada mustahkam bo‘ladi. Agar u omonatga xiyonat qilsa, o‘z dinini zaiflashtiradi.\"\nManba:\nBu Umar رضي الله عنهning mashhur hikmatli so‘zi bo‘lib, Islom axloqiga oid kitoblar va ilk asarlar to‘plamlarida keltirilgan."
+    },
+    {
+      "id": "reliability_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar ishonchlilikni shunchaki yaxshi fazilat deb bilmaganlar. U insonning iymoni kuchli va Allohdan qo‘rqadigan banda ekanining belgisi hisoblangan."
+    },
+    {
+      "id": "reliability_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Amanat faqat mol-dunyo emas. Har bir inson o‘ziga ishonib topshirilgan barcha narsalar uchun mas'uldir.\"\nManba:\nBu Ibn Mas'ud رضي الله عنهning mashhur hikmatli so‘zi bo‘lib, ilk asarlar to‘plamlarida va Islom axloqiga oid kitoblarda keltirilgan."
+    },
+    {
+      "id": "reliability_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar amanat tushunchasini juda keng ma'noda tushunganlar. Amanatga mol-mulk, oila, vazifalar, ilm, lavozim va Alloh inson zimmasiga yuklagan barcha huquq va mas'uliyatlar kiradi."
+    },
+    {
+      "id": "reliability_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "reliability_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "reliability_scholars_2",
+      "type": "quote",
+      "text": "\"Amanat Allohning ham, insonlarning ham barcha huquqlarini o‘z ichiga oladi. Inson ularni to‘g‘ri saqlashi va lozim darajada ado etishi shart.\""
+    },
+    {
+      "id": "reliability_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* (omonat va ishonchlilik haqidagi hadislarga sharhlari)."
+    },
+    {
+      "id": "reliability_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar shuni ko‘rsatadiki, ishonchlilik faqat mol-mulkni saqlash bilan cheklanmaydi."
+    },
+    {
+      "id": "reliability_scholars_5",
+      "type": "mainText",
+      "text": "U musulmonning butun hayotini va barcha mas'uliyatlarini qamrab oladi."
+    },
+    {
+      "id": "reliability_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "reliability_scholars_7",
+      "type": "quote",
+      "text": "\"Ishonchlilik dinning eng buyuk asoslaridan biridir. Uning yo‘qolishi esa axloq buzilishining alomatlaridan biridir.\""
+    },
+    {
+      "id": "reliability_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalbni poklash va Islom axloqi haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "reliability_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar omonatni saqlash har bir mo‘minning eng muhim burchlaridan biri ekanini eslatadi."
+    },
+    {
+      "id": "reliability_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "reliability_simple_1",
+      "type": "mainText",
+      "text": "Ishonchlilik (amanat, الأمانة) — bu insonga ishonib topshirilgan barcha narsalarni halol saqlash va zimmasiga yuklangan vazifalarni vijdonan bajarishdir."
+    },
+    {
+      "id": "reliability_simple_2",
+      "type": "mainText",
+      "text": "Amanat faqat birovning mol-mulki emas."
+    },
+    {
+      "id": "reliability_simple_3",
+      "type": "mainText",
+      "text": "Amanatga quyidagilar ham kiradi:"
+    },
+    {
+      "id": "reliability_simple_4",
+      "type": "mainText",
+      "text": "odamlarning mol-mulki;"
+    },
+    {
+      "id": "reliability_simple_5",
+      "type": "mainText",
+      "text": "sirlar va shaxsiy ma'lumotlar;"
+    },
+    {
+      "id": "reliability_simple_6",
+      "type": "mainText",
+      "text": "lavozim va mas'uliyat;"
+    },
+    {
+      "id": "reliability_simple_7",
+      "type": "mainText",
+      "text": "ilm;"
+    },
+    {
+      "id": "reliability_simple_8",
+      "type": "mainText",
+      "text": "oila va farzandlar;"
+    },
+    {
+      "id": "reliability_simple_9",
+      "type": "mainText",
+      "text": "ishdagi vazifalar;"
+    },
+    {
+      "id": "reliability_simple_10",
+      "type": "mainText",
+      "text": "vaqt;"
+    },
+    {
+      "id": "reliability_simple_11",
+      "type": "mainText",
+      "text": "sog‘liq;"
+    },
+    {
+      "id": "reliability_simple_12",
+      "type": "mainText",
+      "text": "Alloh insonga bergan barcha ne'matlar."
+    },
+    {
+      "id": "reliability_simple_13",
+      "type": "mainText",
+      "text": "Ishonchli inson:"
+    },
+    {
+      "id": "reliability_simple_14",
+      "type": "mainText",
+      "text": "birovning haqqini o‘zlashtirmaydi;"
+    },
+    {
+      "id": "reliability_simple_15",
+      "type": "mainText",
+      "text": "o‘ziga ishonib aytilgan sirlarni oshkor qilmaydi;"
+    },
+    {
+      "id": "reliability_simple_16",
+      "type": "mainText",
+      "text": "ishini halol va vijdonan bajaradi;"
+    },
+    {
+      "id": "reliability_simple_17",
+      "type": "mainText",
+      "text": "o‘z lavozimidan noto‘g‘ri foydalanmaydi;"
+    },
+    {
+      "id": "reliability_simple_18",
+      "type": "mainText",
+      "text": "unga ishonib topshirilgan barcha narsaga ehtiyotkorlik bilan munosabatda bo‘ladi;"
+    },
+    {
+      "id": "reliability_simple_19",
+      "type": "mainText",
+      "text": "eng avvalo Alloh oldida javobgar ekanini unutmaydi."
+    },
+    {
+      "id": "reliability_simple_20",
+      "type": "mainText",
+      "text": "Haqiqiy ishonchlilik hech kim kuzatmayotgan paytda namoyon bo‘ladi."
+    },
+    {
+      "id": "reliability_simple_21",
+      "type": "mainText",
+      "text": "Ana shunday lahzalarda inson faqat odamlardanmi yoki Allohdanmi qo‘rqishi ma'lum bo‘ladi."
+    },
+    {
+      "id": "reliability_simple_22",
+      "type": "mainText",
+      "text": "Temir seyfni tasavvur qiling."
+    },
+    {
+      "id": "reliability_simple_23",
+      "type": "mainText",
+      "text": "Odamlar eng qimmatbaho narsalarini uning ichida saqlaydilar, chunki uning ishonchliligiga ishonadilar."
+    },
+    {
+      "id": "reliability_simple_24",
+      "type": "mainText",
+      "text": "Agar seyf o‘ziga topshirilgan narsalarni himoya qila olmasa, endi hech kim undan foydalanmaydi."
+    },
+    {
+      "id": "reliability_simple_25",
+      "type": "mainText",
+      "text": "Inson ham xuddi shunday."
+    },
+    {
+      "id": "reliability_simple_26",
+      "type": "mainText",
+      "text": "Agar u o‘ziga ishonib topshirilgan barcha omonatlarni ehtiyotkorlik bilan saqlasa, odamlar unga to‘liq ishonadilar."
+    },
+    {
+      "id": "reliability_simple_27",
+      "type": "mainText",
+      "text": "Ammo u bir marta ataylab ishonchga xiyonat qilsa, yo‘qotilgan obro‘ni qayta tiklash juda qiyin bo‘ladi."
+    },
+    {
+      "id": "reliability_simple_28",
+      "type": "mainText",
+      "text": "Shuning uchun ishonchlilik insonning eng qimmatli fazilatlaridan biridir."
+    },
+    {
+      "id": "reliability_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "reliability_life_examples",
+      "type": "list",
+      "items": [
+        "Odamlar eng qimmatbaho narsalarini uning ichida saqlaydilar, chunki uning ishonchliligiga ishonadilar.",
+        "Agar seyf o‘ziga topshirilgan narsalarni himoya qila olmasa, endi hech kim undan foydalanmaydi.",
+        "Agar u o‘ziga ishonib topshirilgan barcha omonatlarni ehtiyotkorlik bilan saqlasa, odamlar unga to‘liq ishonadilar."
+      ]
+    },
+    {
+      "id": "reliability_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "reliability_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Amanat faqat pul yoki birovning molidir.\" Yo‘q. Amanatga vaqt, vazifalar, ilm, lavozim, oila, farzandlar, sirlar va Alloh insonga bergan barcha ne'matlar ham kiradi."
+    },
+    {
+      "id": "reliability_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Agar kimdir meni aldagan bo‘lsa, men ham unga xiyonat qilishim mumkin.\" Yo‘q. Islom xiyonatga xiyonat bilan javob berishni taqiqlaydi. Musulmon boshqalarning xatti-harakatidan qat'i nazar halol va ishonchli bo‘lib qolishi kerak."
+    },
+    {
+      "id": "reliability_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Agar menga ishonib topshirilgan narsadan ozgina foydalansam, hech kim bilmaydi.\" Yo‘q. Odamlar bilmasa ham, Alloh hamma narsani biladi. Haqiqiy ishonchlilik aynan hech kim kuzatmayotgan paytda namoyon bo‘ladi."
+    },
+    {
+      "id": "reliability_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Agar men birovning molini o‘g‘irlamagan bo‘lsam, demak ishonchliman.\" Yo‘q. Inson birovning molini olmasligi mumkin, ammo ishdagi vazifalarini bajarmasligi, boshqalarning sirlarini oshkor qilishi, lavozimidan noto‘g‘ri foydalanishi yoki o‘z mas'uliyatlariga beparvo qarashi mumkin. Bularning barchasi ham omonatga xiyonat hisoblanadi."
+    },
+    {
+      "id": "reliability_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "reliability_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Menga bemalol pulni, hujjatlarni yoki muhim ishni ishonib topshirish mumkinmi?",
+        "Men boshqalarning sirlarini saqlay olamanmi?",
+        "Ishim va vazifalarimni vijdonan bajarayapmanmi?",
+        "Menga bildirilgan ishonch yoki lavozimimdan noto‘g‘ri foydalanmayapmanmi?",
+        "Ilmim, vaqtim, sog‘lig‘im va barcha ne'matlarim Allohning omonati ekanini doimo yodda tutamanmi?"
+      ]
+    },
+    {
+      "id": "reliability_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "reliability_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Alloh sizga ishonib topshirgan bir omonatga alohida e'tibor qarating: ish, oila, vaqt, sog‘liq yoki mol-mulk.",
+        "Agar sizda birovning moli, qarzi yoki bajarilmagan majburiyati bo‘lsa, uni imkon qadar tezroq qaytaring yoki ado eting.",
+        "Har kuni kechqurun ilovaga bir voqeani yozing: qachon siz ishonchni saqladingiz, mas'uliyatni bajardingiz yoki sizga topshirilgan omonatni halol ravishda asrab qoldingiz."
+      ]
+    },
+    {
+      "id": "reliability_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "reliability_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Ishonchlilik haqiqiy iymonning eng muhim belgilaridan biridir.",
+        "Amanat Alloh va odamlar sizga ishonib topshirgan barcha narsalarni o‘z ichiga oladi.",
+        "Omonatga xiyonat qilish katta gunohlardan biridir.",
+        "Alloh halol va ishonchli insonlarni sevadi.",
+        "Rasululloh ﷺ Al-Amin — \"Eng Ishonchli Zot\" nomi bilan mashhur edilar.",
+        "Inson har bir omonatga qanchalik mas'uliyat bilan yondashsa, uning iymoni shunchalik mustahkam, odamlarning unga bo‘lgan ishonchi shunchalik kuchli va u Allohning roziligiga shunchalik yaqin bo‘ladi."
+      ]
+    }
+  ]
+}

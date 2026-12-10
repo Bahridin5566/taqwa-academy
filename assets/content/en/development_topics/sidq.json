@@ -1,0 +1,480 @@
+{
+  "lessonId": "topic_character_sidq",
+  "title": "Truthfulness",
+  "subtitle": "Truthfulness is the harmony of words, intentions, and actions with reality—a sign of strong faith.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "At-Tawbah 9:119; Al-Ma'idah 5:119; Al-Ahzab 33:23",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari, Sahih Muslim, Sunan at-Tirmidhi, As-Sunan al-Kubra",
+      "reference": "Al-Bukhari 6094; Muslim 2607; At-Tirmidhi 2518; An-Nasa'i 5711",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "sidq_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "sidq_why_1",
+      "type": "introduction",
+      "text": "Imagine a person whom everyone trusts."
+    },
+    {
+      "id": "sidq_why_2",
+      "type": "introduction",
+      "text": "His parents trust him."
+    },
+    {
+      "id": "sidq_why_3",
+      "type": "introduction",
+      "text": "His friends trust him."
+    },
+    {
+      "id": "sidq_why_4",
+      "type": "introduction",
+      "text": "His colleagues trust him."
+    },
+    {
+      "id": "sidq_why_5",
+      "type": "introduction",
+      "text": "His business partners trust him."
+    },
+    {
+      "id": "sidq_why_6",
+      "type": "introduction",
+      "text": "Even his enemies admit that he never tells a lie."
+    },
+    {
+      "id": "sidq_why_7",
+      "type": "introduction",
+      "text": "Such trust cannot be bought with money."
+    },
+    {
+      "id": "sidq_why_8",
+      "type": "introduction",
+      "text": "It is earned through one great quality—truthfulness."
+    },
+    {
+      "id": "sidq_why_9",
+      "type": "introduction",
+      "text": "Truthfulness is one of the greatest moral qualities in Islam."
+    },
+    {
+      "id": "sidq_why_10",
+      "type": "introduction",
+      "text": "It was one of the defining characteristics of every Prophet of Allah."
+    },
+    {
+      "id": "sidq_why_11",
+      "type": "introduction",
+      "text": "Even before receiving revelation, the people of Makkah called Prophet Muhammad ﷺ \"As-Sadiq Al-Amin\" — The Truthful and The Trustworthy."
+    },
+    {
+      "id": "sidq_why_12",
+      "type": "introduction",
+      "text": "Lying destroys trust between people, ruins relationships, takes away a person's honor, and gradually hardens the heart."
+    },
+    {
+      "id": "sidq_why_13",
+      "type": "introduction",
+      "text": "Truthfulness, on the other hand, strengthens faith, purifies the soul, and brings a person closer to the pleasure of Allah."
+    },
+    {
+      "id": "sidq_why_14",
+      "type": "introduction",
+      "text": "For this reason, Islam commands every Muslim to be truthful at all times—in speech, actions, promises, agreements, and intentions."
+    },
+    {
+      "id": "sidq_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what truthfulness means in Islam;",
+        "why Allah loves the truthful;",
+        "how truthfulness strengthens faith;",
+        "where lying ultimately leads;",
+        "how to develop the habit of always speaking the truth."
+      ]
+    },
+    {
+      "id": "sidq_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "sidq_main_1",
+      "type": "mainText",
+      "text": "Truthfulness is the harmony of one's words, intentions, and actions with reality. It is a sign of strong faith, leads a person to righteousness, and brings him closer to Allah. Lying corrupts the heart, weakens faith, and becomes the cause of many sins."
+    },
+    {
+      "id": "sidq_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "sidq_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! Fear Allah and be with those who are truthful.\"\nSurah At-Tawbah, 9:119."
+    },
+    {
+      "id": "sidq_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah does not simply command us to tell the truth. He commands us to be among truthful people. This teaches us that truthfulness should become both a personal characteristic and a defining quality of the people we choose to surround ourselves with."
+    },
+    {
+      "id": "sidq_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"This is the Day when the truthful will benefit from their truthfulness.\"\nSurah Al-Ma'idah, 5:119."
+    },
+    {
+      "id": "sidq_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nOn the Day of Judgment, beautiful speeches and excuses will not save a person. What will benefit him is his sincerity and truthfulness before Allah. Every truthful word therefore carries immense value in the sight of Allah."
+    },
+    {
+      "id": "sidq_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Among the believers are men who have remained true to the covenant they made with Allah...\"\nSurah Al-Ahzab, 33:23."
+    },
+    {
+      "id": "sidq_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nTruthfulness is not limited to words. It is demonstrated by fulfilling promises, honoring commitments, and remaining faithful to one's covenant with Allah. This is why true truthfulness requires consistency in one's actions."
+    },
+    {
+      "id": "sidq_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "sidq_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Indeed, truthfulness leads to righteousness, and righteousness leads to Paradise. A man continues to speak the truth and strives to be truthful until he is recorded with Allah as a truthful person (Siddiq). Indeed, lying leads to wickedness, and wickedness leads to the Fire. A man continues to lie and strives to lie until he is recorded with Allah as a liar.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6094.\nImam Muslim, Sahih, Hadith No. 2607."
+    },
+    {
+      "id": "sidq_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nTruthfulness and lying are not isolated actions. They are habits that gradually shape a person's character. Every word a person speaks moves him either closer to righteousness or closer to sin."
+    },
+    {
+      "id": "sidq_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Hasan ibn Ali رضي الله عنهما\nThe Messenger of Allah ﷺ said:\n\"Leave that which causes you doubt and choose that which causes you no doubt. Indeed, truthfulness brings peace of mind, while lying brings doubt and anxiety.\"\nNarrated by:\nImam At-Tirmidhi, Sunan, Hadith No. 2518.\nImam An-Nasa'i, As-Sunan Al-Kubra, Hadith No. 5711."
+    },
+    {
+      "id": "sidq_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nOne of the signs of truthfulness is inner peace. When a person speaks the truth and acts honestly, his heart becomes calm. Lying, however, always produces anxiety, fear of being exposed, and inner unrest."
+    },
+    {
+      "id": "sidq_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "sidq_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"Hold firmly to truthfulness, for truthfulness leads to righteousness, and righteousness leads to Paradise.\"\nThis advice reflects what he taught the people based on the words of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "sidq_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that truthfulness is not merely a good habit. It is a path that gradually leads a person to piety, sincerity, and the pleasure of Allah. For this reason, they remained truthful even when telling the truth was difficult or appeared to bring them worldly loss."
+    },
+    {
+      "id": "sidq_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Khattab رضي الله عنه said:\n\"Nothing is better for a person than truthfulness, even if it seems to bring him harm. And nothing is worse than lying, even if it appears to bring him benefit.\"\nSource:\nThis well-known statement of Umar رضي الله عنه is recorded in early collections of narrations from the Companions and in books on Islamic ethics."
+    },
+    {
+      "id": "sidq_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nTruthfulness always brings benefit in the end, even if at first it appears to cause difficulty. Lying may provide temporary gain, but it inevitably brings harm in both this life and the Hereafter."
+    },
+    {
+      "id": "sidq_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "sidq_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "sidq_scholars_2",
+      "type": "quote",
+      "text": "\"Truthfulness is the conformity of one's speech to reality, whether it concerns the past, the present, or the future.\""
+    },
+    {
+      "id": "sidq_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim.*"
+    },
+    {
+      "id": "sidq_scholars_4",
+      "type": "mainText",
+      "text": "This means that a Muslim is obligated to speak only what is true."
+    },
+    {
+      "id": "sidq_scholars_5",
+      "type": "mainText",
+      "text": "Truthfulness leaves no room for deliberately distorting the facts."
+    },
+    {
+      "id": "sidq_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "sidq_scholars_7",
+      "type": "quote",
+      "text": "\"Truthfulness is the foundation of every level of faith. From it grow sincerity, reliance upon Allah, contentment, certainty, and all other noble qualities.\""
+    },
+    {
+      "id": "sidq_scholars_8",
+      "type": "importantNote",
+      "text": "Source: *Madarij As-Salikin.*"
+    },
+    {
+      "id": "sidq_scholars_9",
+      "type": "mainText",
+      "text": "These words show that many of the greatest qualities of the heart begin with truthfulness."
+    },
+    {
+      "id": "sidq_scholars_10",
+      "type": "mainText",
+      "text": "The more truthful a person is before Allah and before people, the stronger his faith becomes."
+    },
+    {
+      "id": "sidq_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "sidq_simple_1",
+      "type": "mainText",
+      "text": "Truthfulness (sidq, الصدق) is the quality of speaking the truth, fulfilling one's promises, being sincere in one's intentions, and acting honestly in every aspect of life."
+    },
+    {
+      "id": "sidq_simple_2",
+      "type": "mainText",
+      "text": "Truthfulness is not limited to speech alone."
+    },
+    {
+      "id": "sidq_simple_3",
+      "type": "mainText",
+      "text": "It is reflected throughout a person's entire life."
+    },
+    {
+      "id": "sidq_simple_4",
+      "type": "mainText",
+      "text": "A truthful person is someone:"
+    },
+    {
+      "id": "sidq_simple_5",
+      "type": "mainText",
+      "text": "who speaks only the truth;"
+    },
+    {
+      "id": "sidq_simple_6",
+      "type": "mainText",
+      "text": "who does not deceive others;"
+    },
+    {
+      "id": "sidq_simple_7",
+      "type": "mainText",
+      "text": "who keeps his promises;"
+    },
+    {
+      "id": "sidq_simple_8",
+      "type": "mainText",
+      "text": "who is honest in business and at work;"
+    },
+    {
+      "id": "sidq_simple_9",
+      "type": "mainText",
+      "text": "who does not pretend to be someone he is not;"
+    },
+    {
+      "id": "sidq_simple_10",
+      "type": "mainText",
+      "text": "who is sincere before Allah and before people."
+    },
+    {
+      "id": "sidq_simple_11",
+      "type": "mainText",
+      "text": "True truthfulness begins in the heart."
+    },
+    {
+      "id": "sidq_simple_12",
+      "type": "mainText",
+      "text": "When the heart is sincere and truthful, a person's words and actions naturally become truthful as well."
+    },
+    {
+      "id": "sidq_simple_13",
+      "type": "mainText",
+      "text": "Imagine a compass."
+    },
+    {
+      "id": "sidq_simple_14",
+      "type": "mainText",
+      "text": "As long as its needle points in the correct direction, a traveler can find his way even through unfamiliar land."
+    },
+    {
+      "id": "sidq_simple_15",
+      "type": "mainText",
+      "text": "But if the compass begins pointing in the wrong direction, every step takes him farther from his destination."
+    },
+    {
+      "id": "sidq_simple_16",
+      "type": "mainText",
+      "text": "Truthfulness is like that compass."
+    },
+    {
+      "id": "sidq_simple_17",
+      "type": "mainText",
+      "text": "It continually guides a person toward what is right."
+    },
+    {
+      "id": "sidq_simple_18",
+      "type": "mainText",
+      "text": "Lying, however, gradually leads him away from the straight path."
+    },
+    {
+      "id": "sidq_simple_19",
+      "type": "mainText",
+      "text": "At first, a person may tell a small lie."
+    },
+    {
+      "id": "sidq_simple_20",
+      "type": "mainText",
+      "text": "Then he must invent another lie to cover the first one."
+    },
+    {
+      "id": "sidq_simple_21",
+      "type": "mainText",
+      "text": "Eventually, lying becomes a habit."
+    },
+    {
+      "id": "sidq_simple_22",
+      "type": "mainText",
+      "text": "Truthfulness, on the other hand, brings peace to the heart and makes a person's life pure and worthy of trust."
+    },
+    {
+      "id": "sidq_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "sidq_life_examples",
+      "type": "list",
+      "items": [
+        "As long as its needle points in the correct direction, a traveler can find his way even through unfamiliar land.",
+        "But if the compass begins pointing in the wrong direction, every step takes him farther from his destination.",
+        "It continually guides a person toward what is right."
+      ]
+    },
+    {
+      "id": "sidq_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "sidq_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"A small lie doesn't hurt anyone.\" No. Every lie distances a person from truthfulness and gradually trains him to become comfortable with lying."
+    },
+    {
+      "id": "sidq_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"It is acceptable to deceive people for my own benefit.\" No. Islam forbids deception in business, work, contracts, and all dealings with people. Real success is never built upon dishonesty."
+    },
+    {
+      "id": "sidq_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"If nobody finds out, the lie doesn't matter.\" No. Even if people never discover it, Allah knows every word that a person speaks. True truthfulness is first and foremost before Allah."
+    },
+    {
+      "id": "sidq_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Truthfulness simply means not telling lies.\" No. Truthfulness also includes sincerity in one's intentions, fulfilling promises, sincerity in worship, and faithfully carrying out one's responsibilities."
+    },
+    {
+      "id": "sidq_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "sidq_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I always tell the truth, even when it is against my own interests?",
+        "Do I ever exaggerate or hide the truth for personal benefit?",
+        "Do I faithfully keep my promises?",
+        "Can people completely trust me?",
+        "What matters more to me: protecting my reputation before people or being truthful before Allah?"
+      ]
+    },
+    {
+      "id": "sidq_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "sidq_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Pay close attention to your speech and consciously avoid even the smallest forms of lying.",
+        "If you make a mistake, admit it honestly without making excuses or blaming someone else.",
+        "Every evening, write in the app one situation in which telling the truth helped you do the right thing despite the difficulty."
+      ]
+    },
+    {
+      "id": "sidq_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "sidq_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Truthfulness is one of the greatest qualities of a Muslim.",
+        "It begins in the heart and is reflected in one's words, actions, and intentions.",
+        "Truthfulness leads to righteousness, and righteousness leads to Paradise.",
+        "Lying destroys trust, weakens faith, and opens the door to further sins.",
+        "Allah loves the truthful and has promised them a tremendous reward.",
+        "A person who is consistently truthful before Allah and before people becomes trustworthy in this world and successful in the Hereafter."
+      ]
+    }
+  ]
+}

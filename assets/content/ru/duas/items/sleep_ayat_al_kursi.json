@@ -1,0 +1,10 @@
+{
+  "id": "sleep_ayat_al_kursi",
+  "type": "reference",
+  "status": "available",
+  "related_dua_id": "ayat_al_kursi_after_prayer",
+  "context": "before_sleep",
+  "repeat": 1,
+  "notes": "Читать перед сном. В хадисе Абу Хурайры رضي الله عنه сообщается о защите Аллаха до утра и о том, что шайтан не приблизится к читающему.",
+  "context_source": "Хадис Абу Хурайры رضي الله عنه, аль-Бухари"
+}

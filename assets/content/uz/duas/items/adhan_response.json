@@ -1,0 +1,9 @@
+{
+  "id": "adhan_response",
+  "type": "collection",
+  "status": "available",
+  "item_ids": [
+    "during_adhan"
+  ],
+  "notes": "Azon vaqtidagi sobit javoblar to‘plami. Har bir ibora ichki kartochkada o‘z manbasini saqlaydi."
+}

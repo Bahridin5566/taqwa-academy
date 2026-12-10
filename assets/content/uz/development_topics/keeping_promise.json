@@ -1,0 +1,480 @@
+{
+  "lessonId": "topic_character_keeping_promise",
+  "title": "Va‘daga vafo",
+  "subtitle": "Va'daga vafo — berilgan so‘z va majburiyatlarni Alloh va odamlar oldida halol bajarish.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Isra 17:34; Al-Mu'minun 23:8; Aal 'Imran 3:76",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 33, 34; Muslim 58, 59",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "keeping_promise_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "keeping_promise_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "keeping_promise_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri osonlik bilan va'da beradi, ammo tez orada uni unutadi yoki bajarishni muhim deb bilmaydi."
+    },
+    {
+      "id": "keeping_promise_why_3",
+      "type": "introduction",
+      "text": "Kelishga va'da beradi, lekin kelmaydi."
+    },
+    {
+      "id": "keeping_promise_why_4",
+      "type": "introduction",
+      "text": "Qarzini qaytarishga va'da beradi, ammo uni kechiktiradi."
+    },
+    {
+      "id": "keeping_promise_why_5",
+      "type": "introduction",
+      "text": "Yordam berishga va'da beradi, keyin esa g‘oyib bo‘ladi."
+    },
+    {
+      "id": "keeping_promise_why_6",
+      "type": "introduction",
+      "text": "Ikkinchi kishi esa har bir va'dasini avval yaxshilab o‘ylaydi."
+    },
+    {
+      "id": "keeping_promise_why_7",
+      "type": "introduction",
+      "text": "Agar u so‘z bersa, uni bajarish uchun qo‘lidan kelgan barcha ishni qiladi."
+    },
+    {
+      "id": "keeping_promise_why_8",
+      "type": "introduction",
+      "text": "Odamlar unga ishonadilar."
+    },
+    {
+      "id": "keeping_promise_why_9",
+      "type": "introduction",
+      "text": "Uning so‘ziga tayanadilar."
+    },
+    {
+      "id": "keeping_promise_why_10",
+      "type": "introduction",
+      "text": "Bu ikki kishidan qaysi biriga ishonish mumkin?"
+    },
+    {
+      "id": "keeping_promise_why_11",
+      "type": "introduction",
+      "text": "Alloh qaysi birini yaxshi ko‘radi?"
+    },
+    {
+      "id": "keeping_promise_why_12",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "keeping_promise_why_13",
+      "type": "introduction",
+      "text": "Aynan va'daga vafo kuchli iymon va go‘zal axloqning belgilaridan biridir."
+    },
+    {
+      "id": "keeping_promise_why_14",
+      "type": "introduction",
+      "text": "Insonning qadri faqat aytgan so‘zlari bilan emas, balki o‘sha so‘ziga qanchalik sodiq qolishi bilan belgilanadi."
+    },
+    {
+      "id": "keeping_promise_why_15",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar va'dalarini hech qachon buzmaganlar."
+    },
+    {
+      "id": "keeping_promise_why_16",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "keeping_promise_why_17",
+      "type": "introduction",
+      "text": "Hatto dushmanlari ham u zotni Al-Amin — \"Ishonchli\" deb ataganlar, chunki u zot doimo rostgo‘y bo‘lganlar va barcha va'dalari hamda majburiyatlarini bajarganlar."
+    },
+    {
+      "id": "keeping_promise_why_18",
+      "type": "introduction",
+      "text": "Shuning uchun Islom o‘rgatadiki, berilgan so‘z — bu Alloh oldidagi mas'uliyatdir."
+    },
+    {
+      "id": "keeping_promise_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda va'daga vafo nimani anglatishini;",
+        "nima uchun va'dalarni bajarish musulmonning burchi ekanini;",
+        "va'dani buzish ishonchni qanday yemirishini;",
+        "nima uchun Alloh o‘z va'dalarini bajaradigan kishilarni sevishini;",
+        "qanday qilib doimo so‘zida turish odatini shakllantirishni."
+      ]
+    },
+    {
+      "id": "keeping_promise_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "keeping_promise_main_1",
+      "type": "mainText",
+      "text": "Va'daga vafo — bu insonning Alloh va insonlar oldidagi barcha majburiyatlarini halol va vijdonan bajarishidir. Va'dalarni bajarish ishonchni mustahkamlaydi, axloqni go‘zallashtiradi va haqiqiy iymonning belgilaridan biridir."
+    },
+    {
+      "id": "keeping_promise_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "keeping_promise_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ahdga vafo qilinglar. Albatta, ahd haqida so‘ralasizlar.\"\n\"Al-Isro\" surasi, 17:34."
+    },
+    {
+      "id": "keeping_promise_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHar bir va'da Alloh huzurida muhimdir. Inson nafaqat amallari, balki bergan so‘zlari uchun ham javob beradi."
+    },
+    {
+      "id": "keeping_promise_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ular omonatlariga va ahdlariga vafo qiladigan zotlardir.\"\n\"Al-Mu'minun\" surasi, 23:8."
+    },
+    {
+      "id": "keeping_promise_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh va'daga vafo qilishni muvaffaqiyatli mo‘minlarning sifatlaridan biri deb ta'riflaydi. Bu ishonchlilik iymon va go‘zal axloqning bir qismi ekanini ko‘rsatadi."
+    },
+    {
+      "id": "keeping_promise_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ha, kim o‘z ahdiga vafo qilsa va taqvoli bo‘lsa, albatta, Alloh taqvodorlarni sevadi.\"\n\"Oli Imron\" surasi, 3:76."
+    },
+    {
+      "id": "keeping_promise_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nVa'daga vafo taqvo bilan chambarchas bog‘liq. Inson Alloh oldidagi mas'uliyatini qanchalik chuqur his qilsa, o‘z so‘ziga shunchalik sodiq bo‘ladi."
+    },
+    {
+      "id": "keeping_promise_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "keeping_promise_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Munofiqning alomatlari uchta: gapirsa yolg‘on gapiradi, va'da bersa va'dasini buzadi, omonat topshirilsa xiyonat qiladi.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №33.\nImom Muslim, \"Sahih\", Hadis №59."
+    },
+    {
+      "id": "keeping_promise_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nVa'dalarni odat tusiga kirgan holda buzish munofiqlik xulqining belgilaridan biridir. Shuning uchun mo‘min har bir bergan va'dasiga juda mas'uliyat bilan yondashishi kerak."
+    },
+    {
+      "id": "keeping_promise_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Amr رضي الله عنهما rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kimda to‘rtta sifat bo‘lsa, u haqiqiy munofiqdir. Kimda ulardan bittasi bo‘lsa, uni tark etmagunicha unda munofiqlikning bir belgisi bo‘ladi... Va'da bersa, va'dasini buzadi.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №34.\nImom Muslim, \"Sahih\", Hadis №58."
+    },
+    {
+      "id": "keeping_promise_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nIslom va'dalarni buzish odati insonning axloqini buzishini qattiq ogohlantiradi. Mo‘min shunday tarbiyalanishi kerakki, odamlar uning har bir so‘ziga ishonadigan bo‘lsin."
+    },
+    {
+      "id": "keeping_promise_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "keeping_promise_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه aytganlar:\n\"Insonning ko‘p namoz o‘qishi yoki ko‘p ro‘za tutishiga qaramang. Uning gapirgandagi rostgo‘yligiga, va’da bergandagi vafoiga va unga omonat topshirilgandagi halolligiga qarang.\"\nManba:\nBu Umar رضي الله عنهning mashhur hikmatli so‘zi bo‘lib, Islom axloqiga oid kitoblar va ilk asarlar to‘plamlarida keltirilgan."
+    },
+    {
+      "id": "keeping_promise_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar taqvo faqat ko‘p ibodat qilish bilan o‘lchanmasligini yaxshi tushunganlar. Haqiqiy iymon rostgo‘ylikda, ishonchlilikda va bergan so‘ziga sodiq qolishda namoyon bo‘ladi."
+    },
+    {
+      "id": "keeping_promise_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Ishonib bo‘lmaydigan kishining iymoni komil emas. Ahdiga vafo qilmaydigan kishining dini ham komil emas.\"\nManba:\nBu Ibn Mas'ud رضي الله عنهning mashhur hikmatli so‘zi bo‘lib, ilk asarlar to‘plamlarida va Islom axloqiga oid kitoblarda keltirilgan."
+    },
+    {
+      "id": "keeping_promise_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nIshonchlilik va va'daga vafo musulmon hayotida juda ulug‘ o‘rin tutadi. Kim o‘z majburiyatlarini muntazam ravishda buzsa, odamlarning ishonchini yo‘qotadi va o‘z diniga zarar yetkazadi."
+    },
+    {
+      "id": "keeping_promise_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "keeping_promise_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "keeping_promise_scholars_2",
+      "type": "quote",
+      "text": "\"Va'dalar va ahdlarni bajarish musulmonning vojib axloqiy fazilatlaridan bo‘lib, u rostgo‘ylik va taqvoning belgilaridandir.\""
+    },
+    {
+      "id": "keeping_promise_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* (va'dalar va omonat haqidagi hadislarga sharhlari)."
+    },
+    {
+      "id": "keeping_promise_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar va'da oddiy rasmiyatchilik emasligini eslatadi."
+    },
+    {
+      "id": "keeping_promise_scholars_5",
+      "type": "mainText",
+      "text": "U Alloh oldida javob beriladigan mas'uliyatdir."
+    },
+    {
+      "id": "keeping_promise_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "keeping_promise_scholars_7",
+      "type": "quote",
+      "text": "\"Majburiyatlarga vafo qilish qalb olijanobligi va go‘zal axloqning eng buyuk belgilaridan biridir.\""
+    },
+    {
+      "id": "keeping_promise_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb tarbiyasi va Islom axloqi haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "keeping_promise_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar shuni ko‘rsatadiki, insonning so‘zlari doimo amallari bilan mos kelgandagina u chinakam ishonchli inson bo‘ladi."
+    },
+    {
+      "id": "keeping_promise_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "keeping_promise_simple_1",
+      "type": "mainText",
+      "text": "Va'daga vafo (vafo bil-'ahd, الوفاء بالعهد) — bu shariatga zid bo‘lmagan va'da, kelishuv, shartnoma yoki har qanday majburiyatni bajarishdir."
+    },
+    {
+      "id": "keeping_promise_simple_2",
+      "type": "mainText",
+      "text": "So‘zida turadigan inson:"
+    },
+    {
+      "id": "keeping_promise_simple_3",
+      "type": "mainText",
+      "text": "bajara olmaydigan narsani va'da qilmaydi;"
+    },
+    {
+      "id": "keeping_promise_simple_4",
+      "type": "mainText",
+      "text": "o‘z majburiyatlarini o‘z vaqtida bajaradi;"
+    },
+    {
+      "id": "keeping_promise_simple_5",
+      "type": "mainText",
+      "text": "kelishuvlarga hurmat bilan qaraydi;"
+    },
+    {
+      "id": "keeping_promise_simple_6",
+      "type": "mainText",
+      "text": "odamlarning ishonchini oqlaydi;"
+    },
+    {
+      "id": "keeping_promise_simple_7",
+      "type": "mainText",
+      "text": "har bir aytgan so‘zi uchun mas'uliyatni his qiladi;"
+    },
+    {
+      "id": "keeping_promise_simple_8",
+      "type": "mainText",
+      "text": "har bir va'dani Alloh oldidagi javobgarlik deb biladi."
+    },
+    {
+      "id": "keeping_promise_simple_9",
+      "type": "mainText",
+      "text": "Va'daga vafo berilgan vaqtdan emas, balki va'da berishdan oldin boshlanadi."
+    },
+    {
+      "id": "keeping_promise_simple_10",
+      "type": "mainText",
+      "text": "Shuning uchun musulmon avval o‘ylaydi, keyin va'da beradi."
+    },
+    {
+      "id": "keeping_promise_simple_11",
+      "type": "mainText",
+      "text": "Va'da berilganidan so‘ng esa uni imkon qadar mukammal bajarishga intiladi."
+    },
+    {
+      "id": "keeping_promise_simple_12",
+      "type": "mainText",
+      "text": "Ko‘prikni tasavvur qiling."
+    },
+    {
+      "id": "keeping_promise_simple_13",
+      "type": "mainText",
+      "text": "Har kuni undan yuzlab odamlar o‘tadilar."
+    },
+    {
+      "id": "keeping_promise_simple_14",
+      "type": "mainText",
+      "text": "Ular xotirjam yuradilar, chunki ko‘prik ularni ko‘tarishiga ishonadilar."
+    },
+    {
+      "id": "keeping_promise_simple_15",
+      "type": "mainText",
+      "text": "Ammo agar ko‘prik ishonchsiz bo‘lsa, hech kim undan o‘tishni istamaydi."
+    },
+    {
+      "id": "keeping_promise_simple_16",
+      "type": "mainText",
+      "text": "Inson ham xuddi shunday."
+    },
+    {
+      "id": "keeping_promise_simple_17",
+      "type": "mainText",
+      "text": "Agar u doimo bergan va'dasini bajarsa, odamlar unga ishonadilar."
+    },
+    {
+      "id": "keeping_promise_simple_18",
+      "type": "mainText",
+      "text": "Ammo u va'dalarini muntazam ravishda buzsa, odamlarning ishonchi asta-sekin yo‘qoladi."
+    },
+    {
+      "id": "keeping_promise_simple_19",
+      "type": "mainText",
+      "text": "Ishonchni yo‘qotish uni qayta tiklashdan ancha oson."
+    },
+    {
+      "id": "keeping_promise_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "keeping_promise_life_examples",
+      "type": "list",
+      "items": [
+        "Ular xotirjam yuradilar, chunki ko‘prik ularni ko‘tarishiga ishonadilar.",
+        "Ammo agar ko‘prik ishonchsiz bo‘lsa, hech kim undan o‘tishni istamaydi.",
+        "Agar u doimo bergan va'dasini bajarsa, odamlar unga ishonadilar."
+      ]
+    },
+    {
+      "id": "keeping_promise_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "keeping_promise_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Hazil tariqasida berilgan va'dani bajarish shart emas.\" Yo‘q. Musulmon har bir aytgan so‘ziga jiddiy munosabatda bo‘lishi va zaruratsiz va'da bermasligi kerak."
+    },
+    {
+      "id": "keeping_promise_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Agar va'dani bajarish noqulay bo‘lib qolsa, uni buzish mumkin.\" Yo‘q. Agar va'da shariatga zid bo‘lmasa va uni bajarish imkoniyati mavjud bo‘lsa, musulmon uni bajarish uchun bor kuchini sarflashi lozim."
+    },
+    {
+      "id": "keeping_promise_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Kichik va'dalarning ahamiyati yo‘q.\" Yo‘q. Alloh huzurida insonning har bir bergan so‘zi muhimdir. Insonning obro‘si va ishonchliligi aynan mana shunday kichik va'dalar orqali shakllanadi."
+    },
+    {
+      "id": "keeping_promise_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Yaxshi niyat bo‘lsa kifoya, va'dani bajarish shart emas.\" Yo‘q. Yaxshi niyat insonni bergan va'dasi uchun javobgarlikdan ozod qilmaydi. Islom samimiy niyatni va'daga vafo qilish bilan birlashtirishni talab qiladi."
+    },
+    {
+      "id": "keeping_promise_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "keeping_promise_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men va'dalarni juda oson beramanmi?",
+        "Bergan va'dalarimni doimo bajaramanmi?",
+        "Agar va'damni bajara olmasligimni tushunsam, bu haqda oldindan xabar beramanmi?",
+        "Odamlar mening so‘zimga ishonadilarmi?",
+        "Har bir va'dani Alloh oldidagi mas'uliyat deb bilamanmi?"
+      ]
+    },
+    {
+      "id": "keeping_promise_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "keeping_promise_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Biror va'da berishdan oldin bir necha soniya to‘xtang va o‘zingizdan so‘rang: \"Men buni haqiqatan ham bajara olamanmi?\"",
+        "Oldin bergan va'dalaringizdan yoki majburiyatlaringizdan bittasini tanlang va uni imkon qadar tezroq bajarishga harakat qiling.",
+        "Har kuni kechqurun ilovaga bergan so‘zingizda turganingiz yoki o‘z majburiyatingizni mas'uliyat bilan bajarganingiz haqidagi bitta voqeani yozib boring."
+      ]
+    },
+    {
+      "id": "keeping_promise_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "keeping_promise_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Va'daga vafo haqiqiy iymon va go‘zal axloqning belgilaridan biridir.",
+        "Har bir va'da Alloh oldidagi mas'uliyatdir.",
+        "Va'dani buzish odamlar o‘rtasidagi ishonchni yemiradi.",
+        "Alloh o‘z va'dalarini bajaradigan kishilarni sevadi.",
+        "Rasululloh ﷺ eng ishonchli inson edilar va har doim bergan so‘zlariga vafo qilganlar.",
+        "Inson o‘z va'dalariga qanchalik mas'uliyat bilan yondashsa, odamlarning ishonchi shunchalik ortadi va u Allohning roziligiga shunchalik yaqinlashadi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,585 @@
+{
+  "lessonId": "topic_faith_beautiful_names",
+  "title": "The Beautiful Names and Attributes of Allah",
+  "subtitle": "Allah's Beautiful Names and Perfect Attributes are how Allah describes Himself in the Qur'an and Sunnah; they are affirmed without distortion, denial, or likening Him to creation.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-A'raf 7:180; Ash-Shura 42:11; Al-Hashr 59:22",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Musnad Ahmad",
+      "reference": "Al-Bukhari 2736; Muslim 2677; Ahmad 3712",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Malik; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "beautiful_names_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "beautiful_names_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "beautiful_names_why_2",
+      "type": "introduction",
+      "text": "The first person believes in Allah."
+    },
+    {
+      "id": "beautiful_names_why_3",
+      "type": "introduction",
+      "text": "He prays, fasts, and performs other acts of worship."
+    },
+    {
+      "id": "beautiful_names_why_4",
+      "type": "introduction",
+      "text": "However, he knows very little about the Names and Attributes of his Lord."
+    },
+    {
+      "id": "beautiful_names_why_5",
+      "type": "introduction",
+      "text": "When hardship comes, he quickly loses hope."
+    },
+    {
+      "id": "beautiful_names_why_6",
+      "type": "introduction",
+      "text": "When blessings come, he forgets to be grateful."
+    },
+    {
+      "id": "beautiful_names_why_7",
+      "type": "introduction",
+      "text": "During worship, his heart is often distracted because he knows very little about the One whom he worships."
+    },
+    {
+      "id": "beautiful_names_why_8",
+      "type": "introduction",
+      "text": "Over time, his relationship with Allah becomes weak, even though he continues to perform religious duties outwardly."
+    },
+    {
+      "id": "beautiful_names_why_9",
+      "type": "introduction",
+      "text": "The second person also worships Allah."
+    },
+    {
+      "id": "beautiful_names_why_10",
+      "type": "introduction",
+      "text": "But he constantly studies the Beautiful Names and Perfect Attributes of his Lord."
+    },
+    {
+      "id": "beautiful_names_why_11",
+      "type": "introduction",
+      "text": "He knows that Allah is Ar-Rahman (The Most Merciful), Al-Ghafur (The All-Forgiving), Al-Hakim (The All-Wise), As-Sami' (The All-Hearing), Al-Basir (The All-Seeing), and Al-Latif (The Most Kind and Subtle)."
+    },
+    {
+      "id": "beautiful_names_why_12",
+      "type": "introduction",
+      "text": "When he sins, he remembers that Allah is the All-Forgiving and sincerely repents."
+    },
+    {
+      "id": "beautiful_names_why_13",
+      "type": "introduction",
+      "text": "When he faces trials, he remembers that Allah is Perfectly Wise and Most Merciful."
+    },
+    {
+      "id": "beautiful_names_why_14",
+      "type": "introduction",
+      "text": "When he performs a good deed, he knows that Allah sees everything and never leaves any righteous action without reward."
+    },
+    {
+      "id": "beautiful_names_why_15",
+      "type": "introduction",
+      "text": "Over time, his love for Allah grows stronger, his worship becomes more sincere, and his heart becomes filled with tranquility."
+    },
+    {
+      "id": "beautiful_names_why_16",
+      "type": "introduction",
+      "text": "Which of these two people truly knows his Lord better?"
+    },
+    {
+      "id": "beautiful_names_why_17",
+      "type": "introduction",
+      "text": "Whose faith will become stronger?"
+    },
+    {
+      "id": "beautiful_names_why_18",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "beautiful_names_why_19",
+      "type": "introduction",
+      "text": "Knowing the Beautiful Names and Perfect Attributes of Allah is one of the greatest means of strengthening faith, increasing love for Allah, and worshipping Him sincerely."
+    },
+    {
+      "id": "beautiful_names_why_20",
+      "type": "introduction",
+      "text": "The better a person knows the Lord, the more that person loves Him, fears disobeying Him, and hopes for His mercy."
+    },
+    {
+      "id": "beautiful_names_why_21",
+      "type": "introduction",
+      "text": "All of the Prophets introduced people to their Lord."
+    },
+    {
+      "id": "beautiful_names_why_22",
+      "type": "introduction",
+      "text": "They did not merely teach that Allah exists and that He alone deserves worship."
+    },
+    {
+      "id": "beautiful_names_why_23",
+      "type": "introduction",
+      "text": "They also taught His greatness, mercy, power, wisdom, and perfection."
+    },
+    {
+      "id": "beautiful_names_why_24",
+      "type": "introduction",
+      "text": "This was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "beautiful_names_why_25",
+      "type": "introduction",
+      "text": "He frequently called upon Allah by His Beautiful Names, taught his Companions to do the same, and demonstrated that truly knowing Allah is the foundation of sincere worship."
+    },
+    {
+      "id": "beautiful_names_why_26",
+      "type": "introduction",
+      "text": "Therefore, Islam nurtures believers who study the Names and Attributes of Allah, reflect upon them, and strive to recognize their manifestations in their own lives so that they may draw even closer to their Lord."
+    },
+    {
+      "id": "beautiful_names_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why knowing Allah's Names and Attributes strengthens faith;",
+        "what the Qur'an teaches about Allah's Beautiful Names;",
+        "how to understand Allah's Attributes correctly;",
+        "why Allah's Names and Attributes must never be distorted or denied;",
+        "how to apply knowledge of Allah's Names in everyday life and worship."
+      ]
+    },
+    {
+      "id": "beautiful_names_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "beautiful_names_main_1",
+      "type": "mainText",
+      "text": "The Beautiful Names and Perfect Attributes of Allah are the Names and Attributes by which Allah described Himself in the Qur'an and by which the Messenger of Allah ﷺ described Him in the authentic Sunnah. They must be affirmed exactly as they have been revealed—without distortion, denial, likening them to the creation, or asking how they are—because through knowing these Names and Attributes, a believer comes to know the Lord better, strengthens faith, and perfects worship."
+    },
+    {
+      "id": "beautiful_names_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "beautiful_names_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"And to Allah belong the Most Beautiful Names, so call upon Him by them...\"\nSurah Al-A'raf, 7:180."
+    },
+    {
+      "id": "beautiful_names_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah commands us to learn His Beautiful Names and to call upon Him through them in our supplications."
+    },
+    {
+      "id": "beautiful_names_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"There is nothing like unto Him, and He is the All-Hearing, the All-Seeing.\"\nSurah Ash-Shura, 42:11."
+    },
+    {
+      "id": "beautiful_names_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah possesses perfect Attributes, yet nothing in creation resembles Him."
+    },
+    {
+      "id": "beautiful_names_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"He is Allah. There is no true deity except Him. He knows the unseen and the seen. He is Ar-Rahman, Ar-Rahim.\"\nSurah Al-Hashr, 59:22."
+    },
+    {
+      "id": "beautiful_names_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe Qur'an introduces believers to Allah's Names and Attributes so that they may know their Lord better."
+    },
+    {
+      "id": "beautiful_names_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "beautiful_names_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Indeed, Allah has ninety-nine Names—one hundred minus one. Whoever comprehends them (by learning them, understanding them, and living according to them) will enter Paradise.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 2736.\nImam Muslim, Sahih, Hadith No. 2677."
+    },
+    {
+      "id": "beautiful_names_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nLearning, understanding, and living according to Allah's Beautiful Names is one of the greatest paths to Paradise."
+    },
+    {
+      "id": "beautiful_names_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nThe Messenger of Allah ﷺ used to supplicate:\n\"...I ask You by every Name belonging to You, with which You have named Yourself, or taught to any of Your creation, or revealed in Your Book, or kept with Yourself in the knowledge of the unseen...\"\nNarrated by:\nImam Ahmad, Musnad, Hadith No. 3712 (authentic)."
+    },
+    {
+      "id": "beautiful_names_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe Messenger of Allah ﷺ taught believers to call upon Allah through His Beautiful Names and to affirm the perfection of all His Names and Attributes."
+    },
+    {
+      "id": "beautiful_names_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "beautiful_names_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Abbas رضي الله عنه\nHe said:\n\"Reflect upon the creation of Allah, but do not reflect upon the essence of Allah.\"\nSource:\nThis well-known statement is narrated from Ibn Abbas رضي الله عنه in books of Islamic creed."
+    },
+    {
+      "id": "beautiful_names_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions accepted Allah's Names and Attributes exactly as they were revealed in the Qur'an and the Sunnah. They did not attempt to imagine the essence of Allah or speak about matters that Allah has not revealed to humanity."
+    },
+    {
+      "id": "beautiful_names_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Umm Salamah رضي الله عنها\nWhen she was asked about Allah's statement, \"The Most Merciful rose over the Throne,\" she replied:\n\"The meaning of rising (istiwa) is known, how it is is unknown, believing in it is obligatory, and asking how it is is an innovation.\"\nSource:\nThis is the well-known understanding of the Companions and the early generations of Muslims, preserved in the classical books of Islamic creed."
+    },
+    {
+      "id": "beautiful_names_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nAllah's Names and Attributes are accepted exactly as they have been revealed. A Muslim neither distorts their meanings nor attempts to imagine how they are."
+    },
+    {
+      "id": "beautiful_names_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "beautiful_names_scholars_1",
+      "type": "mainText",
+      "text": "Imam Malik رحمه الله said:"
+    },
+    {
+      "id": "beautiful_names_scholars_2",
+      "type": "quote",
+      "text": "\"The meaning of istiwa is known, how it is is unknown, believing in it is obligatory, and asking about how it is is an innovation.\""
+    },
+    {
+      "id": "beautiful_names_scholars_3",
+      "type": "importantNote",
+      "text": "Source: Classical books of Islamic creed that record Imam Malik's answer concerning the verse about Allah's Istiwa."
+    },
+    {
+      "id": "beautiful_names_scholars_4",
+      "type": "mainText",
+      "text": "These words became one of the fundamental principles for understanding Allah's Names and Attributes."
+    },
+    {
+      "id": "beautiful_names_scholars_5",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "beautiful_names_scholars_6",
+      "type": "quote",
+      "text": "\"The more a person knows Allah, the more that person loves Him, fears Him, and worships Him sincerely.\""
+    },
+    {
+      "id": "beautiful_names_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Madarij As-Salikin.*"
+    },
+    {
+      "id": "beautiful_names_scholars_8",
+      "type": "mainText",
+      "text": "These words show that knowing Allah is the foundation of love, God-consciousness, and sincere worship."
+    },
+    {
+      "id": "beautiful_names_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "beautiful_names_simple_1",
+      "type": "mainText",
+      "text": "Allah possesses the most beautiful Names and the most perfect Attributes."
+    },
+    {
+      "id": "beautiful_names_simple_2",
+      "type": "mainText",
+      "text": "Every one of His Names indicates absolute perfection, greatness, and flawlessness."
+    },
+    {
+      "id": "beautiful_names_simple_3",
+      "type": "mainText",
+      "text": "None of Allah's Names contains any imperfection."
+    },
+    {
+      "id": "beautiful_names_simple_4",
+      "type": "mainText",
+      "text": "Likewise, every Attribute of Allah is absolutely perfect and free from every deficiency."
+    },
+    {
+      "id": "beautiful_names_simple_5",
+      "type": "mainText",
+      "text": "A Muslim accepts all of Allah's Names and Attributes exactly as they appear in the Qur'an and the authentic Sunnah."
+    },
+    {
+      "id": "beautiful_names_simple_6",
+      "type": "mainText",
+      "text": "He does not alter their meanings, deny them, liken Allah to His creation, or attempt to imagine how His Attributes are."
+    },
+    {
+      "id": "beautiful_names_simple_7",
+      "type": "mainText",
+      "text": "He knows that:"
+    },
+    {
+      "id": "beautiful_names_simple_8",
+      "type": "mainText",
+      "text": "Allah knows everything;"
+    },
+    {
+      "id": "beautiful_names_simple_9",
+      "type": "mainText",
+      "text": "Allah hears everything;"
+    },
+    {
+      "id": "beautiful_names_simple_10",
+      "type": "mainText",
+      "text": "Allah sees everything;"
+    },
+    {
+      "id": "beautiful_names_simple_11",
+      "type": "mainText",
+      "text": "Allah has power over everything;"
+    },
+    {
+      "id": "beautiful_names_simple_12",
+      "type": "mainText",
+      "text": "Allah is infinitely Merciful;"
+    },
+    {
+      "id": "beautiful_names_simple_13",
+      "type": "mainText",
+      "text": "Allah is perfectly Wise;"
+    },
+    {
+      "id": "beautiful_names_simple_14",
+      "type": "mainText",
+      "text": "Allah is absolutely perfect in all of His Names and Attributes."
+    },
+    {
+      "id": "beautiful_names_simple_15",
+      "type": "mainText",
+      "text": "The better a person knows Allah's Names, the more correct that person's worship and relationship with the Lord become."
+    },
+    {
+      "id": "beautiful_names_simple_16",
+      "type": "mainText",
+      "text": "For example:"
+    },
+    {
+      "id": "beautiful_names_simple_17",
+      "type": "mainText",
+      "text": "knowing that Allah is Ar-Rahman prevents a believer from ever despairing of His mercy;"
+    },
+    {
+      "id": "beautiful_names_simple_18",
+      "type": "mainText",
+      "text": "knowing that Allah is Al-Ghafur encourages sincere repentance after sins;"
+    },
+    {
+      "id": "beautiful_names_simple_19",
+      "type": "mainText",
+      "text": "knowing that Allah is Ar-Razzaq removes excessive fear about provision;"
+    },
+    {
+      "id": "beautiful_names_simple_20",
+      "type": "mainText",
+      "text": "knowing that Allah is As-Sami' and Al-Basir makes a believer more careful with every word and action;"
+    },
+    {
+      "id": "beautiful_names_simple_21",
+      "type": "mainText",
+      "text": "knowing that Allah is Al-Hakim helps a believer accept Allah's decree with trust and patience."
+    },
+    {
+      "id": "beautiful_names_simple_22",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "beautiful_names_simple_23",
+      "type": "mainText",
+      "text": "studies Allah's Names;"
+    },
+    {
+      "id": "beautiful_names_simple_24",
+      "type": "mainText",
+      "text": "reflects upon their meanings;"
+    },
+    {
+      "id": "beautiful_names_simple_25",
+      "type": "mainText",
+      "text": "calls upon Allah using His Beautiful Names;"
+    },
+    {
+      "id": "beautiful_names_simple_26",
+      "type": "mainText",
+      "text": "strives to live according to what they teach;"
+    },
+    {
+      "id": "beautiful_names_simple_27",
+      "type": "mainText",
+      "text": "increases love for and reverence toward the Lord."
+    },
+    {
+      "id": "beautiful_names_simple_28",
+      "type": "mainText",
+      "text": "Knowing Allah's Names and Attributes is one of the greatest sources of living and steadfast faith."
+    },
+    {
+      "id": "beautiful_names_simple_29",
+      "type": "mainText",
+      "text": "Imagine someone who knows only the name of a great king."
+    },
+    {
+      "id": "beautiful_names_simple_30",
+      "type": "mainText",
+      "text": "Another person knows not only the king's name but also his wisdom, justice, mercy, strength, and care for his people."
+    },
+    {
+      "id": "beautiful_names_simple_31",
+      "type": "mainText",
+      "text": "Which of them truly knows the king better?"
+    },
+    {
+      "id": "beautiful_names_simple_32",
+      "type": "mainText",
+      "text": "The same is true with Allah."
+    },
+    {
+      "id": "beautiful_names_simple_33",
+      "type": "mainText",
+      "text": "The more a believer learns Allah's Beautiful Names and Perfect Attributes, the deeper become love for Allah, trust in Him, hope in His mercy, fear of displeasing Him, and sincerity in worship."
+    },
+    {
+      "id": "beautiful_names_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "beautiful_names_life_examples",
+      "type": "list",
+      "items": [
+        "A person who knows only a ruler's name understands him less than one who knows his wisdom and mercy.",
+        "The more one knows Allah's Names, the deeper love, trust, and sincerity in worship become.",
+        "Knowing Allah is one of the greatest sources of living faith."
+      ]
+    },
+    {
+      "id": "beautiful_names_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "beautiful_names_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"It is enough just to memorize Allah's Names.\" The goal is not merely memorization. A believer should understand their meanings, reflect upon them, and live according to them."
+    },
+    {
+      "id": "beautiful_names_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"Allah's Attributes can be explained according to human reasoning.\" Allah's Names and Attributes are accepted only as they are revealed in the Qur'an and the authentic Sunnah."
+    },
+    {
+      "id": "beautiful_names_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"Allah's Attributes are similar to the attributes of His creation.\" Allah Himself says: \"There is nothing like unto Him.\" Therefore, His Attributes are absolutely perfect and unlike the attributes of any created being."
+    },
+    {
+      "id": "beautiful_names_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Studying Allah's Names is only for scholars.\" Knowing Allah is essential for every Muslim. Without this knowledge, it is impossible to attain complete love for Allah and sincere worship."
+    },
+    {
+      "id": "beautiful_names_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "beautiful_names_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I regularly study Allah's Beautiful Names?",
+        "Do I reflect upon their meanings?",
+        "Do I call upon Allah using His Beautiful Names in my supplications?",
+        "Does my knowledge of Allah's Names increase my love, hope, and God-consciousness?",
+        "Do I always remember that Allah is absolutely perfect in all of His Names and Attributes?"
+      ]
+    },
+    {
+      "id": "beautiful_names_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "beautiful_names_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Learn one of Allah's Beautiful Names, understand its meaning, and reflect on how it appears in your life.",
+        "In your supplications, call upon Allah using the Name that best fits your request. For example: \"O Ar-Rahman, have mercy upon me,\" \"O Al-Ghafur, forgive me,\" \"O Ar-Razzaq, grant me lawful provision.\"",
+        "Every evening, record in the app one Beautiful Name of Allah that you studied and write how it affected your heart, your worship, or your outlook on life."
+      ]
+    },
+    {
+      "id": "beautiful_names_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "beautiful_names_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Allah's Beautiful Names and Perfect Attributes are one of the most important subjects of Islamic creed.",
+        "Every Name and Attribute of Allah must be affirmed exactly as revealed in the Qur'an and the authentic Sunnah—without distortion, denial, likening Allah to His creation, or asking how they are.",
+        "Every one of Allah's Names points to His absolute perfection.",
+        "Knowing Allah's Names increases love for Him, hope in His mercy, fear of Him, and sincerity in worship.",
+        "The Messenger of Allah ﷺ encouraged believers to learn Allah's Beautiful Names, call upon Him through them, and live according to their meanings.",
+        "The more a believer comes to know the Beautiful Names and Perfect Attributes of the Lord, reflects upon them, calls upon Allah through them, and builds life upon this knowledge, the stronger faith becomes, the more sincere worship becomes, and the closer that believer comes to the mercy, love, and pleasure of Almighty Allah."
+      ]
+    }
+  ]
+}

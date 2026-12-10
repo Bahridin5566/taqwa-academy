@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_discipline",
+  "title": "Intizom",
+  "subtitle": "Ko‘p odamlar intizomni o‘ziga doimiy bosim o‘tkazish yoki dam olishsiz yashash deb tushunadilar. Boshqalar esa, aksincha, tartibsizlikni kayfiyat yoki motivatsiya yo‘qligi bilan oqlaydilar. Islom boshqa bir intizomni o‘rgatadi — o‘ziga nisbatan shafqatsiz bo‘lmagan holda farz va foydali ishlarda barqaror bo‘lishni. Shu bilan birga, salomatlikni, haqiqiy imkoniyatlarni hisobga olish va yaxshi odatlarni asta-sekin mustahkamlash zarur.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_discipline_1",
+      "type": "introduction",
+      "text": "Ko‘p odamlar intizomni o‘ziga doimiy bosim o‘tkazish yoki dam olishsiz yashash deb tushunadilar. Boshqalar esa, aksincha, tartibsizlikni kayfiyat yoki motivatsiya yo‘qligi bilan oqlaydilar. Islom boshqa bir intizomni o‘rgatadi — o‘ziga nisbatan shafqatsiz bo‘lmagan holda farz va foydali ishlarda barqaror bo‘lishni. Shu bilan birga, salomatlikni, haqiqiy imkoniyatlarni hisobga olish va yaxshi odatlarni asta-sekin mustahkamlash zarur."
+    },
+    {
+      "id": "life_discipline_2",
+      "type": "introduction",
+      "text": "Muammolar inson faqat kayfiyatiga qarab yashay boshlaganda yuzaga keladi: farz ishlarni ortga suradi, foydali ishlarni osonlik bilan tashlab qo‘yadi yoki zimmasiga haddan tashqari ko‘p vazifa oladi, keyin esa tez charchab, hammasini tark etadi."
+    },
+    {
+      "id": "life_discipline_3",
+      "type": "introduction",
+      "text": "Yechim farz vazifalarni muntazam bajarish, foydali ishlarni asta-sekin ko‘paytirish, me’yorni saqlash va Allohdan yordam so‘rashdan iborat."
+    },
+    {
+      "id": "life_discipline_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_discipline_5",
+      "type": "introduction",
+      "text": "Intizom ibodatda, ishda, o‘qishda va oilaviy mas’uliyatlarda barqaror bo‘lishga yordam beradi, insonni ishonchliroq qiladi va kundalik hayotdagi tartibsizlikni kamaytiradi."
+    },
+    {
+      "id": "life_discipline_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_discipline_7",
+      "type": "mainText",
+      "text": "Mo‘min o‘zidan imkonidan tashqari narsani talab qilmay, beparvolikni ham oqlamay, yaxshilikda barqaror bo‘lishga intiladi. U qo‘lidan keladigan ishni muntazam bajaradi va Allohning yordamiga tavakkul qiladi."
+    },
+    {
+      "id": "life_discipline_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_discipline_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Parvardigoringga ibodat qil, toki senga yaqin (o‘lim) kelgunicha.»\n«Al-Hijr» surasi, 15:99.",
+      "_closed": true
+    },
+    {
+      "id": "life_discipline_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Albatta, Alloh yaxshilik qiluvchilarni sevadi.»\n«Al-Baqara» surasi, 2:195.",
+      "_closed": true
+    },
+    {
+      "id": "life_discipline_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Bas, imkoningiz yetganicha Allohdan qo‘rqing...»\n«At-Tag‘obun» surasi, 64:16.",
+      "_closed": true
+    },
+    {
+      "id": "life_discipline_12",
+      "type": "mainText",
+      "text": "Bu oyatlar doimiy ibodatga, yaxshi amallarga va vazifalarni imkon darajasida bajarishga undaydi."
+    },
+    {
+      "id": "life_discipline_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_discipline_14",
+      "type": "hadithEvidence",
+      "text": "Oisha رضي الله عنها rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Alloh uchun eng sevimli amallar oz bo‘lsa ham, doimiy bajariladigan amallardir.»\nSahih al-Buxoriy (6464); Sahih Muslim (783).",
+      "_closed": true
+    },
+    {
+      "id": "life_discipline_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Senga foyda keltiradigan narsaga intil, Allohdan yordam so‘ra va ojizlik qilma.»\nSahih Muslim (2664).",
+      "_closed": true
+    },
+    {
+      "id": "life_discipline_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_discipline_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari ibodat va yaxshi amallarda barqarorlikni qadrlaganlar. Ular farz vazifalarni tark etmaslikka harakat qilganlar va faqat vaqtinchalik ruhiy ko‘tarinkilikka tayanmaganlar."
+    },
+    {
+      "id": "life_discipline_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_discipline_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy «Senga foyda keltiradigan narsaga intil...» hadisini sharhlar ekan, foydali sabablarni Allohga tavakkul bilan birlashtirish zarurligini tushuntirgan. Ibn Hajar al-Asqaloniy esa eng sevimli amallar haqidagi hadisni sharhlar ekan, doimiy bajariladigan amallar kamdan-kam uchraydigan katta sa’y-harakatlardan ko‘ra ko‘proq foyda keltirishini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 2664-raqamli hadis sharhi; «Fath al-Bari», 6464-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_discipline_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_discipline_21",
+      "type": "mainText",
+      "text": "Intizom dam olishsiz yashash degani emas. Uyqu, davolanish, kuchni tiklash va oqilona dam olish insonga uzoq vaqt davomida barqaror bo‘lishga yordam beradi. Oz bo‘lsa ham muntazam bajarish, juda ko‘p ishni boshlab, tez orada tashlab qo‘yishdan yaxshiroqdir."
+    },
+    {
+      "id": "life_discipline_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_discipline_23",
+      "type": "mainText",
+      "text": "Inson kamdan-kam uzoq vaqt Qur’on o‘qish o‘rniga har kuni bir necha sahifa Qur’on tilovat qiladi. Xodim ishga o‘z vaqtida keladi va vazifalarini vijdonan bajaradi. Talaba har kuni oz-ozdan o‘qiydi. Ota-onalar vaqt qisqa bo‘lsa ham, farzandlariga muntazam vaqt ajratadilar."
+    },
+    {
+      "id": "life_discipline_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_discipline_25",
+      "type": "commonMistake",
+      "text": "O‘zingizdan imkoningizdan tashqari narsani talab qilish."
+    },
+    {
+      "id": "life_discipline_26",
+      "type": "commonMistake",
+      "text": "Faqat ilhomga tayanish."
+    },
+    {
+      "id": "life_discipline_27",
+      "type": "commonMistake",
+      "text": "Salomatlik va dam olishni e’tiborsiz qoldirish."
+    },
+    {
+      "id": "life_discipline_28",
+      "type": "commonMistake",
+      "text": "Dastlabki qiyinchiliklardan keyin foydali ishlarni tashlab qo‘yish."
+    },
+    {
+      "id": "life_discipline_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_discipline_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_discipline_31",
+      "type": "section",
+      "title": "Farz ishlarni muntazam bajaryapmanmi?"
+    },
+    {
+      "id": "life_discipline_32",
+      "type": "section",
+      "title": "Har kuni qaysi foydali odatlarni bajara olaman?"
+    },
+    {
+      "id": "life_discipline_33",
+      "type": "section",
+      "title": "Salomatligim va zarur dam olishni unutmayapmanmi?"
+    },
+    {
+      "id": "life_discipline_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_discipline_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Bitta kichik foydali ishni tanlang va uni har kuni bajaring.",
+        "Avvalo farz vazifalarni bajaring.",
+        "Uyqu va oqilona dam olish tartibiga rioya qiling.",
+        "Agar vaqtincha avvalgi hajmdagi ishni bajara olmasangiz, yuklamani kamaytiring, ammo foydali ishlarni butunlay tark etmang."
+      ]
+    },
+    {
+      "id": "life_discipline_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_discipline_37",
+      "type": "mainText",
+      "text": "Islomdagi intizom farz va foydali ishlarda ixlos, me’yor va Allohga tavakkul asosidagi barqarorlikdir. Mo‘min o‘zini holdan toydirmaydi, ammo dangasalikni ham oqlamaydi. U yaxshi odatlarni asta-sekin mustahkamlaydi, salomatligini asraydi va butun umri davomida o‘z mas’uliyatlariga sodiq qolishga intiladi."
+    }
+  ]
+}

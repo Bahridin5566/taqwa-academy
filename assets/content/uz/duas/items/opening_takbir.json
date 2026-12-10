@@ -1,0 +1,14 @@
+{
+  "id": "opening_takbir",
+  "status": "available",
+  "source": "Namoz boshidagi takbiri tahrim; namoz boshlanishi haqidagi sahih hadislar",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "اللَّهُ أَكْبَرُ",
+      "transliteration": "Allahu akbar.",
+      "translation": "Alloh buyukdir."
+    }
+  ],
+  "notes": "Bu takbir namozga kirishda aytiladi."
+}

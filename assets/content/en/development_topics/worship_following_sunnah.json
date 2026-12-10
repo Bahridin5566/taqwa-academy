@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_following_sunnah",
+  "title": "Following the Sunnah in Worship",
+  "subtitle": "Worship is not accepted merely because its form appeals to a person. It must be sincerely for Allah and conform to the verified guidance of the Messenger of Allah ﷺ. Following the Sunnah means learning established worship, avoiding invented rituals, and refusing to turn recognised juristic differences into hostility.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_following_sunnah_1",
+      "type": "introduction",
+      "text": "Worship is not accepted merely because its form appeals to a person. It must be sincerely for Allah and conform to the verified guidance of the Messenger of Allah ﷺ. Following the Sunnah means learning established worship, avoiding invented rituals, and refusing to turn recognised juristic differences into hostility."
+    },
+    {
+      "id": "worship_following_sunnah_2",
+      "type": "hadithEvidence",
+      "text": "Allah presents the Messenger ﷺ as an excellent example (Al-Ahzab 33:21) and connects obedience to him with obedience to Allah (An-Nisa 4:80). The Prophet ﷺ said that an act introduced into the religion without basis is rejected (Sahih al-Bukhari, no. 2697; Sahih Muslim, no. 1718). Salah is learned from his demonstrated practice (Sahih al-Bukhari, no. 631)."
+    },
+    {
+      "id": "worship_following_sunnah_3",
+      "type": "mainText",
+      "text": "A new technical tool is not automatically a religious innovation. Recognised madhhab differences require knowledge and etiquette. A qualified Hanafi scholar must review detailed legal classifications before publication."
+    }
+  ]
+}

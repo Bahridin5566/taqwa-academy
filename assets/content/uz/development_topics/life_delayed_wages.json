@@ -1,0 +1,357 @@
+{
+  "lessonId": "topic_life_delayed_wages",
+  "title": "Ish haqini kechiktirish",
+  "subtitle": "Ba’zi odamlar ish haqining kechikishini biznesning odatiy qismi deb hisoblaydilar. Boshqalar esa haqiqiy sharoitlarni hisobga olmasdan, har qanday majburiyat darhol bajarilishini talab qiladilar.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_delayed_wages_1",
+      "type": "section",
+      "title": "Ish haqini kechiktirish"
+    },
+    {
+      "id": "life_delayed_wages_2",
+      "type": "mainText",
+      "text": "Islomda ish haqi qonuniy shartnomaga muvofiq belgilangan to‘lov muddati yetgandan so‘ng xodimning haqqi hisoblanadi. Ish haqini asossiz kechiktirish adolatga zid, odamlar o‘rtasidagi ishonchni yemiradi va xodimning oilasiga jiddiy zarar yetkazishi mumkin. Shu bilan birga, Islom to‘lash imkoniyati bo‘la turib ish haqini ataylab kechiktirish bilan ish beruvchining haqiqatan ham og‘ir moliyaviy ahvolga tushib qolgan holatini bir-biridan farqlaydi. Shuning uchun har bir vaziyat halollikni, shartnomaga rioya qilishni va adolatli yechim topishga intilishni talab qiladi."
+    },
+    {
+      "id": "life_delayed_wages_3",
+      "type": "mainText",
+      "text": "Muammo ish beruvchi uzrli sababsiz ish haqini kechiktirganda, haqiqiy holatni yashirganda, va’dalarini buzganda yoki xodimlarni o‘zlariga tegishli to‘lovlarni doimo kutishga majbur qilganda yuzaga keladi. Ba’zan bunga korxonaning haqiqiy to‘lovga qodir emasligi sabab bo‘ladi. Bunday holatda bir adolatsizlikni boshqa adolatsizlik bilan almashtirish mumkin emas: vaziyatni ochiq tushuntirish, shartnomaga rioya qilish, qonuniy yechimlarni izlash va imkon qadar odamlarning huquqlarini buzmaslik lozim."
+    },
+    {
+      "id": "life_delayed_wages_4",
+      "type": "mainText",
+      "text": "Yechim shundan iboratki, to‘lov shartlari va muddatlari oldindan kelishib olinishi hamda ularga halol rioya qilinishi kerak. Agar moliyaviy qiyinchiliklar yuzaga kelsa, tomonlar ochiq muloqot olib borishlari, o‘z majburiyatlarini vijdonan bajarishlari va shartnoma hamda qonun doirasida adolatli kelishuvga erishishga intilishlari lozim."
+    },
+    {
+      "id": "life_delayed_wages_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_delayed_wages_6",
+      "type": "introduction",
+      "text": "Ba’zi odamlar ish haqining kechikishini biznesning odatiy qismi deb hisoblaydilar. Boshqalar esa haqiqiy sharoitlarni hisobga olmasdan, har qanday majburiyat darhol bajarilishini talab qiladilar."
+    },
+    {
+      "id": "life_delayed_wages_7",
+      "type": "introduction",
+      "text": "Islom adolatga o‘rgatadi. Ish beruvchi o‘z majburiyatlarini o‘z vaqtida bajarishi shart. Agar u haqiqatan ham to‘lovga qodir bo‘lmay qolsa, xodimlarni aldashga yoki vaziyatni yashirishga haqqi yo‘q. Xodim esa o‘z navbatida adolatsiz harakatlarga, shartnomani buzishga yoki o‘zbilarmonlik bilan boshqaning mol-mulkini egallashga yo‘l qo‘ymasligi kerak."
+    },
+    {
+      "id": "life_delayed_wages_8",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_delayed_wages_9",
+      "type": "mainText",
+      "text": "Ish haqini o‘z vaqtida to‘lash Alloh oldidagi omonatni ado etish, shartnomaga rioya qilish va adolatning bir qismidir."
+    },
+    {
+      "id": "life_delayed_wages_10",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_delayed_wages_11",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n«Ey iymon keltirganlar! Shartnomalarga vafo qiling.»\n«Al-Moida» surasi, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_delayed_wages_12",
+      "type": "mainText",
+      "text": "Bu oyat shartnomalarni bajarish majburiy ekanining umumiy qoidasini belgilaydi, jumladan mehnat haqini to‘lashga oid qonuniy shartlarni ham."
+    },
+    {
+      "id": "life_delayed_wages_13",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo marhamat qiladi:\n«Albatta, Alloh sizlarga omonatlarni o‘z egalariga topshirishingizni va odamlar orasida hukm qilganingizda adolat bilan hukm qilishingizni buyuradi.»\n«An-Niso» surasi, 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_delayed_wages_14",
+      "type": "mainText",
+      "text": "Bu oyat xodimlarning huquqlari adolat bilan bajarilishi lozim bo‘lgan omonatlardan ekanini eslatadi."
+    },
+    {
+      "id": "life_delayed_wages_15",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo marhamat qiladi:\n«Agar qarzdor tang ahvolda bo‘lsa, unga yengillik bo‘lgunicha muhlat bering.»\n«Al-Baqara» surasi, 2:280.",
+      "_closed": true
+    },
+    {
+      "id": "life_delayed_wages_16",
+      "type": "mainText",
+      "text": "Garchi bu oyat qarz haqida bo‘lsa-da, u moliyaviy majburiyatni o‘z vaqtida bajarishning imkoni bo‘lmagani tasdiqlangan holatlarda rahm-shafqatning umumiy tamoyilini ko‘rsatadi."
+    },
+    {
+      "id": "life_delayed_wages_17",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_delayed_wages_18",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Payg‘ambar ﷺ dedilar:\n«Boy odamning qarz to‘lovini kechiktirishi zulmdir.»\nSahih al-Buxoriy (2400); Sahih Muslim (1564).",
+      "_closed": true
+    },
+    {
+      "id": "life_delayed_wages_19",
+      "type": "mainText",
+      "text": "Olimlar bu hadis imkoni bo‘la turib moliyaviy majburiyatlarni asossiz ravishda kechiktirishning umumiy taqiqini belgilashini ta’kidlaganlar."
+    },
+    {
+      "id": "life_delayed_wages_20",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Abdulloh ibn Umar رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Har biringiz cho‘ponsiz va har biringiz o‘z qo‘l ostingizdagilar uchun mas’ulsiz...»\nSahih al-Buxoriy (7138); Sahih Muslim (1829).",
+      "_closed": true
+    },
+    {
+      "id": "life_delayed_wages_21",
+      "type": "mainText",
+      "text": "Ish beruvchi Alloh oldida o‘z mas’uliyati ostidagi insonlarga adolatli munosabatda bo‘lish uchun javobgardir."
+    },
+    {
+      "id": "life_delayed_wages_22",
+      "type": "mainText",
+      "text": "Ish haqini kechiktirish, ish beruvchining to‘lovga qodir emasligi, shartnoma shartlarini o‘zgartirish, kompensatsiyalar, bankrotlik, mehnat qonunchiligi va huquqlarni sud orqali himoya qilish bilan bog‘liq aniq masalalar har bir holatning sharoitlariga bog‘liq. Murakkab vaziyatlarda ishonchli, ilmli olimga hamda mehnat huquqi bo‘yicha tegishli malakali mutaxassisga murojaat qilish lozim."
+    },
+    {
+      "id": "life_delayed_wages_23",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_delayed_wages_24",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari moliyaviy majburiyatlarni bajarish taqvo va adolatning bir qismi ekanini tushunganlar. Shuning uchun ular qarzni kechiktirish mumkin emasligi haqidagi hadisni, majburiyatni bajarish imkoniyati bo‘la turib odamlarning huquqlarini buzishdan qaytaruvchi jiddiy ogohlantirish sifatida tushunganlar."
+    },
+    {
+      "id": "life_delayed_wages_25",
+      "type": "mainText",
+      "text": "Abu Hurayra رضي الله عنه Payg‘ambar ﷺning quyidagi so‘zlarini rivoyat qilganlar:"
+    },
+    {
+      "id": "life_delayed_wages_26",
+      "type": "mainText",
+      "text": "«Boy odamning qarz to‘lovini kechiktirishi zulmdir.»"
+    },
+    {
+      "id": "life_delayed_wages_27",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (2400); Sahih Muslim (1564)."
+    },
+    {
+      "id": "life_delayed_wages_28",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari rahbar ham o‘z boshqaruvi ostidagi har bir inson uchun mas’ul ekanini ham tushunganlar."
+    },
+    {
+      "id": "life_delayed_wages_29",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_delayed_wages_30",
+      "type": "mainText",
+      "text": "Imom an-Navaviy qarz to‘lovini kechiktirish haqidagi hadisni sharhlar ekan, imkoniyat mavjud bo‘lsa, majburiyatni kechiktirish harom ekanini bayon qilgan. Qarang: «Sharh Sahih Muslim», 1564-hadis sharhi."
+    },
+    {
+      "id": "life_delayed_wages_31",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy «Fath al-Bari»da 2400-hadisni sharhlar ekan, bu yerda gap o‘z majburiyatini bajarishga qodir bo‘lgan kishining nohaq ravishda kechiktirishi haqida ketayotganini ta’kidlagan."
+    },
+    {
+      "id": "life_delayed_wages_32",
+      "type": "mainText",
+      "text": "Shundan kelib chiqadiki, agar ish beruvchi haqiqatan ham ish haqini to‘lashga qodir bo‘lsa, uni asossiz ravishda kechiktirish adolatsizlik hisoblanadi. Agar esa ish haqini o‘z vaqtida to‘lashning obyektiv imkoni bo‘lmasa, halol, ochiq va shartnoma hamda qonun doirasida ish tutish lozim."
+    },
+    {
+      "id": "life_delayed_wages_33",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_delayed_wages_34",
+      "type": "mainText",
+      "text": "Ikki rahbar moliyaviy qiyinchilikka duch keldi."
+    },
+    {
+      "id": "life_delayed_wages_35",
+      "type": "mainText",
+      "text": "Birinchisi darhol xodimlarga vaziyatni tushuntiradi, majburiyatlarini bajarishga tayyorligini ko‘rsatadi, qonuniy yechim izlaydi va yolg‘on va’dalar bermaydi."
+    },
+    {
+      "id": "life_delayed_wages_36",
+      "type": "mainText",
+      "text": "Ikkinchisi esa muammoni yashiradi, amalda hech qanday chora ko‘rmasa ham, ish haqi tez orada to‘lanishini va’da qilishda davom etadi."
+    },
+    {
+      "id": "life_delayed_wages_37",
+      "type": "mainText",
+      "text": "Ikkalasi ham qiyinchilikni boshdan kechiradi, ammo faqat bittasi ishonchni saqlab qoladi va adolatga intiladi."
+    },
+    {
+      "id": "life_delayed_wages_38",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_delayed_wages_39",
+      "type": "mainText",
+      "text": "Ish beruvchi xodimlarni vaqtinchalik moliyaviy qiyinchiliklar haqida oldindan ogohlantiradi va to‘lovlarning ehtimoliy tartibini muhokama qiladi."
+    },
+    {
+      "id": "life_delayed_wages_40",
+      "type": "mainText",
+      "text": "Xodim kechikish sababini xotirjam aniqlaydi va avvalo masalani tinch yo‘l bilan hal qilishga harakat qiladi."
+    },
+    {
+      "id": "life_delayed_wages_41",
+      "type": "mainText",
+      "text": "Agar shartnoma tomonlarning o‘zaro roziligi bilan to‘lov muddatlarini qonuniy ravishda o‘zgartirishga ruxsat bersa, bu tegishli tartibda rasmiylashtiriladi."
+    },
+    {
+      "id": "life_delayed_wages_42",
+      "type": "mainText",
+      "text": "Agar nizoni hal qilib bo‘lmasa, tomonlar qonunda nazarda tutilgan huquqlarini himoya qilish usullaridan foydalanadilar."
+    },
+    {
+      "id": "life_delayed_wages_43",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_delayed_wages_44",
+      "type": "commonMistake",
+      "text": "Mablag‘ mavjud bo‘la turib ish haqini kechiktirish."
+    },
+    {
+      "id": "life_delayed_wages_45",
+      "type": "commonMistake",
+      "text": "To‘lov muddati haqida yolg‘on va’dalar berish."
+    },
+    {
+      "id": "life_delayed_wages_46",
+      "type": "commonMistake",
+      "text": "Haqiqiy moliyaviy ahvolni yashirish."
+    },
+    {
+      "id": "life_delayed_wages_47",
+      "type": "commonMistake",
+      "text": "Qarzdorlikni qoplash maqsadida ish beruvchining mol-mulkini o‘zboshimchalik bilan ushlab qolish."
+    },
+    {
+      "id": "life_delayed_wages_48",
+      "type": "commonMistake",
+      "text": "Shartnoma shartlari va qonun talablarini e’tiborsiz qoldirish."
+    },
+    {
+      "id": "life_delayed_wages_49",
+      "type": "commonMistake",
+      "text": "Yetarli bilimga ega bo‘lmasdan qat’iy diniy yoki huquqiy hukmlar chiqarish."
+    },
+    {
+      "id": "life_delayed_wages_50",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_delayed_wages_51",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_delayed_wages_52",
+      "type": "section",
+      "title": "Men boshqalarning mulkiy huquqlarini hurmat qilamanmi?"
+    },
+    {
+      "id": "life_delayed_wages_53",
+      "type": "section",
+      "title": "Moliyaviy majburiyatlarimni halol bajaramanmi?"
+    },
+    {
+      "id": "life_delayed_wages_54",
+      "type": "section",
+      "title": "Adolatsizlikni turli bahonalar bilan oqlamayapmanmi?"
+    },
+    {
+      "id": "life_delayed_wages_55",
+      "type": "section",
+      "title": "Qonuniy va adolatli yechim topishga intilamanmi?"
+    },
+    {
+      "id": "life_delayed_wages_56",
+      "type": "section",
+      "title": "Murakkab masalalar yuzaga kelganda ilm ahliga murojaat qilamanmi?"
+    },
+    {
+      "id": "life_delayed_wages_57",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_delayed_wages_58",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Shartnomada ko‘rsatilgan to‘lov muddatlariga rioya qilinayotganini tekshiring.",
+        "Agar moliyaviy qiyinchilik yuzaga kelgan bo‘lsa, uni ikkinchi tomon bilan halol muhokama qiling.",
+        "Bajara olmaydigan va’dalarni bermang.",
+        "Agar masala hal bo‘lmasa, shartnoma va qonunda nazarda tutilgan tartibda nizoni hal qilish usullaridan foydalaning.",
+        "Allohdan sizga halollik, adolat, hikmat va rizqingizga barakah ato etishini so‘rang."
+      ]
+    },
+    {
+      "id": "life_delayed_wages_59",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_delayed_wages_60",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Yodingizda tuting:",
+      "items": [
+        "Ish haqini asossiz ravishda kechiktirish adolatga ziddir.",
+        "Haqiqiy to‘lovga qodir emaslik aldashni emas, balki halollikni, ochiqlikni va qonuniy yechim izlashni talab qiladi.",
+        "Shartnomaga rioya qilish odamlar o‘rtasidagi ishonchni mustahkamlaydi.",
+        "Ham ish beruvchi, ham xodim bir-birining huquqlariga rioya qilishga majbur.",
+        "Ish haqini kechiktirish, kompensatsiyalar, shartnomani o‘zgartirish, to‘lovga qodir emaslik, bankrotlik va mehnat qonunchiligiga oid murakkab masalalarda ishonchli, ilmli olimga hamda mehnat huquqi bo‘yicha tegishli malakali mutaxassisga murojaat qilish lozim."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "before_travel",
+  "type": "collection",
+  "status": "available",
+  "item_ids": [
+    "leaving_home",
+    "travel_dua"
+  ],
+  "notes": "Uydan chiqish va safarni boshlashdagi sobit duolar to‘plami. Har bir kartochka o‘z matni, manbasi va takror sonini saqlaydi."
+}

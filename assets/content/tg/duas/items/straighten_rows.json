@@ -1,0 +1,15 @@
+{
+  "id": "straighten_rows",
+  "status": "available",
+  "source": "Саҳиҳи Муслим, ҳадис дар бораи мутобиқ кардани сафҳо",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "سَوُّوا صُفُوفَكُمْ، فَإِنَّ تَسْوِيَةَ الصُّفُوفِ مِنْ تَمَامِ الصَّلَاةِ",
+      "transliteration": "Sawwū ṣufūfakum, fa-inna taswiyataṣ-ṣufūfi min tamāmiṣ-ṣalāh.",
+      "translation": "Сафҳои худро рост кунед, зеро рост кардани сафҳо аз комилии намоз аст.",
+      "kind": "instruction"
+    }
+  ],
+  "notes": "Дастур пеш аз намози ҷамоат, на дуои алоҳида."
+}

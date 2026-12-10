@@ -1,0 +1,620 @@
+{
+  "lessonId": "topic_character_haste",
+  "title": "Hastiness",
+  "subtitle": "Hastiness is speaking, judging, or acting before a person has thought the situation through sufficiently; a believer shows patience, verifies information, and does not let emotions control his decisions.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Hujurat 49:6; Al-Anbiya 21:37; Al Imran 3:159",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Shu'ab al-Iman; Sahih Muslim",
+      "reference": "al-Bayhaqi; Muslim 17",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "haste_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "haste_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "haste_why_2",
+      "type": "introduction",
+      "text": "The first is always in a hurry."
+    },
+    {
+      "id": "haste_why_3",
+      "type": "introduction",
+      "text": "Before listening to someone until the end, he has already reached a conclusion."
+    },
+    {
+      "id": "haste_why_4",
+      "type": "introduction",
+      "text": "Without verifying information, he passes it on to others."
+    },
+    {
+      "id": "haste_why_5",
+      "type": "introduction",
+      "text": "Without thinking about the consequences, he makes important decisions."
+    },
+    {
+      "id": "haste_why_6",
+      "type": "introduction",
+      "text": "During an argument, he responds before fully understanding what was said."
+    },
+    {
+      "id": "haste_why_7",
+      "type": "introduction",
+      "text": "Because of his haste, he often makes mistakes, regrets his words, and hurts those around him."
+    },
+    {
+      "id": "haste_why_8",
+      "type": "introduction",
+      "text": "The second person also faces situations where quick action is required."
+    },
+    {
+      "id": "haste_why_9",
+      "type": "introduction",
+      "text": "However, he does not allow his emotions to control his decisions."
+    },
+    {
+      "id": "haste_why_10",
+      "type": "introduction",
+      "text": "Before speaking, he thinks."
+    },
+    {
+      "id": "haste_why_11",
+      "type": "introduction",
+      "text": "Before judging, he investigates the facts."
+    },
+    {
+      "id": "haste_why_12",
+      "type": "introduction",
+      "text": "Before acting, he considers the consequences."
+    },
+    {
+      "id": "haste_why_13",
+      "type": "introduction",
+      "text": "If the situation requires patience, he does not rush."
+    },
+    {
+      "id": "haste_why_14",
+      "type": "introduction",
+      "text": "Even when a quick decision is necessary, he strives to remain calm and think clearly."
+    },
+    {
+      "id": "haste_why_15",
+      "type": "introduction",
+      "text": "Which of these two people will others respect?"
+    },
+    {
+      "id": "haste_why_16",
+      "type": "introduction",
+      "text": "Which one will Allah love?"
+    },
+    {
+      "id": "haste_why_17",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "haste_why_18",
+      "type": "introduction",
+      "text": "Thoughtfulness, patience, and the ability to avoid rushing when caution is needed are signs of wisdom and mature faith."
+    },
+    {
+      "id": "haste_why_19",
+      "type": "introduction",
+      "text": "These qualities help a person make sound decisions, avoid many mistakes, and maintain healthy relationships."
+    },
+    {
+      "id": "haste_why_20",
+      "type": "introduction",
+      "text": "Hastiness does the opposite."
+    },
+    {
+      "id": "haste_why_21",
+      "type": "introduction",
+      "text": "It leads to careless words, poor decisions, conflicts, and regret."
+    },
+    {
+      "id": "haste_why_22",
+      "type": "introduction",
+      "text": "Very often, people suffer not because they did not know the right answer, but because they did not give themselves enough time to think."
+    },
+    {
+      "id": "haste_why_23",
+      "type": "introduction",
+      "text": "All of the Prophets were known for wisdom and patience."
+    },
+    {
+      "id": "haste_why_24",
+      "type": "introduction",
+      "text": "They never made decisions based on emotions and never judged matters without knowledge."
+    },
+    {
+      "id": "haste_why_25",
+      "type": "introduction",
+      "text": "This was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "haste_why_26",
+      "type": "introduction",
+      "text": "He listened carefully to people, thoroughly assessed every situation, and made decisions at the most appropriate time."
+    },
+    {
+      "id": "haste_why_27",
+      "type": "introduction",
+      "text": "That is why Islam teaches a believer to control his emotions, verify information, and never allow haste to control his life."
+    },
+    {
+      "id": "haste_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what hastiness means in Islam;",
+        "why it often leads to mistakes;",
+        "the difference between decisiveness and hastiness;",
+        "the consequences hastiness brings to individuals and society;",
+        "how to develop patience, wisdom, and the habit of thinking before making decisions."
+      ]
+    },
+    {
+      "id": "haste_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "haste_main_1",
+      "type": "mainText",
+      "text": "Hastiness is the tendency to speak, judge, or act before thinking carefully about a situation and confirming that one's conclusions are correct. A believer is patient, verifies information, considers the consequences, and does not allow emotions to control his decisions."
+    },
+    {
+      "id": "haste_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "haste_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! If a sinful person comes to you with news, verify it, lest you harm people out of ignorance and then become regretful for what you have done.\"\nSurah Al-Hujurat, 49:6."
+    },
+    {
+      "id": "haste_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA believer should never make decisions based on unverified information. Verifying facts protects a person from injustice and regret."
+    },
+    {
+      "id": "haste_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Man was created hasty...\"\nSurah Al-Anbiya, 21:37."
+    },
+    {
+      "id": "haste_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe tendency to be hasty is part of human nature. Therefore, a Muslim should learn to control this tendency and develop patience."
+    },
+    {
+      "id": "haste_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"...Consult them in matters. Then, once you have made a decision, place your trust in Allah...\"\nSurah Aal 'Imran, 3:159."
+    },
+    {
+      "id": "haste_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nIslam teaches believers to think carefully, seek consultation, and then act while placing their trust in Allah."
+    },
+    {
+      "id": "haste_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "haste_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Anas ibn Malik رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Calmness and deliberation are from Allah, while hastiness is from Satan.\"\nNarrated by:\nImam Al-Bayhaqi, Shu'ab Al-Iman.\nThe hadith is also reported in other collections as a well-known teaching about the virtue of deliberation."
+    },
+    {
+      "id": "haste_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThoughtless haste often leads to mistakes and regret. A believer strives to remain calm, thoughtful, and deliberate."
+    },
+    {
+      "id": "haste_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Ashajj Abdul-Qays رضي الله عنه\nThe Messenger of Allah ﷺ said to him:\n\"Indeed, you possess two qualities that Allah loves: gentleness and deliberation.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 17."
+    },
+    {
+      "id": "haste_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nAllah loves those who remain calm, do not rush unnecessarily, and make decisions with wisdom rather than under the influence of emotions."
+    },
+    {
+      "id": "haste_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "haste_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"A believer thinks before he speaks, while a hypocrite speaks before he thinks.\"\nSource:\nThis meaning is found in books on Islamic ethics based on the teachings of the righteous predecessors."
+    },
+    {
+      "id": "haste_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that many mistakes begin with careless words. That is why they taught people to think first and speak afterward."
+    },
+    {
+      "id": "haste_companion_2",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abi Talib رضي الله عنه said:\n\"The fruit of haste is regret, while the fruit of patience is safety.\"\nSource:\nThis is a well-known saying of Ali رضي الله عنه, widely quoted in books of Islamic wisdom and etiquette."
+    },
+    {
+      "id": "haste_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nCalm reflection protects a person from many mistakes. Hastiness, on the other hand, often leads to regret over one's words and actions."
+    },
+    {
+      "id": "haste_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "haste_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "haste_scholars_2",
+      "type": "quote",
+      "text": "\"It is recommended not to rush into matters until it becomes clear what is correct. Unnecessary haste often leads to mistakes.\""
+    },
+    {
+      "id": "haste_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim*."
+    },
+    {
+      "id": "haste_scholars_4",
+      "type": "mainText",
+      "text": "These words show that a Muslim first strives to understand a situation properly before making a decision."
+    },
+    {
+      "id": "haste_scholars_5",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "haste_scholars_6",
+      "type": "quote",
+      "text": "\"Most of the mistakes made by the children of Adam result from two things: haste and lack of reflection.\""
+    },
+    {
+      "id": "haste_scholars_7",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about spiritual development and the diseases of the heart."
+    },
+    {
+      "id": "haste_scholars_8",
+      "type": "mainText",
+      "text": "These words remind us that just a few minutes of careful reflection can save a person from months of regret."
+    },
+    {
+      "id": "haste_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "haste_simple_1",
+      "type": "mainText",
+      "text": "Hastiness is the habit of making decisions, forming conclusions, or taking action without sufficient reflection, verifying the facts, or considering the consequences."
+    },
+    {
+      "id": "haste_simple_2",
+      "type": "mainText",
+      "text": "Not every form of speed is blameworthy."
+    },
+    {
+      "id": "haste_simple_3",
+      "type": "mainText",
+      "text": "Sometimes Islam encourages believers to hasten toward good deeds, help those in need, repent from sins, and fulfill their obligations without delay."
+    },
+    {
+      "id": "haste_simple_4",
+      "type": "mainText",
+      "text": "However, haste becomes blameworthy when a person acts thoughtlessly and under the influence of emotions."
+    },
+    {
+      "id": "haste_simple_5",
+      "type": "mainText",
+      "text": "It is important to distinguish decisiveness from hastiness."
+    },
+    {
+      "id": "haste_simple_6",
+      "type": "mainText",
+      "text": "A decisive person acts quickly only after understanding the situation."
+    },
+    {
+      "id": "haste_simple_7",
+      "type": "mainText",
+      "text": "A hasty person acts before fully understanding what is happening."
+    },
+    {
+      "id": "haste_simple_8",
+      "type": "mainText",
+      "text": "Hastiness often leads to other sins, including:"
+    },
+    {
+      "id": "haste_simple_9",
+      "type": "mainText",
+      "text": "making unjust accusations;"
+    },
+    {
+      "id": "haste_simple_10",
+      "type": "mainText",
+      "text": "making poor decisions;"
+    },
+    {
+      "id": "haste_simple_11",
+      "type": "mainText",
+      "text": "speaking without thinking;"
+    },
+    {
+      "id": "haste_simple_12",
+      "type": "mainText",
+      "text": "causing conflicts;"
+    },
+    {
+      "id": "haste_simple_13",
+      "type": "mainText",
+      "text": "regret;"
+    },
+    {
+      "id": "haste_simple_14",
+      "type": "mainText",
+      "text": "harming oneself and others."
+    },
+    {
+      "id": "haste_simple_15",
+      "type": "mainText",
+      "text": "Hastiness may appear in many forms:"
+    },
+    {
+      "id": "haste_simple_16",
+      "type": "mainText",
+      "text": "interrupting people before they finish speaking;"
+    },
+    {
+      "id": "haste_simple_17",
+      "type": "mainText",
+      "text": "drawing conclusions from incomplete information;"
+    },
+    {
+      "id": "haste_simple_18",
+      "type": "mainText",
+      "text": "spreading unverified news;"
+    },
+    {
+      "id": "haste_simple_19",
+      "type": "mainText",
+      "text": "making important decisions under emotional pressure;"
+    },
+    {
+      "id": "haste_simple_20",
+      "type": "mainText",
+      "text": "judging others too quickly;"
+    },
+    {
+      "id": "haste_simple_21",
+      "type": "mainText",
+      "text": "acting before the full picture becomes clear."
+    },
+    {
+      "id": "haste_simple_22",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "haste_simple_23",
+      "type": "mainText",
+      "text": "practices patience;"
+    },
+    {
+      "id": "haste_simple_24",
+      "type": "mainText",
+      "text": "listens carefully to others;"
+    },
+    {
+      "id": "haste_simple_25",
+      "type": "mainText",
+      "text": "verifies information;"
+    },
+    {
+      "id": "haste_simple_26",
+      "type": "mainText",
+      "text": "thinks before speaking or acting;"
+    },
+    {
+      "id": "haste_simple_27",
+      "type": "mainText",
+      "text": "considers the consequences of his actions;"
+    },
+    {
+      "id": "haste_simple_28",
+      "type": "mainText",
+      "text": "asks Allah to guide him to the right decision."
+    },
+    {
+      "id": "haste_simple_29",
+      "type": "mainText",
+      "text": "Patient reflection brings benefit."
+    },
+    {
+      "id": "haste_simple_30",
+      "type": "mainText",
+      "text": "Hastiness often brings regret."
+    },
+    {
+      "id": "haste_simple_31",
+      "type": "mainText",
+      "text": "Imagine a driver speeding along an unfamiliar road."
+    },
+    {
+      "id": "haste_simple_32",
+      "type": "mainText",
+      "text": "He misses the road signs and has no time to react to sharp turns."
+    },
+    {
+      "id": "haste_simple_33",
+      "type": "mainText",
+      "text": "The risk of an accident becomes very high."
+    },
+    {
+      "id": "haste_simple_34",
+      "type": "mainText",
+      "text": "Another driver travels calmly."
+    },
+    {
+      "id": "haste_simple_35",
+      "type": "mainText",
+      "text": "He watches the road carefully, notices dangers in advance, and makes the right decisions at the proper time."
+    },
+    {
+      "id": "haste_simple_36",
+      "type": "mainText",
+      "text": "He arrives only a few minutes later, but he arrives safely."
+    },
+    {
+      "id": "haste_simple_37",
+      "type": "mainText",
+      "text": "Hastiness is like driving too fast."
+    },
+    {
+      "id": "haste_simple_38",
+      "type": "mainText",
+      "text": "It may seem efficient, but it often leads to serious mistakes."
+    },
+    {
+      "id": "haste_simple_39",
+      "type": "mainText",
+      "text": "Thoughtful deliberation helps a person move forward with confidence and safety."
+    },
+    {
+      "id": "haste_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "haste_life_examples",
+      "type": "list",
+      "items": [
+        "He misses the road signs and has no time to react to sharp turns.",
+        "He watches the road carefully, notices dangers in advance, and makes the right decisions at the proper time.",
+        "He arrives only a few minutes later, but he arrives safely."
+      ]
+    },
+    {
+      "id": "haste_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "haste_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"A fast decision is always the best decision.\" Not always. Sometimes speed is necessary, but many important decisions require careful thought and verification of the facts."
+    },
+    {
+      "id": "haste_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"I'll speak first and think later.\" Many conflicts begin with thoughtless words. Correcting what has already been said is much harder than remaining silent for a few seconds."
+    },
+    {
+      "id": "haste_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"I immediately knew who was at fault.\" Very often, first impressions are wrong. A believer first investigates the facts and only then reaches a conclusion."
+    },
+    {
+      "id": "haste_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"If we think too long, we'll miss the opportunity.\" Sometimes quick action really is necessary. However, even in such situations, haste should never replace thoughtful judgment. A wise person acts quickly only after understanding the situation."
+    },
+    {
+      "id": "haste_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "haste_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I often make decisions based on emotions?",
+        "Do I verify information before believing it or sharing it with others?",
+        "Do I listen carefully until people finish speaking?",
+        "Do I sometimes regret words spoken in haste?",
+        "Do I give myself enough time to think before making important decisions?"
+      ]
+    },
+    {
+      "id": "haste_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "haste_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Before replying during an argument or sending a message, pause for at least 10 seconds.",
+        "Do not share any news until you are confident that it is accurate.",
+        "Every evening, write in the app one situation in which patience and careful reflection helped you avoid a hasty decision, careless words, or an incorrect conclusion."
+      ]
+    },
+    {
+      "id": "haste_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "haste_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Hastiness is the habit of speaking, judging, or acting without sufficient reflection.",
+        "Islam teaches believers to verify information, practice patience, and make thoughtful decisions.",
+        "Decisiveness differs from hastiness because it is based on understanding rather than emotion.",
+        "Hastiness often leads to mistakes, injustice, and regret.",
+        "The Messenger of Allah ﷺ taught that calmness and thoughtful deliberation are beloved qualities, while thoughtless haste leads to error.",
+        "The more a person learns, for the sake of Allah, to be patient, verify the facts, and think carefully before speaking or acting, the wiser his decisions become, the more peaceful his heart becomes, and the closer he draws to the mercy and pleasure of his Lord."
+      ]
+    }
+  ]
+}

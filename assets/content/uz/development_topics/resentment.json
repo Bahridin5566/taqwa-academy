@@ -1,0 +1,585 @@
+{
+  "lessonId": "topic_character_resentment",
+  "title": "Tez ranjish",
+  "subtitle": "Tez ranjish — juda oson va uzoq vaqt xafa bo‘lish; mo‘min sabr qiladi, kechirishga intiladi va xafalikka qalbni bo‘ysundirmaydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al Imran 3:134; Ash-Shura 42:40; An-Nur 24:22",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6077, 6114; Muslim 2560, 2609",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "resentment_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "resentment_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "resentment_why_2",
+      "type": "introduction",
+      "text": "Birinchisi juda tez xafa bo‘ladi."
+    },
+    {
+      "id": "resentment_why_3",
+      "type": "introduction",
+      "text": "Birgina ehtiyotsiz aytilgan so‘z, unutilgan salom yoki oddiy fikr kelishmovchiligi uning o‘zini tahqirlangan his qilishi uchun yetarli bo‘ladi."
+    },
+    {
+      "id": "resentment_why_4",
+      "type": "introduction",
+      "text": "U aytilgan gaplarni uzoq vaqt esida saqlaydi, ularni qayta-qayta o‘ylaydi va ranjishni qalbida olib yuradi."
+    },
+    {
+      "id": "resentment_why_5",
+      "type": "introduction",
+      "text": "Ba'zan u odamlar bilan gaplashishni to‘xtatadi, ulardan uzoqlashadi yoki sovuqqon munosabatda bo‘ladi."
+    },
+    {
+      "id": "resentment_why_6",
+      "type": "introduction",
+      "text": "Hatto oylar yoki yillar o‘tganidan keyin ham bo‘lib o‘tgan voqeani unuta olmaydi."
+    },
+    {
+      "id": "resentment_why_7",
+      "type": "introduction",
+      "text": "Shu sababli uning qalbi doimo og‘irlik, xavotir va ichki iztirobni his qiladi."
+    },
+    {
+      "id": "resentment_why_8",
+      "type": "introduction",
+      "text": "Ikkinchi inson ham odamlarning yoqimsiz so‘zlari va xatolariga duch keladi."
+    },
+    {
+      "id": "resentment_why_9",
+      "type": "introduction",
+      "text": "Lekin u hamma narsani o‘ziga qabul qilmaydi."
+    },
+    {
+      "id": "resentment_why_10",
+      "type": "introduction",
+      "text": "U odamlar xato qilishi, charchashi, jahli chiqishi yoki ba'zan o‘ylamasdan gapirib yuborishini tushunadi."
+    },
+    {
+      "id": "resentment_why_11",
+      "type": "introduction",
+      "text": "Agar uni haqiqatan ham ranjitishgan bo‘lsa, u kechirishni, tushuntirishni yoki Allohning roziligi uchun bu ishni qo‘yib yuborishni afzal ko‘radi."
+    },
+    {
+      "id": "resentment_why_12",
+      "type": "introduction",
+      "text": "U ranjishlarga o‘z hayotini boshqarishga yo‘l qo‘ymaydi."
+    },
+    {
+      "id": "resentment_why_13",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "resentment_why_14",
+      "type": "introduction",
+      "text": "Alloh qaysi birini sevadi?"
+    },
+    {
+      "id": "resentment_why_15",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "resentment_why_16",
+      "type": "introduction",
+      "text": "Aynan kechira olish, sabr qilish va ortiqcha xafa bo‘lmaslik yetuk iymon va kuchli xarakterning belgilaridandir."
+    },
+    {
+      "id": "resentment_why_17",
+      "type": "introduction",
+      "text": "Bu fazilatlar insonni xotirjam qiladi, do‘stlikni saqlaydi, oilalarni mustahkamlaydi va qalbni nafratdan himoya qiladi."
+    },
+    {
+      "id": "resentment_why_18",
+      "type": "introduction",
+      "text": "Xafa bo‘luvchanlik esa buning aksini qiladi."
+    },
+    {
+      "id": "resentment_why_19",
+      "type": "introduction",
+      "text": "U munosabatlarni buzadi, nizolarni kuchaytiradi, insonni baxtsiz qiladi va qalb xotirjamligini tortib oladi."
+    },
+    {
+      "id": "resentment_why_20",
+      "type": "introduction",
+      "text": "Ko‘pincha inson boshqalarning so‘zlari sabab emas, balki o‘sha ranjishni uzoq vaqt qalbida saqlagani sababli azob chekadi."
+    },
+    {
+      "id": "resentment_why_21",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar buyuk sabr egasi bo‘lganlar."
+    },
+    {
+      "id": "resentment_why_22",
+      "type": "introduction",
+      "text": "Ular masxara, haqorat va adolatsizlikka duch kelganlar, ammo ranjishlarga o‘z xatti-harakatlarini boshqarishga yo‘l qo‘ymaganlar."
+    },
+    {
+      "id": "resentment_why_23",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "resentment_why_24",
+      "type": "introduction",
+      "text": "U zot og‘ir ozorlarni sabr bilan ko‘targanlar, ammo har doim kechirimli va olijanob bo‘lganlar."
+    },
+    {
+      "id": "resentment_why_25",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni his-tuyg‘ularini boshqara oladigan, ranjishni qalbida to‘plamaydigan va qalbini pok saqlashga intiladigan shaxs qilib tarbiyalaydi."
+    },
+    {
+      "id": "resentment_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda xafa bo‘luvchanlik nima ekanini;",
+        "tabiiy ranjish bilan ortiqcha xafa bo‘luvchanlik o‘rtasidagi farqni;",
+        "nima uchun doimiy xafa bo‘lib yurish qalbga zarar yetkazishini;",
+        "uning inson va jamiyat uchun qanday oqibatlari borligini;",
+        "o‘zingizda sabr, olijanoblik va kechirimlilikni qanday rivojlantirishni."
+      ]
+    },
+    {
+      "id": "resentment_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "resentment_main_1",
+      "type": "mainText",
+      "text": "Xafa bo‘luvchanlik — bu odamlarning so‘zlari yoki xatti-harakatlari sababli juda tez ranjish va bu ranjishni uzoq vaqt qalbda saqlash odatidir. Mo‘min sabr qiladi, boshqalarga uzr topishga harakat qiladi, ranjishni tezda qalbidan chiqaradi va Allohning roziligi uchun kechirishni afzal ko‘radi."
+    },
+    {
+      "id": "resentment_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "resentment_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"...G‘azablarini yutadigan va odamlarni kechiradigan zotlardir. Alloh yaxshilik qiluvchilarni sevadi.\"\n\"Oli Imron\" surasi, 3:134."
+    },
+    {
+      "id": "resentment_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh his-tuyg‘ularini boshqara oladigan va odamlarni kechiradigan insonlarni sevadi. Kechirish zaiflik emas, balki kuch belgisidir."
+    },
+    {
+      "id": "resentment_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Yomonlikning jazosi unga teng yomonlikdir. Ammo kim kechirsa va yarashsa, uning mukofoti Alloh zimmasidadir.\"\n\"Ash-Shuro\" surasi, 42:40."
+    },
+    {
+      "id": "resentment_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nIslom insonning o‘z haqqini himoya qilishiga ruxsat beradi. Lekin kechirish va yarashish yaxshilikka olib kelsa, bu yanada afzalroqdir."
+    },
+    {
+      "id": "resentment_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Kechirsinlar va bag‘rikeng bo‘lsinlar. Axir sizlar ham Alloh sizlarni mag‘firat qilishini xohlamaysizlarmi?\"\n\"An-Nur\" surasi, 24:22."
+    },
+    {
+      "id": "resentment_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAllohning mag‘firatini istash insonni boshqalarni ham kechirishga undashi kerak."
+    },
+    {
+      "id": "resentment_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "resentment_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Musulmonga o‘z birodaridan uch kundan ortiq yuz o‘girish halol emas.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", Hadis №6077.\nImom Muslim, \"Sahih\", Hadis №2560."
+    },
+    {
+      "id": "resentment_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nIslom ranjishni uzoq saqlash va munosabatlarni uzishni ma'qullamaydi. Mo‘min imkon qadar tezroq yarashishga intiladi."
+    },
+    {
+      "id": "resentment_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kuchli odam kurashda g‘olib keladigan emas, balki g‘azablangan paytda o‘zini boshqara oladigan kishidir.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", Hadis №6114.\nImom Muslim, \"Sahih\", Hadis №2609."
+    },
+    {
+      "id": "resentment_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHaqiqiy kuch har bir ranjishga javob qaytarishda emas, balki o‘z his-tuyg‘ularini boshqarish, sabr qilish va o‘z qadr-qimmatini saqlashdadir."
+    },
+    {
+      "id": "resentment_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "resentment_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abu ad-Dardo رضي الله عنه aytganlar:\n\"Ranji­tishga eng yaxshi javob — kechirishdir, qo‘pollikka eng yaxshi javob esa muloyimlikdir.\"\nManba:\nBu ma'no solih o‘tmishdoshlarning nasihatlariga asoslangan Islom axloqi kitoblarida keltirilgan."
+    },
+    {
+      "id": "resentment_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar doimiy xafa bo‘lib yurish insonga hech qanday foyda keltirmasligini yaxshi tushunganlar. Kechirim qalbni poklaydi va birodarlikni saqlashga yordam beradi."
+    },
+    {
+      "id": "resentment_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنهما aytganlar:\n\"Kim odamlarni kechirsa, Alloh uni yuksaltiradi.\"\nManba:\nBu ma'no Islom axloqi kitoblarida keltirilgan bo‘lib, kechirimning fazilati haqidagi Qur'on oyatlari va hadislarga asoslanadi."
+    },
+    {
+      "id": "resentment_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nKechirish insonni kamsitmaydi. Aksincha, u olijanoblik va ichki kuchning belgisidir."
+    },
+    {
+      "id": "resentment_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "resentment_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "resentment_scholars_2",
+      "type": "quote",
+      "text": "\"Odamlarni kechirish va uzoq davom etadigan adovatni tark etish musulmonning eng go‘zal axloqiy fazilatlaridandir. Bu payg‘ambarlar va solih zotlarning yo‘lidir.\""
+    },
+    {
+      "id": "resentment_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Riyozus-solihin\"* va *\"Sharh Sahih Muslim\"*."
+    },
+    {
+      "id": "resentment_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar musulmon xafa bo‘luvchanlikni o‘z fe'lining bir qismiga aylantirmasligi kerakligini ko‘rsatadi."
+    },
+    {
+      "id": "resentment_scholars_5",
+      "type": "mainText",
+      "text": "U qalbini imkon qadar tezroq ranjishdan poklashga harakat qiladi."
+    },
+    {
+      "id": "resentment_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "resentment_scholars_7",
+      "type": "quote",
+      "text": "\"Qalb uchun doimiy ranjish, nafrat va qasos olish istagidan og‘irroq jazo yo‘q. Bular boshqalarga zarar yetkazishidan oldin insonning o‘z qalbidan xotirjamlikni olib qo‘yadi.\""
+    },
+    {
+      "id": "resentment_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb kasalliklari va nafsni poklash haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "resentment_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar uzoq vaqt ranjishni qalbida saqlagan inson, avvalo, o‘ziga azob berishini eslatadi."
+    },
+    {
+      "id": "resentment_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "resentment_simple_1",
+      "type": "mainText",
+      "text": "Xafa bo‘luvchanlik — bu odamlarning so‘zlari va xatti-harakatlarini haddan tashqari og‘ir qabul qilish, ranjishni uzoq vaqt esda saqlash va uning his-tuyg‘ular hamda munosabatlarni boshqarishiga yo‘l qo‘yish odatidir."
+    },
+    {
+      "id": "resentment_simple_2",
+      "type": "mainText",
+      "text": "Har qanday ranjish gunoh emas."
+    },
+    {
+      "id": "resentment_simple_3",
+      "type": "mainText",
+      "text": "Inson o‘ziga nohaqlik qilinganida tabiiy ravishda og‘riq his qilishi mumkin."
+    },
+    {
+      "id": "resentment_simple_4",
+      "type": "mainText",
+      "text": "Ammo bu og‘riq doimiy gina, nafrat, qasos olish istagi yoki uzoq muddatli aloqalarni uzishga aylansa, xavf boshlanadi."
+    },
+    {
+      "id": "resentment_simple_5",
+      "type": "mainText",
+      "text": "Xafa bo‘luvchanlik ko‘pincha boshqa gunohlarga olib boradi:"
+    },
+    {
+      "id": "resentment_simple_6",
+      "type": "mainText",
+      "text": "uzoq davom etadigan adovat;"
+    },
+    {
+      "id": "resentment_simple_7",
+      "type": "mainText",
+      "text": "gaplashishni to‘xtatish;"
+    },
+    {
+      "id": "resentment_simple_8",
+      "type": "mainText",
+      "text": "nafrat;"
+    },
+    {
+      "id": "resentment_simple_9",
+      "type": "mainText",
+      "text": "g‘iybat;"
+    },
+    {
+      "id": "resentment_simple_10",
+      "type": "mainText",
+      "text": "qasos olish;"
+    },
+    {
+      "id": "resentment_simple_11",
+      "type": "mainText",
+      "text": "oila va do‘stlikning buzilishi."
+    },
+    {
+      "id": "resentment_simple_12",
+      "type": "mainText",
+      "text": "Xafa bo‘luvchanlik quyidagi ko‘rinishlarda namoyon bo‘lishi mumkin:"
+    },
+    {
+      "id": "resentment_simple_13",
+      "type": "mainText",
+      "text": "eski ranjishlarni doimo eslab yurish;"
+    },
+    {
+      "id": "resentment_simple_14",
+      "type": "mainText",
+      "text": "har qanday tanqidni juda og‘ir qabul qilish;"
+    },
+    {
+      "id": "resentment_simple_15",
+      "type": "mainText",
+      "text": "boshqalardan hurmatsizlik kutish;"
+    },
+    {
+      "id": "resentment_simple_16",
+      "type": "mainText",
+      "text": "kechirishni istamaslik;"
+    },
+    {
+      "id": "resentment_simple_17",
+      "type": "mainText",
+      "text": "ranjitgan odamni jazolashni xohlash;"
+    },
+    {
+      "id": "resentment_simple_18",
+      "type": "mainText",
+      "text": "uzrli sababsiz aloqani uzish."
+    },
+    {
+      "id": "resentment_simple_19",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "resentment_simple_20",
+      "type": "mainText",
+      "text": "sabrli bo‘lishga harakat qiladi;"
+    },
+    {
+      "id": "resentment_simple_21",
+      "type": "mainText",
+      "text": "xafa bo‘lishga shoshilmaydi;"
+    },
+    {
+      "id": "resentment_simple_22",
+      "type": "mainText",
+      "text": "boshqalarni tushunishga intiladi;"
+    },
+    {
+      "id": "resentment_simple_23",
+      "type": "mainText",
+      "text": "ranjishni tezda qalbidan chiqaradi;"
+    },
+    {
+      "id": "resentment_simple_24",
+      "type": "mainText",
+      "text": "yarashishga intiladi;"
+    },
+    {
+      "id": "resentment_simple_25",
+      "type": "mainText",
+      "text": "Alloh uchun kechirish katta ajr olib kelishini unutmaydi."
+    },
+    {
+      "id": "resentment_simple_26",
+      "type": "mainText",
+      "text": "Kechirim qalbni ozod qiladi."
+    },
+    {
+      "id": "resentment_simple_27",
+      "type": "mainText",
+      "text": "Xafa bo‘luvchanlik esa uni og‘irlashtiradi."
+    },
+    {
+      "id": "resentment_simple_28",
+      "type": "mainText",
+      "text": "Tasavvur qiling, bir inson har kuni yelkasida og‘ir tosh solingan xaltani ko‘tarib yuradi."
+    },
+    {
+      "id": "resentment_simple_29",
+      "type": "mainText",
+      "text": "Har bir qadami bilan yurish yanada og‘irlashadi."
+    },
+    {
+      "id": "resentment_simple_30",
+      "type": "mainText",
+      "text": "Ammo toshni yerga qo‘yishi bilan yurish yengillashadi."
+    },
+    {
+      "id": "resentment_simple_31",
+      "type": "mainText",
+      "text": "Ranjish ham xuddi shunday toshga o‘xshaydi."
+    },
+    {
+      "id": "resentment_simple_32",
+      "type": "mainText",
+      "text": "Inson uni qalbida olib yurgan ekan, u qalbini ezib turadi."
+    },
+    {
+      "id": "resentment_simple_33",
+      "type": "mainText",
+      "text": "Allohning roziligi uchun kechirganida esa qalbi yengillashadi va xotirjam bo‘ladi."
+    },
+    {
+      "id": "resentment_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "resentment_life_examples",
+      "type": "list",
+      "items": [
+        "Ammo toshni yerga qo‘yishi bilan yurish yengillashadi.",
+        "Inson uni qalbida olib yurgan ekan, u qalbini ezib turadi.",
+        "Allohning roziligi uchun kechirganida esa qalbi yengillashadi va xotirjam bo‘ladi."
+      ]
+    },
+    {
+      "id": "resentment_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "resentment_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Agar kechirsam, odamlar meni zaif deb o‘ylashadi.\" Yo‘q. Islomda kechirish zaiflik emas, balki kuch belgisidir. Faqat kuchli inson o‘z nafsini yenga oladi."
+    },
+    {
+      "id": "resentment_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Men uning qilgan ishini hech qachon unutmayman.\" Bo‘lib o‘tgan voqeani eslab qolish gunoh emas. Ammo yillar davomida ranjish va nafratni saqlash qalb uchun juda xavflidir."
+    },
+    {
+      "id": "resentment_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Avval u mendan uzr so‘rashi kerak.\" Agar inson tavba qilib, uzr so‘rasa, bu juda yaxshi. Ammo bunday bo‘lmasa ham, musulmon Allohning roziligi uchun uni kechirishi va qalbida ranjishni saqlamasligi mumkin."
+    },
+    {
+      "id": "resentment_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Men u bilan bir necha yildan beri gaplashmayman va bu normal hol.\" Yo‘q. Islom uzrli sababsiz musulmonlar o‘rtasidagi aloqani uzoq muddat uzishni taqiqlaydi. Mo‘min imkon topilishi bilan yarashishga intiladi."
+    },
+    {
+      "id": "resentment_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "resentment_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men odamlarning so‘zlaridan tez xafa bo‘lamanmi?",
+        "Eski ranjishlarni uzoq vaqt qalbimda saqlaymanmi?",
+        "Boshqalarga yaxshi bahona topishga harakat qilamanmi?",
+        "Yarashish uchun birinchi qadamni tashlay olamanmi?",
+        "Men ham Allohning mag‘firatini istaganimdek, boshqalarni ham kechiramanmi?"
+      ]
+    },
+    {
+      "id": "resentment_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "resentment_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Agar kimdir sizni ranjitsa, darhol javob bermang. Avval tinchlaning va uning xatti-harakatiga boshqa izoh topish mumkinmi, deb o‘ylab ko‘ring.",
+        "Sizni ranjitgan inson uchun duo qiling. Allohdan uni hidoyat qilishini va qalbingizni ranjishdan poklashini so‘rang.",
+        "Har kuni kechqurun ilovaga ranjishingizni yutganingiz, biror kishini kechirganingiz yoki xuddi shunday javob qaytarish istagidan voz kechganingiz haqida bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "resentment_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "resentment_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Xafa bo‘luvchanlik — bu juda tez ranjish va ranjishni uzoq vaqt qalbda saqlash odatidir.",
+        "Islom sabr, kechirim va yarashishga chaqiradi.",
+        "Kechirish ichki kuchning belgisi, zaiflikning emas.",
+        "Uzoq davom etadigan ranjishlar qalbni va insonlar o‘rtasidagi munosabatlarni buzadi.",
+        "Rasululloh ﷺ o‘zlariga yomonlik qilgan odamlarga ham olijanoblik ko‘rsatganlar va musulmonlarni uzoq muddat aloqalarni uzmaslikka chaqirganlar.",
+        "Inson Allohning roziligi uchun qalbini ranjishlardan qanchalik ko‘proq poklasa, uning qalbi shunchalik xotirjam bo‘ladi, odamlar bilan munosabatlari mustahkamlanadi va u Parvardigorining rahmati, mag‘firati va roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

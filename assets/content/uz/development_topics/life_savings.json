@@ -1,0 +1,248 @@
+{
+  "lessonId": "topic_life_savings",
+  "title": "Jamg‘arma",
+  "subtitle": "Jamg‘armaga to‘g‘ri munosabat oilaga qiyinchiliklarni xotirjamroq yengib o‘tishga, o‘ylamasdan qarz olishdan saqlanishga va Alloh bergan mol-mulkni mas’uliyat bilan boshqarishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_savings_1",
+      "type": "section",
+      "title": "Jamg‘arma"
+    },
+    {
+      "id": "life_savings_2",
+      "type": "mainText",
+      "text": "Islom insonga oilaning kelajakdagi ehtiyojlari uchun oqilona jamg‘arma yaratishga ruxsat beradi, agar u halol yo‘l bilan topilgan bo‘lsa va ochko‘zlikka, majburiyatlarni tark etishga yoki Allohni unutishga sabab bo‘lmasa. Jamg‘arma bilan boylikni maqsadsiz yig‘ib borish bir xil emas. Oqilona zaxira qiyinchiliklarni yengib o‘tishga, yirik xarajatlarga tayyorgarlik ko‘rishga va oilani himoya qilishga yordam beradi. Boylikni maqsadsiz yig‘ib borish esa qo‘rquv, mol-dunyoga haddan tashqari bog‘lanish yoki baxillikdan kelib chiqadi."
+    },
+    {
+      "id": "life_savings_3",
+      "type": "mainText",
+      "text": "Muammolar inson pul jamg‘arsa-yu, majburiy xarajatlarni bajarmasa, qarzlarini to‘lamasa, zakotni unutsa, oqilona xarajatlardan qo‘rqsa yoki tavakkulni unutib, faqat o‘z jamg‘armasiga suyanadigan bo‘lsa yuzaga keladi."
+    },
+    {
+      "id": "life_savings_4",
+      "type": "mainText",
+      "text": "Yechim jamg‘armaning foydali maqsadlarini belgilash, majburiyatlarni o‘z vaqtida bajarish, zakot vojib bo‘lganda uni to‘lash, faqat halol moliyaviy vositalardan foydalanish va haqiqiy xavfsizlik faqat Allohning irodasi bilan bo‘lishini unutmaslikdir."
+    },
+    {
+      "id": "life_savings_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_savings_6",
+      "type": "introduction",
+      "text": "Jamg‘armaga to‘g‘ri munosabat oilaga qiyinchiliklarni xotirjamroq yengib o‘tishga, o‘ylamasdan qarz olishdan saqlanishga va Alloh bergan mol-mulkni mas’uliyat bilan boshqarishga yordam beradi."
+    },
+    {
+      "id": "life_savings_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_savings_8",
+      "type": "mainText",
+      "text": "Mo‘min foydali maqsadlar uchun oqilona zaxira yaratishi va jamg‘arma qilishi mumkin, biroq majburiyatlarini, zakotni, Allohga tavakkulni va baxillikning haromligini unutmaydi."
+    },
+    {
+      "id": "life_savings_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_savings_10",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«...Ular uchun qo‘lingizdan kelganicha kuch tayyorlang...»\n«Al-Anfol» surasi, 8:60.",
+      "_closed": true
+    },
+    {
+      "id": "life_savings_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Ularning molidan sadaqa ol. Bu bilan ularni poklaysan va tozalaysan...»\n«At-Tavba» surasi, 9:103.",
+      "_closed": true
+    },
+    {
+      "id": "life_savings_12",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Kim Allohga tavakkul qilsa, U unga kifoya qiladi.»\n«At-Taloq» surasi, 65:3.",
+      "_closed": true
+    },
+    {
+      "id": "life_savings_13",
+      "type": "mainText",
+      "text": "Bu oyatlar kelajakka tayyorgarlik ko‘rishni, molni zakot bilan poklashni va umidni faqat moddiy vositalarga bog‘lamaslikni o‘rgatadi."
+    },
+    {
+      "id": "life_savings_14",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_savings_15",
+      "type": "mainText",
+      "text": "Umar ibn al-Xattob رضي الله عنه rivoyat qilganlar: Rasululloh ﷺ Banu Nazirning mol-mulkini sotar va o‘z oilalari uchun bir yillik oziq-ovqat zaxirasini qoldirar edilar."
+    },
+    {
+      "id": "life_savings_16",
+      "type": "hadithEvidence",
+      "text": "Sahih al-Buxoriy (5357).",
+      "_closed": true
+    },
+    {
+      "id": "life_savings_17",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Sadaqa tufayli mol kamaymaydi...»\nSahih Muslim (2588).",
+      "_closed": true
+    },
+    {
+      "id": "life_savings_18",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_savings_19",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari mol-mulk Allohning omonati ekanini tushunganlar. Ular kelajakdagi ehtiyojlarga tayyorgarlik ko‘rganlar, majburiyatlarini bajarganlar, molni yaxshilik yo‘lida sarflaganlar va boylik to‘plashni hayotning asosiy maqsadiga aylantirmaganlar."
+    },
+    {
+      "id": "life_savings_20",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_savings_21",
+      "type": "mainText",
+      "text": "Imom an-Navaviy oilaning farovonligi va halol maqsadlar uchun mol sarflash Allohga tavakkul qilishga zid emasligini tushuntirgan. Qarang: «Sharh Sahih Muslim», 2588-hadis sharhi."
+    },
+    {
+      "id": "life_savings_22",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy qalb Allohga suyanadigan bo‘lsa, oila uchun zaxira qoldirish tavakkulga zid emasligini ta’kidlagan. Qarang: «Fath al-Bari», 5357-hadis sharhi."
+    },
+    {
+      "id": "life_savings_23",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_savings_24",
+      "type": "mainText",
+      "text": "Bir oila davolanish, bolalar ta’limi va kutilmagan xarajatlar uchun asta-sekin zaxira yaratadi, qarzlarini hamda zakot vojib bo‘lsa, uni o‘z vaqtida to‘laydi. Boshqa oila esa doimo pul yig‘adi, ammo majburiy xarajatlarni kechiktiradi, muhtojlarga yordam berishdan qo‘rqadi va mol-mulkini yo‘qotishdan doimiy xavotirda yashaydi. Birinchi yo‘l mas’uliyatli rejalashtirishdir, ikkinchisi esa boylikni maqsadsiz yig‘ib borish xavfidir."
+    },
+    {
+      "id": "life_savings_25",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_savings_26",
+      "type": "commonMistake",
+      "text": "Majburiy xarajatlarni bajarmasdan jamg‘arma qilish."
+    },
+    {
+      "id": "life_savings_27",
+      "type": "commonMistake",
+      "text": "Zakot vojib bo‘lganida uni unutish."
+    },
+    {
+      "id": "life_savings_28",
+      "type": "commonMistake",
+      "text": "Allohni unutib, faqat jamg‘armaga suyanish."
+    },
+    {
+      "id": "life_savings_29",
+      "type": "commonMistake",
+      "text": "Harom moliyaviy vositalardan foydalanish."
+    },
+    {
+      "id": "life_savings_30",
+      "type": "commonMistake",
+      "text": "Katta jamg‘arma to‘liq xavfsizlikni kafolatlaydi deb hisoblash."
+    },
+    {
+      "id": "life_savings_31",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_savings_32",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_savings_33",
+      "type": "section",
+      "title": "Jamg‘armamning foydali maqsadi bormi?"
+    },
+    {
+      "id": "life_savings_34",
+      "type": "section",
+      "title": "Majburiy xarajatlarim va qarzlarimni bajarayapmanmi?"
+    },
+    {
+      "id": "life_savings_35",
+      "type": "section",
+      "title": "Zakot vojib bo‘lsa, uni unutmayapmanmi?"
+    },
+    {
+      "id": "life_savings_36",
+      "type": "section",
+      "title": "Jamg‘armam doimiy qo‘rquv yoki baxillik manbaiga aylanmayaptimi?"
+    },
+    {
+      "id": "life_savings_37",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_savings_38",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Jamg‘armangizning maqsadini belgilang.",
+        "Majburiy moliyaviy vazifalaringiz bajarilganini tekshiring.",
+        "Oilangizga oqilona zaxira kerak yoki kerak emasligini baholang.",
+        "Alloh bergan mol-mulk uchun Unga shukr qiling va uni halol yo‘lda ishlatish niyatingizni yangilang."
+      ]
+    },
+    {
+      "id": "life_savings_39",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_savings_40",
+      "type": "mainText",
+      "text": "Islom oilani himoya qilish va foydali maqsadlar uchun oqilona jamg‘arma qilishga ruxsat beradi, biroq boylikni qo‘rquv, baxillik yoki yolg‘on xotirjamlik manbaiga aylantirishni man etadi. Mo‘min o‘z majburiyatlarini bajaradi, zakotni to‘laydi, halol vositalardan foydalanadi va eng avvalo Allohga tavakkul qiladi. Zakotni hisoblash, moliyaviy vositalarni tanlash, investitsiyalar, shartnomalar va mulkiy huquqlarga oid murakkab masalalarda ishonchli, ilmli olim hamda tegishli malakali mutaxassisga murojaat qilish lozim."
+    }
+  ]
+}

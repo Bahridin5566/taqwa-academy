@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_intention",
+  "title": "Ният ва аҳамияти он",
+  "subtitle": "Ният равонаи қалб аст: инсон амалро барои кӣ ва бо кадом мақсад анҷом медиҳад. Он ибодатро аз одат ва як ибодатро аз дигаре ҷудо мекунад. Асос қарори қалб аст; талаффуз ҷойи онро намегирад ва набояд сабаби такрори васвасавӣ гардад.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_intention_1",
+      "type": "introduction",
+      "text": "Ният равонаи қалб аст: инсон амалро барои кӣ ва бо кадом мақсад анҷом медиҳад. Он ибодатро аз одат ва як ибодатро аз дигаре ҷудо мекунад. Асос қарори қалб аст; талаффуз ҷойи онро намегирад ва набояд сабаби такрори васвасавӣ гардад."
+    },
+    {
+      "id": "worship_intention_2",
+      "type": "hadithEvidence",
+      "text": "Аллоҳ ба ибодати холис фармуд (Ал-Баййина, 98:5). Расули Худо ﷺ гуфтанд: «Амалҳо ба ниятҳо вобастаанд» (Саҳеҳ Бухорӣ, №1; Саҳеҳ Муслим, №1907; тарҷумаи маъно)."
+    },
+    {
+      "id": "worship_intention_3",
+      "type": "mainText",
+      "text": "Нияти хуб роҳи ҳаромро ҳалол намекунад. Аммо кори одии ҷоиз — меҳнат, хоб, нигоҳубини оила ва таҳсил — бо мақсади дуруст метавонад савоб гардад. Тафсилоти ният дар намоз, рӯза, закот ва ҳаҷ бояд аз рӯи фиқҳи ҳанафӣ санҷида шавад."
+    }
+  ]
+}

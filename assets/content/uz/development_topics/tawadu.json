@@ -1,0 +1,470 @@
+{
+  "lessonId": "topic_character_tawadu",
+  "title": "Tavoze‘",
+  "subtitle": "Xushu' — Allohning ulug‘ligi, itoat va ibodatdagi ixlos bilan to‘lgan qalb holati.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Mu'minun 23:1-2; Al-Hadid 57:16; Al-Hajj 22:34-35",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim",
+      "reference": "Muslim 2564, 228",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; an-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "tawadu_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "tawadu_why_1",
+      "type": "introduction",
+      "text": "Bir xil namoz o‘qiyotgan ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "tawadu_why_2",
+      "type": "introduction",
+      "text": "Ular yonma-yon turibdilar."
+    },
+    {
+      "id": "tawadu_why_3",
+      "type": "introduction",
+      "text": "Bir xil oyatlarni o‘qiydilar."
+    },
+    {
+      "id": "tawadu_why_4",
+      "type": "introduction",
+      "text": "Bir xil harakatlarni bajaradilar."
+    },
+    {
+      "id": "tawadu_why_5",
+      "type": "introduction",
+      "text": "Ammo namozdan so‘ng ulardan biri Allohga yanada yaqinlashadi, ikkinchisi esa deyarli hech narsa qo‘lga kiritmaydi."
+    },
+    {
+      "id": "tawadu_why_6",
+      "type": "introduction",
+      "text": "Nima uchun?"
+    },
+    {
+      "id": "tawadu_why_7",
+      "type": "introduction",
+      "text": "Chunki ularning qalblari bir xil emas edi."
+    },
+    {
+      "id": "tawadu_why_8",
+      "type": "introduction",
+      "text": "Ulardan birining qalbi xushu', Allohdan qo‘rquv, Uning rahmatiga umid va Uning ulug‘ligini his qilish bilan to‘lgan edi."
+    },
+    {
+      "id": "tawadu_why_9",
+      "type": "introduction",
+      "text": "Ikkinchisining esa xayoli dunyoviy ishlarda edi."
+    },
+    {
+      "id": "tawadu_why_10",
+      "type": "introduction",
+      "text": "Uning tili namoz so‘zlarini o‘qirdi, ammo qalbi deyarli ibodatda ishtirok etmas edi."
+    },
+    {
+      "id": "tawadu_why_11",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonning faqat tashqi amallariga emas, balki qalbining holatiga ham juda katta ahamiyat beradi."
+    },
+    {
+      "id": "tawadu_why_12",
+      "type": "introduction",
+      "text": "Xushu' ibodatni tiriltiradi."
+    },
+    {
+      "id": "tawadu_why_13",
+      "type": "introduction",
+      "text": "Usiz hatto to‘g‘ri bajarilgan ibodat ham ma'naviy qiymatining katta qismini yo‘qotishi mumkin."
+    },
+    {
+      "id": "tawadu_why_14",
+      "type": "introduction",
+      "text": "Shuning uchun solih salaflar amallarining tashqi ko‘rinishidan ko‘ra, qalblarining holati haqida ko‘proq qayg‘urganlar."
+    },
+    {
+      "id": "tawadu_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda xushu' nimani anglatishini;",
+        "nima uchun xushu' mo‘minning eng muhim sifatlaridan biri ekanini;",
+        "xushu' namozda va kundalik hayotda qanday namoyon bo‘lishini;",
+        "qalbni xushu'dan mahrum qiladigan narsalar nimaligini;",
+        "Alloh oldida haqiqiy xushu'ni qanday tarbiyalashni."
+      ]
+    },
+    {
+      "id": "tawadu_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "tawadu_main_1",
+      "type": "mainText",
+      "text": "Xushu' — bu qalbning Allohning ulug‘ligi, Unga bo‘ysunish, Undan qo‘rqish, Uning rahmatiga umid qilish va ibodatdagi ixlos bilan to‘lgan holatidir. Aynan xushu' barcha ibodatlarni jonlantiradi va insonni Allohga yaqinlashtiradi."
+    },
+    {
+      "id": "tawadu_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "tawadu_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, mo‘minlar najot topdilar — ular namozlarida xushu' qiluvchilardir.\"\n\"Al-Mu'minun\" surasi, 23:1–2."
+    },
+    {
+      "id": "tawadu_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh muvaffaqiyatga erishgan mo‘minlarning birinchi sifati sifatida boylikni, ilmni yoki kuchni emas, balki namozdagi xushu'ni zikr qiladi. Bu xushu'ning musulmon hayotidagi ulkan ahamiyatini ko‘rsatadi."
+    },
+    {
+      "id": "tawadu_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Mo‘minlar uchun Allohning zikri va nozil bo‘lgan haqiqat sababli qalblari xushu' qiladigan vaqt hali kelmadimi?\"\n\"Al-Hadid\" surasi, 57:16."
+    },
+    {
+      "id": "tawadu_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHaqiqiy xushu' avvalo qalb bilan bog‘liq. Inson Allohning oyatlari haqida tafakkur qilgan sari uning qalbi yumshaydi va iymoni mustahkamlanadi."
+    },
+    {
+      "id": "tawadu_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Xushu' qiluvchilarga xushxabar bering — ular Alloh zikr qilinganda qalblari larzaga keladigan, boshlariga tushgan musibatlarga sabr qiladigan, namozni mukammal ado etadigan va Biz ularga bergan rizqdan ehson qiladigan kishilardir.\"\n\"Al-Hajj\" surasi, 22:34–35."
+    },
+    {
+      "id": "tawadu_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nXushu' faqat qalbdagi tuyg‘u emas. U insonning amallarida ham namoyon bo‘ladi. Xushu'li qalb insonni sabrga, muntazam ibodatga va saxovatga yetaklaydi."
+    },
+    {
+      "id": "tawadu_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "tawadu_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Albatta, Alloh sizlarning tashqi ko‘rinishingiz va jismlaringizga emas, balki qalblaringiz va amallaringizga qaraydi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №2564."
+    },
+    {
+      "id": "tawadu_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nAlloh huzurida insonning haqiqiy qadri uning tashqi ko‘rinishida emas. Alloh qalbning holatiga, niyatning ixlosiga va amallarning solihligiga qaraydi. Shuning uchun qalbdagi xushu' tashqi ko‘rinishdan ko‘ra muhimroqdir."
+    },
+    {
+      "id": "tawadu_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Usmon ibn Affon رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Farz namozi vaqti kirganda tahoratini mukammal olgan, namozida xushu' ko‘rsatgan hamda ruku' va sajdalarini chiroyli ado etgan har bir musulmon uchun, agar u katta gunoh qilmagan bo‘lsa, bu namoz avvalgi gunohlariga kafforat bo‘ladi. Va bu butun umri davomida shundaydir.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №228."
+    },
+    {
+      "id": "tawadu_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nNamozning gunohlarni kechirishiga sabab bo‘ladigan eng muhim omillardan biri undagi xushu'dir. Shuning uchun mo‘min faqat namoz harakatlarining to‘g‘riligiga emas, balki ibodat paytidagi qalbining holatiga ham alohida e'tibor berishi kerak."
+    },
+    {
+      "id": "tawadu_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "tawadu_companion_1",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abu Tolib رضي الله عنه aytganlar:\n\"Qalbning xushu'i — bu insonning butun vujudi bilan Allohga yuzlanishi va Undan chalg‘imasligidir.\"\nBu hikmat sahobalarning xushu' haqidagi tushunchasiga mos keladi hamda tafsir va Islom axloqiga oid kitoblarda keltirilgan."
+    },
+    {
+      "id": "tawadu_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar haqiqiy xushu' tashqi harakatlardan boshlanmasligini yaxshi tushunganlar. U Allohga to‘liq yuzlangan qalbdan boshlanadi. Qalb ibodatda hozir bo‘lsa, insonning butun tanasi ham unga ergashadi."
+    },
+    {
+      "id": "tawadu_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Xushu' faqat boshni egish emas. Haqiqiy xushu' qalbdadir.\"\nManba:\nBu Ibn Mas'ud رضي الله عنهning mashhur hikmatli so‘zi bo‘lib, ilk asarlar to‘plamlarida va Islom axloqiga oid kitoblarda keltirilgan."
+    },
+    {
+      "id": "tawadu_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nInson tashqi ko‘rinishidan kamtar bo‘lib ko‘rinishi mumkin. Ammo agar uning qalbi kibr, g‘aflat yoki riyo bilan to‘lgan bo‘lsa, unda haqiqiy xushu' yo‘q. Alloh avvalo qalbga qaraydi."
+    },
+    {
+      "id": "tawadu_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "tawadu_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "tawadu_scholars_2",
+      "type": "quote",
+      "text": "\"Xushu' — bu qalbning xotirjamlik, bo‘ysunish, hurmat va Allohga to‘liq itoat bilan to‘lgan holatidir.\""
+    },
+    {
+      "id": "tawadu_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Madarij As-Salikin\".*"
+    },
+    {
+      "id": "tawadu_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar xushu' avvalo qalbning ichki holati ekanini, keyin esa u insonning so‘zlari, nigohi va barcha xatti-harakatlarida namoyon bo‘lishini ko‘rsatadi."
+    },
+    {
+      "id": "tawadu_scholars_5",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "tawadu_scholars_6",
+      "type": "quote",
+      "text": "\"Xushu'ning asosi — qalbning Alloh huzurida hozir bo‘lishi va ibodat paytida to‘liq diqqatni jamlashidir.\""
+    },
+    {
+      "id": "tawadu_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* (namoz haqidagi hadislarga sharhlari)."
+    },
+    {
+      "id": "tawadu_scholars_8",
+      "type": "mainText",
+      "text": "Bu shuni anglatadiki, inson nafaqat ibodatni tashqi jihatdan to‘g‘ri bajarishi, balki qalbini ham ibodatga to‘liq jalb qilishga intilishi kerak."
+    },
+    {
+      "id": "tawadu_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "tawadu_simple_1",
+      "type": "mainText",
+      "text": "Xushu' (الخشوع) — bu qalbning ichki holati bo‘lib, inson Allohning ulug‘ligini chuqur his qiladi, O‘zining Unga muhtojligini anglaydi va Allohga ixlos, e'tibor hamda hurmat bilan ibodat qiladi."
+    },
+    {
+      "id": "tawadu_simple_2",
+      "type": "mainText",
+      "text": "Xushu' tanadan boshlanmaydi."
+    },
+    {
+      "id": "tawadu_simple_3",
+      "type": "mainText",
+      "text": "U qalbdan boshlanadi."
+    },
+    {
+      "id": "tawadu_simple_4",
+      "type": "mainText",
+      "text": "Agar qalb xushu' bilan to‘lgan bo‘lsa, bu butun insonning xulq-atvorida namoyon bo‘ladi."
+    },
+    {
+      "id": "tawadu_simple_5",
+      "type": "mainText",
+      "text": "Xushu'li inson:"
+    },
+    {
+      "id": "tawadu_simple_6",
+      "type": "mainText",
+      "text": "Allohga ixlos bilan ibodat qiladi;"
+    },
+    {
+      "id": "tawadu_simple_7",
+      "type": "mainText",
+      "text": "namozni diqqat va qalb huzuri bilan o‘qiydi;"
+    },
+    {
+      "id": "tawadu_simple_8",
+      "type": "mainText",
+      "text": "kibr va o‘ziga mahliyo bo‘lishdan uzoq turadi;"
+    },
+    {
+      "id": "tawadu_simple_9",
+      "type": "mainText",
+      "text": "haqiqatni mamnuniyat bilan qabul qiladi;"
+    },
+    {
+      "id": "tawadu_simple_10",
+      "type": "mainText",
+      "text": "Allohga bo‘lgan ehtiyojini chuqur his qiladi;"
+    },
+    {
+      "id": "tawadu_simple_11",
+      "type": "mainText",
+      "text": "odamlarning roziligidan ko‘ra Allohning roziligini ko‘proq izlaydi."
+    },
+    {
+      "id": "tawadu_simple_12",
+      "type": "mainText",
+      "text": "Haqiqiy xushu' zaiflik emas."
+    },
+    {
+      "id": "tawadu_simple_13",
+      "type": "mainText",
+      "text": "U Parvardigorga to‘liq bo‘ysunishdir."
+    },
+    {
+      "id": "tawadu_simple_14",
+      "type": "mainText",
+      "text": "Tasavvur qiling, bir inson buyuk podshoh bilan suhbatlashmoqda."
+    },
+    {
+      "id": "tawadu_simple_15",
+      "type": "mainText",
+      "text": "U har bir so‘zni diqqat bilan tinglaydi."
+    },
+    {
+      "id": "tawadu_simple_16",
+      "type": "mainText",
+      "text": "Atrofga qaramaydi."
+    },
+    {
+      "id": "tawadu_simple_17",
+      "type": "mainText",
+      "text": "Boshqa narsalar haqida o‘ylamaydi."
+    },
+    {
+      "id": "tawadu_simple_18",
+      "type": "mainText",
+      "text": "Chunki u kimning huzurida turganini biladi."
+    },
+    {
+      "id": "tawadu_simple_19",
+      "type": "mainText",
+      "text": "Namozda mo‘min butun olamlarning Parvardigori huzurida turadi."
+    },
+    {
+      "id": "tawadu_simple_20",
+      "type": "mainText",
+      "text": "Agar inson buni butun qalbi bilan his qilsa, xushu' paydo bo‘ladi."
+    },
+    {
+      "id": "tawadu_simple_21",
+      "type": "mainText",
+      "text": "Shuning uchun xushu' tananing alohida holati emas."
+    },
+    {
+      "id": "tawadu_simple_22",
+      "type": "mainText",
+      "text": "U qalbning Alloh huzurida turganini chuqur anglagan holatidir."
+    },
+    {
+      "id": "tawadu_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "tawadu_life_examples",
+      "type": "list",
+      "items": [
+        "Namozda mo‘min butun olamlarning Parvardigori huzurida turadi.",
+        "Agar inson buni butun qalbi bilan his qilsa, xushu' paydo bo‘ladi.",
+        "Shuning uchun xushu' tananing alohida holati emas."
+      ]
+    },
+    {
+      "id": "tawadu_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "tawadu_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Xushu' faqat boshni egish va past ovozda gapirishdir.\" Yo‘q. Tashqi kamtarlik foydalidir, ammo haqiqiy xushu' qalbdan boshlanadi."
+    },
+    {
+      "id": "tawadu_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Namoz paytida begona fikrlar kelsa, namoz qabul bo‘lmaydi.\" Yo‘q. Begona fikrlar har bir insonga keladi. Muhimi, ularga ergashmaslik va diqqatni yana ibodatga qaytarishga harakat qilishdir."
+    },
+    {
+      "id": "tawadu_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Xushu' faqat namozda bo‘ladi.\" Yo‘q. Xushu' namozdan keyin ham Alloh bilan, odamlar bilan va o‘zimiz bilan bo‘lgan munosabatimizda namoyon bo‘lishi kerak."
+    },
+    {
+      "id": "tawadu_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Xushu'ni rivojlantirib bo‘lmaydi.\" Yo‘q. Xushu' Allohni tanish, Qur'on ustida tafakkur qilish, Allohni ko‘p zikr qilish, samimiy tavba va ongli ibodat orqali asta-sekin rivojlanadi."
+    },
+    {
+      "id": "tawadu_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "tawadu_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Namoz paytida qalbim ko‘proq nimalar haqida o‘ylaydi?",
+        "Men Alloh huzurida turganimni his qilamanmi?",
+        "Namozni tezroq tugatishga shoshilamanmi yoki uni xotirjam ado etishga harakat qilamanmi?",
+        "Namozda o‘qiyotgan oyatlar va zikrlarning ma'nosi haqida tafakkur qilamanmi?",
+        "Ibodatning tashqi tomoniga qanday e'tibor bersam, qalbimni tarbiyalashga ham shuncha harakat qilamanmi?"
+      ]
+    },
+    {
+      "id": "tawadu_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "tawadu_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Har bir namozni boshlashdan oldin bir necha soniya to‘xtab, o‘zingizga shunday deng: \"Hozir men Allohning huzurida turibman.\"",
+        "Namoz davomida hech bo‘lmaganda bitta sura yoki bitta zikrning ma'nosini ongli ravishda his qilishga harakat qiling.",
+        "Har kuni kechqurun ilovaga ibodat paytida ko‘proq xushu' va qalb huzurini his qilgan bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "tawadu_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "tawadu_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Xushu' qalbdan boshlanadi va keyin butun insonda namoyon bo‘ladi.",
+        "Xushu' muvaffaqiyatli mo‘minning eng muhim sifatlaridan biridir.",
+        "Haqiqiy ibodat qalbning ishtirokisiz mukammal bo‘lmaydi.",
+        "Inson Allohni qanchalik yaxshi tanisa, uning xushu'i shunchalik chuqurlashadi.",
+        "Xushu' ibodatni poklaydi, iymonni mustahkamlaydi va insonni Allohga yaqinlashtiradi.",
+        "Har bir mo‘min qalbini doimo tarbiyalashi kerak, shunda har bir ibodati ixlos, diqqat va Parvardigori oldidagi haqiqiy xushu' bilan ado etiladi."
+      ]
+    }
+  ]
+}

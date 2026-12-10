@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_mosque",
+  "title": "Prayer in the Mosque",
+  "subtitle": "The mosque joins worship, knowledge, and community. Congregational prayer exceeds individual prayer by twenty-seven degrees (Sahih al-Bukhari, no. 645; Sahih Muslim, no. 650).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_mosque_1",
+      "type": "introduction",
+      "text": "The mosque joins worship, knowledge, and community. Congregational prayer exceeds individual prayer by twenty-seven degrees (Sahih al-Bukhari, no. 645; Sahih Muslim, no. 650)."
+    },
+    {
+      "id": "worship_mosque_2",
+      "type": "hadithEvidence",
+      "text": "Cleanliness, quiet, straight rows, and respect for worshippers are essential. The Prophet ﷺ instructed that women requesting to attend the mosque not be prevented (Sahih al-Bukhari, no. 900; Sahih Muslim, no. 442). Safety and detailed Hanafi rulings require balanced review."
+    }
+  ]
+}

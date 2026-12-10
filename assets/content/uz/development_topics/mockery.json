@@ -1,0 +1,530 @@
+{
+  "lessonId": "topic_character_mockery",
+  "title": "Boshqalarni masxara qilish",
+  "subtitle": "Masxara — kulgiga qilgan holda odamni so‘z, ishora yoki harakat bilan kamsitish; mo‘min har bir insonning qadr-qimmatiga hurmat qiladi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Hujurat 49:11; Al-Humazah 104:1; Al-Baqarah 2:83",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 10; Muslim 40, 2564",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "mockery_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "mockery_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "mockery_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri boshqalarni masxara qilishni yaxshi ko‘radi."
+    },
+    {
+      "id": "mockery_why_3",
+      "type": "introduction",
+      "text": "U odamlarning tashqi ko‘rinishi, xatolari, gapirish uslubi, kiyimi, kelib chiqishi yoki kamchiliklari ustidan kuladi va buni oddiy hazil deb hisoblaydi."
+    },
+    {
+      "id": "mockery_why_4",
+      "type": "introduction",
+      "text": "U atrofdagilar kulayotgan bo‘lsa, demak hech qanday yomon narsa bo‘lmayapti, deb o‘ylaydi."
+    },
+    {
+      "id": "mockery_why_5",
+      "type": "introduction",
+      "text": "Ammo u o‘z so‘zlari boshqa insonning qalbini qanchalik chuqur jarohatlashi mumkinligini sezmaydi."
+    },
+    {
+      "id": "mockery_why_6",
+      "type": "introduction",
+      "text": "Ikkinchi inson ham hazillashishni yaxshi ko‘radi."
+    },
+    {
+      "id": "mockery_why_7",
+      "type": "introduction",
+      "text": "Lekin u hech qachon odamlarni kuldirish uchun boshqalarni kamsitmaydi."
+    },
+    {
+      "id": "mockery_why_8",
+      "type": "introduction",
+      "text": "U yaxshi so‘z quvonch olib kelishini, masxara esa og‘riq yetkazishini biladi."
+    },
+    {
+      "id": "mockery_why_9",
+      "type": "introduction",
+      "text": "Agar uning hazili birovni ranjitishi mumkin bo‘lsa, undan voz kechadi."
+    },
+    {
+      "id": "mockery_why_10",
+      "type": "introduction",
+      "text": "U har bir insonning qadr-qimmati Allohning ne'mati ekanini va u masxara mavzusiga aylantirilmasligi kerakligini tushunadi."
+    },
+    {
+      "id": "mockery_why_11",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "mockery_why_12",
+      "type": "introduction",
+      "text": "Alloh qaysi birini sevadi?"
+    },
+    {
+      "id": "mockery_why_13",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "mockery_why_14",
+      "type": "introduction",
+      "text": "Aynan odamlarga hurmat va masxaradan tiyilish musulmonning olijanob axloqining belgilaridan biridir."
+    },
+    {
+      "id": "mockery_why_15",
+      "type": "introduction",
+      "text": "Bu fazilatlar do‘stlikni mustahkamlaydi, jamiyatni mehribonroq qiladi va o‘zaro hurmat muhitini yaratadi."
+    },
+    {
+      "id": "mockery_why_16",
+      "type": "introduction",
+      "text": "Masxara esa buning aksini qiladi."
+    },
+    {
+      "id": "mockery_why_17",
+      "type": "introduction",
+      "text": "U odamlarni kamsitadi, ishonchni buzadi, ranjish, adovat va nafratni keltirib chiqaradi."
+    },
+    {
+      "id": "mockery_why_18",
+      "type": "introduction",
+      "text": "Ko‘pincha bitta masxara insonning xotirasida uzoq yillar saqlanib qoladi."
+    },
+    {
+      "id": "mockery_why_19",
+      "type": "introduction",
+      "text": "U shunday ruhiy jarohat qoldirishi mumkinki, keyinchalik qilingan uzr ham uni to‘liq davolay olmaydi."
+    },
+    {
+      "id": "mockery_why_20",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar insonlarning qadr-qimmatini hurmat qilganlar."
+    },
+    {
+      "id": "mockery_why_21",
+      "type": "introduction",
+      "text": "Ular hech qachon boshqalarni kuldirish uchun odamlarni tahqir qilmaganlar va boshqalarning zaif tomonlari ustidan kulishga yo‘l qo‘ymaganlar."
+    },
+    {
+      "id": "mockery_why_22",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "mockery_why_23",
+      "type": "introduction",
+      "text": "U zot odamlarga tabassum qilganlar, hazillashganlar, ammo hech qachon yolg‘on gapirmaganlar va hazillari bilan hech kimga ozor bermaganlar."
+    },
+    {
+      "id": "mockery_why_24",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni o‘z so‘zlari bilan odamlarni xursand qiladigan, ularni kuldirish uchun kamsitmaydigan shaxs qilib tarbiyalaydi."
+    },
+    {
+      "id": "mockery_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda masxara nima ekanini;",
+        "nima uchun u taqiqlanganini;",
+        "yaxshi hazil tahqirdan qanday farq qilishini;",
+        "masxaraning inson va jamiyat uchun qanday oqibatlari borligini;",
+        "hazillashayotganda ham hurmat bilan gapirish odatini qanday shakllantirishni."
+      ]
+    },
+    {
+      "id": "mockery_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "mockery_main_1",
+      "type": "mainText",
+      "text": "Masxara — bu insonni kuldirish yoki kamsitish maqsadida uni so‘z, imo-ishora yoki harakat bilan tahqirlashdir. Mo‘min har bir insonning qadr-qimmatini hurmat qiladi, masxaradan tiyiladi va hazildan faqat hech kimga zarar yetkazmaydigan hamda Alloh belgilagan chegaralardan chiqmaydigan tarzda foydalanadi."
+    },
+    {
+      "id": "mockery_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "mockery_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey iymon keltirganlar! Bir qavm boshqa bir qavmni masxara qilmasin. Balki ular o‘zlaridan yaxshiroq bo‘lishlari mumkin. Ayollar ham boshqa ayollarni masxara qilmasin. Balki ular o‘zlaridan yaxshiroq bo‘lishlari mumkin. Bir-biringizni kamsitmang va bir-biringizni haqoratli laqablar bilan chaqirmang.\"\n\"Al-Hujurot\" surasi, 49:11."
+    },
+    {
+      "id": "mockery_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh masxara qilishni, odamlarni tahqirlashni va haqoratli laqablar qo‘yishni ochiqchasiga taqiqlaydi. Masxara qilinayotgan inson Alloh huzurida masxara qilayotgan kishidan yaxshiroq bo‘lishi mumkin."
+    },
+    {
+      "id": "mockery_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Har bir ayb izlovchi va masxara qiluvchiga halokat bo‘lsin.\"\n\"Al-Humaza\" surasi, 104:1."
+    },
+    {
+      "id": "mockery_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh odamlarni so‘zlari va masxaralari bilan tahqir qiladiganlarni og‘ir oqibatlardan ogohlantiradi."
+    },
+    {
+      "id": "mockery_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Odamlarga yaxshi so‘zlarni aytinglar.\"\n\"Al-Baqara\" surasi, 2:83."
+    },
+    {
+      "id": "mockery_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMusulmonning nutqi yaxshilik olib kelishi kerak. Hatto hazillar ham mehribon, hurmatli va hech kimga ozor bermaydigan bo‘lishi lozim."
+    },
+    {
+      "id": "mockery_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "mockery_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Musulmon shunday kishiki, boshqa musulmonlar uning tili va qo‘lidan omonda bo‘ladilar.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", Hadis №10.\nImom Muslim, \"Sahih\", Hadis №40."
+    },
+    {
+      "id": "mockery_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nMo‘min odamlarni na amali bilan, na so‘zi bilan ranjitadi. Masxara ham til orqali yetkaziladigan zararlardan biridir."
+    },
+    {
+      "id": "mockery_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Inson uchun yomonlik sifatida musulmon birodarini kamsitishning o‘zi kifoyadir.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №2564."
+    },
+    {
+      "id": "mockery_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nOdamlarni mensimaslikning o‘zi katta gunohdir. Masxara ko‘pincha aynan kibrlanish va o‘zini boshqalardan ustun ko‘rishdan kelib chiqadi."
+    },
+    {
+      "id": "mockery_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "mockery_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Umar رضي الله عنهما aytganlar:\n\"Birodaringni kamsitma. Balki Alloh uni yuksaltirar, seni esa past qilishi mumkin.\"\nManba:\nBu ma'no sahobalarning nasihatlariga asoslangan Islom axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "mockery_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar odamlarni kamsitish kibrlanishning belgisi ekanini yaxshi tushunganlar. Mo‘min har bir insonning qadr-qimmatini hurmat qiladi va o‘zini boshqalardan ustun deb hisoblamaydi."
+    },
+    {
+      "id": "mockery_companion_2",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Molik رضي الله عنه aytganlar:\n\"Rasululloh ﷺ odamlar ichida eng go‘zal xulqli zot edilar. U zot hech qachon odamlarni haqorat qilmaganlar va ularni masxara qilmaganlar.\"\nBu ma'no Rasululloh ﷺning hayotlari haqidagi ko‘plab sahih rivoyatlar bilan tasdiqlangan."
+    },
+    {
+      "id": "mockery_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nRasululloh ﷺning hazillari doimo odamlarga quvonch bag‘ishlagan. U zot hazilni hech qachon birovni tahqirlash yoki masxara qilish vositasiga aylantirmaganlar."
+    },
+    {
+      "id": "mockery_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "mockery_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "mockery_scholars_2",
+      "type": "quote",
+      "text": "\"Musulmonni masxara qilish, uni tahqirlash yoki unga haqoratli laqab berish haromdir. Chunki bu mo‘minning qalbiga ozor yetkazadi va uning haqqini poymol qiladi.\""
+    },
+    {
+      "id": "mockery_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Riyozus-solihin\"* va *\"Sharh Sahih Muslim\"*."
+    },
+    {
+      "id": "mockery_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar insonning qadr-qimmatini hurmat qilish har bir musulmonning burchi ekanini ko‘rsatadi."
+    },
+    {
+      "id": "mockery_scholars_5",
+      "type": "mainText",
+      "text": "Hatto masxara arzimasdek tuyulsa ham, u boshqa insonning qalbini qattiq jarohatlashi mumkin."
+    },
+    {
+      "id": "mockery_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "mockery_scholars_7",
+      "type": "quote",
+      "text": "\"Kibr ko‘pincha odamlarni mensimaslikdan boshlanadi. Bu mensimaslik esa so‘zlarda, qarashlarda va masxarada namoyon bo‘ladi.\""
+    },
+    {
+      "id": "mockery_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb kasalliklari va go‘zal axloq tarbiyasi haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "mockery_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar masxara ko‘pincha yashirin kibrlanishning belgisi ekanini eslatadi."
+    },
+    {
+      "id": "mockery_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "mockery_simple_1",
+      "type": "mainText",
+      "text": "Masxara — bu insonni, uning tashqi ko‘rinishini, fe'l-atvorini, kelib chiqishini, xatolarini, kamchiliklarini yoki o‘ziga xos jihatlarini kulgi qilish yoki boshqalarni kuldirish maqsadida tahqirlashdir."
+    },
+    {
+      "id": "mockery_simple_2",
+      "type": "mainText",
+      "text": "Masxara faqat so‘z bilan bo‘lmaydi."
+    },
+    {
+      "id": "mockery_simple_3",
+      "type": "mainText",
+      "text": "U quyidagi ko‘rinishlarda ham namoyon bo‘lishi mumkin:"
+    },
+    {
+      "id": "mockery_simple_4",
+      "type": "mainText",
+      "text": "haqoratli laqablar qo‘yish;"
+    },
+    {
+      "id": "mockery_simple_5",
+      "type": "mainText",
+      "text": "masxarali imo-ishoralar qilish;"
+    },
+    {
+      "id": "mockery_simple_6",
+      "type": "mainText",
+      "text": "birovga taqlid qilib kuldirish;"
+    },
+    {
+      "id": "mockery_simple_7",
+      "type": "mainText",
+      "text": "istehzoli qarashlar;"
+    },
+    {
+      "id": "mockery_simple_8",
+      "type": "mainText",
+      "text": "tahqirlovchi suratlar yoki xabarlarni tarqatish;"
+    },
+    {
+      "id": "mockery_simple_9",
+      "type": "mainText",
+      "text": "insonni kamsitish maqsadidagi kinoya va istehzo."
+    },
+    {
+      "id": "mockery_simple_10",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "mockery_simple_11",
+      "type": "mainText",
+      "text": "har bir insonning qadr-qimmatini hurmat qiladi;"
+    },
+    {
+      "id": "mockery_simple_12",
+      "type": "mainText",
+      "text": "boshqalarning kamchiliklari ustidan kulmaydi;"
+    },
+    {
+      "id": "mockery_simple_13",
+      "type": "mainText",
+      "text": "ranjituvchi laqablar qo‘ymaydi;"
+    },
+    {
+      "id": "mockery_simple_14",
+      "type": "mainText",
+      "text": "hazildan faqat yaxshilik uchun foydalanadi;"
+    },
+    {
+      "id": "mockery_simple_15",
+      "type": "mainText",
+      "text": "odamlarni kuldirish uchun ularga ozor bermaydi;"
+    },
+    {
+      "id": "mockery_simple_16",
+      "type": "mainText",
+      "text": "Alloh har bir so‘zi va har bir niyatini bilishini unutmaydi."
+    },
+    {
+      "id": "mockery_simple_17",
+      "type": "mainText",
+      "text": "Yaxshi hazil odamlarni bir-biriga yaqinlashtiradi."
+    },
+    {
+      "id": "mockery_simple_18",
+      "type": "mainText",
+      "text": "Masxara esa ularni bir-biridan uzoqlashtiradi."
+    },
+    {
+      "id": "mockery_simple_19",
+      "type": "mainText",
+      "text": "Shisha vazani tasavvur qiling."
+    },
+    {
+      "id": "mockery_simple_20",
+      "type": "mainText",
+      "text": "Birgina ehtiyotsiz zarba unda yoriq hosil qilishi mumkin."
+    },
+    {
+      "id": "mockery_simple_21",
+      "type": "mainText",
+      "text": "Keyinchalik uni yopishtirsangiz ham, izi qoladi."
+    },
+    {
+      "id": "mockery_simple_22",
+      "type": "mainText",
+      "text": "Insonning qalbi ham xuddi shunday."
+    },
+    {
+      "id": "mockery_simple_23",
+      "type": "mainText",
+      "text": "Ba'zan bitta masxara insonning qalbida shunday yara qoldiradiki, u buni yillar davomida unutolmaydi."
+    },
+    {
+      "id": "mockery_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "mockery_life_examples",
+      "type": "list",
+      "items": [
+        "Qalb shisha idishga o‘xshaydi — bir beparvo so‘z yoriq qoldirishi mumkin.",
+        "Kechirim so‘ragandan keyin ham masxara izi yillar davomida xotirada qolishi mumkin.",
+        "Bitta masxara shifolanishi qiyin ruhiy jarohat qoldirishi mumkin."
+      ]
+    },
+    {
+      "id": "mockery_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "mockery_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Bu shunchaki hazil edi.\" Har qanday hazil joiz emas. Agar u insonni ranjitsa, uyaltirsa yoki tahqirlasa, bunday hazil endi begunoh hazil hisoblanmaydi."
+    },
+    {
+      "id": "mockery_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Hamma kuldi, demak muammo yo‘q.\" Yo‘q. Ko‘pchilikning kulgani Alloh bundan rozi ekanini anglatmaydi. Mo‘min o‘z so‘zlarini Qur'on va Sunnat bilan baholaydi, odamlarning reaksiyasi bilan emas."
+    },
+    {
+      "id": "mockery_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Uning o‘zi aybdor, xafa bo‘lmasligi kerak edi.\" Yo‘q. Musulmon avvalo o‘z so‘zlari uchun javobgardir. Agar uning gapi insonni tahqirlasa yoki ranjitsa, u yetkazgan ozor uchun javob beradi."
+    },
+    {
+      "id": "mockery_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Men faqat boshqalarga ergashyapman.\" Yomon odatlarga ergashish gunohni oqlamaydi. Mo‘min jamiyatning noto‘g‘ri odatlariga emas, balki Alloh va Uning Rasuli ﷺning hidoyatiga ergashadi."
+    },
+    {
+      "id": "mockery_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "mockery_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men odamlarning tashqi ko‘rinishi, xatolari yoki kamchiliklari ustidan kulamanmi?",
+        "Agar shu gaplar menga aytilganida, xursand bo‘larmidim?",
+        "Mening hazillarim odamlarga quvonch olib keladimi yoki ularga ozor yetkazadimi?",
+        "Men haqoratli laqablardan foydalanamanmi?",
+        "Yonimda birovni masxara qilishsa, uni himoya qilamanmi?"
+      ]
+    },
+    {
+      "id": "mockery_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "mockery_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Hazillashishdan oldin o‘zingizdan so‘rang: \"Mening so‘zlarim birovning qalbini og‘ritmaydimi?\"",
+        "Agar yoningizda birovni masxara qilishni boshlasalar, suhbatni to‘xtatishga yoki uni hurmat ruhiga burishga harakat qiling.",
+        "Har kuni kechqurun ilovaga masxaradan tiyilganingiz yoki tahqir qilinayotgan insonni himoya qilganingiz haqida bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "mockery_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "mockery_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Masxara — bu insonni kuldirish yoki mensimaslik maqsadida uni so‘z, imo-ishora yoki harakat bilan tahqirlashdir.",
+        "Islom odamlarni masxara qilishni, ularga haqoratli laqablar berishni va ularning qadr-qimmatini kamsitishni taqiqlaydi.",
+        "Yaxshi hazil odamlarni yaqinlashtiradi, masxara esa qalblarni va munosabatlarni buzadi.",
+        "Mo‘min har bir insonni hurmat qilishi va insonning haqiqiy qadrini faqat Alloh bilishini unutmasligi kerak.",
+        "Rasululloh ﷺ hazillashganlar, ammo hech qachon odamlarni tahqir qilmaganlar va o‘z so‘zlari bilan ularga ozor bermaganlar.",
+        "Inson Allohning roziligi uchun tilini masxaradan qanchalik ko‘proq saqlasa, uning qalbi shunchalik yumshaydi, odamlar bilan munosabatlari shunchalik mustahkamlanadi va u Parvardigorining rahmati hamda roziligiga shunchalik yaqinlashadi."
+      ]
+    }
+  ]
+}

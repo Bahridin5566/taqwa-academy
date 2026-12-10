@@ -1,0 +1,243 @@
+{
+  "lessonId": "topic_life_trust_accountability",
+  "title": "Ishonch va hisobdorlik",
+  "subtitle": "Ishonchsiz mustahkam oila, tashkilot yoki biznesni barpo etib bo‘lmaydi. Shaffof hisobdorlik barcha ishtirokchilarning huquqlarini himoya qiladi va nizolarning oldini olishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_trust_accountability_1",
+      "type": "section",
+      "title": "Ishonch va hisobdorlik"
+    },
+    {
+      "id": "life_trust_accountability_2",
+      "type": "mainText",
+      "text": "Ishonch ish, biznes va boshqaruvdagi islomiy axloqning eng muhim tamoyillaridan biridir. Insonga ishonib topshirilgan har qanday pul, mol-mulk, hujjatlar, ma’lumot va vakolatlar omonatdir. Agar vazifalar halol bajarilsa, qarorlar va xarajatlar shaffof bo‘lsa, ishonch mustahkamlanadi va barakah paydo bo‘ladi. Ammo xatolar yashirilsa, hisob yuritilmasa yoki maxfiylik buzilsa, shubha, nizolar va adolatsizlik yuzaga keladi."
+    },
+    {
+      "id": "life_trust_accountability_3",
+      "type": "mainText",
+      "text": "Muammo inson aniq va tushunarli yozuvlarni yuritmaganda, o‘z qarorlarini tushuntirib bera olmaganda, xatolarni yashirganda, ishonib topshirilgan ma’lumotlarni oshkor qilganda yoki aksincha, hisobdorlikni shubha va odamlarni doimiy kuzatishga aylantirganda paydo bo‘ladi."
+    },
+    {
+      "id": "life_trust_accountability_4",
+      "type": "mainText",
+      "text": "Yechim halol va tushunarli hisob yuritish, ishonib topshirilgan mablag‘lar va qabul qilingan qarorlar bo‘yicha o‘z vaqtida hisobot berish, maxfiy ma’lumotlarni saqlash, xatolarni tan olish va tuzatish, odamlarga hurmatni saqlash hamda asossiz gumonlardan tiyilishdan iborat."
+    },
+    {
+      "id": "life_trust_accountability_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_trust_accountability_6",
+      "type": "introduction",
+      "text": "Ishonchsiz mustahkam oila, tashkilot yoki biznesni barpo etib bo‘lmaydi. Shaffof hisobdorlik barcha ishtirokchilarning huquqlarini himoya qiladi va nizolarning oldini olishga yordam beradi."
+    },
+    {
+      "id": "life_trust_accountability_7",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_trust_accountability_8",
+      "type": "mainText",
+      "text": "Omonat halollik, shaffoflik, mas’uliyat va boshqalarning huquqlariga hurmatni talab qiladi."
+    },
+    {
+      "id": "life_trust_accountability_9",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_trust_accountability_10",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n«Albatta, Alloh sizlarga omonatlarni o‘z egalariga topshirishingizni va odamlar orasida hukm qilganingizda adolat bilan hukm qilishingizni buyuradi.»\n«An-Niso» surasi, 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_trust_accountability_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo marhamat qiladi:\n«Ey iymon keltirganlar! Shartnomalarga vafo qiling.»\n«Al-Moida» surasi, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_trust_accountability_12",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo marhamat qiladi:\n«Ey iymon keltirganlar! Agar bir fosiq sizlarga biror xabar keltirsa, uni tekshirib ko‘ring...»\n«Al-Hujurot» surasi, 49:6.",
+      "_closed": true
+    },
+    {
+      "id": "life_trust_accountability_13",
+      "type": "mainText",
+      "text": "Bu oyatlar omonatni saqlashga, majburiyatlarni bajarishga va qarorlarni mish-mishlarga emas, balki tekshirilgan ma’lumotlarga asoslashga o‘rgatadi."
+    },
+    {
+      "id": "life_trust_accountability_14",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_trust_accountability_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Payg‘ambar ﷺ dedilar:\n«Munofiqning belgisi uchtadir: gapirsa yolg‘on gapiradi, va’da bersa va’dasiga xilof qiladi, omonat topshirilsa xiyonat qiladi.»\nSahih al-Buxoriy (33); Sahih Muslim (59).",
+      "_closed": true
+    },
+    {
+      "id": "life_trust_accountability_16",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Abdulloh ibn Umar رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Har biringiz cho‘ponsiz va har biringiz o‘z qo‘l ostingizdagilar uchun mas’ulsiz...»\nSahih al-Buxoriy (7138); Sahih Muslim (1829).",
+      "_closed": true
+    },
+    {
+      "id": "life_trust_accountability_17",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_trust_accountability_18",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari omonat mol-mulkni, vazifalarni va ishonib topshirilgan ma’lumotlarni o‘z ichiga olishini tushunganlar. Ular o‘zlariga topshirilgan vazifalarni halol bajarishga intilganlar va odamlarning huquqlarini buzishdan qo‘rqqanlar."
+    },
+    {
+      "id": "life_trust_accountability_19",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_trust_accountability_20",
+      "type": "mainText",
+      "text": "Imom an-Navaviy omonat haqidagi hadisni sharhlar ekan, mo‘min omonatni saqlashi va xiyonatdan tiyilishi lozimligini bayon qilgan. Qarang: «Sharh Sahih Muslim», 59-hadis sharhi."
+    },
+    {
+      "id": "life_trust_accountability_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy «Fath al-Bari»da 33-hadisni sharhlar ekan, ishonchga xiyonat qilish qattiq qoralangan og‘ir gunohlardan ekanini ta’kidlagan."
+    },
+    {
+      "id": "life_trust_accountability_22",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_trust_accountability_23",
+      "type": "mainText",
+      "text": "Rahbar muntazam ravishda mablag‘larning sarflanishi haqida tushunarli hisobot taqdim etadi va yo‘l qo‘ygan xatosini tan olib, uni tuzatadi. Boshqasi esa hujjatlarni yashiradi va boshqalarni ayblaydi. Birinchisi ishonchni mustahkamlaydi, ikkinchisi esa uni buzadi."
+    },
+    {
+      "id": "life_trust_accountability_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_trust_accountability_25",
+      "type": "commonMistake",
+      "text": "Shaffof hisob yuritmaslik."
+    },
+    {
+      "id": "life_trust_accountability_26",
+      "type": "commonMistake",
+      "text": "Xatolar yoki xarajatlarni yashirish."
+    },
+    {
+      "id": "life_trust_accountability_27",
+      "type": "commonMistake",
+      "text": "Ishonib topshirilgan ma’lumotlarni ruxsatsiz oshkor qilish."
+    },
+    {
+      "id": "life_trust_accountability_28",
+      "type": "commonMistake",
+      "text": "Odamlardan dalilsiz shubhalanish."
+    },
+    {
+      "id": "life_trust_accountability_29",
+      "type": "commonMistake",
+      "text": "Nazoratni doimiy kuzatuvga aylantirish."
+    },
+    {
+      "id": "life_trust_accountability_30",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_trust_accountability_31",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_trust_accountability_32",
+      "type": "section",
+      "title": "Omonatga ehtiyotkorlik bilan munosabatdamanmi?"
+    },
+    {
+      "id": "life_trust_accountability_33",
+      "type": "section",
+      "title": "Qarorlarim va xarajatlarimni halol tushuntirib bera olamanmi?"
+    },
+    {
+      "id": "life_trust_accountability_34",
+      "type": "section",
+      "title": "Ishonib topshirilgan ma’lumotlarni saqlaymanmi?"
+    },
+    {
+      "id": "life_trust_accountability_35",
+      "type": "section",
+      "title": "Xatolarimni tan olib, ularni tuzatamanmi?"
+    },
+    {
+      "id": "life_trust_accountability_36",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_trust_accountability_37",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Yozuvlaringiz va hisobotlaringiz yetarlicha shaffof ekanini tekshiring.",
+        "Aniqlangan xatolarni bahona qilmasdan tuzating.",
+        "Ishonib topshirilgan ma’lumotlarning maxfiyligini saqlang.",
+        "Nazoratni shubha asosida emas, balki aniq qoidalar asosida yo‘lga qo‘ying."
+      ]
+    },
+    {
+      "id": "life_trust_accountability_38",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_trust_accountability_39",
+      "type": "mainText",
+      "text": "Ishonch halollik, shaffof hisobdorlik, omonatga rioya qilish va mas’uliyat orqali mustahkamlanadi. Xatolarni tuzatish ham samimiyat va adolat bilan amalga oshirilsa, ishonchni kuchaytiradi. Moliyaviy hisobot, audit, tijorat siri, shaxsiy ma’lumotlarni himoya qilish, ichki tekshiruvlar va qonunchilik bilan bog‘liq murakkab masalalarda ishonchli, ilmli olimga hamda tegishli malakali mutaxassisga murojaat qilish lozim."
+    }
+  ]
+}

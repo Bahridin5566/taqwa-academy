@@ -1,0 +1,239 @@
+{
+  "lessonId": "topic_life_public_responsibility",
+  "title": "Social Responsibility",
+  "subtitle": "Social responsibility strengthens trust between people, makes life safer, promotes justice, and enables everyone to contribute, according to their ability, to the common good.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_public_responsibility_1",
+      "type": "section",
+      "title": "Social Responsibility"
+    },
+    {
+      "id": "life_public_responsibility_2",
+      "type": "mainText",
+      "text": "Some people believe that it is enough to focus only on personal worship without paying attention to what is happening around them. Others want to benefit society but neglect honesty and the rights of others, or even cause harm in pursuit of a good goal. Islam teaches that caring for society begins with observing the rights of Allah and the rights of people, acting honestly, helping one another, and refraining from causing harm."
+    },
+    {
+      "id": "life_public_responsibility_3",
+      "type": "mainText",
+      "text": "The solution is to fulfill one's responsibilities conscientiously, respect public order, uphold the rights of others, participate in beneficial activities, and avoid causing harm through either words or actions."
+    },
+    {
+      "id": "life_public_responsibility_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_public_responsibility_5",
+      "type": "introduction",
+      "text": "Social responsibility strengthens trust between people, makes life safer, promotes justice, and enables everyone to contribute, according to their ability, to the common good."
+    },
+    {
+      "id": "life_public_responsibility_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_public_responsibility_7",
+      "type": "mainText",
+      "text": "A believer strives to benefit society by upholding justice, honesty, and respect for the rights of others."
+    },
+    {
+      "id": "life_public_responsibility_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_public_responsibility_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"...Help one another in righteousness and piety, and do not help one another in sin and aggression.\"\nSurah Al-Ma'idah, 5:2.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_responsibility_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"Indeed, Allah commands justice and excellence...\"\nSurah An-Nahl, 16:90.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_responsibility_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...And do not spread corruption on the earth after it has been set right.\"\nSurah Al-A'raf, 7:56.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_responsibility_12",
+      "type": "mainText",
+      "text": "These verses call for justice, cooperation in doing good, and refraining from any action that harms society."
+    },
+    {
+      "id": "life_public_responsibility_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_public_responsibility_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Sa'id al-Khudri رضي الله عنه that the Messenger of Allah ﷺ said:\n\"Whoever among you sees something objectionable should change it with his hand. If he is unable, then with his tongue. If he is unable, then with his heart, and that is the weakest level of faith.\"\nSahih Muslim (49).",
+      "_closed": true
+    },
+    {
+      "id": "life_public_responsibility_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Sa'id al-Khudri رضي الله عنه that the Messenger of Allah ﷺ said:\n\"There should be neither harm nor reciprocating harm.\"\nSunan Ibn Majah (2340). Authentic hadith.",
+      "_closed": true
+    },
+    {
+      "id": "life_public_responsibility_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_public_responsibility_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that a Muslim's responsibility is not limited to personal worship. They strove to uphold the rights of others, support justice, help those in need, and benefit society, considering this to be part of their faith."
+    },
+    {
+      "id": "life_public_responsibility_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_public_responsibility_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith about changing what is objectionable, explained that this should be done within the limits of one's knowledge and ability, while taking care to prevent greater harm. Ibn Hajar al-Asqalani noted that the prohibition against causing harm applies to every type of human interaction. See: Sharh Sahih Muslim, commentary on Hadith no. 49; Fath al-Bari; commentaries on the hadiths prohibiting injustice and causing harm."
+    },
+    {
+      "id": "life_public_responsibility_20",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_public_responsibility_21",
+      "type": "mainText",
+      "text": "Social responsibility is reflected in honest work, observing lawful rules, respecting other people's property, keeping public places clean, helping neighbors, participating in beneficial initiatives, and refraining from actions that harm others. Benefiting society never justifies violating the principles of the Shariah or the rights of other people."
+    },
+    {
+      "id": "life_public_responsibility_22",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_public_responsibility_23",
+      "type": "mainText",
+      "text": "A person does not litter in public places and cleans up after themselves. A business owner pays employees fairly and fulfills obligations to customers. Residents of a neighborhood work together to clean their area or support a family facing difficult circumstances."
+    },
+    {
+      "id": "life_public_responsibility_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_public_responsibility_25",
+      "type": "commonMistake",
+      "text": "Believing that social responsibility belongs only to the government or a small group of activists."
+    },
+    {
+      "id": "life_public_responsibility_26",
+      "type": "commonMistake",
+      "text": "Violating people's rights in pursuit of a beneficial goal."
+    },
+    {
+      "id": "life_public_responsibility_27",
+      "type": "commonMistake",
+      "text": "Being honest only when it is personally advantageous."
+    },
+    {
+      "id": "life_public_responsibility_28",
+      "type": "commonMistake",
+      "text": "Remaining indifferent to obvious social problems when there is an opportunity to provide lawful benefit."
+    },
+    {
+      "id": "life_public_responsibility_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_public_responsibility_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I respect the rights of those around me in my daily life?"
+      ]
+    },
+    {
+      "id": "life_public_responsibility_31",
+      "type": "section",
+      "title": "Do my words and actions benefit society or cause harm?"
+    },
+    {
+      "id": "life_public_responsibility_32",
+      "type": "mainText",
+      "text": "Am I willing to participate in beneficial activities honestly and responsibly?"
+    },
+    {
+      "id": "life_public_responsibility_33",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_public_responsibility_34",
+      "type": "mainText",
+      "text": "✔ Do one beneficial deed for your home, street, mosque, or neighborhood."
+    },
+    {
+      "id": "life_public_responsibility_35",
+      "type": "mainText",
+      "text": "✔ Check whether you are violating the rights of others at work, on the road, or in public places."
+    },
+    {
+      "id": "life_public_responsibility_36",
+      "type": "mainText",
+      "text": "✔ Support a beneficial community initiative or help someone who brings benefit to others."
+    },
+    {
+      "id": "life_public_responsibility_37",
+      "type": "mainText",
+      "text": "✔ Refrain from any action that could cause harm to those around you."
+    },
+    {
+      "id": "life_public_responsibility_38",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_public_responsibility_39",
+      "type": "mainText",
+      "text": "Islam cultivates a sense of responsibility toward Allah and toward people. A believer respects the rights of others, honors public order, acts with honesty, helps in righteous causes, avoids causing harm, and strives to bring genuine benefit to society. Such conduct strengthens trust, promotes justice, and is an essential part of noble Islamic character."
+    }
+  ]
+}

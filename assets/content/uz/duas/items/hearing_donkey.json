@@ -1,0 +1,13 @@
+{
+  "id": "hearing_donkey",
+  "status": "available",
+  "source": "Hadis, al-Buxoriy, № 3303; Muslim, № 2729; at-Tirmiziy, № 3459",
+  "notes": "Eshak hangraganini eshitganda aytiladi, chunki hadisda uning shaytonni ko‘rgani bayon qilingan.",
+  "entries": [
+    {
+      "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "transliteration": "A‘udhu billahi minash-shaytanir-rajim.",
+      "translation": "Quvilgan shaytondan Allohdan panoh so‘rayman."
+    }
+  ]
+}

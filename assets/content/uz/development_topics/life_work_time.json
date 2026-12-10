@@ -1,0 +1,543 @@
+{
+  "lessonId": "topic_life_work_time",
+  "title": "Ish vaqtidan foydalanish",
+  "subtitle": "Ba’zan inson bir necha daqiqa kechikish, tez-tez shaxsiy suhbatlar qilish, boshqa ishlarni bajarish yoki haq to‘lanadigan vaqt davomida uzoq vaqt bekor yurishning ahamiyati yo‘q, deb o‘ylaydi. U o‘zini: «Ish beruvchi baribir kam haq to‘laydi», «Boshqalar ham shunday qiladi», «Asosiysi, men ish joyidaman» yoki «Keyinroq o‘rnini to‘ldiraman», degan so‘zlar bilan oqlashi mumkin.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_work_time_1",
+      "type": "section",
+      "title": "Ish vaqtidan foydalanish"
+    },
+    {
+      "id": "life_work_time_2",
+      "type": "mainText",
+      "text": "Ish vaqti — bu faqat ish joyida o‘tkazilgan soatlar emas. U xodim va ish beruvchi o‘rtasidagi kelishuvning bir qismidir: xodim belgilangan vaqtda muayyan ishni bajarishga, ish beruvchi esa kelishilgan sharoitlarni ta’minlash va belgilangan haqni to‘lashga majbur bo‘ladi."
+    },
+    {
+      "id": "life_work_time_3",
+      "type": "mainText",
+      "text": "Muammo tomonlardan biri ushbu kelishuvni buzganida yuzaga keladi. Xodim ruxsatsiz shaxsiy ishlari bilan shug‘ullanishi, muntazam kechikishi, ishda yo‘qligini yashirishi, ishlayotgandek ko‘rinish yaratishi yoki haq to‘lanadigan vaqtni belgilangan maqsaddan boshqa yo‘l bilan ishlatishi mumkin. O‘z navbatida, ish beruvchi tegishli tartibda rasmiylashtirmasdan shartnomadan tashqari ishni talab qilishi, xodimni kelishilgan tanaffuslardan mahrum qilishi, ish haqini kechiktirishi, zarur sharoitlarni yaratmasligi yoki majburiy bekor turish vaqtida xodimni bekorchilikda ayblashi mumkin."
+    },
+    {
+      "id": "life_work_time_4",
+      "type": "mainText",
+      "text": "Biroq, haddan oshmaslik kerak. Har bir qisqa tanaffus firibgarlik emas, har bir faoliyatning ko‘rinmasligi ishdan bo‘yin tovlashni anglatmaydi va telefondan har qanday foydalanish ham qoidabuzarlik hisoblanmaydi. Ko‘p narsa shartnoma, ishning xususiyati, qabul qilingan qoidalar, ish beruvchining ruxsati va amaldagi tartibga bog‘liq."
+    },
+    {
+      "id": "life_work_time_5",
+      "type": "mainText",
+      "text": "Yechim aniq kelishuvga, vazifalarni halol bajarishga va har ikki tomonning bir-biriga nisbatan adolatli munosabatda bo‘lishiga bog‘liq. Xodim haq olayotgan vaqtini vijdonan ishlatishi kerak. Ish beruvchi esa shartnoma shartlarini, belgilangan tanaffuslarni, xodimning insoniy imkoniyatlarini va uning oldidagi o‘z majburiyatlarini hurmat qilishi lozim."
+    },
+    {
+      "id": "life_work_time_6",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_work_time_7",
+      "type": "introduction",
+      "text": "Ba’zan inson bir necha daqiqa kechikish, tez-tez shaxsiy suhbatlar qilish, boshqa ishlarni bajarish yoki haq to‘lanadigan vaqt davomida uzoq vaqt bekor yurishning ahamiyati yo‘q, deb o‘ylaydi. U o‘zini: «Ish beruvchi baribir kam haq to‘laydi», «Boshqalar ham shunday qiladi», «Asosiysi, men ish joyidaman» yoki «Keyinroq o‘rnini to‘ldiraman», degan so‘zlar bilan oqlashi mumkin."
+    },
+    {
+      "id": "life_work_time_8",
+      "type": "introduction",
+      "text": "Ammo ish haqi odatda faqat jismonan ish joyida bo‘lganlik uchun emas, balki belgilangan vaqtda kelishilgan vazifalarni bajarish uchun to‘lanadi. Agar inson ataylab bekor yurganini yashirsa yoki ish vaqtidan shartnomaga zid ravishda foydalansa, bu ishonchni va ikkinchi tomonning huquqlarini buzishga olib kelishi mumkin."
+    },
+    {
+      "id": "life_work_time_9",
+      "type": "introduction",
+      "text": "Shu bilan birga, xodimdan ruxsat etilgan tanaffuslar, dam olish, farz namoz uchun vaqt, ovqatlanish yoki tabiiy ehtiyojlarsiz uzluksiz ishlashni talab qilish adolatsizlikdir. Faol ish bilan band bo‘lmagan har bir daqiqani ish vaqtini o‘g‘irlash deb hisoblash mumkin emas. Ba’zi ish turlari mijozlarni kutishni, chaqiruvga tayyor turishni, uskunalarni kuzatishni, navbatchilikni yoki aloqada bo‘lib turishni talab qiladi."
+    },
+    {
+      "id": "life_work_time_10",
+      "type": "introduction",
+      "text": "Masofadan turib ishlashda ham asos shartnoma bo‘lib qoladi. Agar belgilangan ish soatlari uchun haq to‘lansa, xodim kelishilgan vaqtda aloqada bo‘lishi va o‘z vazifalarini bajarishi kerak. Agar aniq natija uchun haq to‘lansa, vaqtdan foydalanish tartibi erkinroq bo‘lishi mumkin. Shuning uchun, agar shartnoma avvalo vazifalarni bajarish va muddatlarga rioya qilishni talab qilsa, masofadan ishlovchi xodimni faqat doimo ekran oldida o‘tirganiga qarab baholab bo‘lmaydi."
+    },
+    {
+      "id": "life_work_time_11",
+      "type": "introduction",
+      "text": "Majburiy bekor turish ham har doim xodimga bog‘liq bo‘lavermaydi. Xomashyo, mijozlar, elektr energiyasi, soz uskunalar, tizimga kirish imkoniyati yoki topshiriqlarning yo‘qligi ishni bajarishni imkonsiz qilib qo‘yishi mumkin. Agar xodim ish joyida bo‘lsa, ishlashga tayyor bo‘lsa va to‘siq haqida xabar bersa, uni avtomatik ravishda insofsizlikda ayblash mumkin emas. Bunday vaqt uchun haq to‘lash tartibi shartnoma, qonun va aniq vaziyatlarga bog‘liq."
+    },
+    {
+      "id": "life_work_time_12",
+      "type": "introduction",
+      "text": "To‘g‘ri yondashuv — ish soatlari, vazifalar, ruxsat etilgan tanaffuslar, masofadan ishlash qoidalari, hisobot topshirish tartibi, qo‘shimcha ish shartlari va majburiy bekor turishdagi harakatlarni oldindan belgilab olishdir. Noaniqliklar shubha va o‘zaro ayblovlar orqali emas, balki xotirjam muhokama va yozma kelishuvlar orqali bartaraf etilishi kerak."
+    },
+    {
+      "id": "life_work_time_13",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_work_time_14",
+      "type": "mainText",
+      "text": "Ish vaqtidan foydalanish shartnomaga rioya qilish va ishonchni saqlash bilan bog‘liq."
+    },
+    {
+      "id": "life_work_time_15",
+      "type": "mainText",
+      "text": "Agar inson belgilangan ish vaqti uchun haq olayotgan bo‘lsa, u ruxsat etilgan tanaffuslar, zarur ehtiyojlar va o‘ziga bog‘liq bo‘lmagan holatlardan tashqari bu vaqtni kelishilgan ishga bag‘ishlashi shart."
+    },
+    {
+      "id": "life_work_time_16",
+      "type": "mainText",
+      "text": "Agar shartnoma muayyan vazifani bajarish yoki aniq natijaga erishishga asoslangan bo‘lsa, xodim kelishilgan ishni sifatli va belgilangan muddatda bajarishi shart. Bunday holatda, agar bu kelishuvning bir qismi bo‘lmasa, ish beruvchi o‘zboshimchalik bilan doimiy ishtirokni talab qilmasligi kerak."
+    },
+    {
+      "id": "life_work_time_17",
+      "type": "mainText",
+      "text": "Ruxsat etilgan tanaffuslar vaqtdan noqonuniy foydalanish hisoblanmaydi. Ularga dam olish va ovqatlanish uchun belgilangan tanaffuslar, tabiiy ehtiyojlar, farz namoz, shuningdek tashkilot qoidalari yoki odatiy ish tartibi bilan ruxsat etilgan qisqa tanaffuslar kirishi mumkin. Ularning davomiyligi va tartibini oldindan kelishib olish maqsadga muvofiqdir."
+    },
+    {
+      "id": "life_work_time_18",
+      "type": "mainText",
+      "text": "Masofadan turib ishlash mas’uliyatni bekor qilmaydi. Agar bu shartnomani buzsa, xodim ishda yo‘qligini yashirmasligi, bajarilgan ish haqida yolg‘on ma’lumot bermasligi yoki bir vaqtning o‘zida turli ish beruvchilar uchun o‘zaro mos kelmaydigan vazifalarni bajarmasligi kerak. Shu bilan birga, ish beruvchi ham insonning har bir harakatini doimiy nazorat qilishni talab qilmasligi, uning shaxsiy hayotiga aralashmasligi yoki ish vaqtini kelishuvdan tashqariga kengaytirmasligi lozim."
+    },
+    {
+      "id": "life_work_time_19",
+      "type": "mainText",
+      "text": "Majburiy bekor turish holatida uning sababini aniqlash zarur. Agar xodim o‘zi uzrli sababsiz ishni to‘xtatgan bo‘lsa, bu bir holatdir. Agar ish materiallarning yo‘qligi, uskunaning buzilishi, tizimning ishlamay qolishi, rahbariyat qarori yoki boshqa tashqi omillar sababli to‘xtagan bo‘lsa, bu boshqa holatdir. Barcha holatlar bo‘yicha bir xil xulosa chiqarish mumkin emas."
+    },
+    {
+      "id": "life_work_time_20",
+      "type": "mainText",
+      "text": "Ish beruvchi ham mas’uliyatni o‘z zimmasiga oladi. U vazifalarni aniq tushuntirishi, ishni bajarish imkoniyatini yaratishi, shartnoma shartlariga rioya qilishi, xodim zimmasiga kelishilmagan vazifalarni yuklamasligi va to‘lov bo‘yicha o‘z majburiyatlarini o‘z vaqtida bajarishi shart. O‘zi shartnomani buzgan holda xodimdan halollikni talab qilish adolatsizlikdir."
+    },
+    {
+      "id": "life_work_time_21",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_work_time_22",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Ey iymon keltirganlar! Ahdlarga vafo qilinglar».\n«Al-Moida» surasi, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_work_time_23",
+      "type": "mainText",
+      "text": "Bu oyat shartnomalarga rioya qilishning umumiy tamoyilini belgilaydi. Mehnat shartnomasi, kelishilgan ish jadvali, xodimning vazifalari, to‘lov miqdori, tanaffuslar va boshqa shartlar, agar ular Shariatga zid bo‘lmasa, har ikki tomon tomonidan bajarilishi lozim."
+    },
+    {
+      "id": "life_work_time_24",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Albatta, Alloh sizlarga omonatlarni o‘z egalariga topshirishingizni va odamlar o‘rtasida hukm qilganingizda adolat bilan hukm qilishingizni buyuradi».\n«An-Niso» surasi, 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_work_time_25",
+      "type": "mainText",
+      "text": "Ish vaqti, xizmat mulki, vakolatlar va tashkilot vositalaridan foydalanish imkoniyati omonat hisoblanadi. Xodim ulardan suiiste’mol qilmasligi, ish beruvchi esa mehnatni adolat bilan baholashi va insonni uning huquqlaridan mahrum qilmasligi kerak."
+    },
+    {
+      "id": "life_work_time_26",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Alloh hech bir jonga uning toqatidan ortiq yuk yuklamaydi».\n«Al-Baqara» surasi, 2:286.",
+      "_closed": true
+    },
+    {
+      "id": "life_work_time_27",
+      "type": "mainText",
+      "text": "Bu oyat inson zimmasiga toqatidan ortiq yuk yuklamaslikning umumiy tamoyilini belgilaydi. U shartnomani bajarish majburiyatini bekor qilmaydi, ammo talablar insonning haqiqiy imkoniyatlarini hisobga olishi kerakligini eslatadi. Kasallik, charchoq, texnik to‘siqlar va boshqa uzrli holatlarni e’tiborsiz qoldirish mumkin emas."
+    },
+    {
+      "id": "life_work_time_28",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_work_time_29",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar: Rasululloh ﷺ dedilar:\n«Munofiqning alomatlari uchta: gapirsa yolg‘on gapiradi, va’da bersa va’dasiga xilof qiladi, unga omonat topshirilsa xiyonat qiladi».\nSahih al-Buxoriy (33); Sahih Muslim (59).",
+      "_closed": true
+    },
+    {
+      "id": "life_work_time_30",
+      "type": "mainText",
+      "text": "Bu hadis yolg‘on gapirish, va’dani buzish va omonatga xiyonat qilishdan ogohlantiradi. Kechikishlarni yashirish, yolg‘on hisobotlar berish, ishlayotgandek ko‘rinish yaratish va haq to‘lanadigan vaqtdan shartnomaga zid ravishda foydalanish ushbu tamoyillarni buzishga kirishi mumkin."
+    },
+    {
+      "id": "life_work_time_31",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Rasululloh ﷺ dedilar:\n«Har biringiz qo‘riqchisiz va har biringiz o‘z qo‘l ostingizdagilar uchun mas’ulsiz. Rahbar qo‘riqchidir va o‘z qo‘l ostidagilar uchun mas’uldir. Erkak o‘z oilasining qo‘riqchisidir va ular uchun mas’uldir…»\nSahih al-Buxoriy (7138); Sahih Muslim (1829).",
+      "_closed": true
+    },
+    {
+      "id": "life_work_time_32",
+      "type": "mainText",
+      "text": "Bu hadis har bir inson o‘ziga topshirilgan soha uchun mas’ul ekanligi tamoyilini belgilaydi. Xodim o‘ziga topshirilgan vaqt, vazifalar va mol-mulk uchun javobgardir. Rahbar va ish beruvchi esa boshqaruv, adolatli sharoitlar, aniq topshiriqlar va o‘z mas’uliyati ostidagi kishilarning huquqlariga rioya qilinishiga javobgardir."
+    },
+    {
+      "id": "life_work_time_33",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Payg‘ambar ﷺ dedilar:\n«Qodir bo‘la turib qarzni to‘lashni kechiktirgan boy kishi zulm qiladi».\nSahih al-Buxoriy (2400); Sahih Muslim (1564).",
+      "_closed": true
+    },
+    {
+      "id": "life_work_time_34",
+      "type": "mainText",
+      "text": "Bu hadis qarzni to‘lashni kechiktirish haqida to‘g‘ridan-to‘g‘ri so‘zlaydi va inson berishi shart bo‘lgan narsani nohaq ushlab turishni umumiy tarzda taqiqlaydi. Shuning uchun ish beruvchi bajarilgan mehnat uchun kelishilgan haqni qonuniy asos bo‘lmasdan kechiktirmasligi, xodim esa ataylab bajarmagan vazifalari uchun aldov yo‘li bilan haq olmasligi kerak."
+    },
+    {
+      "id": "life_work_time_35",
+      "type": "mainText",
+      "text": "Tanaffuslar uchun haq to‘lash, qo‘shimcha ish, masofadan ishlash jadvali, bekor turish, kechikishlar, kasallik, ish haqidan ushlab qolish, bir nechta ishni birlashtirish va shartnomani bekor qilish bilan bog‘liq aniq masalalar kelishuv shartlari, mahalliy qonunchilik va vaziyat tafsilotlariga bog‘liq. Murakkab holatlarda hujjatlarni o‘rganish hamda ishonchli, bilimli olim va mehnat huquqi bo‘yicha tegishli malakali mutaxassisga murojaat qilish lozim."
+    },
+    {
+      "id": "life_work_time_36",
+      "type": "section",
+      "title": "Buni sahobalar qanday tushungan"
+    },
+    {
+      "id": "life_work_time_37",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari kelishuvlarga rioya qilish va omonatni saqlash hayotning barcha sohalariga, jumladan mehnat, vazifalar va odamlar oldidagi mas’uliyatga taalluqli ekanini tushunganlar. Ular Allohga ibodatni o‘z zimmalariga olgan majburiyatlarni halol bajarishdan ajratmaganlar."
+    },
+    {
+      "id": "life_work_time_38",
+      "type": "mainText",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar: Payg‘ambar ﷺ dedilar:"
+    },
+    {
+      "id": "life_work_time_39",
+      "type": "mainText",
+      "text": "«Munofiqning alomatlari uchta: gapirsa yolg‘on gapiradi, va’da bersa va’dasiga xilof qiladi, unga omonat topshirilsa xiyonat qiladi»."
+    },
+    {
+      "id": "life_work_time_40",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (33); Sahih Muslim (59)."
+    },
+    {
+      "id": "life_work_time_41",
+      "type": "mainText",
+      "text": "Sahobalar omonat faqat mol-mulkni emas, balki inson zimmasiga topshirilgan har qanday vazifani ham o‘z ichiga olishini tushunganlar. Agar inson ixtiyoriy ravishda ishni qabul qilgan va uning shartlariga rozi bo‘lgan bo‘lsa, u zimmasiga olgan majburiyatni halol bajarishi kerak."
+    },
+    {
+      "id": "life_work_time_42",
+      "type": "mainText",
+      "text": "Shuningdek, Abdulloh ibn Umar رضي الله عنه rivoyat qilganlar: Rasululloh ﷺ dedilar:"
+    },
+    {
+      "id": "life_work_time_43",
+      "type": "mainText",
+      "text": "«Har biringiz qo‘riqchisiz va har biringiz o‘z qo‘l ostingizdagilar uchun mas’ulsiz. Rahbar qo‘riqchidir va o‘z qo‘l ostidagilar uchun mas’uldir. Erkak o‘z oilasining qo‘riqchisidir va ular uchun mas’uldir…»"
+    },
+    {
+      "id": "life_work_time_44",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (7138); Sahih Muslim (1829)."
+    },
+    {
+      "id": "life_work_time_45",
+      "type": "mainText",
+      "text": "Sahobalar mas’uliyat har bir insonga o‘ziga topshirilgan ish doirasida tegishli ekanini tushunganlar. Xodim o‘ziga topshirilgan ish uchun javob beradi, rahbar esa adolatli boshqaruv va qo‘l ostidagilar oldidagi o‘z majburiyatlarini bajarish uchun javobgardir."
+    },
+    {
+      "id": "life_work_time_46",
+      "type": "mainText",
+      "text": "Shuningdek, Abu Hurayra رضي الله عنه rivoyat qilganlar: Payg‘ambar ﷺ dedilar:"
+    },
+    {
+      "id": "life_work_time_47",
+      "type": "mainText",
+      "text": "«Qodir bo‘la turib qarzni to‘lashni kechiktirgan boy kishi zulm qiladi»."
+    },
+    {
+      "id": "life_work_time_48",
+      "type": "mainText",
+      "text": "Sahih al-Buxoriy (2400); Sahih Muslim (1564)."
+    },
+    {
+      "id": "life_work_time_49",
+      "type": "mainText",
+      "text": "Sahobalar insonning o‘z majburiyatlarini bajarishga imkoniyati bo‘la turib, ularni kechiktirishi adolatsizlik ekanini tushunganlar. Bu tamoyil boshqa moliyaviy majburiyatlarga ham, jumladan xodimlar oldidagi qonuniy majburiyatlarni o‘z vaqtida bajarishga ham taalluqlidir."
+    },
+    {
+      "id": "life_work_time_50",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_work_time_51",
+      "type": "mainText",
+      "text": "Imom an-Navaviy munofiq alomatlari haqidagi hadisni sharhlar ekan, inson buni ongli ravishda qilsa, va’dani buzish va omonatga xiyonat qilish og‘ir axloqiy illatlardan ekanini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 59-hadis sharhi."
+    },
+    {
+      "id": "life_work_time_52",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy «Har biringiz qo‘riqchisiz…» hadisini sharhlar ekan, har bir inson o‘ziga ishonib topshirilgan narsa uchun mas’ul ekanini va bu mas’uliyatni qanday bajargani haqida so‘ralishini bayon qilgan. Qarang: «Fath al-Boriy», 7138-hadis sharhi."
+    },
+    {
+      "id": "life_work_time_53",
+      "type": "mainText",
+      "text": "Bundan ma’lum bo‘ladiki, mehnat munosabatlari faqat huquqiy shartnomaga emas, balki diniy mas’uliyat, halollik, omonatdorlik va adolatga ham asoslanadi. Na xodim, na ish beruvchi o‘z mavqeidan adolatsizlik uchun foydalanmasligi kerak."
+    },
+    {
+      "id": "life_work_time_54",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_work_time_55",
+      "type": "mainText",
+      "text": "Uch nafar xodimni tasavvur qiling."
+    },
+    {
+      "id": "life_work_time_56",
+      "type": "mainText",
+      "text": "Birinchisi kelishilgan ish vaqtida o‘z vazifalarini halol bajaradi, faqat ruxsat etilgan tanaffuslardan foydalanadi va ishga to‘sqinlik qiladigan holatlar yuzaga kelsa, bu haqda rahbarni o‘z vaqtida xabardor qiladi."
+    },
+    {
+      "id": "life_work_time_57",
+      "type": "mainText",
+      "text": "Ikkinchisi haq to‘lanadigan vaqt davomida muntazam ravishda shaxsiy ishlari bilan shug‘ullanadi, ishda yo‘qligini yashiradi va ishlayotgandek ko‘rinish yaratadi."
+    },
+    {
+      "id": "life_work_time_58",
+      "type": "mainText",
+      "text": "Uchinchisi ish joyida bo‘ladi, ammo elektr energiyasi uzilgani, uskunaning nosozligi yoki tizimga kirish imkoniyati yo‘qligi sababli o‘z vazifalarini bajara olmaydi. U bu haqda xabar beradi va keyingi ko‘rsatmalarni kutadi."
+    },
+    {
+      "id": "life_work_time_59",
+      "type": "mainText",
+      "text": "Tashqi tomondan ularning uchalasi ham ishda bir xil vaqt o‘tkazgan bo‘lishi mumkin."
+    },
+    {
+      "id": "life_work_time_60",
+      "type": "mainText",
+      "text": "Ammo Allohning huzurida va adolat nuqtayi nazaridan bu holatlar o‘rtasida katta farq bor."
+    },
+    {
+      "id": "life_work_time_61",
+      "type": "mainText",
+      "text": "Birinchi holatda inson omonatni ado etadi."
+    },
+    {
+      "id": "life_work_time_62",
+      "type": "mainText",
+      "text": "Ikkinchi holatda u shartnoma shartlarini buzadi."
+    },
+    {
+      "id": "life_work_time_63",
+      "type": "mainText",
+      "text": "Uchinchi holatda esa natijaning yo‘qligi o‘ziga bog‘liq bo‘lmagan holatlar sababli yuzaga kelgan."
+    },
+    {
+      "id": "life_work_time_64",
+      "type": "mainText",
+      "text": "Xuddi shuningdek, uch nafar ish beruvchini tasavvur qiling."
+    },
+    {
+      "id": "life_work_time_65",
+      "type": "mainText",
+      "text": "Birinchisi mehnat haqini o‘z vaqtida to‘laydi, kelishilgan sharoitlarni ta’minlaydi va xodimlarga adolat bilan munosabatda bo‘ladi."
+    },
+    {
+      "id": "life_work_time_66",
+      "type": "mainText",
+      "text": "Ikkinchisi shartnomada ko‘rsatilmagan vazifalarni bajarishni talab qiladi, to‘lovni kechiktiradi va xodimlarni yetarli asos bo‘lmasdan ayblaydi."
+    },
+    {
+      "id": "life_work_time_67",
+      "type": "mainText",
+      "text": "Uchinchisi vaqtinchalik qiyinchiliklarga duch keladi, vaziyatni ochiq tushuntiradi, qonuniy tartiblarga rioya qiladi va imkon qadar o‘z majburiyatlarini bajarishga harakat qiladi."
+    },
+    {
+      "id": "life_work_time_68",
+      "type": "mainText",
+      "text": "Shuning uchun Islom nafaqat natijani, balki halollikni, shartnomaga rioya qilishni, ikkinchi tomonning huquqlarini hurmat qilishni va har bir vaziyatning haqiqiy sharoitlarini ham baholaydi."
+    },
+    {
+      "id": "life_work_time_69",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_work_time_70",
+      "type": "mainText",
+      "text": "Xodim ishga o‘z vaqtida keladi, vazifalarini bajaradi va faqat kelishilgan tanaffuslardan foydalanadi."
+    },
+    {
+      "id": "life_work_time_71",
+      "type": "mainText",
+      "text": "Masofadan turib ishlashda inson bajarilgan ish haqida halol ma’lumot beradi va agar aloqada bo‘lishi shart bo‘lsa, uzoq vaqt yo‘qligini yashirmaydi."
+    },
+    {
+      "id": "life_work_time_72",
+      "type": "mainText",
+      "text": "Majburiy bekor turish vaqtida xodim topshiriqlarni bajarish uchun tayyor bo‘lib qoladi va yuzaga kelgan to‘siqlar haqida rahbarni xabardor qiladi."
+    },
+    {
+      "id": "life_work_time_73",
+      "type": "mainText",
+      "text": "Rahbar haq to‘lanmaydigan qo‘shimcha ishni talab qilmaydi va zarurat tug‘ilganda ish jadvalidagi o‘zgarishlarni oldindan tushuntiradi."
+    },
+    {
+      "id": "life_work_time_74",
+      "type": "mainText",
+      "text": "Agar ish o‘ziga bog‘liq bo‘lmagan sabablarga ko‘ra to‘xtagan bo‘lsa, ish beruvchi xodimni bekorchilikda ayblamaydi."
+    },
+    {
+      "id": "life_work_time_75",
+      "type": "mainText",
+      "text": "Kelishmovchilik yuzaga kelganda tomonlar o‘zaro ayblashish o‘rniga shartnoma shartlari, hujjatlar va xotirjam muhokamaga murojaat qiladilar."
+    },
+    {
+      "id": "life_work_time_76",
+      "type": "mainText",
+      "text": "Agar masala murakkabligicha qolsa, tomonlar ishonchli, bilimli olim va mehnat huquqi bo‘yicha mutaxassisga murojaat qiladilar."
+    },
+    {
+      "id": "life_work_time_77",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_work_time_78",
+      "type": "commonMistake",
+      "text": "Ish vaqtini har kuni ozgina buzishning ahamiyati yo‘q, deb hisoblash."
+    },
+    {
+      "id": "life_work_time_79",
+      "type": "commonMistake",
+      "text": "Vazifalarni vijdonan bajarish o‘rniga ishlayotgandek ko‘rinish yaratish."
+    },
+    {
+      "id": "life_work_time_80",
+      "type": "commonMistake",
+      "text": "Masofadan turib ishlashni haq to‘lanadigan vaqt davomida doimiy shaxsiy ishlar bilan shug‘ullanish uchun bahona qilish."
+    },
+    {
+      "id": "life_work_time_81",
+      "type": "commonMistake",
+      "text": "Agar ishning xususiyati kutish, navbatchilik yoki topshiriqni bajarishga tayyor turishni talab qilsa, xodimdan doimiy band bo‘lishni talab qilish."
+    },
+    {
+      "id": "life_work_time_82",
+      "type": "commonMistake",
+      "text": "Xodimlarni kelishilgan tanaffuslardan mahrum qilish yoki qonuniy asossiz to‘lovni kechiktirish."
+    },
+    {
+      "id": "life_work_time_83",
+      "type": "commonMistake",
+      "text": "Bekor turish sababini aniqlamasdan turib insonni insofsizlikda ayblash."
+    },
+    {
+      "id": "life_work_time_84",
+      "type": "commonMistake",
+      "text": "Murakkab mehnat masalalari bo‘yicha mustaqil ravishda qat’iy diniy yoki huquqiy hukmlar chiqarish."
+    },
+    {
+      "id": "life_work_time_85",
+      "type": "section",
+      "title": "O‘zingizni tekshiring"
+    },
+    {
+      "id": "life_work_time_86",
+      "type": "questions",
+      "title": "O‘zingizni tekshiring",
+      "text": "Quyidagi savollar ustida o‘ylab ko‘ring.",
+      "items": []
+    },
+    {
+      "id": "life_work_time_87",
+      "type": "section",
+      "title": "Men mehnat shartnomam shartlarini halol bajarayapmanmi?"
+    },
+    {
+      "id": "life_work_time_88",
+      "type": "section",
+      "title": "Men haq to‘lanadigan vaqtdan kelishuvga zid ravishda foydalanmayapmanmi?"
+    },
+    {
+      "id": "life_work_time_89",
+      "type": "mainText",
+      "text": "Men ikkinchi tomonning huquqlarini o‘z huquqlarim hurmat qilinishini istaganimdek hurmat qilayapmanmi?"
+    },
+    {
+      "id": "life_work_time_90",
+      "type": "section",
+      "title": "Agar ishni bajara olmasam, yuzaga kelgan to‘siqlar haqida halol xabar berayapmanmi?"
+    },
+    {
+      "id": "life_work_time_91",
+      "type": "mainText",
+      "text": "Agar men ish beruvchi yoki rahbar bo‘lsam, qo‘l ostimda ishlayotganlarga nisbatan adolatli munosabatda bo‘layapmanmi?"
+    },
+    {
+      "id": "life_work_time_92",
+      "type": "section",
+      "title": "Murakkab mehnat masalalariga duch kelganimda bilimli insonlarga murojaat qilayapmanmi?"
+    },
+    {
+      "id": "life_work_time_93",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_work_time_94",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Ushbu hafta davomida quyidagi amallarni bajarishga harakat qiling.",
+      "items": [
+        "Mehnat shartnomangizni yoki xizmat ko‘rsatish shartnomangizni yana bir bor o‘qib chiqing va o‘z vazifalaringizni to‘liq tushunayotganingizga ishonch hosil qiling.",
+        "Ish vaqtidan qanday foydalanayotganingizni baholang va ishonchga putur yetkazadigan odatlarni bartaraf eting.",
+        "Agar rahbar bo‘lsangiz, xodimlardan qonuniy tartibda rasmiylashtirilmagan va kelishuvdan tashqaridagi ishlarni talab qilmayotganingizni tekshiring.",
+        "Bekor turish yoki to‘siqlar yuzaga kelganda bu haqda darhol ikkinchi tomonga xabar bering va ochiqlikni saqlang.",
+        "Har bir ish kunining oxirida o‘zingizdan so‘rang: «Bugun menga ishonib topshirilgan vazifani halol va adolat bilan bajardimmi?»",
+        "Allohdan sizga ixlos, mas’uliyat, adolat va mehnatingizga baraka ato etishini so‘rang."
+      ]
+    },
+    {
+      "id": "life_work_time_95",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_work_time_96",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Yodingizda tuting:",
+      "items": [
+        "Ish vaqti xodim va ish beruvchi o‘rtasidagi omonat va shartnomaning bir qismidir.",
+        "Xodim haq to‘lanadigan vaqtdan kelishuv shartlariga muvofiq halol foydalanishi shart.",
+        "Ish beruvchi shartnomaga rioya qilishi, xodimlarning huquqlarini hurmat qilishi va o‘z majburiyatlarini o‘z vaqtida bajarishi shart.",
+        "Ruxsat etilgan tanaffuslar, masofadan turib ishlashning o‘ziga xos jihatlari va majburiy bekor turish avtomatik ravishda qoidabuzarlik deb hisoblanmasligi kerak.",
+        "Na xodim, na ish beruvchi o‘z mavqeidan suiiste’mol qilishni oqlamasligi kerak.",
+        "Umumiy tamoyillar — halollik, shartnomalarga rioya qilish, ishonchni saqlash, mas’uliyat va adolatdir.",
+        "Mehnat haqi, ish vaqti, masofadan turib ishlash, qo‘shimcha ish, bekor turish, ish haqidan ushlab qolish, shartnoma shartlari va mehnat qonunchiligiga oid murakkab masalalarda ishonchli, bilimli olim hamda mehnat huquqi bo‘yicha tegishli malakali mutaxassisga murojaat qilish zarur."
+      ]
+    }
+  ]
+}

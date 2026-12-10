@@ -1,0 +1,620 @@
+{
+  "lessonId": "topic_character_idle_talk",
+  "title": "Behuda gapirish",
+  "subtitle": "Behuda gap — na din, na dunyo hayotida foyda keltirmaydigan va ko‘pincha boshqa gunohlarga sabab bo‘ladigan nutq; mo‘min tilini ehtiyot qiladi va faqat foydali so‘zlarni aytadi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Mu'minun 23:1-3; Al-Qasas 28:55; Qaf 50:18",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 6018, 6477; Muslim 47, 2988",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "idle_talk_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "idle_talk_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "idle_talk_why_2",
+      "type": "introduction",
+      "text": "Birinchisi ko‘p gapirishni yaxshi ko‘radi."
+    },
+    {
+      "id": "idle_talk_why_3",
+      "type": "introduction",
+      "text": "U doimo hech qanday foyda keltirmaydigan narsalar haqida so‘zlaydi."
+    },
+    {
+      "id": "idle_talk_why_4",
+      "type": "introduction",
+      "text": "Soatlab boshqalarning ishlarini muhokama qiladi, mish-mishlarni takrorlaydi, me’yoridan ortiq hazillashadi va faqat jimlikni to‘ldirish uchun gapiradi."
+    },
+    {
+      "id": "idle_talk_why_5",
+      "type": "introduction",
+      "text": "Ko‘pincha o‘zi ham suhbatlari asta-sekin g‘iybat, masxara, yolg‘on yoki boshqalarga ozor yetkazishga aylanib borayotganini sezmaydi."
+    },
+    {
+      "id": "idle_talk_why_6",
+      "type": "introduction",
+      "text": "Kun oxiriga kelib u minglab so‘z aytadi, ammo ularning deyarli hech biri uni Allohga yaqinlashtirmaydi."
+    },
+    {
+      "id": "idle_talk_why_7",
+      "type": "introduction",
+      "text": "Ikkinchi inson ham odamlar bilan suhbatlashadi."
+    },
+    {
+      "id": "idle_talk_why_8",
+      "type": "introduction",
+      "text": "U hazillasha oladi, suhbatni davom ettiradi va atrofdagilarga quvonch bag‘ishlaydi."
+    },
+    {
+      "id": "idle_talk_why_9",
+      "type": "introduction",
+      "text": "Ammo u o‘z so‘zlarini diqqat bilan nazorat qiladi."
+    },
+    {
+      "id": "idle_talk_why_10",
+      "type": "introduction",
+      "text": "Agar suhbat foyda keltirsa, birodarlikni mustahkamlasa, odamlarga yordam bersa yoki Allohni eslatib tursa, gapiradi."
+    },
+    {
+      "id": "idle_talk_why_11",
+      "type": "introduction",
+      "text": "Agar so‘zlar foyda bermasa, sukutni afzal ko‘radi."
+    },
+    {
+      "id": "idle_talk_why_12",
+      "type": "introduction",
+      "text": "U har bir aytilgan so‘z yozib borilishini tushunadi."
+    },
+    {
+      "id": "idle_talk_why_13",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "idle_talk_why_14",
+      "type": "introduction",
+      "text": "Alloh qaysi birini sevadi?"
+    },
+    {
+      "id": "idle_talk_why_15",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "idle_talk_why_16",
+      "type": "introduction",
+      "text": "Aynan faqat foydali so‘zlarni aytish va tilni behuda gaplardan saqlash donolik va yetuk iymon belgilaridandir."
+    },
+    {
+      "id": "idle_talk_why_17",
+      "type": "introduction",
+      "text": "Bu odat qalbni poklaydi, vaqtni asraydi, odamlar o‘rtasidagi munosabatlarni mustahkamlaydi va insonni ko‘plab gunohlardan himoya qiladi."
+    },
+    {
+      "id": "idle_talk_why_18",
+      "type": "introduction",
+      "text": "Behuda gap esa buning aksini qiladi."
+    },
+    {
+      "id": "idle_talk_why_19",
+      "type": "introduction",
+      "text": "U vaqtni behuda sarflaydi, qalbni qattiqlashtiradi va foydasiz bahslar, g‘iybat, masxara, yolg‘on hamda boshqa til gunohlariga olib boradi."
+    },
+    {
+      "id": "idle_talk_why_20",
+      "type": "introduction",
+      "text": "Ko‘pincha katta gunohlar aynan foydasiz suhbatdan boshlanadi."
+    },
+    {
+      "id": "idle_talk_why_21",
+      "type": "introduction",
+      "text": "Avval inson faqat ko‘ngilxushlik uchun gapiradi."
+    },
+    {
+      "id": "idle_talk_why_22",
+      "type": "introduction",
+      "text": "Keyin boshqalarni muhokama qilishga o‘tadi."
+    },
+    {
+      "id": "idle_talk_why_23",
+      "type": "introduction",
+      "text": "So‘ngra masxara, bo‘hton, yolg‘on va adovat paydo bo‘ladi."
+    },
+    {
+      "id": "idle_talk_why_24",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar tillarini ehtiyot qilganlar."
+    },
+    {
+      "id": "idle_talk_why_25",
+      "type": "introduction",
+      "text": "Ular kam gapirganlar, ammo so‘zlari katta foyda keltirgan."
+    },
+    {
+      "id": "idle_talk_why_26",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "idle_talk_why_27",
+      "type": "introduction",
+      "text": "U zotning nutqlari ravshan, qisqa va hikmatga boy edi."
+    },
+    {
+      "id": "idle_talk_why_28",
+      "type": "introduction",
+      "text": "U zot zaruratsiz gapirmaganlar va sahobalariga har bir so‘zning qadrini bilishni o‘rgatganlar."
+    },
+    {
+      "id": "idle_talk_why_29",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni o‘z nutqini nazorat qiladigan, umrini foydasiz suhbatlarga sarflamaydigan va tilidan faqat bu dunyo hamda oxirat uchun foyda keltiradigan ishlarda foydalanadigan shaxs qilib tarbiyalaydi."
+    },
+    {
+      "id": "idle_talk_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda behuda gap nima ekanini;",
+        "nima uchun u til kasalliklaridan biri hisoblanishini;",
+        "behuda gap insonga qanday oqibatlar keltirishini;",
+        "joiz suhbat bilan foydasiz gap o‘rtasidagi farqni;",
+        "kamroq gapirib, so‘z orqali ko‘proq foyda keltirishni qanday o‘rganishni."
+      ]
+    },
+    {
+      "id": "idle_talk_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "idle_talk_main_1",
+      "type": "mainText",
+      "text": "Behuda gap — bu na din, na dunyo hayotida foyda keltiradigan va ko‘pincha boshqa gunohlarga sabab bo‘ladigan nutqdir. Mo‘min tilini ehtiyot qiladi, faqat foydali so‘zlarni aytadi va so‘z yaxshilik keltirmasa, sukutni tanlaydi."
+    },
+    {
+      "id": "idle_talk_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "idle_talk_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n“Darhaqiqat, mo‘minlar najot topdilar... Ular behuda so‘zlardan yuz o‘giradilar.”\n“Al-Mu’minun” surasi, 23:1–3."
+    },
+    {
+      "id": "idle_talk_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMuvaffaqiyatli mo‘minlarning sifatlaridan biri foydasiz suhbatlardan va manfaat keltirmaydigan narsalardan yuz o‘girishdir."
+    },
+    {
+      "id": "idle_talk_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n“Ular behuda so‘zlarni eshitganlarida, ulardan yuz o‘giradilar...”\n“Al-Qasas” surasi, 28:55."
+    },
+    {
+      "id": "idle_talk_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMo‘min ma’nosiz suhbatlardan zavqlanmaydi. U bunday suhbatlarni tark etib, foydali ish bilan shug‘ullanishga harakat qiladi."
+    },
+    {
+      "id": "idle_talk_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n“Inson biror so‘zni aytmasin, uning yonida uni yozib olishga tayyor kuzatuvchi bo‘lmasin.”\n“Qof” surasi, 50:18."
+    },
+    {
+      "id": "idle_talk_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHar bir so‘z farishtalar tomonidan yozib boriladi. Shuning uchun musulmon o‘z nutqiga juda ehtiyotkor bo‘lishi kerak."
+    },
+    {
+      "id": "idle_talk_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "idle_talk_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n“Kim Allohga va oxirat kuniga iymon keltirgan bo‘lsa, yaxshi gapirsin yoki sukut saqlasin.”\nRivoyat qilganlar:\nImom al-Buxoriy, “Sahih”, hadis №6018.\nImom Muslim, “Sahih”, hadis №47."
+    },
+    {
+      "id": "idle_talk_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nMo‘min so‘zlarini aytishdan oldin baholaydi. Agar gap foyda keltirsa, aytadi. Agar foyda keltirmasa, sukutni tanlaydi."
+    },
+    {
+      "id": "idle_talk_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n“Banda ahamiyat bermasdan bir so‘zni aytishi mumkin va shu sababli jahannamga sharq bilan g‘arb orasidagi masofadan ham uzoqroq qulaydi.”\nRivoyat qilganlar:\nImom al-Buxoriy, “Sahih”, hadis №6477.\nImom Muslim, “Sahih”, hadis №2988."
+    },
+    {
+      "id": "idle_talk_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHatto bitta o‘ylamasdan aytilgan so‘z ham juda og‘ir oqibatlarga olib kelishi mumkin. Shuning uchun musulmon o‘z nutqiga hech qachon yengil qarashi mumkin emas. 34-Mavzu Behuda gap"
+    },
+    {
+      "id": "idle_talk_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "idle_talk_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Hech narsa tildan ko‘ra uzoqroq qamab qo‘yilishga loyiq emas.\"\nManba:\nBu Abdulloh ibn Mas'ud رضي الله عنهning mashhur hikmatli so‘zlaridan bo‘lib, Islom tarbiyasi va axloqi kitoblarida keltirilgan."
+    },
+    {
+      "id": "idle_talk_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar aynan til ko‘pincha gunohlarning sababiga aylanishini yaxshi bilganlar. Shuning uchun ular kam gapirganlar va har bir so‘zlarini nazorat qilganlar."
+    },
+    {
+      "id": "idle_talk_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه aytganlar:\n\"Kim ko‘p gapirsa, ko‘p xato qiladi. Kim ko‘p xato qilsa, ko‘p gunoh qiladi. Kim ko‘p gunoh qilsa, unga eng munosib joy — Olovdir.\"\nManba:\nBu Umar رضي الله عنهning mashhur nasihatlaridan bo‘lib, Islom odobi va axloqi kitoblarida keltirilgan."
+    },
+    {
+      "id": "idle_talk_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nInson foydasiz gaplarni qanchalik ko‘p gapirsa, Alloh oldida javob berishga to‘g‘ri keladigan so‘zni aytib qo‘yish ehtimoli shunchalik ortadi. Shuning uchun dono inson o‘z tilini nazorat qiladi."
+    },
+    {
+      "id": "idle_talk_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "idle_talk_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "idle_talk_scholars_2",
+      "type": "quote",
+      "text": "\"Bu hadis Islom odobining eng buyuk qoidalaridan biridir. U inson faqat so‘zining foydasi aniq bo‘lgandagina gapirishi kerakligini bildiradi. Agar foydasi shubhali bo‘lsa, sukut saqlash afzal.\""
+    },
+    {
+      "id": "idle_talk_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* ( \"Yaxshi gapirsin yoki sukut saqlasin\" hadisi sharhida)."
+    },
+    {
+      "id": "idle_talk_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar ko‘rsatadiki, agar sukut tilni gunohdan saqlasa, u ko‘pincha ibodat hisoblanadi."
+    },
+    {
+      "id": "idle_talk_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "idle_talk_scholars_6",
+      "type": "quote",
+      "text": "\"Til qalbning tarjimonidir. Agar qalb pok bo‘lsa, nutq ham pok bo‘ladi. Agar qalb buzilgan bo‘lsa, bu insonning so‘zlarida namoyon bo‘ladi.\""
+    },
+    {
+      "id": "idle_talk_scholars_7",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalb tarbiyasi va nafsni poklash haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "idle_talk_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar nutqni tuzatish qalbni tuzatishdan boshlanishini eslatadi."
+    },
+    {
+      "id": "idle_talk_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "idle_talk_simple_1",
+      "type": "mainText",
+      "text": "Behuda gap — bu foydasiz ko‘p gapirish, suhbatni ma’nosiz so‘zlar bilan to‘ldirish va insonga yaxshilik keltirmaydigan mavzularga vaqt sarflash odatidir."
+    },
+    {
+      "id": "idle_talk_simple_2",
+      "type": "mainText",
+      "text": "Har qanday suhbat ham behuda gap hisoblanmaydi."
+    },
+    {
+      "id": "idle_talk_simple_3",
+      "type": "mainText",
+      "text": "Islom insonga dam olishga, joiz chegaralarda hazillashishga, oila va do‘stlari bilan suhbatlashishga hamda kundalik ishlarni muhokama qilishga ruxsat beradi."
+    },
+    {
+      "id": "idle_talk_simple_4",
+      "type": "mainText",
+      "text": "Ammo nutq foyda keltirmasa, Allohning zikridan chalg‘itsa yoki boshqa gunohlarga eshik ochsa, qoralanadi."
+    },
+    {
+      "id": "idle_talk_simple_5",
+      "type": "mainText",
+      "text": "Foydali suhbat bilan behuda gapni farqlash muhim."
+    },
+    {
+      "id": "idle_talk_simple_6",
+      "type": "mainText",
+      "text": "Foydali suhbat iymonni, bilimni, birodarlikni va oilani mustahkamlaydi yoki muhim muammoni hal qilishga yordam beradi."
+    },
+    {
+      "id": "idle_talk_simple_7",
+      "type": "mainText",
+      "text": "Behuda gap esa faqat vaqtni sarflaydi va deyarli foyda bermaydi."
+    },
+    {
+      "id": "idle_talk_simple_8",
+      "type": "mainText",
+      "text": "Behuda gap ko‘pincha boshqa gunohlarga olib boradi:"
+    },
+    {
+      "id": "idle_talk_simple_9",
+      "type": "mainText",
+      "text": "g‘iybat;"
+    },
+    {
+      "id": "idle_talk_simple_10",
+      "type": "mainText",
+      "text": "bo‘hton;"
+    },
+    {
+      "id": "idle_talk_simple_11",
+      "type": "mainText",
+      "text": "yolg‘on;"
+    },
+    {
+      "id": "idle_talk_simple_12",
+      "type": "mainText",
+      "text": "masxara;"
+    },
+    {
+      "id": "idle_talk_simple_13",
+      "type": "mainText",
+      "text": "yomon so‘zlash;"
+    },
+    {
+      "id": "idle_talk_simple_14",
+      "type": "mainText",
+      "text": "foydasiz bahslar;"
+    },
+    {
+      "id": "idle_talk_simple_15",
+      "type": "mainText",
+      "text": "qalbning qattiqlashishi;"
+    },
+    {
+      "id": "idle_talk_simple_16",
+      "type": "mainText",
+      "text": "vaqtning yo‘qolishi."
+    },
+    {
+      "id": "idle_talk_simple_17",
+      "type": "mainText",
+      "text": "Behuda gap quyidagi ko‘rinishlarda namoyon bo‘lishi mumkin:"
+    },
+    {
+      "id": "idle_talk_simple_18",
+      "type": "mainText",
+      "text": "tugamaydigan va ma’nosiz suhbatlar;"
+    },
+    {
+      "id": "idle_talk_simple_19",
+      "type": "mainText",
+      "text": "boshqalarning hayotini foydasiz muhokama qilish;"
+    },
+    {
+      "id": "idle_talk_simple_20",
+      "type": "mainText",
+      "text": "joiz chegaradan chiqib ketadigan ko‘ngilochar suhbatlar;"
+    },
+    {
+      "id": "idle_talk_simple_21",
+      "type": "mainText",
+      "text": "haddan tashqari ko‘p hazillashish;"
+    },
+    {
+      "id": "idle_talk_simple_22",
+      "type": "mainText",
+      "text": "ma’nosiz bahslar;"
+    },
+    {
+      "id": "idle_talk_simple_23",
+      "type": "mainText",
+      "text": "aytishga foydali gap bo‘lmasa ham, doimo nimadir deyishga urinish."
+    },
+    {
+      "id": "idle_talk_simple_24",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "idle_talk_simple_25",
+      "type": "mainText",
+      "text": "o‘z nutqini nazorat qiladi;"
+    },
+    {
+      "id": "idle_talk_simple_26",
+      "type": "mainText",
+      "text": "faqat foyda keltiradigan narsani aytadi;"
+    },
+    {
+      "id": "idle_talk_simple_27",
+      "type": "mainText",
+      "text": "foydasiz suhbatlardan uzoqlashadi;"
+    },
+    {
+      "id": "idle_talk_simple_28",
+      "type": "mainText",
+      "text": "har bir so‘z uchun javobgarlikni eslaydi;"
+    },
+    {
+      "id": "idle_talk_simple_29",
+      "type": "mainText",
+      "text": "kerakli paytda sukut saqlay oladi;"
+    },
+    {
+      "id": "idle_talk_simple_30",
+      "type": "mainText",
+      "text": "tilini Allohni zikr qilish, yaxshi so‘zlar va foydali nasihatlar uchun ishlatadi."
+    },
+    {
+      "id": "idle_talk_simple_31",
+      "type": "mainText",
+      "text": "Allohning roziligi uchun sukut saqlash ko‘pincha foydasiz gapdan yaxshiroqdir."
+    },
+    {
+      "id": "idle_talk_simple_32",
+      "type": "mainText",
+      "text": "Suv to‘ldirilgan idishni tasavvur qiling."
+    },
+    {
+      "id": "idle_talk_simple_33",
+      "type": "mainText",
+      "text": "Agar unda kichkina yoriq bo‘lsa, suv asta-sekin oqib chiqadi."
+    },
+    {
+      "id": "idle_talk_simple_34",
+      "type": "mainText",
+      "text": "Insonning vaqti ham xuddi shunday."
+    },
+    {
+      "id": "idle_talk_simple_35",
+      "type": "mainText",
+      "text": "Har bir behuda so‘z go‘yo umrning qaytib kelmaydigan bir qismini olib ketadi."
+    },
+    {
+      "id": "idle_talk_simple_36",
+      "type": "mainText",
+      "text": "Agar inson faqat foyda keltiradigan paytda gapirsa, uning so‘zlari qadrli bo‘ladi va odamlar unga yanada diqqat bilan quloq soladilar."
+    },
+    {
+      "id": "idle_talk_simple_37",
+      "type": "mainText",
+      "text": "Kamroq so‘z — ko‘proq foyda."
+    },
+    {
+      "id": "idle_talk_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "idle_talk_life_examples",
+      "type": "list",
+      "items": [
+        "Behuda gap suv to‘ldirilgan yorilgan idishga o‘xshaydi — har bir so‘z umrning bir qismini olib ketadi.",
+        "U ko‘pincha g‘iybat, yolg‘on va boshqa til gunohlariga eshik ochadi.",
+        "Kamroq so‘z — ko‘proq foyda."
+      ]
+    },
+    {
+      "id": "idle_talk_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "idle_talk_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Bu shunchaki oddiy suhbat, buning zarari yo‘q.\" Ko‘plab gunohlar aynan oddiy suhbatdan boshlanadi. Behuda gap asta-sekin g‘iybatga, yolg‘onga, masxaraga yoki bo‘htonga aylanishi mumkin."
+    },
+    {
+      "id": "idle_talk_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Agar jim tursam, odamlar meni hech narsani bilmaydi deb o‘ylashadi.\" Dono inson bilimini ko‘rsatish uchun emas, foyda keltirish uchun gapiradi. Ko‘pincha sukut donolik belgisidir."
+    },
+    {
+      "id": "idle_talk_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Men shunchaki gapirishni yaxshi ko‘raman.\" Gapirishni yaxshi ko‘rishning o‘zi gunoh emas. Ammo agar gaplarning aksariyati foydasiz bo‘lsa, ular behuda gapga aylanadi va asta-sekin insonning vaqtini ham, qalbini ham egallab oladi."
+    },
+    {
+      "id": "idle_talk_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Beg‘ubor hazillar va suhbatlar hech qachon zarar qilmaydi.\" Agar ular insonni vazifalaridan chalg‘itsa, gunohlarga olib borsa yoki boshqalarga ozor bersa, ular endi beg‘ubor hisoblanmaydi."
+    },
+    {
+      "id": "idle_talk_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "idle_talk_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men faqat gapirish uchun ko‘p gapiramanmi?",
+        "So‘zlarim odamlarga foyda keltiradimi?",
+        "Foydasiz suhbatlardan voz kecha olamanmi?",
+        "Har bir so‘zim yozib borilishini eslaymanmi?",
+        "Men bilan suhbatlashgandan keyin odamlar o‘zlarini yaxshiroq va xotirjamroq his qiladilarmi?"
+      ]
+    },
+    {
+      "id": "idle_talk_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "idle_talk_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Biror narsa aytishdan oldin o‘zingizdan so‘rang: \"Bu so‘zim foyda keltiradimi?\"",
+        "Odatda foydasiz o‘tadigan kamida bitta suhbatni Qur'on tilovati, zikr, foydali kitob mutolaasi yoki sukut bilan almashtiring.",
+        "Har kuni kechqurun ilovaga tilingizni behuda gapdan saqlay olganingiz va faqat foydali so‘z aytganingiz haqida bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "idle_talk_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "idle_talk_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Behuda gap — bu na din, na dunyo hayotida foyda keltirmaydigan nutqdir.",
+        "Islom musulmonni faqat yaxshilik keltiradigan so‘zlarni aytishga, foyda bo‘lmasa esa sukut saqlashga chaqiradi.",
+        "Behuda gap ko‘pincha g‘iybat, yolg‘on, masxara, bo‘hton va boshqa til gunohlariga sabab bo‘ladi.",
+        "Har bir so‘z farishtalar tomonidan yozib boriladi va Qiyomat kuni insonning hisob-kitobining bir qismi bo‘ladi.",
+        "Rasululloh ﷺ haqiqiy iymonning belgisi foydali gapirish yoki sukut saqlash ekanini o‘rgatganlar.",
+        "Inson Allohning roziligi uchun tilini qanchalik ko‘proq asrasa, nutqini Allohning zikri, yaxshi so‘zlar va foydali nasihatlar bilan to‘ldirsa, qalbi shunchalik poklanadi, so‘zlari qadrli bo‘ladi va Parvardigorining rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

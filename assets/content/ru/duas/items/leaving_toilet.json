@@ -1,0 +1,13 @@
+{
+  "id": "leaving_toilet",
+  "status": "available",
+  "source": "Хадис, Абу Дауд, № 30; достоверный",
+  "notes": "Произносится после выхода из туалета.",
+  "entries": [
+    {
+      "arabic": "غُفْرَانَكَ",
+      "transliteration": "Ghufranak.",
+      "translation": "Прошу у Тебя прощения."
+    }
+  ]
+}

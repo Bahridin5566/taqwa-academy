@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_salah_on_time",
+  "title": "Salah on Time",
+  "subtitle": "Every obligatory prayer has an appointed window. Allah describes salah as a timed obligation (An-Nisa 4:103). The Messenger of Allah ﷺ named prayer at its time among the deeds most beloved to Allah (Sahih al-Bukhari, no. 527; Sahih Muslim, no. 85).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_salah_on_time_1",
+      "type": "introduction",
+      "text": "Every obligatory prayer has an appointed window. Allah describes salah as a timed obligation (An-Nisa 4:103). The Messenger of Allah ﷺ named prayer at its time among the deeds most beloved to Allah (Sahih al-Bukhari, no. 527; Sahih Muslim, no. 85)."
+    },
+    {
+      "id": "worship_salah_on_time_2",
+      "type": "mainText",
+      "text": "“On time” does not always mean the first minute. Preferred and disliked periods and valid exceptions require Hanafi review. Use a reliable local timetable and allow a safety margin."
+    }
+  ]
+}

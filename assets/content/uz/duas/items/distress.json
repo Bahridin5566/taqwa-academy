@@ -1,0 +1,8 @@
+{
+  "id": "distress",
+  "type": "reference",
+  "status": "available",
+  "related_dua_id": "distress_dua",
+  "context": "trials",
+  "notes": "Kuchli qiynalish duosiga kontekstli kirish. Inqiroz holati, o‘ziga zarar yetkazish fikrlari yoki nazoratni yo‘qotishda shoshilinch kasbiy yordam zarur."
+}

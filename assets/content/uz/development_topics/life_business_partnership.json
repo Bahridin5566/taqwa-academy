@@ -1,0 +1,278 @@
+{
+  "lessonId": "topic_life_business_partnership",
+  "title": "Biznesdagi sheriklik",
+  "subtitle": "Hatto yaxshi do‘stlar yoki qarindoshlar ham har birining huquq va majburiyatlari oldindan belgilanmasa, o‘zaro kelisha olmay qolishlari mumkin.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_business_partnership_1",
+      "type": "section",
+      "title": "Biznesdagi sheriklik"
+    },
+    {
+      "id": "life_business_partnership_2",
+      "type": "mainText",
+      "text": "Islomda sheriklik ishonch, halollik va adolat asosida quriladi. Agar sheriklar o‘z vazifalari, ulushlari va qaror qabul qilish tartibini aniq belgilasalar, u o‘zaro manfaat va barakah sababiga aylanishi mumkin. Ammo kelishuvlarning yo‘qligi, ma’lumotlarni yashirish va foydani adolatsiz taqsimlash ko‘pincha nizolar hamda ishonchning yo‘qolishiga sabab bo‘ladi."
+    },
+    {
+      "id": "life_business_partnership_3",
+      "type": "mainText",
+      "text": "Muammo sheriklar faqat og‘zaki va’dalarga tayanishni boshlaganida, hamkorlik shartlarini yozib qo‘ymaganida, daromadlarni yashirganida, mas’uliyatni bir-birining zimmasiga yuklaganida yoki shartnomani o‘z foydasiga o‘zgartirishga uringanida yuzaga keladi."
+    },
+    {
+      "id": "life_business_partnership_4",
+      "type": "mainText",
+      "text": "Yechim shundan iboratki, sheriklik shartlari, vazifalar taqsimoti, foyda ulushlari, zararlarni shartnoma va Shariat me’yorlariga muvofiq qoplash tartibi, qaror qabul qilish usullari, shaffof hisob yuritish hamda sheriklardan birining chiqish tartibi oldindan yozma ravishda belgilanishi kerak. Halollik nafaqat shartnoma tuzilayotgan paytda, balki butun hamkorlik davomida saqlanishi lozim."
+    },
+    {
+      "id": "life_business_partnership_5",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_business_partnership_6",
+      "type": "introduction",
+      "text": "Hatto yaxshi do‘stlar yoki qarindoshlar ham har birining huquq va majburiyatlari oldindan belgilanmasa, o‘zaro kelisha olmay qolishlari mumkin."
+    },
+    {
+      "id": "life_business_partnership_7",
+      "type": "introduction",
+      "text": "Islom shartnomalarga vafo qilishga, omonatni saqlashga va bir-biriga nisbatan adolatli bo‘lishga chaqiradi. Shaffoflik nafaqat mol-mulkni, balki birodarlik munosabatlarini ham himoya qiladi."
+    },
+    {
+      "id": "life_business_partnership_8",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_business_partnership_9",
+      "type": "mainText",
+      "text": "Ishonchli sheriklik taqvo, halollik, aniq shartnoma va o‘zaro mas’uliyat asosida quriladi."
+    },
+    {
+      "id": "life_business_partnership_10",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_business_partnership_11",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n«Ey iymon keltirganlar! Shartnomalarga vafo qiling.»\n«Al-Moida» surasi, 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_business_partnership_12",
+      "type": "mainText",
+      "text": "Bu oyat qonuniy shartnomalarni, jumladan sheriklik shartnomalarini bajarish majburiy ekanining asosidir."
+    },
+    {
+      "id": "life_business_partnership_13",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo marhamat qiladi:\n«Albatta, Alloh sizlarga omonatlarni o‘z egalariga topshirishingizni va odamlar orasida hukm qilganingizda adolat bilan hukm qilishingizni buyuradi.»\n«An-Niso» surasi, 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_business_partnership_14",
+      "type": "mainText",
+      "text": "Bu oyat sherikning mol-mulki va ishonib topshirilgan mablag‘lar omonat ekanini eslatadi."
+    },
+    {
+      "id": "life_business_partnership_15",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh taolo marhamat qiladi:\n«Bir-biringizning mol-mulkini nohaq yo‘l bilan yemang.»\n«Al-Baqara» surasi, 2:188.",
+      "_closed": true
+    },
+    {
+      "id": "life_business_partnership_16",
+      "type": "mainText",
+      "text": "Bu oyat boshqalarning mol-mulkini nohaq o‘zlashtirishni va har qanday nopok yo‘l bilan topilgan daromadni taqiqlaydi."
+    },
+    {
+      "id": "life_business_partnership_17",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_business_partnership_18",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Payg‘ambar ﷺ dedilar:\n«Munofiqning belgisi uchtadir: gapirsa yolg‘on gapiradi, va’da bersa va’dasiga xilof qiladi, omonat topshirilsa xiyonat qiladi.»\nSahih al-Buxoriy (33); Sahih Muslim (59).",
+      "_closed": true
+    },
+    {
+      "id": "life_business_partnership_19",
+      "type": "mainText",
+      "text": "Halollik va omonatni saqlash har qanday birgalikdagi ishning asosidir."
+    },
+    {
+      "id": "life_business_partnership_20",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Abdulloh ibn Umar رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Har biringiz cho‘ponsiz va har biringiz o‘z qo‘l ostingizdagilar uchun mas’ulsiz...»\nSahih al-Buxoriy (7138); Sahih Muslim (1829).",
+      "_closed": true
+    },
+    {
+      "id": "life_business_partnership_21",
+      "type": "mainText",
+      "text": "Har bir sherik Alloh oldida o‘ziga ishonib topshirilgan mol-mulk, vazifalar va qabul qilgan qarorlari uchun javobgardir."
+    },
+    {
+      "id": "life_business_partnership_22",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_business_partnership_23",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari shartnomalarga vafo qilish va omonatni saqlash iymonning bir qismi ekanini tushunganlar. Ular zimmalariga olgan majburiyatlarni halol bajarishga intilganlar va mulkiy munosabatlarda adolatsizlikdan saqlanganlar."
+    },
+    {
+      "id": "life_business_partnership_24",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_business_partnership_25",
+      "type": "mainText",
+      "text": "Imom an-Navaviy munofiqning alomatlari haqidagi hadisni sharhlar ekan, omonatga xiyonat qilish katta gunohlardan ekanini bayon qilgan. Qarang: «Sharh Sahih Muslim», 59-hadis sharhi."
+    },
+    {
+      "id": "life_business_partnership_26",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy «Fath al-Bari»da 33-hadisni sharhlar ekan, bu yerda gap va’dani va omonatni ongli ravishda buzishni qoralash haqida ketayotganini ta’kidlagan."
+    },
+    {
+      "id": "life_business_partnership_27",
+      "type": "mainText",
+      "text": "Shuning uchun muvaffaqiyatli sheriklik rostgo‘ylik, shaffoflik va majburiyatlarga rioya qilmasdan mumkin emas."
+    },
+    {
+      "id": "life_business_partnership_28",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_business_partnership_29",
+      "type": "mainText",
+      "text": "Ikki sherik oldindan shartnoma imzoladilar, umumiy hisob yuritadilar va ish natijalarini muntazam muhokama qiladilar. Hatto kelishmovchilik yuzaga kelganda ham ular aniq qoidalarga tayana oladilar."
+    },
+    {
+      "id": "life_business_partnership_30",
+      "type": "mainText",
+      "text": "Boshqalar esa biznesni yozma kelishuvsiz boshladilar. Oradan bir muddat o‘tgach, foyda, vazifalar va kiritilgan hissalar yuzasidan nizolar paydo bo‘ldi."
+    },
+    {
+      "id": "life_business_partnership_31",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_business_partnership_32",
+      "type": "commonMistake",
+      "text": "Sheriklikni yozma shartnomasiz boshlash."
+    },
+    {
+      "id": "life_business_partnership_33",
+      "type": "commonMistake",
+      "text": "Vazifalar va ulushlarni oldindan belgilamaslik."
+    },
+    {
+      "id": "life_business_partnership_34",
+      "type": "commonMistake",
+      "text": "Daromad yoki xarajatlarni yashirish."
+    },
+    {
+      "id": "life_business_partnership_35",
+      "type": "commonMistake",
+      "text": "Sheriklik mol-mulkidan sherikning roziligisiz shaxsiy maqsadlarda foydalanish."
+    },
+    {
+      "id": "life_business_partnership_36",
+      "type": "commonMistake",
+      "text": "Sherikning chiqish tartibini muhokama qilmaslik."
+    },
+    {
+      "id": "life_business_partnership_37",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_business_partnership_38",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_business_partnership_39",
+      "type": "section",
+      "title": "Sherigim bilan halolmanmi?"
+    },
+    {
+      "id": "life_business_partnership_40",
+      "type": "section",
+      "title": "O‘z vazifalarimni tushunamanmi?"
+    },
+    {
+      "id": "life_business_partnership_41",
+      "type": "section",
+      "title": "Hisobni ochiq yuritishga tayyormanmi?"
+    },
+    {
+      "id": "life_business_partnership_42",
+      "type": "section",
+      "title": "Va’dalarimni bajaramanmi?"
+    },
+    {
+      "id": "life_business_partnership_43",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_business_partnership_44",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Sheriklik yozma ravishda rasmiylashtirilganini tekshiring.",
+        "Vazifalar taqsimoti hammaga tushunarli ekaniga ishonch hosil qiling.",
+        "Daromad va xarajatlarning shaffof hisobini yo‘lga qo‘ying.",
+        "Sherikning chiqish tartibini va yuzaga kelishi mumkin bo‘lgan nizolarni hal qilish yo‘llarini oldindan muhokama qiling."
+      ]
+    },
+    {
+      "id": "life_business_partnership_45",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_business_partnership_46",
+      "type": "mainText",
+      "text": "Ishonchli sheriklik faqat yaxshi munosabatlardan emas, balki halollik, aniq shartnoma va o‘zaro mas’uliyatdan ham vujudga keladi. Sheriklik turlari, foyda va zarar taqsimoti, ulushlarni o‘zgartirish, shartnomani bekor qilish, soliqqa oid masalalar va qonunchilik bilan bog‘liq murakkab masalalarda ishonchli, ilmli olimga hamda malakali yuristga murojaat qilish lozim."
+    }
+  ]
+}

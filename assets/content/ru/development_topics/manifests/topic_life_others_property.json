@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_life_others_property",
+  "type": "topic",
+  "area": "life_responsibility",
+  "title": "Чужое имущество",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 29,
+  "contentFile": "life_others_property",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

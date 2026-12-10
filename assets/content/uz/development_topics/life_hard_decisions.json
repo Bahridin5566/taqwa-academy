@@ -1,0 +1,238 @@
+{
+  "lessonId": "topic_life_hard_decisions",
+  "title": "Qiyin qarorlarni qanday qabul qilish kerak",
+  "subtitle": "To‘g‘ri yondashuv shoshqaloqlikdan saqlaydi, afsuslanishni kamaytiradi, mas’uliyatni mustahkamlaydi va insonni qarorlarni ongli ravishda qabul qilishga o‘rgatadi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religio‘sReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "so‘rceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "so‘rces": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_hard_decisions_1",
+      "type": "section",
+      "title": "Qiyin qarorlarni qanday qabul qilish kerak"
+    },
+    {
+      "id": "life_hard_decisions_2",
+      "type": "mainText",
+      "text": "Har bir inson tanlov oldida qoladi: ishini almashtirish, shartnoma tuzish, ko‘chib o‘tish, turmush qurish, biror ishni boshlash yoki undan voz kechish. Ba’zilar qarorlarni faqat hissiyot ta’sirida qabul qiladilar, boshqalar esa xato qilishdan qo‘rqib tanlovni cheksiz ortga suradilar. Islom samimiy niyat, tafakkur, maslahat, duo va Allohga tavakkulni birlashtirishni o‘rgatadi."
+    },
+    {
+      "id": "life_hard_decisions_3",
+      "type": "mainText",
+      "text": "Yechim shundaki, avvalo ko‘rib chiqilayotgan variantlar Shariatga ko‘ra joiz ekaniga ishonch hosil qilish, keyin ishonchli ma’lumotlarni yig‘ish, bilimli va tajribali kishilar bilan maslahatlashish, istixora qilish, ehtimoliy oqibatlarni baholash va qaror qabul qilgandan so‘ng Allohga tavakkul qilish kerak."
+    },
+    {
+      "id": "life_hard_decisions_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_hard_decisions_5",
+      "type": "introduction",
+      "text": "To‘g‘ri yondashuv shoshqaloqlikdan saqlaydi, afsuslanishni kamaytiradi, mas’uliyatni mustahkamlaydi va insonni qarorlarni ongli ravishda qabul qilishga o‘rgatadi."
+    },
+    {
+      "id": "life_hard_decisions_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_hard_decisions_7",
+      "type": "mainText",
+      "text": "Mo‘min qarorlarni faqat qalbi bilan emas, balki aqli bilan ham qabul qiladi, Shariat me’yorlariga amal qiladi, joiz sabablarni qo‘llaydi va Allohga tavakkul qiladi."
+    },
+    {
+      "id": "life_hard_decisions_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_hard_decisions_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«...Ishlarda ular bilan maslahat qil. Qaror qilganingdan keyin esa Allohga tavakkul qil. Albatta, Alloh tavakkul qiluvchilarni sevadi.»\n«Oli Imron» surasi, 3:159.",
+      "_closed": true
+    },
+    {
+      "id": "life_hard_decisions_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Allohdan qo‘rqinglar, Alloh sizlarga ta’lim beradi.»\n«Al-Baqara» surasi, 2:282.",
+      "_closed": true
+    },
+    {
+      "id": "life_hard_decisions_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Kim Allohga tavakkul qilsa, U unga kifoya qiladi.»\n«At-Taloq» surasi, 65:3.",
+      "_closed": true
+    },
+    {
+      "id": "life_hard_decisions_12",
+      "type": "mainText",
+      "text": "Bu oyatlar maslahatlashishga, tafakkurdan keyin qaror qabul qilishga va samimiyat bilan Allohga tavakkul qilishga o‘rgatadi."
+    },
+    {
+      "id": "life_hard_decisions_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_hard_decisions_14",
+      "type": "mainText",
+      "text": "Jobir ibn Abdulloh رضي الله عنه rivoyat qilganlar: Rasululloh ﷺ sahobalarga istixora namozini Qur’ondan bir surani o‘rgatgandek diqqat bilan o‘rgatar edilar."
+    },
+    {
+      "id": "life_hard_decisions_15",
+      "type": "hadithEvidence",
+      "text": "Sahih al-Buxoriy (1166).",
+      "_closed": true
+    },
+    {
+      "id": "life_hard_decisions_16",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Kuchli mo‘min Alloh huzurida zaif mo‘mindan yaxshiroq va sevimliroqdir, garchi har ikkisida ham yaxshilik bor... Senga foyda keltiradigan narsaga intil, Allohdan yordam so‘ra va ojizlik qilma.»\nSahih Muslim (2664).",
+      "_closed": true
+    },
+    {
+      "id": "life_hard_decisions_17",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_hard_decisions_18",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari muhim qarorlarni qabul qilishdan oldin haqiqatni bilishga intilganlar. Ular bir-birlari bilan maslahatlashganlar, tushuntirish olish uchun Rasululloh ﷺga murojaat qilganlar va qaror qabul qilganlaridan so‘ng sabr hamda Allohga tavakkul qilganlar."
+    },
+    {
+      "id": "life_hard_decisions_19",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_hard_decisions_20",
+      "type": "mainText",
+      "text": "Imom an-Navaviy bu hadis joiz sabablarni qo‘llashga, foydali narsani izlashga va Allohga tavakkul qilgan holda harakatni tark etmaslikka undashini tushuntirgan. Ibn Hajar al-Asqaloniy istixora joiz variantlar haqida tafakkur qilgandan keyin qilinishini, tafakkur va zarur choralar o‘rnini bosmasligini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 2664-raqamli hadis sharhi; «Fath al-Bari», 1166-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_hard_decisions_21",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_hard_decisions_22",
+      "type": "mainText",
+      "text": "Agar inson qiyin tanlov oldida turgan bo‘lsa, avvalo barcha variantlar joiz ekaniga ishonch hosil qilishi kerak. Keyin dalillarni yig‘ishi, ma’lumotlarni tekshirishi, niyatini poklashi, tajribali va ishonchli kishilar bilan maslahatlashishi, istixora namozini o‘qishi, ehtimoliy oqibatlarni xotirjam baholashi va qaror qabul qilishi lozim. Shundan keyin cheksiz shubhalarga berilmasdan, Allohga tavakkul qilgan holda harakat qilish kerak. Agar qaror tibbiyot, huquq yoki moliya bilan bog‘liq bo‘lsa, tegishli malakali mutaxassisga ham murojaat qilish zarur."
+    },
+    {
+      "id": "life_hard_decisions_23",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_hard_decisions_24",
+      "type": "mainText",
+      "text": "Bir inson ikkita ish taklifi orasidan tanlaydi, shartlarni taqqoslaydi va tajribali kishilar bilan maslahatlashadi. Oila vaziyatni o‘rganib va istixora qilgandan keyin ko‘chish haqida qaror qabul qiladi. Tadbirkor joiz loyihaning xavflarini baholaydi va mutaxassislar bilan maslahatlashadi. Bemor davolanishdan oldin malakali shifokorning fikrini oladi."
+    },
+    {
+      "id": "life_hard_decisions_25",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_hard_decisions_26",
+      "type": "commonMistake",
+      "text": "Qarorni faqat hissiyot ta’sirida qabul qilish."
+    },
+    {
+      "id": "life_hard_decisions_27",
+      "type": "commonMistake",
+      "text": "Ishonchli ma’lumotlar va maslahatlarni e’tiborsiz qoldirish."
+    },
+    {
+      "id": "life_hard_decisions_28",
+      "type": "commonMistake",
+      "text": "Vaziyatni o‘rganmasdan turib istixora qilish."
+    },
+    {
+      "id": "life_hard_decisions_29",
+      "type": "commonMistake",
+      "text": "Qaror qabul qilingandan keyin yangi asos bo‘lmasa ham, doimo azobli shubhalarga qaytaverish."
+    },
+    {
+      "id": "life_hard_decisions_30",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_hard_decisions_31",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_hard_decisions_32",
+      "type": "section",
+      "title": "Men tanlagan yo‘l joiz ekanini tekshiramanmi?"
+    },
+    {
+      "id": "life_hard_decisions_33",
+      "type": "section",
+      "title": "Men yetarli darajada ishonchli ma’lumot to‘playmanmi?"
+    },
+    {
+      "id": "life_hard_decisions_34",
+      "type": "section",
+      "title": "Muhim qarorlar oldidan maslahat so‘raymanmi va istixora qilamanmi?"
+    },
+    {
+      "id": "life_hard_decisions_35",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_hard_decisions_36",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Muhim qarorlardan biri oldidan ishonchli dalillar ro‘yxatini tuzing.",
+        "Bitta bilimli va ishonchli inson bilan maslahat qiling.",
+        "Joiz tanlov oldidan istixora namozini o‘qing.",
+        "Qaror qabul qilganingizdan so‘ng mas’uliyat bilan va tavakkul qilib harakat qiling."
+      ]
+    },
+    {
+      "id": "life_hard_decisions_37",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_hard_decisions_38",
+      "type": "mainText",
+      "text": "Islom qiyin qarorlarni samimiy niyat, faqat joiz variantlarni tanlash, ishonchli ma’lumotlarni yig‘ish, maslahat, istixora namozi, oqibatlarni oqilona baholash va tavakkul orqali qabul qilishni o‘rgatadi. Mo‘min joiz sabablarni qo‘llaydi, tibbiy, huquqiy va moliyaviy masalalarda tegishli mutaxassislarga murojaat qiladi hamda qaror qabul qilganidan keyin ishonch bilan Allohga tavakkul qiladi."
+    }
+  ]
+}

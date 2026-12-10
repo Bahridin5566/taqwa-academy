@@ -1,0 +1,9 @@
+{
+  "id": "between_adhan_iqamah",
+  "type": "collection",
+  "status": "available",
+  "item_ids": [
+    "after_adhan"
+  ],
+  "notes": "Azon va iqomat orasidagi sobit duolar to‘plami. Yangi arab matn yaratmaydi va muazzinga javobni azondan keyingi duo bilan birlashtirmaydi."
+}

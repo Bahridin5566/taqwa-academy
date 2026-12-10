@@ -1,0 +1,620 @@
+{
+  "lessonId": "topic_character_giving_advice",
+  "title": "How to Give Advice",
+  "subtitle": "Giving advice means sincerely wishing good for another person and helping them move closer to the truth; a believer advises with wisdom, gentleness, and respect.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Nahl 16:125; Al Imran 3:159; Ta-Ha 20:44",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Muslim 55; Al-Bukhari 6927; Muslim 2165",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "ash-Shafii; Ibn Rajab",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "giving_advice_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "giving_advice_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "giving_advice_why_2",
+      "type": "introduction",
+      "text": "The first person enjoys giving advice."
+    },
+    {
+      "id": "giving_advice_why_3",
+      "type": "introduction",
+      "text": "But he does it in front of everyone."
+    },
+    {
+      "id": "giving_advice_why_4",
+      "type": "introduction",
+      "text": "He speaks harshly, emphasizes other people's mistakes, and tries to show that he knows better than everyone else."
+    },
+    {
+      "id": "giving_advice_why_5",
+      "type": "introduction",
+      "text": "Sometimes what he says is correct."
+    },
+    {
+      "id": "giving_advice_why_6",
+      "type": "introduction",
+      "text": "However, because of the way he says it, the other person feels humiliated."
+    },
+    {
+      "id": "giving_advice_why_7",
+      "type": "introduction",
+      "text": "Instead of gratitude, resentment and resistance appear."
+    },
+    {
+      "id": "giving_advice_why_8",
+      "type": "introduction",
+      "text": "People begin to avoid his advice, even when it is beneficial."
+    },
+    {
+      "id": "giving_advice_why_9",
+      "type": "introduction",
+      "text": "The second person also notices the mistakes of others."
+    },
+    {
+      "id": "giving_advice_why_10",
+      "type": "introduction",
+      "text": "But he chooses the right time."
+    },
+    {
+      "id": "giving_advice_why_11",
+      "type": "introduction",
+      "text": "He speaks privately, calmly, and respectfully."
+    },
+    {
+      "id": "giving_advice_why_12",
+      "type": "introduction",
+      "text": "He begins not with accusations but with a sincere desire to help."
+    },
+    {
+      "id": "giving_advice_why_13",
+      "type": "introduction",
+      "text": "His goal is not to prove his superiority but to help the other person become better."
+    },
+    {
+      "id": "giving_advice_why_14",
+      "type": "introduction",
+      "text": "After such a conversation, people feel supported rather than humiliated."
+    },
+    {
+      "id": "giving_advice_why_15",
+      "type": "introduction",
+      "text": "Whose advice will people be more willing to accept?"
+    },
+    {
+      "id": "giving_advice_why_16",
+      "type": "introduction",
+      "text": "Whose advice will produce better results?"
+    },
+    {
+      "id": "giving_advice_why_17",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "giving_advice_why_18",
+      "type": "introduction",
+      "text": "The ability to give advice properly is one of the signs of sincerity, wisdom, and noble Islamic character."
+    },
+    {
+      "id": "giving_advice_why_19",
+      "type": "introduction",
+      "text": "Good advice helps people correct themselves, strengthens brotherhood, and becomes a means of earning the pleasure of Allah."
+    },
+    {
+      "id": "giving_advice_why_20",
+      "type": "introduction",
+      "text": "Badly delivered advice can have the opposite effect."
+    },
+    {
+      "id": "giving_advice_why_21",
+      "type": "introduction",
+      "text": "It may create pride, resentment, arguments, and even drive a person away from the truth."
+    },
+    {
+      "id": "giving_advice_why_22",
+      "type": "introduction",
+      "text": "Very often, the problem is not the advice itself but the way it is delivered."
+    },
+    {
+      "id": "giving_advice_why_23",
+      "type": "introduction",
+      "text": "Even the most truthful words may be rejected if they are spoken harshly, publicly, or with arrogance."
+    },
+    {
+      "id": "giving_advice_why_24",
+      "type": "introduction",
+      "text": "All of the Prophets invited people to the truth with wisdom and kindness."
+    },
+    {
+      "id": "giving_advice_why_25",
+      "type": "introduction",
+      "text": "They sincerely wanted good for people rather than seeking to humiliate them."
+    },
+    {
+      "id": "giving_advice_why_26",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "giving_advice_why_27",
+      "type": "introduction",
+      "text": "He advised people gently, considered each person's situation, chose the right moment, and always tried to make the path of repentance and self-improvement easier for them."
+    },
+    {
+      "id": "giving_advice_why_28",
+      "type": "introduction",
+      "text": "That is why Islam teaches believers not only how to receive advice but also how to give it properly."
+    },
+    {
+      "id": "giving_advice_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what sincere advice (*nasihah*) means in Islam;",
+        "why sincere intention is more important than the desire to criticize;",
+        "the principles the Messenger of Allah ﷺ followed when giving advice;",
+        "the common mistakes that make advice ineffective or harmful;",
+        "how to give advice in a way that benefits people and earns the pleasure of Allah."
+      ]
+    },
+    {
+      "id": "giving_advice_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "giving_advice_main_1",
+      "type": "mainText",
+      "text": "Giving advice means sincerely wishing good for another person, gently pointing out mistakes, and helping that person move closer to the truth for the sake of Allah's pleasure—not to promote oneself, condemn others, or demonstrate superiority."
+    },
+    {
+      "id": "giving_advice_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "giving_advice_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Invite to the way of your Lord with wisdom and good instruction, and argue with them in the best manner.\"\nSurah An-Nahl, 16:125."
+    },
+    {
+      "id": "giving_advice_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah commands believers to invite people through wisdom, kind advice, and beautiful speech—not through harshness."
+    },
+    {
+      "id": "giving_advice_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"It is by the mercy of Allah that you were gentle with them. Had you been harsh and hard-hearted, they would surely have dispersed from around you.\"\nSurah Aal 'Imran, 3:159."
+    },
+    {
+      "id": "giving_advice_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nGentleness helps people accept advice. Harshness often causes people to turn away—even from the truth."
+    },
+    {
+      "id": "giving_advice_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Speak to him with gentle words. Perhaps he may take heed or become fearful.\"\nSurah Ta-Ha, 20:44."
+    },
+    {
+      "id": "giving_advice_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nEven Pharaoh was to be addressed with gentle speech. This shows how important kind words are when advising others."
+    },
+    {
+      "id": "giving_advice_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "giving_advice_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Tamim Ad-Dari رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Religion is sincere advice (*nasihah*).\"\nWe asked:\n\"To whom?\"\nHe replied:\n\"To Allah, His Book, His Messenger, the leaders of the Muslims, and all Muslims.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 55."
+    },
+    {
+      "id": "giving_advice_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nSincere advice is one of the foundations of Islam. True *nasihah* is sincerely wishing good for others, not searching for their faults."
+    },
+    {
+      "id": "giving_advice_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Aisha رضي الله عنها\nThe Messenger of Allah ﷺ said:\n\"Indeed, Allah loves gentleness in all matters.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6927.\nImam Muslim, Sahih, Hadith No. 2165."
+    },
+    {
+      "id": "giving_advice_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nGentleness should accompany advice as well. Advice given with kindness and respect is far more likely to benefit others than harsh criticism."
+    },
+    {
+      "id": "giving_advice_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "giving_advice_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"A believer conceals his brother's faults and advises him, while a hypocrite exposes his faults and disgraces him.\"\nSource:\nThis meaning is narrated from the righteous predecessors in books on Islamic ethics."
+    },
+    {
+      "id": "giving_advice_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that the purpose of advice is to help a person improve, not to humiliate him in front of others. For this reason, they preferred to give advice privately and with sincere intentions."
+    },
+    {
+      "id": "giving_advice_companion_2",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abi Talib رضي الله عنه said:\n\"Whoever advises his brother privately has honored and beautified him. Whoever advises him publicly has disgraced and humiliated him.\"\nSource:\nThis is a well-known saying of Ali رضي الله عنه, cited in books of Islamic wisdom and ethics."
+    },
+    {
+      "id": "giving_advice_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe best advice is the advice that protects a person's dignity. Public criticism usually creates resistance rather than reform."
+    },
+    {
+      "id": "giving_advice_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "giving_advice_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ash-Shafi'i رحمه الله said:"
+    },
+    {
+      "id": "giving_advice_scholars_2",
+      "type": "quote",
+      "text": "\"Whoever advises his brother privately has sincerely wished him well and honored him. Whoever advises him publicly has disgraced and humiliated him.\""
+    },
+    {
+      "id": "giving_advice_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Hilyat Al-Awliya.*"
+    },
+    {
+      "id": "giving_advice_scholars_4",
+      "type": "mainText",
+      "text": "These words remind us that sincere advice is very different from public criticism."
+    },
+    {
+      "id": "giving_advice_scholars_5",
+      "type": "mainText",
+      "text": "Imam Ibn Rajab رحمه الله wrote:"
+    },
+    {
+      "id": "giving_advice_scholars_6",
+      "type": "quote",
+      "text": "\"Advising a believer means sincerely wishing good for him, even if this requires pointing out his mistakes. Condemnation, however, seeks to disgrace and shame a person.\""
+    },
+    {
+      "id": "giving_advice_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Al-Farq Bayna An-Nasihah wa At-Ta'yir.*"
+    },
+    {
+      "id": "giving_advice_scholars_8",
+      "type": "mainText",
+      "text": "These words clearly explain the difference between sincere *nasihah* and mere criticism."
+    },
+    {
+      "id": "giving_advice_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "giving_advice_simple_1",
+      "type": "mainText",
+      "text": "In Islam, giving advice means sincerely helping a person draw closer to what Allah loves and protecting him from what harms him in this life and the Hereafter."
+    },
+    {
+      "id": "giving_advice_simple_2",
+      "type": "mainText",
+      "text": "True advice comes from mercy."
+    },
+    {
+      "id": "giving_advice_simple_3",
+      "type": "mainText",
+      "text": "It is not a way to humiliate someone, embarrass them, or display one's superiority."
+    },
+    {
+      "id": "giving_advice_simple_4",
+      "type": "mainText",
+      "text": "The purpose of advice is correction, not condemnation."
+    },
+    {
+      "id": "giving_advice_simple_5",
+      "type": "mainText",
+      "text": "For this reason, Islam places great importance not only on the content of advice but also on the manner, timing, and intention behind it."
+    },
+    {
+      "id": "giving_advice_simple_6",
+      "type": "mainText",
+      "text": "Sometimes it is better to wait for the right moment than to say the right words when a person is not ready to accept them."
+    },
+    {
+      "id": "giving_advice_simple_7",
+      "type": "mainText",
+      "text": "Good advice includes:"
+    },
+    {
+      "id": "giving_advice_simple_8",
+      "type": "mainText",
+      "text": "sincere intention;"
+    },
+    {
+      "id": "giving_advice_simple_9",
+      "type": "mainText",
+      "text": "gentleness;"
+    },
+    {
+      "id": "giving_advice_simple_10",
+      "type": "mainText",
+      "text": "respect for the person's dignity;"
+    },
+    {
+      "id": "giving_advice_simple_11",
+      "type": "mainText",
+      "text": "choosing the right time;"
+    },
+    {
+      "id": "giving_advice_simple_12",
+      "type": "mainText",
+      "text": "wisdom in the way the advice is presented;"
+    },
+    {
+      "id": "giving_advice_simple_13",
+      "type": "mainText",
+      "text": "a genuine desire to help rather than accuse;"
+    },
+    {
+      "id": "giving_advice_simple_14",
+      "type": "mainText",
+      "text": "patience."
+    },
+    {
+      "id": "giving_advice_simple_15",
+      "type": "mainText",
+      "text": "Bad advice often appears in the following ways:"
+    },
+    {
+      "id": "giving_advice_simple_16",
+      "type": "mainText",
+      "text": "humiliating someone publicly;"
+    },
+    {
+      "id": "giving_advice_simple_17",
+      "type": "mainText",
+      "text": "speaking harshly;"
+    },
+    {
+      "id": "giving_advice_simple_18",
+      "type": "mainText",
+      "text": "trying to prove one's superiority;"
+    },
+    {
+      "id": "giving_advice_simple_19",
+      "type": "mainText",
+      "text": "constant criticism;"
+    },
+    {
+      "id": "giving_advice_simple_20",
+      "type": "mainText",
+      "text": "ridicule;"
+    },
+    {
+      "id": "giving_advice_simple_21",
+      "type": "mainText",
+      "text": "anger;"
+    },
+    {
+      "id": "giving_advice_simple_22",
+      "type": "mainText",
+      "text": "giving advice without knowledge;"
+    },
+    {
+      "id": "giving_advice_simple_23",
+      "type": "mainText",
+      "text": "criticizing without offering a solution."
+    },
+    {
+      "id": "giving_advice_simple_24",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "giving_advice_simple_25",
+      "type": "mainText",
+      "text": "gives advice sincerely;"
+    },
+    {
+      "id": "giving_advice_simple_26",
+      "type": "mainText",
+      "text": "speaks gently;"
+    },
+    {
+      "id": "giving_advice_simple_27",
+      "type": "mainText",
+      "text": "respects the dignity of others;"
+    },
+    {
+      "id": "giving_advice_simple_28",
+      "type": "mainText",
+      "text": "chooses the appropriate time;"
+    },
+    {
+      "id": "giving_advice_simple_29",
+      "type": "mainText",
+      "text": "rejoices when a person improves rather than when he proves himself right;"
+    },
+    {
+      "id": "giving_advice_simple_30",
+      "type": "mainText",
+      "text": "asks Allah to make his words beneficial."
+    },
+    {
+      "id": "giving_advice_simple_31",
+      "type": "mainText",
+      "text": "Proper advice opens hearts."
+    },
+    {
+      "id": "giving_advice_simple_32",
+      "type": "mainText",
+      "text": "Improper advice closes them."
+    },
+    {
+      "id": "giving_advice_simple_33",
+      "type": "mainText",
+      "text": "Imagine a doctor."
+    },
+    {
+      "id": "giving_advice_simple_34",
+      "type": "mainText",
+      "text": "If he wants to heal his patient, he does not laugh at the patient's illness or announce it to everyone."
+    },
+    {
+      "id": "giving_advice_simple_35",
+      "type": "mainText",
+      "text": "Instead, he calmly explains the problem, recommends the treatment, and supports the patient throughout the recovery process."
+    },
+    {
+      "id": "giving_advice_simple_36",
+      "type": "mainText",
+      "text": "Advice should be the same."
+    },
+    {
+      "id": "giving_advice_simple_37",
+      "type": "mainText",
+      "text": "Its purpose is not to show how bad another person is, but to help that person become better."
+    },
+    {
+      "id": "giving_advice_simple_38",
+      "type": "mainText",
+      "text": "If, after receiving advice, a person becomes closer to Allah, then the advice has been given correctly."
+    },
+    {
+      "id": "giving_advice_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "giving_advice_life_examples",
+      "type": "list",
+      "items": [
+        "If he wants to heal his patient, he does not laugh at the patient's illness or announce it to everyone.",
+        "Instead, he calmly explains the problem, recommends the treatment, and supports the patient throughout the recovery process.",
+        "Its purpose is not to show how bad another person is, but to help that person become better."
+      ]
+    },
+    {
+      "id": "giving_advice_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "giving_advice_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"I'm harsh because I want what's best for them.\" Good intentions do not justify harshness. Gentleness opens hearts to advice far more effectively than harsh words."
+    },
+    {
+      "id": "giving_advice_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"It's better to correct someone in front of others so they'll feel ashamed and change.\" Public criticism often produces pride, resentment, and resistance rather than positive change. Whenever possible, advice should be given privately."
+    },
+    {
+      "id": "giving_advice_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"The important thing is simply to point out the mistake.\" It is not enough merely to identify the mistake. Beneficial advice also helps the person understand how to correct it."
+    },
+    {
+      "id": "giving_advice_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"If they don't accept my advice, then it was useless.\" A believer's duty is to offer sincere and beneficial advice. Whether it is accepted is ultimately in the Hands of Allah."
+    },
+    {
+      "id": "giving_advice_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "giving_advice_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I give advice for the sake of Allah or simply to prove that I am right?",
+        "Do I choose the appropriate time and place before giving advice?",
+        "Do my words preserve the other person's dignity?",
+        "Do I speak with gentleness and respect?",
+        "After my advice, is it easier or harder for the person to improve?"
+      ]
+    },
+    {
+      "id": "giving_advice_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "giving_advice_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Whenever you feel the need to advise someone, first ask yourself: \"Do I truly want to help this person, or do I simply want to point out their mistake?\"",
+        "Try to give at least one piece of advice privately, calmly, and respectfully, without damaging the person's dignity.",
+        "Every evening, record in the app one occasion when you were able to give advice with sincerity, wisdom, and gentleness—or when you wisely refrained from unnecessary criticism."
+      ]
+    },
+    {
+      "id": "giving_advice_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "giving_advice_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Giving advice means sincerely wishing good for another person and helping them move closer to the truth.",
+        "Islam teaches believers to advise with wisdom, gentleness, and respect—not with harshness or arrogance.",
+        "Good advice protects a person's dignity, while bad advice may close that person's heart even to the truth.",
+        "A believer chooses the right time, place, and words so that advice will bring the greatest benefit.",
+        "The Messenger of Allah ﷺ was the perfect example of giving advice with mercy, patience, and sincerity.",
+        "The more a person purifies his intention for the sake of Allah, practices gentleness, respects the dignity of others, and sincerely desires their improvement, the more beneficial his words become, the stronger brotherhood grows, and the closer he comes to the mercy and pleasure of his Lord."
+      ]
+    }
+  ]
+}

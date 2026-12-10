@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_internet_time",
+  "title": "Internet va vaqtni yo‘qotish",
+  "subtitle": "Internetga bo‘lgan munosabat vaqtga, qalbga, ilmga, oilaga, ishga va ibodatga ta’sir qiladi. To‘g‘ri raqamli odatlar insonning e’tiborini haqiqatan muhim narsalarga qaratishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_internet_time_1",
+      "type": "section",
+      "title": "Internet va vaqtni yo‘qotish"
+    },
+    {
+      "id": "life_internet_time_2",
+      "type": "mainText",
+      "text": "Internet o‘qish, ishlash, yaqinlar bilan aloqada bo‘lish, foydali bilim olish va yaxshilikni yoyishga yordam beradi. Ammo maqsadsiz lenta aylantirish, tinimsiz bildirishnomalar, telefonga qaramlik, harom kontent va cheksiz ko‘ngilochar mashg‘ulotlar sezdirmasdan umrning ko‘p soatlarini olib qo‘yishi, ibodatni susaytirishi va mas’uliyatlarni bajarishga xalaqit berishi mumkin."
+    },
+    {
+      "id": "life_internet_time_3",
+      "type": "mainText",
+      "text": "Yechim texnologiyalardan butunlay voz kechishda emas, balki internetdan oqilona foydalanishdadir: foydalisini tanlash, foydasizini cheklash va raqamli odatlar hayotingizni boshqarishiga yo‘l qo‘ymaslik."
+    },
+    {
+      "id": "life_internet_time_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_internet_time_5",
+      "type": "introduction",
+      "text": "Internetga bo‘lgan munosabat vaqtga, qalbga, ilmga, oilaga, ishga va ibodatga ta’sir qiladi. To‘g‘ri raqamli odatlar insonning e’tiborini haqiqatan muhim narsalarga qaratishga yordam beradi."
+    },
+    {
+      "id": "life_internet_time_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_internet_time_7",
+      "type": "mainText",
+      "text": "Mo‘min texnologiyalardan foyda keltiruvchi vosita sifatida foydalanadi va ularning o‘zini Allohdan, mas’uliyatlaridan hamda yaxshi amallardan chalg‘itishiga yo‘l qo‘ymaydi."
+    },
+    {
+      "id": "life_internet_time_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_internet_time_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Asrga qasam! Albatta, inson ziyon ichradir. Magar imon keltirganlar, solih amallar qilganlar, bir-birlariga haqiqatni tavsiya etganlar va bir-birlariga sabrni tavsiya etganlar bundan mustasnodir.»\n«Al-Asr» surasi, 103:1–3.",
+      "_closed": true
+    },
+    {
+      "id": "life_internet_time_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Bas, bo‘shaganingdan so‘ng yana mehnat qil.»\n«Ash-Sharh» surasi, 94:7.",
+      "_closed": true
+    },
+    {
+      "id": "life_internet_time_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Albatta, quloq, ko‘z va qalb — bularning barchasi haqida so‘raladi.»\n«Al-Isro» surasi, 17:36.",
+      "_closed": true
+    },
+    {
+      "id": "life_internet_time_12",
+      "type": "mainText",
+      "text": "Bu oyatlar vaqtning qadrini, insonning o‘z amallari uchun mas’ul ekanini va o‘z imkoniyatlarini yaxshilik yo‘lida ishlatishi zarurligini eslatadi."
+    },
+    {
+      "id": "life_internet_time_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_internet_time_14",
+      "type": "hadithEvidence",
+      "text": "Ibn Abbos رضي الله عنهما rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Ikki ne’mat borki, ko‘p odamlar ular borasida ziyon ko‘radilar: sog‘lik va bo‘sh vaqt.»\nSahih al-Buxoriy (6412).",
+      "_closed": true
+    },
+    {
+      "id": "life_internet_time_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Senga foyda keltiradigan narsaga intil, Allohdan yordam so‘ra va ojizlik ko‘rsatma.»\nSahih Muslim (2664).",
+      "_closed": true
+    },
+    {
+      "id": "life_internet_time_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_internet_time_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari vaqtning qadriga yetganlar, foydali ishlarga shoshilganlar va ularni ibodat hamda mas’uliyatlarni bajarishdan chalg‘itadigan narsalardan yiroq bo‘lganlar. Ular har bir imkoniyatdan foyda bilan foydalanish kerakligini yaxshi tushunganlar."
+    },
+    {
+      "id": "life_internet_time_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_internet_time_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy «Senga foyda keltiradigan narsaga intil» hadisini sharhlar ekan, foydali ishlarda g‘ayrat ko‘rsatish va beparvolikdan saqlanish zarurligini tushuntirgan. Ibn Hajar al-Asqaloniy sog‘lik va bo‘sh vaqt haqidagi hadisni sharhlar ekan, ko‘p odamlar bu ne’matlarning qadriga ularni yo‘qotganlaridan keyingina yetishini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 2664-raqamli hadis sharhi; «Fath al-Bari», 6412-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_internet_time_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_internet_time_21",
+      "type": "mainText",
+      "text": "Internetning o‘zi na yaxshilik, na yomonlikdir. Hammasi inson undan qanday foydalanishiga bog‘liq. Foydali bilim, ish, qarindoshlar bilan aloqa va Islomni o‘rganish katta ne’mat bo‘lishi mumkin. Ammo maqsadsiz foydalanish, qaramlik, harom kontentni tomosha qilish hamda namozga, oilaga yoki ishga beparvo bo‘lish zarar keltiradi. Oqilona raqamli chegaralar muvozanatni saqlashga yordam beradi: keraksiz bildirishnomalarni o‘chirish, foydasiz lentaga sarflanadigan vaqtni cheklash, namoz, oila bilan muloqot, o‘qish va ish vaqtida telefonni chetga qo‘yish."
+    },
+    {
+      "id": "life_internet_time_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_internet_time_23",
+      "type": "mainText",
+      "text": "Inson internetdan Qur’onni o‘rganish va ish uchun foydalanadi, ammo kechqurun ijtimoiy tarmoqlarga ajratilgan vaqtni cheklaydi. Ota-onalar oilaviy kechki ovqat paytida telefonlardan foydalanmaslikka kelishib oladilar. Talaba imtihonga tayyorgarlik vaqtida diqqatini jamlash uchun bildirishnomalarni o‘chiradi."
+    },
+    {
+      "id": "life_internet_time_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_internet_time_25",
+      "type": "commonMistake",
+      "text": "Lentani maqsadsiz cheksiz aylantirish."
+    },
+    {
+      "id": "life_internet_time_26",
+      "type": "commonMistake",
+      "text": "Telefon sababli namozga, oilaga yoki ishga beparvo bo‘lish."
+    },
+    {
+      "id": "life_internet_time_27",
+      "type": "commonMistake",
+      "text": "Harom kontentni tomosha qilish."
+    },
+    {
+      "id": "life_internet_time_28",
+      "type": "commonMistake",
+      "text": "Texnologiyalardan butunlay voz kechish yagona yechim deb hisoblash."
+    },
+    {
+      "id": "life_internet_time_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_internet_time_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_internet_time_31",
+      "type": "section",
+      "title": "Internetdan foyda uchun foydalanayapmanmi yoki ko‘proq odat bo‘yicha foydalanayapmanmi?"
+    },
+    {
+      "id": "life_internet_time_32",
+      "type": "section",
+      "title": "Telefon ibodatim va mas’uliyatlarimga xalaqit beryaptimi?"
+    },
+    {
+      "id": "life_internet_time_33",
+      "type": "section",
+      "title": "Raqamli vaqtim uchun oqilona cheklovlarim bormi?"
+    },
+    {
+      "id": "life_internet_time_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_internet_time_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Ijtimoiy tarmoqlar uchun aniq vaqt belgilang.",
+        "Namoz, oila bilan muloqot va muhim ishlar vaqtida telefonni chetga qo‘ying.",
+        "Foydasiz manba o‘rniga hech bo‘lmaganda bitta foydali ta’limiy yoki islomiy manbaga obuna bo‘ling.",
+        "Kun oxirida internet sizga haqiqatan qancha foyda keltirganini baholang."
+      ]
+    },
+    {
+      "id": "life_internet_time_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_internet_time_37",
+      "type": "mainText",
+      "text": "Internet — agar inson uni boshqarsa, o‘zi uning asiriga aylanib qolmasa, juda foydali vositadir. Mo‘min vaqtini asraydi, haromdan yiroq bo‘ladi, oqilona raqamli chegaralarni belgilaydi va zamonaviy texnologiyalardan Allohga ibodat qilish, ilm olish, mehnat qilish hamda boshqa foydali ishlar uchun foydalanadi."
+    }
+  ]
+}

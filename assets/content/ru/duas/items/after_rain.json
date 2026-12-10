@@ -1,0 +1,14 @@
+{
+  "id": "after_rain",
+  "status": "available",
+  "source": "Хадис, аль-Бухари и Муслим",
+  "notes": "Произносится после выпадения дождя в знак признания милости Аллаха.",
+  "entries": [
+    {
+      "arabic": "مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ",
+      "transliteration": "Mutirna bifadlillahi wa rahmatih.",
+      "translation": "Дождь был ниспослан нам по милости и милосердию Аллаха."
+    }
+  ],
+  "repeat": 1
+}

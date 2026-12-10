@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_khushu",
+  "title": "Khushu in Salah",
+  "subtitle": "Khushu is humble presence of heart expressed through attention, calmness, and reverence before Allah. The Qur’an calls believers who are humble in prayer successful (Al-Mu’minun 23:1–2).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_khushu_1",
+      "type": "introduction",
+      "text": "Khushu is humble presence of heart expressed through attention, calmness, and reverence before Allah. The Qur’an calls believers who are humble in prayer successful (Al-Mu’minun 23:1–2)."
+    },
+    {
+      "id": "worship_khushu_2",
+      "type": "mainText",
+      "text": "Khushu is not the total absence of every passing thought. Return attention without panic, learn the meanings recited, and reduce distractions. Do not repeat a prayer merely because the feeling seemed imperfect when no legal basis exists."
+    }
+  ]
+}

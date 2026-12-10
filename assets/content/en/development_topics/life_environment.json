@@ -1,0 +1,231 @@
+{
+  "lessonId": "topic_life_environment",
+  "title": "Caring for the Environment",
+  "subtitle": "Caring for the environment nurtures responsibility, gratitude to Allah for His blessings, respect for people, and a desire to preserve order and cleanliness.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_environment_1",
+      "type": "section",
+      "title": "Caring for the Environment"
+    },
+    {
+      "id": "life_environment_2",
+      "type": "mainText",
+      "text": "Some people believe that caring for the environment has nothing to do with religion. Others speak about nature, yet they themselves waste resources, pollute the environment, or treat animals cruelly. Islam teaches that human beings are Allah's vicegerents on earth and therefore must use its blessings responsibly without causing harm."
+    },
+    {
+      "id": "life_environment_3",
+      "type": "mainText",
+      "text": "The solution is to treat water, animals, plants, and public resources with care, avoid wastefulness, maintain cleanliness, and refrain from harming others."
+    },
+    {
+      "id": "life_environment_4",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_environment_5",
+      "type": "introduction",
+      "text": "Caring for the environment nurtures responsibility, gratitude to Allah for His blessings, respect for people, and a desire to preserve order and cleanliness."
+    },
+    {
+      "id": "life_environment_6",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_environment_7",
+      "type": "mainText",
+      "text": "A believer uses Allah's blessings wisely, avoids wastefulness and harm, and strives to preserve the environment in a worthy condition."
+    },
+    {
+      "id": "life_environment_8",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_environment_9",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"And when your Lord said to the angels: 'Indeed, I will place upon the earth a vicegerent.'\"\nSurah Al-Baqarah, 2:30.",
+      "_closed": true
+    },
+    {
+      "id": "life_environment_10",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...Eat of its fruit when it ripens, give its due on the day of harvest, but do not be wasteful. Indeed, He does not love those who are wasteful.\"\nSurah Al-An'am, 6:141.",
+      "_closed": true
+    },
+    {
+      "id": "life_environment_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"...And do not spread corruption on the earth after it has been set right.\"\nSurah Al-A'raf, 7:56.",
+      "_closed": true
+    },
+    {
+      "id": "life_environment_12",
+      "type": "mainText",
+      "text": "These verses remind us of humanity's responsibility, prohibit wastefulness, and call us to refrain from spreading corruption and harm."
+    },
+    {
+      "id": "life_environment_13",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_environment_14",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Anas ibn Malik رضي الله عنه that the Messenger of Allah ﷺ said:\n\"If a Muslim plants a tree or sows seeds, and a person, a bird, or an animal eats from it, it is counted as charity for him.\"\nSahih al-Bukhari (2320); Sahih Muslim (1553).",
+      "_closed": true
+    },
+    {
+      "id": "life_environment_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Ibn Umar رضي الله عنهما that the Messenger of Allah ﷺ said:\n\"A woman was punished because of a cat that she confined until it died...\"\nSahih al-Bukhari (3318); Sahih Muslim (2242).",
+      "_closed": true
+    },
+    {
+      "id": "life_environment_16",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_environment_17",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that property, land, water, and animals are trusts from Allah. They strove not to cause harm without justification, treated what they used with care, and regarded kindness to Allah's creation as part of righteousness."
+    },
+    {
+      "id": "life_environment_18",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_environment_19",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadiths about mercy toward animals, explained that the prohibition of cruelty applies to all animals unless there is a lawful justification. Ibn Hajar al-Asqalani noted that planting trees and benefiting both people and animals are among the good deeds whose reward continues over time. See: Sharh Sahih Muslim, commentary on Hadith no. 2242; Fath al-Bari, commentary on Hadith no. 2320."
+    },
+    {
+      "id": "life_environment_20",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_environment_21",
+      "type": "mainText",
+      "text": "Caring for the environment begins with simple actions: not wasting water unnecessarily, not polluting public places, treating plants with care, treating animals humanely, using public resources responsibly, and not damaging property that others use."
+    },
+    {
+      "id": "life_environment_22",
+      "type": "section",
+      "title": "Examples from everyday life"
+    },
+    {
+      "id": "life_environment_23",
+      "type": "mainText",
+      "text": "A person turns off the water after using it and avoids unnecessary waste. A family cleans up their litter after spending time outdoors. A pet owner provides proper care for their animal. Residents of a building treat shared property with care and help keep the courtyard clean."
+    },
+    {
+      "id": "life_environment_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_environment_25",
+      "type": "commonMistake",
+      "text": "Believing that caring for the environment is unrelated to Islamic character."
+    },
+    {
+      "id": "life_environment_26",
+      "type": "commonMistake",
+      "text": "Wasting water and other resources."
+    },
+    {
+      "id": "life_environment_27",
+      "type": "commonMistake",
+      "text": "Treating animals cruelly or showing indifference toward them."
+    },
+    {
+      "id": "life_environment_28",
+      "type": "commonMistake",
+      "text": "Damaging public property or leaving litter behind."
+    },
+    {
+      "id": "life_environment_29",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_environment_30",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I treat water and other resources with care?",
+        "Do I avoid harming animals, plants, and public property?",
+        "Do I leave places clean after I have been there?"
+      ]
+    },
+    {
+      "id": "life_environment_31",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_environment_32",
+      "type": "mainText",
+      "text": "✔ Use water sparingly in your daily life."
+    },
+    {
+      "id": "life_environment_33",
+      "type": "mainText",
+      "text": "✔ Remove litter from a place used by other people."
+    },
+    {
+      "id": "life_environment_34",
+      "type": "mainText",
+      "text": "✔ Care for an animal or plant something, if possible."
+    },
+    {
+      "id": "life_environment_35",
+      "type": "mainText",
+      "text": "✔ Examine whether you have any habits that lead to wastefulness or damage to shared property."
+    },
+    {
+      "id": "life_environment_36",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_environment_37",
+      "type": "mainText",
+      "text": "Islam cultivates a responsible attitude toward the environment. A believer remembers that the blessings of the earth have been entrusted to them by Allah, avoids wastefulness and causing harm, treats water, animals, plants, and public resources with care, and strives to benefit people while looking after the world around them."
+    }
+  ]
+}

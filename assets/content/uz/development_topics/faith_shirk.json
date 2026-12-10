@@ -1,0 +1,1240 @@
+{
+  "lessonId": "topic_faith_shirk",
+  "title": "Shirk nima va u nega xavfli?",
+  "subtitle": "Allohning bandalari ustidagi eng buyuk haqqi — ular faqat Uning O‘zigagina ibodat qilishlari va ibodatda Unga hech kimni sherik qilmasliklaridir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-19"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Luqman 31:13; An-Nisa 4:48; Az-Zumar 39:65",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 4477; Muslim 86; Muslim 2985",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_shirk_1",
+      "type": "section",
+      "title": "Shirk: u nima va nima uchun xavfli?"
+    },
+    {
+      "id": "faith_shirk_2",
+      "type": "section",
+      "title": "Kirish"
+    },
+    {
+      "id": "faith_shirk_3",
+      "type": "introduction",
+      "text": "Allohning bandalari ustidagi eng buyuk haqqi — ular faqat Uning O‘zigagina ibodat qilishlari va ibodatda Unga hech kimni sherik qilmasliklaridir."
+    },
+    {
+      "id": "faith_shirk_4",
+      "type": "introduction",
+      "text": "Faqat Alloh insonni yaratgan."
+    },
+    {
+      "id": "faith_shirk_5",
+      "type": "introduction",
+      "text": "Faqat U hayot beradi va o‘ldiradi."
+    },
+    {
+      "id": "faith_shirk_6",
+      "type": "introduction",
+      "text": "Faqat U butun borliqni boshqaradi."
+    },
+    {
+      "id": "faith_shirk_7",
+      "type": "introduction",
+      "text": "Faqat U rizq beradi, shifo ato etadi, duolarni ijobat qiladi va barcha maxluqlarning taqdirini boshqaradi."
+    },
+    {
+      "id": "faith_shirk_8",
+      "type": "introduction",
+      "text": "Shuning uchun faqat Allohgina ibodatga loyiqdir."
+    },
+    {
+      "id": "faith_shirk_9",
+      "type": "introduction",
+      "text": "Namoz, duo, umid, qo‘rquv, tavakkul, qurbonlik, nazr va boshqa ibodat turlari faqat Unga bag‘ishlanishi kerak."
+    },
+    {
+      "id": "faith_shirk_10",
+      "type": "introduction",
+      "text": "Shirk — Allohning O‘zigagina xos bo‘lgan narsalarda kimnidir yoki nimanidir Unga sherik qilishdir."
+    },
+    {
+      "id": "faith_shirk_11",
+      "type": "introduction",
+      "text": "Shirk inson biror odamga, farishtaga, payg‘ambarga, solih kishiga, ruhga, buyumga yoki boshqa bir maxluqqa faqat Allohga xos bo‘lgan sifat yoki qudratni nisbat berganida yoxud faqat Allohga bag‘ishlanishi lozim bo‘lgan ibodatni biror maxluqqa yo‘naltirganida yuzaga keladi."
+    },
+    {
+      "id": "faith_shirk_12",
+      "type": "introduction",
+      "text": "Shirk tavhidning teskarisidir."
+    },
+    {
+      "id": "faith_shirk_13",
+      "type": "introduction",
+      "text": "Tavhid qalbni maxluqlarga qaramlikdan poklab, uni Allohga bog‘laydi."
+    },
+    {
+      "id": "faith_shirk_14",
+      "type": "introduction",
+      "text": "Shirk esa ibodatning bir qismini Allohdan boshqaga yo‘naltirib, inson yaratilishining asosiy maqsadini buzadi."
+    },
+    {
+      "id": "faith_shirk_15",
+      "type": "introduction",
+      "text": "Biroq shirk masalasini o‘rganish ilm, ehtiyotkorlik va adolatni talab qiladi."
+    },
+    {
+      "id": "faith_shirk_16",
+      "type": "introduction",
+      "text": "Har qanday xato shirk emas."
+    },
+    {
+      "id": "faith_shirk_17",
+      "type": "introduction",
+      "text": "Har qanday harom amal insonni Islomdan chiqarmaydi."
+    },
+    {
+      "id": "faith_shirk_18",
+      "type": "introduction",
+      "text": "Noto‘g‘ri so‘z aytgan har bir kishi o‘z-o‘zidan mushrik bo‘lib qolmaydi."
+    },
+    {
+      "id": "faith_shirk_19",
+      "type": "introduction",
+      "text": "Muayyan bir inson haqida hukm chiqarishda uning niyati, ilmi, tushunchasi, holati va unga dalil tushuntirilgan yoki tushuntirilmaganini e’tiborga olish kerak."
+    },
+    {
+      "id": "faith_shirk_20",
+      "type": "introduction",
+      "text": "Shuning uchun musulmon shirkni, avvalo, o‘z iymonini himoya qilish, ibodatini to‘g‘rilash va xavfli amallardan saqlanish uchun o‘rganishi lozim, boshqalarni shoshilib shirkda ayblash uchun emas."
+    },
+    {
+      "id": "faith_shirk_21",
+      "type": "lessonObjective",
+      "title": "Bu mavzuni o‘rganganingizdan so‘ng quyidagilarni tushunasiz:",
+      "items": [
+        "shirk nimani anglatishini;",
+        "nima uchun u eng ulkan gunoh ekanini;",
+        "katta shirk kichik shirkdan nimasi bilan farq qilishini;",
+        "nima uchun hatto yaxshi amallar ham faqat Allohning roziligi uchun bajarilishi kerakligini;",
+        "qalbni odamlarning maqtoviga intilishdan qanday asrashni;",
+        "nima uchun muayyan bir musulmonni shoshilib shirkda ayblash mumkin emasligini."
+      ]
+    },
+    {
+      "id": "faith_shirk_22",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_shirk_23",
+      "type": "mainText",
+      "text": "Shirk katta va kichik bo‘ladi."
+    },
+    {
+      "id": "faith_shirk_24",
+      "type": "mainText",
+      "text": "Katta shirk — faqat Allohga tegishli bo‘lgan ibodatni Allohdan boshqaga bag‘ishlashdir."
+    },
+    {
+      "id": "faith_shirk_25",
+      "type": "mainText",
+      "text": "Masalan, inson Allohdan boshqaga mustaqil g‘aybiy qudrat egasi sifatida duo qilsa, biror mavjudotga iloh sifatida qurbonlik qilsa, maxluqqa ibodat qilsa yoki kimdir Alloh bilan bir qatorda olamni mustaqil ravishda boshqaradi deb e’tiqod qilsa."
+    },
+    {
+      "id": "faith_shirk_26",
+      "type": "mainText",
+      "text": "Katta shirk tavhidning asosini buzadi."
+    },
+    {
+      "id": "faith_shirk_27",
+      "type": "mainText",
+      "text": "Agar inson uni ma’nosini tushungan holda ongli ravishda sodir etsa va tavba qilmasdan vafot etsa, bunday gunoh kechirilmaydi."
+    },
+    {
+      "id": "faith_shirk_28",
+      "type": "mainText",
+      "text": "Ammo bu umumiy hukm oddiy insonga har bir muayyan musulmon haqida mustaqil ravishda yakuniy hukm chiqarish huquqini bermaydi."
+    },
+    {
+      "id": "faith_shirk_29",
+      "type": "mainText",
+      "text": "Aqida yoki amalning o‘ziga hukm berish bilan muayyan bir inson haqida hukm chiqarish o‘rtasida farq bor."
+    },
+    {
+      "id": "faith_shirk_30",
+      "type": "mainText",
+      "text": "Muayyan inson o‘z so‘zining ma’nosini tushunmagan, xato qilgan, noto‘g‘ri ta’lim ta’sirida qolgan yoki shar’iy hukmni bilmagan bo‘lishi mumkin."
+    },
+    {
+      "id": "faith_shirk_31",
+      "type": "mainText",
+      "text": "Shuning uchun bunday masalalarda bilimli va ishonchli ulamolarga murojaat qilish lozim."
+    },
+    {
+      "id": "faith_shirk_32",
+      "type": "mainText",
+      "text": "Kichik shirk — Qur’on yoki Sunnatda shirk deb atalgan, ammo katta shirk darajasiga yetmaydigan so‘z va amallardir."
+    },
+    {
+      "id": "faith_shirk_33",
+      "type": "mainText",
+      "text": "U insonni Islomdan chiqarmaydi, biroq og‘ir gunoh bo‘lib, ixlos va tavhidga jiddiy zarar yetkazadi."
+    },
+    {
+      "id": "faith_shirk_34",
+      "type": "mainText",
+      "text": "Kichik shirkning eng mashhur ko‘rinishlaridan biri riyodir."
+    },
+    {
+      "id": "faith_shirk_35",
+      "type": "mainText",
+      "text": "Masalan, inson namozni Alloh uchun boshlaydi, keyin esa odamlar uning taqvodorligini maqtashlari uchun namozini ataylab yanada chiroyli qiladi."
+    },
+    {
+      "id": "faith_shirk_36",
+      "type": "mainText",
+      "text": "Yoki sadaqani Allohning roziligi uchun emas, balki shuhrat va hurmat qozonish uchun beradi."
+    },
+    {
+      "id": "faith_shirk_37",
+      "type": "mainText",
+      "text": "Tashqi tomondan amal yaxshi ko‘rinishi mumkin, ammo uning qiymati niyat bilan belgilanadi."
+    },
+    {
+      "id": "faith_shirk_38",
+      "type": "mainText",
+      "text": "Quyidagi farqni aniq tushunish kerak:"
+    },
+    {
+      "id": "faith_shirk_39",
+      "type": "mainText",
+      "text": "katta shirk iymonning asosini buzadi;"
+    },
+    {
+      "id": "faith_shirk_40",
+      "type": "mainText",
+      "text": "kichik shirk insonni Islomdan chiqarmaydi, ammo uning ixlosiga zarar yetkazadi, muayyan amalning savobini kamaytirishi yoki butunlay yo‘q qilishi hamda yanada og‘irroq adashishlarga eltuvchi yo‘lga aylanishi mumkin."
+    },
+    {
+      "id": "faith_shirk_41",
+      "type": "mainText",
+      "text": "Shuning uchun musulmon kichik shirkka beparvo qaramasligi kerak."
+    },
+    {
+      "id": "faith_shirk_42",
+      "type": "mainText",
+      "text": "U ibodatining nafaqat tashqi ko‘rinishini, balki qalbining ichki holatini ham asrashi lozim."
+    },
+    {
+      "id": "faith_shirk_43",
+      "type": "section",
+      "title": "Qur’on nima deydi?"
+    },
+    {
+      "id": "faith_shirk_44",
+      "type": "quranEvidence",
+      "text": "Alloh taolo Luqmonning o‘g‘liga bergan nasihatini bayon qiladi:\n«Luqmon o‘g‘liga nasihat qilib: “Ey o‘g‘lim! Allohga shirk keltirma. Albatta, shirk ulkan zulmdir”, degan edi».\n«Luqmon» surasi, 13-oyat."
+    },
+    {
+      "id": "faith_shirk_45",
+      "type": "mainText",
+      "text": "Bu oyatdan nimani tushunamiz?"
+    },
+    {
+      "id": "faith_shirk_46",
+      "type": "mainText",
+      "text": "Luqmon nasihatini o‘g‘lini shirkdan qaytarish bilan boshlagan."
+    },
+    {
+      "id": "faith_shirk_47",
+      "type": "mainText",
+      "text": "Bu tavhidni asrash barcha axloqiy va hayotiy nasihatlardan muhimroq ekanini ko‘rsatadi."
+    },
+    {
+      "id": "faith_shirk_48",
+      "type": "mainText",
+      "text": "Bu oyatda shirk ulkan zulm deb atalgan."
+    },
+    {
+      "id": "faith_shirk_49",
+      "type": "mainText",
+      "text": "Zulm — biror kishining haqqini boshqasiga berishdir."
+    },
+    {
+      "id": "faith_shirk_50",
+      "type": "mainText",
+      "text": "Ibodat faqat Allohning haqqidir."
+    },
+    {
+      "id": "faith_shirk_51",
+      "type": "mainText",
+      "text": "U insonni yaratdi, unga tana, aql, eshitish, ko‘rish, rizq va behisob ne’matlar ato etdi."
+    },
+    {
+      "id": "faith_shirk_52",
+      "type": "mainText",
+      "text": "Shuning uchun ibodatni Allohdan boshqaga bag‘ishlash eng katta zulmdir."
+    },
+    {
+      "id": "faith_shirk_53",
+      "type": "mainText",
+      "text": "Shirk insonning o‘ziga nisbatan ham zulmdir."
+    },
+    {
+      "id": "faith_shirk_54",
+      "type": "mainText",
+      "text": "Chunki inson qalbini faqat Allohga bog‘lashi kerak bo‘lgan holda uni maxluqlarga bog‘lab qo‘yadi."
+    },
+    {
+      "id": "faith_shirk_55",
+      "type": "mainText",
+      "text": "U ulardan faqat Allohdan qo‘rqishi kerak bo‘lgan darajada qo‘rqadi."
+    },
+    {
+      "id": "faith_shirk_56",
+      "type": "mainText",
+      "text": "Ulardan faqat Allohdan umid qilishi kerak bo‘lgan darajada umid qiladi."
+    },
+    {
+      "id": "faith_shirk_57",
+      "type": "mainText",
+      "text": "Ularga faqat Parvardigoriga murojaat qilishi kerak bo‘lgan narsalar bilan murojaat qiladi."
+    },
+    {
+      "id": "faith_shirk_58",
+      "type": "mainText",
+      "text": "Shuning uchun tavhid qalbni ozod qiladi, shirk esa uni qullikka soladi."
+    },
+    {
+      "id": "faith_shirk_59",
+      "type": "mainText",
+      "text": "Bu oyat farzandlarni qanday tarbiyalash kerakligini ham ko‘rsatadi."
+    },
+    {
+      "id": "faith_shirk_60",
+      "type": "mainText",
+      "text": "Ota-onalar ularga faqat odobni emas, balki avvalo Alloh kim ekanini, nima uchun faqat U ibodatga loyiq ekanini va nima uchun Unga shirk keltirish mumkin emasligini tushuntirishlari lozim."
+    },
+    {
+      "id": "faith_shirk_61",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n«Albatta, Alloh O‘ziga shirk keltirilishini kechirmaydi. Bundan boshqa gunohlarni esa O‘zi xohlagan kishiga kechiradi. Kim Allohga shirk keltirsa, u ulkan gunohni to‘qigan bo‘ladi.»\n«Niso» surasi, 48-oyat."
+    },
+    {
+      "id": "faith_shirk_62",
+      "type": "mainText",
+      "text": "Bu oyatdan nimani tushunamiz?"
+    },
+    {
+      "id": "faith_shirk_63",
+      "type": "mainText",
+      "text": "Bu oyat katta shirkning alohida xavfini bayon qiladi."
+    },
+    {
+      "id": "faith_shirk_64",
+      "type": "mainText",
+      "text": "Agar inson gunohlar qilgan bo‘lsa-yu, ammo katta shirk qilmagan holda musulmon bo‘lib vafot etsa, uning ishi Allohning irodasiga havola qilinadi."
+    },
+    {
+      "id": "faith_shirk_65",
+      "type": "mainText",
+      "text": "Alloh O‘z rahmati bilan uni kechirishi mumkin."
+    },
+    {
+      "id": "faith_shirk_66",
+      "type": "mainText",
+      "text": "Yoki O‘z adolati bilan uni jazolashi mumkin."
+    },
+    {
+      "id": "faith_shirk_67",
+      "type": "mainText",
+      "text": "Ammo katta shirk ustida tavba qilmasdan vafot etgan inson kechirilmaydi."
+    },
+    {
+      "id": "faith_shirk_68",
+      "type": "mainText",
+      "text": "Shu bilan birga, inson tirik ekan, tavba eshigi ochiqdir."
+    },
+    {
+      "id": "faith_shirk_69",
+      "type": "mainText",
+      "text": "Qanchalik og‘ir gunoh qilgan bo‘lmasin, agar chin ixlos bilan tavba qilsa, Alloh uni kechirishi mumkin."
+    },
+    {
+      "id": "faith_shirk_70",
+      "type": "mainText",
+      "text": "Buning uchun u shirkni tark etishi, tavhidga qaytishi, qilgan ishidan chin dildan pushaymon bo‘lishi va unga boshqa qaytmaslikka qat’iy ahd qilishi kerak."
+    },
+    {
+      "id": "faith_shirk_71",
+      "type": "mainText",
+      "text": "Shunday ekan, bu oyat insonni noumidlikka chaqirmaydi."
+    },
+    {
+      "id": "faith_shirk_72",
+      "type": "mainText",
+      "text": "U bir vaqtning o‘zida ham ogohlantiradi, ham umid beradi."
+    },
+    {
+      "id": "faith_shirk_73",
+      "type": "mainText",
+      "text": "Ogohlantirishi shundaki, shirkni oddiy gunoh deb bilish va tavbani kechiktirish mumkin emas."
+    },
+    {
+      "id": "faith_shirk_74",
+      "type": "mainText",
+      "text": "Umid esa shundaki, o‘lim kelguniga qadar Allohga qaytish yo‘li ochiqdir."
+    },
+    {
+      "id": "faith_shirk_75",
+      "type": "mainText",
+      "text": "Bu oyat yana katta shirkni boshqa gunohlar bilan aralashtirmaslikni ham o‘rgatadi."
+    },
+    {
+      "id": "faith_shirk_76",
+      "type": "mainText",
+      "text": "Yolg‘on, o‘g‘rilik, zino, harom yeyish va boshqa katta gunohlar nihoyatda xavfli."
+    },
+    {
+      "id": "faith_shirk_77",
+      "type": "mainText",
+      "text": "Ammo ular o‘z-o‘zidan katta shirk bilan teng emas va insonni Islomdan chiqarmaydi."
+    },
+    {
+      "id": "faith_shirk_78",
+      "type": "mainText",
+      "text": "Har bir gunoh din ichidagi haqiqiy o‘rniga qarab baholanishi lozim."
+    },
+    {
+      "id": "faith_shirk_79",
+      "type": "quranEvidence",
+      "text": "Alloh taolo Rasululloh ﷺ ga marhamat qiladi:\n«Senga ham, sendan avvalgilarga ham vahiy qilingan: “Agar shirk keltirsang, albatta, amallaring behuda ketadi va albatta, ziyon ko‘rguvchilardan bo‘lasan”.»\n«Zumar» surasi, 65-oyat."
+    },
+    {
+      "id": "faith_shirk_80",
+      "type": "mainText",
+      "text": "Bu oyatdan nimani tushunamiz?"
+    },
+    {
+      "id": "faith_shirk_81",
+      "type": "mainText",
+      "text": "Payg‘ambarlar Alloh tomonidan shirkdan asralganlar."
+    },
+    {
+      "id": "faith_shirk_82",
+      "type": "mainText",
+      "text": "Ammo bu qat’iy ogohlantirish ularning butun ummatiga shirk naqadar dahshatli gunoh ekanini ko‘rsatadi."
+    },
+    {
+      "id": "faith_shirk_83",
+      "type": "mainText",
+      "text": "Agar Rasululloh ﷺ ga ham shunday ogohlantirish berilgan bo‘lsa, demak, boshqa hech kim o‘zini mutlaqo xavfsiz deb hisoblamasligi kerak."
+    },
+    {
+      "id": "faith_shirk_84",
+      "type": "mainText",
+      "text": "Katta shirk, agar inson tavba qilmasdan shu holatda vafot etsa, uning barcha yaxshi amallarini yo‘qqa chiqaradi."
+    },
+    {
+      "id": "faith_shirk_85",
+      "type": "mainText",
+      "text": "Namoz, ro‘za, sadaqa va boshqa yaxshi amallar ibodatning asosini buzgan va o‘limigacha tavhidga qaytmagan kishini qutqarmaydi."
+    },
+    {
+      "id": "faith_shirk_86",
+      "type": "mainText",
+      "text": "Bu bizga shuni o‘rgatadiki, ko‘p yaxshi amallar to‘g‘ri aqidasiz yetarli emas."
+    },
+    {
+      "id": "faith_shirk_87",
+      "type": "mainText",
+      "text": "Qanday qilib poydevorsiz uy tik turmasa, tavhid va ixlossiz ibodat ham qabul qilinmaydi."
+    },
+    {
+      "id": "faith_shirk_88",
+      "type": "mainText",
+      "text": "Bu oyat musulmon qalbida ehtiyotkorlikni ham tarbiyalaydi."
+    },
+    {
+      "id": "faith_shirk_89",
+      "type": "mainText",
+      "text": "Insonning o‘zini musulmon deb atashi bilangina kifoya emas."
+    },
+    {
+      "id": "faith_shirk_90",
+      "type": "mainText",
+      "text": "U dinini o‘rganishi, aqidasini asrashi, niyatini poklashi va Allohdan qalbini to‘g‘ri yo‘lda sobit qilishini so‘rashi kerak."
+    },
+    {
+      "id": "faith_shirk_91",
+      "type": "mainText",
+      "text": "Shu bilan birga, shirkdan qo‘rqish insonni boshqalarga nisbatan gumonga olib bormasligi kerak."
+    },
+    {
+      "id": "faith_shirk_92",
+      "type": "mainText",
+      "text": "To‘g‘ri qo‘rquv insonni o‘zini isloh qilishga, dinini o‘rganishga hamda so‘zlari va amallarida ehtiyotkor bo‘lishga undaydi."
+    },
+    {
+      "id": "faith_shirk_93",
+      "type": "mainText",
+      "text": "Noto‘g‘ri qo‘rquv esa insonni boshqalarni ayblashga, adovatga va o‘zini xatosiz deb bilishga olib boradi."
+    },
+    {
+      "id": "faith_shirk_94",
+      "type": "section",
+      "title": "Rasululloh ﷺ nima deganlar?"
+    },
+    {
+      "id": "faith_shirk_95",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas’ud رضي الله عنه rivoyat qiladi:\n«Men: “Ey Rasululloh! Alloh huzurida eng katta gunoh qaysi?” deb so‘radim. U zot: “Seni yaratgan Allohga birovni tenglashtirishing”, dedilar.»\nBu hadisni Imom Buxoriy «Sahih», 4477-hadis, va Imom Muslim «Sahih», 86-hadis rivoyat qilganlar."
+    },
+    {
+      "id": "faith_shirk_96",
+      "type": "mainText",
+      "text": "Bu hadisdan nimani tushunamiz?"
+    },
+    {
+      "id": "faith_shirk_97",
+      "type": "mainText",
+      "text": "Rasululloh ﷺ shirkni eng ulkan gunoh deb bayon qildilar."
+    },
+    {
+      "id": "faith_shirk_98",
+      "type": "mainText",
+      "text": "Buning sababi ravshan."
+    },
+    {
+      "id": "faith_shirk_99",
+      "type": "mainText",
+      "text": "Faqat Alloh insonni yaratgan."
+    },
+    {
+      "id": "faith_shirk_100",
+      "type": "mainText",
+      "text": "Ammo ayrim kishilar Uning haqqining bir qismini maxluqlarga beradi."
+    },
+    {
+      "id": "faith_shirk_101",
+      "type": "mainText",
+      "text": "Barcha maxluqlar Allohga muhtojdir."
+    },
+    {
+      "id": "faith_shirk_102",
+      "type": "mainText",
+      "text": "Ular o‘zlarini yaratmagan."
+    },
+    {
+      "id": "faith_shirk_103",
+      "type": "mainText",
+      "text": "Hayot va o‘lim ustidan mustaqil hukmronlik qilmaydilar."
+    },
+    {
+      "id": "faith_shirk_104",
+      "type": "mainText",
+      "text": "Olamni o‘z irodalari bilan boshqarmaydilar."
+    },
+    {
+      "id": "faith_shirk_105",
+      "type": "mainText",
+      "text": "Shuning uchun ibodatda biror maxluqni Allohga tenglashtirish uni o‘zi loyiq bo‘lmagan maqomga qo‘yishdir."
+    },
+    {
+      "id": "faith_shirk_106",
+      "type": "mainText",
+      "text": "Bu hadis yana shuni ham ko‘rsatadiki, faqat Allohning mavjudligini tan olishning o‘zi haqiqiy tavhid uchun yetarli emas."
+    },
+    {
+      "id": "faith_shirk_107",
+      "type": "mainText",
+      "text": "Ko‘plab odamlar Allohni Yaratuvchi deb tan oladilar, ammo ibodatning bir qismini boshqalarga yo‘naltiradilar."
+    },
+    {
+      "id": "faith_shirk_108",
+      "type": "mainText",
+      "text": "Haqiqiy tavhid insondan nafaqat Allohning borligiga iymon keltirishni, balki barcha ibodatni faqat Unga bag‘ishlashni ham talab qiladi."
+    },
+    {
+      "id": "faith_shirk_109",
+      "type": "mainText",
+      "text": "Duo, qurbonlik, nazr, to‘liq tavakkul va boshqa ibodat turlari Allohdan boshqaga yo‘naltirilmasligi kerak."
+    },
+    {
+      "id": "faith_shirk_110",
+      "type": "mainText",
+      "text": "Shu bilan birga, bu hadis gunohning umumiy hukmini bayon qiladi, muayyan bir inson haqida hukm chiqarishga ruxsat bermaydi."
+    },
+    {
+      "id": "faith_shirk_111",
+      "type": "mainText",
+      "text": "Musulmon Qur’on va sahih Sunnatda shirk deb atalgan narsani shirk deb bilishi kerak."
+    },
+    {
+      "id": "faith_shirk_112",
+      "type": "mainText",
+      "text": "Ammo muayyan bir inson haqida hukm chiqarish ilm, dalil va adolatni talab qiladi."
+    },
+    {
+      "id": "faith_shirk_113",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilarki, Rasululloh ﷺ Alloh taolodan rivoyat qilib shunday dedilar:\n«Men sheriklarga eng muhtoj bo‘lmagan Zotman. Kim bir amal qilib, unda Menga boshqasini sherik qilsa, Men uni ham, sherik qilgan narsasini ham tark qilaman.»\nBu hadisni Imom Muslim «Sahih», 2985-hadis rivoyat qilgan."
+    },
+    {
+      "id": "faith_shirk_114",
+      "type": "mainText",
+      "text": "Bu hadisdan nimani tushunamiz?"
+    },
+    {
+      "id": "faith_shirk_115",
+      "type": "mainText",
+      "text": "Alloh faqat O‘zi uchun ixlos bilan qilingan ibodatni qabul qiladi."
+    },
+    {
+      "id": "faith_shirk_116",
+      "type": "mainText",
+      "text": "U insonning amallariga ham, odamlarning maqtoviga ham, niyatda Unga boshqani sherik qilishga ham muhtoj emas."
+    },
+    {
+      "id": "faith_shirk_117",
+      "type": "mainText",
+      "text": "Agar inson ibodatni odamlar ko‘rsin, maqtasin yoki uni taqvodor deb atasin deb qilsa, u o‘z amalini xavf ostiga qo‘yadi."
+    },
+    {
+      "id": "faith_shirk_118",
+      "type": "mainText",
+      "text": "Riyo, agar inson iymonining asosini saqlagan holda ayrim amallariga odamlarning maqtovini aralashtirsa, kichik shirk hisoblanadi."
+    },
+    {
+      "id": "faith_shirk_119",
+      "type": "mainText",
+      "text": "Bu uni Islomdan chiqarmaydi, ammo aynan o‘sha amalning savobini yo‘qqa chiqarishi mumkin."
+    },
+    {
+      "id": "faith_shirk_120",
+      "type": "mainText",
+      "text": "Masalan, inson saxovatli deb tanilish uchun sadaqa beradi."
+    },
+    {
+      "id": "faith_shirk_121",
+      "type": "mainText",
+      "text": "Yoki Qur’onni odamlar qoyil qolishi uchun chiroyli o‘qiydi."
+    },
+    {
+      "id": "faith_shirk_122",
+      "type": "mainText",
+      "text": "Yoki faqat odamlar oldida namozni alohida chiroyli ado etadi."
+    },
+    {
+      "id": "faith_shirk_123",
+      "type": "mainText",
+      "text": "Tashqaridan bu amallar yaxshi ko‘rinadi, ammo Alloh qalbning haqiqiy holatini biladi."
+    },
+    {
+      "id": "faith_shirk_124",
+      "type": "mainText",
+      "text": "Shu bilan birga, har qanday maqtovdan xursand bo‘lish riyo emas."
+    },
+    {
+      "id": "faith_shirk_125",
+      "type": "mainText",
+      "text": "Agar inson amalni boshidanoq faqat Allohning roziligi uchun qilgan bo‘lsa, keyin odamlar bundan xabar topib uni maqtaganida tabiiy quvonchning o‘zi shirk bo‘lmaydi."
+    },
+    {
+      "id": "faith_shirk_126",
+      "type": "mainText",
+      "text": "Xavf odamlarning maqtovi amal qilishning sababiga aylanganda yoki inson ataylab ibodatini ularning e’tiborini qozonish uchun o‘zgartirganda paydo bo‘ladi."
+    },
+    {
+      "id": "faith_shirk_127",
+      "type": "mainText",
+      "text": "Shuning uchun mo‘min doimo o‘zidan so‘rashi kerak:"
+    },
+    {
+      "id": "faith_shirk_128",
+      "type": "mainText",
+      "text": "Men bu amalni kim uchun qilyapman?"
+    },
+    {
+      "id": "faith_shirk_129",
+      "type": "mainText",
+      "text": "Agar buni hech kim ko‘rmasa ham qilarmidim?"
+    },
+    {
+      "id": "faith_shirk_130",
+      "type": "mainText",
+      "text": "Agar odamlar meni maqtamasa, bundan ranjirmidim?"
+    },
+    {
+      "id": "faith_shirk_131",
+      "type": "mainText",
+      "text": "Men Allohning roziligini izlayapmanmi yoki odamlarning maqtovinimi?"
+    },
+    {
+      "id": "faith_shirk_132",
+      "type": "section",
+      "title": "Sahobalar bu mavzuni qanday tushunganlar?"
+    },
+    {
+      "id": "faith_shirk_133",
+      "type": "mainText",
+      "text": "Rasululloh ﷺ ning sahobalari kambag‘allikdan, kasallikdan yoki dushmanlardan ko‘ra ibodatlaridagi ixlosni yo‘qotishdan ko‘proq qo‘rqar edilar."
+    },
+    {
+      "id": "faith_shirk_134",
+      "type": "mainText",
+      "text": "Ular amal faqat Allohning roziligi uchun bajarilib, Rasululloh ﷺ ning Sunnatiga muvofiq bo‘lsagina qadrli bo‘lishini yaxshi tushungan edilar."
+    },
+    {
+      "id": "faith_shirk_135",
+      "type": "mainText",
+      "text": "Shuning uchun ular doimo niyatlarini kuzatib borar edilar."
+    },
+    {
+      "id": "faith_shirk_136",
+      "type": "mainText",
+      "text": "Ular o‘zlarini nafs vasvasalaridan mutlaqo xoli deb hisoblamas edilar."
+    },
+    {
+      "id": "faith_shirk_137",
+      "type": "mainText",
+      "text": "Ko‘p yaxshi amallar qilgan bo‘lsalar ham, Allohdan qalblarini haq yo‘lda sobit qilishini so‘rar edilar."
+    },
+    {
+      "id": "faith_shirk_138",
+      "type": "mainText",
+      "text": "Bunday munosabat ularda tavozeni tarbiyalagan."
+    },
+    {
+      "id": "faith_shirk_139",
+      "type": "mainText",
+      "text": "Ular o‘z ibodatlari bilan mag‘rurlanmas va o‘zlarini boshqalardan afzal deb bilmas edilar."
+    },
+    {
+      "id": "faith_shirk_140",
+      "type": "mainText",
+      "text": "Inson Allohning ulug‘ligini qanchalik chuqur anglab borsa, ibodatining pokligiga putur yetkazadigan ishni qilib qo‘yishdan shunchalik ko‘proq qo‘rqadi."
+    },
+    {
+      "id": "faith_shirk_141",
+      "type": "mainText",
+      "text": "Shu bilan birga, sahobalar shirk mavzusini boshqalarning xatolarini qidirishga aylantirmaganlar."
+    },
+    {
+      "id": "faith_shirk_142",
+      "type": "mainText",
+      "text": "Avvalo o‘zlarini isloh qilganlar."
+    },
+    {
+      "id": "faith_shirk_143",
+      "type": "mainText",
+      "text": "Ular boshqalarning kamchiliklaridan ko‘ra o‘z qalblarining holatiga ko‘proq e’tibor berganlar."
+    },
+    {
+      "id": "faith_shirk_144",
+      "type": "mainText",
+      "text": "Bu yo‘l har bir musulmon uchun namuna bo‘lib qolgan."
+    },
+    {
+      "id": "faith_shirk_145",
+      "type": "mainText",
+      "text": "Shirkni o‘rganayotgan inson avvalo o‘zidan shunday so‘rashi kerak:"
+    },
+    {
+      "id": "faith_shirk_146",
+      "type": "mainText",
+      "text": "«Qalbimda ixlosimni Allohdan boshqa tomonga og‘diradigan biror narsa bormi?»"
+    },
+    {
+      "id": "faith_shirk_147",
+      "type": "section",
+      "title": "Ulamolar qanday sharhlaganlar?"
+    },
+    {
+      "id": "faith_shirk_148",
+      "type": "mainText",
+      "text": "Islom ulamolari shirk tavhidning teskarisi ekanini bayon qilganlar."
+    },
+    {
+      "id": "faith_shirk_149",
+      "type": "mainText",
+      "text": "Insonning tavhidi qanchalik pok bo‘lsa, uning Alloh bilan aloqasi shunchalik mustahkam bo‘ladi."
+    },
+    {
+      "id": "faith_shirk_150",
+      "type": "mainText",
+      "text": "Qalb ibodat masalasida maxluqlarga qanchalik bog‘lanib qolsa, inson ibodatning haqiqiy ma’nosidan shunchalik uzoqlashadi."
+    },
+    {
+      "id": "faith_shirk_151",
+      "type": "mainText",
+      "text": "Ular yana shirkning turli ko‘rinishlarini bir-biri bilan aralashtirmaslik kerakligini tushuntirganlar."
+    },
+    {
+      "id": "faith_shirk_152",
+      "type": "mainText",
+      "text": "Katta shirk tavhidning asosini buzadi."
+    },
+    {
+      "id": "faith_shirk_153",
+      "type": "mainText",
+      "text": "Kichik shirk esa Islom asosini buzmaydi, ammo u og‘ir gunoh bo‘lib, qalbni zaiflashtiradi va yaxshi amallarning savobini kamaytiradi."
+    },
+    {
+      "id": "faith_shirk_154",
+      "type": "mainText",
+      "text": "Ulamolar doimo ikki xil ifrotdan ogohlantirganlar."
+    },
+    {
+      "id": "faith_shirk_155",
+      "type": "mainText",
+      "text": "Birinchisi — har qanday narsani shirk deb hisoblash."
+    },
+    {
+      "id": "faith_shirk_156",
+      "type": "mainText",
+      "text": "Natijada ayrim odamlar ilm va dalilsiz boshqa musulmonlarni shirkda ayblay boshlaydilar."
+    },
+    {
+      "id": "faith_shirk_157",
+      "type": "mainText",
+      "text": "Bunday yondashuv Islom ta’lim bergan adolatga zid hisoblanadi."
+    },
+    {
+      "id": "faith_shirk_158",
+      "type": "mainText",
+      "text": "Ikkinchi ifrot esa shirk faqat qadimgi zamonlarda bo‘lgan, bugungi kunda esa endi xavf tug‘dirmaydi, deb o‘ylashdir."
+    },
+    {
+      "id": "faith_shirk_159",
+      "type": "mainText",
+      "text": "Bu ham noto‘g‘ri qarashdir."
+    },
+    {
+      "id": "faith_shirk_160",
+      "type": "mainText",
+      "text": "Riyo, qalbning maxluqlarga ortiqcha bog‘lanib qolishi va ibodatni odamlarning maqtovi uchun qilish — bularning barchasi nafs bilan doimiy kurashni talab qiladi."
+    },
+    {
+      "id": "faith_shirk_161",
+      "type": "mainText",
+      "text": "Shuning uchun bu mavzuni to‘g‘ri o‘rganish insonni mag‘rur yoki boshqalarni hukm qilishga moyil emas, balki yanada kamtar, ehtiyotkor va ixlosli qilishi kerak."
+    },
+    {
+      "id": "faith_shirk_162",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "faith_shirk_163",
+      "type": "mainText",
+      "text": "Tasavvur qiling, bir kishi juda qimmatbaho sovg‘a oldi."
+    },
+    {
+      "id": "faith_shirk_164",
+      "type": "mainText",
+      "text": "Lekin u sovg‘ani bergan haqiqiy kishiga emas, mutlaqo begona bir odamga minnatdorchilik bildirdi."
+    },
+    {
+      "id": "faith_shirk_165",
+      "type": "mainText",
+      "text": "Har kim bunday ishni adolatsizlik deb aytadi."
+    },
+    {
+      "id": "faith_shirk_166",
+      "type": "mainText",
+      "text": "Ibodat qalbning eng qimmatli tuhfasidir."
+    },
+    {
+      "id": "faith_shirk_167",
+      "type": "mainText",
+      "text": "U faqat Allohning haqqidir."
+    },
+    {
+      "id": "faith_shirk_168",
+      "type": "mainText",
+      "text": "Shuning uchun ibodatning hatto bir qismini ham Allohdan boshqaga bag‘ishlash mumkin emas."
+    },
+    {
+      "id": "faith_shirk_169",
+      "type": "mainText",
+      "text": "Ota-onani hurmat qilish mumkin."
+    },
+    {
+      "id": "faith_shirk_170",
+      "type": "mainText",
+      "text": "Solih kishilarni yaxshi ko‘rish mumkin."
+    },
+    {
+      "id": "faith_shirk_171",
+      "type": "mainText",
+      "text": "Ilm olish uchun ustozga murojaat qilish mumkin."
+    },
+    {
+      "id": "faith_shirk_172",
+      "type": "mainText",
+      "text": "Davolanish uchun shifokordan yordam so‘rash mumkin."
+    },
+    {
+      "id": "faith_shirk_173",
+      "type": "mainText",
+      "text": "Og‘ir yukni ko‘tarishda do‘stdan yordam so‘rash mumkin."
+    },
+    {
+      "id": "faith_shirk_174",
+      "type": "mainText",
+      "text": "Bularning barchasi Alloh ruxsat bergan odatiy sabablar jumlasidandir."
+    },
+    {
+      "id": "faith_shirk_175",
+      "type": "mainText",
+      "text": "Ammo faqat Allohga xos bo‘lgan ibodat ishlari bilan maxluqqa murojaat qilish mumkin emas."
+    },
+    {
+      "id": "faith_shirk_176",
+      "type": "mainText",
+      "text": "Hech kim taqdirni mustaqil ravishda boshqaradi, deb e’tiqod qilish mumkin emas."
+    },
+    {
+      "id": "faith_shirk_177",
+      "type": "mainText",
+      "text": "Hech kimga faqat Allohga bog‘lanishi kerak bo‘lgan darajada umid bog‘lash mumkin emas."
+    },
+    {
+      "id": "faith_shirk_178",
+      "type": "mainText",
+      "text": "Hech kimdan faqat Allohdan qo‘rqish kerak bo‘lgan darajada qo‘rqish mumkin emas."
+    },
+    {
+      "id": "faith_shirk_179",
+      "type": "mainText",
+      "text": "Hurmat bilan ibodat o‘rtasidagi farqni ham to‘g‘ri tushunish kerak."
+    },
+    {
+      "id": "faith_shirk_180",
+      "type": "mainText",
+      "text": "Islom ota-onani, ustozlarni, rahbarlarni, ulamolarni va yoshi ulug‘ insonlarni hurmat qilishga buyuradi."
+    },
+    {
+      "id": "faith_shirk_181",
+      "type": "mainText",
+      "text": "Ammo hurmat hech qachon ibodatga aylanmasligi kerak."
+    },
+    {
+      "id": "faith_shirk_182",
+      "type": "mainText",
+      "text": "Bu masalaning chegarasi juda aniq:"
+    },
+    {
+      "id": "faith_shirk_183",
+      "type": "mainText",
+      "text": "ibodat hisoblangan har qanday amal faqat Alloh uchun bo‘lishi kerak."
+    },
+    {
+      "id": "faith_shirk_184",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "faith_shirk_185",
+      "type": "mainText",
+      "text": "Bir inson uyida namozni xotirjam va ixlos bilan o‘qiydi."
+    },
+    {
+      "id": "faith_shirk_186",
+      "type": "mainText",
+      "text": "Ammo masjidga borganda atrofdagilar uning taqvodorligini ko‘rishlari uchun namozini ataylab yanada chiroyliroq ado etadi."
+    },
+    {
+      "id": "faith_shirk_187",
+      "type": "mainText",
+      "text": "Tashqi tomondan namozi yanada chiroyli ko‘rinadi."
+    },
+    {
+      "id": "faith_shirk_188",
+      "type": "mainText",
+      "text": "Ammo agar bunga odamlarning maqtovini istash sabab bo‘lsa, bunday niyat ixlos uchun xavf tug‘diradi."
+    },
+    {
+      "id": "faith_shirk_189",
+      "type": "mainText",
+      "text": "Boshqa bir kishi muhtojlarga sadaqa beradi."
+    },
+    {
+      "id": "faith_shirk_190",
+      "type": "mainText",
+      "text": "Agar hech kim uning sadaqasini bilmasa, bundan norozi bo‘ladi."
+    },
+    {
+      "id": "faith_shirk_191",
+      "type": "mainText",
+      "text": "Ammo odamlar uni saxovatli inson deb maqtashsa, aynan shu maqtovdan alohida mamnun bo‘ladi."
+    },
+    {
+      "id": "faith_shirk_192",
+      "type": "mainText",
+      "text": "Qalbning bunday holati niyatni jiddiy tuzatishni talab qiladi."
+    },
+    {
+      "id": "faith_shirk_193",
+      "type": "mainText",
+      "text": "Yana bir kishi doimo shunday deydi:"
+    },
+    {
+      "id": "faith_shirk_194",
+      "type": "mainText",
+      "text": "«Bu odam bo‘lmasa, hayotim butunlay barbod bo‘ladi»."
+    },
+    {
+      "id": "faith_shirk_195",
+      "type": "mainText",
+      "text": "Yoki:"
+    },
+    {
+      "id": "faith_shirk_196",
+      "type": "mainText",
+      "text": "«Faqat u mening taqdirimni o‘zgartira oladi»."
+    },
+    {
+      "id": "faith_shirk_197",
+      "type": "mainText",
+      "text": "Agar bunday so‘zlar faqat bir insonning yordami uchun noo‘rin minnatdorchilik ifodasi bo‘lsa, ular shunchaki noto‘g‘ri ibora bo‘lishi mumkin."
+    },
+    {
+      "id": "faith_shirk_198",
+      "type": "mainText",
+      "text": "Ammo agar qalb haqiqatan ham biror maxluqqa faqat Allohga xos bo‘lgan qudratni nisbat bersa, bu holat nihoyatda xavfli bo‘ladi."
+    },
+    {
+      "id": "faith_shirk_199",
+      "type": "mainText",
+      "text": "Shuning uchun musulmon nafaqat so‘zlarini, balki qalbining holatini ham doimo kuzatib borishi kerak."
+    },
+    {
+      "id": "faith_shirk_200",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "faith_shirk_201",
+      "type": "mainText",
+      "text": "Ko‘pchilik shirk faqat butlarga sajda qilishdan iborat, deb o‘ylaydi."
+    },
+    {
+      "id": "faith_shirk_202",
+      "type": "mainText",
+      "text": "Aslida esa shirk faqat tashqi ibodatlar bilan cheklanmaydi."
+    },
+    {
+      "id": "faith_shirk_203",
+      "type": "mainText",
+      "text": "U qalbda ham paydo bo‘lishi mumkin."
+    },
+    {
+      "id": "faith_shirk_204",
+      "type": "mainText",
+      "text": "Masalan, inson odamlarning maqtovini Allohning roziligidan ustun qo‘ysa yoki ibodatni ular ko‘rishi uchun bajarsa, bu ixlos uchun xavf tug‘diradi."
+    },
+    {
+      "id": "faith_shirk_205",
+      "type": "mainText",
+      "text": "Yana bir xato — har qanday gunohni shirk deb atashdir."
+    },
+    {
+      "id": "faith_shirk_206",
+      "type": "mainText",
+      "text": "Islomda gunohlar bir-biridan farq qiladi."
+    },
+    {
+      "id": "faith_shirk_207",
+      "type": "mainText",
+      "text": "Har bir katta gunoh shirk emas."
+    },
+    {
+      "id": "faith_shirk_208",
+      "type": "mainText",
+      "text": "Yolg‘on, o‘g‘rilik, zino, g‘iybat va boshqa gunohlar og‘ir bo‘lsa-da, ularni dalilsiz shirk deb atash mumkin emas."
+    },
+    {
+      "id": "faith_shirk_209",
+      "type": "mainText",
+      "text": "Shirk deb faqat Qur’on va sahih Sunnatda shirk deb nomlangan narsalargina ataladi."
+    },
+    {
+      "id": "faith_shirk_210",
+      "type": "mainText",
+      "text": "Yana bir xato — muayyan insonlarni shoshilib mushrik deb hukm qilishdir."
+    },
+    {
+      "id": "faith_shirk_211",
+      "type": "mainText",
+      "text": "Bu juda xavfli masala."
+    },
+    {
+      "id": "faith_shirk_212",
+      "type": "mainText",
+      "text": "Muayyan shaxs haqida hukm chiqarish ilm, dalil va barcha shar’iy shartlarni hisobga olishni talab qiladi."
+    },
+    {
+      "id": "faith_shirk_213",
+      "type": "mainText",
+      "text": "Oddiy musulmonning vazifasi avvalo o‘z aqidasini to‘g‘rilash, dinini o‘rganish va qalbini asrashdir."
+    },
+    {
+      "id": "faith_shirk_214",
+      "type": "mainText",
+      "text": "Yana ayrimlar:"
+    },
+    {
+      "id": "faith_shirk_215",
+      "type": "mainText",
+      "text": "«Mening qalbim pok, shuning uchun niyatimni tekshirishning hojati yo‘q», deb o‘ylaydilar."
+    },
+    {
+      "id": "faith_shirk_216",
+      "type": "mainText",
+      "text": "Aslida esa ixlos doimo e’tibor talab qiladi."
+    },
+    {
+      "id": "faith_shirk_217",
+      "type": "mainText",
+      "text": "Hatto eng solih insonlar ham Allohdan ixlos so‘raganlar va riyodan qo‘rqqanlar."
+    },
+    {
+      "id": "faith_shirk_218",
+      "type": "mainText",
+      "text": "Qalbni nazorat qilish mo‘minning butun umri davom etadigan vazifasidir."
+    },
+    {
+      "id": "faith_shirk_219",
+      "type": "section",
+      "title": "O‘zingizni tekshiring"
+    },
+    {
+      "id": "faith_shirk_220",
+      "type": "questions",
+      "title": "O‘zingizni tekshiring",
+      "text": "O‘zingizga quyidagi savollarni bering:",
+      "items": [
+        "Men ibodatni faqat Allohning roziligi uchun qilamanmi?",
+        "Odamlarning maqtovi niyatimga ta’sir qiladimi?",
+        "Yaxshi amal qilganimda uni boshqalarga ko‘rsatishni istaymanmi?",
+        "Maqtov eshitmasam xafa bo‘lamanmi?",
+        "Qalbim Allohga ko‘proq bog‘langanmi yoki odamlarning fikrigami?",
+        "Faqat Allohga bog‘lanishi kerak bo‘lgan umid yoki qo‘rquvni biror maxluqqa bog‘lamayapmanmi?",
+        "Boshqalarni hukm qilish bilan bandmanmi yoki avvalo o‘zimni isloh qilish bilanmi?",
+        "Agar bu savollarning ayrimlariga javob sizni tashvishga solsa, noumid bo‘lmang.",
+        "Bu — qalbingizni yanada poklash ustida ishlash uchun yaxshi imkoniyatdir.",
+        "Alloh ixlos bilan Unga qaytgan bandalarini yaxshi ko‘radi."
+      ]
+    },
+    {
+      "id": "faith_shirk_221",
+      "type": "section",
+      "title": "Bir haftalik amaliyot"
+    },
+    {
+      "id": "faith_shirk_222",
+      "type": "practice",
+      "title": "Bir haftalik amaliyot",
+      "text": "Bu hafta davomida har bir yaxshi amal oldidan bir necha soniyaga to‘xtang va o‘zingizga shunday savol bering:",
+      "items": [
+        "«Men buni kim uchun qilyapman?»",
+        "Namoz oldidan niyatingizni yangilang.",
+        "Duo qilayotganda qalbingiz faqat Allohga bog‘langanini his etishga harakat qiling.",
+        "Biror yaxshi amalni hech kim bilmaydigan tarzda bajaring.",
+        "Masalan, yashirin sadaqa bering yoki hech kim ko‘rmaydigan vaqtda ikki rak’at nafl namoz o‘qing.",
+        "Kun davomida odamlarning maqtovini kutayotganingizni sezsangiz, darhol niyatingizni to‘g‘rilang va o‘zingizga eslating:",
+        "«Menga odamlarning emas, Allohning roziligi kerak.»",
+        "Har kuni kechqurun bir necha daqiqa davomida o‘zingizni tahlil qiling.",
+        "Bugun qalbingizni Allohga yaqinlashtirgan ishlar ko‘proq bo‘ldimi yoki odamlarning fikriga bog‘lab qo‘ygan holatlar ko‘proq uchradimi?",
+        "Agar xato topsangiz, darhol tavba qiling va ertasi kuni yaxshiroq bo‘lishga qaror qiling."
+      ]
+    },
+    {
+      "id": "faith_shirk_223",
+      "type": "section",
+      "title": "Xulosa"
+    },
+    {
+      "id": "faith_shirk_224",
+      "type": "mainText",
+      "text": "Shirk — inson qilishi mumkin bo‘lgan eng og‘ir gunohdir."
+    },
+    {
+      "id": "faith_shirk_225",
+      "type": "mainText",
+      "text": "U Allohning eng buyuk haqqiga tajovuz qiladi va tavhidning asosini buzadi."
+    },
+    {
+      "id": "faith_shirk_226",
+      "type": "mainText",
+      "text": "Katta shirk tavba qilinmasa, insonni halokatga olib boradi."
+    },
+    {
+      "id": "faith_shirk_227",
+      "type": "mainText",
+      "text": "Kichik shirk esa qalbni zaiflashtiradi, ixlosni kamaytiradi va amallarning savobini yo‘qotishi mumkin."
+    },
+    {
+      "id": "faith_shirk_228",
+      "type": "mainText",
+      "text": "Shuning uchun mo‘min nafaqat o‘z amallarini, balki niyatini ham doimo kuzatib borishi kerak."
+    },
+    {
+      "id": "faith_shirk_229",
+      "type": "mainText",
+      "text": "Haqiqiy tavhid faqat til bilan aytiladigan e’tiqod emas."
+    },
+    {
+      "id": "faith_shirk_230",
+      "type": "mainText",
+      "text": "U qalbning holati, ibodatning pokligi va butun hayotning Allohga bo‘ysunishidir."
+    },
+    {
+      "id": "faith_shirk_231",
+      "type": "mainText",
+      "text": "Shirkni o‘rganishning maqsadi boshqalarni ayblash emas."
+    },
+    {
+      "id": "faith_shirk_232",
+      "type": "mainText",
+      "text": "Asosiy maqsad — o‘z iymonini himoya qilish, ibodatni poklash va Allohga yanada yaqinroq bo‘lishdir."
+    },
+    {
+      "id": "faith_shirk_233",
+      "type": "mainText",
+      "text": "Alloh taolodan qalblarimizni tavhid ustida sobit qilishini, ibodatlarimizni ixlos bilan qabul qilishini va bizni katta hamda kichik shirkning barcha ko‘rinishlaridan asrashini so‘raymiz."
+    },
+    {
+      "id": "faith_shirk_234",
+      "type": "mainText",
+      "text": "Omin."
+    }
+  ]
+}

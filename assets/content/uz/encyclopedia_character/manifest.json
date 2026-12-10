@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "encyclopedia_character",
+  "type": "book",
+  "section": "character",
+  "status": "available",
+  "title": "Islomiy axloq ensiklopediyasi",
+  "subtitle": "Islomiy axloq haqida 21 bob",
+  "language": "uz",
+  "cover": {
+    "assetPath": null,
+    "fallbackIcon": "menu_book"
+  },
+  "relatedResourceIds": [],
+  "content": {
+    "indexFile": "lessons.json",
+    "itemsDirectory": "lessons",
+    "fallbackItemsDirectory": "assets/book/chapters"
+  },
+  "groups": [
+    {
+      "id": 0,
+      "title": "Kirish va xulosa",
+      "subtitle": ""
+    },
+    {
+      "id": 1,
+      "title": "I qism",
+      "subtitle": "Tazkiyatun-nafs"
+    },
+    {
+      "id": 2,
+      "title": "II qism",
+      "subtitle": "Hayotni boshqarish"
+    },
+    {
+      "id": 3,
+      "title": "III qism",
+      "subtitle": "Munosabatlardagi yaxshi xulq"
+    },
+    {
+      "id": 4,
+      "title": "IV qism",
+      "subtitle": "Imonning oliy darajalari"
+    }
+  ]
+}

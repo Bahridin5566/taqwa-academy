@@ -1,0 +1,14 @@
+{
+  "id": "iftar_at_host",
+  "status": "available",
+  "source": "Hadith, Abu Dawud, no. 3854; sahih",
+  "notes": "Recite as a blessing and expression of gratitude for the hosts after accepting their hospitality. It is not restricted only to cases where the guest was personally fasting.",
+  "entries": [
+    {
+      "arabic": "أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ، وَأَكَلَ طَعَامَكُمُ الْأَبْرَارُ، وَصَلَّتْ عَلَيْكُمُ الْمَلَائِكَةُ",
+      "transliteration": "Aftara ‘indakumus-sa’imun, wa akala ta‘amakumul-abrar, wa sallat ‘alaykumul-mala’ikah.",
+      "translation": "May fasting people break their fast with you, may the righteous eat your food, and may the angels invoke blessings upon you."
+    }
+  ],
+  "repeat": 1
+}

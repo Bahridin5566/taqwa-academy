@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_jumuah",
+  "title": "Пятничный намаз",
+  "subtitle": "Аллах повелел верующим при призыве к намазу в пятницу оставить торговлю и поспешить к поминанию Аллаха (Аль-Джумуа, 62:9). Джума объединяет хутбу, коллективный намаз и еженедельное напоминание общине.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_jumuah_1",
+      "type": "introduction",
+      "text": "Аллах повелел верующим при призыве к намазу в пятницу оставить торговлю и поспешить к поминанию Аллаха (Аль-Джумуа, 62:9). Джума объединяет хутбу, коллективный намаз и еженедельное напоминание общине."
+    },
+    {
+      "id": "worship_jumuah_2",
+      "type": "hadithEvidence",
+      "text": "К подготовке относятся гусль, чистая одежда, устранение запахов, ранний приход без причинения неудобства и внимательное слушание хутбы. Посланник Аллаха ﷺ побуждал к пятничному гуслю (Сахих аль-Бухари, №877; Сахих Муслим, №846; правовую категорию проверить) и запретил отвлекать другого даже словом «молчи» во время хутбы (Сахих аль-Бухари, №934; Сахих Муслим, №851)."
+    },
+    {
+      "id": "worship_jumuah_3",
+      "type": "mainText",
+      "text": "Обязательность джума зависит от условий человека и места. Путешествие, болезнь, безопасность, расстояние, заключение и иные обстоятельства имеют правовые детали. Женщины, больные и другие лица не должны получать категоричный совет без изучения положения. Если джума пропущена или условия отсутствуют, порядок Зухра определяется по ханафитскому фикху."
+    }
+  ]
+}

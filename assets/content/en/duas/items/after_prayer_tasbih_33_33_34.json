@@ -1,0 +1,30 @@
+{
+  "id": "after_prayer_tasbih_33_33_34",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "سُبْحَانَ اللَّهِ",
+      "transliteration": "Subhanallah.",
+      "translation": "Glory is to Allah.",
+      "source": "Hadith of Ka‘b ibn ‘Ujrah رضي الله عنه, Muslim, no. 596",
+      "notes": "The first part of the post-prayer remembrance.",
+      "repeat": 33
+    },
+    {
+      "arabic": "الْحَمْدُ لِلَّهِ",
+      "transliteration": "Alhamdulillah.",
+      "translation": "All praise belongs to Allah.",
+      "source": "Hadith of Ka‘b ibn ‘Ujrah رضي الله عنه, Muslim, no. 596",
+      "notes": "The second part of the post-prayer remembrance.",
+      "repeat": 33
+    },
+    {
+      "arabic": "اللَّهُ أَكْبَرُ",
+      "transliteration": "Allahu Akbar.",
+      "translation": "Allah is the Greatest.",
+      "source": "Hadith of Ka‘b ibn ‘Ujrah رضي الله عنه, Muslim, no. 596",
+      "notes": "The third part. Upon completing it, the total number of recitations reaches one hundred.",
+      "repeat": 34
+    }
+  ]
+}

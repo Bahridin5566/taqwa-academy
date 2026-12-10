@@ -1,0 +1,485 @@
+{
+  "lessonId": "topic_character_chastity",
+  "title": "Chastity",
+  "subtitle": "Chastity means restraining oneself from the forbidden and guarding purity of gaze, speech, and actions for Allah.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Nur 24:30-31, 24:33",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 5066, 660; Muslim 1400, 1031",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "chastity_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "chastity_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "chastity_why_2",
+      "type": "introduction",
+      "text": "One allows his desires to control him."
+    },
+    {
+      "id": "chastity_why_3",
+      "type": "introduction",
+      "text": "He pays little attention to what he watches, what he listens to, what he says, or how he behaves."
+    },
+    {
+      "id": "chastity_why_4",
+      "type": "introduction",
+      "text": "Gradually, his heart becomes weaker, and sin begins to feel normal to him."
+    },
+    {
+      "id": "chastity_why_5",
+      "type": "introduction",
+      "text": "The other person also experiences desires and temptations."
+    },
+    {
+      "id": "chastity_why_6",
+      "type": "introduction",
+      "text": "But he restrains himself for the sake of Allah."
+    },
+    {
+      "id": "chastity_why_7",
+      "type": "introduction",
+      "text": "He guards his eyes, his tongue, his thoughts, and his body from what is forbidden."
+    },
+    {
+      "id": "chastity_why_8",
+      "type": "introduction",
+      "text": "He understands that true dignity is not found in following every desire but in mastering oneself."
+    },
+    {
+      "id": "chastity_why_9",
+      "type": "introduction",
+      "text": "Which of these two people will people respect?"
+    },
+    {
+      "id": "chastity_why_10",
+      "type": "introduction",
+      "text": "Which one is beloved to Allah?"
+    },
+    {
+      "id": "chastity_why_11",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "chastity_why_12",
+      "type": "introduction",
+      "text": "Chastity is one of the most beautiful qualities of a believer."
+    },
+    {
+      "id": "chastity_why_13",
+      "type": "introduction",
+      "text": "It preserves the purity of the heart, protects a person from sin, and strengthens the moral fabric of society."
+    },
+    {
+      "id": "chastity_why_14",
+      "type": "introduction",
+      "text": "Chastity is not limited to the relationship between men and women."
+    },
+    {
+      "id": "chastity_why_15",
+      "type": "introduction",
+      "text": "It is reflected in the purity of one's gaze, speech, thoughts, clothing, behavior, and interactions with others."
+    },
+    {
+      "id": "chastity_why_16",
+      "type": "introduction",
+      "text": "All of the Prophets were known for their chastity."
+    },
+    {
+      "id": "chastity_why_17",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "chastity_why_18",
+      "type": "introduction",
+      "text": "He possessed the purest heart, the greatest modesty, and remained the farthest from everything forbidden."
+    },
+    {
+      "id": "chastity_why_19",
+      "type": "introduction",
+      "text": "That is why Islam teaches that every Muslim should protect his honor, dignity, and moral purity."
+    },
+    {
+      "id": "chastity_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what chastity means in Islam;",
+        "why Allah loves those who preserve their chastity;",
+        "how chastity protects the heart from sin;",
+        "why controlling one's desires makes a person stronger;",
+        "how to develop chastity in today's world."
+      ]
+    },
+    {
+      "id": "chastity_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "chastity_main_1",
+      "type": "mainText",
+      "text": "Chastity is the quality by which a person restrains himself from everything forbidden for the sake of Allah, preserving the purity of his thoughts, gaze, speech, and actions while protecting his honor and dignity. Chastity is one of the greatest signs of strong faith and noble character."
+    },
+    {
+      "id": "chastity_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "chastity_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Tell the believing men to lower their gaze and guard their chastity. That is purer for them...\"\nSurah An-Nur, 24:30."
+    },
+    {
+      "id": "chastity_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah teaches that preserving chastity begins with controlling the eyes. Very often, the gaze becomes the first step toward sin."
+    },
+    {
+      "id": "chastity_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"And tell the believing women to lower their gaze and guard their chastity...\"\nSurah An-Nur, 24:31."
+    },
+    {
+      "id": "chastity_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe command to preserve chastity applies equally to both men and women. Islam cares equally about the moral purity of every believer."
+    },
+    {
+      "id": "chastity_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Those who cannot find the means to marry should remain chaste until Allah enriches them from His bounty.\"\nSurah An-Nur, 24:33."
+    },
+    {
+      "id": "chastity_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nEven in difficult circumstances, a Muslim is commanded to preserve his chastity. Allah promises relief and provision to those who remain patient and restrain themselves for His sake."
+    },
+    {
+      "id": "chastity_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "chastity_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"O young people! Whoever among you is able to marry should marry, for it helps him lower his gaze and guard his chastity. Whoever is unable to marry should fast, for fasting will be a shield for him.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 5066.\nImam Muslim, Sahih, Hadith No. 1400."
+    },
+    {
+      "id": "chastity_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nIslam does not merely prohibit wrongdoing. It also provides practical ways to preserve chastity. Marriage and voluntary fasting help a person control his desires and protect himself from sin."
+    },
+    {
+      "id": "chastity_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Seven people will be shaded by Allah under His Shade on the Day when there will be no shade except His Shade... Among them is a man who was invited by a woman of high status and beauty to commit sin, but he said, 'Indeed, I fear Allah.'\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 660.\nImam Muslim, Sahih, Hadith No. 1031."
+    },
+    {
+      "id": "chastity_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nOne of the greatest examples of chastity is refusing to commit a sin when the opportunity is present, solely out of fear of Allah. Such self-restraint is among the deeds most beloved to Allah."
+    },
+    {
+      "id": "chastity_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "chastity_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"The one who is able to restrain his desires for the sake of Allah is among the strongest of people.\"\nSource:\nThis meaning is found in works on Islamic ethics and spiritual discipline based on the teachings of the Companions."
+    },
+    {
+      "id": "chastity_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that true strength is not physical power. The greatest victory is victory over one's own desires, passions, and temptations."
+    },
+    {
+      "id": "chastity_companion_2",
+      "type": "hadithEvidence",
+      "text": "Yusuf ibn Asbat رحمه الله narrated from the righteous predecessors (Salaf):\nHe said:\n\"Struggling against one's own desires is harder than fighting many enemies.\"\nSource:\nThis well-known statement is recorded in books on spiritual purification and Islamic character."
+    },
+    {
+      "id": "chastity_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe righteous predecessors understood that preserving chastity requires a lifelong struggle against one's lower self. Every time a person refrains from sin for the sake of Allah, his faith becomes stronger."
+    },
+    {
+      "id": "chastity_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "chastity_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "chastity_scholars_2",
+      "type": "quote",
+      "text": "\"Chastity is restraining oneself from everything forbidden and from everything unworthy, even when the soul desires it.\""
+    },
+    {
+      "id": "chastity_scholars_3",
+      "type": "importantNote",
+      "text": "Source: Imam An-Nawawi's works on Islamic ethics and his commentaries on hadiths concerning good character."
+    },
+    {
+      "id": "chastity_scholars_4",
+      "type": "mainText",
+      "text": "These words show that chastity is not merely avoiding sinful acts."
+    },
+    {
+      "id": "chastity_scholars_5",
+      "type": "mainText",
+      "text": "It also includes disciplining the soul and developing the habit of choosing what is lawful."
+    },
+    {
+      "id": "chastity_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "chastity_scholars_7",
+      "type": "quote",
+      "text": "\"Whoever abandons his desires for the sake of Allah will be granted, in return, the sweetness of faith, tranquility of the heart, and true honor.\""
+    },
+    {
+      "id": "chastity_scholars_8",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about purification of the heart and spiritual development."
+    },
+    {
+      "id": "chastity_scholars_9",
+      "type": "mainText",
+      "text": "These words remind us that giving up what is forbidden is never a loss."
+    },
+    {
+      "id": "chastity_scholars_10",
+      "type": "mainText",
+      "text": "Allah always replaces it with something better."
+    },
+    {
+      "id": "chastity_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "chastity_simple_1",
+      "type": "mainText",
+      "text": "Chastity (al-'iffah, العفة) is the ability to control one's desires and refrain from everything that Allah has forbidden."
+    },
+    {
+      "id": "chastity_simple_2",
+      "type": "mainText",
+      "text": "A chaste person:"
+    },
+    {
+      "id": "chastity_simple_3",
+      "type": "mainText",
+      "text": "guards his gaze from what is forbidden;"
+    },
+    {
+      "id": "chastity_simple_4",
+      "type": "mainText",
+      "text": "avoids indecent speech and inappropriate conversations;"
+    },
+    {
+      "id": "chastity_simple_5",
+      "type": "mainText",
+      "text": "maintains modesty in dress and behavior;"
+    },
+    {
+      "id": "chastity_simple_6",
+      "type": "mainText",
+      "text": "does not seek unlawful pleasures;"
+    },
+    {
+      "id": "chastity_simple_7",
+      "type": "mainText",
+      "text": "respects the honor and dignity of others;"
+    },
+    {
+      "id": "chastity_simple_8",
+      "type": "mainText",
+      "text": "exercises self-control over his desires."
+    },
+    {
+      "id": "chastity_simple_9",
+      "type": "mainText",
+      "text": "Chastity is not limited to outward behavior."
+    },
+    {
+      "id": "chastity_simple_10",
+      "type": "mainText",
+      "text": "It begins in the heart."
+    },
+    {
+      "id": "chastity_simple_11",
+      "type": "mainText",
+      "text": "A pure heart enables a person to resist temptations and remain conscious of Allah even when no one else is watching."
+    },
+    {
+      "id": "chastity_simple_12",
+      "type": "mainText",
+      "text": "True chastity grows from love for Allah and the desire to keep one's soul pure before Him."
+    },
+    {
+      "id": "chastity_simple_13",
+      "type": "mainText",
+      "text": "Imagine a horseman."
+    },
+    {
+      "id": "chastity_simple_14",
+      "type": "mainText",
+      "text": "If he cannot control his horse, the horse will carry him wherever it wishes."
+    },
+    {
+      "id": "chastity_simple_15",
+      "type": "mainText",
+      "text": "But if he firmly holds the reins, he decides where to go."
+    },
+    {
+      "id": "chastity_simple_16",
+      "type": "mainText",
+      "text": "The same is true of a person."
+    },
+    {
+      "id": "chastity_simple_17",
+      "type": "mainText",
+      "text": "If he cannot control his desires, they will control him."
+    },
+    {
+      "id": "chastity_simple_18",
+      "type": "mainText",
+      "text": "But if he disciplines himself for the sake of Allah and restrains himself from what is forbidden, he becomes the master of his own actions."
+    },
+    {
+      "id": "chastity_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "chastity_life_examples",
+      "type": "list",
+      "items": [
+        "If he cannot control his horse, the horse will carry him wherever it wishes.",
+        "But if he firmly holds the reins, he decides where to go.",
+        "If he cannot control his desires, they will control him."
+      ]
+    },
+    {
+      "id": "chastity_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "chastity_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"Chastity only concerns relationships between men and women.\" No. Chastity also includes purity of the gaze, speech, thoughts, behavior, clothing, and interactions with others."
+    },
+    {
+      "id": "chastity_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"If sinful desires arise within me, I must be a bad person.\" No. Experiencing desires and temptations is part of human nature. Sin begins when a person willingly chooses to follow what Allah has forbidden. Struggling against one's desires for the sake of Allah is itself an act of worship."
+    },
+    {
+      "id": "chastity_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"If no one sees me, a small sin does not matter.\" No. Allah sees everything. True chastity is demonstrated precisely when a person is alone."
+    },
+    {
+      "id": "chastity_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"The most important thing is outward modesty.\" No. Outward modesty is very important, but true chastity begins with a pure heart, sincerity, and control over one's thoughts."
+    },
+    {
+      "id": "chastity_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "chastity_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I guard my eyes from what is forbidden?",
+        "Do I control my desires, or do they control me?",
+        "Do I avoid indecent conversations and inappropriate images?",
+        "Do I care about the purity of my heart as much as I care about my outward behavior?",
+        "Do I give up sin for the sake of Allah?"
+      ]
+    },
+    {
+      "id": "chastity_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "chastity_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Consciously guard your eyes, your tongue, and your thoughts from everything that Allah has forbidden.",
+        "Whenever you face temptation, immediately remind yourself that Allah sees you, then turn to something beneficial: recite the Qur'an, engage in dhikr, work, or help someone.",
+        "Every evening, write in the app one occasion when you successfully restrained yourself from something forbidden for the sake of Allah."
+      ]
+    },
+    {
+      "id": "chastity_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "chastity_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Chastity is the ability to control one's desires for the sake of Allah.",
+        "It includes not only relationships between men and women but also the purity of the gaze, speech, thoughts, and behavior.",
+        "True strength is demonstrated by overcoming one's desires and passions.",
+        "Allah loves those who preserve their moral purity even when no one else is watching.",
+        "The Messenger of Allah ﷺ was the purest and most chaste of all people and remains the perfect example for every believer.",
+        "The better a person guards his heart and restrains himself from what is forbidden, the purer his soul becomes, the stronger his faith grows, and the closer he comes to earning the pleasure of Allah."
+      ]
+    }
+  ]
+}

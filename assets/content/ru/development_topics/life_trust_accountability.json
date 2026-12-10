@@ -1,0 +1,243 @@
+{
+  "lessonId": "topic_life_trust_accountability",
+  "title": "Доверие и отчётность",
+  "subtitle": "Без доверия невозможно построить устойчивую семью, организацию или бизнес. Прозрачная отчётность защищает права всех участников и помогает предотвращать споры.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_trust_accountability_1",
+      "type": "section",
+      "title": "Доверие и отчётность"
+    },
+    {
+      "id": "life_trust_accountability_2",
+      "type": "mainText",
+      "text": "Доверие — один из важнейших принципов исламской этики в работе, бизнесе и управлении. Любые деньги, имущество, документы, информация и полномочия, переданные человеку, являются аманатом. Если обязанности выполняются честно, а решения и расходы прозрачны, укрепляется доверие и появляется баракат. Если же скрываются ошибки, отсутствует учёт или нарушается конфиденциальность, возникают подозрения, конфликты и несправедливость."
+    },
+    {
+      "id": "life_trust_accountability_3",
+      "type": "mainText",
+      "text": "Проблема появляется тогда, когда человек не ведёт понятных записей, не может объяснить свои решения, скрывает ошибки, разглашает доверенную информацию или, наоборот, превращает отчётность в подозрительность и постоянную слежку за людьми."
+    },
+    {
+      "id": "life_trust_accountability_4",
+      "type": "mainText",
+      "text": "Решение состоит в том, чтобы вести честный и понятный учёт, своевременно отчитываться за доверенные средства и решения, хранить конфиденциальную информацию, признавать и исправлять ошибки, сохраняя уважение к людям и избегая необоснованных подозрений."
+    },
+    {
+      "id": "life_trust_accountability_5",
+      "type": "section",
+      "title": "Почему важно изучать эту тему"
+    },
+    {
+      "id": "life_trust_accountability_6",
+      "type": "introduction",
+      "text": "Без доверия невозможно построить устойчивую семью, организацию или бизнес. Прозрачная отчётность защищает права всех участников и помогает предотвращать споры."
+    },
+    {
+      "id": "life_trust_accountability_7",
+      "type": "section",
+      "title": "Главная мысль"
+    },
+    {
+      "id": "life_trust_accountability_8",
+      "type": "mainText",
+      "text": "Аманат требует честности, прозрачности, ответственности и уважения к правам других."
+    },
+    {
+      "id": "life_trust_accountability_9",
+      "type": "section",
+      "title": "Что говорит Коран"
+    },
+    {
+      "id": "life_trust_accountability_10",
+      "type": "quranEvidence",
+      "text": "Аллах сказал:\n«Воистину, Аллах велит вам возвращать вверенное имущество его владельцам и, когда вы судите между людьми, судить справедливо.»\nСура «Ан-Ниса», 4:58.",
+      "_closed": true
+    },
+    {
+      "id": "life_trust_accountability_11",
+      "type": "quranEvidence",
+      "text": "Также Аллах сказал:\n«О те, которые уверовали! Выполняйте договоры.»\nСура «Аль-Маида», 5:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_trust_accountability_12",
+      "type": "quranEvidence",
+      "text": "Также Аллах сказал:\n«О те, которые уверовали! Если нечестивец принесёт вам весть, то выясняйте её...»\nСура «Аль-Худжурат», 49:6.",
+      "_closed": true
+    },
+    {
+      "id": "life_trust_accountability_13",
+      "type": "mainText",
+      "text": "Эти аяты учат соблюдать аманат, выполнять обязательства и проверять информацию, не строя решений на слухах."
+    },
+    {
+      "id": "life_trust_accountability_14",
+      "type": "section",
+      "title": "Что говорит достоверная Сунна"
+    },
+    {
+      "id": "life_trust_accountability_15",
+      "type": "hadithEvidence",
+      "text": "Абу Хурайра رضي الله عنه передал, что Пророк ﷺ сказал:\n«Признаком лицемера являются три: когда говорит — лжёт, когда обещает — нарушает обещание, а когда ему доверяют — предаёт.»\nСахих аль-Бухари (33); Сахих Муслим (59).",
+      "_closed": true
+    },
+    {
+      "id": "life_trust_accountability_16",
+      "type": "hadithEvidence",
+      "text": "Также Абдуллах ибн Умар رضي الله عنه передал, что Посланник Аллаха ﷺ сказал:\n«Каждый из вас — пастырь, и каждый из вас ответственен за свою паству...»\nСахих аль-Бухари (7138); Сахих Муслим (1829).",
+      "_closed": true
+    },
+    {
+      "id": "life_trust_accountability_17",
+      "type": "section",
+      "title": "Как понимали это сахабы"
+    },
+    {
+      "id": "life_trust_accountability_18",
+      "type": "mainText",
+      "text": "Сахабы Посланника Аллаха ﷺ понимали, что аманат охватывает имущество, обязанности и доверенную информацию. Они стремились честно исполнять порученное и боялись нарушить права людей."
+    },
+    {
+      "id": "life_trust_accountability_19",
+      "type": "section",
+      "title": "Как объясняли учёные"
+    },
+    {
+      "id": "life_trust_accountability_20",
+      "type": "mainText",
+      "text": "Имам ан-Навави, комментируя хадис об аманате, разъяснил, что верующий обязан хранить доверенное и избегать предательства. См.: «Шарх Сахих Муслим», комментарий к хадису №59."
+    },
+    {
+      "id": "life_trust_accountability_21",
+      "type": "mainText",
+      "text": "Ибн Хаджар аль-Аскаляни в «Фатх аль-Бари», комментируя хадис №33, указал, что предательство доверия относится к тяжким порицаемым поступкам."
+    },
+    {
+      "id": "life_trust_accountability_22",
+      "type": "section",
+      "title": "Простое объяснение"
+    },
+    {
+      "id": "life_trust_accountability_23",
+      "type": "mainText",
+      "text": "Руководитель регулярно предоставляет понятный отчёт о расходовании средств и признаёт допущенную ошибку, исправляя её. Другой скрывает документы и обвиняет окружающих. Первый укрепляет доверие, второй разрушает его."
+    },
+    {
+      "id": "life_trust_accountability_24",
+      "type": "section",
+      "title": "Частые ошибки"
+    },
+    {
+      "id": "life_trust_accountability_25",
+      "type": "commonMistake",
+      "text": "Не вести прозрачный учёт."
+    },
+    {
+      "id": "life_trust_accountability_26",
+      "type": "commonMistake",
+      "text": "Скрывать ошибки или расходы."
+    },
+    {
+      "id": "life_trust_accountability_27",
+      "type": "commonMistake",
+      "text": "Разглашать доверенную информацию без права."
+    },
+    {
+      "id": "life_trust_accountability_28",
+      "type": "commonMistake",
+      "text": "Подозревать людей без доказательств."
+    },
+    {
+      "id": "life_trust_accountability_29",
+      "type": "commonMistake",
+      "text": "Превращать контроль в постоянную слежку."
+    },
+    {
+      "id": "life_trust_accountability_30",
+      "type": "section",
+      "title": "Проверь себя"
+    },
+    {
+      "id": "life_trust_accountability_31",
+      "type": "questions",
+      "title": "Проверь себя",
+      "items": []
+    },
+    {
+      "id": "life_trust_accountability_32",
+      "type": "section",
+      "title": "Бережно ли я отношусь к аманату?"
+    },
+    {
+      "id": "life_trust_accountability_33",
+      "type": "section",
+      "title": "Могу ли честно объяснить свои решения и расходы?"
+    },
+    {
+      "id": "life_trust_accountability_34",
+      "type": "section",
+      "title": "Храню ли доверенную информацию?"
+    },
+    {
+      "id": "life_trust_accountability_35",
+      "type": "section",
+      "title": "Признаю ли свои ошибки и исправляю ли их?"
+    },
+    {
+      "id": "life_trust_accountability_36",
+      "type": "section",
+      "title": "Практика недели"
+    },
+    {
+      "id": "life_trust_accountability_37",
+      "type": "practice",
+      "title": "Практика недели",
+      "items": [
+        "Проверьте, достаточно ли прозрачны ваши записи и отчёты.",
+        "Исправьте обнаруженные ошибки без оправданий.",
+        "Соблюдайте конфиденциальность доверенной информации.",
+        "Стройте контроль на ясных правилах, а не на подозрительности."
+      ]
+    },
+    {
+      "id": "life_trust_accountability_38",
+      "type": "section",
+      "title": "Краткий итог"
+    },
+    {
+      "id": "life_trust_accountability_39",
+      "type": "mainText",
+      "text": "Доверие укрепляется честностью, прозрачной отчётностью, соблюдением аманата и ответственностью. Исправление ошибок укрепляет доверие, если сопровождается искренностью и справедливостью. Сложные вопросы, связанные с финансовой отчётностью, аудитом, коммерческой тайной, защитой персональных данных, внутренними расследованиями и законодательством, требуют обращения к надёжному знающему учёному и соответствующему квалифицированному специалисту."
+    }
+  ]
+}

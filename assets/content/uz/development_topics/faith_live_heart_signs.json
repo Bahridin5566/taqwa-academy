@@ -1,0 +1,660 @@
+{
+  "lessonId": "topic_faith_live_heart_signs",
+  "title": "Tirik qalb va mustahkam iymon belgilari",
+  "subtitle": "Tirik qalb Allohni sevadi, haqiqatga tez javob beradi va tez tavba qiladi — mustahkam iymon avvalo qalb holatida namoyon bo‘ladi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Hadid 57:16; Qaf 50:37; Ar-Ra'd 13:28",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Ibn Abu Shaybah",
+      "reference": "Al-Bukhari 52, 6308; Muslim 1599, 2564; Ibn Abu Shaybah 30384",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; Ibn Taymiyyah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_live_heart_signs_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "faith_live_heart_signs_why_2",
+      "type": "introduction",
+      "text": "Ularning ikkalasi ham o‘zini musulmon deb biladi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_3",
+      "type": "introduction",
+      "text": "Ikkalasi ham Islom asoslarini biladi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_4",
+      "type": "introduction",
+      "text": "Ikkalasi ham ibodat qiladi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_5",
+      "type": "introduction",
+      "text": "Ammo birinchi kishining qalbi qotib qolgan."
+    },
+    {
+      "id": "faith_live_heart_signs_why_6",
+      "type": "introduction",
+      "text": "U Allohni kam eslaydi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_7",
+      "type": "introduction",
+      "text": "Qur’on uning qalbiga deyarli ta’sir qilmaydi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_8",
+      "type": "introduction",
+      "text": "Gunohlar unda pushaymonlik uyg‘otmay qo‘ygan."
+    },
+    {
+      "id": "faith_live_heart_signs_why_9",
+      "type": "introduction",
+      "text": "Nasihatlar uning hayotini o‘zgartirmaydi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_10",
+      "type": "introduction",
+      "text": "U asta-sekin g‘aflatga ko‘nikib boradi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_11",
+      "type": "introduction",
+      "text": "Ikkinchi kishi ham xato qiladi va ba’zan gunohga tushadi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_12",
+      "type": "introduction",
+      "text": "Ammo uning qalbi tirik qoladi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_13",
+      "type": "introduction",
+      "text": "Qur’on oyatlarini eshitganida qalbi yumshaydi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_14",
+      "type": "introduction",
+      "text": "Xato qilganida tezda tavba qiladi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_15",
+      "type": "introduction",
+      "text": "Yaxshilik qilish imkonidan quvonadi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_16",
+      "type": "introduction",
+      "text": "Biror ibodatni o‘tkazib yuborsa, bundan bezovta bo‘ladi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_17",
+      "type": "introduction",
+      "text": "U Allohdan qalbini sobit qilishini doimo so‘raydi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_18",
+      "type": "introduction",
+      "text": "Bu ikki kishidan qaysi biri ko‘proq xavfsizlikdadir?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_19",
+      "type": "introduction",
+      "text": "Qaysi biri xatodan keyin Allohga tezroq qaytadi?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_20",
+      "type": "introduction",
+      "text": "Qaysi biri sinovlarni yengilroq boshdan kechiradi?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_21",
+      "type": "introduction",
+      "text": "Qaysi biri ruhiy jihatdan o‘sishda davom etadi?"
+    },
+    {
+      "id": "faith_live_heart_signs_why_22",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "faith_live_heart_signs_why_23",
+      "type": "introduction",
+      "text": "Tirik qalb — iymon, Allohga muhabbat, Undan qo‘rqish va Unga itoat qilish istagi bilan to‘lgan qalbdir. Qalb qanchalik tirik bo‘lsa, iymon shunchalik mustahkam va to‘g‘ri yo‘lda yurish shunchalik oson bo‘ladi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_24",
+      "type": "introduction",
+      "text": "Islom faqat insonning tashqi amallariga e’tibor bermaydi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_25",
+      "type": "introduction",
+      "text": "U avvalo qalbning holatiga g‘amxo‘rlik qilishni o‘rgatadi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_26",
+      "type": "introduction",
+      "text": "Insonning so‘zlari va amallarini aynan qalb boshqaradi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_27",
+      "type": "introduction",
+      "text": "Qalb tirik bo‘lsa, u insonni yaxshilikka undaydi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_28",
+      "type": "introduction",
+      "text": "Qalb kasallansa, Allohga itoat qilish tobora qiyinlashadi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_29",
+      "type": "introduction",
+      "text": "Shuning uchun mo‘min qalbining holatini doimo kuzatadi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_30",
+      "type": "introduction",
+      "text": "U zaiflikning dastlabki belgilarini erta payqashga harakat qiladi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_31",
+      "type": "introduction",
+      "text": "G‘aflat qalbini to‘liq egallab olishini kutib o‘tirmaydi."
+    },
+    {
+      "id": "faith_live_heart_signs_why_32",
+      "type": "introduction",
+      "text": "Payg‘ambarlar عليهم السلام odamlarning amallari o‘zgarishidan oldin ularning qalblarini poklaganlar."
+    },
+    {
+      "id": "faith_live_heart_signs_why_33",
+      "type": "introduction",
+      "text": "Rasululloh ﷺ sahobalarni qalblari ixlos, taqvo va Allohga muhabbat bilan to‘ladigan tarzda tarbiyalaganlar."
+    },
+    {
+      "id": "faith_live_heart_signs_why_34",
+      "type": "introduction",
+      "text": "Shuning uchun ularning iymoni eng og‘ir sinovlarda ham mustahkam qolgan."
+    },
+    {
+      "id": "faith_live_heart_signs_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "qaysi belgilar qalbning tirik ekanini ko‘rsatishini;",
+        "mustahkam iymon kundalik hayotda qanday namoyon bo‘lishini;",
+        "qaysi belgilar qalbning zaiflashayotganidan darak berishini;",
+        "qalbni tirik saqlashga nimalar yordam berishini;",
+        "har kuni iymoningizning holatiga qanday g‘amxo‘rlik qilish kerakligini."
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_live_heart_signs_main_1",
+      "type": "mainText",
+      "text": "Tirik qalb — Allohni sevadigan, haqiqatni tez qabul qiladigan, ibodatga intiladigan, gunohni yomon ko‘radigan va doimo Parvardigoriga qaytadigan qalbdir. Ana shunday qalb mustahkam iymon belgisidir."
+    },
+    {
+      "id": "faith_live_heart_signs_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "faith_live_heart_signs_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n“Iymon keltirganlarning qalblari Allohning zikri va nozil bo‘lgan Haqiqat oldida yumshashi vaqti kelmadimi?”\n“Al-Hadid” surasi, 57:16."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nTirik qalb Allohning Kalomi oldida yumshaydi va kamtar bo‘ladi. Agar inson uzoq vaqt bunday ta’sirni sezmasa, ruhiy holati haqida o‘ylab, Qur’onga ko‘proq murojaat qilishi kerak."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n“Albatta, bunda qalbi bor kishi yoki qalban hozir bo‘lib, diqqat bilan quloq tutgan inson uchun eslatma bordir.”\n“Qof” surasi, 50:37."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHar bir inson nasihatdan bir xil foyda olmaydi. Undan haqiqatni qabul qilishga tayyor, tirik va hushyor qalb egasi foyda oladi."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n“Ular iymon keltirgan va qalblari Allohni zikr qilish bilan orom topadigan kishilardir. Ogoh bo‘ling, qalblar faqat Allohni zikr qilish bilan orom topadi.”\n“Ar-Ra’d” surasi, 13:28."
+    },
+    {
+      "id": "faith_live_heart_signs_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nTirik qalbning eng muhim belgilaridan biri Allohni zikr qilish bilan orom topishidir. Inson Parvardigoriga qanchalik yaqin bo‘lsa, qalbida shunchalik ko‘p xotirjamlik topadi."
+    },
+    {
+      "id": "faith_live_heart_signs_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Nu’mon ibn Bashir رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n“Ogoh bo‘ling, tanada bir parcha go‘sht bor. Agar u yaxshi bo‘lsa, butun tana yaxshi bo‘ladi. Agar u buzilsa, butun tana buziladi. Ogoh bo‘ling, u qalbdir.”\nRivoyat qilganlar:\nImom al-Buxoriy, “Sahih”, Hadis №52.\nImom Muslim, “Sahih”, Hadis №1599."
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nInsonning barcha amallari qalbining holatidan boshlanadi. Qalbini isloh qilgan inson hayotini ham isloh qiladi. Shuning uchun qalbga g‘amxo‘rlik qilish mo‘minning eng muhim vazifalaridan biridir."
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n“Albatta, Alloh sizlarning jismlaringizga ham, tashqi ko‘rinishingizga ham qaramaydi. U sizlarning qalblaringiz va amallaringizga qaraydi.”\nRivoyat qilgan:\nImom Muslim, “Sahih”, Hadis №2564."
+    },
+    {
+      "id": "faith_live_heart_signs_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nInsonning Alloh huzuridagi haqiqiy qiymati uning tashqi ko‘rinishi bilan belgilanmaydi. Eng muhim narsa qalbning holati va amallarning ixlosidir. Shuning uchun haqiqiy muvaffaqiyat qalbni poklash va iymonni mustahkamlashdan boshlanadi."
+    },
+    {
+      "id": "faith_live_heart_signs_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "faith_live_heart_signs_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه rivoyat qiladilar:\nU dedilar:\n“Albatta, mo‘min o‘z gunohlarini xuddi tog‘ etagida o‘tirgandek va u ustiga qulab tushishidan qo‘rqayotgandek ko‘radi. Fojir esa gunohlarini burni oldidan uchib o‘tgan pashshadek ko‘radi.”\nRivoyat qilgan:\nImom al-Buxoriy, “Sahih”, Hadis №6308."
+    },
+    {
+      "id": "faith_live_heart_signs_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nTirik qalbning belgilaridan biri insonning o‘z gunohlariga befarq bo‘lmasligidir. Insonning iymoni qanchalik kuchli bo‘lsa, Allohga osiy bo‘lishdan shunchalik ko‘proq qo‘rqadi va tavbaga shunchalik tezroq qaytadi."
+    },
+    {
+      "id": "faith_live_heart_signs_companion_2",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abu Tolib رضي الله عنه rivoyat qiladilar:\nU dedilar:\n“Iymon qalbdagi oq nuqtadan boshlanadi. Iymon ortgani sari oqlik ham ortib boradi, hatto butun qalb oppoq bo‘ladi. Nifoq esa qora nuqtadan boshlanadi. U kuchaygani sari qorayish butun qalbni qoplaydi.”\nRivoyat qilgan:\nIbn Abu Shaybah, *«Al-Musannaf»*, Hadis №30384."
+    },
+    {
+      "id": "faith_live_heart_signs_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar qalbning holati doimo o‘zgarib turishini yaxshi bilganlar. Yaxshi amallar qalbni mustahkamlaydi va uni nur bilan to‘ldiradi. Gunohlar esa, agar inson tavba qilmasa, qalbni asta-sekin qotiradi."
+    },
+    {
+      "id": "faith_live_heart_signs_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_2",
+      "type": "quote",
+      "text": "“Qalbning kasalliklari ham, davolari ham bor. Uning hayoti Allohni zikr qilishdadir, ozuqasi iymondadir, shifosi esa ixlos va tavbadadir.”"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *«Ighasat al-Lahfan».*"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar qalb doimiy ruhiy ozuqaga muhtoj ekanini ko‘rsatadi."
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_5",
+      "type": "mainText",
+      "text": "Agar inson uni iymon bilan oziqlantirmasa, qalb asta-sekin zaiflashadi."
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn Taymiyya رحمه الله yozganlar:"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_7",
+      "type": "quote",
+      "text": "“Bu dunyoda ham bir jannat bor. Kim unga bu yerda kirmasa, Oxirat jannatiga ham kira olmaydi.”"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_8",
+      "type": "mainText",
+      "text": "Manba: *«Majmu' al-Fatawa».*"
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_9",
+      "type": "mainText",
+      "text": "Ulamolar bu so‘zlarni iymonning shirinligi, Allohga muhabbat, qalb xotirjamligi va Unga yaqinlik deb sharhlaganlar."
+    },
+    {
+      "id": "faith_live_heart_signs_scholars_10",
+      "type": "mainText",
+      "text": "Bu holat tirik qalbning eng buyuk belgilaridan biridir."
+    },
+    {
+      "id": "faith_live_heart_signs_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_1",
+      "type": "mainText",
+      "text": "Tirik qalb hech qachon xato qilmaydigan qalb emas."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_2",
+      "type": "mainText",
+      "text": "U Allohga qaytishdan to‘xtamaydigan qalbdir."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_3",
+      "type": "mainText",
+      "text": "Bunday qalb haqiqatni tez qabul qiladi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_4",
+      "type": "mainText",
+      "text": "Qur’onni tinglashni yaxshi ko‘radi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_5",
+      "type": "mainText",
+      "text": "Nasihatlardan foyda oladi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_6",
+      "type": "mainText",
+      "text": "Ibodatdan quvonadi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_7",
+      "type": "mainText",
+      "text": "Gunohdan keyin pushaymon bo‘ladi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_8",
+      "type": "mainText",
+      "text": "O‘zini isloh qilishga intiladi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_9",
+      "type": "mainText",
+      "text": "Solih insonlarni yaxshi ko‘radi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_10",
+      "type": "mainText",
+      "text": "Allohdan uzoqlashtiradigan narsalardan chetlanishga harakat qiladi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_11",
+      "type": "mainText",
+      "text": "Tirik qalbning belgilariga quyidagilar kiradi:"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_12",
+      "type": "mainText",
+      "text": "Allohga muhabbat va Unga yaqinlashish istagi;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_13",
+      "type": "mainText",
+      "text": "namoz, Qur’on, zikr va duodan quvonish;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_14",
+      "type": "mainText",
+      "text": "gunohdan keyingi pushaymonlik;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_15",
+      "type": "mainText",
+      "text": "tavba qilish va o‘zini isloh etish istagi;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_16",
+      "type": "mainText",
+      "text": "Allohning Kalomi oldida kamtarlik;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_17",
+      "type": "mainText",
+      "text": "yaxshi amallarga intilish;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_18",
+      "type": "mainText",
+      "text": "haqiqat nafs istagiga qarshi bo‘lsa ham, uni sevish;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_19",
+      "type": "mainText",
+      "text": "foydali ilm olishga qiziqish;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_20",
+      "type": "mainText",
+      "text": "odamlarga rahm-shafqat ko‘rsatish;"
+    },
+    {
+      "id": "faith_live_heart_signs_simple_21",
+      "type": "mainText",
+      "text": "qalbning pokligiga doimo g‘amxo‘rlik qilish."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_22",
+      "type": "mainText",
+      "text": "Agar inson o‘zida bu sifatlarni ko‘rsa, Allohga shukr qilishi va ularni saqlab qolishini so‘rashi kerak."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_23",
+      "type": "mainText",
+      "text": "Agar ayrim sifatlar zaiflashgan bo‘lsa, bu umidsizlikka sabab emas."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_24",
+      "type": "mainText",
+      "text": "Bu Allohga qaytish uchun ogohlantirishdir."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_25",
+      "type": "mainText",
+      "text": "Qalb zaiflikdan keyin yana tirilishi mumkin."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_26",
+      "type": "mainText",
+      "text": "Allohning rahmati bilan u yana iymon nuri bilan to‘lishi mumkin."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_27",
+      "type": "mainText",
+      "text": "Sog‘lom daraxtni tasavvur qiling."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_28",
+      "type": "mainText",
+      "text": "U yetarli suv va quyosh nurini oladi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_29",
+      "type": "mainText",
+      "text": "Barglari yashil bo‘ladi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_30",
+      "type": "mainText",
+      "text": "Meva beradi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_31",
+      "type": "mainText",
+      "text": "Hatto kuchli shamol ham uni osonlik bilan sindirolmaydi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_32",
+      "type": "mainText",
+      "text": "Ammo daraxt uzoq vaqt sug‘orilmasa, asta-sekin quriy boshlaydi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_33",
+      "type": "mainText",
+      "text": "Avval buni deyarli sezib bo‘lmaydi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_34",
+      "type": "mainText",
+      "text": "Keyin barglari sarg‘ayadi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_35",
+      "type": "mainText",
+      "text": "So‘ngra meva berishni to‘xtatadi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_36",
+      "type": "mainText",
+      "text": "Insonning qalbi ham xuddi shunday."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_37",
+      "type": "mainText",
+      "text": "Agar u Qur'on, namoz, zikr va ixlos bilan oziqlansa, tirik va mustahkam bo‘lib qoladi."
+    },
+    {
+      "id": "faith_live_heart_signs_simple_38",
+      "type": "mainText",
+      "text": "Agar inson Allohni unutib qo‘ysa, qalbi asta-sekin ruhiy quvvatini yo‘qota boshlaydi."
+    },
+    {
+      "id": "faith_live_heart_signs_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "faith_live_heart_signs_life_examples",
+      "type": "list",
+      "items": [
+        "Hatto kuchli shamol ham uni osonlik bilan sindirolmaydi.",
+        "Ammo daraxt uzoq vaqt sug‘orilmasa, asta-sekin quriy boshlaydi.",
+        "Agar u Qur'on, namoz, zikr va ixlos bilan oziqlansa, tirik va mustahkam bo‘lib qoladi."
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Tirik qalb hech qachon gunoh qilmaydi.\" Yo‘q. Hatto solih insonlar ham xato qilishlari mumkin. Tirik qalbning farqi shundaki, u tez tavba qiladi va Allohga qaytadi."
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Agar ibodat paytida kuchli hissiyotlarni sezmasam, demak qalbim o‘lik.\" Yo‘q. Qalbning holati o‘zgarib turadi. Mo‘min o‘zida alohida ruhiy ko‘tarinkilikni his qilmasa ham, Allohga ibodat qilishda davom etadi."
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Faqat tashqi amallarni to‘g‘rilash kifoya.\" Yo‘q. Islom avvalo qalbni isloh qilishni talab qiladi. Insonning so‘zlari va amallarini aynan qalb boshqaradi."
+    },
+    {
+      "id": "faith_live_heart_signs_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Agar qalb qotib qolgan bo‘lsa, uni endi o‘zgartirib bo‘lmaydi.\" Yo‘q. Alloh ixlos bilan tavba qilib qaytgan har bir inson uchun tavba eshigini ochiq qoldirgan. Hatto uzoq davom etgan g‘aflatdan keyin ham qalb Allohning rahmati bilan yana tirilishi mumkin."
+    },
+    {
+      "id": "faith_live_heart_signs_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "faith_live_heart_signs_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga halol javob bering:",
+      "items": [
+        "Namoz qalbimga xotirjamlik olib keladimi?",
+        "Qur'onni o‘qiganimda yoki eshitganimda qalbim yumshaydimi?",
+        "Gunoh qilganimdan keyin pushaymon bo‘lamanmi?",
+        "Kun davomida Allohni ko‘proq eslashga intilamanmi?",
+        "Bugun o‘zimda tirik qalbning qaysi belgilarini ko‘ryapman?"
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_live_heart_signs_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Har bir namozdan keyin kamida besh daqiqa Qur'on tilovat qiling yoki xotirjam zikr bilan mashg‘ul bo‘ling va qalbingizning holati haqida tafakkur qiling.",
+        "Sizni Allohga yaqinlashtiradigan kamida bitta yaxshi amalni bajaring: biror kishiga yordam bering, yashirin sadaqa qiling yoki qilgan gunohingiz uchun chin dildan tavba qiling.",
+        "Har oqshom ilovada bugun qalbingizni nima jonlantirgani va nima uni zaiflashtirganini yozib boring."
+      ]
+    },
+    {
+      "id": "faith_live_heart_signs_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_live_heart_signs_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Tirik qalb Allohni sevadi va Unga itoat qilishni istaydi.",
+        "Mustahkam iymon faqat so‘zlarda emas, balki qalbning holatida ham namoyon bo‘ladi.",
+        "Qur'on, namoz, zikr va chin dildan qilingan tavba qalbni tiriltiradi.",
+        "Gunohlar, g‘aflat va Allohdan uzoqlashish qalbni qotiradi.",
+        "Mo‘min qalbining holatini doimo kuzatadi va Allohdan uni mustahkam qilishini so‘raydi.",
+        "Insonning qalbi qanchalik tirik bo‘lsa, uning iymoni shunchalik kuchli bo‘ladi, yaxshi amallarni bajarish shunchalik osonlashadi va u Allohning roziligiga shunchalik yaqinlashadi."
+      ]
+    }
+  ]
+}

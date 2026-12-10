@@ -1,0 +1,560 @@
+{
+  "lessonId": "topic_faith_angels",
+  "title": "Belief in the Angels",
+  "subtitle": "Belief in the angels is one of the six pillars of iman: conviction in the existence of Allah's noble creations of light who are fully obedient to Him and carry out His commands.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:285; At-Tahrim 66:6; Fatir 35:1",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Muslim 8, 2996, 654; Al-Bukhari 555; Muslim 632",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; al-Nawawi",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "angels_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "angels_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "angels_why_2",
+      "type": "introduction",
+      "text": "The first person believes in Allah, performs the prayers, and tries to practice Islam."
+    },
+    {
+      "id": "angels_why_3",
+      "type": "introduction",
+      "text": "However, he rarely thinks about the existence of the angels."
+    },
+    {
+      "id": "angels_why_4",
+      "type": "introduction",
+      "text": "He forgets that angels are constantly beside him, recording every word he says and every action he performs."
+    },
+    {
+      "id": "angels_why_5",
+      "type": "introduction",
+      "text": "When he is alone, he feels as though no one is watching him."
+    },
+    {
+      "id": "angels_why_6",
+      "type": "introduction",
+      "text": "As a result, committing sins, speaking forbidden words, and delaying repentance become easier."
+    },
+    {
+      "id": "angels_why_7",
+      "type": "introduction",
+      "text": "Over time, his heart becomes less careful about his actions."
+    },
+    {
+      "id": "angels_why_8",
+      "type": "introduction",
+      "text": "The second person also worships Allah."
+    },
+    {
+      "id": "angels_why_9",
+      "type": "introduction",
+      "text": "But he firmly believes in the angels exactly as Allah and His Messenger ﷺ taught."
+    },
+    {
+      "id": "angels_why_10",
+      "type": "introduction",
+      "text": "He knows that the angels are Allah's honored creation who never disobey Him."
+    },
+    {
+      "id": "angels_why_11",
+      "type": "introduction",
+      "text": "He constantly remembers that every word and every action is being recorded."
+    },
+    {
+      "id": "angels_why_12",
+      "type": "introduction",
+      "text": "Whenever he is tempted to commit a sin, he remembers that it will be written down."
+    },
+    {
+      "id": "angels_why_13",
+      "type": "introduction",
+      "text": "Whenever he performs a good deed, he hopes that it will also be recorded among his righteous deeds."
+    },
+    {
+      "id": "angels_why_14",
+      "type": "introduction",
+      "text": "Therefore, he becomes much more careful about his words, actions, and intentions."
+    },
+    {
+      "id": "angels_why_15",
+      "type": "introduction",
+      "text": "As time passes, his God-consciousness grows stronger, and his heart becomes more alive and attentive."
+    },
+    {
+      "id": "angels_why_16",
+      "type": "introduction",
+      "text": "Which of these two people will have greater self-control?"
+    },
+    {
+      "id": "angels_why_17",
+      "type": "introduction",
+      "text": "Whose faith will become stronger?"
+    },
+    {
+      "id": "angels_why_18",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "angels_why_19",
+      "type": "introduction",
+      "text": "Belief in the angels is one of the six pillars of Iman. It constantly reminds a believer of Allah's greatness, personal accountability, and the approach of the Day of Judgment."
+    },
+    {
+      "id": "angels_why_20",
+      "type": "introduction",
+      "text": "No one's faith is complete without believing in the angels."
+    },
+    {
+      "id": "angels_why_21",
+      "type": "introduction",
+      "text": "The angels are unseen beings created by Allah from light."
+    },
+    {
+      "id": "angels_why_22",
+      "type": "introduction",
+      "text": "Every angel carries out the duty assigned by Allah and never disobeys Him."
+    },
+    {
+      "id": "angels_why_23",
+      "type": "introduction",
+      "text": "Some angels bring revelation, others record people's deeds, others protect people by Allah's command, others take souls at the appointed time, while others carry the Throne of Allah and worship Him continuously."
+    },
+    {
+      "id": "angels_why_24",
+      "type": "introduction",
+      "text": "Every Prophet taught people to believe in the angels."
+    },
+    {
+      "id": "angels_why_25",
+      "type": "introduction",
+      "text": "This truth was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "angels_why_26",
+      "type": "introduction",
+      "text": "He explained to his Companions in detail who the angels are, what responsibilities they have, and what role they play in human life."
+    },
+    {
+      "id": "angels_why_27",
+      "type": "introduction",
+      "text": "Therefore, Islam nurtures believers who remain aware of the presence of the angels, respect them, avoid sins both publicly and privately, and strive to increase in righteous deeds."
+    },
+    {
+      "id": "angels_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why belief in the angels is an essential part of Iman;",
+        "who the angels are and what qualities they possess;",
+        "what responsibilities Allah has assigned to the angels;",
+        "what the Qur'an and the Sunnah teach about the angels;",
+        "how belief in the angels influences the behavior of a Muslim."
+      ]
+    },
+    {
+      "id": "angels_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "angels_main_1",
+      "type": "mainText",
+      "text": "Belief in the angels is the firm conviction that angels truly exist, that Allah created them from light, that they are honored servants of Allah who never disobey Him, faithfully carry out every duty entrusted to them, and act only by His command."
+    },
+    {
+      "id": "angels_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "angels_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"The Messenger has believed in what was revealed to him from his Lord, and so have the believers. All of them have believed in Allah, His angels, His Books, and His Messengers...\"\nSurah Al-Baqarah, 2:285."
+    },
+    {
+      "id": "angels_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nBelief in the angels is an obligatory part of every Muslim's faith."
+    },
+    {
+      "id": "angels_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"They do not disobey Allah in what He commands them, and they do whatever they are commanded.\"\nSurah At-Tahrim, 66:6."
+    },
+    {
+      "id": "angels_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nThe angels never commit sins and obey Allah completely."
+    },
+    {
+      "id": "angels_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"All praise belongs to Allah, the Creator of the heavens and the earth, Who made the angels messengers with two, three, and four wings...\"\nSurah Fatir, 35:1."
+    },
+    {
+      "id": "angels_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah created the angels with different characteristics according to the responsibilities He assigned to them."
+    },
+    {
+      "id": "angels_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "angels_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Umar ibn Al-Khattab رضي الله عنه\nIn the famous Hadith of Jibril, the Messenger of Allah ﷺ said:\n\"Iman is to believe in Allah, His angels, His Books, His Messengers, the Last Day, and divine decree, both its good and its difficult aspects.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 8."
+    },
+    {
+      "id": "angels_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nBelief in the angels is one of the six essential pillars of Iman."
+    },
+    {
+      "id": "angels_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Aisha رضي الله عنها\nThe Messenger of Allah ﷺ said:\n\"The angels were created from light, the jinn were created from smokeless fire, and Adam was created from that which has been described to you.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2996."
+    },
+    {
+      "id": "angels_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe angels are a unique creation of Allah, created from light, and they differ in nature from both humans and jinn."
+    },
+    {
+      "id": "angels_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "angels_companion_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Mas'ud رضي الله عنه\nHe said:\n\"Whoever wishes to meet Allah tomorrow as a Muslim should carefully preserve these prayers to which the call to prayer is made. Indeed, Allah prescribed for your Prophet ﷺ the ways of guidance.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 654."
+    },
+    {
+      "id": "angels_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this narration?\n\nThe Companions understood that the angels are constantly present among the believers, attend places of worship, and love those who obey Allah. Therefore, they strove to live in a way that earned the pleasure of Allah and the honor of the angels."
+    },
+    {
+      "id": "angels_companion_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"The angels take turns among you by night and by day. They gather at the Fajr and the Asr prayers. Then those who stayed with you during the night ascend, and Allah—although He knows best—asks them: 'In what condition did you leave My servants?' They reply: 'We left them while they were praying, and we came to them while they were praying.'\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 555.\nImam Muslim, Sahih, Hadith No. 632."
+    },
+    {
+      "id": "angels_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nThe angels observe the worship of the believers and testify before Allah about their righteous deeds. This encourages Muslims to guard their prayers and remain steadfast in worship."
+    },
+    {
+      "id": "angels_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "angels_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "angels_scholars_2",
+      "type": "quote",
+      "text": "\"The stronger a person's belief in the unseen becomes, the more complete that person's faith becomes.\""
+    },
+    {
+      "id": "angels_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Madarij As-Salikin.*"
+    },
+    {
+      "id": "angels_scholars_4",
+      "type": "mainText",
+      "text": "These words remind us that belief in the angels strengthens certainty in everything that Allah has revealed."
+    },
+    {
+      "id": "angels_scholars_5",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "angels_scholars_6",
+      "type": "quote",
+      "text": "\"Belief in the angels means believing in their existence and in everything authentically reported about them in the Qur'an and the Sunnah.\""
+    },
+    {
+      "id": "angels_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim.*"
+    },
+    {
+      "id": "angels_scholars_8",
+      "type": "mainText",
+      "text": "These words show that a Muslim accepts everything revealed about the angels without adding to it or denying any part of it."
+    },
+    {
+      "id": "angels_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "angels_simple_1",
+      "type": "mainText",
+      "text": "The angels are a special creation of Allah."
+    },
+    {
+      "id": "angels_simple_2",
+      "type": "mainText",
+      "text": "They were created from light."
+    },
+    {
+      "id": "angels_simple_3",
+      "type": "mainText",
+      "text": "Although we cannot normally see them, they are just as real as human beings and jinn."
+    },
+    {
+      "id": "angels_simple_4",
+      "type": "mainText",
+      "text": "They are not divine beings, they possess no independent power, and they are not worthy of worship."
+    },
+    {
+      "id": "angels_simple_5",
+      "type": "mainText",
+      "text": "They are obedient servants of Allah."
+    },
+    {
+      "id": "angels_simple_6",
+      "type": "mainText",
+      "text": "The angels:"
+    },
+    {
+      "id": "angels_simple_7",
+      "type": "mainText",
+      "text": "never commit sins;"
+    },
+    {
+      "id": "angels_simple_8",
+      "type": "mainText",
+      "text": "never disobey Allah;"
+    },
+    {
+      "id": "angels_simple_9",
+      "type": "mainText",
+      "text": "carry out every command of Allah without hesitation;"
+    },
+    {
+      "id": "angels_simple_10",
+      "type": "mainText",
+      "text": "worship Allah continuously;"
+    },
+    {
+      "id": "angels_simple_11",
+      "type": "mainText",
+      "text": "possess immense strength granted by Allah;"
+    },
+    {
+      "id": "angels_simple_12",
+      "type": "mainText",
+      "text": "never become tired of worship."
+    },
+    {
+      "id": "angels_simple_13",
+      "type": "mainText",
+      "text": "Every angel has a specific responsibility."
+    },
+    {
+      "id": "angels_simple_14",
+      "type": "mainText",
+      "text": "For example:"
+    },
+    {
+      "id": "angels_simple_15",
+      "type": "mainText",
+      "text": "Jibril (Gabriel) عليه السلام delivered revelation to the Prophets;"
+    },
+    {
+      "id": "angels_simple_16",
+      "type": "mainText",
+      "text": "Mika'il (Michael) عليه السلام is responsible for rain and provision by Allah's command;"
+    },
+    {
+      "id": "angels_simple_17",
+      "type": "mainText",
+      "text": "Israfil عليه السلام will blow the Trumpet by Allah's command;"
+    },
+    {
+      "id": "angels_simple_18",
+      "type": "mainText",
+      "text": "the Angel of Death takes the souls of people by Allah's command;"
+    },
+    {
+      "id": "angels_simple_19",
+      "type": "mainText",
+      "text": "the recording angels write down every person's deeds;"
+    },
+    {
+      "id": "angels_simple_20",
+      "type": "mainText",
+      "text": "other angels guard people by Allah's permission;"
+    },
+    {
+      "id": "angels_simple_21",
+      "type": "mainText",
+      "text": "some angels continuously glorify Allah and carry His Throne."
+    },
+    {
+      "id": "angels_simple_22",
+      "type": "mainText",
+      "text": "A believer loves the angels, believes everything Allah has revealed about them, but worships Allah alone."
+    },
+    {
+      "id": "angels_simple_23",
+      "type": "mainText",
+      "text": "Imagine someone who knows that a room is under constant video surveillance."
+    },
+    {
+      "id": "angels_simple_24",
+      "type": "mainText",
+      "text": "Such a person naturally becomes more careful about every word and every action."
+    },
+    {
+      "id": "angels_simple_25",
+      "type": "mainText",
+      "text": "The awareness of the angels is even greater than that."
+    },
+    {
+      "id": "angels_simple_26",
+      "type": "mainText",
+      "text": "By Allah's command, they record not only our actions but also every word we speak."
+    },
+    {
+      "id": "angels_simple_27",
+      "type": "mainText",
+      "text": "Remembering this helps a Muslim avoid sins and strive to perform more righteous deeds."
+    },
+    {
+      "id": "angels_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "angels_life_examples",
+      "type": "list",
+      "items": [
+        "Such a person naturally becomes more careful about every word and every action.",
+        "The awareness of the angels is even greater than that.",
+        "By Allah's command, they record not only our actions but also every word we speak."
+      ]
+    },
+    {
+      "id": "angels_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "angels_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"Angels are only symbols of goodness, not real beings.\" The angels are real creations of Allah. They were created from light, and belief in their existence is an essential part of Iman."
+    },
+    {
+      "id": "angels_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"It is permissible to worship the angels or ask them for help.\" The angels are only servants of Allah. They are not worthy of worship, and all supplication must be directed to Allah alone."
+    },
+    {
+      "id": "angels_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"The angels can disobey Allah.\" Allah has informed us that the angels never disobey Him and always carry out His commands."
+    },
+    {
+      "id": "angels_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Belief in the angels has no effect on a person's behavior.\" On the contrary, remembering that the angels record every word and every deed makes a believer far more careful about personal conduct."
+    },
+    {
+      "id": "angels_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "angels_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I believe in the angels exactly as taught in the Qur'an and the Sunnah?",
+        "Do I remember that every word and action is constantly being recorded?",
+        "Does my belief in the angels encourage me to perform more righteous deeds?",
+        "Do I avoid sins even when no other people can see me?",
+        "Do I thank Allah for guiding me to the true faith?"
+      ]
+    },
+    {
+      "id": "angels_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "angels_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Before speaking or acting, remind yourself that the angels are recording every word and every deed.",
+        "Give special attention to the Fajr and Asr prayers, remembering the hadith about the angels changing their shifts at those times.",
+        "Every evening, record in the app one occasion when remembering the angels stopped you from committing a sin or encouraged you to perform a good deed."
+      ]
+    },
+    {
+      "id": "angels_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "angels_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Belief in the angels is one of the six pillars of Iman.",
+        "The angels are real creations of Allah, created from light and completely obedient to their Lord.",
+        "Every angel fulfills the duty assigned by Allah and never disobeys Him.",
+        "The angels record people's words and deeds, attend certain acts of worship, and carry out many other commands of Allah.",
+        "The Messenger of Allah ﷺ taught Muslims in detail what they must believe concerning the angels.",
+        "The stronger a believer's faith in the angels becomes, the more constantly that believer remembers their presence, strives to increase righteous deeds, avoids sins knowing that everything is being recorded by Allah's command, the stronger that believer's Iman becomes, the purer the deeds become, and the closer that believer comes to the pleasure of Almighty Allah."
+      ]
+    }
+  ]
+}

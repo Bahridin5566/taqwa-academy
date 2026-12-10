@@ -1,0 +1,123 @@
+{
+  "lessonId": "topic_family_internal_debts",
+  "title": "Oila ichidagi qarzlar",
+  "subtitle": "«Oila ichidagi qarzlar» mavzusi bilimni, Alloh huzuridagi rostgo‘ylikni va odamlar haqqiga ehtiyotkor munosabatni talab qiladi. Uni shiorga, bitta iqtibosga yoki boshqalarning qalbini baholashga qisqartirib bo‘lmaydi. Material e’tiqod, niyat, amal va oqibat orasidagi bog‘lanishni ko‘rsatadi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "family_internal_debts_1",
+      "type": "section",
+      "title": "Mavzu nega muhim"
+    },
+    {
+      "id": "family_internal_debts_2",
+      "type": "introduction",
+      "text": "«Oila ichidagi qarzlar» mavzusi bilimni, Alloh huzuridagi rostgo‘ylikni va odamlar haqqiga ehtiyotkor munosabatni talab qiladi. Uni shiorga, bitta iqtibosga yoki boshqalarning qalbini baholashga qisqartirib bo‘lmaydi. Material e’tiqod, niyat, amal va oqibat orasidagi bog‘lanishni ko‘rsatadi."
+    },
+    {
+      "id": "family_internal_debts_3",
+      "type": "section",
+      "title": "O‘rganish maqsadi"
+    },
+    {
+      "id": "family_internal_debts_4",
+      "type": "mainText",
+      "text": "«Oila ichidagi qarzlar» mavzusida: O‘quvchi asosiy ma’naviy tamoyilni tushunishi, ikki chekkani tanishi, kichik va bajariladigan qadamni tanlashi hamda qachon olim, shifokor, psixolog, huquqshunos yoki boshqa mutaxassis kerakligini bilishi lozim."
+    },
+    {
+      "id": "family_internal_debts_5",
+      "type": "section",
+      "title": "Qur’on va Sunnatdagi tayanch tamoyillar"
+    },
+    {
+      "id": "family_internal_debts_6",
+      "type": "mainText",
+      "text": "«Oila ichidagi qarzlar» mavzusida: Qur’on adolat va ehsonni buyuradi (16:90), bilimsiz gapirishdan qaytaradi (17:36), o‘zini hisob-kitob qilishga chaqiradi (59:18) va o‘zgarishni insonning ichki islohiga bog‘laydi (13:11). Sunnat amallarni niyatga bog‘laydi (Buxoriy, №1; Muslim, №1907), boshqaga yaxshilik tilashni o‘rgatadi (Buxoriy, №13; Muslim, №45) va zarar yetkazishni rad etadi (Ibn Moja, №2340; daraja va kontekst tahrirda tekshiriladi)."
+    },
+    {
+      "id": "family_internal_debts_7",
+      "type": "section",
+      "title": "Mavzuni qanday tushunish kerak"
+    },
+    {
+      "id": "family_internal_debts_8",
+      "type": "mainText",
+      "text": "«Oila ichidagi qarzlar» mavzusida: Oila odobi rahm-shafqat, kelishuv, qadr-qimmatni saqlash va belgilangan haqlarni ado etishga quriladi. Hech qanday o‘quv nasihati zo‘ravonlikni oqlamaydi. Hayot, sog‘liq, bola yoki mol-mulkka tahdid bo‘lsa, xavfsizlik, mutaxassis yordami va qonuniy choralar birinchi o‘rinda turadi. Nikoh, taloq, nafaqa va vasiylik hukmi tafsilotga bog‘liq."
+    },
+    {
+      "id": "family_internal_debts_9",
+      "type": "section",
+      "title": "Amaliy tatbiq"
+    },
+    {
+      "id": "family_internal_debts_10",
+      "type": "mainText",
+      "text": "«Oila ichidagi qarzlar» mavzusida: O‘zini oqlamasdan va tahqirlamasdan muhasaba qiling: fakt, niyat, boshqa insonning haqqi va ehtimoliy zararni yozing. So‘ng joiz qadam, muddat va yordam beradigan kishini belgilang. Taloq, mol-mulk, sog‘liq yoki xavfsizlik masalasida faqat ushbu o‘quv matniga tayanmang."
+    },
+    {
+      "id": "family_internal_debts_11",
+      "type": "section",
+      "title": "Saqlanish kerak bo‘lgan xatolar"
+    },
+    {
+      "id": "family_internal_debts_12",
+      "type": "mainText",
+      "text": "«Oila ichidagi qarzlar» mavzusida: Boshqalarning yashirin niyatini hukm qilmaslik; ruhiy nasihatni tibbiy tashxisga aylantirmaslik; bir fiqhiy qarashni yagona yo‘l deb ko‘rsatmaslik; diniy so‘zlarni nazorat, zo‘ravonlik yoki haqqni tortib olish uchun ishlatmaslik; manba va kontekstni tekshirmasdan iqtibos keltirmaslik."
+    },
+    {
+      "id": "family_internal_debts_13",
+      "type": "section",
+      "title": "O‘zini tekshirish savollari"
+    },
+    {
+      "id": "family_internal_debts_14",
+      "type": "questions",
+      "title": "O‘zini tekshirish savollari",
+      "items": [
+        "«Oila ichidagi qarzlar» mavzusida: 1. Qarorim asosida qaysi e’tiqod turibdi?",
+        "Kimning haqqiga ta’sir qiladi?",
+        "Tekshirilgan dalil bormi?",
+        "Bugun qaysi kichik qadamni tashlayman?",
+        "Mutaxassis maslahati kerakmi?"
+      ]
+    },
+    {
+      "id": "family_internal_debts_15",
+      "type": "section",
+      "title": "Qisqa xulosa"
+    },
+    {
+      "id": "family_internal_debts_16",
+      "type": "mainText",
+      "text": "«Oila ichidagi qarzlar» mavzusini to‘g‘ri o‘rganish ixlos, bilim, amal va mas’uliyatni birlashtiradi. Maqsad boshqalarni shoshma hukm qilish emas, Allohga ibodat va o‘zini isloh qilishdir."
+    }
+  ]
+}

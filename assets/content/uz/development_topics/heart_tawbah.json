@@ -1,0 +1,502 @@
+{
+  "lessonId": "topic_heart_tawbah",
+  "title": "Tavba: Allohga qaytish",
+  "subtitle": "Tavba — o‘lim lahzasigacha ochiq qoladigan samimiy qaytish eshigidir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "At-Tahrim 66:8; Al-Baqarah 2:222; Az-Zumar 39:53",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari, Sahih Muslim, Sunan Abu Dawud, Sunan at-Tirmidhi",
+      "reference": "Al-Bukhari 6308, 6309; Muslim 2747, 2749; Abu Dawud 1521; At-Tirmidhi 406",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "An-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "tawbah_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "tawbah_why_1",
+      "type": "introduction",
+      "text": "Har bir inson xato qiladi."
+    },
+    {
+      "id": "tawbah_why_2",
+      "type": "introduction",
+      "text": "Payg‘ambarlardan boshqa gunohsiz umr kechirgan biror inson yo‘q."
+    },
+    {
+      "id": "tawbah_why_3",
+      "type": "introduction",
+      "text": "Ba'zilar gunohni tillari bilan qiladilar."
+    },
+    {
+      "id": "tawbah_why_4",
+      "type": "introduction",
+      "text": "Boshqalar amallari bilan."
+    },
+    {
+      "id": "tawbah_why_5",
+      "type": "introduction",
+      "text": "Yana boshqalar esa qalblarida hasad, kibr, adovat yoki yomon gumonlarni saqlash orqali gunoh qiladilar."
+    },
+    {
+      "id": "tawbah_why_6",
+      "type": "introduction",
+      "text": "Ammo Islom insonni gunohlari bilan yolg‘iz qoldirmaydi."
+    },
+    {
+      "id": "tawbah_why_7",
+      "type": "introduction",
+      "text": "Alloh bandalari uchun o‘lim lahzasigacha ochiq qoladigan bir eshikni ochib qo‘ygan."
+    },
+    {
+      "id": "tawbah_why_8",
+      "type": "introduction",
+      "text": "Bu eshik tavba deb ataladi — Allohga chin dildan qaytish."
+    },
+    {
+      "id": "tawbah_why_9",
+      "type": "introduction",
+      "text": "Inson qancha gunoh qilgan bo‘lishidan qat'i nazar."
+    },
+    {
+      "id": "tawbah_why_10",
+      "type": "introduction",
+      "text": "U Parvardigoridan qanchalik uzoqlashgan bo‘lishidan qat'i nazar."
+    },
+    {
+      "id": "tawbah_why_11",
+      "type": "introduction",
+      "text": "Inson tirik ekan va chin dildan tavba qilar ekan, Allohga qaytish yo‘li uning uchun ochiq bo‘ladi."
+    },
+    {
+      "id": "tawbah_why_12",
+      "type": "introduction",
+      "text": "Shuning uchun tavba shunchaki o‘tgan ishlardan afsuslanish emas."
+    },
+    {
+      "id": "tawbah_why_13",
+      "type": "introduction",
+      "text": "Tavba — yangi hayotning boshlanishidir."
+    },
+    {
+      "id": "tawbah_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "tavba nima ekanini;",
+        "nima uchun Alloh tavba qiluvchilarni sevishini;",
+        "haqiqiy tavbaning qanday shartlari borligini;",
+        "odamlar tavba qilishda qanday xatolarga yo‘l qo‘yishini;",
+        "tavbani kundalik hayotingizning ajralmas qismiga qanday aylantirishni.",
+        "________________________________________"
+      ]
+    },
+    {
+      "id": "tawbah_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "tawbah_main_1",
+      "type": "mainText",
+      "text": "Tavba — bu gunohdan chin dildan pushaymon bo‘lish, uni tark etish, unga qaytmaslikka qat'iy ahd qilish va yetkazilgan zararni tuzatishga intilish orqali Allohga samimiy qaytishdir."
+    },
+    {
+      "id": "tawbah_main_2",
+      "type": "mainText",
+      "text": "Samimiy tavba qalbni poklaydi, gunohlarni o‘chiradi va insonni Parvardigoriga yaqinlashtiradi."
+    },
+    {
+      "id": "tawbah_main_3",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "tawbah_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "tawbah_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey iymon keltirganlar! Allohga chin tavba bilan tavba qiling.\"\n\"At-Tahrim\" surasi, 66:8."
+    },
+    {
+      "id": "tawbah_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh bu oyatda kofirlarga emas, balki mo‘minlarga murojaat qilmoqda. Bu shuni anglatadiki, hatto mo‘min ham doimo tavbaga muhtoj. Tavba bir martalik amal emas, balki har bir musulmonning hayotining ajralmas qismidir. ________________________________________"
+    },
+    {
+      "id": "tawbah_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, Alloh tavba qiluvchilarni va poklanuvchilarni sevadi.\"\n\"Al-Baqara\" surasi, 2:222."
+    },
+    {
+      "id": "tawbah_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAllohning muhabbati mo‘min uchun eng ulug‘ mukofotdir. Bu oyat Allohning cheksiz rahmatini ko‘rsatadi. U nafaqat bandalarining tavbasini qabul qiladi, balki doimo Unga qaytib turadigan kishilarni sevadi. Shuning uchun gunoh insonni umidsizlikka emas, balki samimiy tavbaga olib kelishi kerak. ________________________________________"
+    },
+    {
+      "id": "tawbah_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ayting: 'Ey o‘z jonlariga zulm qilgan bandalarim! Allohning rahmatidan noumid bo‘lmanglar. Albatta, Alloh barcha gunohlarni mag‘firat qiladi. Darhaqiqat, U — Mag‘firatli va Mehribondir.'\"\n\"Az-Zumar\" surasi, 39:53."
+    },
+    {
+      "id": "tawbah_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nBu Qur'ondagi eng umid baxsh etuvchi oyatlardan biridir. Insonning gunohlari qanchalik ko‘p bo‘lmasin, Allohning rahmati ulardan ham buyukdir. Faqat bitta narsani qilish mumkin emas — Allohning rahmatidan umid uzish va Unga qaytishdan voz kechish. ________________________________________"
+    },
+    {
+      "id": "tawbah_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "tawbah_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Anas ibn Molik رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Albatta, Alloh bandasining tavbasidan sahroda tuyasini yo‘qotib, keyin uni kutilmaganda topib olgan kishidan ham ko‘proq shod bo‘ladi.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", Hadis №6309.\nImom Muslim, \"Sahih\", Hadis №2747."
+    },
+    {
+      "id": "tawbah_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nBu hadis Allohning cheksiz rahmatini ko‘rsatadi. Alloh O‘ziga qaytgan bandasini rad etmaydi. Aksincha, U bandasining samimiy tavba qilib, to‘g‘ri yo‘lga qaytishini sevadi. ________________________________________"
+    },
+    {
+      "id": "tawbah_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Jonim Qo‘lida bo‘lgan Zotga qasamki! Agar siz gunoh qilmagan bo‘lsangiz, Alloh sizlarni ketkazib, gunoh qiladigan, keyin Allohdan mag‘firat so‘raydigan va Alloh ularni mag‘firat qiladigan boshqa bir qavmni keltirar edi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №2749."
+    },
+    {
+      "id": "tawbah_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nIslom inson mutlaqo gunohsiz bo‘lishini talab qilmaydi. Islom har bir gunohdan keyin inson Allohga qaytishini o‘rgatadi. Insonning haqiqiy buyukligi xato qilmasligida emas, balki samimiy tavba qilib, o‘zini isloh qila olishidadir."
+    },
+    {
+      "id": "tawbah_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "tawbah_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Mo‘min o‘z gunohlarini xuddi tog‘ etagida o‘tirib, uning ustiga qulab tushishidan qo‘rqqandek ko‘radi. Fojir esa gunohlarini burni oldidan uchib o‘tgan pashshadek ko‘radi va uni qo‘li bilan haydab yuboradi.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №6308."
+    },
+    {
+      "id": "tawbah_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu rivoyatdan nimani tushunamiz?\n\nInsonning iymoni qanchalik kuchli bo‘lsa, u hatto kichik gunohlarga ham jiddiy qaraydi. U o‘zini oqlamaydi va Allohga itoatsizlikni odatiy hol deb bilmaydi. Aynan mana shunday munosabat insonni doimo tavba qilishga va qalbini poklab borishga undaydi. ________________________________________"
+    },
+    {
+      "id": "tawbah_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abu Bakr as-Siddiq رضي الله عنه aytganlar:\n\"Kim gunoh qilsa, so‘ng tahorat olib, ikki rakat namoz o‘qisa va Allohdan mag‘firat so‘rasa, albatta Alloh uni mag‘firat qiladi.\"\nSo‘ngra u Alloh taoloning quyidagi oyatini o‘qidilar:\n\"Ular biror fahsh ish qilganlarida yoki o‘zlariga zulm qilganlarida Allohni eslaydilar va gunohlari uchun mag‘firat so‘raydilar...\"\n\"Oli Imron\" surasi, 3:135.\nRivoyat qilganlar:\nImom Abu Dovud, \"Sunan\", Hadis №1521.\nImom at-Termiziy, \"Sunan\", Hadis №406.\nHadisni bir qator ulamolar sahih deb baholaganlar."
+    },
+    {
+      "id": "tawbah_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu rivoyatdan nimani tushunamiz?\n\nGunoh qilgandan keyin tavbani kechiktirish to‘g‘ri emas. Inson qilishi mumkin bo‘lgan eng yaxshi ish — darhol tahorat olib, namoz o‘qib va chin dildan Allohdan mag‘firat so‘rab Unga qaytishdir. ________________________________________"
+    },
+    {
+      "id": "tawbah_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "tawbah_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "tawbah_scholars_2",
+      "type": "quote",
+      "text": "\"Ulamolar bir ovozdan ittifoq qilganlarki, har bir gunohdan tavba qilish vojibdir. Agar gunoh faqat banda bilan Alloh o‘rtasida bo‘lsa, tavbaning qabul bo‘lishi uchun uchta shart zarur: gunohni tark etish, qilgan ishidan pushaymon bo‘lish va unga qaytmaslikka qat'iy ahd qilish. Agar gunoh odamlarning haqqi bilan bog‘liq bo‘lsa, u holda ularning haqqini qaytarish yoki ularning roziligini olish ham shartdir.\""
+    },
+    {
+      "id": "tawbah_scholars_3",
+      "type": "mainText",
+      "text": "Manba: \"Riyozus-Solihin\", \"Tavba haqida\" bobi."
+    },
+    {
+      "id": "tawbah_scholars_4",
+      "type": "mainText",
+      "text": "Bu shartlar to‘g‘ri tavbaning asoslari bo‘lib, Ahl as-Sunna ulamolari tomonidan bir ovozdan qabul qilingan."
+    },
+    {
+      "id": "tawbah_scholars_5",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "tawbah_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "tawbah_scholars_7",
+      "type": "quote",
+      "text": "\"Tavba yo‘lning boshi, yo‘lning o‘rtasi va yo‘lning oxiridir. Allohning bandasi umrining oxirigacha tavbaga muhtoj bo‘lib qoladi.\""
+    },
+    {
+      "id": "tawbah_scholars_8",
+      "type": "mainText",
+      "text": "Manba: \"Madorij as-Solikin\"."
+    },
+    {
+      "id": "tawbah_scholars_9",
+      "type": "mainText",
+      "text": "Bu shuni anglatadiki, tavba faqat katta gunoh qilgan odamlar uchun emas."
+    },
+    {
+      "id": "tawbah_scholars_10",
+      "type": "mainText",
+      "text": "Hatto eng solih insonlar ham doimo Allohga tavba bilan qaytib turganlar."
+    },
+    {
+      "id": "tawbah_scholars_11",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "tawbah_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "tawbah_simple_1",
+      "type": "mainText",
+      "text": "\"Tavba\" (التوبة) so‘zi arab tilidagi ت و ب ildizidan kelib chiqqan bo‘lib, quyidagi ma'nolarni anglatadi:"
+    },
+    {
+      "id": "tawbah_simple_2",
+      "type": "mainText",
+      "text": "qaytish;"
+    },
+    {
+      "id": "tawbah_simple_3",
+      "type": "mainText",
+      "text": "yuzlanish;"
+    },
+    {
+      "id": "tawbah_simple_4",
+      "type": "mainText",
+      "text": "uzoqlashgandan keyin yana qaytish."
+    },
+    {
+      "id": "tawbah_simple_5",
+      "type": "mainText",
+      "text": "Shuning uchun tavba faqat:"
+    },
+    {
+      "id": "tawbah_simple_6",
+      "type": "mainText",
+      "text": "\"Men tavba qildim.\""
+    },
+    {
+      "id": "tawbah_simple_7",
+      "type": "mainText",
+      "text": "deb aytish emas."
+    },
+    {
+      "id": "tawbah_simple_8",
+      "type": "mainText",
+      "text": "Haqiqiy tavba — gunoh yo‘lini tark etib, Allohga itoat yo‘liga qaytishdir."
+    },
+    {
+      "id": "tawbah_simple_9",
+      "type": "mainText",
+      "text": "Bu qaytish avvalo qalbda boshlanadi."
+    },
+    {
+      "id": "tawbah_simple_10",
+      "type": "mainText",
+      "text": "So‘ngra u insonning so‘zlarida, amallarida va butun hayotida namoyon bo‘ladi."
+    },
+    {
+      "id": "tawbah_simple_11",
+      "type": "mainText",
+      "text": "Har bir samimiy tavba insonni Allohga yanada yaqinlashtiradi."
+    },
+    {
+      "id": "tawbah_simple_12",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "tawbah_simple_13",
+      "type": "mainText",
+      "text": "Uyiga ketayotgan yo‘lovchini tasavvur qiling."
+    },
+    {
+      "id": "tawbah_simple_14",
+      "type": "mainText",
+      "text": "Yo‘lda u tasodifan noto‘g‘ri yo‘lga kirib qoldi."
+    },
+    {
+      "id": "tawbah_simple_15",
+      "type": "mainText",
+      "text": "Qaysi ish oqilona bo‘ladi?"
+    },
+    {
+      "id": "tawbah_simple_16",
+      "type": "mainText",
+      "text": "Faqat bir necha qadam yurgani uchun noto‘g‘ri yo‘lda davom etishmi?"
+    },
+    {
+      "id": "tawbah_simple_17",
+      "type": "mainText",
+      "text": "Yoki darhol ortga qaytib, to‘g‘ri yo‘lni tanlashmi?"
+    },
+    {
+      "id": "tawbah_simple_18",
+      "type": "mainText",
+      "text": "Har qanday oqil inson ikkinchi yo‘lni tanlaydi."
+    },
+    {
+      "id": "tawbah_simple_19",
+      "type": "mainText",
+      "text": "Tavba ham xuddi shunday."
+    },
+    {
+      "id": "tawbah_simple_20",
+      "type": "mainText",
+      "text": "Gunoh — Allohga eltuvchi yo‘ldan chetga chiqishdir."
+    },
+    {
+      "id": "tawbah_simple_21",
+      "type": "mainText",
+      "text": "Tavba esa uzoqlashishni to‘xtatib, Parvardigori tomon qaytishga qaror qilishdir."
+    },
+    {
+      "id": "tawbah_simple_22",
+      "type": "mainText",
+      "text": "Shuning uchun tavba ojizlik belgisi emas."
+    },
+    {
+      "id": "tawbah_simple_23",
+      "type": "mainText",
+      "text": "Aksincha, u Allohdan uzoqda yashashni istamaydigan tirik qalbning belgisidir."
+    },
+    {
+      "id": "tawbah_simple_24",
+      "type": "mainText",
+      "text": "________________________________________"
+    },
+    {
+      "id": "tawbah_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "tawbah_life_examples",
+      "type": "list",
+      "items": [
+        "Gunoh — Allohga eltuvchi yo‘ldan chetga chiqishdir.",
+        "Tavba esa uzoqlashishni to‘xtatib, Parvardigori tomon qaytishga qaror qilishdir.",
+        "Aksincha, u Allohdan uzoqda yashashni istamaydigan tirik qalbning belgisidir."
+      ]
+    },
+    {
+      "id": "tawbah_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "tawbah_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Men hali yoshman. Keyinroq tavba qilaman.\" Yo‘q. Hech kim qancha umr ko‘rishini bilmaydi. Shuning uchun tavbani kechiktirish — shaytonning eng xavfli hiylalaridan biridir. ________________________________________"
+    },
+    {
+      "id": "tawbah_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Mening gunohlarim juda katta. Alloh meni kechirmaydi.\" Yo‘q. Agar inson chin dildan tavba qilsa, Allohning rahmati har qanday gunohdan kengroqdir. ________________________________________"
+    },
+    {
+      "id": "tawbah_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Men ko‘p marta tavba qildim, lekin yana o‘sha gunohni qildim.\" Bu tavbani tark etish uchun sabab emas. Inson har safar chin dildan Allohga qaytsa, yana tavba qilishi kerak. ________________________________________"
+    },
+    {
+      "id": "tawbah_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Faqat 'Astag‘firulloh' desam, tavbam qabul bo‘ladi.\" Har doim ham emas. Agar inson o‘sha gunohni ataylab davom ettirsa va uni tark etishga niyati bo‘lmasa, buni to‘liq tavba deb bo‘lmaydi. ________________________________________"
+    },
+    {
+      "id": "tawbah_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "tawbah_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga rostgo‘ylik bilan javob bering:",
+      "items": [
+        "Men tark etishni doimo kechiktirayotgan gunoh bormi?",
+        "Allohga itoatsizlik qilganimdan keyin chin dildan pushaymon bo‘lamanmi?",
+        "Agar bugun hayotimning oxirgi kuni bo‘lsa, qaysi gunohlar bilan Alloh huzuriga boraman?",
+        "Men Allohning cheksiz rahmatiga haqiqatan ham ishonamanmi?",
+        "Bugunoq yangi hayotni boshlashimga nima to‘sqinlik qilmoqda?",
+        "________________________________________"
+      ]
+    },
+    {
+      "id": "tawbah_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "tawbah_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Shom yoki xufton namozidan keyin besh daqiqa davomida chin dildan tavba qiling.",
+        "Kamida yuz marta ayting: \"Astag‘firulloha va atubu ilayh.\" \"Allohdan mag‘firat so‘rayman va Unga tavba qilaman.\"",
+        "Takrorlanib turadigan bitta gunohni tanlang va butun hafta davomida unga qarshi ongli ravishda kurashing. Har kuni natijangizni ilovaga yozib boring. ________________________________________"
+      ]
+    },
+    {
+      "id": "tawbah_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "tawbah_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Tavba — Allohga chin dildan qaytishdir.",
+        "Alloh doimo tavba qiladigan bandalarini sevadi.",
+        "Haqiqiy tavba uchun gunohni tark etish, undan pushaymon bo‘lish va unga qaytmaslikka qat'iy ahd qilish zarur.",
+        "Agar odamlarning haqlari buzilgan bo‘lsa, ular tiklanishi yoki egalaridan rozilik olinishi kerak.",
+        "Hech qachon Allohning rahmatidan noumid bo‘lmang.",
+        "Har bir samimiy tavba qalbni poklaydi, insonni Allohga yaqinlashtiradi va yangi, solih hayotning boshlanishiga sabab bo‘ladi."
+      ]
+    }
+  ]
+}

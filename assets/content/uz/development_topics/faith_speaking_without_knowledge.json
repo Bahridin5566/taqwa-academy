@@ -1,0 +1,590 @@
+{
+  "lessonId": "topic_faith_speaking_without_knowledge",
+  "title": "Din haqida bilimsiz gapirish xavfi",
+  "subtitle": "Diniy nutq odamlarning e'tiqodiga, ibodatiga, oilasiga, mulkiga va huquqlariga ta'sir qilishi mumkin. Shuning uchun, chiroyli niyat va ishonchli ohang etarli emas. Rivoyatchi aniq oyat yoki sahih hadisni o‘z tushunchasidan, umumiy qoidani alohida fatvodan, nasihatni majburiy hukmdan ajratib ko‘rsatishi shart.",
+  "metadata": {
+    "authoringStatus": "machine_translated_draft",
+    "contentReviewStatus": "pending",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "pending_full_native_review",
+    "sourceVerificationStatus": "pending",
+    "version": "2.0.0-draft",
+    "lastUpdated": "2026-08-22",
+    "publicationStatus": "not_connected"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-A'raf 7:33; An-Nahl 16:43 and 16:116; Al-Isra 17:36",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari and Sahih Muslim",
+      "reference": "Sahih al-Bukhari 100; Sahih Muslim 2673 and 2674; Sahih Muslim, Introduction 5 (numbering varies)",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "An-Nawawi, Sharh Sahih Muslim",
+      "reference": "Commentary on Muslim 2673; exact edition references required before publication",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Hajar al-Asqalani, Fath al-Bari",
+      "reference": "Commentary on Sahih al-Bukhari 100; exact edition references required before publication",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "fiqh",
+      "title": "Hanafi legal methodology",
+      "reference": "Qualified Hanafi review required for family, financial, takfir, and individual-fatwa passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_speaking_without_knowledge_001",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o'rganish muhim?"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_002",
+      "type": "introduction",
+      "text": "Din haqida gapirish oddiy fikr almashishdan farq qiladi. Alloh farz qilgan, harom qilgan, ma'qullagan yoki rad etgan narsalar haqidagi so'zlar insonning ibodatini, oilasi, mulki, sog'lig'i va boshqalarning huquqlariga bo'lgan munosabatini o'zgartirishi mumkin. Shuning uchun yaxshi niyat, ishonchli ovoz va ko'plab obunachilar etarli emas. Mas'uliyat o'z bilimining chegarasini tan olish va oyat, hadis, ilmiy fikr, shaxsiy maslahat yoki tekshirilmagan taxminlar nima ekanligini aniq bilishdan boshlanadi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_003",
+      "type": "introduction",
+      "text": "Xavf faqatgina kimdir ataylab diniy farmon o'ylab topganda paydo bo'lmaydi. Noto'g'ri tarjima, kontekstdan olingan iqtibos, olimlarning kelishmovchiligini bilmaslik, odatni din normasi bilan chalkashtirib yuborish yoki tafsilotlar muhim bo'lgan ishda umumiy javobni o'tkazish tufayli odam xato qilishi mumkin. Hatto to'g'ri eslab qolingan iborani ham noto'g'ri ishlatish mumkin. Shuning uchun islomiy ehtiyotkorlik nafaqat matnni, balki uzatishning ma'nosi, konteksti, qabul qiluvchisi va oqibatlarini ham tekshirishni talab qiladi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_004",
+      "type": "introduction",
+      "text": "\"Bilmayman\" deyish qobiliyati odamni kamsitmaydi. Uning dinini va savol beruvchining huquqlarini himoya qiladi. Halol suhbatdosh o'zi ishonch hosil qilgan narsaga xabar berishi, manbani nomlashi, ma'lumni shubhalidan ajratishi va murakkab savolni malakali diniy olimga yuborishi mumkin. Bunday vazminlik loqaydlikka teng emas: u kishining tashvishi bilan Alloh taolo belgilamagan narsani nisbat berishdan qo'rqish bilan birga keladi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_005",
+      "type": "introduction",
+      "text": "Bu dars har bir aniq haqiqat haqida sukut saqlashni o'rgatmaydi va isbotlangan bilimlarni uzatishni taqiqlamaydi. Uning maqsadi diniy nutqda tartib-intizomni shakllantirishdir: javob berishdan oldin o'rganish, nashr qilishdan oldin tekshirish, takrorlashda aniqlikni saqlash va vakolat tugagan joyda to'xtash. Mumkin bo'lgan oqibatlar qanchalik jiddiy bo'lsa - masalan, e'tiqod, ajralish, meros, qarzlar, muomala yoki odamni kofirlikda ayblashda - bilim va tekshirish talabi shunchalik yuqori bo'ladi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_006",
+      "type": "lessonObjective",
+      "title": "Mavzuni o'rganganingizdan so'ng, siz:",
+      "items": [
+        "matnning aniq uzatilishini mustaqil diniy qarordan farqlash;",
+        "xabarning manbasini, tarjimasini, konteksti va ishonchliligini tekshirish;",
+        "umumiy tamoyil nima uchun har doim ham individual vaziyatga javob bermasligini tushunish;",
+        "ijtimoiy tarmoqlarda va kundalik suhbatlarda xavfli tilni tanib olish;",
+        "bilim chegaralanganda halol javob berish va mutaxassisga tegishli tavsiyalar berish;",
+        "etkazilgan zararni kamaytirish uchun o'zingizning noto'g'ri nashringizni tuzating."
+      ]
+    },
+    {
+      "id": "faith_speaking_without_knowledge_007",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_008",
+      "type": "mainText",
+      "text": "Inson o‘z bilimi doirasida tasdiqlangan narsani yetkazsa, manbasini yashirmasa va farazni belgilangan me’yor sifatida o‘tkazib yubormasa, din haqida gapirish joiz va foydalidir. Taqiqlangan o'ziga ishonch noma'lum narsa ma'lum bo'lib ko'rinadigan joyda boshlanadi, ehtimollik - ishonch, shaxsiy taassurot - shariat qarori va umumiy matn - aniq bir kishi uchun tayyor fatvo."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_009",
+      "type": "mainText",
+      "text": "Diniy qobiliyatning darajalari bor. Musulmon taniqli oyatni eslatishi, bolaga o'zi to'g'ri o'rgangan narsasini o'rgatishi yoki ishonchli havola bilan bo'lishishi mumkin. Ammo bu huquqiy me'yorlarni mustaqil ravishda chiqarish, murakkab shartnomani baholash, ajralish masalasini hal qilish yoki ma'lum bir shaxsning e'tiqodini hukm qilish qobiliyatini anglatmaydi. Bitta matnni bilish barcha tegishli dalillarni va ularni qo'llash qoidalarini bilishni anglatmaydi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_010",
+      "type": "mainText",
+      "text": "To'g'ri nutq beshta sifatni birlashtiradi: bilim, ishonchlilik, aniqlik, rahm-shafqat va oqibatlar uchun javobgarlik. Agar bilim bo'lmasa, odam to'xtaydi. Agar manba tasdiqlanmasa, u xabarni tarqatmaydi. Agar savol qiyin bo'lsa, u javobning chegaralarini tushuntiradi. Agar xato allaqachon yuz bergan bo'lsa, u uni ochiqchasiga tuzatadi va tuzatishni o'sha auditoriyaga etkazishga harakat qiladi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_011",
+      "type": "mainText",
+      "text": "Sizning sahifangizdan ochiq-oydin yolg'onlarni yuborish yoki olib tashlashdan oldin xabarni tekshirishning oddiy mas'uliyati haqida gap ketganda, siz \"men olim emasman\" deb harakatsizlikni oqlay olmaysiz. Ammo foydali o'rganish istagini hamma narsaga javob berish huquqiga aylantira olmaydi. Yetuklik inson o'zi uchun nimani o'rganishi kerakligi, nimani xavfsiz etkazishi va mutaxassislarga nimani qoldirishi kerakligini farqlash qobiliyatida namoyon bo'ladi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_012",
+      "type": "section",
+      "title": "Asosiy farqlar"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_013",
+      "type": "mainText",
+      "title": "O'tkazish va chiqarish",
+      "text": "Efir xabarlari tasdiqlangan matn va manba. Xulosa ma'lum bir masala bo'yicha dalillar to'plamidan aniq nima kelib chiqishini ko'rsatadi. Birinchi ko'nikma o'qitilgan uzatuvchi uchun mavjud bo'lsa, ikkinchisi arab tilini, fiqh asoslarini, hadisni, kontekstni va olimlar tomonidan tan olingan usullarni chuqur bilishni talab qilishi mumkin."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_014",
+      "type": "mainText",
+      "title": "Umumiy tamoyil va individual fatvo",
+      "text": "Umumiy tamoyil dinning yo'nalishini tushuntiradi, masalan, adolat burchi yoki zararni taqiqlash. Individual fatvo muayyan ishning faktlarini hisobga oladi: shartnoma, niyat, vaqt, sog'liq, mahalliy sharoitlar, tomonlarning huquqlari va mumkin bo'lgan istisnolar."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_015",
+      "type": "mainText",
+      "title": "Kengash va diniy qaror",
+      "text": "Maslahat foydali hayot taklifi bo'lishi mumkin: xarajatlarni yozing, shifokorga murojaat qiling yoki mojaroni xotirjam muhokama qiling. Qaror joizlik, majburiy yoki haqiqiy emasligi haqidagi savolga javob beradi. Nasihatlarni “Islom talab qiladi” degan so‘zlar bilan bezamaslik kerak, agar bunday talab uchun tasdiqlanadigan dalillar bo‘lmasa."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_016",
+      "type": "mainText",
+      "title": "Ishonch va haqiqiylik",
+      "text": "Ishonchli ohang ma'ruzachining psixologik holatini ko'rsatadi, ammo dalillarning sifati emas. Ishonchlilik manba, uzatishning to'g'riligi, olimlarning tushunishi va vaziyatning muvofiqligi bilan belgilanadi. Sokin \"tekshirish kerak\" qat'iy javobdan ko'ra haqiqatga yaqinroq bo'lishi mumkin."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_017",
+      "type": "mainText",
+      "title": "Qarama-qarshilik va ruxsat berish",
+      "text": "Tan olingan kelishmovchilikning mavjudligi har qanday fikrning to'g'ri ekanligini anglatmaydi. Bu fikr haqiqatan ham malakali diniy olimlarning fikrimi yoki yo'qmi, u qanday dalillarga asoslanganligi va ushbu holatga taalluqliligini aniqlash kerak. Siz qulay variantni o'ylab topib, uni kelishmovchilik deb atay olmaysiz."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_018",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_019",
+      "type": "quranEvidence",
+      "title": "Alloh haqida ilmsiz gapirish haromdir",
+      "text": "Alloh taolo haromlar qatoriga “Alloh haqida oʻzing bilmagan narsalarni aytishni” sanab oʻtgan (A’rof, 33; semantik tarjima). Oyat diniy nutqni erkin taxmin qilishdan ko'ra mas'uliyat doirasiga qo'yadi. Unda Alloh taoloning ismlari va sifatlari, halol va harom, ajr va jazo, ilmi bo‘lmagan narsalarni dinga nisbat berish kabilar haqida gap boradi. Oyatdan shuni xulosa qilish mumkin emaski, talaba har bir tasdiqlangan fakt haqida sukut saqlashga majburdir; man etish ilmsiz so'zlash va uning chegarasidan chiqib ketishni nazarda tutadi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_020",
+      "type": "quranEvidence",
+      "title": "Bilmagan narsangizga ergashmang",
+      "text": "Alloh taolo aytdi: \"O'zing bilmagan narsaga ergashma. Albatta, quloq, ko'z va qalb - hammasi bu haqda so'ralurlar\" (Al-Isro, 36; semantik tarjima). Mas'uliyat qabul qilish va uzatish bilan bog'liq: odam nimani eshitgan, nimani ko'rgan, qanday tushungan va nima uchun takrorlashga qaror qilgan. Boshqa birovning kanaliga havola, agar uzatuvchi xabarni tekshirishi mumkin bo'lsa, javobgarlikdan ozod qilmaydi, lekin tezlik va samaradorlikni afzal ko'radi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_021",
+      "type": "quranEvidence",
+      "title": "Ruxsat etilgan va taqiqlangan narsalarni o'zboshimchalik bilan e'lon qilishni taqiqlash",
+      "text": "Alloh taolo ogohlantirgan: “Allohga yolg‘onni asoslash uchun tillaringiz bilan: “Bu halol, bu harom”, deb yolg‘on gapirmang” (An-Naxl, 116). \"Halol\" va \"harom\" so'zlari diniy hukmning og'irligini ko'taradi. Ular insonga yoqadigan yoki yoqtirmaydigan barcha narsalar uchun hissiy belgilar sifatida ishlatilmasligi kerak. Ba'zan javob haqiqatan ham aniq bo'ladi, lekin ba'zida farz, kerakli, ruxsat etilgan, nomaqbul, man etilgan, haqiqiy va noto'g'rini farqlash kerak."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_022",
+      "type": "quranEvidence",
+      "title": "Ilm egalariga murojaat",
+      "text": "Alloh taolo: “Agar bilmasangiz, ilm ahlidan so‘rang”, dedi (Naxl, 43-oyat). Oyat bir vaqtning o'zida savol beruvchining kamtarligini va murojaat qiluvchining mas'uliyatini rivojlantiradi. Diniy ko'rinishga ega yoki mashhur sahifaga ega bo'lgan odamni topish etarli emas. Muayyan sohada tajriba, ma'lum ishonchlilik, savolni tushunish va javobning dalillari va chegaralarini tushuntirish qobiliyati izlanishi kerak."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_023",
+      "type": "section",
+      "title": "Sahih sunnat nima deydi"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_024",
+      "type": "hadithEvidence",
+      "title": "Nodon rahbarlarning javoblari",
+      "text": "Rasululloh sollallohu alayhi vasallam aytdilarki, Alloh taolo ilmni odamlarning qalbidan yirtib tashlash bilan emas, balki olimlarning o'limi bilan olib qo'yadi. Qachonki olimlar qolmasa, odamlar johil rahbarlarni saylaydilar; so‘raladilar, ilmsiz javob bersalar, o‘zlari adashib, o‘zgalarni yo‘ldan ozdiradilar (Sahih al-Buxoriy, 100; Sahih Muslim, 2673). Hadis ijtimoiy zararni ko'rsatadi: nufuzli javob beruvchining xatosi tinglovchilarning ishonchi orqali ko'payadi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_025",
+      "type": "hadithEvidence",
+      "title": "Xato yo'li uchun javobgarlik",
+      "text": "Payg'ambarimiz sollallohu alayhi vasallam adashishga chaqirgan kishi, o'ziga ergashganlarning gunohlariga o'xshab, ularning gunohlarini kamaytirmasdan gunohga botadi, dedilar (Sahih Muslim, No 2674; semantik tarjima). Nutq, har qanday beixtiyor tilning siljishi odamni avtomatik ravishda xatoning ongli targ'ibotchisiga aylantiradi degani emas. Bu yolg'onning doimiy tarqalishiga jiddiy munosabatda bo'lishni va xato aniqlangandan keyin, agar nashr boshqalarga ta'sir qilgan bo'lsa, jimgina olib tashlash bilan cheklanmaslikni talab qiladi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_026",
+      "type": "hadithEvidence",
+      "title": "Xabarlarni uzatishda ehtiyot bo'ling",
+      "text": "“Sahih Muslim”ning so‘zboshisida “Eshitgan hamma narsani aytsa, yolg‘on gapirishi kifoyadir” (Sahih Muslim, muqaddima, umumiy raqamlash bo‘yicha 5-son; semantik tarjimasi) hadisi sharif bor. Eshitilgan har bir xabar yolg'on emas, lekin hamma narsani tanlovsiz uzatish odati muqarrar ravishda odamni yolg'on tashuvchisiga aylantiradi. Raqamli muhitda bu asl manbasiz kartalar, qisqa videolar, audio yozuvlar va tirnoqlarni yuborishni nazarda tutadi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_027",
+      "type": "section",
+      "title": "Ilk avlodlar bilim uchun mas'uliyatni qanday tushunishgan?"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_028",
+      "type": "mainText",
+      "text": "Birinchi avlodlar javoblar sonini ustunlik belgisi deb hisoblamadilar. Bilim etikasiga oid kitoblarda bilimdon odamlar bir-birlariga savol berishlari va “bilmayman” deyishdan uyalmasliklari haqida ko‘plab ma’lumotlar keltirilgan. Bunday xabarlarning o'ziga xos matni va ularni uzatish zanjiri alohida tekshirishni talab qiladi; shuning uchun bu dars mashhur hikoyalarni manbasiz so'zma-so'z tirnoqlarga aylantirmaydi. Ishonchli xulosa printsipning o'zida yotadi: javob berishda ehtiyotkorlik bilimning bir qismi edi, aksincha emas."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_029",
+      "type": "mainText",
+      "text": "Sahobalar vahiy tilini va vahiyning holatlarini to'g'ridan-to'g'ri bilganlar, lekin haligacha yetkazilgan javoblar soni bo'yicha turlicha bo'lganlar va dalillarni aniqlay olishgan. Bu zamonaviy o'quvchini eslatadi: diniy muhitga yaqinlik, ko'p yillik amaliyot yoki yaxshi xotira tekshirish zaruriyatini bartaraf etmaydi. Agar masala biror hodisaga, shartnomaga yoki shaxsning so‘ziga bog‘liq bo‘lsa, avvalo faktlar aniqlanib, keyin qoida muhokama qilinadi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_030",
+      "type": "section",
+      "title": "Olimlar tushuntirganidek"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_031",
+      "type": "mainText",
+      "text": "Imom an-Navaviy ilmning yo‘qolishi haqidagi hadisni va johil rahbarlarning javoblarini sharhlar ekan, zarur ilmga ega bo‘lmaganlarni tayinlash va tan olish xavfini tushuntiradi. Tahririyat nashri uchun 2673-hadisning sharhi “Sharh Sahihi Muslim” bilan aniq lavhani tekshirish kerak. Bu yerda tasdiqlanmagan so‘zma-so‘z iqtibos emas, sharhning umumiy ma’nosi qo‘llaniladi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_032",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Askaloniy “Fathul-bariy”da al-Buxoriyning 100-hadisini izohlar ekan, ulamolarning ketishi, jaholatning tarqalishi va ilmsiz javoblarning paydo bo‘lishi o‘rtasidagi bog‘liqlikni ko‘rib chiqadi. Bu ma'no nima uchun ta'lim platformasi har qanday yaxshi formatlangan matn diniy ma'qullashdan o'tgandek ko'rinish o'rniga manbalarni ko'rsatishi va statuslarni ko'rib chiqishi kerakligini tushuntirishga yordam beradi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_033",
+      "type": "mainText",
+      "text": "Hanafiy huquqiy an'analarida javob bitta iqtibosga emas, balki tan olingan metodologiyaga va tegishli matnlar, qoidalar va holatlarni hisobga olishga asoslangan. Shuning uchun nikoh, taloq, meros, zakot, foizlar, qarzlar va shartnomalarning haqiqiyligi masalalarini bir ta'lim bandida hal qilib bo'lmaydi. Mazhabni, muayyan ishning faktlarini va javobning huquqiy oqibatlarini tushunadigan mutaxassis kerak. Nashr qilish uchun aniq Hanafiy manbalari qo'shilishi va mavzu muharriri tomonidan tekshirilishi kerak."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_034",
+      "type": "section",
+      "title": "Diniy xabarni tekshirish usuli"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_035",
+      "type": "mainText",
+      "title": "Bayonot turini aniqlang",
+      "text": "Avval so'rang: bu oyatmi, hadismi, sahobalarning so'zlarimi, olimning fikrimi, institutsional fatvomi, tarjimami, shaxsiy tushuntirishmi yoki motivatsion iborami? Matn turi aniqlanmaguncha, uni to'g'ri baholash mumkin emas. Arab xattotligi va mashhur olimning ismi yozilgan tasvir hali muallifligini tasdiqlamaydi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_036",
+      "type": "mainText",
+      "title": "Asl manbani toping",
+      "text": "Xuddi shu iqtibos bilan boshqa sahifani emas, balki kitobni, tan olingan matn bazasini yoki rasmiy nashrni qidiring. Oyat uchun sura va raqamni tekshiring. Hadis uchun - to'plam, raqam, arabcha matn va daraja. Olimning so'zlari uchun - kitobning nomi va aniq joyi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_037",
+      "type": "mainText",
+      "title": "Tarjimani tekshiring",
+      "text": "Bitta arabcha atama bir nechta ma'noga ega bo'lishi mumkin va so'zma-so'z tarjima ba'zan noto'g'ri huquqiy xulosani keltirib chiqaradi. Bir nechta ishonchli tarjima va sharhlarni solishtiring. Agar siz tilda gapirmasangiz, ma'lum bir lug'at ma'nosi bo'yicha mutaxassislarni tuzatmang."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_038",
+      "type": "mainText",
+      "title": "Kontekstni o'qing",
+      "text": "Oldingi va keyingi satrlarga, bobning mavzusiga va olim javob bergan savolga qarang. Qisqa parcha istisnoni tasvirlashi, rad etilgan fikrni bildirishi yoki muayyan holatlarga ishora qilishi mumkin."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_039",
+      "type": "mainText",
+      "title": "Aniqligini tekshiring",
+      "text": "Hadis raqami o'z-o'zidan darajani bildirmaydi. Raqamlash turli nashrlarda farqlanadi. Agar hadis ikkita “Sahih”da topilmasa, tasdiqlangan taxminni keltiring va muhaddislar oʻrtasida maʼlum boʻlgan kelishmovchilikni yashirmang."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_040",
+      "type": "mainText",
+      "title": "Dalilni xulosadan ajratib oling",
+      "text": "Hatto ishonchli matn ham uning ostida yozilgan xulosani aniq tasdiqlamasligi mumkin. Belgilangan olimlar matnning savolga aloqasini tushuntirib berganmi yoki boshqa dalillar, cheklovlar yoki istisnolar bor-yo'qligini so'rang."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_041",
+      "type": "mainText",
+      "title": "Ishning faktlarini aniqlang",
+      "text": "Individual savolda aniq so'zlar, sanalar, miqdorlar, shartnoma shartlari, sog'liq holati va tomonlarning huquqlarini yozing. Bitta faktni o'zgartirish javobni o'zgartirishi mumkin. \"Mening do'stim shunday qildi\" degan fatvo so'ramang."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_042",
+      "type": "mainText",
+      "title": "Respondentning malakasini tekshiring",
+      "text": "Yaxshi voiz oila huquqi, moliya yoki tibbiyot bo'yicha mutaxassis bo'lishi shart emas. Ta'limni, bilimdon odamlarning tan olinishini, ma'lum bir mavzu bo'yicha tajribani, ehtiyotkorlik bilan ifodalashni va bu masala ekspertiza doirasidan tashqarida ekanligini aytishga tayyorlikni baholang."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_043",
+      "type": "mainText",
+      "title": "Mumkin bo'lgan zararni baholang",
+      "text": "E'lon qilishdan oldin, xabar davolanishni tark etishga, oilani buzishga, qarzni to'lamaslikka, odamni ayblashga, qonunni buzishga yoki umidsizlikka olib kelishi mumkinligini so'rang. Xavf qanchalik yuqori bo'lsa, oldindan tekshirish shunchalik qattiqroq bo'ladi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_044",
+      "type": "mainText",
+      "title": "Ishonch darajangizni yozib oling",
+      "text": "To‘g‘ri so‘zlardan foydalaning: “oyatda aytilgan”, “sahih hadisda keltirilgan”, “falon olim mana shunday tushuntirgan”, “e’tirof etilgan ixtilof bor”, “bu amaliy maslahat, fatvo emas”, “tasdiqlay olmadim”."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_045",
+      "type": "section",
+      "title": "Hayotiy vaziyatlar"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_046",
+      "type": "mainText",
+      "title": "1. Farz qilingan ibodat haqida xabar",
+      "text": "Vaziyat. Oilaviy chatda karta tarqatiladi: \"Kimki bu formulani ma'lum bir kechada ma'lum bir necha marta o'qimasa, u himoyani yo'qotadi.\" Manba ko'rsatilmagan, ammo dizayn diniy ko'rinadi.\n\nNima uchun shoshilinch javob xavfli? Kartani yuborish orqali ixtiyoriy harakat majburiy ko'rinishi mumkin va va'da qilingan mukofot yoki tahdid dalilsiz dinga bog'lanishi mumkin. Odamlar asossiz qo'rquvni boshdan kechirishni boshlaydilar va bayonotni uzatadilar.\n\nXavfsiz protsedura. O'tkazishni to'xtatish, formulaning asl manbasini va belgilangan vaqt, miqdor va va'da isbotini topish kerak. Agar tasdiq bo'lmasa, odamlarning zikr qilish istagini masxara qilmasdan, ma'lum bir bayonot tasdiqlanmaganligini xotirjamlik bilan aytish kerak."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_047",
+      "type": "importantNote",
+      "title": "1-holati bo'yicha tahririy ko'rib chiqish",
+      "text": "\"Farz qilingan ibodat haqida xabar\" ishini tahlil qilganda, aniqlangan faktni iboradan ajratib oling, talab qilinadigan vakolat turini nomlang va tasdiqlanmaguncha qaysi bayonotni e'lon qilish mumkin emasligini yozing. Keyin umumiy o'quv materialini individual fatvo sifatida o'tkazmasdan, odamga yordam beradigan qisqa javob tuzing."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_048",
+      "type": "mainText",
+      "title": "2. Oilaviy janjaldan keyin ajralish masalasi",
+      "text": "Vaziyat. Biror kishi turmush o'rtoqlar o'rtasidagi suhbatning bir qismini do'stiga aytib beradi va ajralish sodir bo'lganligini so'raydi. Bir do'stim bir nechta ma'ruzalarni eshitdi va darhol aniq javob berishni xohlaydi.\n\nNima uchun shoshilinch javob xavfli? Ajralish masalalarida aniq so'zlar, til, ba'zi formulalardagi niyat, shaxsning holati, oldingi holatlar soni va boshqa tafsilotlar muhimdir. Noto'g'ri javob oilani buzishi yoki odamlarni taqiqlangan noaniqlikda qoldirishi mumkin.\n\nXavfsiz protsedura. Qayta hikoyadan taxmin qila olmaysiz. So'zma-so'z iboralarni yozib olish va maxfiylikni saqlagan holda malakali hanafiy mutaxassisi bilan bog'lanishi kerak. O'quv materiali test o'tkazish zarurligini tushuntirishi mumkin, ammo aniq vaziyatni ko'rib chiqmaydi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_049",
+      "type": "importantNote",
+      "title": "2-ishning tahririy ko'rib chiqilishi",
+      "text": "\"Oilaviy janjaldan keyin ajralish masalasi\" ishni tahlil qilganda, aniqlangan faktni parafrazadan ajratib oling, talab qilinadigan vakolat turini nomlang va tekshirishdan oldin qaysi bayonotni e'lon qilish mumkin emasligini yozing. Keyin umumiy o'quv materialini individual fatvo sifatida o'tkazmasdan, odamga yordam beradigan qisqa javob tuzing."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_050",
+      "type": "mainText",
+      "title": "3. Tibbiy muolajalar va zaif iymon haqida so'zlar",
+      "text": "Vaziyat. Foydalanuvchining taʼkidlashicha, musulmon uchun duo yetarli, psixiatrga borish yoki dori-darmonlarni qabul qilish zaif tavakkulni koʻrsatadi.\n\nNima uchun shoshilinch javob xavfli? Bunday bayonot ruhiy yordamni tibbiy yo'nalish bilan aralashtirib yuboradi, davolanishni to'xtatishga olib kelishi mumkin va bemorning uyatchanligini oshiradi. Shuningdek, u boshqa birovning ilmsiz e'tiqodining holati haqida gapiradi.\n\nXavfsiz protsedura. Duoning muvofiqligini, ruxsat etilgan sabablarni va professional davolanishni aniqlashtirish kerak. Dori-darmonlar to'g'risida qaror bemor bilan birgalikda malakali shifokor tomonidan qabul qilinadi; diniy davolash masalalari tibbiy faktlarni tushunadigan bilimdon olim bilan muhokama qilinadi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_051",
+      "type": "importantNote",
+      "title": "3-ishning tahririy ko'rib chiqilishi",
+      "text": "\"Tibbiy muolajalar va zaif e'tiqodli so'zlar\" ishini tahlil qilganda, aniqlangan faktni parafrazdan ajratib oling, talab qilinadigan vakolat turini nomlang va tekshirishdan oldin qaysi bayonotni e'lon qilish mumkin emasligini yozing. Keyin umumiy o'quv materialini individual fatvo sifatida o'tkazmasdan, odamga yordam beradigan qisqa javob tuzing."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_052",
+      "type": "mainText",
+      "title": "4. Halol moliyaviy mahsulot",
+      "text": "Vaziyat. Qisqa videoda muallif yangi bank mahsulotini butunlay qonuniy deb e'lon qiladi, chunki reklamada \"foiz\" so'zi ishlatilmaydi. U shartnomani ko'rsatmaydi.\n\nNima uchun shoshilinch javob xavfli? Huquqiy baho mahsulot nomiga emas, balki haqiqiy shartlar, to'lovlar, jarimalar, sotish, kreditlar, tomonlarning tavakkalchiliklari va javobgarliklariga bog'liq. Tomoshabinlar reklama matni asosida uzoq muddatli shartnomalar tuzishlari mumkin.\n\nXavfsiz protsedura. To'liq kelishuv olinib, islom moliyasi va amaldagi qonunchilik bo'yicha mutaxassisga yuborilishi kerak. Tahlil bo'lmasa-da, halol so'zlar \"halol\" yoki \"harom\" emas, balki \"tasdiqlanmagan\"."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_053",
+      "type": "mainText",
+      "title": "5. Mashhur imomga nisbat berilgan iqtibos",
+      "text": "Vaziyat. Qalb haqidagi go‘zal gapga Imom Abu Hanifa ismlari hamroh bo‘ladi, lekin kitob va ma’lumotnomasiz. Bu nashr muallifining kayfiyatiga to‘g‘ri keladi.\n\nNima uchun shoshilinch javob xavfli? Tasdiqsiz takrorlash, olimga aytmagan so'zlarni ifodalashi mumkin. Hatto to'g'ri umumiy ma'no ham atributni ishonchli qilmaydi.\n\nXavfsiz protsedura. Agar unda munozarali bayonot bo'lmasa, ma'noni o'zingizning eslatma sifatida etkazishingiz mumkin, ammo asl manba topilmaguncha olimning ismi olib tashlanishi kerak. Tekshirgandan so'ng, siz kitobni va aniq manzilni ko'rsatishingiz yoki atributni tasdiqlash mumkin emasligini halol yozishingiz kerak."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_054",
+      "type": "mainText",
+      "title": "6. Bitta amalni takfir qilish",
+      "text": "Vaziyat. Munozarada odam taqiqlangan harakatni ko'radi va gunohning og'irligi haqidagi umumiy matnga ishora qilib, darhol jinoyatchini kofir deb ataydi.\n\nNima uchun shoshilinch javob xavfli? Harakatni baholash va muayyan shaxs haqida qaror qabul qilish bir xil narsa emas. Takfir masalalari shart-sharoitlar, to'siqlar, faktlarni aniqlash va bilimdon kishilarning vakolatlarini o'z ichiga oladi; shoshqaloqlik sharaf, oila va xavfsizlikka ta'sir qiladi.\n\nXavfsiz protsedura. Siz ayblashni to'xtatishingiz, taqiqlangan harakatni faqat tasdiqlangan bilimlar doirasida nomlashingiz va qiyin savolni malakali diniy olimlarga topshirishingiz kerak. Ijtimoiy tarmoq ma'lum bir odamning e'tiqodini baholash uchun joy emas."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_055",
+      "type": "mainText",
+      "title": "7. Taqdir haqidagi qiyin savolga bolaning javobi",
+      "text": "Vaziyat. Bola nima uchun muammolar paydo bo'lishini so'raydi. Voyaga etgan kishi qanday tushuntirishni bilmaydi va qattiq iboralarni aytadi, go'yo har qanday og'riq, albatta, shaxsiy gunoh uchun jazodir.\n\nNima uchun shoshilinch javob xavfli? Tekshirilmagan tushuntirish Alloh haqida yomon fikr uyg'otishi, aybsizlarni ayblashi va qo'rquvni kuchaytirishi mumkin. Har bir imtihon jazo emas, inson Alloh taoloning biror voqea haqidagi yashirin qarorini bilmaydi.\n\nXavfsiz protsedura. Muammoning murakkabligini tan olishimiz, donolik, rahm-shafqat, sinov va inson bilimining cheklovlari haqida bola tushunadigan so'zlar bilan, muammoning aniq sababini belgilamasdan gapirishimiz kerak. Keyin bilimli va pedagogik jihatdan malakali shaxs bilan tushuntirishni aniqlashtirish foydalidir."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_056",
+      "type": "mainText",
+      "title": "8. Oilaviy odat bo'yicha bo'lingan meros",
+      "text": "Vaziyat. Qarindoshi vafot etgandan keyin oilaning katta a’zosi mahalliy odatni islom hukmi deb e’lon qiladi va merosxo‘rlar, qarzlar va vasiyatnomalar belgilamasdan mol-mulkni taqsimlaydi.\n\nNima uchun shoshilinch javob xavfli? Meros ulushlari merosxo'rlarning tarkibiga va marhumning majburiyatlariga bog'liq. Xato birovning mulkini o'zlashtirib oladi va yillar davomida oilaviy munosabatlarni buzishi mumkin.\n\nXavfsiz protsedura. Norasmiy bo'linishni to'xtatish, mol-mulk, qarzlar, xarajatlar va merosxo'rlarning to'liq ro'yxatini tuzish, so'ngra islomiy meros huquqi va mahalliy qonunchilik bo'yicha mutaxassis bilan bog'lanish kerak."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_057",
+      "type": "mainText",
+      "title": "9. Olimning qisqacha javobi bilan qisqa video",
+      "text": "Vaziyat. Yigirma soniya uzoq ma'ruzadan uzildi, unda olim \"bu taqiqlangan\" degan. Savol, shartlar va keyingi tushuntirish ko'rinmaydi.\n\nNima uchun shoshilinch javob xavfli? Tahrirlash maqsad va javob maydonini o'zgartirishi mumkin. Kategorik ibora bitimning muayyan shakliga yoki qo'shimcha shartli holatga ishora qilishi mumkin.\n\nXavfsiz protsedura. To'liq yozuvni, darsning nomini, asl savolni va keyingi tushuntirishni topishingiz kerak. Ungacha videodan boshqa birovning ishi uchun yetarli dalil sifatida foydalanish mumkin emas."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_058",
+      "type": "mainText",
+      "title": "10. Avtomatik xizmat orqali arabcha so‘z tarjimasi",
+      "text": "Vaziyat. Bir kishi tarjimonga bitta arabcha so'zni oyatdan kiritadi va birinchi lug'at ma'nosiga asoslanib, tan olingan semantik tarjimani rad etadi.\n\nNima uchun shoshilinch javob xavfli? Maʼno grammatika, kontekst, Qurʼondagi qoʻllanish va tilning izohlari bilan belgilanadi. Avtomatik variant barcha soyalarni ko'rsatmaydi va tafsirni almashtirmaydi.\n\nXavfsiz protsedura. Siz tan olingan tarjimalarni solishtirishingiz, arab tafsiriga murojaat qilishingiz va til mutaxassisidan so'rashingiz kerak. O'z darajangizni ko'rsatish foydali bo'ladi: \"Men ma'noni tekshiryapman\" va \"barcha tarjimonlar haqiqiy ma'noni yashirgan\"."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_059",
+      "type": "mainText",
+      "title": "11. Oilaviy zo'ravonlik qurboniga maslahat",
+      "text": "Vaziyat. Begona odam har qanday xavf-xatarga dosh berishga maslahat beradi, itoatsizlikni himoya qilishga chaqiradi va oilani saqlab qolish haqida umumiy matnni keltiradi.\n\nNima uchun shoshilinch javob xavfli? Bu javob hayot va oyoq-qo'llarga tahdidni e'tiborsiz qoldiradi, odamlarni xavf ostida ushlab turishi va dindan nazorat vositasi sifatida foydalanishi mumkin. Sabrning umumiy fazilatlari zararni taqiqlash va huquqiy himoyani inkor etmaydi.\n\nXavfsiz protsedura. To'g'ridan-to'g'ri xavf tug'ilganda xavfsizlik, favqulodda yordam va vakolatli xizmatlar ustuvor hisoblanadi. Diniy huquqlar va keyingi oilaviy qarorlar malakali diniy olim va mavzu bo'yicha mutaxassislar bilan maxfiy tarzda muhokama qilinadi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_060",
+      "type": "mainText",
+      "title": "12. Dori vositasini uning tarkibiy qismi nomi bilan taqiqlangan deb e'lon qilish",
+      "text": "Vaziyat. Guruh dori-darmonlar ro'yxatini e'lon qiladi va moddaning tarkibi, kelib chiqishi, transformatsiyasi, dozasi, muqobilligi va tibbiy zarurati haqida ma'lumotsiz ularni taqiqlangan deb ataydi.\n\nNima uchun shoshilinch javob xavfli? Bemor to'satdan hayotni saqlab qolgan davolanishni to'xtatishi mumkin. Tibbiy mahsulotni huquqiy baholash uchun farmatsevt yoki shifokordan faktlar va ismlarning o'xshashligi emas, balki diniy tahlil kerak.\n\nXavfsiz protsedura. Siz bekor qilish uchun individual tavsiya bera olmaysiz. Siz ingredientlarni ishlab chiqaruvchi va shifokoringiz bilan tasdiqlashingiz, mavjud alternativalarni baholashingiz va faktlarni malakali diniy olimga topshirishingiz kerak."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_061",
+      "type": "mainText",
+      "title": "13. Hadisning noma’lum darajasi",
+      "text": "Vaziyat. Muallif to‘plamdan hadisni topib, kitob eski bo‘lgani va matn yoqqanligi uchun “sahih” deb yozadi.\n\nNima uchun shoshilinch javob xavfli? Kitobda xabarning mavjudligi avtomatik ravishda uning aniqligini anglatmaydi. To'plamlar turli shartlarga ega va mutaxassislarning baholashlari farq qilishi mumkin.\n\nXavfsiz protsedura. Siz to'plam va raqamni ko'rsatishingiz, taniqli muhaddislarning bahosini topishingiz va agar mavjud bo'lsa, kelishmovchilikni halol xabar qilishingiz kerak. Tekshirishdan oldin siz xabarda majburiy me'yor yoki maxsus mukofot va'dasini tuza olmaysiz."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_062",
+      "type": "mainText",
+      "title": "14. Ilova nomidan javob bering",
+      "text": "Vaziyat. Ta'lim dasturining muharriri aniq xulosani qo'shadi, chunki u darsni sodda va qisqa tutishni xohlaydi, ammo manba faqat umumiy printsipni tasdiqlaydi.\n\nNima uchun shoshilinch javob xavfli? Foydalanuvchi aniq formatlangan materialni tasdiqlangan rasmiy javob sifatida qabul qiladi. Soddalashtirish shart-sharoitlarni yashirishi va diniy ishonchning noto'g'ri tuyg'usini yaratishi mumkin.\n\nXavfsiz protsedura. Tahrirlovchi dalil, tushuntirish va amaliy maslahatlarni ajratishi, tekshirish holatini qo'shishi va olim talab qiladigan holatlarni aniq ko'rsatishi kerak. Tilning soddaligi me’yorni o‘zgartirish hisobiga tushmasligi kerak."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_063",
+      "type": "section",
+      "title": "Umumiy xatolar"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_064",
+      "type": "commonMistake",
+      "text": "Bilim va tekshirish uchun etarli o'rinbosar bo'lish uchun samimiy niyatni ko'rib chiqing."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_065",
+      "type": "commonMistake",
+      "text": "\"Islom talab qiladi\" yoki \"dinga ko'ra bu taqiqlangan\" so'zlarini shaxsiy imtiyozlar deb atash."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_066",
+      "type": "commonMistake",
+      "text": "Kotirovkani faqat tez-tez takrorlanganligi va chiroyli formatlanganligi uchun o'tkazing."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_067",
+      "type": "commonMistake",
+      "text": "Diniy kitobdagi har qanday matnni avtomatik ravishda ishonchli hadis deb hisoblang."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_068",
+      "type": "commonMistake",
+      "text": "Tarjima, tafsir va bitta so'zdan mustaqil xulosa chiqarishni chalkashtirib yuboring."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_069",
+      "type": "commonMistake",
+      "text": "Tomonlarning aniq faktlari va huquqlarini aniqlamay turib, individual fatvo berish."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_070",
+      "type": "commonMistake",
+      "text": "Tan olingan kelishmovchilikni yashirish va bitta fikrni mavjud bo'lgan yagona fikr sifatida taqdim etish."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_071",
+      "type": "commonMistake",
+      "text": "Uning dalillarini va qo'llash shartlarini tushunmasdan, eng qulay fikrni izlash."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_072",
+      "type": "commonMistake",
+      "text": "Bitta harakat yoki kesilgan video asosida ma'lum bir odamning e'tiqodini baholang."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_073",
+      "type": "commonMistake",
+      "text": "Shifokor va vakolatli diniy tahlilsiz davolanishni to'xtatishni maslahat bering."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_074",
+      "type": "commonMistake",
+      "text": "Xotiradan yoki analogiyadan ajralish, meros va moliyaviy savollarga javob bering."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_075",
+      "type": "commonMistake",
+      "text": "Mashhurlikni, notiqlikni yoki diniy ko'rinishni malakaning dalili sifatida ko'rib chiqing."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_076",
+      "type": "commonMistake",
+      "text": "Noto'g'ri nashrni jimgina o'chirib tashlang, garchi uning nusxalari tarqalishda davom etsa ham."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_077",
+      "type": "commonMistake",
+      "text": "Boshqasini haqorat qilish, masxara qilish yoki keraksiz ayblovlar bilan tuzatish."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_078",
+      "type": "section",
+      "title": "Allaqachon keng tarqalgan xatoni qanday tuzatish kerak"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_079",
+      "type": "mainText",
+      "title": "Keyinchalik tarqalishni to'xtating",
+      "text": "Rejalashtirilgan xabarlarni o'chiring va administratorlardan boshqa yo'naltirishni to'xtatishni so'rang. Zarar davom etsa, matnni mukammal tuzatishni kutmang."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_080",
+      "type": "mainText",
+      "title": "Aniq xatoni aniqlang",
+      "text": "Nima noto'g'ri ekanligini aniqlang: matn, manba, tarjima, hadis darajasi, nisbat, xulosa yoki ishga qo'llanilishi. Tuzatish aniq bo'lishi kerak."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_081",
+      "type": "mainText",
+      "title": "Aniq e'tirof e'lon qiling",
+      "text": "Qaysi xabar e'lon qilinganligini, nima uchun ishonchsizligini va hozirgi tekshirish darajasida nimani to'g'ri deb hisoblash kerakligini yozing. Mas'uliyatni siz nusxa olgan odamga o'tkazmang."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_082",
+      "type": "mainText",
+      "title": "Xuddi shu auditoriyaga murojaat qiling",
+      "text": "Tuzatishni u erda va taqqoslanadigan ko'rinadigan tarzda joylashtiring. Agar xabar guruhlarga kirsa, iloji bo'lsa, xuddi shu guruhlarga tuzatish yuboring."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_083",
+      "type": "mainText",
+      "title": "Ta'sir qilingan huquqlarni tiklash",
+      "text": "Agar maslahat mulk, oila yoki obro'ga putur etkazgan bo'lsa, matnning o'zi etarli bo'lmasligi mumkin. Kechirim so'rash, huquqlarni tiklash va vakolatli shaxslar bilan maslahatlashish zarur."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_084",
+      "type": "mainText",
+      "title": "Jarayonni o'zgartirish",
+      "text": "Tekshirish roʻyxati, ikkinchi muharrir, kerakli havolalar va manbaVerificationStatus qoʻshing. Tavba, xatoni iloji boricha takrorlash sababini qoldirishni o'z ichiga oladi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_085",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_086",
+      "type": "questions",
+      "title": "Shaxsiy muhasaba uchun savollar",
+      "items": [
+        "Men yuborgan oxirgi diniy xabarning asl manbasini ayta olamanmi?",
+        "Oyat yoki hadisdagi so'zlarni o'zimning izohimdan ajratyapmanmi?",
+        "“Farz”, “harom” va “kufr” so‘zlarini yetarlicha ilmsiz ishlatamanmi?",
+        "Javob kutayotgan odamlar oldida xotirjamlik bilan “bilmayman” deyishim mumkinmi?",
+        "Qisqa videolar va iqtiboslarning to'liq kontekstini tekshirib ko'ramanmi?",
+        "Men hayotiy maslahatni diniy farmon sifatida o'tkazib yuboryapmanmi?",
+        "Javob berishdan oldin oila, mulk yoki sog'liq haqidagi faktlarga aniqlik kiritamanmi?",
+        "Men boshqalarga havola qilgan odamning malakasini bilamanmi?",
+        "Agar xabar noto'g'ri ekanligini bilsam, uni qanday tuzatishim mumkin?",
+        "Mening sahifamda uzoq vaqtdan beri tekshirishga va'da bergan post bormi?",
+        "Bilimli bo'lib ko'rinish istagi sizni bilim ruxsat berganidan tezroq javob berishga majbur qiladimi?",
+        "Bugun malakali diniy olimga qoldirish kerak bo'lgan savolni nomlay olamanmi?"
+      ]
+    },
+    {
+      "id": "faith_speaking_without_knowledge_087",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_088",
+      "type": "practice",
+      "title": "Etti kunlik diniy nutq intizomi rejasi",
+      "items": [
+        "1-kun: Oxirgi o'nta diniy nashrni yoki ilgari chop etilganlarni ko'rib chiqing va asl manba qayerda ekanligiga e'tibor bering.",
+        "2-kun: Nashrdan bitta oyatni tanlang, sura, raqam, tarjima va kontekstni ishonchli tafsir bilan tekshiring.",
+        "3-kun: Bitta hadisni tanlang, to'plam, raqam, arabcha matn va tasdiqlangan darajani toping.",
+        "4-kun: Diniy tamoyilni shaxsiy tavsiyadan ajratish uchun aniq maslahatlaringizdan birini qayta yozing.",
+        "5-kun: Aqida, Hanafiy fiqhi va oilaviy yoki moliyaviy masalalar bo'yicha uchta vakolatli shaxs yoki muassasa ro'yxatini tuzing.",
+        "6-kun: Agar xato topilsa, aniq tuzatish kiriting va uni asl auditoriyaga yuboring.",
+        "7-kun: Muhasabah qiling: “Bilmayman” deganingizda, nimani tekshirdingiz va keyingi hafta qaysi jarayonni o'zgartirasiz."
+      ]
+    },
+    {
+      "id": "faith_speaking_without_knowledge_089",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_speaking_without_knowledge_090",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Din haqida gapirish - manba, ma'no, kontekst, qabul qiluvchi va oqibatlar uchun javobgar bo'lishni anglatadi. Tasdiqlangan bilimlar aniq va chegaralar bilan etkaziladi. Noma'lum narsa ishonchli javobga aylanmaydi. Umumiy qoida individual fatvo sifatida emas, shaxsiy maslahat esa majburiy hukm sifatida taqdim etilmaydi. Qiyin masalalarda mo'min faktlarni to'playdi va malakali diniy olimga va kerak bo'lganda shifokor, advokat, psixolog yoki moliya mutaxassisiga murojaat qiladi. Xato allaqachon keng tarqalgan bo'lsa, u ochiq-oydin tuzatiladi va ta'sirlangan huquqlarni tiklashga harakat qilinadi."
+    },
+    {
+      "id": "faith_speaking_without_knowledge_091",
+      "type": "list",
+      "title": "Eslab qoling",
+      "items": [
+        "\"Bilmayman\" deyish ilm va Xudodan qo'rqishning namoyon bo'lishi mumkin.",
+        "Manba e'tirozlar paydo bo'lgandan keyin emas, balki nashrdan oldin tekshirilishi kerak.",
+        "Matnning haqiqiyligi va matnning to'g'ri qo'llanilishi ikkita alohida testdir.",
+        "Javob beruvchining mashhurligi malakani almashtirmaydi.",
+        "Potentsial zarar qanchalik yuqori bo'lsa, dastlabki tekshiruv shunchalik qattiq bo'lishi kerak.",
+        "Xatolarni tuzatish, iloji bo'lsa, bir xil auditoriyaga etib borishi kerak.",
+        "Tarbiyaviy mavzu individual fatvo emas."
+      ]
+    }
+  ]
+}

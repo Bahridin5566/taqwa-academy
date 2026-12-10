@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_tawbah",
+  "title": "Тавба ҳамчун ибодат",
+  "subtitle": "Тавба бозгашт ба Аллоҳ бо тарки гуноҳ, пушаймонӣ ва азми барнагаштан аст. Агар ҳаққи инсон поймол шуда бошад, барқарор кардани он низ лозим мешавад. Аллоҳ ба тавбаи самимӣ фармуд (Ат-Таҳрим, 66:8) ва аз ноумедӣ манъ кард (Аз-Зумар, 39:53).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_tawbah_1",
+      "type": "introduction",
+      "text": "Тавба бозгашт ба Аллоҳ бо тарки гуноҳ, пушаймонӣ ва азми барнагаштан аст. Агар ҳаққи инсон поймол шуда бошад, барқарор кардани он низ лозим мешавад. Аллоҳ ба тавбаи самимӣ фармуд (Ат-Таҳрим, 66:8) ва аз ноумедӣ манъ кард (Аз-Зумар, 39:53)."
+    },
+    {
+      "id": "worship_tawbah_2",
+      "type": "hadithEvidence",
+      "text": "Расули Худо ﷺ аз шодии бузург ба тавбаи банда хабар доданд (Саҳеҳ Муслим, №2747). Дар зӯроварӣ, қарз ва зарари давомдор ҳуқуқ бояд бо машварати олим ва мутахассис барқарор шавад."
+    }
+  ]
+}

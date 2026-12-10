@@ -1,0 +1,14 @@
+{
+  "id": "healing_with_soil_and_saliva",
+  "status": "available",
+  "source": "Hadith of ‘A’ishah رضي الله عنها, al-Bukhari and Muslim",
+  "notes": "The card preserves the historically transmitted wording but is not a universal medical instruction. Because of infection risk, any practical use of earth or saliva requires strict hygiene and must not be applied to open wounds, mucous membranes, burns or surgical sites.",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ، تُرْبَةُ أَرْضِنَا، بِرِيقَةِ بَعْضِنَا، يُشْفَى سَقِيمُنَا، بِإِذْنِ رَبِّنَا",
+      "transliteration": "Bismillah. Turbatu ardina, biriqati ba‘dina, yushfa saqimuna, bi-idhni Rabbina.",
+      "translation": "In the Name of Allah. With the earth of our land and the saliva of one of us, our sick person is healed by the permission of our Lord."
+    }
+  ]
+}

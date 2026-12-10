@@ -1,0 +1,15 @@
+{
+  "id": "straighten_rows",
+  "status": "available",
+  "source": "Sahih Muslim, hadith on straightening the rows",
+  "repeat": 1,
+  "entries": [
+    {
+      "arabic": "سَوُّوا صُفُوفَكُمْ، فَإِنَّ تَسْوِيَةَ الصُّفُوفِ مِنْ تَمَامِ الصَّلَاةِ",
+      "transliteration": "Sawwū ṣufūfakum, fa-inna taswiyataṣ-ṣufūfi min tamāmiṣ-ṣalāh.",
+      "translation": "Straighten your rows, for straightening the rows is part of the completeness of the prayer.",
+      "kind": "instruction"
+    }
+  ],
+  "notes": "Instruction before congregational prayer, not a separate supplication."
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_worship_reduced_reward",
+  "type": "topic",
+  "area": "worship",
+  "title": "Что уменьшает награду за поклонение",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 9,
+  "contentFile": "worship_reduced_reward",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

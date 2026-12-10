@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_tawbah",
+  "title": "Покаяние как поклонение",
+  "subtitle": "Покаяние — возвращение к Аллаху через прекращение греха, сожаление и твёрдое намерение не возвращаться. Если нарушено право человека, добавляется возврат права или получение прощения безопасным и справедливым способом. Аллах повелел искренне каяться (Ат-Тахрим, 66:8) и запретил отчаиваться в Его милости (Аз-Зумар, 39:53).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_tawbah_1",
+      "type": "introduction",
+      "text": "Покаяние — возвращение к Аллаху через прекращение греха, сожаление и твёрдое намерение не возвращаться. Если нарушено право человека, добавляется возврат права или получение прощения безопасным и справедливым способом. Аллах повелел искренне каяться (Ат-Тахрим, 66:8) и запретил отчаиваться в Его милости (Аз-Зумар, 39:53)."
+    },
+    {
+      "id": "worship_tawbah_2",
+      "type": "hadithEvidence",
+      "text": "Посланник Аллаха ﷺ сообщил, что Аллах радуется покаянию раба сильнее путника, неожиданно нашедшего потерянное средство жизни (Сахих Муслим, №2747). Дверь надежды не означает разрешения планировать грех с расчётом на будущую тавбу."
+    },
+    {
+      "id": "worship_tawbah_3",
+      "type": "mainText",
+      "text": "Тавба совершается сразу и не требует публичного раскрытия скрытого греха. При преступлении, долге, насилии или продолжающемся вреде одного внутреннего сожаления недостаточно: нужно прекратить опасность, восстановить права и получить религиозную и юридическую консультацию. Нельзя требовать личной встречи с пострадавшим, если это причинит новый вред; способ восстановления определяет компетентный специалист."
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "lessonId": "topic_faith_in_trials",
+  "title": "Faith During Trials",
+  "subtitle": "Every person faces trials in life, but strong faith helps preserve calm, hope, and obedience to Allah in every circumstance.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Ankabut 29:2-3; Al-Baqarah 2:155-157",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Muslim 2999; Al-Bukhari 5641; Muslim 2573",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "An-Nawawi; Al-Ghazali; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_in_trials_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "faith_in_trials_why_1",
+      "type": "introduction",
+      "text": "Some people are afflicted with illness."
+    },
+    {
+      "id": "faith_in_trials_why_2",
+      "type": "introduction",
+      "text": "Others lose their wealth or possessions."
+    },
+    {
+      "id": "faith_in_trials_why_3",
+      "type": "introduction",
+      "text": "Some experience betrayal or injustice."
+    },
+    {
+      "id": "faith_in_trials_why_4",
+      "type": "introduction",
+      "text": "Others struggle with poverty, loneliness, family problems, or severe emotional distress."
+    },
+    {
+      "id": "faith_in_trials_why_5",
+      "type": "introduction",
+      "text": "Sometimes the trial is not hardship, but wealth, power, success, or a high position."
+    },
+    {
+      "id": "faith_in_trials_why_6",
+      "type": "introduction",
+      "text": "In all these situations, it is faith that supports the believer."
+    },
+    {
+      "id": "faith_in_trials_why_7",
+      "type": "introduction",
+      "text": "Faith helps a person remain calm, preserve hope, avoid despair, and remain on the path of Allah."
+    },
+    {
+      "id": "faith_in_trials_why_8",
+      "type": "introduction",
+      "text": "When faith is weak, even small difficulties may break a person."
+    },
+    {
+      "id": "faith_in_trials_why_9",
+      "type": "introduction",
+      "text": "But when faith is strong, a person can pass through severe trials while preserving dignity, patience, and trust in Allah."
+    },
+    {
+      "id": "faith_in_trials_why_10",
+      "type": "introduction",
+      "text": "For this reason, trials are not only a test of patience, but also a test of faith."
+    },
+    {
+      "id": "faith_in_trials_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will understand:",
+      "items": [
+        "why Allah tests the believers;",
+        "whether every trial is a punishment from Allah;",
+        "why even the prophets experienced severe trials;",
+        "how to preserve faith during the most difficult periods of life;",
+        "which qualities help a believer pass through trials in the proper manner."
+      ]
+    },
+    {
+      "id": "faith_in_trials_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "faith_in_trials_main_1",
+      "type": "mainText",
+      "text": "Trials are an inseparable part of worldly life."
+    },
+    {
+      "id": "faith_in_trials_main_2",
+      "type": "mainText",
+      "text": "A trial by itself is neither proof of Allah’s love nor proof of His anger."
+    },
+    {
+      "id": "faith_in_trials_main_3",
+      "type": "mainText",
+      "text": "Through trials, Allah purifies the hearts of the believers, educates them, strengthens their faith, and raises their ranks."
+    },
+    {
+      "id": "faith_in_trials_main_4",
+      "type": "mainText",
+      "text": "A true believer does not abandon worship during hardship, does not despair of Allah’s mercy, and preserves trust in the Lord."
+    },
+    {
+      "id": "faith_in_trials_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "faith_in_trials_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah the Exalted says:\n“Do people think that they will be left to say, ‘We believe,’ and they will not be tested? We certainly tested those before them. Allah will surely make evident those who are truthful and will surely make evident the liars.”\nSurah Al-‘Ankabut, 29:2–3."
+    },
+    {
+      "id": "faith_in_trials_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we understand from these verses?\n\nEveryone who claims to believe will face trials. Allah does not test people because He does not know what is in their hearts. He tests them so that their faith may become visible through their actions and conduct. It is during hardship that a person’s sincerity, love for Allah, and obedience to Him become clear."
+    },
+    {
+      "id": "faith_in_trials_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah the Exalted says:\n“We will certainly test you with something of fear, hunger, and loss of wealth, lives, and fruits. But give glad tidings to those who are patient.”\nSurah Al-Baqarah, 2:155."
+    },
+    {
+      "id": "faith_in_trials_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we understand from this verse?\n\nAllah has already informed us that worldly life will not consist only of comfort and prosperity. Fear, illness, financial loss, and other hardships are part of life in this world. Therefore, a believer is not shocked when trials arrive. The believer knows that Allah has informed us about them and that they may become a means of spiritual growth and purification."
+    },
+    {
+      "id": "faith_in_trials_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah the Exalted says:\n“Those who, when a calamity strikes them, say, ‘Indeed, we belong to Allah, and indeed to Him we will return.’ They are the ones upon whom are blessings and mercy from their Lord, and it is they who are rightly guided.”\nSurah Al-Baqarah, 2:156–157."
+    },
+    {
+      "id": "faith_in_trials_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we understand from these verses?\n\nA true believer remembers Allah first when a trial occurs. The believer understands that both the person and everything the person possesses belong to Allah. These words calm the heart, help a person accept Allah’s decree, and preserve hope in the mercy of the Lord. Allah has promised His mercy, blessings, and guidance to those who respond to trials in this manner."
+    },
+    {
+      "id": "faith_in_trials_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "faith_in_trials_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Suhayb ibn Sinan رضي الله عنه reported that the Messenger of Allah ﷺ said:\n“How remarkable is the affair of the believer! All of his affairs are good, and this is only for the believer. If something good happens to him, he is grateful, and that is good for him. If hardship afflicts him, he is patient, and that is also good for him.”\nNarrated by:\nImam Muslim, Sahih Muslim, Hadith 2999."
+    },
+    {
+      "id": "faith_in_trials_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we understand from this hadith?\n\nStrong faith enables a person to gain spiritual benefit from every situation. During ease and prosperity, the believer is grateful to Allah. During hardship, the believer remains patient. For this reason, no situation in the life of a believer is completely wasted. Every condition can become a means of drawing closer to Allah."
+    },
+    {
+      "id": "faith_in_trials_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Sa‘id al-Khudri and Abu Hurayrah رضي الله عنهما reported that the Messenger of Allah ﷺ said:\n“No fatigue, illness, anxiety, sorrow, harm, or distress afflicts a Muslim, even the prick of a thorn, except that Allah removes some of his sins because of it.”\nNarrated by:\nImam al-Bukhari, Sahih al-Bukhari, Hadith 5641.\nImam Muslim, Sahih Muslim, Hadith 2573."
+    },
+    {
+      "id": "faith_in_trials_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we understand from this hadith?\n\nNo trial that a believer endures with patience and hope in Allah is wasted. Even a small pain may become a reason for sins to be forgiven. For this reason, a believer does not view a trial only as a hardship. The believer also sees it as an opportunity for purification and nearness to Allah."
+    },
+    {
+      "id": "faith_in_trials_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "faith_in_trials_companion_1",
+      "type": "hadithEvidence",
+      "text": "'Umar ibn al-Khattab رضي الله عنه said:\n“Whenever a calamity befell me, Allah granted me four blessings through it: it did not affect my religion, it was not greater than it could have been, it did not deprive me of Allah's pleasure, and I hope for reward because of it.”"
+    },
+    {
+      "id": "faith_in_trials_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we understand from this statement?\n\nThe Companions viewed trials differently. They did not focus only on what they had lost. Instead, they looked at the blessings that Allah had preserved for them. For them, losing one's religion was far worse than losing wealth or health. This perspective gave them peace and steadfastness even during the hardest trials."
+    },
+    {
+      "id": "faith_in_trials_companion_2",
+      "type": "hadithEvidence",
+      "text": "'Ali ibn Abi Talib رضي الله عنه said:\n“Patience is to faith what the head is to the body.”"
+    },
+    {
+      "id": "faith_in_trials_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we understand from this statement?\n\nJust as a body cannot live without a head, faith cannot be complete without patience. During trials, patience protects a person from despair, anger, and sin. The more a believer remains patient for the sake of Allah, the stronger that person's faith becomes."
+    },
+    {
+      "id": "faith_in_trials_companion_3",
+      "type": "hadithEvidence",
+      "text": "'Abdullah ibn Mas'ud رضي الله عنه said:\n“Certainty (yaqin) is the whole of faith.”"
+    },
+    {
+      "id": "faith_in_trials_companion_3_explanation",
+      "type": "mainText",
+      "text": "What do we understand from this statement?\n\nDuring trials, a believer needs certainty more than anything else. The believer must firmly know that Allah is fully aware of every situation, never wrongs His servants, and that every decree contains wisdom. This certainty brings peace to the heart and strengthens faith."
+    },
+    {
+      "id": "faith_in_trials_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "faith_in_trials_scholars_1",
+      "type": "mainText",
+      "text": "Imam an-Nawawi رحمه الله explained that only for the believer can every trial become a source of goodness."
+    },
+    {
+      "id": "faith_in_trials_scholars_2",
+      "type": "mainText",
+      "text": "When blessings come, the believer is grateful."
+    },
+    {
+      "id": "faith_in_trials_scholars_3",
+      "type": "mainText",
+      "text": "When hardship comes, the believer remains patient."
+    },
+    {
+      "id": "faith_in_trials_scholars_4",
+      "type": "mainText",
+      "text": "In both situations, reward is written for the believer."
+    },
+    {
+      "id": "faith_in_trials_scholars_5",
+      "type": "mainText",
+      "text": "What do we understand from this explanation?"
+    },
+    {
+      "id": "faith_in_trials_scholars_6",
+      "type": "mainText",
+      "text": "The value lies not in the event itself, but in how a person responds to it."
+    },
+    {
+      "id": "faith_in_trials_scholars_7",
+      "type": "mainText",
+      "text": "Both ease and hardship can become means of drawing closer to Allah."
+    },
+    {
+      "id": "faith_in_trials_scholars_8",
+      "type": "mainText",
+      "text": "Imam al-Ghazali رحمه الله wrote that trials purify the heart from excessive attachment to worldly life."
+    },
+    {
+      "id": "faith_in_trials_scholars_9",
+      "type": "mainText",
+      "text": "During times of comfort, a person may begin relying too much on wealth, status, or personal strength."
+    },
+    {
+      "id": "faith_in_trials_scholars_10",
+      "type": "mainText",
+      "text": "A trial often brings that person back to Allah."
+    },
+    {
+      "id": "faith_in_trials_scholars_11",
+      "type": "mainText",
+      "text": "What do we understand from this explanation?"
+    },
+    {
+      "id": "faith_in_trials_scholars_12",
+      "type": "mainText",
+      "text": "Very often, a trial becomes the beginning of spiritual awakening."
+    },
+    {
+      "id": "faith_in_trials_scholars_13",
+      "type": "mainText",
+      "text": "A person increases in supplication, recitation of the Qur'an, and remembrance of the Hereafter."
+    },
+    {
+      "id": "faith_in_trials_scholars_14",
+      "type": "mainText",
+      "text": "For this reason, a single trial may benefit a person more than many years of comfort."
+    },
+    {
+      "id": "faith_in_trials_scholars_15",
+      "type": "mainText",
+      "text": "Ibn al-Qayyim رحمه الله said:"
+    },
+    {
+      "id": "faith_in_trials_scholars_16",
+      "type": "quote",
+      "text": "“If Allah were to leave His servant constantly surrounded by blessings, the soul might become corrupted. Therefore, Allah tests the servant with things that bring him back to his Lord.”"
+    },
+    {
+      "id": "faith_in_trials_scholars_17",
+      "type": "mainText",
+      "text": "What do we understand from this statement?"
+    },
+    {
+      "id": "faith_in_trials_scholars_18",
+      "type": "mainText",
+      "text": "Not every trial is a punishment."
+    },
+    {
+      "id": "faith_in_trials_scholars_19",
+      "type": "mainText",
+      "text": "Some trials become a reason for repentance, self-correction, and closeness to Allah."
+    },
+    {
+      "id": "faith_in_trials_scholars_20",
+      "type": "mainText",
+      "text": "Many people become more devoted to their religion only after experiencing major hardships."
+    },
+    {
+      "id": "faith_in_trials_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "faith_in_trials_simple_1",
+      "type": "mainText",
+      "text": "Almost everyone asks at some point during hardship:"
+    },
+    {
+      "id": "faith_in_trials_simple_2",
+      "type": "mainText",
+      "text": "“Why did this happen to me?”"
+    },
+    {
+      "id": "faith_in_trials_simple_3",
+      "type": "mainText",
+      "text": "When illness, financial loss, the death of a loved one, or other calamities occur, life may seem unbearably difficult."
+    },
+    {
+      "id": "faith_in_trials_simple_4",
+      "type": "mainText",
+      "text": "At such moments, Shaytan may whisper:"
+    },
+    {
+      "id": "faith_in_trials_simple_5",
+      "type": "mainText",
+      "text": "“If Allah truly loved you, this would never have happened.”"
+    },
+    {
+      "id": "faith_in_trials_simple_6",
+      "type": "mainText",
+      "text": "This thought is false."
+    },
+    {
+      "id": "faith_in_trials_simple_7",
+      "type": "mainText",
+      "text": "Islam teaches us that a trial itself is not a sign that Allah does not love someone."
+    },
+    {
+      "id": "faith_in_trials_simple_8",
+      "type": "mainText",
+      "text": "The greatest people who ever lived were the prophets."
+    },
+    {
+      "id": "faith_in_trials_simple_9",
+      "type": "mainText",
+      "text": "Yet they experienced the most severe trials."
+    },
+    {
+      "id": "faith_in_trials_simple_10",
+      "type": "mainText",
+      "text": "Prophet Ayyub (Job) عليه السلام endured years of severe illness."
+    },
+    {
+      "id": "faith_in_trials_simple_11",
+      "type": "mainText",
+      "text": "Prophet Yusuf (Joseph) عليه السلام was thrown into a well, separated from his father, and imprisoned."
+    },
+    {
+      "id": "faith_in_trials_simple_12",
+      "type": "mainText",
+      "text": "Prophet Ibrahim (Abraham) عليه السلام was thrown into the fire."
+    },
+    {
+      "id": "faith_in_trials_simple_13",
+      "type": "mainText",
+      "text": "The Messenger of Allah ﷺ lost his children, suffered persecution, and was forced to leave his homeland."
+    },
+    {
+      "id": "faith_in_trials_simple_14",
+      "type": "mainText",
+      "text": "If trials meant that Allah did not love someone, why did His most beloved servants experience them?"
+    },
+    {
+      "id": "faith_in_trials_simple_15",
+      "type": "mainText",
+      "text": "Trials contain many forms of wisdom."
+    },
+    {
+      "id": "faith_in_trials_simple_16",
+      "type": "mainText",
+      "text": "Some erase sins."
+    },
+    {
+      "id": "faith_in_trials_simple_17",
+      "type": "mainText",
+      "text": "Some raise a person's rank."
+    },
+    {
+      "id": "faith_in_trials_simple_18",
+      "type": "mainText",
+      "text": "Some strengthen faith and character."
+    },
+    {
+      "id": "faith_in_trials_simple_19",
+      "type": "mainText",
+      "text": "Sometimes a person understands the wisdom behind a trial only many years later."
+    },
+    {
+      "id": "faith_in_trials_simple_20",
+      "type": "mainText",
+      "text": "A believer does not abandon practical means."
+    },
+    {
+      "id": "faith_in_trials_simple_21",
+      "type": "mainText",
+      "text": "When sick, the believer seeks treatment."
+    },
+    {
+      "id": "faith_in_trials_simple_22",
+      "type": "mainText",
+      "text": "When facing financial difficulties, the believer strives for lawful provision."
+    },
+    {
+      "id": "faith_in_trials_simple_23",
+      "type": "mainText",
+      "text": "When family problems arise, the believer works sincerely to resolve them."
+    },
+    {
+      "id": "faith_in_trials_simple_24",
+      "type": "mainText",
+      "text": "At the same time, the believer's heart relies only upon Allah."
+    },
+    {
+      "id": "faith_in_trials_simple_25",
+      "type": "mainText",
+      "text": "This is the true meaning of faith during trials."
+    },
+    {
+      "id": "faith_in_trials_simple_26",
+      "type": "mainText",
+      "text": "Real-Life Examples"
+    },
+    {
+      "id": "faith_in_trials_simple_27",
+      "type": "mainText",
+      "text": "A man lost the job he had held for many years."
+    },
+    {
+      "id": "faith_in_trials_simple_28",
+      "type": "mainText",
+      "text": "At first, he became deeply saddened."
+    },
+    {
+      "id": "faith_in_trials_simple_29",
+      "type": "mainText",
+      "text": "However, he never abandoned his prayers, increased his supplications, and continued searching for lawful work."
+    },
+    {
+      "id": "faith_in_trials_simple_30",
+      "type": "mainText",
+      "text": "After some time, Allah opened the door to an even better opportunity."
+    },
+    {
+      "id": "faith_in_trials_simple_31",
+      "type": "mainText",
+      "text": "Later he would say:"
+    },
+    {
+      "id": "faith_in_trials_simple_32",
+      "type": "mainText",
+      "text": "“Losing my previous job brought me closer to Allah.”"
+    },
+    {
+      "id": "faith_in_trials_simple_33",
+      "type": "mainText",
+      "text": "Another person became seriously ill."
+    },
+    {
+      "id": "faith_in_trials_simple_34",
+      "type": "mainText",
+      "text": "At first, the only question was:"
+    },
+    {
+      "id": "faith_in_trials_simple_35",
+      "type": "mainText",
+      "text": "“Why me?”"
+    },
+    {
+      "id": "faith_in_trials_simple_36",
+      "type": "mainText",
+      "text": "Gradually, the person began reading the Qur'an more often, making more supplications, and thanking Allah for His blessings."
+    },
+    {
+      "id": "faith_in_trials_simple_37",
+      "type": "mainText",
+      "text": "After recovering, the person said:"
+    },
+    {
+      "id": "faith_in_trials_simple_38",
+      "type": "mainText",
+      "text": "“I lost my health for a while, but I found my faith.”"
+    },
+    {
+      "id": "faith_in_trials_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "faith_in_trials_life_examples",
+      "type": "list",
+      "items": [
+        "Almost everyone asks at some point during hardship:",
+        "When illness, financial loss, the death of a loved one, or other calamities occur, life may seem unbearably difficult.",
+        "“If Allah truly loved you, this would never have happened.”"
+      ]
+    },
+    {
+      "id": "faith_in_trials_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "faith_in_trials_mistake_1",
+      "type": "commonMistake",
+      "text": "Believing that every trial is necessarily a punishment from Allah. A trial may instead be a means of purification, spiritual growth, and elevation in rank."
+    },
+    {
+      "id": "faith_in_trials_mistake_2",
+      "type": "commonMistake",
+      "text": "Thinking that believers should never experience hardship. The prophets and the most righteous servants of Allah endured the greatest trials."
+    },
+    {
+      "id": "faith_in_trials_mistake_3",
+      "type": "commonMistake",
+      "text": "Complaining to people more than turning to Allah during hardship. A believer first seeks help from the Lord."
+    },
+    {
+      "id": "faith_in_trials_mistake_4",
+      "type": "commonMistake",
+      "text": "Abandoning prayer, the Qur'an, and worship during difficult times. In reality, these are the moments when a person needs Allah the most."
+    },
+    {
+      "id": "faith_in_trials_mistake_5",
+      "type": "commonMistake",
+      "text": "Losing hope in Allah's mercy. Despair never makes hardship easier; it only makes it heavier."
+    },
+    {
+      "id": "faith_in_trials_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "faith_in_trials_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Answer these questions honestly:",
+      "items": [
+        "How do I usually respond when I face trials?",
+        "Does my worship increase or decrease during hardship?",
+        "Do I trust Allah's wisdom even when I cannot fully understand it?",
+        "Which blessings can I still thank Allah for despite my current difficulties?",
+        "Which trials in my life have brought me closer to Allah?"
+      ]
+    },
+    {
+      "id": "faith_in_trials_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "faith_in_trials_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "During this week, try to do the following:",
+      "items": [
+        "After every prayer, ask Allah to strengthen your faith and grant you beautiful patience.",
+        "Whenever a hardship occurs, say: “Indeed, we belong to Allah, and indeed to Him we will return.”",
+        "Every evening, write down at least one blessing that Allah has preserved for you despite your difficulties.",
+        "Read the story of one of the prophets who endured great trials, and reflect on what lessons you can apply to your own life."
+      ]
+    },
+    {
+      "id": "faith_in_trials_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "faith_in_trials_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Always remember:",
+      "items": [
+        "✔ Trials are a natural part of worldly life.",
+        "✔ Not every trial is a punishment from Allah.",
+        "✔ Allah uses trials to purify and educate the believers.",
+        "✔ The prophets experienced the greatest trials.",
+        "✔ Patience and trust in Allah strengthen faith.",
+        "✔ Every hardship can become a means for sins to be forgiven.",
+        "✔ A believer uses all lawful means while placing complete trust in Allah alone.",
+        "✔ Whoever faces trials with faith, patience, and hope will grow closer to the Lord."
+      ]
+    }
+  ]
+}

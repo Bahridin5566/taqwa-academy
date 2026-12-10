@@ -1,0 +1,565 @@
+{
+  "lessonId": "topic_faith_books",
+  "title": "Allohning kitoblariga iymon",
+  "subtitle": "Allohning kitoblariga iymon — iymonning olti ruknidan biri: Alloh payg‘ambarlarga nozil qilgan kitoblarga ishonch va Qur'on oxirgi saqlangan Kitob sifatida.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:136; Al-Hijr 15:9; Al-Ma'idah 5:48",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Musnad Ahmad",
+      "reference": "Muslim 8; Al-Bukhari 5027",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ash-Shafi'i; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_books_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "faith_books_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "faith_books_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam Allohga imon keltirgan, namoz o‘qiydi va o‘zini musulmon deb biladi."
+    },
+    {
+      "id": "faith_books_why_3",
+      "type": "introduction",
+      "text": "Ammo u Qur'onni kam o‘qiydi va Alloh payg‘ambarlariga nozil qilgan Kitoblar haqida deyarli hech narsa bilmaydi."
+    },
+    {
+      "id": "faith_books_why_4",
+      "type": "introduction",
+      "text": "U dinni faqat urf-odat sifatida qabul qiladi."
+    },
+    {
+      "id": "faith_books_why_5",
+      "type": "introduction",
+      "text": "Hayotiy masalalarga duch kelganda, Allohning hidoyatidan ko‘ra odamlarning fikriga ko‘proq tayanadi."
+    },
+    {
+      "id": "faith_books_why_6",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning bilimi yuzaki bo‘lib qoladi, imoni esa asta-sekin zaiflashadi."
+    },
+    {
+      "id": "faith_books_why_7",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham Allohga ibodat qiladi."
+    },
+    {
+      "id": "faith_books_why_8",
+      "type": "introduction",
+      "text": "Ammo u Alloh insoniyatni hech qachon hidoyatsiz qoldirmaganini biladi."
+    },
+    {
+      "id": "faith_books_why_9",
+      "type": "introduction",
+      "text": "U Alloh O‘z payg‘ambarlariga nozil qilgan barcha Kitoblarga imon keltiradi."
+    },
+    {
+      "id": "faith_books_why_10",
+      "type": "introduction",
+      "text": "U Alloh Tavrotni Muso alayhissalomga, Zaburni Dovud alayhissalomga, Injilni Iso alayhissalomga nozil qilganini va vahiylar silsilasini Muhammad ﷺga nozil qilingan Qur'on bilan yakunlaganini biladi."
+    },
+    {
+      "id": "faith_books_why_11",
+      "type": "introduction",
+      "text": "U Qur'on Allohning oxirgi, mukammal va saqlangan Kitobi ekanini tushunadi."
+    },
+    {
+      "id": "faith_books_why_12",
+      "type": "introduction",
+      "text": "Shuning uchun u doimo hidoyat izlab Qur'onga murojaat qiladi, uni o‘qiydi, ma'nolari ustida tafakkur qiladi va unga muvofiq yashashga harakat qiladi."
+    },
+    {
+      "id": "faith_books_why_13",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning ilmi chuqurlashadi, qarorlari donoroq bo‘ladi va imoni mustahkamlanadi."
+    },
+    {
+      "id": "faith_books_why_14",
+      "type": "introduction",
+      "text": "Bu ikki kishidan qaysi biri Allohning irodasini yaxshiroq tushunadi?"
+    },
+    {
+      "id": "faith_books_why_15",
+      "type": "introduction",
+      "text": "Qaysi birining hayoti to‘g‘riroq bo‘ladi?"
+    },
+    {
+      "id": "faith_books_why_16",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "faith_books_why_17",
+      "type": "introduction",
+      "text": "Allohning Kitoblariga imon imonning olti ruknidan biri bo‘lib, Alloh insoniyatni har doim O‘z vahyi orqali hidoyat qilib kelganini eslatadi."
+    },
+    {
+      "id": "faith_books_why_18",
+      "type": "introduction",
+      "text": "Alloh insoniyatni hech qachon yo‘l-yo‘riqsiz qoldirmagan."
+    },
+    {
+      "id": "faith_books_why_19",
+      "type": "introduction",
+      "text": "Har bir davrda U payg‘ambarlarni yuborgan va ularga Kitoblar nozil qilgan, shunda odamlar haqiqatni bilsinlar, faqat Allohga ibodat qilsinlar va Uning qonunlari asosida yashasinlar."
+    },
+    {
+      "id": "faith_books_why_20",
+      "type": "introduction",
+      "text": "Barcha samoviy Kitoblar dastlab Allohning haqiqiy Kalomi edi."
+    },
+    {
+      "id": "faith_books_why_21",
+      "type": "introduction",
+      "text": "Ammo vaqt o‘tishi bilan ularning ba'zilari odamlar tomonidan o‘zgartirildi."
+    },
+    {
+      "id": "faith_books_why_22",
+      "type": "introduction",
+      "text": "Faqat Qur'onni Alloh O‘zi himoya qilishni va Qiyomat kunigacha o‘zgarmas holda saqlashni va'da qilgan."
+    },
+    {
+      "id": "faith_books_why_23",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar odamlarni Allohning vahyiga ergashishga da'vat qilganlar."
+    },
+    {
+      "id": "faith_books_why_24",
+      "type": "introduction",
+      "text": "Bu haqiqat Rasululloh ﷺning hayotlarida ayniqsa yaqqol ko‘rinadi."
+    },
+    {
+      "id": "faith_books_why_25",
+      "type": "introduction",
+      "text": "U zot sahobalariga Qur'onni o‘rgatganlar, uning ma'nolarini tushuntirganlar va uni hayotda qanday tatbiq etishni ko‘rsatganlar."
+    },
+    {
+      "id": "faith_books_why_26",
+      "type": "introduction",
+      "text": "Shuning uchun Islom barcha Allohning Kitoblarini hurmat qiladigan, ularning asl holatda nozil qilinganiga imon keltiradigan, ammo oxirgi va yakuniy vahiy sifatida aynan Qur'onga amal qiladigan insonni tarbiyalaydi."
+    },
+    {
+      "id": "faith_books_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun Allohning Kitoblariga imon imonning ajralmas qismi ekanini;",
+        "Alloh qaysi Kitoblarni O‘z payg‘ambarlariga nozil qilganini;",
+        "nima uchun Qur'on barcha samoviy Kitoblar orasida alohida o‘rin egallashini;",
+        "Qur'on va Sunnat Allohning Kitoblari haqida nima deyishini;",
+        "Allohning Kitoblariga bo‘lgan imon musulmonning hayotiga qanday ta'sir qilishini."
+      ]
+    },
+    {
+      "id": "faith_books_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_books_main_1",
+      "type": "mainText",
+      "text": "Allohning Kitoblariga imon — bu Alloh haqiqatan ham O‘z Kitoblarini insoniyatni hidoyat qilish uchun O‘z payg‘ambarlariga nozil qilganiga qat'iy ishonishdir. Ularning barchasi dastlab haq bo‘lgan, Qur'on esa Allohning oxirgi, mukammal va saqlangan Kitobi bo‘lib, Qiyomat kunigacha butun insoniyat uchun amal qilinadigan hidoyatdir."
+    },
+    {
+      "id": "faith_books_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "faith_books_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Aytinglar: 'Biz Allohga, bizga nozil qilingan narsaga, Ibrohimga, Ismoilga, Ishoqqa, Ya'qubga va uning avlodlariga nozil qilingan narsaga hamda Musoga, Isoga va boshqa payg‘ambarlarga Parvardigorlari tomonidan berilgan narsalarga imon keltirdik. Biz ularning birortasini boshqasidan ajratmaymiz va faqat Unga bo‘ysunamiz.'\"\n\"Al-Baqara\" surasi, 2:136."
+    },
+    {
+      "id": "faith_books_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMusulmon Alloh O‘z payg‘ambarlariga nozil qilgan barcha Kitoblarga imon keltirishi shart."
+    },
+    {
+      "id": "faith_books_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, Biz Zikrni (Qur'onni) nozil qildik va albatta Uni O‘zimiz saqlaymiz.\"\n\"Al-Hijr\" surasi, 15:9."
+    },
+    {
+      "id": "faith_books_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh O‘zi Qur'onni Qiyomat kunigacha har qanday o‘zgarishdan saqlashni va'da qilgan."
+    },
+    {
+      "id": "faith_books_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Biz sizga Kitobni haq bilan nozil qildik. U o‘zidan oldingi Kitoblarni tasdiqlaydi va ular ustidan mezon va qo‘riqchi bo‘ladi.\"\n\"Al-Moida\" surasi, 5:48."
+    },
+    {
+      "id": "faith_books_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nQur'on avvalgi vahiylarning haqiqatini tasdiqlaydi va barcha samoviy Kitoblar uchun yakuniy haqiqat mezoni hisoblanadi."
+    },
+    {
+      "id": "faith_books_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "faith_books_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Xattob رضي الله عنه rivoyat qiladilar:\nJibril haqidagi mashhur hadisda Rasululloh ﷺ dedilar:\n\"Imon — bu Allohga, Uning farishtalariga, Kitoblariga, payg‘ambarlariga, Oxirat kuniga va taqdirning yaxshisi ham, yomoni ham Allohdan ekaniga imon keltirishdir.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №8."
+    },
+    {
+      "id": "faith_books_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nAllohning Kitoblariga imon imonning olti asosiy ruknidan biridir."
+    },
+    {
+      "id": "faith_books_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Usmon ibn Affon رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Sizlarning eng yaxshilaringiz Qur'onni o‘rganuvchi va uni boshqalarga o‘rgatuvchilaringizdir.\"\nRivoyat qilgan:\nImom Al-Buxoriy, \"Sahih\", hadis №5027."
+    },
+    {
+      "id": "faith_books_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nQur'on Allohning oxirgi Kitobi bo‘lganligi sababli, uni o‘rganish, tushunish va boshqalarga o‘rgatish eng ulug‘ ibodatlardan biridir."
+    },
+    {
+      "id": "faith_books_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "faith_books_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنه aytganlar:\n\"Alloh bu ummatga Qur'onga ergashishni buyurdi. Unda hidoyat, nur va najot bor.\"\nManba:\nBu mashhur so‘z Ibn Abbos رضي الله عنهdan tafsir va sahobalarning rivoyatlarida keltirilgan."
+    },
+    {
+      "id": "faith_books_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar Qur'onni ushbu ummat uchun Allohning eng ulug‘ ne'mati deb bilganlar. Ular uni o‘rganganlar, ma'nolarini tushunganlar va hayotlarini unga muvofiq qurganlar."
+    },
+    {
+      "id": "faith_books_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abu Abdurrahmon As-Sulamiy رحمه الله rivoyat qiladilar:\nU zot aytdilar:\n\"Bizga Qur'onni o‘rgatganlar, masalan Usmon ibn Affon va Abdulloh ibn Mas'ud رضي الله عنهما, aytardilar: Rasululloh ﷺdan o‘nta oyatni o‘rganganimizda, ularning ma'nosini tushunib, ularga amal qilmagunimizcha keyingi o‘nta oyatga o‘tmas edik.\"\nRivoyat qilgan:\nImom Ahmad, \"Musnad\" (sahih sanad bilan)."
+    },
+    {
+      "id": "faith_books_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu rivoyatdan nimani tushunamiz?\n\nSahobalar faqat Qur'onni tilovat qilish bilan cheklanmaganlar. Ular uning ma'nolarini tushunishga, buyruqlariga amal qilishga va o‘zlarini uning tarbiyasi bilan tarbiyalashga harakat qilganlar."
+    },
+    {
+      "id": "faith_books_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "faith_books_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ash-Shofi'iy رحمه الله aytganlar:"
+    },
+    {
+      "id": "faith_books_scholars_2",
+      "type": "quote",
+      "text": "\"Musulmonlar chiqargan har bir hukm Qur'on va Sunnatni tushunishga asoslanadi.\""
+    },
+    {
+      "id": "faith_books_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Ar-Risala\".*"
+    },
+    {
+      "id": "faith_books_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar Qur'on Islom hayoti va shariatining asosiy manbai ekanini ko‘rsatadi."
+    },
+    {
+      "id": "faith_books_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "faith_books_scholars_6",
+      "type": "quote",
+      "text": "\"Qalb uchun Qur'ondan foydaliroq kitob yo‘q. Unda qalb hayoti, nur, shifo va hidoyat mujassamdir.\""
+    },
+    {
+      "id": "faith_books_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Al-Favoid\".*"
+    },
+    {
+      "id": "faith_books_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar Qur'on faqat o‘qish uchun emas, balki qalbni tiriltiradigan hayot yo‘riqnomasi ekanini eslatadi."
+    },
+    {
+      "id": "faith_books_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "faith_books_simple_1",
+      "type": "mainText",
+      "text": "Allohning Kitoblari — bu Alloh O‘z payg‘ambarlari va rasullariga nozil qilgan vahiylardir."
+    },
+    {
+      "id": "faith_books_simple_2",
+      "type": "mainText",
+      "text": "Ular orqali Alloh odamlarni imon, ibodat, axloq va hayot qonunlariga o‘rgatgan."
+    },
+    {
+      "id": "faith_books_simple_3",
+      "type": "mainText",
+      "text": "Musulmon Alloh nozil qilgan barcha Kitoblarga imon keltiradi, hatto ayrimlarining nomlari bizga ma'lum bo‘lmasa ham."
+    },
+    {
+      "id": "faith_books_simple_4",
+      "type": "mainText",
+      "text": "Eng mashhur Kitoblar:"
+    },
+    {
+      "id": "faith_books_simple_5",
+      "type": "mainText",
+      "text": "Tavrot — Muso alayhissalomga nozil qilingan;"
+    },
+    {
+      "id": "faith_books_simple_6",
+      "type": "mainText",
+      "text": "Zabur — Dovud alayhissalomga nozil qilingan;"
+    },
+    {
+      "id": "faith_books_simple_7",
+      "type": "mainText",
+      "text": "Injil — Iso alayhissalomga nozil qilingan;"
+    },
+    {
+      "id": "faith_books_simple_8",
+      "type": "mainText",
+      "text": "Qur'on — Muhammad ﷺga nozil qilingan."
+    },
+    {
+      "id": "faith_books_simple_9",
+      "type": "mainText",
+      "text": "Biz ushbu Kitoblarning barchasi dastlab Allohning Kalomi bo‘lganiga ishonamiz."
+    },
+    {
+      "id": "faith_books_simple_10",
+      "type": "mainText",
+      "text": "Ammo oldingi Kitoblar vaqt o‘tishi bilan odamlar tomonidan o‘zgartirilgan."
+    },
+    {
+      "id": "faith_books_simple_11",
+      "type": "mainText",
+      "text": "Shuning uchun bugungi kunda musulmonlar faqat Qur'on va Rasululloh ﷺning sahih Sunnatiga amal qiladilar."
+    },
+    {
+      "id": "faith_books_simple_12",
+      "type": "mainText",
+      "text": "Qur'on:"
+    },
+    {
+      "id": "faith_books_simple_13",
+      "type": "mainText",
+      "text": "avvalgi vahiylarning haqiqatini tasdiqlaydi;"
+    },
+    {
+      "id": "faith_books_simple_14",
+      "type": "mainText",
+      "text": "yashirilgan yoki o‘zgartirilgan narsalarni bayon qiladi;"
+    },
+    {
+      "id": "faith_books_simple_15",
+      "type": "mainText",
+      "text": "barcha oldingi Kitoblarni yakunlaydi;"
+    },
+    {
+      "id": "faith_books_simple_16",
+      "type": "mainText",
+      "text": "Alloh tomonidan o‘zgarmas holda saqlanadi;"
+    },
+    {
+      "id": "faith_books_simple_17",
+      "type": "mainText",
+      "text": "Qiyomat kunigacha butun insoniyat uchun hidoyatdir."
+    },
+    {
+      "id": "faith_books_simple_18",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "faith_books_simple_19",
+      "type": "mainText",
+      "text": "Allohning barcha Kitoblarini hurmat qiladi;"
+    },
+    {
+      "id": "faith_books_simple_20",
+      "type": "mainText",
+      "text": "ularning asl holatda nozil qilinganiga imon keltiradi;"
+    },
+    {
+      "id": "faith_books_simple_21",
+      "type": "mainText",
+      "text": "Qur'onni muntazam o‘qiydi;"
+    },
+    {
+      "id": "faith_books_simple_22",
+      "type": "mainText",
+      "text": "uning ma'nolari ustida tafakkur qiladi;"
+    },
+    {
+      "id": "faith_books_simple_23",
+      "type": "mainText",
+      "text": "uning ko‘rsatmalariga muvofiq yashashga harakat qiladi."
+    },
+    {
+      "id": "faith_books_simple_24",
+      "type": "mainText",
+      "text": "Murakkab bir qurilma sotib olgan odamni tasavvur qiling."
+    },
+    {
+      "id": "faith_books_simple_25",
+      "type": "mainText",
+      "text": "Agar u foydalanish qo‘llanmasini o‘qimasa, uni noto‘g‘ri ishlatishi va hatto buzib qo‘yishi mumkin."
+    },
+    {
+      "id": "faith_books_simple_26",
+      "type": "mainText",
+      "text": "Ammo qo‘llanmani diqqat bilan o‘rgansa, undan to‘g‘ri foydalanadi va eng katta foydani oladi."
+    },
+    {
+      "id": "faith_books_simple_27",
+      "type": "mainText",
+      "text": "Inson hayoti ham xuddi shunday."
+    },
+    {
+      "id": "faith_books_simple_28",
+      "type": "mainText",
+      "text": "Alloh insonni yaratgan va uning tabiatini hammadan yaxshiroq biladi."
+    },
+    {
+      "id": "faith_books_simple_29",
+      "type": "mainText",
+      "text": "Shuning uchun Qur'on insonni yaratgan Zotning yo‘l-yo‘riqidir. Faqat U insonni bu dunyoda baxtli va Oxiratda najot topadigan yo‘lni mukammal biladi."
+    },
+    {
+      "id": "faith_books_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "faith_books_life_examples",
+      "type": "list",
+      "items": [
+        "Murakkab bir qurilma sotib olgan odamni tasavvur qiling.",
+        "Agar u foydalanish qo‘llanmasini o‘qimasa, uni noto‘g‘ri ishlatishi va hatto buzib qo‘yishi mumkin.",
+        "Ammo qo‘llanmani diqqat bilan o‘rgansa, undan to‘g‘ri foydalanadi va eng katta foydani oladi."
+      ]
+    },
+    {
+      "id": "faith_books_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "faith_books_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Qur'onni uyda saqlashning o‘zi kifoya, uni o‘qish shart emas.\" Qur'on uyni bezash uchun emas. U o‘qish, tushunish va unga amal qilish uchun nozil qilingan."
+    },
+    {
+      "id": "faith_books_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Qur'onni ma'nosini tushunmasdan o‘qishning o‘zi yetarli.\" Qur'onni tilovat qilishning savobi bor. Lekin Alloh oyatlari ustida tafakkur qilishga va ularga muvofiq yashashga ham buyurgan."
+    },
+    {
+      "id": "faith_books_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Bugungi kunda barcha samoviy Kitoblar bir xil, istalganiga amal qilish mumkin.\" Musulmon barcha samoviy Kitoblar dastlab haq bo‘lganiga imon keltiradi. Ammo Muhammad ﷺ yuborilganlaridan keyin amal qilish faqat Qur'on va sahih Sunnat bilan bo‘ladi."
+    },
+    {
+      "id": "faith_books_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Qur'on faqat olimlar uchun nozil qilingan.\" Qur'on butun insoniyat uchun hidoyat sifatida nozil qilingan. Har bir musulmon uni o‘qishi, ma'nolarini o‘rganishi va ko‘rsatmalariga amal qilishi lozim."
+    },
+    {
+      "id": "faith_books_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "faith_books_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men Qur'onni muntazam o‘qiymanmi?",
+        "O‘qigan oyatlarimning ma'nolarini tushunishga harakat qilamanmi?",
+        "Qarorlarimni Qur'on hidoyati asosida qabul qilamanmi?",
+        "Allohning barcha Kitoblarini hurmat qilamanmi va ularning asl holatda Alloh tomonidan nozil qilinganiga ishonamanmi?",
+        "Alloh insoniyatga Qur'onni ato qilgani uchun Unga shukr qilamanmi?"
+      ]
+    },
+    {
+      "id": "faith_books_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_books_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Hech bo‘lmaganda Qur'ondan bir necha oyatni tarjimasi va qisqa tafsiri bilan o‘qing.",
+        "Bitta oyatni tanlang va uni bugundan boshlab hayotingizda qanday qo‘llashingiz mumkinligi haqida o‘ylang.",
+        "Har kuni kechqurun ilovaga Qur'ondan olgan bitta saboqni va shu saboq asosida o‘zgartirishga qaror qilgan bitta amalingizni yozib boring."
+      ]
+    },
+    {
+      "id": "faith_books_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_books_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Allohning Kitoblariga imon imonning olti ruknidan biridir.",
+        "Barcha samoviy Kitoblar Alloh tomonidan insoniyatga hidoyat sifatida nozil qilingan.",
+        "Musulmon Allohning barcha Kitoblariga ularning asl holatida imon keltiradi.",
+        "Qur'on Allohning oxirgi, mukammal va saqlangan Kitobi bo‘lib, Qiyomat kunigacha butun insoniyat uchun hidoyatdir.",
+        "Rasululloh ﷺ o‘z ummatlariga Qur'onni o‘qish, tushunish va hayotga tatbiq etishni o‘rgatganlar.",
+        "Inson Qur'onni qanchalik ko‘p o‘qisa, uning ma'nolari ustida tafakkur qilsa, uning hidoyatiga amal qilsa va hayotini Allohning vahyi asosida qursa, uning imoni shunchalik mustahkam, qarorlari shunchalik dono bo‘ladi va u Alloh taoloning rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

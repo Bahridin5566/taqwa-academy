@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_missed_prayers",
+  "title": "Making Up Missed Prayers",
+  "subtitle": "The Prophet ﷺ instructed a person who forgets a prayer or sleeps through it to pray when they remember (Sahih al-Bukhari, no. 597; Sahih Muslim, no. 684). Deliberate abandonment is a grave sin requiring immediate repentance; a qualified Hanafi scholar must determine the make-up plan.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_missed_prayers_1",
+      "type": "introduction",
+      "text": "The Prophet ﷺ instructed a person who forgets a prayer or sleeps through it to pray when they remember (Sahih al-Bukhari, no. 597; Sahih Muslim, no. 684). Deliberate abandonment is a grave sin requiring immediate repentance; a qualified Hanafi scholar must determine the make-up plan."
+    },
+    {
+      "id": "worship_missed_prayers_2",
+      "type": "mainText",
+      "text": "First protect the current five prayers, then estimate the debt honestly and build a sustainable record. Sleep, deliberate omission, menstruation, illness, and loss of consciousness do not share one ruling."
+    }
+  ]
+}

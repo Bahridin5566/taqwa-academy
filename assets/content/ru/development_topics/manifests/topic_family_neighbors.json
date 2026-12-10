@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_family_neighbors",
+  "type": "topic",
+  "area": "family",
+  "title": "Отношение к соседям",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 41,
+  "contentFile": "family_neighbors",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

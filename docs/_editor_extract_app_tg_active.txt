@@ -1,0 +1,392 @@
+# app_tg.arb — фақат истифодашаванда (актив UI)
+
+# Ҳамагӣ дар ARB: 505 | Истифода мешавад: 390 | Неистифода: 115 | Барои муҳаррир (бе китоб/дарс): 367
+
+
+## НАВИГАЦИЯ (менюи поён)
+
+navHome	Асосӣ
+navLearning	Омӯзиш
+navMy	Ман
+navSettings	Танзимот
+navTopics	Мавзӯъҳо
+
+## АСОС / ХОНА
+
+appName	Taqwa Academy
+contentLoadError	Ҳангоми боркунии мавод хато рух дод
+continueCourse	Идома диҳед
+continueDevelopmentOptions	Баъд чӣ?
+continueProgress	{percent}% хонда шуд
+homeContinueLearning	Идомаи омӯзиш
+homeNewMaterials	Маводҳои нав
+homeRecommended	Тавсия медиҳем
+sectionCharacter	Ахлоқ ва рӯҳоният
+sectionCharacterIntro	Мавод барои тарбияи нафс, таҳкими имон ва ахлоқи нек.
+sectionDuas	Дуо ва зикрҳо
+sectionDuasIntro	Дуоҳо ва зикрҳо барои зиндагии ҳаррӯза.
+sectionMaterialsPreparing	Маводи ин бахш омода мешавад
+sectionTools	Воситаҳои муфид
+sectionToolsIntro	Воситаҳои амалӣ барои масъалаҳои рӯзмарра.
+sectionToolsPreparing	Воситаҳои ин бахш омода мешаванд
+sectionWorship	Ибодат
+sectionWorshipIntro	Дастурҳои фаҳмо оид ба ибодат ва асосҳои дин.
+welcomeSubtitle	Дониш барои имон ва зиндагӣ
+
+## МАВЗӮҲО / РИВОҶ
+
+devAreaCharacter	Хулқ
+devAreaCharacterDesc	Адаб ва сифатҳои нек
+devAreaFaith	Имон
+devAreaFaithDesc	Эътиқодот ва асосҳои имон
+devAreaFamily	Оила
+devAreaFamilyDesc	Пайвандҳои хешовандӣ
+devAreaHeart	Дил
+devAreaHeartDesc	Пок кардани ҷон ва тавба
+devAreaLife	Зиндагӣ ва масъулият
+devAreaLifeDesc	Кор, мол ва вазифаҳо
+devAreaTopicCount	{count} мавзӯъ
+devAreaTopicsComingSoon	Мавзӯъҳои ин соҳа баъдтар пайдо мешаванд
+devAreaWorship	Ибодат
+devAreaWorshipDesc	Намоз, рӯза ва дигар асосҳо
+devGoalBecomeGratefulDesc	Шинохтани неъматҳои Аллоҳ
+devGoalBecomeGratefulTitle	Шукргузортар шудан
+devGoalBecomeSincereDesc	Ихлос дар сухан ва амал
+devGoalBecomeSincereTitle	Содиқтар шудан
+devGoalBetterParentDesc	Тарбияи фарзандон мувофиқи ислом
+devGoalBetterParentTitle	Волиди беҳтар шудан
+devGoalBetterSpouseDesc	Ҳуқуқ ва вазифаҳо дар оиладорӣ
+devGoalBetterSpouseTitle	Ҳамсари беҳтар шудан
+devGoalComingSoon	Ба зудӣ
+devGoalDevelopPatienceDesc	Ин роҳ ба фаҳмиши сабр, огоҳӣ аз бесабрӣ, истодан пеш аз реаксия ва таҳлили мунтазами худ кӯмак мекунад
+devGoalDevelopPatienceTitle	Сабрро дар худ парвариш додан
+devGoalDhikrHabitDesc	Ёд кардани Аллоҳ дар рӯз
+devGoalDhikrHabitTitle	Одати зикр
+devGoalFearHopeDesc	Тавозуни умед ва тақво
+devGoalFearHopeTitle	Тарс ва умед
+devGoalFightShowingOffDesc	Пинҳон доштани ибодат
+devGoalFightShowingOffTitle	Мубориза бо риё
+devGoalFightWorldlyDesc	Тавозуни дунё ва охират
+devGoalFightWorldlyTitle	Мубориза бо дунёпарастӣ
+devGoalFixPrayerPrepDesc	Таҳорат, либос ва ҷои намоз
+devGoalFixPrayerPrepTitle	Омодагии намозро ислоҳ кардан
+devGoalFixRelativesDesc	Нигоҳ доштани пайвандҳои хешовандӣ
+devGoalFixRelativesTitle	Муносибат бо хешовандонро ислоҳ кардан
+devGoalGentlenessDesc	Меҳрубонӣ дар рафтор
+devGoalGentlenessTitle	Нармӣ
+devGoalHonestTradeDesc	Ҳалол ва адолат дар кор
+devGoalHonestTradeTitle	Дурустӣ дар савдо
+devGoalHumilityDesc	Бе такаббурӣ
+devGoalHumilityTitle	Фурӯтанӣ
+devGoalImproveCharacterDesc	Энсиклопедияи хулқи исломӣ
+devGoalImproveCharacterTitle	Хулқи худро беҳтар кардан
+devGoalImproveParentsDesc	Эҳтиром ва меҳрубонӣ ба волидин
+devGoalImproveParentsTitle	Муносибат бо волидинро беҳтар кардан
+devGoalLearnPatienceDesc	Сабр дар озмоишҳо
+devGoalLearnPatienceTitle	Сабр омӯхтан
+devGoalLearnPrayerDesc	Омӯзиши қадам ба қадами намоз бо машқ
+devGoalLearnPrayerTitle	Намозро дуруст омӯхтан
+devGoalLearnTawakkulDesc	Боэътимодӣ ба Аллоҳ
+devGoalLearnTawakkulTitle	Таваккул омӯхтан
+devGoalOvercomeAngerDesc	Назорати хашм дар зиндагӣ
+devGoalOvercomeAngerTitle	Аз хашм халос шудан
+devGoalOvercomeArroganceDesc	Фурӯтанӣ пеши Аллоҳ
+devGoalOvercomeArroganceTitle	Аз такаббурӣ халос шудан
+devGoalOvercomeEnvyDesc	Пок кардани дил аз ҳасад
+devGoalOvercomeEnvyTitle	Ҳасадро мағлуб кардан
+devGoalReadQuranDesc	Пайванди доимӣ бо Китоби Аллоҳ
+devGoalReadQuranTitle	Қуръонро мунтазам хондан
+devGoalStartFivePrayersDesc	Мунтазамият дар намозҳои ҳаррӯза
+devGoalStartFivePrayersTitle	Панҷ намозро оғоз кардан
+devGoalStartRepentanceDesc	Бозгашт ба Аллоҳ тавассути тавбаи содиқона
+devGoalStartRepentanceTitle	Оғози роҳи тавба
+devGoalStrengthenFaithDesc	Асосҳои ақида ва имон
+devGoalStrengthenFaithTitle	Имонро мустаҳкам кардан
+devGoalTruthfulnessDesc	Дурустӣ дар сухан ва ваъда
+devGoalTruthfulnessTitle	Ростгӯӣ
+devMarkTopicStudied	Мавзӯъро ҳамчун омӯхташуда қайд кардан
+devNoStudiedTopics	Ҳанӯз мавзӯъи омӯхташуда нест. Бахши «Мавзӯъҳо»-ро кушоед ва мавзӯъи дастрасро омӯзед.
+devPathImproveCharacterStep1Desc	Китоби ахлоқи исломиро кушоед
+devPathImproveCharacterStep1Title	Энсиклопедияи хулқ
+devPathImproveCharacterStep2Desc	Дар бораи сифатҳои лозим фикр кунед
+devPathImproveCharacterStep2Title	Огоҳии хулқ
+devPathImproveCharacterStep3Desc	Як бобро хонед ва татбиқ кунед
+devPathImproveCharacterStep3Title	Хондан ва тафаккур
+devPathImproveCharacterStep4Desc	Кӯшишҳои беҳбуди хулқро қайд кунед
+devPathImproveCharacterStep4Title	Машқи ҳаррӯза
+devPathImproveCharacterStep5Desc	Тағйирот дар рафторро арзёбӣ кунед
+devPathImproveCharacterStep5Title	Худсанҷӣ
+devPathImproveCharacterStep6Desc	Омӯзиши энсиклопедияро идома диҳед
+devPathImproveCharacterStep6Title	Боби навбатӣ
+devPathLearnPrayerStep1Desc	Асосҳои намозро тавассути курс омӯзед
+devPathLearnPrayerStep1Title	Курси «Намоз қадам ба қадам»
+devPathLearnPrayerStep2Desc	Шароит ва омодагиро дарк кунед
+devPathLearnPrayerStep2Title	Рӯйхати омодагии намоз
+devPathLearnPrayerStep3Desc	Дониши таҳорат ва ниятро татбиқ кунед
+devPathLearnPrayerStep3Title	Машқи омодагӣ
+devPathLearnPrayerStep4Desc	Мунтазамиятро дар намозҳои ҳаррӯза қайд кунед
+devPathLearnPrayerStep4Title	Мунтазамият дар намоз
+devPathLearnPrayerStep5Desc	Фаҳмиши дарсҳои гузаштаро санҷед
+devPathLearnPrayerStep5Title	Худсанҷӣ
+devPathLearnPrayerStep6Desc	Ба сӯи ибодати огоҳона идома диҳед
+devPathLearnPrayerStep6Title	Хушуъ ва огоҳӣ
+devPathPatienceStep1Desc	Боби «Сабр»-ро дар Энсиклопедия хонед
+devPathPatienceStep1Title	Боби сабр
+devPathPatienceStep2Desc	Худсанҷии кӯтоҳи шахсӣ
+devPathPatienceStep2Title	Огоҳии бесабрӣ
+devPathPatienceStep3Desc	Як машқро барои 7 рӯз интихоб кунед
+devPathPatienceStep3Title	Интихоби машқ
+devPathPatienceStep4Desc	Ҳар рӯз иҷрошударо қайд кунед
+devPathPatienceStep4Title	Машқи ҳаррӯза
+devPathPatienceStep5Desc	Баъд аз 7 рӯз ба саволҳо ҷавоб диҳед
+devPathPatienceStep5Title	Хулосаи ниҳоӣ
+devPathPatienceStep6Desc	Қадами навбатиро бе фишор интихоб кунед
+devPathPatienceStep6Title	Идомаи рушд
+devPathRepentanceStep1Desc	Маънои тавбаро дар ислом омӯзед
+devPathRepentanceStep1Title	Фаҳмиши тавба
+devPathRepentanceStep2Desc	Чизе, ки бояд ислоҳ шавад, эътироф кунед
+devPathRepentanceStep2Title	Огоҳии гуноҳҳо
+devPathRepentanceStep3Desc	Бозгашт ба Аллоҳро оғоз кунед
+devPathRepentanceStep3Title	Машқи тавба
+devPathRepentanceStep4Desc	Мунтазамият дар тавбаро қайд кунед
+devPathRepentanceStep4Title	Машқи ҳаррӯза
+devPathRepentanceStep5Desc	Содиқонаро дар кӯшиши ба Аллоҳ санҷед
+devPathRepentanceStep5Title	Худсанҷӣ
+devPathRepentanceStep6Desc	Пайванди худро бо Аллоҳ мустаҳкам кунед
+devPathRepentanceStep6Title	Идомаи роҳ
+devStepAware	Огоҳ шудан
+devStepContinue	Рушдро идома додан
+devStepHabit	Одатро мустаҳкам кардан
+devStepPractice	Машқро оғоз кардан
+devStepSelfCheck	Худро санҷидан
+devStepUnderstand	Фаҳмидан
+devStudiedTopicsSection	Мавзӯъҳои омӯхташуда
+devTopicAlreadyStudied	Шумо аллакай ин мавзӯъро ҳамчун омӯхташуда қайд кардаед
+devTopicNotFound	Мавзӯъ ёфт нашуд
+devTopicReadingTime	{minutes} дақиқа хондан
+devTopicSabrDesc	Сабр — устуворӣ дар роҳи Аллоҳ: дар ибодат, канора гирифтан аз гуноҳ ва дар офатҳо
+devTopicSabrTitle	Сабрро дар худ парвариш додан
+devTopicStudiedBadge	Омӯхта шуд
+devTopicsSection	Мавзӯъҳо
+devTopicsStudiedProgress	Омӯхташуда: {studied} аз {total}
+developmentAreasTitle	Самтҳои рушд
+developmentEncyclopediaSubtitle	Энсиклопедияи тарбияи мусулмон — дониши амиқ аз Қуръон, Суннат ва асарҳои классикӣ
+goalSelectionSubtitle	Як ҳадаф интихоб кунед — роҳи рушд дар гирди он сохта мешавад
+goalSelectionTitle	Интихоби ҳадаф
+pathCompletedLabel	Роҳ анҷом ёфт
+pathStartedOn	Оғоз: {date}
+pathSummaryTitle	Хулосаи роҳ
+patienceAware1	Дар кадом вазъиятҳо ман зиёдтар сабрро аз даст медиҳам?
+patienceAware2	Бо кӣ ман зиёдтар сахтӣ нишон медиҳам?
+patienceAware3	Ман одатан дар лаҳзаи асабонӣ чӣ мегӯям ё мекунам?
+patienceAware4	Реаксияи ман ба дигарон чӣ таъсир мерасонад?
+patienceAware5	Ман пас аз таркиши асабонӣ зиёдтар аз чӣ афсӯс мехӯрам?
+patienceAware6	Ман дар ҳафтаи оянда чиро мехоҳам тағйир диҳам?
+patienceChangePractice	Тағйири машқ
+patienceDailyDay1	Имрӯз дар кадом вазъият барои ман душвортар буд, ки оромӣ нигоҳ дорам?
+patienceDailyDay2	Кадом фикрро пеш аз реаксияи тез мушоҳида кардам?
+patienceDailyDay3	Бо кӣ барои ман хусусан душвор аст, ки сабр кунам?
+patienceDailyDay4	Чӣ ба ман кӯмак кард, ки ҳадди ақал як бор боздорам?
+patienceDailyDay5	Куҷо хомӯшии ман фоидаовар буд ва куҷо бояд оромона сухан мегуфтам?
+patienceDailyDay6	Оё пеши кӣ бояд узр хоҳам?
+patienceDailyDay7	Кадом реаксияро мехоҳам пас аз анҷоми ин роҳ идома диҳам?
+patienceFinal1	Дар кадом вазъиятҳо ман зудтар бесабрӣро мушоҳида кардам?
+patienceFinal2	Оё ҳадди ақал як бор реаксияи тезро боздоштам?
+patienceFinal3	Чӣ ба ман зиёдтар кӯмак кард?
+patienceFinal4	Пеши кӣ бояд рафтори худро ислоҳ кунам?
+patienceFinal5	Кадом машқро мехоҳам идома диҳам?
+patienceFinal6	Кадом қадами оянда барои ман воқеӣ аст?
+patienceGoalAreaLabel	Соҳа: Ахлоқ
+patienceGoalHeaderDesc	Кори амалии сабр дар ибодат, муносибатҳо ва мушкилотиҳо.
+patienceGoalReadingTime	Тақрибан 12 дақиқа хондан
+patienceLifeEx1Response	Танаффус кунед, гӯш диҳед ва ором ҷавоб диҳед.
+patienceLifeEx1Situation	Вақте шуморо қатъ мекунанд
+patienceLifeEx2Response	Бо ҳамон овоз ҷавоб надиҳед; дардро бигӯед, вале на хурдан.
+patienceLifeEx2Situation	Вақте наздикон сахт сухан мегӯянд
+patienceLifeEx3Response	Ба ҳамкорон сахтӣ накунед; қадами навбатиро бе ҳаросӣ гиред.
+patienceLifeEx3Situation	Вақте кор суст пеш меравад
+patienceLifeEx4Response	Кӯшишро идома диҳед ва ба Аллоҳ таваккул кунед.
+patienceLifeEx4Situation	Вақте натиҷаро интизор мешавед
+patienceLifeEx5Response	Аз хурд оғоз кунед ва аз хастагӣ даст накашед.
+patienceLifeEx5Situation	Вақте вазифа душвор аст
+patienceLifeEx6Response	Боздоред, суханони нармтар интихоб кунед.
+patienceLifeEx6Situation	Вақте мехоҳед груб ҷавоб диҳед
+patienceLifeEx7Response	Як бор худро нигоҳ доред ва пагоҳ такрор кунед.
+patienceLifeEx7Situation	Вақте бояд аз гуноҳ канора гиред
+patienceLifeEx8Response	Аллоҳро айбдор накунед; дастгирӣ ҷӯед.
+patienceLifeEx8Situation	Вақте офат дароз мешавад
+patienceLifeExamplesTitle	Сабр дар зиндагӣ чӣ гуна зоҳир мешавад
+patienceMistake1	Сабрро бо пассивият омехтан.
+patienceMistake1Fix	Сабр — интихоби амали дуруст аст, на беамалӣ.
+patienceMistake2	Аз берун сабр, вале бо сухан осеб расондан.
+patienceMistake2Fix	Назар ба овоз ва ибора, на танҳо хомӯшӣ.
+patienceMistake3	Асабониро баҳонаи грубӣ донистан.
+patienceMistake3Fix	Асабонӣ шарҳ медиҳад, вале ҷавоби тезро ҳаққонӣ намекунад.
+patienceMistake4	Тағйири фаврии ахлоқро интизор шудан.
+patienceMistake4Fix	Бо қадамҳои хурд кор кунед ва пешрафтро қайд кунед.
+patienceMistake5	«Сабр»-ро барои ҳал на кардани мушкилот истифода бурдан.
+patienceMistake5Fix	Сабрро аз гуфтугӯи зарурӣ ҷудо кунед.
+patienceMistake6	Аз дигарон сабр талаб кардан, вале барои худ кор накардан.
+patienceMistake6Fix	Аз реаксияи худ оғоз кунед.
+patienceMistakesTitle	Хатоҳои маъмул
+patienceMyNotesTitle	Сабтҳои ман
+patienceMyWorkTitle	Кори ман
+patiencePracticeStatusActive	Машқ: {practice}
+patiencePracticeStatusNone	Машқ интихоб нашудааст
+patiencePracticeTodayTitle	Машқи имрӯз
+patienceReadFocus1	Сабр аз пассивият чӣ гуна фарқ мекунад?
+patienceReadFocus2	Дар кадом вазъиятҳо сабр амал аст?
+patienceReadFocus3	Чӣ ба одам кӯмак мекунад, ки зуд ҷавоб надиҳад?
+patienceReadFocus4	Сабр бо таваккул ба Аллоҳ чӣ гуна пайванд дорад?
+patienceSelfAssessmentDraft	Нусхаи хом
+patienceSelfAssessmentEmpty	Ҳанӯз пур нашудааст
+patienceSelfAssessmentFilled	Пур шудааст
+patienceSelfAssessmentTitle	Худсанҷии ман
+patienceStageAware	Огоҳ шудан
+patienceStageContinue	Идома
+patienceStageDaily	Машқи ҳаррӯза
+patienceStageFinal	Худароҳбинии ниҳоӣ
+patienceStagePractice	Интихоби машқ
+patienceStageUnderstand	Фаҳмидан
+patienceWhatIsSabrBody	Сабр дар ислом — нигоҳ доштани огоҳонаи худ аз реаксияи нодуруст пеши Аллоҳ ва одамон. Ин сустӣ ё набудани эҳсосот нест. Одам бо сабр асабонӣ, хастагӣ ё таъсирро мебинад ва ҷавоберо интихоб мекунад, ки ҳудуди шариатро вайрон накунад ва наздиконро осеб нарасонад. /  / Сабр маънои беамалӣ надорад. Агар ҳақро дифоъ кардан, ба мазлум кӯмак кардан ё хато ислоҳ кардан мумкин бошад — бояд инро оромона анҷом дод. /  / Сабр маънои хомӯшӣ пеши ноинсофӣ вақте ки сухан зарур аст, нест. Баъзан ҷавоби сабр — гуфтани ҳақ дар вақти мувофиқ ё баромадан аз баҳси вайронкунанда аст. /  / Сабр доимӣ будан дар ибодат, канора гирифтан аз гуноҳ, сабр дар офатҳо ва нигоҳ доштани рафтори дуруст дар асабонӣ — ҳамаи ин ҷузъҳои сабр ҳастанд. /  / Ин материал ба ҳамин шакл фоидаовар аст. Шумо метавонед бехудуд хонед ва ба мисолҳо баргардед — ҳатто бе қайди ҳаррӯза.
+patienceWhatIsSabrTitle	Сабр чист
+patienceWhyImportant1	Кӯмак мекунад одамонро бо суханони шитоб осеб нарасонед.
+patienceWhyImportant2	Кӯмак мекунад бе хашм қарор гиред.
+patienceWhyImportant3	Доимӣ будан дар ибодатро мустаҳкам мекунад.
+patienceWhyImportant4	Кӯмак мекунад мушкилотиҳоро бе ноумедӣ бардошт кунед.
+patienceWhyImportant5	Муносибатҳои оилавиро ҳифз мекунад.
+patienceWhyImportant6	Омӯзонидани ҷавоб на додан ба бадӣ бо бадӣ.
+patienceWhyImportantTitle	Чаро ин муҳим аст
+practice	Машқ
+practiceCalmDoesNotMean	
+practiceCalmSuitsFor	Барои касе, ки аллакай асабониро мушоҳида мекунад, вале мехоҳад реаксияро тағйир диҳад.
+practiceCalmWhatToDo	Дар як вазъияти душвор амали оромро қасдан интихоб кунед: нармтар гуфтан, ҷавобро ба таъхир гузоштан, аз баҳс баромадан, бе хурдан шарҳ додан ё хатои худро эътироф кардан.
+practiceChooseCalmActionDesc	Дар як вазъияти душвор ба ҷои реаксияи тез, ҷавоби ором интихоб кунед
+practiceChooseCalmActionTitle	Амали ором интихоб кунед
+practiceDailyActionLabel	Амали имрӯз
+practiceDailyReminder	Мухтасар: машқи интихобшударо ҳадди ақал дар як вазъияти имрӯз истифода баред.
+practiceDoesNotMeanLabel	Маънои он нест
+practiceObserveDoesNotMean	
+practiceObserveSuitsFor	Барои касе, ки намефаҳмад, чаро асабонӣ мешавад.
+practiceObserveTriggerDesc	Як бор дар рӯз қайд кунед, ки чӣ бесабрӣ овард, чӣ фикр пайдо шуд ва чӣ кардед
+practiceObserveTriggerTitle	Сабаби бесабрӣро мушоҳида кунед
+practiceObserveWhatToDo	Як бор дар рӯз қайд кунед: чӣ рӯй дод, кадом фикр пайдо шуд, чӣ ҳис кардед, чӣ гуна ҷавоб додед ва чӣ гуна метавонист беҳтар кунед.
+practicePauseBeforeResponseDesc	Вақте хашм пайдо мешавад, танаффуси кӯтоҳ кунед ва фавран ҷавоб надиҳед
+practicePauseBeforeResponseTitle	Танаффус пеш аз ҷавоб
+practicePauseDoesNotMean	Хомӯш мондан пеши ноинсофӣ ё аз гуфтугӯи зарурӣ канора рафтан.
+practicePauseSuitsFor	Барои касе, ки тез ё беандеша ҷавоб медиҳад.
+practicePauseWhatToDo	Пеш аз ҷавоб танаффуси кӯтоҳ кунед, аввалин сухани ба забон омадагиро нагӯед ва ибораи оромтар интихоб кунед.
+practiceSuitsForLabel	Мувофиқ аст
+practiceWhatToDoLabel	Чӣ кор кунед
+reflectionDateLabel	Сабт аз {date}
+reflectionHint	Бо забони худ нависед...
+reflectionQuestionOfDay	Саволи рӯз
+reflectionsCount	{count} ёддошт
+selfReflectionSubtitle	Ҷавобҳои шумо танҳо дар ин дастгоҳ нигоҳ дошта мешаванд
+topicsTitle	Мавзӯъҳо
+
+## ОМӮЗИШ (қабат, на мундариҷа)
+
+learningAll	Ҳама
+learningBooks	Китобҳо
+learningCourses	Курсҳои таълимӣ
+learningTitle	Омӯзиш
+materialContents	Мундариҷаи мавод
+materialLocaleUnavailable	Тарҷума муваққатан дастрас нест.
+materialPreparing	Мавод омода мешавад
+materialPreparingDesc	Маводи таълимӣ барои ин ҳадаф дар омодагӣ аст
+
+## Ман
+
+myNotes	Заметкаҳо
+myReflections	Ёддоштҳои тафаккур
+myTitle	Ман
+
+## Танзимот
+
+settingsLanguage	Забон
+settingsTitle	Танзимот
+
+## УМУМӢ
+
+activePathTitle	Роҳи шумо
+addNote	Заметка илова кунед
+cancel	Бекор
+characterSubgoalsSubtitle	Роҳи мушаххаси рушдро интихоб кунед
+characterSubgoalsTitle	Хулқи худро беҳтар кардан
+checkAnswer	Ҷавобро санҷед
+chooseAnotherPractice	Машқи дигари сабрро интихоб кунед
+choosePractice	Машқ интихоб кунед
+choosePracticeSubtitle	Як машқро барои 7 рӯзи оянда интихоб кунед
+comingSoon	Ба зудӣ
+commonMistake	Хатои маъмул
+completeLesson	Дарсро анҷом диҳед
+correctAnswer	Дуруст
+dailyPracticeTitle	Машқи ҳаррӯза
+dayOf	Рӯзи {current} аз {total}
+daysMarked	{marked} аз {total} рӯз қайд шуд
+debugAdvanceDay	Debug: рӯзи навбатӣ
+deleteNote	Нест кардан
+deleteReflection	Нест кардани ёддошт
+deleteReflectionMessage	Ин ёддошт аз дастгоҳ нест мешавад.
+editReflection	Таҳрири ёддошт
+estimatedMinutes	Тақрибан {count} дақиқа
+favoritesTitle	Интихобшуда
+finalReviewQuestionsTitle	Саволҳои ниҳоӣ
+finishPath	Анҷоми роҳ
+fullPathBadge	7 рӯз
+generalPathSection	Роҳи умумӣ
+goToPracticeSelection	Машқро интихоб кунед
+hadithEvidence	Далел аз ҳадис
+hanafiPosition	Қарори мазҳаби ҳанафӣ
+importantNote	Қайдҳои муҳим
+incorrectAnswer	Нодуруст
+markPracticeDone	Иҷрошударо қайд кунед
+marked	Қайд шуд
+moduleCompleted	Модул анҷом ёфт
+moduleCount	{count, plural, =0{0 модул} =1{1 модул} other{{count} модул}}
+moduleLabel	Модул
+moduleRecap	Такрори кӯтоҳ
+next	Баъдӣ
+noActiveGoalMessage	Ҳадафро интихоб кунед, то кори огоҳона бар рӯи худро оғоз кунед.
+noActivePath	Роҳи фаъол интихоб нашудааст
+noActivePracticeMessage	Аввал машқро дар роҳи «Сабртар шудан» интихоб кунед.
+noActivePracticeTitle	Машқ интихоб нашудааст
+noReflectionsEmptyMessage	Сабтҳои шахсии шумо пас аз иҷрои машқ дар ин ҷо пайдо мешаванд.
+noReflectionsEmptyTitle	Ҳанӯз сабтҳо нест
+noReflectionsYet	Ҳанӯз ёддошт нест
+openChapter	Кушодани боб
+openFullSabrChapter	Кушодани боби пурраи сабр
+openResource	Маводро кушоед
+openSelfAssessment	Кушодани худсанҷӣ
+optionalNoteLabel	Қайди кӯтоҳ (ихтиёрӣ)
+personalConclusionLabel	Хулосаи шахсӣ
+relatedChapterHilm	Ҳилм
+relatedChapterHilmDesc	Нармӣ ва худдорӣ.
+relatedChapterRizo	Ризо
+relatedChapterRizoDesc	Қабули тақдир бе тарк кардани кӯшиш.
+relatedChapterSabr	Сабр
+relatedChapterSabrDesc	Асоси сабр: нигоҳ доштан аз реаксияи нодуруст.
+relatedChapterShukr	Шукр
+relatedChapterShukrDesc	Дидани неъматҳо ҳатто дар вазъияти душвор.
+relatedChapterTawakkul	Таваккул
+relatedChapterTawakkulDesc	Таваккул ба Аллоҳ пас аз амали дуруст.
+relatedMaterials	Маводи марбут
+relatedMaterialsTitle	Маводи марбут
+repeatPractice	Машқро такрор кардан
+resetPathConfirm	Бозсозӣ
+resetPathMessage	Тамоми пешрафти ин роҳ аз дастгоҳ нест мешавад. Идома?
+resetPathTitle	Бозсозии роҳ
+retry	Аз нав кӯшиш кунед
+returnToSabrChapter	Ба боби сабр баргаштан
+save	Нигоҳ доштан
+saveDraft	Нусхаи хом нигоҳ доштан
+saveReflections	Ёддоштҳоро нигоҳ доштан
+skipReflection	Аз тафаккур гузаштан
+sourceNeedsVerification	Санҷиши манбаъ лозим аст
+specificPathsSection	Роҳҳои мушаххас
+startSevenDayPractice	Оғози машқи 7-рӯза
+stepOf	Қадами {current} аз {total}
+todayPracticeLabel	Имрӯз: {practice}
+viewAllNotes	Ҳамаи сабтҳо
+yourReflections	Ёддоштҳои шумо

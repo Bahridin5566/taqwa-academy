@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_transforms",
+  "title": "Nega ibodat insonni o‘zgartiradi",
+  "subtitle": "Ibodat Allohni anglash, intizom, shukr va mas’uliyatni tarbiyalaydi. Namoz fahsh va yomonlikdan qaytaradi (Ankabut, 29:45), ro‘za taqvo uchun farz qilingan (Baqara, 2:183), zakot esa poklaydi (Tavba, 9:103).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_transforms_1",
+      "type": "introduction",
+      "text": "Ibodat Allohni anglash, intizom, shukr va mas’uliyatni tarbiyalaydi. Namoz fahsh va yomonlikdan qaytaradi (Ankabut, 29:45), ro‘za taqvo uchun farz qilingan (Baqara, 2:183), zakot esa poklaydi (Tavba, 9:103)."
+    },
+    {
+      "id": "worship_transforms_2",
+      "type": "mainText",
+      "text": "O‘zgarish tashqi harakatdan avtomatik kelmaydi. Ixlos, to‘g‘ri bajarish, tushunish, davomiylik va tavba kerak. Foydali ta’sirning belgisi — rostgo‘ylik, zararli so‘zning kamayishi, saxovat va haqlarni qaytarish. Amalning yakuniy qabulini faqat Alloh biladi."
+    }
+  ]
+}

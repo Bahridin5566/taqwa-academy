@@ -1,0 +1,13 @@
+{
+  "id": "illness",
+  "type": "collection",
+  "status": "available",
+  "item_ids": [
+    "healing_lord_of_mankind",
+    "healing_sick",
+    "fever_cooling_supplication",
+    "pain_in_body",
+    "ayyub_affliction_mercy"
+  ],
+  "notes": "Тематический вход в установленные дуа болезни и исцеления из раздела «Болезнь и исцеление». Дуа не заменяет медицинскую помощь, назначенное лечение и срочную помощь при ухудшении состояния."
+}

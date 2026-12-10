@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_fasting",
+  "title": "Ro‘za va uning ruhiy ma’nosi",
+  "subtitle": "Alloh ro‘zani taqvoga erishish uchun farz qildi (Baqara, 2:183). Ro‘za insonni Alloh uchun belgilangan vaqtda hatto halol narsani tark etishga, shu orqali haromdan yanada ehtiyot bo‘lishga o‘rgatadi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_fasting_1",
+      "type": "introduction",
+      "text": "Alloh ro‘zani taqvoga erishish uchun farz qildi (Baqara, 2:183). Ro‘za insonni Alloh uchun belgilangan vaqtda hatto halol narsani tark etishga, shu orqali haromdan yanada ehtiyot bo‘lishga o‘rgatadi."
+    },
+    {
+      "id": "worship_fasting_2",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ yolg‘on so‘z va yomon amalni tark etmagan ro‘zador haqida ogohlantirganlar (Sahih al-Buxoriy, №1903). Ro‘za til, sabr, rahm va shukrni tarbiyalashi kerak. Kasallik, safar, homiladorlik va boshqa holatlar hanafiy hamda tibbiy tekshiruvni talab qiladi."
+    }
+  ]
+}

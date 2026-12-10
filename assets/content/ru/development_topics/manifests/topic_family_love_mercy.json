@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_family_love_mercy",
+  "type": "topic",
+  "area": "family",
+  "title": "Любовь и милосердие",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 14,
+  "contentFile": "family_love_mercy",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

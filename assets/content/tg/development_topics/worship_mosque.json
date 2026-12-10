@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_mosque",
+  "title": "Намоз дар масҷид",
+  "subtitle": "Масҷид ибодат, дониш ва ҷомеаро мепайвандад. Намози ҷамоат аз намози танҳо бисту ҳафт дараҷа афзал аст (Саҳеҳ Бухорӣ, №645; Саҳеҳ Муслим, №650).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_mosque_1",
+      "type": "introduction",
+      "text": "Масҷид ибодат, дониш ва ҷомеаро мепайвандад. Намози ҷамоат аз намози танҳо бисту ҳафт дараҷа афзал аст (Саҳеҳ Бухорӣ, №645; Саҳеҳ Муслим, №650)."
+    },
+    {
+      "id": "worship_mosque_2",
+      "type": "hadithEvidence",
+      "text": "Покӣ, хомӯшӣ, сафҳои дуруст ва эҳтироми намозгузорон заруранд. Расули Худо ﷺ аз манъ кардани занон ҳангоми хоҳиши рафтан ба масҷид боздоштанд (Саҳеҳ Бухорӣ, №900; Саҳеҳ Муслим, №442). Тафсилоти ҳанафӣ ва амният санҷида мешавад."
+    }
+  ]
+}

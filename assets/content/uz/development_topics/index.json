@@ -1,0 +1,1668 @@
+{
+  "schemaVersion": 1,
+  "language": "uz",
+  "sourceLocale": "ru",
+  "topicCount": 236,
+  "areas": [
+    "faith",
+    "worship",
+    "heart",
+    "character",
+    "family",
+    "life_responsibility"
+  ],
+  "topics": [
+    {
+      "id": "topic_faith_what_is_iman",
+      "area": "faith",
+      "title": "Iymon nima?",
+      "sortOrder": 1,
+      "globalSortOrder": 1
+    },
+    {
+      "id": "topic_faith_six_pillars",
+      "area": "faith",
+      "title": "Iymonning olti rukni",
+      "sortOrder": 2,
+      "globalSortOrder": 2
+    },
+    {
+      "id": "topic_faith_belief_in_allah",
+      "area": "faith",
+      "title": "Allohga iymon",
+      "sortOrder": 3,
+      "globalSortOrder": 3
+    },
+    {
+      "id": "topic_faith_tawhid_meaning",
+      "area": "faith",
+      "title": "Tavhid va uning ahamiyati",
+      "sortOrder": 4,
+      "globalSortOrder": 4
+    },
+    {
+      "id": "topic_faith_beautiful_names",
+      "area": "faith",
+      "title": "Allohning go‘zal ismlari va sifatlari",
+      "sortOrder": 5,
+      "globalSortOrder": 5
+    },
+    {
+      "id": "topic_faith_angels",
+      "area": "faith",
+      "title": "Farishtalarga iymon",
+      "sortOrder": 6,
+      "globalSortOrder": 6
+    },
+    {
+      "id": "topic_faith_books",
+      "area": "faith",
+      "title": "Allohning kitoblariga iymon",
+      "sortOrder": 7,
+      "globalSortOrder": 7
+    },
+    {
+      "id": "topic_faith_prophets",
+      "area": "faith",
+      "title": "Payg‘ambarlar va rasullarga iymon",
+      "sortOrder": 8,
+      "globalSortOrder": 8
+    },
+    {
+      "id": "topic_faith_last_day",
+      "area": "faith",
+      "title": "Oxirat kuniga iymon",
+      "sortOrder": 9,
+      "globalSortOrder": 9
+    },
+    {
+      "id": "topic_faith_qadar",
+      "area": "faith",
+      "title": "Taqdirga iymon",
+      "sortOrder": 10,
+      "globalSortOrder": 10
+    },
+    {
+      "id": "topic_faith_strengthening",
+      "area": "faith",
+      "title": "Iymonni qanday mustahkamlash mumkin",
+      "sortOrder": 11,
+      "globalSortOrder": 11
+    },
+    {
+      "id": "topic_faith_strength_weakness",
+      "area": "faith",
+      "title": "Nima uchun iymon kuchayadi va zaiflashadi",
+      "sortOrder": 12,
+      "globalSortOrder": 12
+    },
+    {
+      "id": "topic_faith_live_heart_signs",
+      "area": "faith",
+      "title": "Tirik qalb va mustahkam iymon belgilari",
+      "sortOrder": 13,
+      "globalSortOrder": 13
+    },
+    {
+      "id": "topic_faith_quran_strengthens",
+      "area": "faith",
+      "title": "Qur‘on iymonni qanday mustahkamlaydi",
+      "sortOrder": 14,
+      "globalSortOrder": 14
+    },
+    {
+      "id": "topic_faith_signs_contemplation",
+      "area": "faith",
+      "title": "Allohning oyat va alomatlari haqida tafakkur qilish",
+      "sortOrder": 15,
+      "globalSortOrder": 15
+    },
+    {
+      "id": "topic_faith_in_trials",
+      "area": "faith",
+      "title": "Sinovlar vaqtida iymon",
+      "sortOrder": 16,
+      "globalSortOrder": 16
+    },
+    {
+      "id": "topic_faith_dua",
+      "area": "faith",
+      "title": "Duo iymonning namoyoni sifatida",
+      "sortOrder": 17,
+      "globalSortOrder": 17
+    },
+    {
+      "id": "topic_faith_tawakkul_causes",
+      "area": "faith",
+      "title": "Tavakkul va sabablarni qo‘llash",
+      "sortOrder": 18,
+      "globalSortOrder": 18
+    },
+    {
+      "id": "topic_faith_shirk",
+      "area": "faith",
+      "title": "Shirk nima va u nega xavfli?",
+      "sortOrder": 19,
+      "globalSortOrder": 19
+    },
+    {
+      "id": "topic_faith_superstitions",
+      "area": "faith",
+      "title": "Xurofot va botil irimlar",
+      "sortOrder": 20,
+      "globalSortOrder": 20
+    },
+    {
+      "id": "topic_faith_fortune_telling",
+      "area": "faith",
+      "title": "Folbinlik, sehr-jodu va folbinlarga murojaat qilish",
+      "sortOrder": 21,
+      "globalSortOrder": 21
+    },
+    {
+      "id": "topic_faith_religious_doubts",
+      "area": "faith",
+      "title": "Diniy shubhalarga qanday munosabatda bo‘lish kerak",
+      "sortOrder": 22,
+      "globalSortOrder": 22
+    },
+    {
+      "id": "topic_faith_intrusive_thoughts",
+      "area": "faith",
+      "title": "Imon masalalaridagi vasvasali fikrlar",
+      "sortOrder": 23,
+      "globalSortOrder": 23
+    },
+    {
+      "id": "topic_faith_speaking_without_knowledge",
+      "area": "faith",
+      "title": "Din haqida bilimsiz gapirish xavfi",
+      "sortOrder": 24,
+      "globalSortOrder": 24
+    },
+    {
+      "id": "topic_faith_love_fear_hope",
+      "area": "faith",
+      "title": "Allohga muhabbat, qo‘rquv va umid",
+      "sortOrder": 25,
+      "globalSortOrder": 25
+    },
+    {
+      "id": "topic_worship_what_is_ibadah",
+      "area": "worship",
+      "title": "Ibodat nima?",
+      "sortOrder": 1,
+      "globalSortOrder": 26
+    },
+    {
+      "id": "topic_worship_sincerity",
+      "area": "worship",
+      "title": "Ibodatdagi ixlos",
+      "sortOrder": 2,
+      "globalSortOrder": 27
+    },
+    {
+      "id": "topic_worship_following_sunnah",
+      "area": "worship",
+      "title": "Ibodatda Sunnatga ergashish",
+      "sortOrder": 3,
+      "globalSortOrder": 28
+    },
+    {
+      "id": "topic_worship_intention",
+      "area": "worship",
+      "title": "Niyat va uning ahamiyati",
+      "sortOrder": 4,
+      "globalSortOrder": 29
+    },
+    {
+      "id": "topic_worship_small_deeds",
+      "area": "worship",
+      "title": "Kichik yaxshi amallarda davomiylik",
+      "sortOrder": 5,
+      "globalSortOrder": 30
+    },
+    {
+      "id": "topic_worship_obligatory_optional",
+      "area": "worship",
+      "title": "Farz va qo‘shimcha ibodat muvozanati",
+      "sortOrder": 6,
+      "globalSortOrder": 31
+    },
+    {
+      "id": "topic_worship_transforms",
+      "area": "worship",
+      "title": "Nega ibodat insonni o‘zgartiradi",
+      "sortOrder": 7,
+      "globalSortOrder": 32
+    },
+    {
+      "id": "topic_worship_acceptance_reasons",
+      "area": "worship",
+      "title": "Yaxshi amallarning qabul bo‘lish sabablari",
+      "sortOrder": 8,
+      "globalSortOrder": 33
+    },
+    {
+      "id": "topic_worship_reduced_reward",
+      "area": "worship",
+      "title": "Ibodat savobini nima kamaytiradi",
+      "sortOrder": 9,
+      "globalSortOrder": 34
+    },
+    {
+      "id": "topic_worship_spiritual_laziness",
+      "area": "worship",
+      "title": "Ibodatdagi sustlikni qanday yengish kerak",
+      "sortOrder": 10,
+      "globalSortOrder": 35
+    },
+    {
+      "id": "topic_worship_salah_importance",
+      "area": "worship",
+      "title": "Namozning musulmon hayotidagi ahamiyati",
+      "sortOrder": 11,
+      "globalSortOrder": 36
+    },
+    {
+      "id": "topic_worship_salah_preparation",
+      "area": "worship",
+      "title": "Namozga tayyorgarlik",
+      "sortOrder": 12,
+      "globalSortOrder": 37
+    },
+    {
+      "id": "topic_worship_five_daily",
+      "area": "worship",
+      "title": "Besh vaqt namozni saqlash",
+      "sortOrder": 13,
+      "globalSortOrder": 38
+    },
+    {
+      "id": "topic_worship_salah_on_time",
+      "area": "worship",
+      "title": "Namozni o‘z vaqtida o‘qish",
+      "sortOrder": 14,
+      "globalSortOrder": 39
+    },
+    {
+      "id": "topic_worship_khushu",
+      "area": "worship",
+      "title": "Namozdagi xushu",
+      "sortOrder": 15,
+      "globalSortOrder": 40
+    },
+    {
+      "id": "topic_worship_mosque",
+      "area": "worship",
+      "title": "Masjidda namoz",
+      "sortOrder": 16,
+      "globalSortOrder": 41
+    },
+    {
+      "id": "topic_worship_jumuah",
+      "area": "worship",
+      "title": "Juma namozi",
+      "sortOrder": 17,
+      "globalSortOrder": 42
+    },
+    {
+      "id": "topic_worship_witr_night",
+      "area": "worship",
+      "title": "Vitr va tungi namozlar",
+      "sortOrder": 18,
+      "globalSortOrder": 43
+    },
+    {
+      "id": "topic_worship_missed_prayers",
+      "area": "worship",
+      "title": "O‘tkazib yuborilgan namozlarni qanday qazo qilish kerak",
+      "sortOrder": 19,
+      "globalSortOrder": 44
+    },
+    {
+      "id": "topic_worship_salah_mistakes",
+      "area": "worship",
+      "title": "Namozga oid ko‘p uchraydigan xatolar",
+      "sortOrder": 20,
+      "globalSortOrder": 45
+    },
+    {
+      "id": "topic_worship_fasting",
+      "area": "worship",
+      "title": "Ro‘za va uning ruhiy ma’nosi",
+      "sortOrder": 21,
+      "globalSortOrder": 46
+    },
+    {
+      "id": "topic_worship_zakat",
+      "area": "worship",
+      "title": "Zakot va mol-mulkni poklash",
+      "sortOrder": 22,
+      "globalSortOrder": 47
+    },
+    {
+      "id": "topic_worship_sadaqah",
+      "area": "worship",
+      "title": "Sadaqa va yashirin xayriya",
+      "sortOrder": 23,
+      "globalSortOrder": 48
+    },
+    {
+      "id": "topic_worship_quran_reading",
+      "area": "worship",
+      "title": "Qur’on o‘qish ibodat sifatida",
+      "sortOrder": 24,
+      "globalSortOrder": 49
+    },
+    {
+      "id": "topic_worship_dhikr",
+      "area": "worship",
+      "title": "Kun davomida Allohni zikr qilish",
+      "sortOrder": 25,
+      "globalSortOrder": 50
+    },
+    {
+      "id": "topic_worship_dua",
+      "area": "worship",
+      "title": "Duo: ma’nosi, shartlari va qabul sababları",
+      "sortOrder": 26,
+      "globalSortOrder": 51
+    },
+    {
+      "id": "topic_worship_tawbah",
+      "area": "worship",
+      "title": "Tavba ibodat sifatida",
+      "sortOrder": 27,
+      "globalSortOrder": 52
+    },
+    {
+      "id": "topic_worship_hajj",
+      "area": "worship",
+      "title": "Haj va uning asosiy ma’nolari",
+      "sortOrder": 28,
+      "globalSortOrder": 53
+    },
+    {
+      "id": "topic_worship_udhiyah",
+      "area": "worship",
+      "title": "Qurbonlik va uning ma’nosi",
+      "sortOrder": 29,
+      "globalSortOrder": 54
+    },
+    {
+      "id": "topic_worship_istikhara",
+      "area": "worship",
+      "title": "Istixora: qachon va qanday ado etiladi",
+      "sortOrder": 30,
+      "globalSortOrder": 55
+    },
+    {
+      "id": "topic_heart_purification_need",
+      "area": "heart",
+      "title": "Nima uchun qalbni poklash zarur",
+      "sortOrder": 1,
+      "globalSortOrder": 56
+    },
+    {
+      "id": "topic_heart_tawbah",
+      "area": "heart",
+      "title": "Tavba: Allohga qaytish",
+      "sortOrder": 2,
+      "globalSortOrder": 57
+    },
+    {
+      "id": "topic_heart_ikhlas",
+      "area": "heart",
+      "title": "Ixlos: Alloh oldidagi samimiyat",
+      "sortOrder": 3,
+      "globalSortOrder": 58
+    },
+    {
+      "id": "topic_heart_muhasaba",
+      "area": "heart",
+      "title": "Muhosaba: o‘zini hisob-kitob qilish",
+      "sortOrder": 4,
+      "globalSortOrder": 59
+    },
+    {
+      "id": "topic_heart_muraqaba",
+      "area": "heart",
+      "title": "Muroqaba: Allohning nazoratini his qilish",
+      "sortOrder": 5,
+      "globalSortOrder": 60
+    },
+    {
+      "id": "topic_heart_love_allah",
+      "area": "heart",
+      "title": "Allohga muhabbat",
+      "sortOrder": 6,
+      "globalSortOrder": 61
+    },
+    {
+      "id": "topic_heart_fear_hope",
+      "area": "heart",
+      "title": "Allohdan qo‘rqish va Undan umid qilish",
+      "sortOrder": 7,
+      "globalSortOrder": 62
+    },
+    {
+      "id": "topic_heart_haya",
+      "area": "heart",
+      "title": "Alloh oldidagi hayo",
+      "sortOrder": 8,
+      "globalSortOrder": 63
+    },
+    {
+      "id": "topic_heart_ridha",
+      "area": "heart",
+      "title": "Taqdirga rozi bo‘lish",
+      "sortOrder": 9,
+      "globalSortOrder": 64
+    },
+    {
+      "id": "topic_heart_tawakkul",
+      "area": "heart",
+      "title": "Tavakkul",
+      "sortOrder": 10,
+      "globalSortOrder": 65
+    },
+    {
+      "id": "topic_heart_shukr",
+      "area": "heart",
+      "title": "Shukr",
+      "sortOrder": 11,
+      "globalSortOrder": 66
+    },
+    {
+      "id": "topic_heart_zuhd",
+      "area": "heart",
+      "title": "Zuhd",
+      "sortOrder": 12,
+      "globalSortOrder": 67
+    },
+    {
+      "id": "topic_heart_riya",
+      "area": "heart",
+      "title": "Riyo",
+      "sortOrder": 13,
+      "globalSortOrder": 68
+    },
+    {
+      "id": "topic_heart_self_admiration",
+      "area": "heart",
+      "title": "O‘z amallaridan mag‘rurlanish",
+      "sortOrder": 14,
+      "globalSortOrder": 69
+    },
+    {
+      "id": "topic_heart_arrogance",
+      "area": "heart",
+      "title": "Kibr",
+      "sortOrder": 15,
+      "globalSortOrder": 70
+    },
+    {
+      "id": "topic_heart_envy",
+      "area": "heart",
+      "title": "Hasad",
+      "sortOrder": 16,
+      "globalSortOrder": 71
+    },
+    {
+      "id": "topic_heart_malice",
+      "area": "heart",
+      "title": "Gina va qasos olish istagi",
+      "sortOrder": 17,
+      "globalSortOrder": 72
+    },
+    {
+      "id": "topic_heart_worldly_love",
+      "area": "heart",
+      "title": "Dunyoga haddan tashqari bog‘lanish",
+      "sortOrder": 18,
+      "globalSortOrder": 73
+    },
+    {
+      "id": "topic_heart_greed",
+      "area": "heart",
+      "title": "Ochko‘zlik",
+      "sortOrder": 19,
+      "globalSortOrder": 74
+    },
+    {
+      "id": "topic_heart_praise_love",
+      "area": "heart",
+      "title": "Maqtovni yaxshi ko‘rish",
+      "sortOrder": 20,
+      "globalSortOrder": 75
+    },
+    {
+      "id": "topic_heart_bad_opinion_allah",
+      "area": "heart",
+      "title": "Alloh haqida yomon gumonda bo‘lish",
+      "sortOrder": 21,
+      "globalSortOrder": 76
+    },
+    {
+      "id": "topic_heart_despair",
+      "area": "heart",
+      "title": "Umidsizlik",
+      "sortOrder": 22,
+      "globalSortOrder": 77
+    },
+    {
+      "id": "topic_heart_heedlessness",
+      "area": "heart",
+      "title": "Qalb g‘aflati",
+      "sortOrder": 23,
+      "globalSortOrder": 78
+    },
+    {
+      "id": "topic_heart_hardness",
+      "area": "heart",
+      "title": "Qalb qattiqligi",
+      "sortOrder": 24,
+      "globalSortOrder": 79
+    },
+    {
+      "id": "topic_heart_emptiness",
+      "area": "heart",
+      "title": "Ruhiy bo‘shliq",
+      "sortOrder": 25,
+      "globalSortOrder": 80
+    },
+    {
+      "id": "topic_heart_revival",
+      "area": "heart",
+      "title": "Qalbni qanday tiriltirish mumkin",
+      "sortOrder": 26,
+      "globalSortOrder": 81
+    },
+    {
+      "id": "topic_heart_sin_impact",
+      "area": "heart",
+      "title": "Gunohlarning qalbga ta‘siri",
+      "sortOrder": 27,
+      "globalSortOrder": 82
+    },
+    {
+      "id": "topic_heart_quran_impact",
+      "area": "heart",
+      "title": "Qur‘onning qalbga ta‘siri",
+      "sortOrder": 28,
+      "globalSortOrder": 83
+    },
+    {
+      "id": "topic_heart_contemplation",
+      "area": "heart",
+      "title": "Tafakkurning foydasi",
+      "sortOrder": 29,
+      "globalSortOrder": 84
+    },
+    {
+      "id": "topic_heart_anxiety_faith",
+      "area": "heart",
+      "title": "Tashvishni iymon bilan qanday yengish mumkin",
+      "sortOrder": 30,
+      "globalSortOrder": 85
+    },
+    {
+      "id": "topic_heart_return_after_fall",
+      "area": "heart",
+      "title": "Xatodan keyin Allohga qanday qaytish mumkin",
+      "sortOrder": 31,
+      "globalSortOrder": 86
+    },
+    {
+      "id": "topic_heart_sincere_repentance",
+      "area": "heart",
+      "title": "Samimiy tavbaning belgilari",
+      "sortOrder": 32,
+      "globalSortOrder": 87
+    },
+    {
+      "id": "develop_patience",
+      "area": "character",
+      "title": "Sabr",
+      "sortOrder": 1,
+      "globalSortOrder": 88
+    },
+    {
+      "id": "topic_character_sidq",
+      "area": "character",
+      "title": "Rostgo‘ylik",
+      "sortOrder": 2,
+      "globalSortOrder": 89
+    },
+    {
+      "id": "topic_character_hilm",
+      "area": "character",
+      "title": "Muloyimlik",
+      "sortOrder": 3,
+      "globalSortOrder": 90
+    },
+    {
+      "id": "topic_character_haya",
+      "area": "character",
+      "title": "Kamtarlik",
+      "sortOrder": 4,
+      "globalSortOrder": 91
+    },
+    {
+      "id": "topic_character_tawadu",
+      "area": "character",
+      "title": "Tavoze‘",
+      "sortOrder": 5,
+      "globalSortOrder": 92
+    },
+    {
+      "id": "topic_character_rahma",
+      "area": "character",
+      "title": "Rahmdillik",
+      "sortOrder": 6,
+      "globalSortOrder": 93
+    },
+    {
+      "id": "topic_character_adl",
+      "area": "character",
+      "title": "Adolat",
+      "sortOrder": 7,
+      "globalSortOrder": 94
+    },
+    {
+      "id": "topic_character_keeping_promise",
+      "area": "character",
+      "title": "Va‘daga vafo",
+      "sortOrder": 8,
+      "globalSortOrder": 95
+    },
+    {
+      "id": "topic_character_reliability",
+      "area": "character",
+      "title": "Ishonchlilik",
+      "sortOrder": 9,
+      "globalSortOrder": 96
+    },
+    {
+      "id": "topic_character_generosity",
+      "area": "character",
+      "title": "Saxiylik",
+      "sortOrder": 10,
+      "globalSortOrder": 97
+    },
+    {
+      "id": "topic_character_courage",
+      "area": "character",
+      "title": "Shijoat",
+      "sortOrder": 11,
+      "globalSortOrder": 98
+    },
+    {
+      "id": "topic_character_chastity",
+      "area": "character",
+      "title": "Iffat",
+      "sortOrder": 12,
+      "globalSortOrder": 99
+    },
+    {
+      "id": "topic_character_modesty",
+      "area": "character",
+      "title": "Hayo",
+      "sortOrder": 13,
+      "globalSortOrder": 100
+    },
+    {
+      "id": "topic_character_forgiveness",
+      "area": "character",
+      "title": "Kechirimlilik",
+      "sortOrder": 14,
+      "globalSortOrder": 101
+    },
+    {
+      "id": "topic_character_gratitude_people",
+      "area": "character",
+      "title": "Odamlarga minnatdorlik",
+      "sortOrder": 15,
+      "globalSortOrder": 102
+    },
+    {
+      "id": "topic_character_anger_management",
+      "area": "character",
+      "title": "G‘azabni boshqarish",
+      "sortOrder": 16,
+      "globalSortOrder": 103
+    },
+    {
+      "id": "topic_character_rudeness",
+      "area": "character",
+      "title": "Qo‘pollik",
+      "sortOrder": 17,
+      "globalSortOrder": 104
+    },
+    {
+      "id": "topic_character_lying",
+      "area": "character",
+      "title": "Yolg‘on",
+      "sortOrder": 18,
+      "globalSortOrder": 105
+    },
+    {
+      "id": "topic_character_gossip",
+      "area": "character",
+      "title": "G‘iybat",
+      "sortOrder": 19,
+      "globalSortOrder": 106
+    },
+    {
+      "id": "topic_character_slander",
+      "area": "character",
+      "title": "Tuhmat",
+      "sortOrder": 20,
+      "globalSortOrder": 107
+    },
+    {
+      "id": "topic_character_mockery",
+      "area": "character",
+      "title": "Boshqalarni masxara qilish",
+      "sortOrder": 21,
+      "globalSortOrder": 108
+    },
+    {
+      "id": "topic_character_schadenfreude",
+      "area": "character",
+      "title": "Birovning musibatidan quvonish",
+      "sortOrder": 22,
+      "globalSortOrder": 109
+    },
+    {
+      "id": "topic_character_suspicion",
+      "area": "character",
+      "title": "Badgumonlik",
+      "sortOrder": 23,
+      "globalSortOrder": 110
+    },
+    {
+      "id": "topic_character_resentment",
+      "area": "character",
+      "title": "Tez ranjish",
+      "sortOrder": 24,
+      "globalSortOrder": 111
+    },
+    {
+      "id": "topic_character_stubbornness",
+      "area": "character",
+      "title": "O‘jarlik",
+      "sortOrder": 25,
+      "globalSortOrder": 112
+    },
+    {
+      "id": "topic_character_haste",
+      "area": "character",
+      "title": "Shoshqaloqlik",
+      "sortOrder": 26,
+      "globalSortOrder": 113
+    },
+    {
+      "id": "topic_character_idle_talk",
+      "area": "character",
+      "title": "Behuda gapirish",
+      "sortOrder": 27,
+      "globalSortOrder": 114
+    },
+    {
+      "id": "topic_character_hypocrisy",
+      "area": "character",
+      "title": "Ikkiyuzlamachilik",
+      "sortOrder": 28,
+      "globalSortOrder": 115
+    },
+    {
+      "id": "topic_character_injustice",
+      "area": "character",
+      "title": "Adolatsizlik",
+      "sortOrder": 29,
+      "globalSortOrder": 116
+    },
+    {
+      "id": "topic_character_ingratitude",
+      "area": "character",
+      "title": "Noshukrlik",
+      "sortOrder": 30,
+      "globalSortOrder": 117
+    },
+    {
+      "id": "topic_character_speech_adab",
+      "area": "character",
+      "title": "Suhbat odobi",
+      "sortOrder": 31,
+      "globalSortOrder": 118
+    },
+    {
+      "id": "topic_character_listening",
+      "area": "character",
+      "title": "Tinglashni bilish",
+      "sortOrder": 32,
+      "globalSortOrder": 119
+    },
+    {
+      "id": "topic_character_giving_advice",
+      "area": "character",
+      "title": "Qanday nasihat qilish kerak",
+      "sortOrder": 33,
+      "globalSortOrder": 120
+    },
+    {
+      "id": "topic_character_accepting_criticism",
+      "area": "character",
+      "title": "Tanqidni qanday qabul qilish kerak",
+      "sortOrder": 34,
+      "globalSortOrder": 121
+    },
+    {
+      "id": "topic_character_admitting_mistakes",
+      "area": "character",
+      "title": "O‘z xatosini qanday tan olish kerak",
+      "sortOrder": 35,
+      "globalSortOrder": 122
+    },
+    {
+      "id": "topic_character_conflict",
+      "area": "character",
+      "title": "Nizo paytidagi xulq",
+      "sortOrder": 36,
+      "globalSortOrder": 123
+    },
+    {
+      "id": "topic_character_respect_elders",
+      "area": "character",
+      "title": "Kattalarga hurmat",
+      "sortOrder": 37,
+      "globalSortOrder": 124
+    },
+    {
+      "id": "topic_character_husnuz_zan",
+      "area": "character",
+      "title": "Odamlar haqida yaxshi gumonda bo‘lish",
+      "sortOrder": 38,
+      "globalSortOrder": 125
+    },
+    {
+      "id": "topic_character_others_rights",
+      "area": "character",
+      "title": "Boshqalarning huquqlariga rioya qilish",
+      "sortOrder": 39,
+      "globalSortOrder": 126
+    },
+    {
+      "id": "topic_character_online",
+      "area": "character",
+      "title": "Internetdagi islomiy axloq",
+      "sortOrder": 40,
+      "globalSortOrder": 127
+    },
+    {
+      "id": "topic_family_honoring_parents",
+      "area": "family",
+      "title": "Ota-onaga yaxshilik va hurmat",
+      "sortOrder": 1,
+      "globalSortOrder": 128
+    },
+    {
+      "id": "topic_family_children_duties",
+      "area": "family",
+      "title": "Farzandlarning ota-ona oldidagi vazifalari",
+      "sortOrder": 2,
+      "globalSortOrder": 129
+    },
+    {
+      "id": "topic_family_elderly_care",
+      "area": "family",
+      "title": "Keksa ota-onaga g‘amxo‘rlik",
+      "sortOrder": 3,
+      "globalSortOrder": 130
+    },
+    {
+      "id": "topic_family_kinship",
+      "area": "family",
+      "title": "Qarindoshlik aloqalari",
+      "sortOrder": 4,
+      "globalSortOrder": 131
+    },
+    {
+      "id": "topic_family_restoring_ties",
+      "area": "family",
+      "title": "Buzilgan munosabatlarni qanday tiklash mumkin",
+      "sortOrder": 5,
+      "globalSortOrder": 132
+    },
+    {
+      "id": "topic_family_obedience_limits",
+      "area": "family",
+      "title": "Ota-onaga itoat qilish chegaralari",
+      "sortOrder": 6,
+      "globalSortOrder": 133
+    },
+    {
+      "id": "topic_family_non_muslim_relatives",
+      "area": "family",
+      "title": "Musulmon bo‘lmagan qarindoshlarga munosabat",
+      "sortOrder": 7,
+      "globalSortOrder": 134
+    },
+    {
+      "id": "topic_family_property_disputes",
+      "area": "family",
+      "title": "Oiladagi mulkiy nizolar",
+      "sortOrder": 8,
+      "globalSortOrder": 135
+    },
+    {
+      "id": "topic_family_marriage_goals",
+      "area": "family",
+      "title": "Nikohning maqsadlari",
+      "sortOrder": 9,
+      "globalSortOrder": 136
+    },
+    {
+      "id": "topic_family_spouse_choice",
+      "area": "family",
+      "title": "Turmush o‘rtog‘ini tanlash",
+      "sortOrder": 10,
+      "globalSortOrder": 137
+    },
+    {
+      "id": "topic_family_marriage_prep",
+      "area": "family",
+      "title": "Nikohga tayyorgarlik",
+      "sortOrder": 11,
+      "globalSortOrder": 138
+    },
+    {
+      "id": "topic_family_spouse_rights",
+      "area": "family",
+      "title": "Er va xotinning huquqlari",
+      "sortOrder": 12,
+      "globalSortOrder": 139
+    },
+    {
+      "id": "topic_family_mutual_respect",
+      "area": "family",
+      "title": "O‘zaro hurmat",
+      "sortOrder": 13,
+      "globalSortOrder": 140
+    },
+    {
+      "id": "topic_family_love_mercy",
+      "area": "family",
+      "title": "Muhabbat va rahm-shafqat",
+      "sortOrder": 14,
+      "globalSortOrder": 141
+    },
+    {
+      "id": "topic_family_provision",
+      "area": "family",
+      "title": "Oilani moddiy ta‘minlash",
+      "sortOrder": 15,
+      "globalSortOrder": 142
+    },
+    {
+      "id": "topic_family_household_duties",
+      "area": "family",
+      "title": "Uydagi vazifalar",
+      "sortOrder": 16,
+      "globalSortOrder": 143
+    },
+    {
+      "id": "topic_family_jealousy",
+      "area": "family",
+      "title": "Rashk",
+      "sortOrder": 17,
+      "globalSortOrder": 144
+    },
+    {
+      "id": "topic_family_secrets",
+      "area": "family",
+      "title": "Oila sirlari",
+      "sortOrder": 18,
+      "globalSortOrder": 145
+    },
+    {
+      "id": "topic_family_conflicts",
+      "area": "family",
+      "title": "Oilaviy nizolar",
+      "sortOrder": 19,
+      "globalSortOrder": 146
+    },
+    {
+      "id": "topic_family_spousal_forgiveness",
+      "area": "family",
+      "title": "Er-xotin o‘rtasidagi kechirimlilik",
+      "sortOrder": 20,
+      "globalSortOrder": 147
+    },
+    {
+      "id": "topic_family_relatives_interference",
+      "area": "family",
+      "title": "Qarindoshlarning oilaviy hayotga aralashuvi",
+      "sortOrder": 21,
+      "globalSortOrder": 148
+    },
+    {
+      "id": "topic_family_divorce",
+      "area": "family",
+      "title": "Taloq",
+      "sortOrder": 22,
+      "globalSortOrder": 149
+    },
+    {
+      "id": "topic_family_post_divorce_rights",
+      "area": "family",
+      "title": "Taloqdan keyingi huquqlar",
+      "sortOrder": 23,
+      "globalSortOrder": 150
+    },
+    {
+      "id": "topic_family_children_amanah",
+      "area": "family",
+      "title": "Farzandlar omonat sifatida",
+      "sortOrder": 24,
+      "globalSortOrder": 151
+    },
+    {
+      "id": "topic_family_parent_responsibility",
+      "area": "family",
+      "title": "Ota-onaning mas‘uliyati",
+      "sortOrder": 25,
+      "globalSortOrder": 152
+    },
+    {
+      "id": "topic_family_children_faith",
+      "area": "family",
+      "title": "Farzandlarda iymonni tarbiyalash",
+      "sortOrder": 26,
+      "globalSortOrder": 153
+    },
+    {
+      "id": "topic_family_teaching_salah",
+      "area": "family",
+      "title": "Bolaga namozni o‘rgatish",
+      "sortOrder": 27,
+      "globalSortOrder": 154
+    },
+    {
+      "id": "topic_family_discipline",
+      "area": "family",
+      "title": "Muloyimlik va intizom",
+      "sortOrder": 28,
+      "globalSortOrder": 155
+    },
+    {
+      "id": "topic_family_child_humiliation",
+      "area": "family",
+      "title": "Bolani kamsitish",
+      "sortOrder": 29,
+      "globalSortOrder": 156
+    },
+    {
+      "id": "topic_family_fairness_children",
+      "area": "family",
+      "title": "Farzandlar o‘rtasida adolat",
+      "sortOrder": 30,
+      "globalSortOrder": 157
+    },
+    {
+      "id": "topic_family_parent_example",
+      "area": "family",
+      "title": "Ota-onaning shaxsiy namunasi",
+      "sortOrder": 31,
+      "globalSortOrder": 158
+    },
+    {
+      "id": "topic_family_adolescence",
+      "area": "family",
+      "title": "O‘smirlik davri",
+      "sortOrder": 32,
+      "globalSortOrder": 159
+    },
+    {
+      "id": "topic_family_children_internet",
+      "area": "family",
+      "title": "Internet va bolalar",
+      "sortOrder": 33,
+      "globalSortOrder": 160
+    },
+    {
+      "id": "topic_family_children_education",
+      "area": "family",
+      "title": "Farzandlarning ta‘limi",
+      "sortOrder": 34,
+      "globalSortOrder": 161
+    },
+    {
+      "id": "topic_family_withdrawn_child",
+      "area": "family",
+      "title": "Tortinchoq va o‘ziga yopiq bola bilan muloqot",
+      "sortOrder": 35,
+      "globalSortOrder": 162
+    },
+    {
+      "id": "topic_family_parents_dua",
+      "area": "family",
+      "title": "Ota-onaning farzandlar uchun duosi",
+      "sortOrder": 36,
+      "globalSortOrder": 163
+    },
+    {
+      "id": "topic_family_islamic_atmosphere",
+      "area": "family",
+      "title": "Uydagi islomiy muhit",
+      "sortOrder": 37,
+      "globalSortOrder": 164
+    },
+    {
+      "id": "topic_family_joint_worship",
+      "area": "family",
+      "title": "Oilaning birgalikdagi ibodati",
+      "sortOrder": 38,
+      "globalSortOrder": 165
+    },
+    {
+      "id": "topic_family_council",
+      "area": "family",
+      "title": "Oilaviy maslahat",
+      "sortOrder": 39,
+      "globalSortOrder": 166
+    },
+    {
+      "id": "topic_family_hospitality",
+      "area": "family",
+      "title": "Mehmondo‘stlik",
+      "sortOrder": 40,
+      "globalSortOrder": 167
+    },
+    {
+      "id": "topic_family_neighbors",
+      "area": "family",
+      "title": "Qo‘shnilarga munosabat",
+      "sortOrder": 41,
+      "globalSortOrder": 168
+    },
+    {
+      "id": "topic_family_budget",
+      "area": "family",
+      "title": "Oila byudjeti",
+      "sortOrder": 42,
+      "globalSortOrder": 169
+    },
+    {
+      "id": "topic_family_internal_debts",
+      "area": "family",
+      "title": "Oila ichidagi qarzlar",
+      "sortOrder": 43,
+      "globalSortOrder": 170
+    },
+    {
+      "id": "topic_family_sick_relatives",
+      "area": "family",
+      "title": "Bemor qarindoshlarga g‘amxo‘rlik",
+      "sortOrder": 44,
+      "globalSortOrder": 171
+    },
+    {
+      "id": "topic_life_halal_income",
+      "area": "life_responsibility",
+      "title": "Halol daromad",
+      "sortOrder": 1,
+      "globalSortOrder": 172
+    },
+    {
+      "id": "topic_life_honest_trade",
+      "area": "life_responsibility",
+      "title": "Savdoda halollik",
+      "sortOrder": 2,
+      "globalSortOrder": 173
+    },
+    {
+      "id": "topic_life_work_worship",
+      "area": "life_responsibility",
+      "title": "Mehnat ibodat sifatida",
+      "sortOrder": 3,
+      "globalSortOrder": 174
+    },
+    {
+      "id": "topic_life_diligence",
+      "area": "life_responsibility",
+      "title": "Mehnatda vijdonlilik",
+      "sortOrder": 4,
+      "globalSortOrder": 175
+    },
+    {
+      "id": "topic_life_buyer_deception",
+      "area": "life_responsibility",
+      "title": "Xaridorni aldash",
+      "sortOrder": 5,
+      "globalSortOrder": 176
+    },
+    {
+      "id": "topic_life_hiding_defects",
+      "area": "life_responsibility",
+      "title": "Tovarning nuqsonini yashirish",
+      "sortOrder": 6,
+      "globalSortOrder": 177
+    },
+    {
+      "id": "topic_life_honest_measure",
+      "area": "life_responsibility",
+      "title": "Adolatli o‘lchov va tarozi",
+      "sortOrder": 7,
+      "globalSortOrder": 178
+    },
+    {
+      "id": "topic_life_bribery",
+      "area": "life_responsibility",
+      "title": "Pora",
+      "sortOrder": 8,
+      "globalSortOrder": 179
+    },
+    {
+      "id": "topic_life_embezzlement",
+      "area": "life_responsibility",
+      "title": "O‘zganing molini o‘zlashtirish",
+      "sortOrder": 9,
+      "globalSortOrder": 180
+    },
+    {
+      "id": "topic_life_work_time",
+      "area": "life_responsibility",
+      "title": "Ish vaqtidan foydalanish",
+      "sortOrder": 10,
+      "globalSortOrder": 181
+    },
+    {
+      "id": "topic_life_employer_duty",
+      "area": "life_responsibility",
+      "title": "Ish beruvchining mas‘uliyati",
+      "sortOrder": 11,
+      "globalSortOrder": 182
+    },
+    {
+      "id": "topic_life_worker_rights",
+      "area": "life_responsibility",
+      "title": "Xodimning huquqlari",
+      "sortOrder": 12,
+      "globalSortOrder": 183
+    },
+    {
+      "id": "topic_life_delayed_wages",
+      "area": "life_responsibility",
+      "title": "Ish haqini kechiktirish",
+      "sortOrder": 13,
+      "globalSortOrder": 184
+    },
+    {
+      "id": "topic_life_business_partnership",
+      "area": "life_responsibility",
+      "title": "Biznesdagi sheriklik",
+      "sortOrder": 14,
+      "globalSortOrder": 185
+    },
+    {
+      "id": "topic_life_trust_accountability",
+      "area": "life_responsibility",
+      "title": "Ishonch va hisobdorlik",
+      "sortOrder": 15,
+      "globalSortOrder": 186
+    },
+    {
+      "id": "topic_life_fair_competition",
+      "area": "life_responsibility",
+      "title": "Zarar yetkazmaydigan raqobat",
+      "sortOrder": 16,
+      "globalSortOrder": 187
+    },
+    {
+      "id": "topic_life_keeping_promises",
+      "area": "life_responsibility",
+      "title": "Va‘dalarni bajarish",
+      "sortOrder": 17,
+      "globalSortOrder": 188
+    },
+    {
+      "id": "topic_life_wealth_attitude",
+      "area": "life_responsibility",
+      "title": "Boylikka munosabat",
+      "sortOrder": 18,
+      "globalSortOrder": 189
+    },
+    {
+      "id": "topic_life_debt_responsibility",
+      "area": "life_responsibility",
+      "title": "Qarz va qarzdorning mas‘uliyati",
+      "sortOrder": 19,
+      "globalSortOrder": 190
+    },
+    {
+      "id": "topic_life_dangerous_debt",
+      "area": "life_responsibility",
+      "title": "Qachon qarz xavfli bo‘lib qoladi",
+      "sortOrder": 20,
+      "globalSortOrder": 191
+    },
+    {
+      "id": "topic_life_repaying_debts",
+      "area": "life_responsibility",
+      "title": "Qarzlarni qaytarish",
+      "sortOrder": 21,
+      "globalSortOrder": 192
+    },
+    {
+      "id": "topic_life_wastefulness",
+      "area": "life_responsibility",
+      "title": "Isrofgarchilik",
+      "sortOrder": 22,
+      "globalSortOrder": 193
+    },
+    {
+      "id": "topic_life_greed",
+      "area": "life_responsibility",
+      "title": "Baxillik",
+      "sortOrder": 23,
+      "globalSortOrder": 194
+    },
+    {
+      "id": "topic_life_household_budget",
+      "area": "life_responsibility",
+      "title": "Oila byudjeti",
+      "sortOrder": 24,
+      "globalSortOrder": 195
+    },
+    {
+      "id": "topic_life_savings",
+      "area": "life_responsibility",
+      "title": "Jamg‘arma",
+      "sortOrder": 25,
+      "globalSortOrder": 196
+    },
+    {
+      "id": "topic_life_zakat_wealth",
+      "area": "life_responsibility",
+      "title": "Mol zakoti",
+      "sortOrder": 26,
+      "globalSortOrder": 197
+    },
+    {
+      "id": "topic_life_sadaqah",
+      "area": "life_responsibility",
+      "title": "Sadaqa",
+      "sortOrder": 27,
+      "globalSortOrder": 198
+    },
+    {
+      "id": "topic_life_inheritance",
+      "area": "life_responsibility",
+      "title": "Meros",
+      "sortOrder": 28,
+      "globalSortOrder": 199
+    },
+    {
+      "id": "topic_life_others_property",
+      "area": "life_responsibility",
+      "title": "O‘zganing mol-mulki",
+      "sortOrder": 29,
+      "globalSortOrder": 200
+    },
+    {
+      "id": "topic_life_usury",
+      "area": "life_responsibility",
+      "title": "Ribo va sudxo‘rlik",
+      "sortOrder": 30,
+      "globalSortOrder": 201
+    },
+    {
+      "id": "topic_life_time_value",
+      "area": "life_responsibility",
+      "title": "Vaqtning qadri",
+      "sortOrder": 31,
+      "globalSortOrder": 202
+    },
+    {
+      "id": "topic_life_daily_planning",
+      "area": "life_responsibility",
+      "title": "Kunni rejalashtirish",
+      "sortOrder": 32,
+      "globalSortOrder": 203
+    },
+    {
+      "id": "topic_life_procrastination",
+      "area": "life_responsibility",
+      "title": "Ishlarni ortga surishga qarshi kurash",
+      "sortOrder": 33,
+      "globalSortOrder": 204
+    },
+    {
+      "id": "topic_life_balance",
+      "area": "life_responsibility",
+      "title": "Oila, ish va din o‘rtasidagi muvozanat",
+      "sortOrder": 34,
+      "globalSortOrder": 205
+    },
+    {
+      "id": "topic_life_discipline",
+      "area": "life_responsibility",
+      "title": "Intizom",
+      "sortOrder": 35,
+      "globalSortOrder": 206
+    },
+    {
+      "id": "topic_life_sleep_routine",
+      "area": "life_responsibility",
+      "title": "Uyqu va tonggi tartib",
+      "sortOrder": 36,
+      "globalSortOrder": 207
+    },
+    {
+      "id": "topic_life_early_morning",
+      "area": "life_responsibility",
+      "title": "Kunni erta boshlashning foydasi",
+      "sortOrder": 37,
+      "globalSortOrder": 208
+    },
+    {
+      "id": "topic_life_rest",
+      "area": "life_responsibility",
+      "title": "Dam olish",
+      "sortOrder": 38,
+      "globalSortOrder": 209
+    },
+    {
+      "id": "topic_life_internet_time",
+      "area": "life_responsibility",
+      "title": "Internet va vaqtni yo‘qotish",
+      "sortOrder": 39,
+      "globalSortOrder": 210
+    },
+    {
+      "id": "topic_life_finishing_tasks",
+      "area": "life_responsibility",
+      "title": "Ishni qanday oxirigacha yetkazish mumkin",
+      "sortOrder": 40,
+      "globalSortOrder": 211
+    },
+    {
+      "id": "topic_life_neighbors_rights",
+      "area": "life_responsibility",
+      "title": "Qo‘shnilarning huquqlari",
+      "sortOrder": 41,
+      "globalSortOrder": 212
+    },
+    {
+      "id": "topic_life_helping_needy",
+      "area": "life_responsibility",
+      "title": "Muhtojlarga g‘amxo‘rlik",
+      "sortOrder": 42,
+      "globalSortOrder": 213
+    },
+    {
+      "id": "topic_life_public_responsibility",
+      "area": "life_responsibility",
+      "title": "Jamiyat oldidagi mas‘uliyat",
+      "sortOrder": 43,
+      "globalSortOrder": 214
+    },
+    {
+      "id": "topic_life_law_compliance",
+      "area": "life_responsibility",
+      "title": "Qonunga rioya qilish",
+      "sortOrder": 44,
+      "globalSortOrder": 215
+    },
+    {
+      "id": "topic_life_environment",
+      "area": "life_responsibility",
+      "title": "Atrof-muhitga g‘amxo‘rlik",
+      "sortOrder": 45,
+      "globalSortOrder": 216
+    },
+    {
+      "id": "topic_life_public_cleanliness",
+      "area": "life_responsibility",
+      "title": "Jamoat joylarining tozaligi",
+      "sortOrder": 46,
+      "globalSortOrder": 217
+    },
+    {
+      "id": "topic_life_online_words",
+      "area": "life_responsibility",
+      "title": "Internetdagi so‘zlar uchun mas‘uliyat",
+      "sortOrder": 47,
+      "globalSortOrder": 218
+    },
+    {
+      "id": "topic_life_unverified_info",
+      "area": "life_responsibility",
+      "title": "Tekshirilmagan ma‘lumotni tarqatish",
+      "sortOrder": 48,
+      "globalSortOrder": 219
+    },
+    {
+      "id": "topic_life_disagreement_adab",
+      "area": "life_responsibility",
+      "title": "Islomiy ixtilof odobi",
+      "sortOrder": 49,
+      "globalSortOrder": 220
+    },
+    {
+      "id": "topic_life_helping_hardship",
+      "area": "life_responsibility",
+      "title": "Qiyinchilikdagi insonga yordam berish",
+      "sortOrder": 50,
+      "globalSortOrder": 221
+    },
+    {
+      "id": "topic_life_non_muslim_justice",
+      "area": "life_responsibility",
+      "title": "Musulmon bo‘lmaganlarga nisbatan adolat",
+      "sortOrder": 51,
+      "globalSortOrder": 222
+    },
+    {
+      "id": "topic_life_societal_benefit",
+      "area": "life_responsibility",
+      "title": "Jamiyatga foydali bo‘lish",
+      "sortOrder": 52,
+      "globalSortOrder": 223
+    },
+    {
+      "id": "topic_life_hard_decisions",
+      "area": "life_responsibility",
+      "title": "Qiyin qarorlarni qanday qabul qilish kerak",
+      "sortOrder": 53,
+      "globalSortOrder": 224
+    },
+    {
+      "id": "topic_life_istikhara_advice",
+      "area": "life_responsibility",
+      "title": "Istixora va maslahat",
+      "sortOrder": 54,
+      "globalSortOrder": 225
+    },
+    {
+      "id": "topic_life_success_failure",
+      "area": "life_responsibility",
+      "title": "Muvaffaqiyat va muvaffaqiyatsizlikka munosabat",
+      "sortOrder": 55,
+      "globalSortOrder": 226
+    },
+    {
+      "id": "topic_life_property_loss",
+      "area": "life_responsibility",
+      "title": "Mol-mulkni yo‘qotish",
+      "sortOrder": 56,
+      "globalSortOrder": 227
+    },
+    {
+      "id": "topic_life_unemployment",
+      "area": "life_responsibility",
+      "title": "Ishsizlik",
+      "sortOrder": 57,
+      "globalSortOrder": 228
+    },
+    {
+      "id": "topic_life_illness_treatment",
+      "area": "life_responsibility",
+      "title": "Kasallik va davolanish",
+      "sortOrder": 58,
+      "globalSortOrder": 229
+    },
+    {
+      "id": "topic_life_death_loved_one",
+      "area": "life_responsibility",
+      "title": "Yaqin insonning vafoti",
+      "sortOrder": 59,
+      "globalSortOrder": 230
+    },
+    {
+      "id": "topic_life_aging_preparation",
+      "area": "life_responsibility",
+      "title": "Keksalikka tayyorgarlik",
+      "sortOrder": 60,
+      "globalSortOrder": 231
+    },
+    {
+      "id": "topic_worship_fajr",
+      "area": "worship",
+      "title": "Bomdod namozi",
+      "sortOrder": 31,
+      "globalSortOrder": 232
+    },
+    {
+      "id": "topic_worship_morning_evening_adhkar",
+      "area": "worship",
+      "title": "Ertalabki va kechki zikrlar",
+      "sortOrder": 32,
+      "globalSortOrder": 233
+    },
+    {
+      "id": "topic_worship_dua_before_sleep",
+      "area": "worship",
+      "title": "Uyqu oldidan duolar",
+      "sortOrder": 33,
+      "globalSortOrder": 234
+    },
+    {
+      "id": "topic_character_good_akhlaq",
+      "area": "character",
+      "title": "Yaxshi xulq",
+      "sortOrder": 41,
+      "globalSortOrder": 235
+    },
+    {
+      "id": "topic_life_redressing_harm",
+      "area": "life_responsibility",
+      "title": "Yetkazilgan zararni qoplash",
+      "sortOrder": 61,
+      "globalSortOrder": 236
+    }
+  ]
+}

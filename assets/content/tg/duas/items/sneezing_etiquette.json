@@ -1,0 +1,30 @@
+{
+  "id": "sneezing_etiquette",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "الْحَمْدُ لِلَّهِ",
+      "transliteration": "Al-hamdu lillah.",
+      "translation": "Ситоиш аз они Аллоҳ аст.",
+      "source": "Ҳадис, аль-Бухари, № 6224",
+      "notes": "Шахсе, ки атса зад, ин суханро мегӯяд.",
+      "repeat": 1
+    },
+    {
+      "arabic": "يَرْحَمُكَ اللَّهُ",
+      "transliteration": "Yarhamukallah.",
+      "translation": "Аллоҳ туро раҳм кунад.",
+      "source": "Ҳадис, аль-Бухари, № 6224",
+      "notes": "Мусулмоне, ки шунид шахси атсазананда Аллоҳро ситоиш кард, чунин ҷавоб медиҳад.",
+      "repeat": 1
+    },
+    {
+      "arabic": "يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+      "transliteration": "Yahdikumullahu wa yuslihu balakum.",
+      "translation": "Аллоҳ шуморо ҳидоят кунад ва ҳолатонро ислоҳ намояд.",
+      "source": "Ҳадис, аль-Бухари, № 6224",
+      "notes": "Шахси атсазананда ба касе, ки ба ӯ «Ярҳамукаллоҳ» гуфт, чунин ҷавоб медиҳад.",
+      "repeat": 1
+    }
+  ]
+}

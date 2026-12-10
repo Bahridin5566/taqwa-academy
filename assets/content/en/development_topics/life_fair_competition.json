@@ -1,0 +1,237 @@
+{
+  "lessonId": "topic_life_fair_competition",
+  "title": "Fair Competition",
+  "subtitle": "Fair competition strengthens trust, develops the market, and benefits society. Unfair competition destroys relationships, removes barakah, and causes harm to people.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_fair_competition_1",
+      "type": "section",
+      "title": "Fair Competition"
+    },
+    {
+      "id": "life_fair_competition_2",
+      "type": "mainText",
+      "text": "Islam does not prohibit fair competition. On the contrary, striving to work better, offering quality products, providing excellent service, and setting fair prices benefits people. However, competition becomes sinful when it involves slander, deception, sabotage, unlawfully forcing competitors out of the market, secret collusion, or violating the rights of others."
+    },
+    {
+      "id": "life_fair_competition_3",
+      "type": "mainText",
+      "text": "The problem arises when the desire to win becomes more important than seeking the pleasure of Allah. A person then spreads false rumors, conceals the defects of their own products, damages the reputation of others, breaks agreements, or uses prohibited means to gain an advantage."
+    },
+    {
+      "id": "life_fair_competition_4",
+      "type": "mainText",
+      "text": "The solution is to compete only through lawful means: improving quality, increasing professional excellence, reducing prices through legitimate methods, honoring agreements, and respecting the rights of others. Simply lowering prices to attract customers is not prohibited in itself, provided it is not connected with deception, injustice, or the violation of others' rights."
+    },
+    {
+      "id": "life_fair_competition_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_fair_competition_6",
+      "type": "introduction",
+      "text": "Fair competition strengthens trust, develops the market, and benefits society. Unfair competition destroys relationships, removes barakah, and causes harm to people."
+    },
+    {
+      "id": "life_fair_competition_7",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_fair_competition_8",
+      "type": "mainText",
+      "text": "A believer strives to be the best through honesty, not by harming others."
+    },
+    {
+      "id": "life_fair_competition_9",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_fair_competition_10",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“…Help one another in righteousness and piety, but do not help one another in sin and transgression.”\nSurah Al-Ma'idah, 5:2.",
+      "_closed": true
+    },
+    {
+      "id": "life_fair_competition_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“And do not consume one another's wealth unlawfully.”\nSurah Al-Baqarah, 2:188.",
+      "_closed": true
+    },
+    {
+      "id": "life_fair_competition_12",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“Woe to every slanderer and backbiter.”\nSurah Al-Humazah, 104:1.",
+      "_closed": true
+    },
+    {
+      "id": "life_fair_competition_13",
+      "type": "mainText",
+      "text": "These verses prohibit injustice, slander, and the unlawful appropriation of other people's property."
+    },
+    {
+      "id": "life_fair_competition_14",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_fair_competition_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Messenger of Allah ﷺ said:\n“Do not envy one another, do not artificially raise prices against one another through deception, do not hate one another... and do not interfere with one another's sales.”\nSahih Muslim (2564).",
+      "_closed": true
+    },
+    {
+      "id": "life_fair_competition_16",
+      "type": "hadithEvidence",
+      "text": "It is also narrated from Abdullah ibn Umar رضي الله عنه that the Prophet ﷺ said:\n“Do not interfere with one another's sales.”\nSahih al-Bukhari (2140); Sahih Muslim (1412).",
+      "_closed": true
+    },
+    {
+      "id": "life_fair_competition_17",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_fair_competition_18",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ strove for honesty in trade, avoided oppressing others, and respected the rights of other market participants. They understood that profit does not justify sin."
+    },
+    {
+      "id": "life_fair_competition_19",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_fair_competition_20",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith prohibiting interference in another person's sale, explained that this prohibition is intended to prevent injustice and harm between people. See: Sharh Sahih Muslim, commentary on Hadith no. 1412."
+    },
+    {
+      "id": "life_fair_competition_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, in Fath al-Bari, commenting on Hadith no. 2140, explained that the Shariah prohibits trading practices that lead to hostility and the violation of people's rights."
+    },
+    {
+      "id": "life_fair_competition_22",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_fair_competition_23",
+      "type": "mainText",
+      "text": "One business owner improves product quality, reduces costs, and offers customers a more competitive price. Another spreads false rumors about a competitor and tries to disrupt that competitor's business deals. The first engages in lawful competition; the second commits injustice."
+    },
+    {
+      "id": "life_fair_competition_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_fair_competition_25",
+      "type": "commonMistake",
+      "text": "Slandering competitors."
+    },
+    {
+      "id": "life_fair_competition_26",
+      "type": "commonMistake",
+      "text": "Sabotaging another person's work or business transactions."
+    },
+    {
+      "id": "life_fair_competition_27",
+      "type": "commonMistake",
+      "text": "Deceiving customers to gain an advantage."
+    },
+    {
+      "id": "life_fair_competition_28",
+      "type": "commonMistake",
+      "text": "Engaging in unlawful collusion."
+    },
+    {
+      "id": "life_fair_competition_29",
+      "type": "commonMistake",
+      "text": "Believing that every price reduction is prohibited."
+    },
+    {
+      "id": "life_fair_competition_30",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_fair_competition_31",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I gain an advantage through honest means?",
+        "Do I harm my competitors?",
+        "Do I remain just even while competing?",
+        "Am I willing to give up prohibited gain?"
+      ]
+    },
+    {
+      "id": "life_fair_competition_32",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_fair_competition_33",
+      "type": "mainText",
+      "text": "✔ Evaluate your methods of competition."
+    },
+    {
+      "id": "life_fair_competition_34",
+      "type": "mainText",
+      "text": "✔ Give up rumors, slander, and every dishonest practice."
+    },
+    {
+      "id": "life_fair_competition_35",
+      "type": "mainText",
+      "text": "✔ Think about how you can improve the quality of your product or service."
+    },
+    {
+      "id": "life_fair_competition_36",
+      "type": "mainText",
+      "text": "✔ Honor your agreements and respect the rights of other market participants."
+    },
+    {
+      "id": "life_fair_competition_37",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_fair_competition_38",
+      "type": "mainText",
+      "text": "Islam encourages fair competition based on quality, benefit, and justice, while prohibiting harm to others through slander, sabotage, collusion, deception, and the unlawful exclusion of competitors. Complex issues related to antitrust law, commercial contracts, competition law, and particular trading practices require consultation with a trustworthy and knowledgeable scholar as well as a qualified lawyer."
+    }
+  ]
+}

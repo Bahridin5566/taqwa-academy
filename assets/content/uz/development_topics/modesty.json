@@ -1,0 +1,475 @@
+{
+  "lessonId": "topic_character_modesty",
+  "title": "Hayo",
+  "subtitle": "Hayo — Allohning roziligi uchun nomunosib ishlardan tiyilish va so‘z, amal hamda niyatlarning pokligini saqlashdir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-'Alaq 96:14; Ghafir 40:19; Al-A'raf 7:26",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 24, 6117, 3483; Muslim 36, 37",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "modesty_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "modesty_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "modesty_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri hayo tuyg‘usini yo‘qotgan."
+    },
+    {
+      "id": "modesty_why_3",
+      "type": "introduction",
+      "text": "U gunohlarni hech qanday uyalmasdan qiladi, odobsiz so‘zlarni gapiradi, o‘z gunohlarini boshqalarga ko‘rsatadi va Alloh uni ko‘rib turgani haqida o‘ylamaydi."
+    },
+    {
+      "id": "modesty_why_4",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning qalbi qattiqlashadi, vijdoni esa tobora zaiflashadi."
+    },
+    {
+      "id": "modesty_why_5",
+      "type": "introduction",
+      "text": "Ikkinchi kishi ham xato qilishi mumkin."
+    },
+    {
+      "id": "modesty_why_6",
+      "type": "introduction",
+      "text": "Ammo har safar harom ish qilish niyati tug‘ilganda, uning qalbida Allohdan hayo qilish hissi paydo bo‘ladi."
+    },
+    {
+      "id": "modesty_why_7",
+      "type": "introduction",
+      "text": "Aynan shu tuyg‘u uni ko‘plab gunohlardan saqlaydi va yanada yaxshiroq inson bo‘lishiga yordam beradi."
+    },
+    {
+      "id": "modesty_why_8",
+      "type": "introduction",
+      "text": "Odamlar qaysi birini hurmat qiladilar?"
+    },
+    {
+      "id": "modesty_why_9",
+      "type": "introduction",
+      "text": "Alloh qaysi birini yaxshi ko‘radi?"
+    },
+    {
+      "id": "modesty_why_10",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "modesty_why_11",
+      "type": "introduction",
+      "text": "Aynan hayo mo‘minning eng go‘zal bezaklaridan biridir."
+    },
+    {
+      "id": "modesty_why_12",
+      "type": "introduction",
+      "text": "U insonni gunohlardan himoya qiladi, qalbini poklaydi va uning barcha go‘zal fazilatlarini yanada chiroyli qiladi."
+    },
+    {
+      "id": "modesty_why_13",
+      "type": "introduction",
+      "text": "Hayo zaiflik yoki tortinchoqlik degani emas."
+    },
+    {
+      "id": "modesty_why_14",
+      "type": "introduction",
+      "text": "Haqiqiy hayo — bu insonni Alloh va odamlar oldida nomunosib bo‘lgan ishlardan qaytaradigan ichki tuyg‘udir."
+    },
+    {
+      "id": "modesty_why_15",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar chuqur hayo egasi bo‘lganlar."
+    },
+    {
+      "id": "modesty_why_16",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yorqin namoyon bo‘lgan."
+    },
+    {
+      "id": "modesty_why_17",
+      "type": "introduction",
+      "text": "U zot insonlarning eng hayoli zotlari edilar."
+    },
+    {
+      "id": "modesty_why_18",
+      "type": "introduction",
+      "text": "U zotning hayolari haqiqatni aytishga, adolatni himoya qilishga yoki Allohning amrlarini bajarishga hech qachon to‘sqinlik qilmagan."
+    },
+    {
+      "id": "modesty_why_19",
+      "type": "introduction",
+      "text": "Shuning uchun Islom o‘rgatadiki, inson hayo tuyg‘usini yo‘qotsa, har qanday gunohni qilish unga osonlashadi."
+    },
+    {
+      "id": "modesty_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda hayo nimani anglatishini;",
+        "nima uchun hayo iymonning bir qismi ekanini;",
+        "hayo bilan zaiflik o‘rtasidagi farqni;",
+        "hayo insonni gunohlardan qanday himoya qilishini;",
+        "qanday qilib o‘zingizda haqiqiy hayoni tarbiyalashni."
+      ]
+    },
+    {
+      "id": "modesty_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "modesty_main_1",
+      "type": "mainText",
+      "text": "Hayo — bu insonning Allohga bo‘lgan muhabbati va Uning doimo kuzatib turishini anglagan holda, o‘zini barcha nomunosib ishlardan tiyishi, so‘zlari, amallari va niyatlarining pokligini saqlashidir. Hayo tirik iymon va go‘zal axloqning eng muhim belgilaridan biridir."
+    },
+    {
+      "id": "modesty_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "modesty_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"U Allohning ko‘rib turganini bilmaydimi?\"\n\"Al-'Alaq\" surasi, 96:14."
+    },
+    {
+      "id": "modesty_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh bizni doimo ko‘rib turganini anglash qalbda Allohdan hayo qilish tuyg‘usini uyg‘otadi va insonni gunohdan qaytaradi."
+    },
+    {
+      "id": "modesty_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Alloh ko‘zlarning xiyonatkor qarashlarini ham, qalblar yashirayotgan narsalarni ham biladi.\"\n\"G‘ofir\" surasi, 40:19."
+    },
+    {
+      "id": "modesty_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh nafaqat amallarimizni, balki yashirin qarashlarimiz va sir tutgan niyatlarimizni ham biladi. Bu mo‘minni ichki pokligini saqlashga undaydi."
+    },
+    {
+      "id": "modesty_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Taqvo libosi esa eng yaxshisidir.\"\n\"Al-A'rof\" surasi, 7:26."
+    },
+    {
+      "id": "modesty_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nInsonning eng go‘zal ziynati faqat chiroyli kiyim emas. Eng go‘zal ziynat — taqvo, hayo va go‘zal axloqdir."
+    },
+    {
+      "id": "modesty_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "modesty_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Umar رضي الله عنهما rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Hayo iymonning bir qismidir.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №24.\nImom Muslim, \"Sahih\", Hadis №36."
+    },
+    {
+      "id": "modesty_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nInsonning iymoni qanchalik kuchli bo‘lsa, uning Allohdan hayosi ham shunchalik kuchli bo‘ladi. Hayoning yo‘qolishi iymonning zaiflashganidan dalolat beradi."
+    },
+    {
+      "id": "modesty_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Imron ibn Husayn رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Hayo butunlay yaxshilikdir.\"\nBoshqa rivoyatda:\n\"Hayoning barchasi yaxshilikdir.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №6117.\nImom Muslim, \"Sahih\", Hadis №37."
+    },
+    {
+      "id": "modesty_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHaqiqiy hayo hech qachon insonga zarar keltirmaydi. Aksincha, u insonni gunohlardan saqlaydi, uning axloqini go‘zallashtiradi va Allohning roziligiga sabab bo‘ladi."
+    },
+    {
+      "id": "modesty_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "modesty_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Eng hayoli inson — Alloh uni doimo kuzatib turganini unutmaydigan kishidir.\"\nManba:\nBu ma'no sahobalarning nasihatlariga asoslangan Islom axloqi va ruhiy tarbiya haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "modesty_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar haqiqiy hayo Alloh insonni doimo ko‘rib turganini anglashdan boshlanishini yaxshi tushunganlar. Inson buni doimo eslab yursa, hatto yolg‘iz qolganida ham gunoh qilishdan uyaladi."
+    },
+    {
+      "id": "modesty_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abu Mas'ud al-Ansoriy رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Oldingi payg‘ambarlardan odamlarga yetib kelgan hikmatli so‘zlardan biri shuki: 'Agar hayo qilmasang, xohlaganingni qil.'\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №3483."
+    },
+    {
+      "id": "modesty_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nBu xohlagan ishni qilishga ruxsat emas. Bu jiddiy ogohlantirishdir. Inson hayo tuyg‘usini yo‘qotsa, uni har qanday gunohdan to‘sib turadigan to‘siq ham qolmaydi."
+    },
+    {
+      "id": "modesty_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "modesty_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "modesty_scholars_2",
+      "type": "quote",
+      "text": "\"Haqiqiy hayo insonni yomon ishlardan qaytaradigan va uni boshqalarning haq-huquqlarini poymol qilishdan saqlaydigan olijanob fazilatdir.\""
+    },
+    {
+      "id": "modesty_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* (hayo haqidagi hadislarga yozilgan sharh)."
+    },
+    {
+      "id": "modesty_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar shuni ko‘rsatadiki, hayo shunchaki tortinchoqlik yoki sukut saqlash emas."
+    },
+    {
+      "id": "modesty_scholars_5",
+      "type": "mainText",
+      "text": "U insonni gunoh va zulmdan qaytaradigan axloqiy kuchdir."
+    },
+    {
+      "id": "modesty_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "modesty_scholars_7",
+      "type": "quote",
+      "text": "\"Hayo Allohni sevishdan, Uning ulug‘ligini tanishdan va U O‘z bandasini doimo ko‘rib turishini anglashdan tug‘iladi.\""
+    },
+    {
+      "id": "modesty_scholars_8",
+      "type": "mainText",
+      "text": "Bu ma'no uning qalbni poklash va ruhiy tarbiya haqidagi asarlariga asoslanadi."
+    },
+    {
+      "id": "modesty_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar inson Allohni qanchalik chuqur tanisa, Uning oldidagi hayosi ham shunchalik kuchli bo‘lishini eslatadi."
+    },
+    {
+      "id": "modesty_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "modesty_simple_1",
+      "type": "mainText",
+      "text": "Hayo (al-hayā', الحياء) — bu insonni Alloh rozi bo‘lmaydigan va uning sha'ni hamda qadr-qimmatini tushiradigan ishlardan tiyishga undaydigan ichki tuyg‘udir."
+    },
+    {
+      "id": "modesty_simple_2",
+      "type": "mainText",
+      "text": "Hayoli inson:"
+    },
+    {
+      "id": "modesty_simple_3",
+      "type": "mainText",
+      "text": "Allohga itoatsizlik qilishdan uyaladi;"
+    },
+    {
+      "id": "modesty_simple_4",
+      "type": "mainText",
+      "text": "odobsiz so‘z va ishlardan uzoq yuradi;"
+    },
+    {
+      "id": "modesty_simple_5",
+      "type": "mainText",
+      "text": "kiyinishida va xulq-atvorida kamtarlikni saqlaydi;"
+    },
+    {
+      "id": "modesty_simple_6",
+      "type": "mainText",
+      "text": "gunohlarini boshqalarga oshkor qilmaydi;"
+    },
+    {
+      "id": "modesty_simple_7",
+      "type": "mainText",
+      "text": "boshqalarning his-tuyg‘ulari va qadr-qimmatini hurmat qiladi;"
+    },
+    {
+      "id": "modesty_simple_8",
+      "type": "mainText",
+      "text": "qalbi va niyatining pokligini saqlashga harakat qiladi."
+    },
+    {
+      "id": "modesty_simple_9",
+      "type": "mainText",
+      "text": "Haqiqiy hayo odamlardan emas, Allohdan boshlanadi."
+    },
+    {
+      "id": "modesty_simple_10",
+      "type": "mainText",
+      "text": "Inson Alloh uni har doim ko‘rib turganini anglaganida, hatto hech kim bilmaydigan gunohlarni qilishdan ham uyaladi."
+    },
+    {
+      "id": "modesty_simple_11",
+      "type": "mainText",
+      "text": "Ana shu tuyg‘u uni ko‘plab gunohlardan asraydi."
+    },
+    {
+      "id": "modesty_simple_12",
+      "type": "mainText",
+      "text": "Tasavvur qiling, bir inson shaffof devorli xonada turibdi."
+    },
+    {
+      "id": "modesty_simple_13",
+      "type": "mainText",
+      "text": "U har bir harakatini boshqalar ko‘rib turganini biladi."
+    },
+    {
+      "id": "modesty_simple_14",
+      "type": "mainText",
+      "text": "Shuning uchun u o‘z xatti-harakatlariga juda ehtiyotkor bo‘ladi."
+    },
+    {
+      "id": "modesty_simple_15",
+      "type": "mainText",
+      "text": "Mo‘min esa bundan ham kuchliroq tuyg‘u bilan yashaydi."
+    },
+    {
+      "id": "modesty_simple_16",
+      "type": "mainText",
+      "text": "U Alloh uni har doim ko‘rib turganini biladi — odamlar orasida ham, mutlaqo yolg‘iz qolganida ham."
+    },
+    {
+      "id": "modesty_simple_17",
+      "type": "mainText",
+      "text": "Aynan shu tuyg‘u uni ko‘plab gunohlardan, ularni sodir etishidan oldin qaytaradi."
+    },
+    {
+      "id": "modesty_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "modesty_life_examples",
+      "type": "list",
+      "items": [
+        "U har bir harakatini boshqalar ko‘rib turganini biladi.",
+        "Shuning uchun u o‘z xatti-harakatlariga juda ehtiyotkor bo‘ladi.",
+        "Mo‘min esa bundan ham kuchliroq tuyg‘u bilan yashaydi."
+      ]
+    },
+    {
+      "id": "modesty_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "modesty_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Hayo — bu zaiflik yoki o‘ziga ishonchsizlik.\" Yo‘q. Haqiqiy hayo insonni kuchliroq qiladi. U gunohdan qaytaradi, ammo haqiqatni aytishga, adolatni himoya qilishga va o‘z burchini bajarishga hech qachon to‘sqinlik qilmaydi."
+    },
+    {
+      "id": "modesty_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Eng muhimi odamlardan uyalish.\" Yo‘q. Eng muhim hayo — bu Allohdan hayo qilishdir. Hech kim ko‘rmayotgan bo‘lsa ham, Alloh hamma narsani ko‘radi."
+    },
+    {
+      "id": "modesty_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Gunohni yashirishning o‘zi kifoya.\" Yo‘q. Gunohni odamlardan yashirish uni oshkor qilishdan yaxshiroqdir. Ammo haqiqiy hayo insonni gunohni nafaqat yashirishga, balki uni tark etishga, tavba qilishga va o‘zini tuzatishga undaydi."
+    },
+    {
+      "id": "modesty_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Hayo din haqida savol berishga to‘sqinlik qilishi kerak.\" Yo‘q. Islom dinni o‘rganish va odob bilan savol berishni rag‘batlantiradi. Hayo insonni ilm olishdan va dinini chuqur o‘rganishdan to‘xtatmasligi kerak."
+    },
+    {
+      "id": "modesty_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "modesty_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Yolg‘iz qolganimda ham Allohdan hayo qilamanmi?",
+        "So‘zlarimni, nigohimni va amallarimni nazorat qilamanmi?",
+        "Gunohlarimni yashirib, ular uchun chin dildan tavba qilamanmi?",
+        "Hayo meni yaxshilik qilishdan yoki haqiqatni aytishdan to‘xtatadimi?",
+        "Alloh meni har doim ko‘rib turganini doimo eslaymanmi?"
+      ]
+    },
+    {
+      "id": "modesty_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "modesty_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Har bir muhim ishni qilishdan oldin o‘zingizdan so‘rang: \"Men bu amalim bilan Alloh huzurida turishga uyalmaymanmi?\"",
+        "Agar gunoh qilish istagi paydo bo‘lsa, Alloh sizni ko‘rib turganini eslang va darhol foydali mashg‘ulotga o‘ting: Qur'on tilovati, zikr, namoz yoki boshqalarga yordam berish.",
+        "Har kuni kechqurun ilovaga Allohdan hayo qilish hissi sizni noto‘g‘ri ishdan qaytargan yoki yaxshilik qilishga undagan bitta voqeani yozib boring."
+      ]
+    },
+    {
+      "id": "modesty_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "modesty_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Hayo iymonning eng muhim qismlaridan biridir.",
+        "U, avvalo, odamlardan emas, Allohdan hayo qilishdan boshlanadi.",
+        "Haqiqiy hayo insonni gunohlardan saqlaydi va uning axloqini go‘zallashtiradi.",
+        "Hayo zaiflik emas, balki kuchli iymon va ruhiy qudrat belgisidir.",
+        "Rasululloh ﷺ insonlarning eng hayoli zotlari edilar va har bir mo‘min uchun eng go‘zal namunadirlar.",
+        "Inson Allohning huzurini o‘z hayotida qanchalik chuqur his qilsa, uning qalbi, amallari va niyatlari shunchalik pok bo‘ladi hamda u Allohning roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

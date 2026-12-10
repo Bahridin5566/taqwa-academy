@@ -1,0 +1,580 @@
+{
+  "lessonId": "topic_faith_beautiful_names",
+  "title": "Allohning go‘zal ismlari va sifatlari",
+  "subtitle": "Allohning go‘zal ismlari va mukammal sifatlari — Alloh O‘zini Qur'on va Sunnatda tasvirlagan narsalar; ular tahrif, inkor va maxluqlarga o‘xshatmasdan tasdiqlanadi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-A'raf 7:180; Ash-Shura 42:11; Al-Hashr 59:22",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Musnad Ahmad",
+      "reference": "Al-Bukhari 2736; Muslim 2677; Ahmad 3712",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Malik; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "beautiful_names_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "beautiful_names_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "beautiful_names_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam Allohga imon keltirgan."
+    },
+    {
+      "id": "beautiful_names_why_3",
+      "type": "introduction",
+      "text": "U namoz o‘qiydi, ro‘za tutadi va boshqa ibodatlarni bajaradi."
+    },
+    {
+      "id": "beautiful_names_why_4",
+      "type": "introduction",
+      "text": "Ammo u Parvardigorining ismlari va sifatlarini deyarli bilmaydi."
+    },
+    {
+      "id": "beautiful_names_why_5",
+      "type": "introduction",
+      "text": "Musibat kelganda tezda umidsizlikka tushadi."
+    },
+    {
+      "id": "beautiful_names_why_6",
+      "type": "introduction",
+      "text": "Ne'matga erishganda esa shukr qilishni unutadi."
+    },
+    {
+      "id": "beautiful_names_why_7",
+      "type": "introduction",
+      "text": "Ibodat qilayotgan paytda qalbi ko‘pincha beparvo bo‘ladi, chunki u ibodat qilayotgan Zotni yetarlicha tanimaydi."
+    },
+    {
+      "id": "beautiful_names_why_8",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan, tashqi tomondan ibodatlarini bajarayotgan bo‘lsa ham, uning Alloh bilan bo‘lgan aloqasi zaiflashadi."
+    },
+    {
+      "id": "beautiful_names_why_9",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham Allohga ibodat qiladi."
+    },
+    {
+      "id": "beautiful_names_why_10",
+      "type": "introduction",
+      "text": "Ammo u doimo Parvardigorining go‘zal ismlari va mukammal sifatlarini o‘rganadi."
+    },
+    {
+      "id": "beautiful_names_why_11",
+      "type": "introduction",
+      "text": "U Alloh Ar-Rahmon (Cheksiz Mehribon), Al-G‘afur (Juda Ko‘p Mag‘firat Qiluvchi), Al-Hakim (Mutlaq Dono), As-Sami' (Har narsani Eshituvchi), Al-Basir (Har narsani Ko‘ruvchi) va Al-Latif (Nozik Mehribon va Latif) ekanini biladi."
+    },
+    {
+      "id": "beautiful_names_why_12",
+      "type": "introduction",
+      "text": "Gunoh qilganida Alloh Mag‘firat Qiluvchi ekanini eslaydi va chin dildan tavba qiladi."
+    },
+    {
+      "id": "beautiful_names_why_13",
+      "type": "introduction",
+      "text": "Sinovga duch kelganida Allohning Hikmatli va Rahmli Zot ekanini unutmaydi."
+    },
+    {
+      "id": "beautiful_names_why_14",
+      "type": "introduction",
+      "text": "Yaxshi amal qilganida esa Alloh hamma narsani ko‘rishini va hech bir ezgu amalni mukofotsiz qoldirmasligini biladi."
+    },
+    {
+      "id": "beautiful_names_why_15",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan uning Allohga bo‘lgan muhabbati ortadi, ibodati yanada ixlosli bo‘ladi va qalbi xotirjamlikka to‘ladi."
+    },
+    {
+      "id": "beautiful_names_why_16",
+      "type": "introduction",
+      "text": "Bu ikki kishidan qaysi biri Parvardigorini yaxshiroq taniydi?"
+    },
+    {
+      "id": "beautiful_names_why_17",
+      "type": "introduction",
+      "text": "Qaysi birining imoni mustahkamroq bo‘ladi?"
+    },
+    {
+      "id": "beautiful_names_why_18",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "beautiful_names_why_19",
+      "type": "introduction",
+      "text": "Allohning go‘zal ismlari va mukammal sifatlarini bilish imonni mustahkamlash, Allohga bo‘lgan muhabbatni oshirish va ixlos bilan ibodat qilishning eng buyuk yo‘llaridan biridir."
+    },
+    {
+      "id": "beautiful_names_why_20",
+      "type": "introduction",
+      "text": "Inson Parvardigorini qanchalik yaxshi tanisa, Uni shunchalik ko‘proq sevadi, Unga itoatsizlik qilishdan ko‘proq qo‘rqadi va Uning rahmatidan ko‘proq umid qiladi."
+    },
+    {
+      "id": "beautiful_names_why_21",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar odamlarni Parvardigorlari bilan tanishtirishga harakat qilganlar."
+    },
+    {
+      "id": "beautiful_names_why_22",
+      "type": "introduction",
+      "text": "Ular nafaqat Allohning borligini va faqat Unga ibodat qilish lozimligini o‘rgatganlar, balki Uning ulug‘ligi, rahmati, qudrati, hikmati va mukammalligini ham bayon qilganlar."
+    },
+    {
+      "id": "beautiful_names_why_23",
+      "type": "introduction",
+      "text": "Bu haqiqat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "beautiful_names_why_24",
+      "type": "introduction",
+      "text": "U zot duolarida Allohning go‘zal ismlarini ko‘p zikr qilganlar, sahobalariga ham shuni o‘rgatganlar va Allohni tanish samimiy ibodatning asosi ekanini ko‘rsatganlar."
+    },
+    {
+      "id": "beautiful_names_why_25",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni Allohning ismlari va sifatlarini o‘rganishga, ular haqida tafakkur qilishga va ularning hayotidagi namoyonlarini ko‘rishga undaydi, shunda u Parvardigoriga yanada yaqinlashadi."
+    },
+    {
+      "id": "beautiful_names_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun Allohning ismlari va sifatlarini bilish imonni mustahkamlashini;",
+        "Qur'on Allohning go‘zal ismlari haqida nima deyishini;",
+        "Allohning sifatlarini qanday to‘g‘ri tushunishni;",
+        "nima uchun Allohning ismlari va sifatlarini o‘zgartirish yoki inkor qilish mumkin emasligini;",
+        "Allohning ismlari haqidagi bilimni kundalik hayot va ibodatda qanday qo‘llashni."
+      ]
+    },
+    {
+      "id": "beautiful_names_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "beautiful_names_main_1",
+      "type": "mainText",
+      "text": "Allohning go‘zal ismlari va mukammal sifatlari — bu Alloh O‘zini Qur'onda qanday sifatlagan bo‘lsa va Rasululloh ﷺ sahih Sunnatda Uni qanday sifatlagan bo‘lsalar, o‘sha ismlar va sifatlardir. Ularni o‘zgartirmasdan, inkor qilmasdan, maxluqotga o‘xshatmasdan va ularning qandayligini tasavvur qilishga urinmasdan qabul qilish lozim. Chunki aynan shu ismlar va sifatlarni tanish orqali inson Parvardigorini yaxshiroq taniydi, imonini mustahkamlaydi va ibodatini mukammallashtiradi."
+    },
+    {
+      "id": "beautiful_names_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "beautiful_names_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Allohning eng go‘zal ismlari bordir. Bas, Unga o‘sha ismlar bilan duo qilinglar...\"\n\"Al-A'rof\" surasi, 7:180."
+    },
+    {
+      "id": "beautiful_names_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh bizni Uning go‘zal ismlarini o‘rganishga va duolarimizda ular bilan Unga murojaat qilishga buyuradi."
+    },
+    {
+      "id": "beautiful_names_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"U Zotga o‘xshash hech narsa yo‘q. U Eshituvchi va Ko‘ruvchidir.\"\n\"Ash-Shuro\" surasi, 42:11."
+    },
+    {
+      "id": "beautiful_names_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh mukammal sifatlarga egadir, ammo maxluqotdan hech biri Unga o‘xshamaydi."
+    },
+    {
+      "id": "beautiful_names_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"U Allohdir. Undan boshqa haq ma'bud yo‘q. U g‘aybni ham, oshkorni ham Biluvchidir. U Ar-Rahmon va Ar-Rahimdir.\"\n\"Al-Hashr\" surasi, 59:22."
+    },
+    {
+      "id": "beautiful_names_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nQur'on mo‘minlarni Allohning ismlari va sifatlari bilan tanishtiradi, shunda ular Parvardigorlarini yaxshiroq tanishlari mumkin."
+    },
+    {
+      "id": "beautiful_names_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "beautiful_names_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Albatta, Allohning to‘qson to‘qqizta ismi bor — yuzta emas, bittasi kam. Kim ularni ihso qilsa (o‘rgansa, tushunsa va ularga muvofiq yashasa), Jannatga kiradi.\"\nRivoyat qilganlar:\nImom Al-Buxoriy, \"Sahih\", hadis №2736.\nImom Muslim, \"Sahih\", hadis №2677."
+    },
+    {
+      "id": "beautiful_names_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nAllohning go‘zal ismlarini o‘rganish, tushunish va ularga amal qilish Jannatga eltuvchi eng buyuk yo‘llardan biridir."
+    },
+    {
+      "id": "beautiful_names_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ duolarida shunday der edilar:\n\"...Sendan O‘zingni atagan har bir isming bilan so‘rayman: O‘zing bilan O‘zingni atagan, maxluqlaringdan birortasiga o‘rgatgan, Kitobingda nozil qilgan yoki g‘ayb ilmingda O‘zing uchun saqlab qo‘ygan har bir isming bilan...\"\nRivoyat qilgan:\nImom Ahmad, \"Musnad\", hadis №3712 (sahih)."
+    },
+    {
+      "id": "beautiful_names_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nRasululloh ﷺ musulmonlarga duolarida Allohning go‘zal ismlari bilan murojaat qilishni va Uning barcha ismlari hamda sifatlarining mukammalligiga imon keltirishni o‘rgatganlar."
+    },
+    {
+      "id": "beautiful_names_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "beautiful_names_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنه aytganlar:\n\"Allohning maxluqlari haqida tafakkur qilinglar, ammo Allohning Zotining qandayligi haqida tafakkur qilmanglar.\"\nManba:\nBu mashhur so‘z Ibn Abbos رضي الله عنهdan aqida va Islom e'tiqodiga oid kitoblarda rivoyat qilingan."
+    },
+    {
+      "id": "beautiful_names_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar Allohning ismlari va sifatlarini Qur'on va Sunnatda qanday kelgan bo‘lsa, shunday qabul qilganlar. Ular Allohning Zotini tasavvur qilishga urinmaganlar va Alloh odamlarga ochib bermagan narsalar haqida gapirmaganlar."
+    },
+    {
+      "id": "beautiful_names_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umm Salama رضي الله عنها aytganlar:\nU zotdan Allohning \"Ar-Rahmon Arshga istivo qildi\" degan oyati haqida so‘ralganda, shunday dedilar:\n\"Istivo ma'lum, uning qandayligi noma'lum, unga imon keltirish vojib, uning qandayligini so‘rash esa bid'atdir.\"\nManba:\nBu sahobalar va salafi solihlarning mashhur tushunchasi bo‘lib, aqida kitoblarida rivoyat qilingan."
+    },
+    {
+      "id": "beautiful_names_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nAllohning ismlari va sifatlari vahiyda qanday kelgan bo‘lsa, shunday qabul qilinadi. Musulmon ularning ma'nosini o‘zgartirmaydi va ularning qandayligini tasavvur qilishga urinmaydi."
+    },
+    {
+      "id": "beautiful_names_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "beautiful_names_scholars_1",
+      "type": "mainText",
+      "text": "Imom Molik رحمه الله aytganlar:"
+    },
+    {
+      "id": "beautiful_names_scholars_2",
+      "type": "quote",
+      "text": "\"Istivo ma'lum, uning qandayligi noma'lum, unga imon keltirish vojib, bu haqda 'qanday?' deb so‘rash esa bid'atdir.\""
+    },
+    {
+      "id": "beautiful_names_scholars_3",
+      "type": "mainText",
+      "text": "Manba: Aqida kitoblarida Imom Molikning Istivo oyati haqidagi javobi."
+    },
+    {
+      "id": "beautiful_names_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar Allohning ismlari va sifatlarini tushunishdagi eng muhim qoidalardan biri hisoblanadi."
+    },
+    {
+      "id": "beautiful_names_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "beautiful_names_scholars_6",
+      "type": "quote",
+      "text": "\"Kim Allohni yaxshiroq tanisa, Uni ko‘proq sevadi, Undan ko‘proq qo‘rqadi va Unga yanada ixlos bilan ibodat qiladi.\""
+    },
+    {
+      "id": "beautiful_names_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Madarij As-Salikin\".*"
+    },
+    {
+      "id": "beautiful_names_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar Allohni tanish muhabbat, taqvo va ixlosli ibodatning asosi ekanini ko‘rsatadi."
+    },
+    {
+      "id": "beautiful_names_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "beautiful_names_simple_1",
+      "type": "mainText",
+      "text": "Alloh eng go‘zal ismlar va eng mukammal sifatlarga egadir."
+    },
+    {
+      "id": "beautiful_names_simple_2",
+      "type": "mainText",
+      "text": "Uning har bir ismi mukammallik, ulug‘lik va nuqsonsizlikni bildiradi."
+    },
+    {
+      "id": "beautiful_names_simple_3",
+      "type": "mainText",
+      "text": "Allohning birorta ismi ham kamchilikni anglatmaydi."
+    },
+    {
+      "id": "beautiful_names_simple_4",
+      "type": "mainText",
+      "text": "Shuningdek, Allohning barcha sifatlari mukammaldir va har qanday nuqsondan pokdir."
+    },
+    {
+      "id": "beautiful_names_simple_5",
+      "type": "mainText",
+      "text": "Musulmon Allohning barcha ismlari va sifatlarini Qur'on va sahih Sunnatda qanday kelgan bo‘lsa, shunday qabul qiladi."
+    },
+    {
+      "id": "beautiful_names_simple_6",
+      "type": "mainText",
+      "text": "U ularning ma'nosini o‘zgartirmaydi, inkor qilmaydi, Allohni maxluqotga o‘xshatmaydi va Ularning qandayligini tasavvur qilishga urinmaydi."
+    },
+    {
+      "id": "beautiful_names_simple_7",
+      "type": "mainText",
+      "text": "U biladiki:"
+    },
+    {
+      "id": "beautiful_names_simple_8",
+      "type": "mainText",
+      "text": "Alloh hamma narsani biladi;"
+    },
+    {
+      "id": "beautiful_names_simple_9",
+      "type": "mainText",
+      "text": "Alloh hamma narsani eshitadi;"
+    },
+    {
+      "id": "beautiful_names_simple_10",
+      "type": "mainText",
+      "text": "Alloh hamma narsani ko‘radi;"
+    },
+    {
+      "id": "beautiful_names_simple_11",
+      "type": "mainText",
+      "text": "Alloh har narsaga qodir;"
+    },
+    {
+      "id": "beautiful_names_simple_12",
+      "type": "mainText",
+      "text": "Alloh cheksiz mehribondir;"
+    },
+    {
+      "id": "beautiful_names_simple_13",
+      "type": "mainText",
+      "text": "Alloh mutlaq hikmat egasidir;"
+    },
+    {
+      "id": "beautiful_names_simple_14",
+      "type": "mainText",
+      "text": "Alloh barcha ismlari va sifatlarida mutlaq mukammaldir."
+    },
+    {
+      "id": "beautiful_names_simple_15",
+      "type": "mainText",
+      "text": "Inson Allohning ismlarini qanchalik yaxshi tanisa, uning ibodati va Parvardigori bilan munosabati shunchalik to‘g‘ri bo‘ladi."
+    },
+    {
+      "id": "beautiful_names_simple_16",
+      "type": "mainText",
+      "text": "Masalan:"
+    },
+    {
+      "id": "beautiful_names_simple_17",
+      "type": "mainText",
+      "text": "Alloh Ar-Rahmon ekanini bilgan odam Uning rahmatidan hech qachon umidini uzmaydi;"
+    },
+    {
+      "id": "beautiful_names_simple_18",
+      "type": "mainText",
+      "text": "Alloh Al-G‘afur ekanini bilgan odam gunoh qilganidan keyin chin dildan tavba qiladi;"
+    },
+    {
+      "id": "beautiful_names_simple_19",
+      "type": "mainText",
+      "text": "Alloh Ar-Razzoq ekanini bilgan odam rizqi haqida ortiqcha qo‘rqmaydi;"
+    },
+    {
+      "id": "beautiful_names_simple_20",
+      "type": "mainText",
+      "text": "Alloh As-Sami' va Al-Basir ekanini bilgan odam o‘z so‘zlari va amallariga yanada ehtiyotkor bo‘ladi;"
+    },
+    {
+      "id": "beautiful_names_simple_21",
+      "type": "mainText",
+      "text": "Alloh Al-Hakim ekanini bilgan odam Uning taqdirini ishonch va sabr bilan qabul qiladi."
+    },
+    {
+      "id": "beautiful_names_simple_22",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "beautiful_names_simple_23",
+      "type": "mainText",
+      "text": "Allohning ismlarini o‘rganadi;"
+    },
+    {
+      "id": "beautiful_names_simple_24",
+      "type": "mainText",
+      "text": "ularning ma'nolari haqida tafakkur qiladi;"
+    },
+    {
+      "id": "beautiful_names_simple_25",
+      "type": "mainText",
+      "text": "duolarida Allohga Uning go‘zal ismlari bilan murojaat qiladi;"
+    },
+    {
+      "id": "beautiful_names_simple_26",
+      "type": "mainText",
+      "text": "shu ismlar o‘rgatgan ma'nolarga muvofiq yashashga harakat qiladi;"
+    },
+    {
+      "id": "beautiful_names_simple_27",
+      "type": "mainText",
+      "text": "Parvardigoriga bo‘lgan muhabbatini va ulug‘lashini yanada oshiradi."
+    },
+    {
+      "id": "beautiful_names_simple_28",
+      "type": "mainText",
+      "text": "Allohning ismlari va sifatlarini bilish tirik va mustahkam imonning eng buyuk manbalaridan biridir."
+    },
+    {
+      "id": "beautiful_names_simple_29",
+      "type": "mainText",
+      "text": "Bir inson buyuk podshoh haqida faqat uning ismini bilishini tasavvur qiling."
+    },
+    {
+      "id": "beautiful_names_simple_30",
+      "type": "mainText",
+      "text": "Boshqa inson esa nafaqat uning ismini, balki donoligi, adolati, mehribonligi, qudrati va odamlarga bo‘lgan g‘amxo‘rligini ham biladi."
+    },
+    {
+      "id": "beautiful_names_simple_31",
+      "type": "mainText",
+      "text": "Qaysi biri o‘sha podshohni yaxshiroq taniydi?"
+    },
+    {
+      "id": "beautiful_names_simple_32",
+      "type": "mainText",
+      "text": "Alloh haqida ham xuddi shunday."
+    },
+    {
+      "id": "beautiful_names_simple_33",
+      "type": "mainText",
+      "text": "Inson Allohning go‘zal ismlari va mukammal sifatlarini qanchalik ko‘proq bilsa, uning Allohga bo‘lgan muhabbati, ishonchi, umidi, qo‘rquvi va ibodatdagi ixlosi shunchalik kuchayadi."
+    },
+    {
+      "id": "beautiful_names_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "beautiful_names_life_examples",
+      "type": "list",
+      "items": [
+        "Bir inson buyuk podshoh haqida faqat uning ismini bilishini tasavvur qiling.",
+        "Boshqa inson esa nafaqat uning ismini, balki donoligi, adolati, mehribonligi, qudrati va odamlarga bo‘lgan g‘amxo‘rligini ham biladi.",
+        "Inson Allohning go‘zal ismlari va mukammal sifatlarini qanchalik ko‘proq bilsa, uning Allohga bo‘lgan muhabbati, ishonchi, umidi, qo‘rquvi va ibodatdagi ixlosi shunchalik kuchayadi."
+      ]
+    },
+    {
+      "id": "beautiful_names_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "beautiful_names_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Allohning ismlarini yod olishning o‘zi kifoya.\" Maqsad faqat yodlash emas. Muhimi, ularning ma'nosini tushunish, ular haqida tafakkur qilish va ularga muvofiq yashashdir."
+    },
+    {
+      "id": "beautiful_names_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Allohning sifatlarini inson aqli xohlagancha sharhlash mumkin.\" Allohning ismlari va sifatlari faqat Qur'on va sahih Sunnatda qanday kelgan bo‘lsa, shunday qabul qilinadi."
+    },
+    {
+      "id": "beautiful_names_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Allohning sifatlari maxluqotning sifatlariga o‘xshaydi.\" Allohning O‘zi aytgan: \"U Zotga o‘xshash hech narsa yo‘q.\" Shuning uchun Uning sifatlari mukammaldir va maxluqotning sifatlariga o‘xshamaydi."
+    },
+    {
+      "id": "beautiful_names_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Allohning ismlarini o‘rganish faqat olimlar uchun kerak.\" Allohni tanish har bir musulmon uchun zarurdir. Busiz Allohni mukammal sevish va Unga chin ixlos bilan ibodat qilish mumkin emas."
+    },
+    {
+      "id": "beautiful_names_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "beautiful_names_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men Allohning go‘zal ismlarini muntazam o‘rganamanmi?",
+        "Ularning ma'nolari haqida tafakkur qilamanmi?",
+        "Duolarimda Allohga Uning go‘zal ismlari bilan murojaat qilamanmi?",
+        "Allohning ismlari haqidagi bilimim muhabbatimni, umidimni va taqvoyimni kuchaytiradimi?",
+        "Alloh barcha ismlari va sifatlarida mutlaq mukammal ekanini doimo eslaymanmi?"
+      ]
+    },
+    {
+      "id": "beautiful_names_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "beautiful_names_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Allohning bitta go‘zal ismini o‘rganing, uning ma'nosini tushuning va u hayotingizda qanday namoyon bo‘lishi haqida tafakkur qiling.",
+        "Duolaringizda iltimosingizga mos bo‘lgan Allohning go‘zal ismi bilan murojaat qiling. Masalan: \"Ey Ar-Rahmon, menga rahm qil\", \"Ey Al-G‘afur, meni mag‘firat qil\", \"Ey Ar-Razzoq, menga halol rizq ato et.\"",
+        "Har kuni kechqurun ilovaga o‘rgangan bitta go‘zal ismni va uning qalbingizga, ibodatingizga yoki hayotingizga qanday ta'sir qilganini yozib boring."
+      ]
+    },
+    {
+      "id": "beautiful_names_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "beautiful_names_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Allohning go‘zal ismlari va mukammal sifatlari Islom aqidasining eng muhim bo‘limlaridan biridir.",
+        "Allohning barcha ismlari va sifatlari Qur'on va sahih Sunnatda qanday kelgan bo‘lsa, shunday tasdiqlanadi — ularni o‘zgartirmasdan, inkor qilmasdan, maxluqotga o‘xshatmasdan va ularning qandayligini tasavvur qilishga urinmasdan.",
+        "Allohning har bir ismi Uning mutlaq mukammalligini bildiradi.",
+        "Allohning ismlarini bilish Unga bo‘lgan muhabbatni, Uning rahmatiga umidni, Undan qo‘rquvni va ibodatdagi ixlosni kuchaytiradi.",
+        "Rasululloh ﷺ mo‘minlarni Allohning go‘zal ismlarini o‘rganishga, duolarida ular bilan Allohga murojaat qilishga va ularning ma'nolariga muvofiq yashashga undaganlar.",
+        "Inson Parvardigorining go‘zal ismlari va mukammal sifatlarini qanchalik chuqurroq tanisa, ular haqida ko‘proq tafakkur qilsa, Allohga ular orqali duo qilsa va hayotini shu bilim asosida qursa, uning imoni shunchalik mustahkam, ibodati shunchalik ixlosli bo‘ladi hamda u Alloh taoloning rahmati, muhabbati va roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

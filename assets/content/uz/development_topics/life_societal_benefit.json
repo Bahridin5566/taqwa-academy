@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_societal_benefit",
+  "title": "Jamiyatga foydali bo‘lish",
+  "subtitle": "Jamiyatga foydali bo‘lish odamlar o‘rtasidagi ishonchni mustahkamlaydi, o‘zaro yordamni kuchaytiradi, zararni kamaytiradi va atrofdagilarning hayotini yaxshilaydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religio‘sReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "so‘rceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "so‘rces": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_societal_benefit_1",
+      "type": "section",
+      "title": "Jamiyatga foydali bo‘lish"
+    },
+    {
+      "id": "life_societal_benefit_2",
+      "type": "mainText",
+      "text": "Har bir inson o‘zining so‘zlari, amallari va mehnati bilan atrofdagilarga ta’sir ko‘rsatadi. Ba’zilar faqat katta ishlarni amalga oshirish orqaligina foyda keltirish mumkin, deb o‘ylaydilar. Boshqalar esa e’tirof va maqtov izlaydilar. Islom Allohning roziligi uchun odamlarga samimiyat bilan xizmat qilishni, kichik ishlardan boshlashni va ularda davomiy bo‘lishni o‘rgatadi."
+    },
+    {
+      "id": "life_societal_benefit_3",
+      "type": "mainText",
+      "text": "Yechim shundaki, o‘z kasbi, oilaga g‘amxo‘rligi, qo‘shnilarga yaxshi munosabati, foydali bilimlarni tarqatishi, joiz jamoat ishlarida ishtirok etishi va imkoni doirasida zararlarning oldini olishi orqali jamiyatga foyda keltirish kerak. Bunda shuhrat yoki maqtovni ko‘zlamaslik lozim."
+    },
+    {
+      "id": "life_societal_benefit_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_societal_benefit_5",
+      "type": "introduction",
+      "text": "Jamiyatga foydali bo‘lish odamlar o‘rtasidagi ishonchni mustahkamlaydi, o‘zaro yordamni kuchaytiradi, zararni kamaytiradi va atrofdagilarning hayotini yaxshilaydi."
+    },
+    {
+      "id": "life_societal_benefit_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_societal_benefit_7",
+      "type": "mainText",
+      "text": "Mo‘min faqat Allohdan ajr umid qilib, odamlarga samimiyat bilan, doimiy ravishda va o‘z imkoniyatlari doirasida foyda keltirishga intiladi."
+    },
+    {
+      "id": "life_societal_benefit_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_societal_benefit_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«...Yaxshilik va taqvo yo‘lida bir-biringizga yordam beringlar. G‘noh va adovat yo‘lida esa bir-biringizga yordam bermanglar...»\n«Al-Moida» surasi, 5:2.",
+      "_closed": true
+    },
+    {
+      "id": "life_societal_benefit_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Albatta, Alloh adolatni, yaxshilik qilishni va qarindoshlarga ehson qilishni buyuradi...»\n«An-Nahl» surasi, 16:90.",
+      "_closed": true
+    },
+    {
+      "id": "life_societal_benefit_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Yaxshilik qilinglar. Albatta, Alloh yaxshilik qiluvchilarni sevadi.»\n«Al-Baqara» surasi, 2:195.",
+      "_closed": true
+    },
+    {
+      "id": "life_societal_benefit_12",
+      "type": "mainText",
+      "text": "Bu oyatlar odamlarga foyda keltirishga, yaxshilik qilishga va ezg‘ ishlarda bir-birini qo‘llab-quvvatlashga undaydi."
+    },
+    {
+      "id": "life_societal_benefit_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_societal_benefit_14",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Inson tanasidagi har bir bo‘g‘im har kuni sadaqa berishi lozim... Yo‘ldan odamlarga zarar yetkazadigan narsani olib tashlash ham sadaqadir.»\nSahih al-Buxoriy (2989); Sahih Muslim (1009).",
+      "_closed": true
+    },
+    {
+      "id": "life_societal_benefit_15",
+      "type": "hadithEvidence",
+      "text": "Oisha رضي الله عنها rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Alloh huzurida eng sevimli amallar — oz bo‘lsa ham, doimiy bajariladigan amallardir.»\nSahih al-Buxoriy (6464); Sahih Muslim (783).",
+      "_closed": true
+    },
+    {
+      "id": "life_societal_benefit_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_societal_benefit_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari o‘z mehnati, ilmi, mol-mulki va yaxshi muomalasi bilan odamlarga foyda keltirishga intilganlar. Ular muhtojlarga yordam berganlar, jamoani qo‘llab-quvvatlaganlar va Alloh uchun ixlos bilan qilingan kichik yaxshiliklarni arzimas deb hisoblamaganlar."
+    },
+    {
+      "id": "life_societal_benefit_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_societal_benefit_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy hadislarda zikr qilingan ko‘plab yaxshilik turlari har bir insonga har kuni ezg‘ amallar qilish imkonini berishini tushuntirgan. Ibn Hajar al-Asqaloniy esa oz bo‘lsa ham, doimiy bajariladigan amallarning fazilatini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 1009-raqamli hadis sharhi; «Fath al-Bari», 6464-raqamli hadis sharhi."
+    },
+    {
+      "id": "life_societal_benefit_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_societal_benefit_21",
+      "type": "mainText",
+      "text": "Jamiyatga foyda keltirish kundalik hayotdan boshlanadi. O‘z ishini halol bajarish, farzandlarni tarbiyalash, qo‘shnilarni hurmat qilish, foydali bilimlarni ulashish, joiz ko‘ngilli ishlarda qatnashish, tozalikni saqlash, zararlarning oldini olish va yaxshi tashabbuslarni qo‘llab-quvvatlash — bularning barchasi ixlosli niyat bilan ibodatga aylanishi mumkin. Har kim bir xil ishni qilishi shart emas. Har bir inson Alloh ato etgan imkoniyatlari bilan foyda keltiradi."
+    },
+    {
+      "id": "life_societal_benefit_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_societal_benefit_23",
+      "type": "mainText",
+      "text": "Shifokor bemorlarni vijdonan davolaydi. Ustoz bolalarni sabr bilan o‘qitadi. Qo‘shni uy atrofidagi chiqindilarni yig‘ishtirishga yordam beradi. Yosh yigit xayriya tozalash ishlarida yoki muhtojlarga yordam berishda qatnashadi. Mutaxassis o‘zining foydali tajribasini muhtojlarga bepul ulashadi."
+    },
+    {
+      "id": "life_societal_benefit_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_societal_benefit_25",
+      "type": "commonMistake",
+      "text": "Yaxshilikni shuhrat yoki maqtov uchun qilish."
+    },
+    {
+      "id": "life_societal_benefit_26",
+      "type": "commonMistake",
+      "text": "Kichik foydali ishlarni mensimaslik."
+    },
+    {
+      "id": "life_societal_benefit_27",
+      "type": "commonMistake",
+      "text": "O‘z xulqi yoki beparvoligi bilan odamlarga zarar yetkazish."
+    },
+    {
+      "id": "life_societal_benefit_28",
+      "type": "commonMistake",
+      "text": "Faqat katta ish qilish imkoniyati paydo bo‘lishini kutish."
+    },
+    {
+      "id": "life_societal_benefit_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_societal_benefit_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_societal_benefit_31",
+      "type": "section",
+      "title": "Men o‘z mehnatim va xulqim bilan atrofdagilarga foyda keltirayapmanmi?"
+    },
+    {
+      "id": "life_societal_benefit_32",
+      "type": "section",
+      "title": "Mening niyatim samimiymi?"
+    },
+    {
+      "id": "life_societal_benefit_33",
+      "type": "section",
+      "title": "Menda oz bo‘lsa ham, doimiy ezg‘ amallar bormi?"
+    },
+    {
+      "id": "life_societal_benefit_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_societal_benefit_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Har kuni hech bo‘lmaganda bitta kichik foydali ish qiling.",
+        "Oilangizga, qo‘shningizga, hamkasbingizga yoki muhtoj insonga yordam bering.",
+        "Bitta foydali bilim yoki ko‘nikmangizni boshqalar bilan ulashing.",
+        "Hech bo‘lmaganda bitta zarar manbasini bartaraf eting yoki uning oldini oling."
+      ]
+    },
+    {
+      "id": "life_societal_benefit_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_societal_benefit_37",
+      "type": "mainText",
+      "text": "Islom halol mehnat, oilaga g‘amxo‘rlik, qo‘shnilarga yaxshi munosabat, foydali bilimlarni tarqatish, joiz ko‘ngilli faoliyat va zararlarning oldini olish orqali jamiyatga foydali bo‘lishni o‘rgatadi. Mo‘min Alloh uchun ixlos bilan amal qiladi, shuhrat izlamaydi va oz bo‘lsa ham, doimiy bajariladigan ezg‘ amallar odamlarga katta foyda keltirishi hamda Alloh huzurida ulkan ajrga sabab bo‘lishini anglaydi."
+    }
+  ]
+}

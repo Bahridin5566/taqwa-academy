@@ -1,0 +1,640 @@
+{
+  "lessonId": "topic_character_conflict",
+  "title": "Conduct During Conflict",
+  "subtitle": "Proper behavior during conflict means remaining calm, upholding justice, and controlling one's words; a believer seeks reconciliation and does not let anger lead to sin.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Ma'idah 5:8; Al-Hujurat 49:10; Fussilat 41:34",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim; Sunan Abu Dawud",
+      "reference": "Al-Bukhari 6114; Muslim 2609; Abu Dawud 4800",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "conflict_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "conflict_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "conflict_why_2",
+      "type": "introduction",
+      "text": "The first person easily gets involved in conflicts."
+    },
+    {
+      "id": "conflict_why_3",
+      "type": "introduction",
+      "text": "As soon as someone says something unpleasant, he immediately responds in the same way."
+    },
+    {
+      "id": "conflict_why_4",
+      "type": "introduction",
+      "text": "During an argument, he raises his voice, interrupts others, tries to win at any cost, and does not think about the consequences of his words."
+    },
+    {
+      "id": "conflict_why_5",
+      "type": "introduction",
+      "text": "Even after the argument ends, resentment, hostility, and broken relationships remain."
+    },
+    {
+      "id": "conflict_why_6",
+      "type": "introduction",
+      "text": "Over time, such a person loses friends, trust, and the respect of those around him."
+    },
+    {
+      "id": "conflict_why_7",
+      "type": "introduction",
+      "text": "The second person also encounters conflicts."
+    },
+    {
+      "id": "conflict_why_8",
+      "type": "introduction",
+      "text": "However, he knows how to control himself."
+    },
+    {
+      "id": "conflict_why_9",
+      "type": "introduction",
+      "text": "He does not rush to answer harshness with harshness."
+    },
+    {
+      "id": "conflict_why_10",
+      "type": "introduction",
+      "text": "First, he calms himself, tries to understand the situation, and only then speaks."
+    },
+    {
+      "id": "conflict_why_11",
+      "type": "introduction",
+      "text": "Even while defending his rights, he does not cross the limits set by Islam."
+    },
+    {
+      "id": "conflict_why_12",
+      "type": "introduction",
+      "text": "His goal is not to defeat the other person but to solve the problem."
+    },
+    {
+      "id": "conflict_why_13",
+      "type": "introduction",
+      "text": "If reconciliation is possible, he is the first to take a step toward peace."
+    },
+    {
+      "id": "conflict_why_14",
+      "type": "introduction",
+      "text": "Over time, such a person becomes a peacemaker."
+    },
+    {
+      "id": "conflict_why_15",
+      "type": "introduction",
+      "text": "People trust him because they know that even in difficult situations he remains fair and composed."
+    },
+    {
+      "id": "conflict_why_16",
+      "type": "introduction",
+      "text": "Which of these two people brings greater benefit to his family, society, and himself?"
+    },
+    {
+      "id": "conflict_why_17",
+      "type": "introduction",
+      "text": "Whose behavior is closer to the teachings of Islam?"
+    },
+    {
+      "id": "conflict_why_18",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "conflict_why_19",
+      "type": "introduction",
+      "text": "Proper behavior during conflict is one of the signs of maturity, wisdom, and noble Islamic character."
+    },
+    {
+      "id": "conflict_why_20",
+      "type": "introduction",
+      "text": "The ability to remain calm helps stop the spread of hostility, preserve brotherhood, and protect the heart from sin."
+    },
+    {
+      "id": "conflict_why_21",
+      "type": "introduction",
+      "text": "Improper behavior during conflict leads to anger, injustice, broken relationships, and regret."
+    },
+    {
+      "id": "conflict_why_22",
+      "type": "introduction",
+      "text": "Very often, the real problem is not the conflict itself but the way a person behaves during it."
+    },
+    {
+      "id": "conflict_why_23",
+      "type": "introduction",
+      "text": "Even a serious dispute can end in reconciliation if both sides maintain taqwa and justice."
+    },
+    {
+      "id": "conflict_why_24",
+      "type": "introduction",
+      "text": "All of the Prophets sought to reconcile people and prevent them from committing injustice."
+    },
+    {
+      "id": "conflict_why_25",
+      "type": "introduction",
+      "text": "This quality was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "conflict_why_26",
+      "type": "introduction",
+      "text": "He never allowed anger to lead him to injustice."
+    },
+    {
+      "id": "conflict_why_27",
+      "type": "introduction",
+      "text": "Even in the most difficult situations, he maintained dignity, patience, and fairness."
+    },
+    {
+      "id": "conflict_why_28",
+      "type": "introduction",
+      "text": "That is why Islam teaches believers to control their emotions, respect the rights of others, and strive for peace without compromising the truth."
+    },
+    {
+      "id": "conflict_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "why proper conduct during conflict is a sign of strong character;",
+        "how the Qur'an and the Sunnah teach believers to resolve disputes;",
+        "the common mistakes that make conflicts worse;",
+        "how to defend your rights without crossing the limits set by Islam;",
+        "how to behave during conflict in a way that earns the pleasure of Allah."
+      ]
+    },
+    {
+      "id": "conflict_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "conflict_main_1",
+      "type": "mainText",
+      "text": "Proper behavior during conflict means remaining calm, upholding justice, controlling one's words and actions, seeking reconciliation, and never allowing anger to lead to sin or injustice."
+    },
+    {
+      "id": "conflict_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "conflict_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Do not let the hatred of a people cause you to act unjustly. Be just; that is closer to righteousness.\"\nSurah Al-Ma'idah, 5:8."
+    },
+    {
+      "id": "conflict_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nEven during conflict, a believer must remain just. Hatred never justifies injustice."
+    },
+    {
+      "id": "conflict_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, the believers are but brothers. So make peace between your brothers and fear Allah so that you may receive mercy.\"\nSurah Al-Hujurat, 49:10."
+    },
+    {
+      "id": "conflict_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nIslam encourages believers not to inflame conflicts but to seek reconciliation."
+    },
+    {
+      "id": "conflict_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Good and evil are not equal. Repel evil with what is better, and then the one between whom and you was enmity will become as though he were a devoted friend.\"\nSurah Fussilat, 41:34."
+    },
+    {
+      "id": "conflict_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nKindness and noble character have the power to transform hostility into friendship."
+    },
+    {
+      "id": "conflict_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "conflict_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"The strong person is not the one who overpowers others in wrestling. Rather, the truly strong person is the one who controls himself when he is angry.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 6114.\nImam Muslim, Sahih, Hadith No. 2609."
+    },
+    {
+      "id": "conflict_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nTrue strength is not physical power but the ability to control oneself during conflict."
+    },
+    {
+      "id": "conflict_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Amr رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"I guarantee a house on the outskirts of Paradise for the one who gives up arguing, even when he is right.\"\nNarrated by:\nImam Abu Dawud, Sunan, Hadith No. 4800."
+    },
+    {
+      "id": "conflict_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nNot every argument is worth continuing. Sometimes giving up a pointless dispute for the sake of Allah is a sign of strength, wisdom, and excellent character."
+    },
+    {
+      "id": "conflict_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "conflict_companion_1",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abi Talib رضي الله عنه said:\n\"If a disagreement arises between you and your brother, do not say anything that you will later regret, even if you believe you are right.\"\nSource:\nThis meaning is mentioned in books on Islamic ethics and wisdom based on the teachings of Ali رضي الله عنه."
+    },
+    {
+      "id": "conflict_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that words spoken in anger can damage relationships for many years. Therefore, they strove to control themselves even during disagreements."
+    },
+    {
+      "id": "conflict_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"A believer is not one who insults others, curses them, speaks indecently, or behaves in a vulgar and harsh manner.\"\nSource:\nThis meaning is based on the teachings of the Companions in accordance with the Sunnah of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "conflict_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nEven during conflict, noble character should never disappear. A Muslim does not lower himself to insults, obscenity, or harsh behavior."
+    },
+    {
+      "id": "conflict_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "conflict_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Taymiyyah رحمه الله wrote:"
+    },
+    {
+      "id": "conflict_scholars_2",
+      "type": "quote",
+      "text": "\"It is rare for two people to argue sincerely for the sake of Allah and then for one of them to knowingly treat the other unjustly. Injustice usually appears when a person begins to follow his own desires.\""
+    },
+    {
+      "id": "conflict_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Majmu' Al-Fatawa.*"
+    },
+    {
+      "id": "conflict_scholars_4",
+      "type": "mainText",
+      "text": "These words remind us that most conflicts are driven not by the sincere search for truth but by pride and uncontrolled emotions."
+    },
+    {
+      "id": "conflict_scholars_5",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "conflict_scholars_6",
+      "type": "quote",
+      "text": "\"Noble character is most clearly demonstrated when a person is able to control himself during anger.\""
+    },
+    {
+      "id": "conflict_scholars_7",
+      "type": "importantNote",
+      "text": "Source: *Madarij As-Salikin.*"
+    },
+    {
+      "id": "conflict_scholars_8",
+      "type": "mainText",
+      "text": "These words teach us that a person's true character is revealed in difficult moments."
+    },
+    {
+      "id": "conflict_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "conflict_simple_1",
+      "type": "mainText",
+      "text": "In Islam, conflict is never an objective in itself."
+    },
+    {
+      "id": "conflict_simple_2",
+      "type": "mainText",
+      "text": "The believer's goal is not to win at any cost but to reach a just and peaceful solution."
+    },
+    {
+      "id": "conflict_simple_3",
+      "type": "mainText",
+      "text": "For this reason, supplication, patience, justice, and self-control are more important than the desire to prove one's superiority."
+    },
+    {
+      "id": "conflict_simple_4",
+      "type": "mainText",
+      "text": "Conflict is one of the greatest tests of character."
+    },
+    {
+      "id": "conflict_simple_5",
+      "type": "mainText",
+      "text": "It is during such moments that a person's true character becomes visible."
+    },
+    {
+      "id": "conflict_simple_6",
+      "type": "mainText",
+      "text": "It is easy to remain calm when everything is going well."
+    },
+    {
+      "id": "conflict_simple_7",
+      "type": "mainText",
+      "text": "It is much harder to maintain noble character when you have been offended, falsely accused, or provoked."
+    },
+    {
+      "id": "conflict_simple_8",
+      "type": "mainText",
+      "text": "Islam teaches that even while defending your rights, you must never cross the limits established by Allah."
+    },
+    {
+      "id": "conflict_simple_9",
+      "type": "mainText",
+      "text": "You must not respond to lies with lies, insults with insults, or injustice with injustice."
+    },
+    {
+      "id": "conflict_simple_10",
+      "type": "mainText",
+      "text": "Proper behavior during conflict includes:"
+    },
+    {
+      "id": "conflict_simple_11",
+      "type": "mainText",
+      "text": "calmness;"
+    },
+    {
+      "id": "conflict_simple_12",
+      "type": "mainText",
+      "text": "patience;"
+    },
+    {
+      "id": "conflict_simple_13",
+      "type": "mainText",
+      "text": "justice;"
+    },
+    {
+      "id": "conflict_simple_14",
+      "type": "mainText",
+      "text": "respect for the other person;"
+    },
+    {
+      "id": "conflict_simple_15",
+      "type": "mainText",
+      "text": "control over one's words;"
+    },
+    {
+      "id": "conflict_simple_16",
+      "type": "mainText",
+      "text": "a sincere desire for reconciliation;"
+    },
+    {
+      "id": "conflict_simple_17",
+      "type": "mainText",
+      "text": "willingness to admit one's mistake when it is truly one's fault."
+    },
+    {
+      "id": "conflict_simple_18",
+      "type": "mainText",
+      "text": "Improper behavior may include:"
+    },
+    {
+      "id": "conflict_simple_19",
+      "type": "mainText",
+      "text": "losing one's temper;"
+    },
+    {
+      "id": "conflict_simple_20",
+      "type": "mainText",
+      "text": "raising one's voice;"
+    },
+    {
+      "id": "conflict_simple_21",
+      "type": "mainText",
+      "text": "exchanging insults;"
+    },
+    {
+      "id": "conflict_simple_22",
+      "type": "mainText",
+      "text": "making false accusations;"
+    },
+    {
+      "id": "conflict_simple_23",
+      "type": "mainText",
+      "text": "trying to humiliate the other person;"
+    },
+    {
+      "id": "conflict_simple_24",
+      "type": "mainText",
+      "text": "seeking revenge;"
+    },
+    {
+      "id": "conflict_simple_25",
+      "type": "mainText",
+      "text": "stubbornness;"
+    },
+    {
+      "id": "conflict_simple_26",
+      "type": "mainText",
+      "text": "refusing to pursue a peaceful solution."
+    },
+    {
+      "id": "conflict_simple_27",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "conflict_simple_28",
+      "type": "mainText",
+      "text": "controls his anger;"
+    },
+    {
+      "id": "conflict_simple_29",
+      "type": "mainText",
+      "text": "speaks only the truth;"
+    },
+    {
+      "id": "conflict_simple_30",
+      "type": "mainText",
+      "text": "does not violate the rights of others;"
+    },
+    {
+      "id": "conflict_simple_31",
+      "type": "mainText",
+      "text": "strives for justice;"
+    },
+    {
+      "id": "conflict_simple_32",
+      "type": "mainText",
+      "text": "seeks reconciliation whenever possible;"
+    },
+    {
+      "id": "conflict_simple_33",
+      "type": "mainText",
+      "text": "asks Allah for help in maintaining good character."
+    },
+    {
+      "id": "conflict_simple_34",
+      "type": "mainText",
+      "text": "The real victory during a conflict is not defeating another person."
+    },
+    {
+      "id": "conflict_simple_35",
+      "type": "mainText",
+      "text": "The real victory is overcoming yourself."
+    },
+    {
+      "id": "conflict_simple_36",
+      "type": "mainText",
+      "text": "Imagine a fire."
+    },
+    {
+      "id": "conflict_simple_37",
+      "type": "mainText",
+      "text": "If you continue pouring oil onto it, the flames become stronger."
+    },
+    {
+      "id": "conflict_simple_38",
+      "type": "mainText",
+      "text": "But if you stop adding fuel, the fire gradually dies out."
+    },
+    {
+      "id": "conflict_simple_39",
+      "type": "mainText",
+      "text": "Conflict is very similar."
+    },
+    {
+      "id": "conflict_simple_40",
+      "type": "mainText",
+      "text": "Every harsh word, raised voice, and insult feeds it."
+    },
+    {
+      "id": "conflict_simple_41",
+      "type": "mainText",
+      "text": "Calmness, patience, and respect help extinguish it."
+    },
+    {
+      "id": "conflict_simple_42",
+      "type": "mainText",
+      "text": "Very often, relationships are destroyed not by the conflict itself but by the way people behave during it."
+    },
+    {
+      "id": "conflict_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "conflict_life_examples",
+      "type": "list",
+      "items": [
+        "If you continue pouring oil onto it, the flames become stronger.",
+        "But if you stop adding fuel, the fire gradually dies out.",
+        "Every harsh word, raised voice, and insult feeds it."
+      ]
+    },
+    {
+      "id": "conflict_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "conflict_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"If someone insults me, I have to respond in the same way.\" Such a response only intensifies the conflict. A believer preserves his dignity and does not answer one sin with another."
+    },
+    {
+      "id": "conflict_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"The most important thing is to win the argument.\" The goal of a Muslim is not to defeat another person. The goal is to achieve justice and preserve brotherhood."
+    },
+    {
+      "id": "conflict_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"When I'm angry, I can say whatever I think.\" Words spoken in anger often become a source of deep regret. It is better to calm down before speaking."
+    },
+    {
+      "id": "conflict_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"If I am the first to seek reconciliation, people will think I am weak.\" On the contrary, it is the strong person who takes the first step toward peace. Doing so requires far more courage than continuing hostility."
+    },
+    {
+      "id": "conflict_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "conflict_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Can I control myself during conflict?",
+        "Do I raise my voice during arguments?",
+        "Do I say things that I later regret?",
+        "Am I trying to solve the problem or simply win the argument?",
+        "Am I willing to take the first step toward reconciliation for the sake of Allah?"
+      ]
+    },
+    {
+      "id": "conflict_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "conflict_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "If a conflict arises, pause before responding and ask yourself: \"Will my words help solve this problem, or will they only make it worse?\"",
+        "At least once this week, consciously choose not to respond harshly, even if the other person behaves improperly.",
+        "Every evening, record in the app one situation in which you remained calm, avoided an unnecessary argument, or took a step toward reconciliation."
+      ]
+    },
+    {
+      "id": "conflict_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "conflict_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Proper behavior during conflict means remaining calm, just, and maintaining good character even in difficult situations.",
+        "Islam does not allow anger to lead a person to injustice, insults, or violating the rights of others.",
+        "True strength is shown through self-control, not by shouting louder or humiliating another person.",
+        "A believer seeks not victory at any cost but a just solution and the preservation of brotherhood.",
+        "The Messenger of Allah ﷺ set the greatest example of patience, self-control, and reconciliation, even with those who harmed him.",
+        "The more a person, for the sake of Allah, learns to control anger, uphold justice, choose kind words, and strive for peace, the stronger his character becomes, the greater the trust people place in him, and the closer he comes to the mercy and pleasure of his Lord."
+      ]
+    }
+  ]
+}

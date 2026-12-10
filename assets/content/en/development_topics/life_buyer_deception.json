@@ -1,0 +1,477 @@
+{
+  "lessonId": "topic_life_buyer_deception",
+  "title": "Deceiving Customers",
+  "subtitle": "Sometimes people think that the main thing is to complete the transaction and receive payment. In doing so, they underestimate the importance of honesty when describing a product or service.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_buyer_deception_1",
+      "type": "section",
+      "title": "Deceiving Customers"
+    },
+    {
+      "id": "life_buyer_deception_2",
+      "type": "mainText",
+      "text": "Trade is one of the ordinary aspects of human life. Every day, people buy and sell goods, order services, enter into transactions, and trust one another’s words. Therefore, honesty in the relationship between seller and buyer is not merely a matter of business reputation, but also part of one’s responsibility before Allah."
+    },
+    {
+      "id": "life_buyer_deception_3",
+      "type": "mainText",
+      "text": "The problem arises when a seller seeks profit at any cost. They may knowingly conceal significant defects in a product, provide false information, exaggerate its quality, origin, or features, use misleading advertising, or withhold information that could influence the buyer’s decision."
+    },
+    {
+      "id": "life_buyer_deception_4",
+      "type": "mainText",
+      "text": "At the same time, it is important to distinguish between deliberate deception, concealing important information, and an unintentional mistake."
+    },
+    {
+      "id": "life_buyer_deception_5",
+      "type": "mainText",
+      "text": "Deliberate deception means knowingly communicating falsehood or creating a false impression for personal gain."
+    },
+    {
+      "id": "life_buyer_deception_6",
+      "type": "mainText",
+      "text": "Concealing important information means intentionally withholding circumstances known to the seller that significantly affect the value, safety, quality, or suitability of a product or service."
+    },
+    {
+      "id": "life_buyer_deception_7",
+      "type": "mainText",
+      "text": "An unintentional mistake is different in that a person does not know about the defect, sincerely makes an error in describing the product, or makes a mistake without intending to deceive. If the mistake is discovered, a Muslim should disclose it honestly and correct it where possible."
+    },
+    {
+      "id": "life_buyer_deception_8",
+      "type": "section",
+      "title": "Why It Is Important to Study This Topic"
+    },
+    {
+      "id": "life_buyer_deception_9",
+      "type": "introduction",
+      "text": "Sometimes people think that the main thing is to complete the transaction and receive payment. In doing so, they underestimate the importance of honesty when describing a product or service."
+    },
+    {
+      "id": "life_buyer_deception_10",
+      "type": "introduction",
+      "text": "Another mistake is to think that if the buyer did not personally ask about defects, there is no need to disclose them. However, silence can also become a cause of injustice when information is being concealed that could change the buyer’s decision."
+    },
+    {
+      "id": "life_buyer_deception_11",
+      "type": "introduction",
+      "text": "Such an attitude destroys trust between people, causes financial harm, and makes one’s earnings doubtful. The solution is to build trade upon truthfulness, openness, and respect for the rights of both parties."
+    },
+    {
+      "id": "life_buyer_deception_12",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "life_buyer_deception_13",
+      "type": "mainText",
+      "text": "Honest trade requires several interconnected qualities."
+    },
+    {
+      "id": "life_buyer_deception_14",
+      "type": "mainText",
+      "text": "The seller must describe the product or service truthfully and must not attribute to it qualities that it does not possess."
+    },
+    {
+      "id": "life_buyer_deception_15",
+      "type": "mainText",
+      "text": "If the seller knows of a significant defect, they must not conceal it from the buyer."
+    },
+    {
+      "id": "life_buyer_deception_16",
+      "type": "mainText",
+      "text": "If the seller does not know about a hidden defect and only learns of it later, they do not become a deceiver merely because they were unaware of it. However, once the problem is discovered, they must act honestly to the extent permitted by the circumstances, the contract, and the lawful rights of the parties."
+    },
+    {
+      "id": "life_buyer_deception_17",
+      "type": "mainText",
+      "text": "The buyer must also act honestly: they should not make false claims, conceal their own breach of the transaction’s terms, or attempt to gain unlawfully at the seller’s expense."
+    },
+    {
+      "id": "life_buyer_deception_18",
+      "type": "mainText",
+      "text": "Honesty does not mean that the seller must disclose every insignificant detail. However, anything that reasonably affects the buyer’s decision, safety, quality, price, or the intended use of the product must not be knowingly concealed."
+    },
+    {
+      "id": "life_buyer_deception_19",
+      "type": "section",
+      "title": "What the Qur’an Says"
+    },
+    {
+      "id": "life_buyer_deception_20",
+      "type": "quranEvidence",
+      "text": "Allah said:\n“Do not consume one another’s wealth unlawfully, but only through trade by mutual consent.”\nSurah An-Nisa, 4:29.",
+      "_closed": true
+    },
+    {
+      "id": "life_buyer_deception_21",
+      "type": "mainText",
+      "text": "This verse reminds us that people’s wealth becomes lawful only through a fair and voluntary transaction. Deception and the concealment of significant information contradict genuine mutual consent."
+    },
+    {
+      "id": "life_buyer_deception_22",
+      "type": "quranEvidence",
+      "text": "Allah also said:\n“And do not diminish for people what belongs to them, and do not spread corruption on the earth.”\nSurah Al-A‘raf, 7:85.",
+      "_closed": true
+    },
+    {
+      "id": "life_buyer_deception_23",
+      "type": "mainText",
+      "text": "This verse forbids unjustly diminishing people’s rights. The prohibition concerns not only the weight and quantity of goods, but also every means of depriving a person of what they are entitled to when entering into a transaction."
+    },
+    {
+      "id": "life_buyer_deception_24",
+      "type": "quranEvidence",
+      "text": "Allah also said:\n“Woe to those who give less than due, who, when they take a measure from people, take in full, but when they measure or weigh for them, give them less.”\nSurah Al-Mutaffifin, 83:1–3.",
+      "_closed": true
+    },
+    {
+      "id": "life_buyer_deception_25",
+      "type": "mainText",
+      "text": "These verses condemn double standards: demanding that one’s own rights be fulfilled in full while diminishing the rights of others."
+    },
+    {
+      "id": "life_buyer_deception_26",
+      "type": "section",
+      "title": "What the Authentic Sunnah Says"
+    },
+    {
+      "id": "life_buyer_deception_27",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ said:\n“Whoever deceives us is not one of us.”\nSahih Muslim (101).",
+      "_closed": true
+    },
+    {
+      "id": "life_buyer_deception_28",
+      "type": "mainText",
+      "text": "This hadith forbids every form of deliberate deception in trade, whether it concerns the quality of the product, its origin, quantity, condition, or any other significant characteristic."
+    },
+    {
+      "id": "life_buyer_deception_29",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ also passed by a seller of grain, placed his hand inside the pile, and found moisture. He asked:\n“What is this, owner of the grain?”\nThe man replied:\n“It was made wet by the rain, O Messenger of Allah.”\nHe then said:\n“Why did you not place it on top so that people could see it? Whoever deceives us is not one of us.”\nSahih Muslim (102).",
+      "_closed": true
+    },
+    {
+      "id": "life_buyer_deception_30",
+      "type": "mainText",
+      "text": "This hadith shows that concealing a known defect in a product is one form of deception."
+    },
+    {
+      "id": "life_buyer_deception_31",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ also said:\n“If the seller and the buyer are truthful and clarify everything, their transaction will be blessed. But if they conceal and lie, the blessing of their transaction will be erased.”\nSahih al-Bukhari (2079); Sahih Muslim (1532).",
+      "_closed": true
+    },
+    {
+      "id": "life_buyer_deception_32",
+      "type": "mainText",
+      "text": "This hadith connects blessing in trade with truthfulness and openness. Honesty strengthens trust between people, whereas lying and concealing important circumstances deprive a transaction of barakah."
+    },
+    {
+      "id": "life_buyer_deception_33",
+      "type": "mainText",
+      "text": "When complex questions arise concerning the assessment of significant product defects, warranty obligations, returns, consumer protection, commercial contracts, or legislation, one should consult a trustworthy knowledgeable scholar and an appropriately qualified specialist."
+    },
+    {
+      "id": "life_buyer_deception_34",
+      "type": "section",
+      "title": "How the Companions Understood This"
+    },
+    {
+      "id": "life_buyer_deception_35",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood that honesty in trade is part of taqwa, and that people’s wealth must not be acquired through deception or the concealment of truth."
+    },
+    {
+      "id": "life_buyer_deception_36",
+      "type": "mainText",
+      "text": "Hakim ibn Hizam رضي الله عنه reported that the Messenger of Allah ﷺ said:"
+    },
+    {
+      "id": "life_buyer_deception_37",
+      "type": "mainText",
+      "text": "“If the seller and the buyer are truthful and clarify everything, their transaction will be blessed. But if they conceal and lie, the blessing of their transaction will be erased.”"
+    },
+    {
+      "id": "life_buyer_deception_38",
+      "type": "mainText",
+      "text": "Sahih al-Bukhari (2079); Sahih Muslim (1532)."
+    },
+    {
+      "id": "life_buyer_deception_39",
+      "type": "mainText",
+      "text": "The Companions understood that truthfulness and openness are causes of barakah in trade, while lying and concealing known defects deprive a transaction of blessing."
+    },
+    {
+      "id": "life_buyer_deception_40",
+      "type": "mainText",
+      "text": "Abu Hurayrah رضي الله عنه also reported that when the Messenger of Allah ﷺ found damp grain concealed inside a pile, he said:"
+    },
+    {
+      "id": "life_buyer_deception_41",
+      "type": "mainText",
+      "text": "“Why did you not place it on top so that people could see it? Whoever deceives us is not one of us.”"
+    },
+    {
+      "id": "life_buyer_deception_42",
+      "type": "mainText",
+      "text": "Sahih Muslim (102)."
+    },
+    {
+      "id": "life_buyer_deception_43",
+      "type": "mainText",
+      "text": "This hadith shows that the buyer has the right to know about a significant defect in the product, and the seller must not deliberately create a false impression of its quality."
+    },
+    {
+      "id": "life_buyer_deception_44",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "life_buyer_deception_45",
+      "type": "mainText",
+      "text": "Imam an-Nawawi, commenting on the hadith, “Whoever deceives us is not one of us,” wrote that it is a stern warning against every form of deception in dealings between Muslims and indicates the prohibition of fraud, concealing defects, and other means of misleading people. See: Sharh Sahih Muslim, commentary on hadiths no. 101–102."
+    },
+    {
+      "id": "life_buyer_deception_46",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani, explaining the hadith about the truthfulness of the seller and buyer, stated that the blessing of a transaction is connected to honesty and the disclosure of known circumstances that affect the transaction. See: Fath al-Bari, commentary on hadith no. 2079."
+    },
+    {
+      "id": "life_buyer_deception_47",
+      "type": "mainText",
+      "text": "It follows from this that Islam prohibits not only direct lying, but also the deliberate concealment of important information that could influence the other party’s decision. At the same time, an unintentional mistake does not by itself make a person a deceiver if they genuinely did not know about it and act honestly after discovering it."
+    },
+    {
+      "id": "life_buyer_deception_48",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "life_buyer_deception_49",
+      "type": "mainText",
+      "text": "Imagine two sellers."
+    },
+    {
+      "id": "life_buyer_deception_50",
+      "type": "mainText",
+      "text": "Both are selling the same product at the same price."
+    },
+    {
+      "id": "life_buyer_deception_51",
+      "type": "mainText",
+      "text": "The first knows about a hidden defect but deliberately remains silent, hoping that the buyer will not notice anything."
+    },
+    {
+      "id": "life_buyer_deception_52",
+      "type": "mainText",
+      "text": "The second is also selling the product, but honestly discloses everything they know. If they later learn of a problem they did not know about before, they do not try to conceal it, but instead strive to act fairly."
+    },
+    {
+      "id": "life_buyer_deception_53",
+      "type": "mainText",
+      "text": "From the outside, both transactions may appear identical."
+    },
+    {
+      "id": "life_buyer_deception_54",
+      "type": "mainText",
+      "text": "However, before Allah, there is an enormous difference between them."
+    },
+    {
+      "id": "life_buyer_deception_55",
+      "type": "mainText",
+      "text": "In the first case, there is deliberate deception or the concealment of important information."
+    },
+    {
+      "id": "life_buyer_deception_56",
+      "type": "mainText",
+      "text": "In the second case, the person strives to preserve honesty even when the mistake is discovered later."
+    },
+    {
+      "id": "life_buyer_deception_57",
+      "type": "mainText",
+      "text": "Therefore, Islam evaluates not only the act of selling itself, but also truthfulness, intention, and one’s attitude toward the rights of another person."
+    },
+    {
+      "id": "life_buyer_deception_58",
+      "type": "section",
+      "title": "Real-Life Examples"
+    },
+    {
+      "id": "life_buyer_deception_59",
+      "type": "mainText",
+      "text": "A car seller informs the buyer that the vehicle was previously involved in a serious accident, if this is known to them."
+    },
+    {
+      "id": "life_buyer_deception_60",
+      "type": "mainText",
+      "text": "A seller of household appliances honestly warns that an item has been repaired or has an external defect that affects its price."
+    },
+    {
+      "id": "life_buyer_deception_61",
+      "type": "mainText",
+      "text": "An online store uses genuine photographs of the product and does not publish a description that misleads customers."
+    },
+    {
+      "id": "life_buyer_deception_62",
+      "type": "mainText",
+      "text": "A service provider informs the client in advance about known limitations, possible risks, and the expected result, without promising what cannot be guaranteed beforehand."
+    },
+    {
+      "id": "life_buyer_deception_63",
+      "type": "mainText",
+      "text": "After the sale, the seller learns of a hidden manufacturing defect that they did not previously know about. They do not conceal the new information, but try to resolve the matter honestly and fairly within the limits of the contract and the lawful rights of the parties."
+    },
+    {
+      "id": "life_buyer_deception_64",
+      "type": "mainText",
+      "text": "The buyer also acts honestly: they do not claim defects that do not exist, demand an unjustified refund, or try to exploit the seller’s mistake for personal gain."
+    },
+    {
+      "id": "life_buyer_deception_65",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "life_buyer_deception_66",
+      "type": "commonMistake",
+      "text": "Believing that if the buyer did not ask, there is no need to disclose the defect."
+    },
+    {
+      "id": "life_buyer_deception_67",
+      "type": "commonMistake",
+      "text": "Exaggerating the quality, origin, or features of the product."
+    },
+    {
+      "id": "life_buyer_deception_68",
+      "type": "commonMistake",
+      "text": "Using ambiguous wording to create a false impression."
+    },
+    {
+      "id": "life_buyer_deception_69",
+      "type": "commonMistake",
+      "text": "Justifying lying by the desire to increase profit."
+    },
+    {
+      "id": "life_buyer_deception_70",
+      "type": "commonMistake",
+      "text": "Confusing an unintentional mistake with deliberate deception."
+    },
+    {
+      "id": "life_buyer_deception_71",
+      "type": "commonMistake",
+      "text": "Placing all responsibility solely on the buyer."
+    },
+    {
+      "id": "life_buyer_deception_72",
+      "type": "commonMistake",
+      "text": "Giving categorical religious or legal judgments on complex commercial disputes without sufficient knowledge."
+    },
+    {
+      "id": "life_buyer_deception_73",
+      "type": "section",
+      "title": "Check Yourself"
+    },
+    {
+      "id": "life_buyer_deception_74",
+      "type": "questions",
+      "title": "Check Yourself",
+      "text": "Reflect on the following questions.",
+      "items": [
+        "Do I disclose to the buyer everything that could reasonably influence their decision?",
+        "Am I concealing any significant defects in the product or service that are known to me?",
+        "Do I exaggerate the quality of the product in order to gain more profit?"
+      ]
+    },
+    {
+      "id": "life_buyer_deception_75",
+      "type": "section",
+      "title": "If I make a mistake, am I prepared to admit it honestly and correct the situation?"
+    },
+    {
+      "id": "life_buyer_deception_76",
+      "type": "mainText",
+      "text": "Am I taking advantage of the other party’s lack of knowledge?"
+    },
+    {
+      "id": "life_buyer_deception_77",
+      "type": "mainText",
+      "text": "Do I strive to be equally honest both when it benefits me and when it requires additional expense?"
+    },
+    {
+      "id": "life_buyer_deception_78",
+      "type": "mainText",
+      "text": "Do I consult knowledgeable people when I face complex questions involving trade, contracts, or legislation?"
+    },
+    {
+      "id": "life_buyer_deception_79",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "life_buyer_deception_80",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "During this week, try to carry out the following actions.",
+      "items": [
+        "Before every transaction, ask yourself whether you have disclosed all significant information that could influence the buyer’s decision.",
+        "Review the descriptions of your products or services and make sure they do not mislead people.",
+        "If you discover an error in the description, price, or features of a product, try to correct it as quickly as possible.",
+        "Do not promise the buyer anything that you cannot reliably guarantee.",
+        "At the end of each working day, ask yourself: “Was there at least one situation today in which I could have shown greater honesty and openness?”",
+        "Ask Allah to grant you truthfulness, barakah in trade, and protection from acting unjustly toward people."
+      ]
+    },
+    {
+      "id": "life_buyer_deception_81",
+      "type": "section",
+      "title": "Brief Conclusion"
+    },
+    {
+      "id": "life_buyer_deception_82",
+      "type": "summary",
+      "title": "Brief Conclusion",
+      "text": "Remember:",
+      "items": [
+        "Deliberate deception is forbidden, regardless of its form.",
+        "The deliberate concealment of significant information also contradicts Islamic business ethics.",
+        "An unintentional mistake is different from deliberate deception, but once it is discovered, a Muslim must act honestly.",
+        "Truthfulness and openness are causes of barakah in trade.",
+        "An honest transaction protects the rights of both the seller and the buyer.",
+        "People’s trust is built not only on the quality of the product, but also on the honesty of the seller.",
+        "Complex questions involving warranty obligations, product returns, commercial contracts, consumer protection, legislation, and property disputes require consultation with a trustworthy knowledgeable scholar and an appropriately qualified specialist."
+      ]
+    }
+  ]
+}

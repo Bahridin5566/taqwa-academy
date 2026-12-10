@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_fajr",
+  "title": "Намози Бомдод",
+  "subtitle": "Бомдод рӯзро бо ибодати фарз оғоз мекунад ва аз субҳи содиқ то баромадани офтоб аст. Аллоҳ қироати субҳро махсус ёд кард (Ал-Исро, 17:78).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_fajr_1",
+      "type": "introduction",
+      "text": "Бомдод рӯзро бо ибодати фарз оғоз мекунад ва аз субҳи содиқ то баромадани офтоб аст. Аллоҳ қироати субҳро махсус ёд кард (Ал-Исро, 17:78)."
+    },
+    {
+      "id": "worship_fajr_2",
+      "type": "hadithEvidence",
+      "text": "Расули Худо ﷺ аз фазилати Бомдод ва Аср хабар доданд (Саҳеҳ Бухорӣ, №574; Саҳеҳ Муслим, №635) ва ду ракаати суннати пеш аз Бомдодро аз дунё беҳтар номиданд (Саҳеҳ Муслим, №725)."
+    },
+    {
+      "id": "worship_fajr_3",
+      "type": "mainText",
+      "text": "Бомдод аз шаб ҳифз мешавад: Хуфтани саривақтӣ, кам кардани экран, бедоркунанда ва хоби кофӣ. Вақти субҳи содиқ, суннат ва қазо бояд ҳанафӣ ва маҳаллӣ санҷида шавад."
+    }
+  ]
+}

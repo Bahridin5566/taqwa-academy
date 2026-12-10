@@ -1,0 +1,595 @@
+{
+  "lessonId": "topic_character_others_rights",
+  "title": "Boshqalarning huquqlariga rioya qilish",
+  "subtitle": "Boshqalarning huquqlariga rioya qilish — hayot, mol-mulk, sha'n, qadr-qimmat, va'dalar, shartnomalar va boshqa odamlarning barcha qonuniy huquqlarini hurmat qilish, har qanday zulmdan qochish va Allohning roziligi uchun adolatga intilishdir.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Nisa 4:58; Al-Ma'idah 5:1; Al-Baqarah 2:188",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Muslim 2581; Al-Bukhari 10; Muslim 40",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; al-Ghazali",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "others_rights_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "others_rights_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "others_rights_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam faqat o‘z huquqlari haqida o‘ylaydi."
+    },
+    {
+      "id": "others_rights_why_3",
+      "type": "introduction",
+      "text": "U va'dalarini osonlik bilan buzadi, boshqalarning mulkidan ruxsatsiz foydalanadi, qarzlarini kechiktiradi, savdoda aldashi yoki o‘z foydasi uchun boshqalarning zaifligidan foydalanishi mumkin."
+    },
+    {
+      "id": "others_rights_why_4",
+      "type": "introduction",
+      "text": "Shu bilan birga, u o‘z qilmishlarini ahamiyatsiz deb hisoblaydi."
+    },
+    {
+      "id": "others_rights_why_5",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan odamlar unga bo‘lgan ishonchini yo‘qotadilar."
+    },
+    {
+      "id": "others_rights_why_6",
+      "type": "introduction",
+      "text": "Uning atrofdagilar bilan munosabatlari buziladi, adolatsizlik esa asta-sekin uning fe'l-atvorining bir qismiga aylanadi."
+    },
+    {
+      "id": "others_rights_why_7",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham o‘z huquqlarini himoya qiladi."
+    },
+    {
+      "id": "others_rights_why_8",
+      "type": "introduction",
+      "text": "Ammo u boshqalarning huquqlarini ham doimo yodda tutadi."
+    },
+    {
+      "id": "others_rights_why_9",
+      "type": "introduction",
+      "text": "U qarzlarini o‘z vaqtida qaytaradi, va'dalariga vafo qiladi, boshqalarning mol-mulkini hurmat qiladi, kelishuvlarni buzmaydi va hech kimga zulm qilmaslikka harakat qiladi."
+    },
+    {
+      "id": "others_rights_why_10",
+      "type": "introduction",
+      "text": "Agar bilmay turib birovning haqqini buzib qo‘ysa, uni imkon qadar tezroq tiklashga va uzr so‘rashga shoshiladi."
+    },
+    {
+      "id": "others_rights_why_11",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan bunday inson halolligi va adolati bilan taniladi."
+    },
+    {
+      "id": "others_rights_why_12",
+      "type": "introduction",
+      "text": "Odamlar unga pullarini, mol-mulklarini, sirlarini va muhim ishlarini ishonib topshiradilar."
+    },
+    {
+      "id": "others_rights_why_13",
+      "type": "introduction",
+      "text": "Qaysi biri ko‘proq hurmatga loyiq?"
+    },
+    {
+      "id": "others_rights_why_14",
+      "type": "introduction",
+      "text": "Alloh qaysi biriga hayoti va ishlarida ko‘proq baraka beradi?"
+    },
+    {
+      "id": "others_rights_why_15",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "others_rights_why_16",
+      "type": "introduction",
+      "text": "Aynan boshqalarning huquqlariga rioya qilish taqvo, adolat va go‘zal Islomiy axloqning eng muhim belgilaridan biridir."
+    },
+    {
+      "id": "others_rights_why_17",
+      "type": "introduction",
+      "text": "Odamlar bir-birining huquqlariga rioya qilganida, jamiyat xavfsiz, adolatli va osoyishta bo‘ladi."
+    },
+    {
+      "id": "others_rights_why_18",
+      "type": "introduction",
+      "text": "Huquqlar buzilganda esa adovat, ishonchsizlik, zulm va adolatsizlik paydo bo‘ladi."
+    },
+    {
+      "id": "others_rights_why_19",
+      "type": "introduction",
+      "text": "Ko‘pincha nizolarning sababi huquqlarning yo‘qligi emas, balki boshqalarning huquqlarini hurmat qilmaslikdir."
+    },
+    {
+      "id": "others_rights_why_20",
+      "type": "introduction",
+      "text": "Hatto kichik bir huquqbuzarlik ham katta adolatsizlikka olib kelishi mumkin."
+    },
+    {
+      "id": "others_rights_why_21",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar odamlarni bir-birining huquqlariga rioya qilishga chaqirganlar va har qanday zulmni taqiqlaganlar."
+    },
+    {
+      "id": "others_rights_why_22",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "others_rights_why_23",
+      "type": "introduction",
+      "text": "U zot payg‘ambarlikdan oldin ham halollik va ishonchliliklari bilan mashhur edilar."
+    },
+    {
+      "id": "others_rights_why_24",
+      "type": "introduction",
+      "text": "Odamlar o‘z mol-mulklarini ularga ishonib topshirar edilar, chunki ular hech qachon birovning haqqini buzmasliklarini yaxshi bilishardi."
+    },
+    {
+      "id": "others_rights_why_25",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni boshqalarning eng kichik haqqini ham buzishdan qo‘rqadigan qilib tarbiyalaydi, chunki u har qanday adolatsizlik uchun Alloh huzurida javob berishini biladi."
+    },
+    {
+      "id": "others_rights_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun boshqalarning huquqlariga rioya qilish har bir musulmonning burchi ekanini;",
+        "Qur'on va Sunnat insonlarning huquqlariga qanday munosabatda bo‘lishni o‘rgatishini;",
+        "kundalik hayotda eng ko‘p uchraydigan huquqbuzarliklar qaysilar ekanini;",
+        "nima uchun insonlarning huquqlari Alloh huzurida shunchalik muhim ekanini;",
+        "qanday qilib Allohning roziligi uchun boshqalarning huquqlariga rioya qilishni odat qilishni."
+      ]
+    },
+    {
+      "id": "others_rights_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "others_rights_main_1",
+      "type": "mainText",
+      "text": "Boshqalarning huquqlariga rioya qilish — bu insonning hayoti, mol-mulki, obro‘si, qadr-qimmati, va'dalari, shartnomalari va barcha qonuniy huquqlarini hurmat qilish, har qanday zulmdan saqlanish va Allohning roziligi uchun adolatga intilishdir."
+    },
+    {
+      "id": "others_rights_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "others_rights_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, Alloh sizlarga omonatlarni o‘z egalariga topshirishingizni va odamlar orasida hukm qilganingizda adolat bilan hukm qilishingizni buyuradi.\"\n\"An-Niso\" surasi, 4:58."
+    },
+    {
+      "id": "others_rights_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMo‘min o‘ziga ishonib topshirilgan har qanday omonatni egasiga qaytarishi va barcha munosabatlarda adolatli bo‘lishi shart."
+    },
+    {
+      "id": "others_rights_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey imon keltirganlar! Ahdnomalarga vafo qilinglar.\"\n\"Al-Moida\" surasi, 5:1."
+    },
+    {
+      "id": "others_rights_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAhd va shartnomalarga vafo qilish har bir musulmonning burchidir."
+    },
+    {
+      "id": "others_rights_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Bir-biringizning mol-mulklaringizni nohaq yo‘l bilan yemanglar.\"\n\"Al-Baqara\" surasi, 2:188."
+    },
+    {
+      "id": "others_rights_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nIslom boshqalarning mol-mulkini har qanday nohaq yo‘l bilan o‘zlashtirishni qat'iyan taqiqlaydi."
+    },
+    {
+      "id": "others_rights_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "others_rights_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Bankrot kim ekanini bilasizlarmi?\"\nSahobalar:\n«Bizning oramizda bankrot — puli ham, moli ham yo‘q odamdir», dedilar.\nShunda Rasululloh ﷺ dedilar:\n\"Mening ummatimning bankroti Qiyomat kuni namoz, ro‘za va zakot bilan keladi. Ammo u birini haqorat qilgan, boshqasiga tuhmat qilgan, yana birining molini nohaq yegan, boshqasining qonini to‘kkan yoki yana boshqasini urgan bo‘ladi. Shunda uning savoblari ularga beriladi. Agar savoblari tugab qolsa, ularning gunohlari unga yuklanadi, so‘ngra u Do‘zaxga tashlanadi.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №2581."
+    },
+    {
+      "id": "others_rights_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nOdamlarning huquqlari shu qadar muhimki, ularni buzish insonni ibodatlarining savobidan mahrum qilishi mumkin."
+    },
+    {
+      "id": "others_rights_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Amr رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Musulmon — boshqa musulmonlar uning tili va qo‘lidan omonda bo‘lgan kishidir.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", hadis №10.\nImom Muslim, \"Sahih\", hadis №40."
+    },
+    {
+      "id": "others_rights_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHaqiqiy musulmon odamlarga na so‘zi bilan, na amali bilan zarar yetkazadi."
+    },
+    {
+      "id": "others_rights_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "others_rights_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abu Bakr As-Siddiq رضي الله عنه aytganlar:\n\"Sizlarning orangizdagi eng zaif inson, uning haqqini olib bermagunimcha, mening nazarimda eng kuchlidir. Sizlarning orangizdagi eng kuchli inson esa, undan boshqaning haqqini olib bermagunimcha, mening nazarimda eng zaifdir.\"\nManba:\nBu Abu Bakr As-Siddiq رضي الله عنهning xalifa etib saylanganlaridan keyingi birinchi nutqlaridan bo‘lib, Islom tarixi kitoblarida keltirilgan."
+    },
+    {
+      "id": "others_rights_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nIslomda adolat insonning boyligi, mansabi yoki qudratiga qarab o‘zgarmaydi. Har bir insonning haqqi bir xil himoya qilinishi kerak."
+    },
+    {
+      "id": "others_rights_companion_2",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Xattob رضي الله عنه aytganlar:\n\"Qachondan beri siz odamlarni qul qilib oldingiz? Holbuki, onalari ularni ozod holda dunyoga keltirgan.\"\nManba:\nBu mashhur voqea Umar رضي الله عنه tomonidan adolat tiklangan paytda aytilgan bo‘lib, Islom tarixi kitoblarida rivoyat qilingan."
+    },
+    {
+      "id": "others_rights_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar odamlarning huquqlarini poymol qilishni mutlaqo qabul qilmaganlar. Hatto hokim ham boshqa insonning haqqini buzishga haqli emas."
+    },
+    {
+      "id": "others_rights_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "others_rights_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn Taymiyya رحمه الله yozganlar:"
+    },
+    {
+      "id": "others_rights_scholars_2",
+      "type": "quote",
+      "text": "\"Alloh adolatli davlatni, hatto u kofir bo‘lsa ham, qo‘llab-quvvatlaydi. Zolim davlatni esa, hatto u musulmon bo‘lsa ham, qo‘llab-quvvatlamaydi.\""
+    },
+    {
+      "id": "others_rights_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Majmu' al-Fatawa\".*"
+    },
+    {
+      "id": "others_rights_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar Alloh huzurida adolatning naqadar ulug‘ o‘ringa ega ekanini ko‘rsatadi."
+    },
+    {
+      "id": "others_rights_scholars_5",
+      "type": "mainText",
+      "text": "Imom Al-G‘azzoliy رحمه الله yozganlar:"
+    },
+    {
+      "id": "others_rights_scholars_6",
+      "type": "quote",
+      "text": "\"Odamlar o‘rtasidagi munosabatlarning asosi — ularning huquqlarini saqlash va ularga zarar yetkazishdan tiyilishdir.\""
+    },
+    {
+      "id": "others_rights_scholars_7",
+      "type": "mainText",
+      "text": "Manba: *\"Ihyo Ulum ad-Din\".*"
+    },
+    {
+      "id": "others_rights_scholars_8",
+      "type": "mainText",
+      "text": "Bu so‘zlar boshqalarning huquqlariga rioya qilish sog‘lom jamiyatning poydevori ekanini eslatadi."
+    },
+    {
+      "id": "others_rights_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "others_rights_simple_1",
+      "type": "mainText",
+      "text": "Islomda insonlarning huquqlari juda ulug‘ maqomga ega."
+    },
+    {
+      "id": "others_rights_simple_2",
+      "type": "mainText",
+      "text": "Birovning haqqini buzish katta gunohlardan hisoblanadi."
+    },
+    {
+      "id": "others_rights_simple_3",
+      "type": "mainText",
+      "text": "Hatto inson ko‘p ibodat qilsa ham, agar u odamlarga zulm qilgan bo‘lsa, uning ibodatlari boshqalarning huquqlarini buzganligi uchun javobgarlikdan qutqarmaydi."
+    },
+    {
+      "id": "others_rights_simple_4",
+      "type": "mainText",
+      "text": "Shuning uchun musulmon nafaqat o‘z huquqlarini himoya qiladi, balki o‘zi hech kimga adolatsizlik qilmasligini ham doimo nazorat qiladi."
+    },
+    {
+      "id": "others_rights_simple_5",
+      "type": "mainText",
+      "text": "Boshqalarning huquqlari hayotning deyarli barcha sohalarini qamrab oladi."
+    },
+    {
+      "id": "others_rights_simple_6",
+      "type": "mainText",
+      "text": "Bularga insonning hayoti, mol-mulki, obro‘si, yaxshi nomi, adolatli munosabat, shartnomalarga vafo qilish, qarzlarni qaytarish, va'dalarni bajarish va savdoda halol bo‘lish kiradi."
+    },
+    {
+      "id": "others_rights_simple_7",
+      "type": "mainText",
+      "text": "Boshqalarning huquqlariga rioya qilish quyidagilarni o‘z ichiga oladi:"
+    },
+    {
+      "id": "others_rights_simple_8",
+      "type": "mainText",
+      "text": "halollik;"
+    },
+    {
+      "id": "others_rights_simple_9",
+      "type": "mainText",
+      "text": "adolat;"
+    },
+    {
+      "id": "others_rights_simple_10",
+      "type": "mainText",
+      "text": "va'dalarga vafo qilish;"
+    },
+    {
+      "id": "others_rights_simple_11",
+      "type": "mainText",
+      "text": "shartnomalarni bajarish;"
+    },
+    {
+      "id": "others_rights_simple_12",
+      "type": "mainText",
+      "text": "boshqalarning mol-mulkini hurmat qilish;"
+    },
+    {
+      "id": "others_rights_simple_13",
+      "type": "mainText",
+      "text": "qarzlarni o‘z vaqtida qaytarish;"
+    },
+    {
+      "id": "others_rights_simple_14",
+      "type": "mainText",
+      "text": "odamlarning obro‘si va qadr-qimmatini hurmat qilish."
+    },
+    {
+      "id": "others_rights_simple_15",
+      "type": "mainText",
+      "text": "Huquqlarni buzish turli ko‘rinishlarda namoyon bo‘ladi:"
+    },
+    {
+      "id": "others_rights_simple_16",
+      "type": "mainText",
+      "text": "aldash;"
+    },
+    {
+      "id": "others_rights_simple_17",
+      "type": "mainText",
+      "text": "boshqalarning molini o‘zlashtirish;"
+    },
+    {
+      "id": "others_rights_simple_18",
+      "type": "mainText",
+      "text": "va'daga vafo qilmaslik;"
+    },
+    {
+      "id": "others_rights_simple_19",
+      "type": "mainText",
+      "text": "shartnomani buzish;"
+    },
+    {
+      "id": "others_rights_simple_20",
+      "type": "mainText",
+      "text": "uzrsiz qarzni kechiktirish;"
+    },
+    {
+      "id": "others_rights_simple_21",
+      "type": "mainText",
+      "text": "tuhmat qilish;"
+    },
+    {
+      "id": "others_rights_simple_22",
+      "type": "mainText",
+      "text": "zaiflarni ezish;"
+    },
+    {
+      "id": "others_rights_simple_23",
+      "type": "mainText",
+      "text": "o‘z mavqeidan nohaq foyda olish."
+    },
+    {
+      "id": "others_rights_simple_24",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "others_rights_simple_25",
+      "type": "mainText",
+      "text": "birovning haqqini buzishdan qo‘rqadi;"
+    },
+    {
+      "id": "others_rights_simple_26",
+      "type": "mainText",
+      "text": "unga ishonib topshirilgan har bir narsani egasiga qaytaradi;"
+    },
+    {
+      "id": "others_rights_simple_27",
+      "type": "mainText",
+      "text": "va'dalariga vafo qiladi;"
+    },
+    {
+      "id": "others_rights_simple_28",
+      "type": "mainText",
+      "text": "kelishuvlarga amal qiladi;"
+    },
+    {
+      "id": "others_rights_simple_29",
+      "type": "mainText",
+      "text": "odamlarga zarar yetkazmaydi;"
+    },
+    {
+      "id": "others_rights_simple_30",
+      "type": "mainText",
+      "text": "agar birovning haqqini buzgan bo‘lsa, uni imkon qadar tezroq tiklashga harakat qiladi."
+    },
+    {
+      "id": "others_rights_simple_31",
+      "type": "mainText",
+      "text": "Haqiqiy taqvo faqat Allohga ibodat qilishda emas, balki Uning bandalarining huquqlarini hurmat qilishda ham namoyon bo‘ladi."
+    },
+    {
+      "id": "others_rights_simple_32",
+      "type": "mainText",
+      "text": "Tarozini tasavvur qiling."
+    },
+    {
+      "id": "others_rights_simple_33",
+      "type": "mainText",
+      "text": "Agar uning bir pallasidan ozgina yuk olib, ikkinchi pallasiga qo‘ysangiz, muvozanat buziladi."
+    },
+    {
+      "id": "others_rights_simple_34",
+      "type": "mainText",
+      "text": "Odamlarning huquqlari ham xuddi shunday."
+    },
+    {
+      "id": "others_rights_simple_35",
+      "type": "mainText",
+      "text": "Hatto kichik bir adolatsizlik ham munosabatlardagi muvozanatni buzadi."
+    },
+    {
+      "id": "others_rights_simple_36",
+      "type": "mainText",
+      "text": "Huquqlarga rioya qilish esa ishonchni, tinchlikni va adolatni saqlab qoladi."
+    },
+    {
+      "id": "others_rights_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "others_rights_life_examples",
+      "type": "list",
+      "items": [
+        "Agar uning bir pallasidan ozgina yuk olib, ikkinchi pallasiga qo‘ysangiz, muvozanat buziladi.",
+        "Hatto kichik bir adolatsizlik ham munosabatlardagi muvozanatni buzadi.",
+        "Huquqlarga rioya qilish esa ishonchni, tinchlikni va adolatni saqlab qoladi."
+      ]
+    },
+    {
+      "id": "others_rights_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "others_rights_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Agar odam o‘z haqqini talab qilmasa, uni qaytarmasam ham bo‘ladi.\" Boshqaning haqqi egasi jim turgani uchun yo‘qolib qolmaydi. Alloh har bir zulmni biladi."
+    },
+    {
+      "id": "others_rights_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Kichik aldovning zarari yo‘q.\" Islomda boshqaning haqqi buzilgan bo‘lsa, \"kichik adolatsizlik\" degan narsa yo‘q. Har qanday aldov — aldovdir."
+    },
+    {
+      "id": "others_rights_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Agar odam boy bo‘lsa, ozgina zarar unga ta'sir qilmaydi.\" Taqiq zararning miqdoriga emas, balki huquqning buzilishiga qaratilgan. Boy inson ham kambag‘al inson kabi bir xil huquqlarga ega."
+    },
+    {
+      "id": "others_rights_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Asosiysi ko‘p ibodat qilish, qolgan mayda haqsizliklarni Alloh kechiradi.\" Alloh bilan bandaning o‘rtasidagi gunohlar chin tavba bilan kechirilishi mumkin. Ammo odamlarning haqlari egalariga qaytarilishi yoki ular tomonidan kechirilishi kerak."
+    },
+    {
+      "id": "others_rights_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "others_rights_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Menga ishonib topshirilgan narsalarni doimo egalariga qaytaramanmi?",
+        "Va'dalarim va kelishuvlarimga vafo qilamanmi?",
+        "O‘z manfaatim uchun boshqalarning huquqlarini buzmaymanmi?",
+        "Agar birovga adolatsizlik qilgan bo‘lsam, uni tuzatishga harakat qilamanmi?",
+        "Men boshqalarning huquqlarini ham o‘zimning huquqlarim kabi qadrlaymanmi?"
+      ]
+    },
+    {
+      "id": "others_rights_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "others_rights_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Zimmangizda qolgan qarz, omonat, va'da yoki bajarilmagan majburiyat bor-yo‘qligini eslang va uni imkon qadar tezroq ado etishga harakat qiling.",
+        "Kun davomida na so‘zingiz, na amalingiz bilan hech kimning haqqini buzmaslikka alohida e'tibor bering.",
+        "Har kuni kechqurun ilovaga biror insonning haqqini saqlaganingiz, va'dangizni bajarganingiz yoki adolatni tiklaganingiz haqidagi bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "others_rights_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "others_rights_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Boshqalarning huquqlariga rioya qilish — bu har bir insonning hayoti, mol-mulki, obro‘si, qadr-qimmati va barcha qonuniy huquqlarini hurmat qilishdir.",
+        "Islom har qanday zulmni, hatto u kichik bo‘lib ko‘rinsa ham, taqiqlaydi.",
+        "Mo‘min barcha munosabatlarida halol, adolatli va ishonchli bo‘lishga intiladi.",
+        "Odamlarning huquqlari Alloh huzurida shu qadar muhimki, ularni buzish insonni ibodatlarining savobidan mahrum qilishi mumkin.",
+        "Rasululloh ﷺ haqiqiy musulmon odamlarga na tili bilan, na qo‘li bilan zarar yetkazmasligini ta'kidlaganlar.",
+        "Inson Allohning roziligi uchun boshqalarning huquqlarini qanchalik ehtiyot qilsa, omonatlarni qaytarsa, va'dalariga vafo qilsa, adolatsizlikdan uzoq bo‘lsa va xatolarini tezda tuzatsa, uning imoni shunchalik poklanadi, odamlardagi ishonchi ortadi va u Allohning rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

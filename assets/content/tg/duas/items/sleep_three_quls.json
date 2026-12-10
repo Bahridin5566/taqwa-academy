@@ -1,0 +1,10 @@
+{
+  "id": "sleep_three_quls",
+  "type": "collection_reference",
+  "status": "available",
+  "related_collection_id": "three_quls",
+  "context": "before_sleep",
+  "sequence_repeat": 3,
+  "notes": "Пеш аз хоб кафи дастҳоро ба ҳам оварда, ба онҳо сабук дам карда, сураҳои «Ихлос», «Фалақ» ва «Нос»-ро хонед ва сипас қисмҳои дастраси баданро молед. Тамоми пайдарпайиро се маротиба такрор кунед.",
+  "context_source": "Ҳадиси ‘Оиша رضي الله عنها, ал-Бухорӣ"
+}

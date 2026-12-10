@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_unverified_info",
+  "title": "Tekshirilmagan ma‘lumotni tarqatish",
+  "subtitle": "Ma’lumotni ehtiyotkorlik bilan yetkazish insonlarning sha’nini himoya qiladi, ishonchni mustahkamlaydi, yolg‘on mish-mishlarni kamaytiradi va adolatni saqlashga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religio‘sReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "so‘rceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "so‘rces": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "So‘rces are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_unverified_info_1",
+      "type": "section",
+      "title": "Tekshirilmagan ma‘lumotni tarqatish"
+    },
+    {
+      "id": "life_unverified_info_2",
+      "type": "mainText",
+      "text": "Ko‘pchilik xabarni olishi bilan darhol qayta yuboradi va «har ehtimolga qarshi» boshqalarni ogohlantirish yaxshiroq, deb o‘ylaydi. Boshqalar esa manba va kontekstni tekshirmasdan turib yangiliklar, tasvirlar yoki diniy iqtiboslarni e’lon qiladilar. Ammo yolg‘on yoki buzib ko‘rsatilgan ma’lumot odamlarga zarar yetkazishi, vahima uyg‘otishi va adolatsizlikka sabab bo‘lishi mumkin. Islom har qanday ma’lumotni tarqatishdan oldin uni tekshirishni o‘rgatadi."
+    },
+    {
+      "id": "life_unverified_info_3",
+      "type": "mainText",
+      "text": "Yechim shundaki, ma’lumotning manbasi, mazmuni va kontekstini tekshirish, shubhali xabarlarni tarqatmaslik, mish-mishlarni qayta yubormaslik hamda agar xato qilingan bo‘lsa, uni tan olib, e’lonni tuzatish kerak."
+    },
+    {
+      "id": "life_unverified_info_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_unverified_info_5",
+      "type": "introduction",
+      "text": "Ma’lumotni ehtiyotkorlik bilan yetkazish insonlarning sha’nini himoya qiladi, ishonchni mustahkamlaydi, yolg‘on mish-mishlarni kamaytiradi va adolatni saqlashga yordam beradi."
+    },
+    {
+      "id": "life_unverified_info_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_unverified_info_7",
+      "type": "mainText",
+      "text": "Mo‘min ma’lumotni uning ishonchliligi va to‘g‘ri tushunilganiga ishonch hosil qilmag‘ncha tarqatmaydi."
+    },
+    {
+      "id": "life_unverified_info_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_unverified_info_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Ey iymon keltirganlar! Agar sizlarga bir fosiq xabar keltirsa, uni tekshirib ko‘ring. Aks holda bilmasdan odamlarga ozor yetkazib, keyin qilgan ishingizdan pushaymon bo‘lib qolishingiz mumkin.»\n«Al-Hujurot» surasi, 49:6.",
+      "_closed": true
+    },
+    {
+      "id": "life_unverified_info_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...O‘zing bilmagan narsaga ergashma...»\n«Al-Isro» surasi, 17:36.",
+      "_closed": true
+    },
+    {
+      "id": "life_unverified_info_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Ularga xavfsizlik yoki qo‘rquvga oid bir xabar kelsa, uni darhol tarqatadilar. Agar uni Rasulga va o‘zlaridan bo‘lgan rahbarlarga havola qilganlarida, undan to‘g‘ri xulosa chiqarishga qodir bo‘lganlar uning haqiqiy ma’nosini bilgan bo‘lur edilar.»\n«An-Niso» surasi, 4:83.",
+      "_closed": true
+    },
+    {
+      "id": "life_unverified_info_12",
+      "type": "mainText",
+      "text": "Bu oyatlar ma’lumotni tekshirishga, tasdiqlanmagan xabarlarni tarqatmaslikka va ishonchli manbalarga murojaat qilishga chaqiradi."
+    },
+    {
+      "id": "life_unverified_info_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_unverified_info_14",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Inson eshitgan hamma narsani aytaverishi uning yolg‘onchi bo‘lishi uchun kifoyadir.»\nSahih Muslim (5).",
+      "_closed": true
+    },
+    {
+      "id": "life_unverified_info_15",
+      "type": "hadithEvidence",
+      "text": "Hafsa رضي الله عنها rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Inson eshitgan hamma narsani aytaverishi uning yolg‘onchi hisoblanishi uchun kifoyadir.»\nSunan Abu Dovud (4992). Hadis sahih.",
+      "_closed": true
+    },
+    {
+      "id": "life_unverified_info_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_unverified_info_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari xabarlarni yetkazishda ehtiyotkor bo‘lganlar. Ular eshitgan narsalarini uning ishonchliligiga amin bo‘lmag‘ncha aytishga shoshilmaganlar, chunki yetkazilgan har bir so‘z uchun mas’ul ekanliklarini yaxshi tushunganlar."
+    },
+    {
+      "id": "life_unverified_info_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_unverified_info_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy eshitilgan har bir narsani aytish taqiqlangani, chunki eshitilgan gaplar orasida albatta yolg‘on yoki xato bo‘lishini tushuntirgan. Ibn Hajar al-Asqaloniy esa xabarlarni tarqatishdan oldin ularni tekshirishning muhimligini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 5-raqamli hadis sharhi; «Fath al-Bari», xabarlarni tekshirish zarurligi haqidagi hadislar sharhlari."
+    },
+    {
+      "id": "life_unverified_info_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_unverified_info_21",
+      "type": "mainText",
+      "text": "Yangilikni, tasvirni, videoni, diniy iqtibosni yoki shoshilinch xabarni qayta yuborishdan oldin uning manbasini tekshirish, kontekstini tushunish va ma’lumotning ishonchli ekaniga amin bo‘lish kerak. Agar uni tekshirishning iloji bo‘lmasa, uni tarqatmagan ma’qul. Agar noto‘g‘ri ma’lumot allaqachon e’lon qilingan bo‘lsa, uni o‘chirish yoki tuzatish hamda u sababli adashgan bo‘lishi mumkin bo‘lgan odamlarga bu haqda xabar berish lozim."
+    },
+    {
+      "id": "life_unverified_info_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_unverified_info_23",
+      "type": "mainText",
+      "text": "Inson tashvishli xabarni tekshirmasdan qayta yubormaydi. Foydalanuvchi diniy iqtibosni e’lon qilishdan oldin uning haqiqiyligini tekshiradi. Administrator ishonchli ma’lumotni olgach, noto‘g‘ri yangilikni tuzatadi. Do‘st eski tasvirni yangi voqea sifatida e’lon qilmaydi."
+    },
+    {
+      "id": "life_unverified_info_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_unverified_info_25",
+      "type": "commonMistake",
+      "text": "«Zudlik bilan hammaga yuboring» degan xabarlarni tekshirmasdan qayta yuborish."
+    },
+    {
+      "id": "life_unverified_info_26",
+      "type": "commonMistake",
+      "text": "Diniy iqtiboslarni ularning ishonchliligi tasdiqlanmasdan e’lon qilish."
+    },
+    {
+      "id": "life_unverified_info_27",
+      "type": "commonMistake",
+      "text": "Mish-mishlar, suratlar yoki yangiliklarni kontekstini tushunmasdan tarqatish."
+    },
+    {
+      "id": "life_unverified_info_28",
+      "type": "commonMistake",
+      "text": "O‘zining noto‘g‘ri e’lonini tuzatmaslik."
+    },
+    {
+      "id": "life_unverified_info_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_unverified_info_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_unverified_info_31",
+      "type": "section",
+      "title": "E’lon qilishdan oldin manba va kontekstni tekshiramanmi?"
+    },
+    {
+      "id": "life_unverified_info_32",
+      "type": "section",
+      "title": "Qayta yuborayotgan ma’lumotimning ishonchliligiga aminmanmi?"
+    },
+    {
+      "id": "life_unverified_info_33",
+      "type": "section",
+      "title": "Xato qilgan bo‘lsam, uni tan olib tuzatishga tayyormanmi?"
+    },
+    {
+      "id": "life_unverified_info_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_unverified_info_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Birorta ham shubhali xabarni tekshirmasdan qayta yubormang.",
+        "Diniy iqtiboslar va yangiliklarning manbasini tekshiring.",
+        "Agar xatongizni aniqlasangiz, e’lonni o‘chiring yoki tuzating.",
+        "Sahifalaringiz faqat ishonchli va foydali ma’lumotlarni tarqatsin."
+      ]
+    },
+    {
+      "id": "life_unverified_info_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_unverified_info_37",
+      "type": "mainText",
+      "text": "Islom har qanday ma’lumotga mas’uliyat bilan munosabatda bo‘lishni o‘rgatadi. Mo‘min manba va kontekstni tekshiradi, mish-mishlar, shubhali xabarlar, tasdiqlanmagan yangiliklar, tasvirlar va diniy iqtiboslarni tarqatmaydi. Agar xato qilgan bo‘lsa, uni tuzatadi va rostgo‘ylik hamda mas’uliyat go‘zal xulqning bir qismi ekanini unutmaydi."
+    }
+  ]
+}

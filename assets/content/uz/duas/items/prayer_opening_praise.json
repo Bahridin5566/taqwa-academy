@@ -1,0 +1,14 @@
+{
+  "id": "prayer_opening_praise",
+  "status": "available",
+  "source": "Hadis, at-Tirmiziy, № 243; yaxshi",
+  "notes": "Takbiri tahrimadan keyin va Qur’on qiroatidan oldin aytiladi. Hanafiy mazhabida bu duo namoz boshidagi sano sifatida keng qo‘llanadi.",
+  "entries": [
+    {
+      "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَى جَدُّكَ، وَلَا إِلَهَ غَيْرُكَ",
+      "transliteration": "Subhanaka Allahumma wa bihamdika, wa tabarakasmuka, wa ta‘ala jadduka, wa la ilaha ghayruk.",
+      "translation": "Ey Alloh, Sen barcha nuqsonlardan poksan va hamd Sengadir. Isming barakali, ulug‘liging yuksakdir va Sendan boshqa ibodatga loyiq zot yo‘q."
+    }
+  ],
+  "repeat": 1
+}

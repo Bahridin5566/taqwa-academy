@@ -1,0 +1,579 @@
+{
+  "lessonId": "topic_faith_love_fear_hope",
+  "title": "Allohga muhabbat, qo‘rquv va umid",
+  "subtitle": "Qalbga sig'inish bir tuyg'u ustiga qurilgan emas. Muhabbat bizni Allohning rizoligini izlashga undaydi, qo‘rquv bizni gunoh va g‘aflatdan saqlaydi, umid esa rahmatdan noumid bo‘lishimizga yo‘l qo‘ymaydi. Sog'lom muvozanat har daqiqada teng hissiy kuch degani emas; demak, hech qanday tuyg'u iymonning boshqa asoslarini buzmaydi.",
+  "metadata": {
+    "authoringStatus": "machine_translated_draft",
+    "contentReviewStatus": "pending",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "pending_full_native_review",
+    "sourceVerificationStatus": "pending",
+    "version": "2.0.0-draft",
+    "lastUpdated": "2026-08-22",
+    "publicationStatus": "not_connected"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:165; Ali 'Imran 3:31; Al-A'raf 7:56; Al-Hijr 15:49-50; Al-Anbiya 21:90; Az-Zumar 39:53",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari and Sahih Muslim",
+      "reference": "Sahih al-Bukhari 5999; Sahih Muslim 2752, 2754, 2755, 2877",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Classical Qur’an and hadith commentary",
+      "reference": "Exact Arabic wording, translation, context, and edition references require qualified religious review before publication",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "mentalHealth",
+      "title": "Professional mental-health review",
+      "reference": "Required for passages on anxiety, depression, intrusive thoughts, panic, and self-harm risk",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_love_fear_hope_001",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o'rganish muhim?"
+    },
+    {
+      "id": "faith_love_fear_hope_002",
+      "type": "introduction",
+      "text": "Qalbga sig'inish bir tajribaga asoslanmaydi. Allohga bo‘lgan muhabbat insonni Uning rizoligiga yo‘naltiradi, qo‘rquv uni gunoh, beparvolik va nohaqlikdan saqlaydi, umid uni tavbaga, yaxshi amallarni davom ettirishga va rahmatdan noumid bo‘lmaslikka undaydi. Bu holatlar dekorativ so'zlar emas: ular tanlovga, ibodatga, sinovga munosabatga va xatodan qaytish qobiliyatiga ta'sir qiladi."
+    },
+    {
+      "id": "faith_love_fear_hope_003",
+      "type": "introduction",
+      "text": "Muvozanatning buzilishi turli ruhiy xavflarni keltirib chiqaradi. Faqat sevgi haqida gapirish ba'zan itoatkorlik va chegaralar muhim emas degan bayonotga aylanadi. Umidsiz qo'rquv umidsizlikka olib kelishi va tavba qilishdan bosh tortishi mumkin. Agar inson ataylab gunoh qilishda davom etsa, lekin o'zi uchun xavfsizlik hissi talab qilsa, qo'rquv va harakatsiz umid o'zini aldashga aylanishi mumkin."
+    },
+    {
+      "id": "faith_love_fear_hope_004",
+      "type": "introduction",
+      "text": "To'g'ri muvozanat odamning har daqiqada teng hissiy intensivlikda uchta tuyg'uni his qilishini anglatmaydi. Davlat farovonlik, gunoh, tavba, kasallik va o'lim yaqinlashganda o'zgaradi. E'tiqod o'zgarishsiz qoladi: Alloh eng oliy sevgiga loyiqdir; Uning jazosidan qo'rqish kerak; Uning rahm-shafqatini erishib bo'lmaydigan deb hisoblash mumkin emas; Allohning va'dasi va va'dasi haqdir."
+    },
+    {
+      "id": "faith_love_fear_hope_005",
+      "type": "introduction",
+      "text": "Qalbga sig'inishni kasallik belgilaridan farqlash muhimdir. Obsesif qo'rquv, vahima hujumlari, ruhiy tushkunlik yoki hissiy befarqlik imonning kuchini avtomatik ravishda o'lchamaydi. Ma'naviy amaliyot insonni qo'llab-quvvatlaydi, ammo tashxis va davolash o'rnini bosmaydi. Bemorni zaif umid haqida so'zlar bilan sharmanda qilmaslik yoki tashvish buzilishini Xudodan qo'rqishning alohida darajasi deb e'lon qilmaslik kerak."
+    },
+    {
+      "id": "faith_love_fear_hope_006",
+      "type": "lessonObjective",
+      "title": "Mavzuni o'rganganingizdan so'ng, siz:",
+      "items": [
+        "qalbga sig'inishda sevgi, qo'rquv va umidning o'rnini tushuntirish;",
+        "Xudodan qo'rqishni halokatli tashvish va umidsizlikdan farqlash;",
+        "rahm-shafqat umidini beparvo o'zini aldashdan farqlash;",
+        "Allohga bo'lgan muhabbatni ergashish, shukr qilish va gunohni tark etish bilan bog'lash;",
+        "gunoh, sinov, muvaffaqiyat va hissiy tanazzulga munosib javob berish;",
+        "Olim va ruhiy salomatlik bo'yicha mutaxassis kerak bo'lgan vaziyatlarni tan oling."
+      ]
+    },
+    {
+      "id": "faith_love_fear_hope_007",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_love_fear_hope_008",
+      "type": "mainText",
+      "text": "Ibodatning o‘zagi ishqdir: mo‘min o‘z Parvardigorining marhamati va komilliklarini tan oladi, sevgan narsasini yaxshi ko‘radi va muboh amallar orqali Unga yaqinlashishga intiladi. Qo'rquv yo'lni haddan tashqari ishonch va chegara buzilishidan himoya qiladi. Umid zaiflik ortidan borishga kuch beradi va xatoning yakuniy tanaffusga olib kelishiga yo'l qo'ymaydi."
+    },
+    {
+      "id": "faith_love_fear_hope_009",
+      "type": "mainText",
+      "text": "Bu davlatlar bir-birini qo'llab-quvvatlaydi. Qo'rquvsiz sevgi mas'uliyatsiz bayonot bo'lishi mumkin. Sevgisiz qo'rquv jazoni sovuq kutishga aylanadi va ibodat tushunchasini buzadi. Sevgisiz umid yaqinlikka intilmaydi, lekin qo'rquvsiz u sabr-toqatdan chekinishni to'xtatadi. Sog'lom qalb sevadi, qo'rqadi va umid qiladi, yolg'iz Allohga yuzlanadi."
+    },
+    {
+      "id": "faith_love_fear_hope_010",
+      "type": "mainText",
+      "text": "Mevalar tuyg'u hajmidan ko'ra muhimroqdir. Sevgi ergashish va minnatdorchilik bilan tasdiqlanadi; qo'rquv - taqiqlangan va qaytarilgan huquqlarni tark etish; umid - tavba, duo va yaxshi amallar orqali. Kuchli his-tuyg'u kelishi va ketishi mumkin, majburiyatni davom ettirish uchun samimiy qaror esa yurakning barqaror yo'nalishini ko'rsatadi."
+    },
+    {
+      "id": "faith_love_fear_hope_011",
+      "type": "section",
+      "title": "Allohga muhabbat"
+    },
+    {
+      "id": "faith_love_fear_hope_012",
+      "type": "mainText",
+      "title": "Sevgi nimani anglatadi",
+      "text": "Allohga bo'lgan muhabbat Uning kamolini tan olish, oshkora va yashirin rahm-shafqatlariga shukr qilish, Uning rizoligiga intilish va toatni qasddan buzishdan afzal ko'rishni o'z ichiga oladi. U maxluqotga bo'lgan muhabbatga o'xshamaydi va Allohni inson ehtiyojlari nuqtai nazaridan tasvirlamaydi. Gap Yaratganning ulug‘ligiga yarashib, qalbga sig‘inish haqida ketyapmiz."
+    },
+    {
+      "id": "faith_love_fear_hope_013",
+      "type": "mainText",
+      "title": "Bilim sevgini kuchaytiradi",
+      "text": "Alloh taoloning ism va sifatlarini Qur’on va sahih sunnatdan o'rganish, ne'matlar haqida fikr yuritish va hayotida hidoyatni payqash orqali muhabbatni mustahkamlaydi. Allohning qiyofasini faqat his-tuyg'ular, orzular yoki tasdiqlanmagan hikoyalar asosida qura olmaysiz. Bilim sevgini xayoldan himoya qiladi."
+    },
+    {
+      "id": "faith_love_fear_hope_014",
+      "type": "mainText",
+      "title": "Quyidagi yo'nalish ko'rsatiladi",
+      "text": "Sevgi xatosiz ekanligi isbotlanmagan: mo'min qoqilishi mumkin. Lekin yo‘nalish itoatga qaytadimi yoki yo‘qmi, aniq me’yorni qabul qiladimi va uni Allohdan uzoqlashtiradigan narsani ortda qoldirmoqchi bo‘ladimi, shuni ko‘rish mumkin. E'lon qilingan sevgi taqiqlangan narsani ruxsat etilgan narsaga aylantirmaydi."
+    },
+    {
+      "id": "faith_love_fear_hope_015",
+      "type": "mainText",
+      "title": "Sevgi va minnatdorchilik",
+      "text": "Mo‘min yaxshilikni payqab, qalb, til va in’omdan to‘g‘ri foydalanish bilan shukr qiladi. Salomatlik, mulk, qobiliyat va ta'sir shaxsiy istisno emas, balki yaxshilik vositasiga aylanadi. Minnatdorchilik sevgini chuqurlashtiradi va faqat qiyinchiliklarni ko'rish odatini kamaytiradi."
+    },
+    {
+      "id": "faith_love_fear_hope_016",
+      "type": "mainText",
+      "title": "Sevgi odamlarning huquqlarini inkor etmaydi",
+      "text": "Diniy g'ayrat turmush o'rtog'i, farzandlari, ota-onasi, xodimi yoki kreditori oldidagi majburiyatlarini bajarmaslik uchun bahona sifatida foydalanish mumkin emas. Alloh taoloning sevimli ibodati adolatni va haq-huquqlarni bajarishni o'z ichiga oladi. Qo'shimcha ish boshqa shaxsning majburiy huquqidan voz kechishiga asoslanmasligi kerak."
+    },
+    {
+      "id": "faith_love_fear_hope_017",
+      "type": "section",
+      "title": "Allohdan qo'rqish"
+    },
+    {
+      "id": "faith_love_fear_hope_018",
+      "type": "mainText",
+      "title": "To'g'ri qo'rquvning ma'nosi",
+      "text": "Alloh taolodan qo‘rqish gunoh va mas’uliyatning og‘irligini bilish bo‘lib, u kishini haromlardan saqlaydi va isloh qilishga undaydi. Uning mevasi amaldir: inson qarzini qaytaradi, zulmni to'xtatadi, istig'forni so'raydi va farzni mustahkamlaydi. Agar qo'rquv faqat falaj bo'lsa va qaytib kelish mumkin emasligiga ishontirsa, u to'g'ri yo'nalishni yo'qotgan."
+    },
+    {
+      "id": "faith_love_fear_hope_019",
+      "type": "mainText",
+      "title": "Qo'rquv va yashirin harakatlar",
+      "text": "Xudodan qo'rqish, ayniqsa, inson kuzatuvi bo'lmagan joyda yaqqol namoyon bo'ladi. Inson faqat aniqlash xavfi tufayli emas, balki Alloh ko'rayotganini bilganligi uchun aldashdan bosh tortadi. Shu bilan birga, u o'zining pokligini e'lon qilmaydi: yashirin samimiyatni ko'rsatish kerak emas."
+    },
+    {
+      "id": "faith_love_fear_hope_020",
+      "type": "mainText",
+      "title": "Qo'rquv va odamlarning huquqlari",
+      "text": "Jazodan qo'rqish shaxsiy marosimlar bilan cheklanmaydi. To'lanmagan ish haqi, kamsitish, yolg'on ayblovlar, merosni o'zlashtirish va ishonchni buzish ham tavba qilish va huquqlarni tiklashni talab qiladi. Duo molni qaytarish yoki tuhmatni tuzatish o'rnini bosa olmaydi."
+    },
+    {
+      "id": "faith_love_fear_hope_021",
+      "type": "mainText",
+      "title": "Qo'rquv umidsizlikka teng kelmaydi",
+      "text": "To'g'ri qo'rquv, \"gunoh xavfli, shuning uchun men to'xtab, orqaga qaytishim kerak\" deydi. Umidsizlik aytadi: \"Men uchun kechirim mumkin emas, shuning uchun qaytib kelishning ma'nosi yo'q\". Birinchisi tavbaga yetaklaydi, ikkinchisi Allohning rahmatidan noumid bo'lish maniga ziddir."
+    },
+    {
+      "id": "faith_love_fear_hope_022",
+      "type": "mainText",
+      "title": "Qo'rquv va psixologik holat",
+      "text": "Har bir yurak urishi yoki obsesif fikr Xudodan qo'rqmaydi. Uzoq muddatli tashvish, uyqusizlik, vahima, o'z-o'ziga zarar etkazish yoki kundalik hayotni buzish professional yordam talab qiladi. Olim diniy ma'noni tushuntiradi, malakali shifokor yoki psixolog esa salomatlik holatini baholaydi."
+    },
+    {
+      "id": "faith_love_fear_hope_023",
+      "type": "section",
+      "title": "Allohdan umid"
+    },
+    {
+      "id": "faith_love_fear_hope_024",
+      "type": "mainText",
+      "title": "Umidning ma'nosi",
+      "text": "Umid - Allohga yuzlanish, tavba qilish va ruxsat etilgan sabablarni qo'llashda rahmat va ajr kutishdir. U yashirin natijani bilishni talab qilmasdan, duo va yaxshi ishni qo'llab-quvvatlaydi. Mo'min qabul qilinishiga umid qiladi, lekin o'z ishining qabul qilinishi kafolatlanganligini e'lon qilmaydi."
+    },
+    {
+      "id": "faith_love_fear_hope_025",
+      "type": "mainText",
+      "title": "Gunohdan keyin umid",
+      "text": "Gunohdan keyin odam qaytishni kechiktirmaydi. U buzilishni to'xtatadi, pushaymon bo'ladi, kechirim so'raydi, qaytib kelmaslikni niyat qiladi va odamlarning huquqlarini tiklaydi. Umid bu qadamlarni bajarishingizga yordam beradi. Kelajakda tavba qilish va'dasi bilan gunoh qilishda davom etish joiz emas."
+    },
+    {
+      "id": "faith_love_fear_hope_026",
+      "type": "mainText",
+      "title": "Sinov paytlarida umid",
+      "text": "Kasallik, ishdan ayrilish va oiladagi tanglik Alloh taoloning tark etishiga dalolat qilmaydi. Inson umidini saqlab, yig'lashi, charchashi va yordam so'rashi mumkin. Bu duoni davolanish, ish qidirish, maslahat va qonuniy choralar bilan bog'laydi. Dardni inkor etish iymonning sharti emas."
+    },
+    {
+      "id": "faith_love_fear_hope_027",
+      "type": "mainText",
+      "title": "Umid va yaxshi ishlar",
+      "text": "Mo‘min bir amalni Alloh uchun qiladi va savob umid qiladi, lekin ixlos va sifatsizlikdan qo‘rqadi. Bu majburlashdan cheksiz qayta ishlashdan ko'ra yaxshilanishni rag'batlantiradi. Oqilona tekshirilgandan so'ng, u masalani yakunlaydi va qabul qilishni so'raydi."
+    },
+    {
+      "id": "faith_love_fear_hope_028",
+      "type": "mainText",
+      "title": "Boshqalar uchun umid",
+      "text": "Siz odamlar uchun yaxshilik va kechirimga umid qilishingiz, ular uchun duo qilishingiz va qaytishlariga yordam berishingiz mumkin. Lekin vahiy isbotisiz aniq bir shaxsga jannat yoki do'zaxni kafolatlab bo'lmaydi. Yashirin holat bo'yicha yakuniy qaror Allohga tegishlidir."
+    },
+    {
+      "id": "faith_love_fear_hope_029",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "faith_love_fear_hope_030",
+      "type": "quranEvidence",
+      "title": "Mo'minlarning eng kuchli sevgisi",
+      "text": "Alloh taolo mo‘minlar Allohni ko‘proq sevishlarini aytdi (Baqara, 165; semantik tarjima). Kontekst ibodatni sevishda boshqalarni Allohga tenglashdan ogohlantiradi. Oyat oilaga bo'lgan tabiiy muhabbatni va ruxsat etilgan narsalarni taqiqlamaydi; u boshqa mehr-muhabbatlar bo'ysunadigan Yaratganga bo'lgan muhabbatning eng oliy joyini o'rnatadi."
+    },
+    {
+      "id": "faith_love_fear_hope_031",
+      "type": "quranEvidence",
+      "title": "Rasululloh sollallohu alayhi vasallamni sevish va unga ergashish",
+      "text": "Alloh taolo Payg‘ambarimiz sollallohu alayhi vasallamga: “Agar Allohni sevsangiz, menga ergashinglar, shunda Alloh ham sizni yaxshi ko‘radi va gunohlaringizni mag‘firat qiladi” (Oli Imron, 3:31; semantik tarjimasi), deyishni buyurgan. Sevgi faqat tajriba bilan emas, balki ergashish bilan bog'liq. To'g'ri amal qilish sahih sunnatni bilishni talab qiladi va diniy yangiliklarni go'zal maqsad bilan oqlamaydi."
+    },
+    {
+      "id": "faith_love_fear_hope_032",
+      "type": "quranEvidence",
+      "title": "Payg'ambarlar duolarida umid va qo'rquv",
+      "text": "Alloh taolo payg‘ambarlarni ta’riflagan: ular xayrli ishlarga shoshilib, umid va qo‘rquv bilan, tavoze ko‘rsatgan holda Unga iltijo qildilar (Anbiyo, 90; ma’no tarjimasi). Oyat ichki holatlarni harakat bilan birlashtiradi. Umid ularni passiv qilmadi va qo'rquv duoni to'xtatmadi."
+    },
+    {
+      "id": "faith_love_fear_hope_033",
+      "type": "quranEvidence",
+      "title": "Umidsizlikni taqiqlash",
+      "text": "Alloh taolo o‘zlariga tajovuz qilgan kimsalarga tavba qiladi va ularni O‘z rahmatidan noumid bo‘lishdan qaytaradi (Zumar, 53; semantik tarjima). Oyat og‘ir gunohlardan keyin ham tavba eshigini ochadi. Bu tavba qilishdan ongli ravishda bosh tortgan taqdirda xavfsizlik va'dasi emas va odamlarning huquqlarini tiklash zarurligini inkor etmaydi."
+    },
+    {
+      "id": "faith_love_fear_hope_034",
+      "type": "quranEvidence",
+      "title": "Qo'rquv va umid bilan ibodat qiling",
+      "text": "Alloh taolo Unga qo‘rquv va umid bilan murojaat qilishni buyurdi va yaxshilik qiluvchilarga O‘z rahmatining yaqinligini e’lon qildi (A’rof, 7:56; ma’no tarjimasi). Qo'rquv va umid duoga qarshi emas: ular uni o'ziga ishongan talablardan va umidsiz sukunatdan tozalaydi."
+    },
+    {
+      "id": "faith_love_fear_hope_035",
+      "type": "quranEvidence",
+      "title": "Kechirim xabari va jazodan ogohlantirish",
+      "text": "Alloh taolo bandalarga O'zining mag'firatli, rahmli ekanligini va azobi alamli azob ekanini bildirishni buyurgan (Hijr, 15:49-50; ma'no tarjimasi). Ikki oyat dinni faqat tahdid yoki faqat va'da sifatida ko'rsatishga yo'l qo'ymaydi. Ko'rsatmaning to'liqligi birgalikda rahm-shafqat va mas'uliyatni ko'rsatadi."
+    },
+    {
+      "id": "faith_love_fear_hope_036",
+      "type": "section",
+      "title": "Sahih sunnat nima deydi"
+    },
+    {
+      "id": "faith_love_fear_hope_037",
+      "type": "hadithEvidence",
+      "title": "Allohning rahmatining kengligi",
+      "text": "Rasululloh sollallohu alayhi vasallam Olloh taolo rahmatning yuz qismini yaratganini, bir qismini maxluqotlar orasida nozil qilganini va to‘qson to‘qqiz qismini qiyomat kuni uchun saqlab qolganligini aytdilar (Sahih Muslim, № 2752; semantik tarjima). Hadis umidni mustahkamlaydi, lekin adolatsizlikda davom etishga yo'l qo'ymaydi: Payg'ambarimiz sollallohu alayhi vasallamning o'zlari umidni ogohlantirish va tavba bilan birlashtirganlar."
+    },
+    {
+      "id": "faith_love_fear_hope_038",
+      "type": "hadithEvidence",
+      "title": "Mehribonlik onaning mehridan ham ulug'roqdir",
+      "text": "Bolani topib, unga bag‘riga bosgan onani ko‘rib, Rasululloh sollallohu alayhi vasallam uni o‘tga tashlaysizmi, deb so‘radilar, so‘ngra Alloh taolo bandalariga bu ona bolaga nisbatan mehribonroq ekanini aytdilar (Sahih al-Buxoriy, 5999; Sahihi Muslim, № 2754; ma’no tarjimasi). Taqqoslash Allohni maxluqotga o'xshatmay, rahmat kengligini tushunishga yordam beradi."
+    },
+    {
+      "id": "faith_love_fear_hope_039",
+      "type": "hadithEvidence",
+      "title": "O'limdan oldin Alloh haqida yaxshi fikrda bo'lish",
+      "text": "Rasululloh sollallohu alayhi vasallam aytdilar: “Sizlardan biringiz faqat Alloh haqida yaxshi fikrda bo‘lgan holda o‘lsin” (Sahih Muslim, No 2877; semantik tarjima). Ayniqsa, o‘lim yaqinlashganda, insonga mehr va umid eslatiladi. Yaxshi fikrga ega bo'lish xatolarni inkor etishni anglatmaydi; Allohning fazli va ixlos bilan qaytish haqidagi bilimga tayanadi."
+    },
+    {
+      "id": "faith_love_fear_hope_040",
+      "type": "hadithEvidence",
+      "title": "Jazo va rahm-shafqatni bilish",
+      "text": "Rasululloh sollallohu alayhi vasallam aytdilar: «Agar mo'min Allohning azobini to'liq bilsa, hech kim jannatga kirishiga kafolat bo'lmas edi. Agar kofir Allohning rahmatini to‘liq bilsa, hech kim jannatdan umidini uzmasdi (Sahih Muslim, No 2755; semantik tarjima). Hadis ikki haddan tashqari narsani yo'q qiladi - o'ziga ishongan xavfsizlik va mutlaq umidsizlik."
+    },
+    {
+      "id": "faith_love_fear_hope_041",
+      "type": "section",
+      "title": "Olimlar qanday tushuntirganlar"
+    },
+    {
+      "id": "faith_love_fear_hope_042",
+      "type": "mainText",
+      "text": "Ulamolar ishq, qo‘rquv va umidni qalbning buyuk ishlari deb ta’riflaganlar, ularsiz ibodat to‘liq bo‘lmaydi. Nashr qilish uchun asosiy manbalar bilan aniq matnni tekshirish kerak; shuning uchun dars sahifasiz yoki nashrisiz kimgadir chiroyli so'zma-so'z iqtibos keltirishdan ko'ra, umumiy qabul qilingan ma'noni bildiradi."
+    },
+    {
+      "id": "faith_love_fear_hope_043",
+      "type": "mainText",
+      "text": "Rahmat haqidagi hadislarni sharhlovchilar, ayniqsa, tavba qilib, o‘limga yaqinlashganda, ular Allohga umid va to‘g‘ri fikr bildirishga undashini tushuntiradilar. Shu bilan birga, boshqa matnlar sizni kafolatlangan xavfsizlikni his qilishdan saqlaydi. Olimning usuli - faqat odamning hozirgi kayfiyatiga mos keladigan narsalarni tanlash emas, balki dalillarni birlashtirish."
+    },
+    {
+      "id": "faith_love_fear_hope_044",
+      "type": "mainText",
+      "text": "Obsesif qo'rquv masalalarida olim diniy tushuntirish va tibbiy tashxisni farqlashi kerak. Nazorat qilib bo'lmaydigan shubhalar tufayli tahorat, namoz yoki tavbani takrorlash vasvasani davolash qoidalarini va ruhiy salomatlik bo'yicha mutaxassisning yordamini talab qilishi mumkin. Semptomlar doimiy tahdidlar yoki mutlaq hissiy ishonchni talab qilish bilan kuchaytirilmasligi kerak."
+    },
+    {
+      "id": "faith_love_fear_hope_045",
+      "type": "section",
+      "title": "Sog'lom muvozanat belgilari"
+    },
+    {
+      "id": "faith_love_fear_hope_046",
+      "type": "mainText",
+      "title": "Gunohdan keyin",
+      "text": "Shaxs buzilishni oqlamaydi va o'zini o'lik deb e'lon qilmaydi. Gunohni to'xtatadi, tavba qiladi, zararni tuzatadi va mag'firatni umid qiladi."
+    },
+    {
+      "id": "faith_love_fear_hope_047",
+      "type": "mainText",
+      "title": "Yaxshi amaldan keyin",
+      "text": "Ibodat fursatidan quvonadi, Allohga shukr qiladi, ixlos yetishmasligidan qo‘rqadi va o‘ziga maqtov talab qilmay, qabul bo‘lishini umid qiladi."
+    },
+    {
+      "id": "faith_love_fear_hope_048",
+      "type": "mainText",
+      "title": "Muvaffaqiyat davrida",
+      "text": "U Allohning rahmatini ko'radi, muvaffaqiyatni so'zsiz qanoat dalili deb hisoblamaydi va imkoniyatdan ruxsat etilgan doirada foydalanadi."
+    },
+    {
+      "id": "faith_love_fear_hope_049",
+      "type": "mainText",
+      "title": "Yo'qotish paytida",
+      "text": "U dardni tan oladi, Alloh haqida yomon gapirmaydi, mavjud sabablarni ishlatadi va hikmat va tuzatishga umid qiladi."
+    },
+    {
+      "id": "faith_love_fear_hope_050",
+      "type": "mainText",
+      "title": "Odamlar bilan munosabatlarda",
+      "text": "Allohga bo‘lgan muhabbat adolatga yetaklaydi, qo‘rquv huquqlarni buzishdan qaytaradi, umid esa kechirimlilik va xorliksiz tuzatishga yordam beradi."
+    },
+    {
+      "id": "faith_love_fear_hope_051",
+      "type": "mainText",
+      "title": "Yashirin ishlarda",
+      "text": "Inson Allohning kuzatuvini bilgan holda gunohni tark etadi va inson e'tiborisiz ajr umidida yashirin yaxshilik qiladi."
+    },
+    {
+      "id": "faith_love_fear_hope_052",
+      "type": "section",
+      "title": "Hayotiy vaziyatlar"
+    },
+    {
+      "id": "faith_love_fear_hope_053",
+      "type": "mainText",
+      "title": "1. Tavbadan keyin takrorlangan gunoh",
+      "text": "Vaziyat. Odam yana tavba qilgan gunohini qildi va yana tavba qilish ikkiyuzlamachilik deb qaror qildi.\n\nTushunish xatosi. Umidsizlik gunohni davom ettirishi mumkin. Avvalgi tavbaning sidqidilligi davlat tomonidan o'sha paytda baholanadi; yangi pasayish yangi qaytishni, sabablarni bartaraf etishni va agar odamlarga ta'sir etsa, ularning huquqlarini tiklashni talab qiladi.\n\nTo'g'ri yo'nalish. Gunohni to'xtating, yana tavba qiling, takrorlanish holatlarini aniqlang, himoya choralarini belgilang va agar giyohvandlik yoki holatni nazorat qilib bo'lmasa, yordam so'rang."
+    },
+    {
+      "id": "faith_love_fear_hope_054",
+      "type": "mainText",
+      "title": "2. Imtihon yoki suhbatdan qo'rqish",
+      "text": "Vaziyat. Odam tabiiy tashvishni zaif imon bilan aralashtirib yuboradi va yordam berishga tayyorgarlik ko'rishdan yoki so'rashdan uyaladi.\n\nTushunish xatosi. Noaniqlikdan qo'rqishning o'zi gunoh emas. Tavakkul tayyorlash, duo qilish va natijani qabul qilishni o'z ichiga oladi.\n\nTo'g'ri yo'nalish. Tayyorgarlik rejasini tuzing, uyqu va sog'lig'ingizga g'amxo'rlik qiling, joiz duo qiling va Allohning sevgisini yakuniy baho yoki ish taklifi bilan o'lchamang."
+    },
+    {
+      "id": "faith_love_fear_hope_055",
+      "type": "mainText",
+      "title": "3. Jiddiy kasallik",
+      "text": "Vaziyat. Bemor haqiqiy mo'minning har doim hissiy jihatdan xotirjam bo'lishi va og'riq haqida gapirmasligi kerakligini eshitadi.\n\nTushunish xatosi. Bu talab aybdorlikni oshiradi va davolanishga xalaqit berishi mumkin. Payg'ambarlar azob-uqubat, adab va umid haqida shikoyat bilan Allohga murojaat qilganlar.\n\nTo'g'ri yo'nalish. Tibbiy yordam oling, yordam so'rang, mumkin bo'lgan ibodatlarni bajaring va vakolatli olim bilan diniy yordamni muhokama qiling."
+    },
+    {
+      "id": "faith_love_fear_hope_056",
+      "type": "mainText",
+      "title": "4. Bolani faqat tahdid bilan tarbiyalash",
+      "text": "Vaziyat. Ota-ona bolaga tezda itoatkorlikka erishish uchun deyarli faqat jazo haqida gapiradi.\n\nTushunish xatosi. Bola dinni faqat xavf bilan bog'lashi, xatolarini yashirishni o'rganishi va qaytishga umidini yo'qotishi mumkin.\n\nTo'g'ri yo'nalish. Inoyat, sevgi, mas'uliyat va oqibatlarni yoshga mos ravishda tushuntiring; tavba, muloyimlik va adolatli chegaralarni o'zingiz ko'rsating."
+    },
+    {
+      "id": "faith_love_fear_hope_057",
+      "type": "mainText",
+      "title": "5. Yaxshi davrdan keyin o'ziga ishonch",
+      "text": "Vaziyat. Bir oylik tirishqoqlik bilan ibodat qilgandan so'ng, odam o'z mavqeini kafolatlangan deb hisoblaydi va kamroq faollarni kamsitishni boshlaydi.\n\nTushunish xatosi. Yaxshi amal qabul qilish ilmini bermaydi va takabburlikni bartaraf qilmaydi. Samimiylikdan qo'rqish va qabul qilish umidi minnatdorchilikka olib kelishi kerak.\n\nTo'g'ri yo'nalish. Ba'zi qo'shimcha narsalarni yashiring, farzlarni davom ettiring, qabul qilishni so'rang va boshqalarning qalbini tashqi faoliyat bilan baholamang."
+    },
+    {
+      "id": "faith_love_fear_hope_058",
+      "type": "mainText",
+      "title": "6. Adolatsizlikni tugatmasdan umid qil",
+      "text": "Vaziyat. Ish beruvchi maoshni kechiktirib, Allohning mag'firatini umid qilaman, deydi.\n\nTushunish xatosi. Umid xodimlarning huquqlarining bajarilishini almashtirmaydi. Huquqlarning buzilganligi uchun tavba qilish zararni to'lash va tuzatishni o'z ichiga oladi.\n\nTo'g'ri yo'nalish. Qarzlarni hisoblang, haqiqatni ayting, qarzni to'lang va nizoda diniy va huquqiy maslahat oling."
+    },
+    {
+      "id": "faith_love_fear_hope_059",
+      "type": "mainText",
+      "title": "7. Imonsizlikdan obsesif qo'rquv",
+      "text": "Vaziyat. Odamni istalmagan fikrlar qiynab, imonning saqlanib qolganligini tekshirib, shahodatni qayta-qayta o'qiydi.\n\nTushunish xatosi. Keraksiz fikr e'tiqod yoki tanlangan so'z bilan bir xil emas. Takroriy tekshiruvlar obsesif tsiklni kuchaytirishi mumkin.\n\nTo'g'ri yo'nalish. Vasvas haqida diniy tushuntirish oling, vakolatli odamlarning maslahati bilan marosimlarni tekshirishni to'xtating va ruhiy salomatlik bo'yicha mutaxassis bilan maslahatlashing."
+    },
+    {
+      "id": "faith_love_fear_hope_060",
+      "type": "mainText",
+      "title": "8. Sevimli odamning o'limi",
+      "text": "Vaziyat. Motam tutgan kishi g‘amgin bo‘lib, ko‘z yoshlari Allohning rizoligiga zid, deb o‘ylaydi.\n\nTushunish xatosi. Qayg'u - bu insoniy tajriba. Taqiqlangan norozilik va tabiiy qayg'u bir xil narsa emas.\n\nTo'g'ri yo'nalish. O'zingizga taqiqlangan so'zlar va harakatlarsiz qayg'urishga, qo'llab-quvvatlashga, duo qilishga va hayotning uzoq davom etgan jiddiy buzilishlarida yordam so'rashga ruxsat bering."
+    },
+    {
+      "id": "faith_love_fear_hope_061",
+      "type": "mainText",
+      "title": "9. Odamlardan qo'rqish printsiplardan kuchliroqdir",
+      "text": "Vaziyat. Xodim xo'jayindan va daromadni yo'qotishdan qo'rqqanligi sababli aldashda ishtirok etadi.\n\nTushunish xatosi. Natijalardan tabiiy qo'rqish oqilona choralarni talab qiladi, lekin avtomatik ravishda taqiqlangan narsani ruxsat etilgan narsaga aylantirmaydi.\n\nTo'g'ri yo'nalish. Normni aniqlang, faktlarni hujjatlashtiring, xavfsiz va qonuniy chiqish yo'lini qidiring, olim va mehnat huquqi bo'yicha mutaxassis bilan maslahatlashing."
+    },
+    {
+      "id": "faith_love_fear_hope_062",
+      "type": "mainText",
+      "title": "10. Ta'qib qilmasdan e'lon qilingan sevgi",
+      "text": "Vaziyat. Inson Allohga bo'lgan kuchli sevgi haqida gapiradi, lekin aniq vazifalarni masxara qiladi va har qanday cheklovni sevgi bilan mos kelmaydigan deb biladi.\n\nTushunish xatosi. Allohga bo'lgan muhabbat faqat yoqimli tuyg'u bilan belgilanmaydi. Qur’on buni Rasululloh sollallohu alayhi vasallamga ergashish bilan bog'laydi.\n\nTo'g'ri yo'nalish. Farz narsalarni asta-sekin o'rganing, me'yorni masxara qilishni bas qiling, aniq mas'uliyatdan boshlang va Allohdan itoatda namoyon bo'ladigan muhabbatni so'rang."
+    },
+    {
+      "id": "faith_love_fear_hope_063",
+      "type": "mainText",
+      "title": "11. Hissiy bo'shliq",
+      "text": "Vaziyat. Mo‘min farz bo‘lgan ishni qiladi, lekin o‘sha iliqlikni sezmaydi va ibodatni befoyda deb biladi.\n\nTushunish xatosi. Hissiy intensivlik charchoq, kasallik va sharoitlar tufayli o'zgaradi. Farzning qadri tuyg‘u kamligidan yo‘qolmaydi.\n\nTo'g'ri yo'nalish. O'z kuchingiz doirasida majburiy bo'lgan narsalarni saqlang, sog'lig'ingizni va kun tartibini tekshiring, eslatmalarning ruxsat etilgan shakllarini diversifikatsiya qiling va sun'iy ravishda his-tuyg'ularni uyg'otishdan saqlaning."
+    },
+    {
+      "id": "faith_love_fear_hope_064",
+      "type": "mainText",
+      "title": "12. Jannat yoki do'zaxning ommaviy va'dasi",
+      "text": "Vaziyat. Munozarada odamlar marhumga ma'lum bir harakatga asoslanib, ma'lum bir natijani kafolatlaydi.\n\nTushunish xatosi. Muayyan shaxsning yakuniy natijasi yashiringa tegishli bo'lib, ular haqida dalil kelganlar bundan mustasno. Umumiy umid yoki qo'rquv kafolatga teng emas.\n\nTo'g'ri yo'nalish. Umumiy qoida doirasida gapiring, ruxsat etilgan duo qiling va oxirgi hukmni Allohga qoldiring."
+    },
+    {
+      "id": "faith_love_fear_hope_065",
+      "type": "mainText",
+      "title": "13. Muvaffaqiyat Allohning sevgisining yagona belgisi sifatida",
+      "text": "Vaziyat. Tadbirkor odamlarning haq-huquqlarini poymol etsa-da, daromadning o'sishini Allohning so'zsiz roziligining dalili deb biladi.\n\nTushunish xatosi. Dunyoviy muvaffaqiyat ne'mat va sinov bo'lishi mumkin. Uning diniy qadri yo‘lning joizligiga, shukr va adolatga bog‘liq.\n\nTo'g'ri yo'nalish. Xodimlarning daromadlari, shartnomalari va huquqlarini tekshiring, qonunbuzarliklarni to'g'irlang va ularga shunchaki so'z bilan emas, balki amallar bilan minnatdorchilik bildiring."
+    },
+    {
+      "id": "faith_love_fear_hope_066",
+      "type": "mainText",
+      "title": "14. Tashlab ketishning isboti sifatida yo'qotish",
+      "text": "Vaziyat. Ishdan bo'shatilgandan so'ng, odam Alloh uni sevmasligiga qaror qiladi va bu duo endi mantiqiy emas.\n\nTushunish xatosi. Nomaqbul natija barcha hikmatlarni ochib bermaydi va Allohning ma'lum bir shaxsga bo'lgan yashirin munosabatini hukm qilishimizga imkon bermaydi.\n\nTo'g'ri yo'nalish. Og'riqni tan oling, ish qidirish sabablaridan foydalaning, yordam so'rang va natija uchun o'zingizga ma'lum vaqt oralig'ini va'da qilmasdan ibodat qiling."
+    },
+    {
+      "id": "faith_love_fear_hope_067",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "faith_love_fear_hope_068",
+      "type": "commonMistake",
+      "text": "Imonni faqat hozirgi tuyg'u kuchi bilan o'lchang."
+    },
+    {
+      "id": "faith_love_fear_hope_069",
+      "type": "commonMistake",
+      "text": "Sevgi haqida gapirish, go'yo ergashish va mas'uliyatni bekor qiladi."
+    },
+    {
+      "id": "faith_love_fear_hope_070",
+      "type": "commonMistake",
+      "text": "Odamni qo'rqitib qo'ying, shunda u tavba qilish imkoniyatini ko'rmaydi."
+    },
+    {
+      "id": "faith_love_fear_hope_071",
+      "type": "commonMistake",
+      "text": "Umidni gunohga qaytishsiz ongli ravishda davom etishni chaqirish."
+    },
+    {
+      "id": "faith_love_fear_hope_072",
+      "type": "commonMistake",
+      "text": "Har bir sinovni Allohning ma'lum bir shaxsga nisbatan g'azabining dalili deb hisoblang."
+    },
+    {
+      "id": "faith_love_fear_hope_073",
+      "type": "commonMistake",
+      "text": "Moddiy muvaffaqiyatni Allohning roziligi kafolati deb biling."
+    },
+    {
+      "id": "faith_love_fear_hope_074",
+      "type": "commonMistake",
+      "text": "Xudodan qo'rqish vahima, obsesif fikrlar yoki o'zini o'zi kamsitish bilan aralashtirib yuborish."
+    },
+    {
+      "id": "faith_love_fear_hope_075",
+      "type": "commonMistake",
+      "text": "Shifokor yoki psixologni ko'rgan odamni uyaltirish."
+    },
+    {
+      "id": "faith_love_fear_hope_076",
+      "type": "commonMistake",
+      "text": "Odamlarning haq-huquqlarini saqlang, duo bilan cheklanib, kechirim so'rang."
+    },
+    {
+      "id": "faith_love_fear_hope_077",
+      "type": "commonMistake",
+      "text": "Muayyan shaxsga jannat yoki do'zaxni dalilsiz kafolatlash."
+    },
+    {
+      "id": "faith_love_fear_hope_078",
+      "type": "commonMistake",
+      "text": "Faqat shafqat haqidagi matnlarni yoki faqat tahdid haqidagi matnlarni qidiring."
+    },
+    {
+      "id": "faith_love_fear_hope_079",
+      "type": "commonMistake",
+      "text": "Boladan, bemordan va qayg'uga botgan odamdan bir xil hissiy holatni talab qiling."
+    },
+    {
+      "id": "faith_love_fear_hope_080",
+      "type": "commonMistake",
+      "text": "Vaqtinchalik ruhiy tushkunlikni imonni yakuniy yo'qotish deb atash."
+    },
+    {
+      "id": "faith_love_fear_hope_081",
+      "type": "commonMistake",
+      "text": "Turmush o'rtog'ini, bolasini yoki qaramog'idagi odamni boshqarish uchun qo'rquvdan foydalanish."
+    },
+    {
+      "id": "faith_love_fear_hope_082",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "faith_love_fear_hope_083",
+      "type": "questions",
+      "title": "Muhasaba uchun savollar",
+      "items": [
+        "Kundalik qarorlarimda Allohga bo'lgan muhabbat nimadan dalolat beradi?",
+        "Qo'rquv meni ma'lum bir adolatsizlikdan saqlaydimi yoki u faqat qiyin fikrlarni keltirib chiqaradimi?",
+        "Umid tavba va harakatga undaydimi yoki kechikish uchun bahona bo'ladimi?",
+        "Allohning roziligini faqat daromad, sog'lik va muvaffaqiyatga bog'laymanmi?",
+        "Gunohdan keyin qanday munosabatda bo'laman: uzr so'raymanmi, umidsizlikka tushamanmi yoki orqaga qaytamanmi?",
+        "Xatoimdan zarar ko'rgan odamlarning huquqlarini tikladimmi?",
+        "Men bir vaqtning o'zida rahm-shafqat haqida gapirmasdan, bolalar va yaqinlarimni qo'rqityapmanmi?",
+        "Men birovning tashvishini zaif imon deb e'lon qilyapmanmi?",
+        "Alloh taoloning qaysi rahmati bugun shukrimni oshirdi?",
+        "Men javobgarlikdan qo'rqib, qanday taqiqlangan harakatni qoldiraman?",
+        "Qabul bo'lish umidida qanday xayrli ish qilsam bo'ladi?",
+        "Olim, shifokor yoki psixolog bilan maslahatlashishim kerakmi?"
+      ]
+    },
+    {
+      "id": "faith_love_fear_hope_084",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_love_fear_hope_085",
+      "type": "practice",
+      "title": "Etti kunlik muvozanat amaliyoti",
+      "items": [
+        "1-kun: Allohning beshta rahmatini va har biriga bittadan ruxsat berilgan minnatdorchilikni yozing.",
+        "2-kun: Allohning rahm-shafqat bilan bog'langan bir ismining ma'nosini ishonchli manbadan bilib oling.",
+        "3-kun: Mas'uliyat qo'rquvini to'xtatishga yordam beradigan bitta gunoh yoki zararni ayting va muayyan himoya choralarini ko'ring.",
+        "4-kun: Qabul qilish umidi bilan yashirin mehribonlik harakatini amalga oshiring, buni keraksiz ravishda bildirmang.",
+        "5-kun: Bir inson huquqlarini tuzating - burch, va'da, uzr so'rash yoki tugallanmagan burch.",
+        "6-kun: Farzandingiz yoki sevganingiz bilan tilingizni ko'rib chiqing: bu nafis, mas'uliyatli va tuzatilishi mumkinmi?",
+        "7-kun: Yurakning uchta yo'nalishini baholang - sevgini nima oshirdi, qo'rquvni nima foydali qildi va umidni harakatga aylantirdi."
+      ]
+    },
+    {
+      "id": "faith_love_fear_hope_086",
+      "type": "section",
+      "title": "Duo va qalbning kundalik yuzlanishi"
+    },
+    {
+      "id": "faith_love_fear_hope_087",
+      "type": "mainText",
+      "text": "Duoda odam uchta holatni birlashtiradi. U Allohga muhabbat va yaqinligini tan olgan holda yuzlanadi, o'z xatolarining oqibatlaridan qo'rqib, javob va rahmat umid qiladi. Duo sun'iy ravishda kuchli his-tuyg'ularni keltirib chiqarishni talab qilmaydi: iltimosning ma'nosini tushunish, samimiylik ko'rsatish va taqiqlangan narsalarni so'ramaslik kifoya. Javob inson tasavvur qilgan shaklda yoki vaqtda kelmasligi mumkin, shuning uchun umid Allohning hikmatiga ishonish bilan bog'liq. Ishonchli bashoratli iltijolarni tanlash, ularning tarjimasini tushunish va ruxsat etilgan shaxsiy so'rovlarni qo'shish foydalidir. Agar tashvish sizni \"etarlicha to'g'ri\" talaffuz qilinmaganidan qo'rqib, charchoqqa qadar duoni takrorlashga majbur qilsa, siz vasvasaga munosabat qoidalarini o'rganishingiz va doimiy alomatlar uchun professional yordam olishingiz kerak."
+    },
+    {
+      "id": "faith_love_fear_hope_088",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_love_fear_hope_089",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Allohga bo'lgan muhabbat, Undan qo'rqish va Unga umid qilish qalbning o'zaro bog'langan ibodatini tashkil qiladi. Sevgi qanoat va ergashishga olib keladi. Qo'rquv bizni gunoh, takabburlik va huquqlarni buzishdan saqlaydi. Umid tavbaga yo'l ochadi va yaxshi ishni qo'llab-quvvatlaydi. Muvozanat doimiy hissiy intensivlikda emas, balki muvaffaqiyat, xato va qiyinchiliklar oldida to'g'ri harakat qilishda ko'rinadi. Ma'naviy maslahat tashvish, depressiya yoki obsesif-kompulsiv buzilishlarni davolashning o'rnini bosa olmaydi va o'quv materiali insonning yakuniy natijasini hukm qilish uchun mo'ljallanmagan."
+    },
+    {
+      "id": "faith_love_fear_hope_090",
+      "type": "list",
+      "title": "Eslab qoling",
+      "items": [
+        "Sevgi ergashish, minnatdorchilik va ruxsat etilgan narsani tanlash bilan tasdiqlanadi.",
+        "To'g'ri qo'rquv yakuniy umidsizlikka emas, balki tuzatishga olib keladi.",
+        "Haqiqiy umid tavba, duo va amal bilan birga keladi.",
+        "Odamlarning huquqlari tiklanishi kerak; faqat ichki afsuslanishning o'zi etarli emas.",
+        "Hissiy holat imonning yagona o'lchovi emas.",
+        "Psixologik va tibbiy yordam Allohga tavakkal qilishga mos keladi.",
+        "Yashirin holat haqidagi oxirgi hukm Allohnikidir."
+      ]
+    }
+  ]
+}

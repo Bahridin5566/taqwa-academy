@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_dhikr",
+  "title": "Kun davomida Allohni zikr qilish",
+  "subtitle": "Zikr Allohni qalb va til bilan sobit yoki joiz so‘zlar orqali eslashdir. Alloh ko‘p zikr qilishni buyurdi (Ahzob, 33:41–42) va qalblar Uning zikri bilan orom topishini bildirdi (Ra’d, 13:28).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_dhikr_1",
+      "type": "introduction",
+      "text": "Zikr Allohni qalb va til bilan sobit yoki joiz so‘zlar orqali eslashdir. Alloh ko‘p zikr qilishni buyurdi (Ahzob, 33:41–42) va qalblar Uning zikri bilan orom topishini bildirdi (Ra’d, 13:28)."
+    },
+    {
+      "id": "worship_dhikr_2",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ Robbini zikr qiluvchi bilan zikr qilmaydiganni tirik va o‘likka o‘xshatganlar (Sahih al-Buxoriy, №6407). Dalilsiz maxsus son yoki kafolat aytilmaydi. Zikr vazifa va davolanishning o‘rnini bosmaydi."
+    }
+  ]
+}

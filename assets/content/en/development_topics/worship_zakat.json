@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_zakat",
+  "title": "Zakat and Purification of Wealth",
+  "subtitle": "Zakat is an obligatory right in specified property when its conditions are met, not merely voluntary charity. Allah describes purification and growth through zakat (At-Tawbah 9:103) and defines recipient categories (At-Tawbah 9:60).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_zakat_1",
+      "type": "introduction",
+      "text": "Zakat is an obligatory right in specified property when its conditions are met, not merely voluntary charity. Allah describes purification and growth through zakat (At-Tawbah 9:103) and defines recipient categories (At-Tawbah 9:60)."
+    },
+    {
+      "id": "worship_zakat_2",
+      "type": "mainText",
+      "text": "Cash, trade inventory, gold, produce, and modern assets have distinct rules. Nisab and the effect of debt require current valuation and Hanafi consultation. No fixed amount should be published without date, currency, method, and scholarly review."
+    }
+  ]
+}

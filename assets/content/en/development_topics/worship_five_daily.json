@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_five_daily",
+  "title": "Guarding the Five Daily Prayers",
+  "subtitle": "The five prayers organise the day around remembrance of Allah. The Qur’an commands believers to guard the prayers (Al-Baqarah 2:238) and states that they are prescribed at appointed times (An-Nisa 4:103).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_five_daily_1",
+      "type": "introduction",
+      "text": "The five prayers organise the day around remembrance of Allah. The Qur’an commands believers to guard the prayers (Al-Baqarah 2:238) and states that they are prescribed at appointed times (An-Nisa 4:103)."
+    },
+    {
+      "id": "worship_five_daily_2",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ compared the five prayers to a river in which a person washes five times daily (Sahih al-Bukhari, no. 528; Sahih Muslim, no. 667). Learn the prayer windows, prepare early, and plan for work and travel. Hanafi rules of excuses and make-up prayers require review."
+    }
+  ]
+}

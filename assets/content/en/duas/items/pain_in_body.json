@@ -1,0 +1,22 @@
+{
+  "id": "pain_in_body",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "بِسْمِ اللَّهِ",
+      "transliteration": "Bismillah.",
+      "translation": "In the Name of Allah.",
+      "source": "Hadith, Muslim, No. 2202",
+      "notes": "Place your hand on the painful area and say these words three times.",
+      "repeat": 3
+    },
+    {
+      "arabic": "أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+      "transliteration": "A‘udhu billahi wa qudratihi min sharri ma ajidu wa uhadhir.",
+      "translation": "I seek refuge in Allah and His power from the evil of what I feel and fear.",
+      "source": "Hadith, Muslim, No. 2202",
+      "notes": "After saying Bismillah three times, recite this formula seven times.",
+      "repeat": 7
+    }
+  ]
+}

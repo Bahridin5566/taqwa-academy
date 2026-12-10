@@ -1,0 +1,21 @@
+{
+  "id": "during_adhan",
+  "status": "available",
+  "entries": [
+    {
+      "arabic": "يُقَالُ مِثْلُ مَا يَقُولُ الْمُؤَذِّنُ",
+      "transliteration": "YuQalu mithlu ma yaqulul-mu’adhdhin.",
+      "translation": "Repeat the words pronounced by the caller to prayer.",
+      "source": "Hadith, Muslim, No. 383",
+      "notes": "Repeat the phrases of the Adhan after the caller, except for “Hayya ‘alas-salah” and “Hayya ‘alal-falah.”",
+      "kind": "instruction"
+    },
+    {
+      "arabic": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+      "transliteration": "La hawla wa la quwwata illa billah.",
+      "translation": "There is no ability to turn away from sin and no strength to perform good except through Allah.",
+      "source": "Hadith, Muslim, No. 385",
+      "notes": "Say this instead of repeating the caller’s words after “Hayya ‘alas-salah” and “Hayya ‘alal-falah.”"
+    }
+  ]
+}

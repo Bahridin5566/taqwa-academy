@@ -1,0 +1,635 @@
+{
+  "lessonId": "topic_character_injustice",
+  "title": "Injustice",
+  "subtitle": "Injustice is the violation of the rights of Allah or the rights of people; a believer strives to be fair to everyone, even when it requires giving up personal benefit.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Nahl 16:90; An-Nisa 4:135; Al-Maida 5:8",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Muslim 2577; Al-Bukhari 2447; Muslim 2579",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn Taymiyyah; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "injustice_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "injustice_why_1",
+      "type": "introduction",
+      "text": "Imagine two people."
+    },
+    {
+      "id": "injustice_why_2",
+      "type": "introduction",
+      "text": "The first has authority, influence, or power over others."
+    },
+    {
+      "id": "injustice_why_3",
+      "type": "introduction",
+      "text": "He makes decisions only for his own benefit."
+    },
+    {
+      "id": "injustice_why_4",
+      "type": "introduction",
+      "text": "When a dispute arises, he defends his relatives even when they are clearly wrong."
+    },
+    {
+      "id": "injustice_why_5",
+      "type": "introduction",
+      "text": "He may take away someone else's rights, delay paying a debt without justification, oppress the weak, or exploit another person's helplessness."
+    },
+    {
+      "id": "injustice_why_6",
+      "type": "introduction",
+      "text": "He believes that if no one objects, then everything is permissible."
+    },
+    {
+      "id": "injustice_why_7",
+      "type": "introduction",
+      "text": "Yet every act of injustice leaves a mark—both in the hearts of people and within his own soul."
+    },
+    {
+      "id": "injustice_why_8",
+      "type": "introduction",
+      "text": "The second person also has wealth, authority, or influence."
+    },
+    {
+      "id": "injustice_why_9",
+      "type": "introduction",
+      "text": "However, he always strives to be just."
+    },
+    {
+      "id": "injustice_why_10",
+      "type": "introduction",
+      "text": "If the truth is not on his side, he admits it."
+    },
+    {
+      "id": "injustice_why_11",
+      "type": "introduction",
+      "text": "If he makes a mistake, he corrects it."
+    },
+    {
+      "id": "injustice_why_12",
+      "type": "introduction",
+      "text": "If he owes a debt, he repays it."
+    },
+    {
+      "id": "injustice_why_13",
+      "type": "introduction",
+      "text": "If he judges between people, he does not favor his relatives or friends simply because of personal attachment."
+    },
+    {
+      "id": "injustice_why_14",
+      "type": "introduction",
+      "text": "He knows that one day he will stand before Allah, Who judges with absolute justice."
+    },
+    {
+      "id": "injustice_why_15",
+      "type": "introduction",
+      "text": "Which of these two people will others respect?"
+    },
+    {
+      "id": "injustice_why_16",
+      "type": "introduction",
+      "text": "Which one will Allah love?"
+    },
+    {
+      "id": "injustice_why_17",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "injustice_why_18",
+      "type": "introduction",
+      "text": "Justice is one of the greatest foundations of Islam, noble character, and a stable society."
+    },
+    {
+      "id": "injustice_why_19",
+      "type": "introduction",
+      "text": "It preserves trust between people, protects the weak, prevents hostility, and makes a person worthy of respect before both people and Allah."
+    },
+    {
+      "id": "injustice_why_20",
+      "type": "introduction",
+      "text": "Injustice does the opposite."
+    },
+    {
+      "id": "injustice_why_21",
+      "type": "introduction",
+      "text": "It destroys families, communities, and nations."
+    },
+    {
+      "id": "injustice_why_22",
+      "type": "introduction",
+      "text": "It becomes the cause of hatred, revenge, oppression, and countless other sins."
+    },
+    {
+      "id": "injustice_why_23",
+      "type": "introduction",
+      "text": "Very often, people commit injustice not because they do not know the truth, but because they place their personal desires above justice."
+    },
+    {
+      "id": "injustice_why_24",
+      "type": "introduction",
+      "text": "All of the Prophets were perfect examples of justice."
+    },
+    {
+      "id": "injustice_why_25",
+      "type": "introduction",
+      "text": "They never violated people's rights for personal benefit, family ties, or worldly authority."
+    },
+    {
+      "id": "injustice_why_26",
+      "type": "introduction",
+      "text": "This was especially evident in the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "injustice_why_27",
+      "type": "introduction",
+      "text": "He treated the rich and the poor, relatives and strangers, with the same justice."
+    },
+    {
+      "id": "injustice_why_28",
+      "type": "introduction",
+      "text": "Neither love nor hatred, friendship nor personal interest ever influenced his judgments."
+    },
+    {
+      "id": "injustice_why_29",
+      "type": "introduction",
+      "text": "That is why Islam teaches a believer to stand firmly on the side of justice, even when it conflicts with his own interests."
+    },
+    {
+      "id": "injustice_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what injustice means in Islam;",
+        "why it is considered one of the gravest sins;",
+        "the different forms of injustice;",
+        "the consequences it brings to individuals and society;",
+        "how to develop a love for justice and respect for the rights of others."
+      ]
+    },
+    {
+      "id": "injustice_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "injustice_main_1",
+      "type": "mainText",
+      "text": "Injustice is the violation of the rights of Allah or the rights of people, turning away from the truth, and abandoning justice for the sake of personal gain, desires, or prejudice. A believer strives to be just toward everyone, even if this requires admitting his own mistakes or giving up personal benefit."
+    },
+    {
+      "id": "injustice_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "injustice_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, Allah commands justice, excellence, and generosity toward relatives, and He forbids immorality, wrongdoing, and injustice.\"\nSurah An-Nahl, 16:90."
+    },
+    {
+      "id": "injustice_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nJustice is a direct command from Allah. Injustice is among the actions that He has forbidden."
+    },
+    {
+      "id": "injustice_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! Stand firmly for justice, bearing witness for Allah, even if it is against yourselves, your parents, or your close relatives...\"\nSurah An-Nisa, 4:135."
+    },
+    {
+      "id": "injustice_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nTrue justice is shown when a person speaks the truth even if it is against himself or those closest to him."
+    },
+    {
+      "id": "injustice_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Do not let the hatred of a people cause you to act unjustly. Be just; that is closer to righteousness.\"\nSurah Al-Ma'idah, 5:8."
+    },
+    {
+      "id": "injustice_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nEven hatred toward someone never justifies injustice. A Muslim is required to be just toward everyone."
+    },
+    {
+      "id": "injustice_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "injustice_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Dharr رضي الله عنه\nThe Messenger of Allah ﷺ narrated that Allah said (Hadith Qudsi):\n\"O My servants! I have forbidden injustice for Myself, and I have made it forbidden among you. Therefore, do not wrong one another.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 2577."
+    },
+    {
+      "id": "injustice_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nInjustice is so serious that Allah Himself has forbidden it among His servants. A Muslim is required to respect the rights of every human being."
+    },
+    {
+      "id": "injustice_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Umar رضي الله عنهما\nThe Messenger of Allah ﷺ said:\n\"Beware of injustice, for injustice will become layers of darkness on the Day of Resurrection.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 2447.\nImam Muslim, Sahih, Hadith No. 2579."
+    },
+    {
+      "id": "injustice_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nEvery act of injustice committed in this world will have severe consequences on the Day of Judgment. For this reason, a believer fears violating the rights of others, even in the smallest matters."
+    },
+    {
+      "id": "injustice_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "injustice_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Khattab رضي الله عنه said:\n\"When people deal justly with one another, they live in safety.\"\nSource:\nThis meaning is found in books on Islamic governance, ethics, and justice."
+    },
+    {
+      "id": "injustice_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that the security of a society depends not only on strength but, above all, on justice. When people's rights are protected, hostility, revenge, and social unrest decrease."
+    },
+    {
+      "id": "injustice_companion_2",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abi Talib رضي الله عنه said:\n\"A state may endure with disbelief, but it cannot endure with injustice.\"\nSource:\nThis is a well-known saying of Ali رضي الله عنه, widely quoted in books of Islamic wisdom and governance."
+    },
+    {
+      "id": "injustice_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nInjustice destroys societies more quickly than many other disasters. When people's rights are continually violated, trust, security, and stability disappear."
+    },
+    {
+      "id": "injustice_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "injustice_scholars_1",
+      "type": "mainText",
+      "text": "Imam Ibn Taymiyyah رحمه الله wrote:"
+    },
+    {
+      "id": "injustice_scholars_2",
+      "type": "quote",
+      "text": "\"Allah supports a just state even if it is non-Muslim, and He does not support an unjust state even if it is Muslim.\""
+    },
+    {
+      "id": "injustice_scholars_3",
+      "type": "mainText",
+      "text": "This meaning is found in his writings on justice and governance."
+    },
+    {
+      "id": "injustice_scholars_4",
+      "type": "mainText",
+      "text": "These words demonstrate the immense importance of justice in Islam."
+    },
+    {
+      "id": "injustice_scholars_5",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "injustice_scholars_6",
+      "type": "quote",
+      "text": "\"Justice is the foundation of everything. If the affairs of this world are established upon justice, they will remain stable, even if people lack many other virtues.\""
+    },
+    {
+      "id": "injustice_scholars_7",
+      "type": "mainText",
+      "text": "This meaning is based on his writings about justice and the objectives of Islamic law."
+    },
+    {
+      "id": "injustice_scholars_8",
+      "type": "mainText",
+      "text": "These words remind us that justice is one of the greatest causes of a society's prosperity and stability."
+    },
+    {
+      "id": "injustice_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "injustice_simple_1",
+      "type": "mainText",
+      "text": "Injustice (*zulm*) is any violation of rights, transgression of the limits established by Allah, or depriving a person of what rightfully belongs to him."
+    },
+    {
+      "id": "injustice_simple_2",
+      "type": "mainText",
+      "text": "Injustice is not limited to courts or government."
+    },
+    {
+      "id": "injustice_simple_3",
+      "type": "mainText",
+      "text": "It can occur within families, in business, at work, among friends, and even during ordinary conversations."
+    },
+    {
+      "id": "injustice_simple_4",
+      "type": "mainText",
+      "text": "It is important to understand that Islam recognizes different forms of injustice."
+    },
+    {
+      "id": "injustice_simple_5",
+      "type": "mainText",
+      "text": "The greatest injustice is associating partners with Allah (*shirk*)."
+    },
+    {
+      "id": "injustice_simple_6",
+      "type": "mainText",
+      "text": "Injustice also includes harming people and violating their rights, property, honor, and dignity."
+    },
+    {
+      "id": "injustice_simple_7",
+      "type": "mainText",
+      "text": "A person may even be unjust to himself by committing sins and distancing himself from Allah."
+    },
+    {
+      "id": "injustice_simple_8",
+      "type": "mainText",
+      "text": "Injustice often leads to many other sins, including:"
+    },
+    {
+      "id": "injustice_simple_9",
+      "type": "mainText",
+      "text": "oppression of others;"
+    },
+    {
+      "id": "injustice_simple_10",
+      "type": "mainText",
+      "text": "lying;"
+    },
+    {
+      "id": "injustice_simple_11",
+      "type": "mainText",
+      "text": "deception;"
+    },
+    {
+      "id": "injustice_simple_12",
+      "type": "mainText",
+      "text": "breaking promises;"
+    },
+    {
+      "id": "injustice_simple_13",
+      "type": "mainText",
+      "text": "taking another person's property unlawfully;"
+    },
+    {
+      "id": "injustice_simple_14",
+      "type": "mainText",
+      "text": "slander;"
+    },
+    {
+      "id": "injustice_simple_15",
+      "type": "mainText",
+      "text": "revenge;"
+    },
+    {
+      "id": "injustice_simple_16",
+      "type": "mainText",
+      "text": "cruelty."
+    },
+    {
+      "id": "injustice_simple_17",
+      "type": "mainText",
+      "text": "Injustice may appear in many forms:"
+    },
+    {
+      "id": "injustice_simple_18",
+      "type": "mainText",
+      "text": "taking away another person's rights;"
+    },
+    {
+      "id": "injustice_simple_19",
+      "type": "mainText",
+      "text": "judging unfairly;"
+    },
+    {
+      "id": "injustice_simple_20",
+      "type": "mainText",
+      "text": "delaying repayment of debts without a valid reason;"
+    },
+    {
+      "id": "injustice_simple_21",
+      "type": "mainText",
+      "text": "abusing authority for personal benefit;"
+    },
+    {
+      "id": "injustice_simple_22",
+      "type": "mainText",
+      "text": "humiliating the weak;"
+    },
+    {
+      "id": "injustice_simple_23",
+      "type": "mainText",
+      "text": "breaking agreements;"
+    },
+    {
+      "id": "injustice_simple_24",
+      "type": "mainText",
+      "text": "accusing the innocent;"
+    },
+    {
+      "id": "injustice_simple_25",
+      "type": "mainText",
+      "text": "defending the guilty because of family ties, friendship, or personal interests."
+    },
+    {
+      "id": "injustice_simple_26",
+      "type": "mainText",
+      "text": "A believer:"
+    },
+    {
+      "id": "injustice_simple_27",
+      "type": "mainText",
+      "text": "respects the rights of others;"
+    },
+    {
+      "id": "injustice_simple_28",
+      "type": "mainText",
+      "text": "speaks the truth;"
+    },
+    {
+      "id": "injustice_simple_29",
+      "type": "mainText",
+      "text": "judges fairly;"
+    },
+    {
+      "id": "injustice_simple_30",
+      "type": "mainText",
+      "text": "returns entrusted property;"
+    },
+    {
+      "id": "injustice_simple_31",
+      "type": "mainText",
+      "text": "does not exploit another person's weakness;"
+    },
+    {
+      "id": "injustice_simple_32",
+      "type": "mainText",
+      "text": "treats everyone equally regardless of their status."
+    },
+    {
+      "id": "injustice_simple_33",
+      "type": "mainText",
+      "text": "Justice strengthens society."
+    },
+    {
+      "id": "injustice_simple_34",
+      "type": "mainText",
+      "text": "Injustice destroys it."
+    },
+    {
+      "id": "injustice_simple_35",
+      "type": "mainText",
+      "text": "Imagine a set of scales."
+    },
+    {
+      "id": "injustice_simple_36",
+      "type": "mainText",
+      "text": "If one side is constantly pressed down by someone's hand, the scales can no longer perform their purpose."
+    },
+    {
+      "id": "injustice_simple_37",
+      "type": "mainText",
+      "text": "They no longer show the truth."
+    },
+    {
+      "id": "injustice_simple_38",
+      "type": "mainText",
+      "text": "The same happens to a person."
+    },
+    {
+      "id": "injustice_simple_39",
+      "type": "mainText",
+      "text": "When he judges according to friendship, family ties, personal interests, or hatred, he is no longer just."
+    },
+    {
+      "id": "injustice_simple_40",
+      "type": "mainText",
+      "text": "Without justice, trust between people cannot survive."
+    },
+    {
+      "id": "injustice_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "injustice_life_examples",
+      "type": "list",
+      "items": [
+        "If one side is constantly pressed down by someone's hand, the scales can no longer perform their purpose.",
+        "When he judges according to friendship, family ties, personal interests, or hatred, he is no longer just.",
+        "Without justice, trust between people cannot survive."
+      ]
+    },
+    {
+      "id": "injustice_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "injustice_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"I support my own people, even when they are wrong.\" A believer helps his brother abandon injustice rather than defending it. Supporting wrongdoing is itself an act of injustice."
+    },
+    {
+      "id": "injustice_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"It's only a small injustice. It doesn't really matter.\" In the sight of Allah, there is no insignificant violation of another person's rights. Even the smallest injustice will require an answer on the Day of Judgment unless a person repents and restores the rights of those he has wronged."
+    },
+    {
+      "id": "injustice_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"If I have authority, I can do as I wish.\" Every position of authority is a trust (*amanah*), not a privilege. The greater a person's authority, the greater his responsibility before Allah."
+    },
+    {
+      "id": "injustice_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"If nobody knows about my injustice, everything is fine.\" People may not know. But Allah knows every act of injustice, even if it is committed in secret or hidden within the heart."
+    },
+    {
+      "id": "injustice_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "injustice_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Am I equally just toward myself, my family, and strangers?",
+        "Do I ever violate the rights of others for my own benefit?",
+        "Am I willing to admit when I am wrong?",
+        "Do I return every trust and every right to its rightful owner?",
+        "Am I prepared to speak the truth even when it is against my own interests?"
+      ]
+    },
+    {
+      "id": "injustice_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "injustice_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Whenever you notice that your personal interests may influence your judgment, consciously place the truth above your own benefit.",
+        "Restore at least one person's right: repay a debt, fulfill a promise, apologize, or correct an injustice you have committed.",
+        "Every evening, write in the app one situation in which you acted justly despite personal interests, emotions, or pressure from others."
+      ]
+    },
+    {
+      "id": "injustice_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "injustice_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Injustice is the violation of the rights of Allah or the rights of people and a departure from the truth.",
+        "Islam commands believers to be just toward everyone without exception.",
+        "Injustice destroys trust, families, and societies, and it leads to severe accountability on the Day of Judgment.",
+        "A believer does not justify wrongdoing, even when it is committed by those closest to him.",
+        "The Messenger of Allah ﷺ warned that injustice will become layers of darkness on the Day of Resurrection.",
+        "The more a person, for the sake of Allah, upholds justice, restores people's rights, speaks the truth, and restrains himself from every form of oppression, the purer his heart becomes, the stronger his character becomes, and the closer he comes to the mercy and pleasure of his Lord."
+      ]
+    }
+  ]
+}

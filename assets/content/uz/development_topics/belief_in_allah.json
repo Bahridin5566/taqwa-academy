@@ -1,0 +1,480 @@
+{
+  "lessonId": "topic_faith_belief_in_allah",
+  "title": "Allohga iymon",
+  "subtitle": "Allohga iymon — iymonning birinchi va eng buyuk rukni hamda butun dinning asosi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:163; Al-Anbiya 21:25; Ta Ha 20:8",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari, Sahih Muslim, Sunan Ibn Majah",
+      "reference": "Al-Bukhari 8, 7372; Muslim 16, 19; Ibn Majah (various chains)",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Abu Hanifah; Ibn Taymiyyah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "belief_allah_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "belief_allah_why_1",
+      "type": "introduction",
+      "text": "Islomning ko‘plab hukmlarini biladigan, namoz o‘qiydigan, ro‘za tutadigan va ko‘plab yaxshi amallar qiladigan bir kishini tasavvur qiling."
+    },
+    {
+      "id": "belief_allah_why_2",
+      "type": "introduction",
+      "text": "Ammo agar u Alloh kim ekanini, kimga ibodat qilayotganini va hayotini kim uchun bag‘ishlayotganini to‘g‘ri tushunmasa, uning butun diniy hayotining asosi xavf ostida qoladi."
+    },
+    {
+      "id": "belief_allah_why_3",
+      "type": "introduction",
+      "text": "Shuning uchun barcha payg‘ambarlar o‘z da'vatlarini na hukmlardan, na odob-axloqdan va na ibodatlarning tafsilotlaridan boshlaganlar."
+    },
+    {
+      "id": "belief_allah_why_4",
+      "type": "introduction",
+      "text": "Ularning barchasi bir xil da'vat bilan boshlaganlar:"
+    },
+    {
+      "id": "belief_allah_why_5",
+      "type": "introduction",
+      "text": "\"Faqat Allohga ibodat qiling. Sizlar uchun Undan boshqa haq ma'bud yo‘q.\""
+    },
+    {
+      "id": "belief_allah_why_6",
+      "type": "introduction",
+      "text": "Allohga iymon keltirish faqat Uning mavjudligini tan olish emas."
+    },
+    {
+      "id": "belief_allah_why_7",
+      "type": "introduction",
+      "text": "Hatto Rasululloh ﷺ davridagi ko‘plab mushriklar ham Alloh osmonlar va yerning Yaratuvchisi ekanini tan olgan edilar."
+    },
+    {
+      "id": "belief_allah_why_8",
+      "type": "introduction",
+      "text": "Ammo bu ularni qutqarish uchun yetarli bo‘lmadi."
+    },
+    {
+      "id": "belief_allah_why_9",
+      "type": "introduction",
+      "text": "Haqiqiy iymon insondan nafaqat Allohning mavjudligini tan olishni, balki faqat Unga ibodat qilishni, Uni hammadan ko‘proq sevishni, faqat Undan qo‘rqishni, faqat Undan umid qilishni va to‘liq Unga tavakkal qilishni talab qiladi."
+    },
+    {
+      "id": "belief_allah_why_10",
+      "type": "introduction",
+      "text": "Aynan Allohga bo‘lgan iymon iymonning barcha boshqa ruknlarining asosidir."
+    },
+    {
+      "id": "belief_allah_why_11",
+      "type": "introduction",
+      "text": "Agar bu asos mustahkam bo‘lsa, insonning butun hayoti ham mustahkam bo‘ladi."
+    },
+    {
+      "id": "belief_allah_why_12",
+      "type": "introduction",
+      "text": "Agar u zaiflashsa, dinining boshqa jihatlari ham asta-sekin zaiflashadi."
+    },
+    {
+      "id": "belief_allah_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Allohga iymon nimani anglatishini;",
+        "Allohga iymon nimalarni o‘z ichiga olishini;",
+        "nima uchun faqat Allohning mavjudligini tan olishning o‘zi yetarli emasligini;",
+        "Allohga iymon kundalik hayotga qanday ta'sir qilishini;",
+        "Alloh bilan bo‘lgan aloqani har kuni qanday mustahkamlash mumkinligini."
+      ]
+    },
+    {
+      "id": "belief_allah_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "belief_allah_main_1",
+      "type": "mainText",
+      "text": "Allohga iymon — bu faqat Alloh Yagona Parvardigor, ibodatga yagona haqli Zot va barcha Go‘zal Ismlar hamda Mukammal Sifatlarning Egasi ekaniga qat'iy ishonishdir. Bu iymon Allohni sevishda, Undan qo‘rqishda, Undan umid qilishda, Unga tavakkal qilishda va faqat Unga ixlos bilan ibodat qilishda namoyon bo‘ladi."
+    },
+    {
+      "id": "belief_allah_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "belief_allah_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Sizlarning ilohingiz yagona Ilohdir. Undan boshqa haq ma'bud yo‘q. U nihoyatda Mehribon va Rahmlidir.\"\n\"Al-Baqara\" surasi, 2:163."
+    },
+    {
+      "id": "belief_allah_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nButun dinning eng buyuk haqiqati — tavhiddir. Ibodatga loyiq faqat bitta haqiqiy Iloh bor. Alloh barcha payg‘ambarlarni aynan shu haqiqatni o‘rnatish uchun yuborgan."
+    },
+    {
+      "id": "belief_allah_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Sizdan oldin yuborgan har bir payg‘ambarga: 'Mendan boshqa haq ma'bud yo‘q. Bas, faqat Menga ibodat qilinglar', deb vahiy qilganmiz.\"\n\"Al-Anbiyo\" surasi, 21:25."
+    },
+    {
+      "id": "belief_allah_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nZamonlar va xalqlar turlicha bo‘lgan bo‘lsa-da, barcha payg‘ambarlarning da'vati bir xil edi. Ular avvalo odamlarni faqat Allohga ibodat qilishga chaqirdilar. Bu Allohga iymon barcha ilohiy risolatlarning asosiy maqsadi ekanini ko‘rsatadi."
+    },
+    {
+      "id": "belief_allah_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"U Allohdir. Undan boshqa haq ma'bud yo‘q. Eng go‘zal Ismlar Unikidir.\"\n\"To-Ha\" surasi, 20:8."
+    },
+    {
+      "id": "belief_allah_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh Mukammal Ismlar va Mukammal Sifatlarga egadir. Inson Allohning Ismlarini qanchalik yaxshi bilsa, uning Allohga bo‘lgan muhabbati, qo‘rquvi, umidi va tavakkuli shunchalik kuchayadi. Allohni tanish iymonni mustahkamlovchi eng buyuk sabablardan biridir."
+    },
+    {
+      "id": "belief_allah_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "belief_allah_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Umar رضي الله عنهما rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Islom besh narsa ustiga qurilgan: Allohdan boshqa haq ma'bud yo‘qligiga va Muhammad Allohning Rasuli ekaniga guvohlik berish, namozni ado etish, zakot berish, Baytullohni haj qilish va Ramazon ro‘zasini tutish.\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", Hadis №8.\nImom Muslim, \"Sahih\", Hadis №16."
+    },
+    {
+      "id": "belief_allah_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nIslomning birinchi rukni tavhid shahodatidir. Bu shuni ko‘rsatadiki, Allohga iymon nafaqat iymonning, balki barcha ibodatlarning ham asosidir. Busiz hech bir yaxshi amal o‘zining haqiqiy qiymatiga ega bo‘la olmaydi."
+    },
+    {
+      "id": "belief_allah_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Mu'oz ibn Jabal رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ uni Yamanga yuborayotganlarida shunday dedilar:\n\"Ularni birinchi bo‘lib Allohdan boshqa haq ma'bud yo‘qligiga guvohlik berishga chaqir...\"\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", Hadis №7372.\nImom Muslim, \"Sahih\", Hadis №19."
+    },
+    {
+      "id": "belief_allah_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHatto odamlarga Islomni o‘rgatishda ham Rasululloh ﷺ avvalo Allohga iymondan boshlaganlar. Faqat inson tavhidda mustahkam bo‘lgachgina unga namoz, zakot va boshqa farzlar tushuntirilgan. Bu dinni o‘rganish va unga amal qilishdagi eng to‘g‘ri tartibni ko‘rsatadi."
+    },
+    {
+      "id": "belief_allah_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "belief_allah_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنهما rivoyat qiladilar:\nU zot aytdilar:\n\"Rasululloh ﷺ Mu'ozni Yamanga yuborganlarida, unga odamlarni avvalo tavhidga da'vat qilishni, undan keyingina Islomning boshqa farzlarini o‘rgatishni buyurdilar.\"\nBu mazmun Mu'oz رضي الله عنه rivoyat qilgan hadisga asoslangan.\nRivoyat qilganlar:\nImom al-Buxoriy, \"Sahih\", Hadis №7372.\nImom Muslim, \"Sahih\", Hadis №19."
+    },
+    {
+      "id": "belief_allah_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu rivoyatdan nimani tushunamiz?\n\nSahobalar yaxshi bilgan edilarki, avvalo insonning aqidasi to‘g‘rilanishi kerak, keyin esa uning amallari. Ular hech qachon da'vatni ikkinchi darajali masalalardan boshlamaganlar. Avval odamlarning qalbida Allohga bo‘lgan iymonni mustahkamlaganlar, shundan keyingina Islomning boshqa farzlarini o‘rgatganlar."
+    },
+    {
+      "id": "belief_allah_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Biz avval iymonni o‘rgandik, keyin Qur'onni o‘rgandik. Qur'onni o‘rganishimiz bilan iymonimiz yanada ortib borardi.\"\nRivoyat qilgan:\nIbn Moja, \"Sunan\" (bir necha rivoyat yo‘llari bilan).\nUshbu rivoyatning mazmuni ulamolar tomonidan iymon tarbiyasini tushuntirishda keng keltirilgan."
+    },
+    {
+      "id": "belief_allah_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu rivoyatdan nimani tushunamiz?\n\nSahobalar uchun Allohni tanish barcha ilmning asosi edi. Ular Qur'onni o‘qish va o‘rganish faqat inson o‘z Parvardigorini yanada chuqurroq tanib, Unga bo‘lgan iymoni kuchaysa haqiqiy foyda berishini yaxshi bilganlar."
+    },
+    {
+      "id": "belief_allah_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "belief_allah_scholars_1",
+      "type": "mainText",
+      "text": "Imom Abu Hanifa رحمه الله yozganlar:"
+    },
+    {
+      "id": "belief_allah_scholars_2",
+      "type": "quote",
+      "text": "\"Alloh Yagonadir. Bu son jihatidan bitta degani emas, balki Uning hech qanday sherigi yo‘qligini anglatadi.\""
+    },
+    {
+      "id": "belief_allah_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Al-Fiqh al-Akbar\".*"
+    },
+    {
+      "id": "belief_allah_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar Islomdagi tavhidning asosini tushuntiradi."
+    },
+    {
+      "id": "belief_allah_scholars_5",
+      "type": "mainText",
+      "text": "Alloh O‘z Rububiyatida, ibodatga bo‘lgan haq-huquqida hamda Go‘zal Ismlari va Mukammal Sifatlarida Yagonadir."
+    },
+    {
+      "id": "belief_allah_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn Taymiyya رحمه الله yozganlar:"
+    },
+    {
+      "id": "belief_allah_scholars_7",
+      "type": "quote",
+      "text": "\"Ibodatning asosi — Allohga bo‘lgan mukammal muhabbat va Unga nisbatan mukammal itoat hamda kamtarlikdir.\""
+    },
+    {
+      "id": "belief_allah_scholars_8",
+      "type": "mainText",
+      "text": "Manba: *\"Al-'Ubudiyyah\".*"
+    },
+    {
+      "id": "belief_allah_scholars_9",
+      "type": "mainText",
+      "text": "Bu shuni anglatadiki, Allohga iymon faqat Uning mavjudligini bilish bilan cheklanmaydi."
+    },
+    {
+      "id": "belief_allah_scholars_10",
+      "type": "mainText",
+      "text": "U muhabbatda, itoatda, qo‘rquvda, umidda va to‘liq tavakkulda namoyon bo‘ladi."
+    },
+    {
+      "id": "belief_allah_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "belief_allah_simple_1",
+      "type": "mainText",
+      "text": "Allohga iymon — iymonning birinchi va eng buyuk ruknidir."
+    },
+    {
+      "id": "belief_allah_simple_2",
+      "type": "mainText",
+      "text": "U quyidagi e'tiqodlarni o‘z ichiga oladi:"
+    },
+    {
+      "id": "belief_allah_simple_3",
+      "type": "mainText",
+      "text": "Alloh barcha mavjudotning yagona Yaratuvchisidir;"
+    },
+    {
+      "id": "belief_allah_simple_4",
+      "type": "mainText",
+      "text": "butun olamni faqat Alloh boshqaradi;"
+    },
+    {
+      "id": "belief_allah_simple_5",
+      "type": "mainText",
+      "text": "har qanday ibodatga faqat Alloh haqlidir;"
+    },
+    {
+      "id": "belief_allah_simple_6",
+      "type": "mainText",
+      "text": "barcha Go‘zal Ismlar va Mukammal Sifatlar faqat Allohga tegishlidir;"
+    },
+    {
+      "id": "belief_allah_simple_7",
+      "type": "mainText",
+      "text": "hech kim va hech narsa Allohga o‘xshamaydi va Unga teng bo‘la olmaydi."
+    },
+    {
+      "id": "belief_allah_simple_8",
+      "type": "mainText",
+      "text": "Shuning uchun Allohga iymon shunchaki bilim emas."
+    },
+    {
+      "id": "belief_allah_simple_9",
+      "type": "mainText",
+      "text": "U hayot tarzidir."
+    },
+    {
+      "id": "belief_allah_simple_10",
+      "type": "mainText",
+      "text": "Kim chin dildan Allohga iymon keltirsa, dunyoga boshqacha nigoh bilan qaray boshlaydi."
+    },
+    {
+      "id": "belief_allah_simple_11",
+      "type": "mainText",
+      "text": "U barcha voqealar Allohning irodasi va qudrati ostida ekanini anglaydi."
+    },
+    {
+      "id": "belief_allah_simple_12",
+      "type": "mainText",
+      "text": "U yordam faqat Allohdan kelishini biladi."
+    },
+    {
+      "id": "belief_allah_simple_13",
+      "type": "mainText",
+      "text": "Ne'matlar vaqtida Allohga shukr qiladi, sinovlar vaqtida esa sabr qiladi."
+    },
+    {
+      "id": "belief_allah_simple_14",
+      "type": "mainText",
+      "text": "U odamlarning maqtovidan ko‘ra Allohning roziligini qozonishni ko‘proq istaydi."
+    },
+    {
+      "id": "belief_allah_simple_15",
+      "type": "mainText",
+      "text": "Dengiz o‘rtasida kuchli bo‘ron ichida qolgan bir insonni tasavvur qiling."
+    },
+    {
+      "id": "belief_allah_simple_16",
+      "type": "mainText",
+      "text": "Atrofida ulkan to‘lqinlar."
+    },
+    {
+      "id": "belief_allah_simple_17",
+      "type": "mainText",
+      "text": "U hech bir inson uni qutqara olmasligini anglaydi."
+    },
+    {
+      "id": "belief_allah_simple_18",
+      "type": "mainText",
+      "text": "Shu paytda uning butun qalbi faqat Yaratganga yuzlanadi."
+    },
+    {
+      "id": "belief_allah_simple_19",
+      "type": "mainText",
+      "text": "U yordamni faqat Allohdan so‘raydi."
+    },
+    {
+      "id": "belief_allah_simple_20",
+      "type": "mainText",
+      "text": "Mo‘minning qalbi nafaqat musibat vaqtida, balki hayotining har bir kunida ham shunday bo‘lishi kerak."
+    },
+    {
+      "id": "belief_allah_simple_21",
+      "type": "mainText",
+      "text": "Inson Parvardigorini haqiqatan tanigach, odamlarning noroziligidan Allohning noroziligidan ko‘ra ko‘proq qo‘rqmaydi."
+    },
+    {
+      "id": "belief_allah_simple_22",
+      "type": "mainText",
+      "text": "U kelajagini faqat pul, mansab yoki tanish-bilishlarga bog‘lamaydi."
+    },
+    {
+      "id": "belief_allah_simple_23",
+      "type": "mainText",
+      "text": "U hamma narsa Allohning qo‘lida ekanini biladi."
+    },
+    {
+      "id": "belief_allah_simple_24",
+      "type": "mainText",
+      "text": "Shuning uchun uning qalbi xotirjam bo‘ladi, ibodati esa yanada ixlosli bo‘ladi."
+    },
+    {
+      "id": "belief_allah_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "belief_allah_life_examples",
+      "type": "list",
+      "items": [
+        "Dengiz o‘rtasida kuchli bo‘ron ichida qolgan bir insonni tasavvur qiling.",
+        "U hech bir inson uni qutqara olmasligini anglaydi.",
+        "Shu paytda uning butun qalbi faqat Yaratganga yuzlanadi."
+      ]
+    },
+    {
+      "id": "belief_allah_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "belief_allah_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Allohning mavjudligiga ishonishning o‘zi kifoya.\" Yo‘q. Rasululloh ﷺ davridagi ko‘plab mushriklar ham Allohning mavjudligini tan olgan edilar. Haqiqiy iymon faqat Allohga ibodat qilishni talab qiladi."
+    },
+    {
+      "id": "belief_allah_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Maqsad yaxshi bo‘lsa, duo bilan har kimga murojaat qilish mumkin.\" Yo‘q. Ibodat hisoblangan har qanday duo faqat Allohga qilinishi kerak."
+    },
+    {
+      "id": "belief_allah_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Allohni qalbda sevishning o‘zi yetarli.\" Yo‘q. Allohga bo‘lgan haqiqiy muhabbat Unga itoat qilish, Uning buyruqlariga amal qilish va gunohlardan voz kechish orqali namoyon bo‘ladi."
+    },
+    {
+      "id": "belief_allah_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Allohga tavakkul qilish hech narsa qilmaslikni anglatadi.\" Yo‘q. Haqiqiy tavakkul — halol sabablarni qo‘llash va shu bilan birga natijani to‘liq Allohga topshirishdir."
+    },
+    {
+      "id": "belief_allah_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "belief_allah_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Qiyinchilik paytida birinchi bo‘lib kimga murojaat qilaman?",
+        "Men odamlarning noroziligidan ko‘proq qo‘rqamanmi yoki Allohning noroziligidanmi?",
+        "Hayotimdagi ishlarimda chin dildan Allohga tavakkul qilamanmi?",
+        "Allohning Go‘zal Ismlari va Mukammal Sifatlarini qanchalik yaxshi bilaman?",
+        "Men Allohning roziligini odamlarning maqtovidan ustun qo‘yamanmi?"
+      ]
+    },
+    {
+      "id": "belief_allah_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "belief_allah_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Allohning Go‘zal Ismlaridan bittasini o‘rganing, uning ma'nosini tushuning va u sizning hayotingizda qanday namoyon bo‘layotgani haqida tafakkur qiling.",
+        "Har bir farz namozidan keyin ixlos bilan quyidagi duoni ayting: \"Ey Alloh! Senga bo‘lgan iymonimni mustahkam qil, Senga bo‘lgan muhabbatimni ziyoda qil va meni O‘zingning ixlosli bandalaringdan qil.\"",
+        "Har kuni kechqurun ilovaga shunday bir voqeani yozingki, unda siz ongli ravishda Allohga tavakkul qilgan bo‘lsangiz, Unga suyanib ish tutgan bo‘lsangiz yoki Uning roziligi uchun bir gunohni tark etgan bo‘lsangiz."
+      ]
+    },
+    {
+      "id": "belief_allah_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "belief_allah_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Allohga iymon — iymonning birinchi va eng buyuk ruknidir.",
+        "U Allohning Yagonaligiga, Rububiyatiga, ibodatga bo‘lgan haqqiga hamda Go‘zal Ismlari va Mukammal Sifatlariga iymon keltirishni o‘z ichiga oladi.",
+        "Faqat Allohning mavjudligini tan olish yetarli emas — faqat Unga ibodat qilish lozim.",
+        "Inson Allohni qanchalik yaxshi tanisa, Uning muhabbati, qo‘rquvi, umidi va tavakkuli shunchalik mustahkam bo‘ladi.",
+        "Barcha payg‘ambarlar da'vatlarini aynan Allohga iymondan boshlaganlar.",
+        "Allohni tanish — bu dunyodagi baxtli hayot va oxiratdagi najotning asosidir."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,597 @@
+{
+  "lessonId": "topic_faith_intrusive_thoughts",
+  "title": "Intrusive Thoughts About Faith",
+  "subtitle": "An involuntary thought may be frightening, absurd, or contrary to what a person loves and believes in. Its appearance is not the same as a conscious belief, intention, or spoken statement. Trying to achieve absolute inner certainty through endless testing often increases anxiety.",
+  "metadata": {
+    "authoringStatus": "machine_translated_draft",
+    "contentReviewStatus": "pending",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "pending_full_native_review",
+    "sourceVerificationStatus": "pending",
+    "version": "2.0.0-draft",
+    "lastUpdated": "2026-08-22",
+    "publicationStatus": "not_connected"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Baqarah 2:286; Al-A'raf 7:200; An-Nahl 16:98; An-Nas 114:1-6",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari and Sahih Muslim",
+      "reference": "Sahih Muslim 132a, 127, 134a; Sahih al-Bukhari 5269 and 3276",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "An-Nawawi, Sharh Sahih Muslim",
+      "reference": "Commentary on Muslim 132 and 134; exact edition references required",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "fiqh",
+      "title": "Hanafi fiqh of doubt and waswasa",
+      "reference": "Qualified Hanafi review required for wudu, salah, intention, and chronic doubt passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "medical",
+      "title": "Evidence-based OCD guidance",
+      "reference": "NHS guidance on OCD; International OCD Foundation resources on scrupulosity; local clinical review required",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_intrusive_thoughts_001",
+      "type": "section",
+      "title": "Why is it important to study this topic?"
+    },
+    {
+      "id": "faith_intrusive_thoughts_002",
+      "type": "introduction",
+      "text": "Obsessive thoughts may relate to faith, purity, prayer, intention, sin and fear of losing Islam. They come without a person’s desire, contradict his values ​​and cause great anxiety. The very fact of the appearance of such a thought is not equal to a belief, a chosen intention or a completed act. This distinction protects a person from unfair self-accusation and from the endless testing of faith."
+    },
+    {
+      "id": "faith_intrusive_thoughts_003",
+      "type": "introduction",
+      "text": "Some people respond to the thought by repeating the Shahadah, ablution, prayer, repentance, or questioning the scholar until brief relief occurs. Then the doubt returns and the ritual is repeated. This cycle can take hours and disrupt work, sleep and family life. Religious assistance should not unwittingly reinforce the cycle with constant confirmations and new demands for absolute certainty."
+    },
+    {
+      "id": "faith_intrusive_thoughts_004",
+      "type": "introduction",
+      "text": "It is important not to make a diagnosis based on one description. Many people have unwanted thoughts, and obsessive-compulsive disorder is defined by a specialist based on a combination of symptoms, time, suffering, and disruption to life. The scientist explains religious responsibility and the rules of dealing with doubt; a doctor or clinical psychologist assesses health and suggests treatment. These roles complement each other."
+    },
+    {
+      "id": "faith_intrusive_thoughts_005",
+      "type": "introduction",
+      "text": "The topic requires gentleness. Phrases like “just don’t think,” “you have weak faith,” or “repeat again to be sure” can increase suffering. Safe clarification shows that an involuntary thought is not chosen by a person, teaches not to discuss its content endlessly, maintain normal worship, and seek professional help for persistent symptoms."
+    },
+    {
+      "id": "faith_intrusive_thoughts_006",
+      "type": "lessonObjective",
+      "title": "After studying the topic you will be able to:",
+      "items": [
+        "distinguish involuntary thought from belief, intention, word and action;",
+        "understand the general religious principle of lack of responsibility for an unchosen thought;",
+        "recognize the cycle of obsession, anxiety, ritual and temporary relief;",
+        "do not aggravate symptoms by endlessly seeking reassurance;",
+        "maintain worship without repetition due to unreliable doubt;",
+        "Know when religious and mental health services are needed."
+      ]
+    },
+    {
+      "id": "faith_intrusive_thoughts_007",
+      "type": "section",
+      "title": "Main idea"
+    },
+    {
+      "id": "faith_intrusive_thoughts_008",
+      "type": "mainText",
+      "text": "An unwanted thought is not a profession of faith and does not reveal the secret state of the heart. Responsibility is associated with what a person consciously accepts, says or does, and not with every sudden image or phrase that appears in the mind. Content anxiety often shows precisely that the person does not want or approve of the thought."
+    },
+    {
+      "id": "faith_intrusive_thoughts_009",
+      "type": "mainText",
+      "text": "The correct response usually does not consist of a detailed argument with every thought. A person seeks protection from Allah, stops developing doubt, does not perform unnecessary rituals for the sake of short relief, and continues useful work. If symptoms are persistent, this arrangement is consistent with professional help aimed at changing the reaction to the obsession."
+    },
+    {
+      "id": "faith_intrusive_thoughts_010",
+      "type": "mainText",
+      "text": "Confidence in worship is built on established facts, not on the demand to feel an absolute inner guarantee. A completed ablution remains valid under one doubt without proof to the contrary. The prayer is not repeated only because after completion there was a feeling of “perhaps it was wrong.” The details of fiqh need to be learned from a qualified scholar, especially if the repetition has become constant."
+    },
+    {
+      "id": "faith_intrusive_thoughts_011",
+      "type": "section",
+      "title": "Key Differences"
+    },
+    {
+      "id": "faith_intrusive_thoughts_012",
+      "type": "mainText",
+      "title": "Thought and Belief",
+      "text": "A thought may appear automatically and be rejected by the person. Conviction involves accepting the meaning with the heart. Belief cannot be judged simply by the mind's ability to imagine a frightening phrase or image."
+    },
+    {
+      "id": "faith_intrusive_thoughts_013",
+      "type": "mainText",
+      "title": "Thought and intention",
+      "text": "Intention includes the chosen direction for action. An unwanted impulse from which a person turns away is not the same as a decision to commit an action. If there is a real intent to cause harm or loss of control, immediate professional help and safety is needed."
+    },
+    {
+      "id": "faith_intrusive_thoughts_014",
+      "type": "mainText",
+      "title": "Doubt and established fact",
+      "text": "Doubt communicates possibility, and fact is confirmed by reliable knowledge. In worship, one cannot destroy established certainty with an endless chain of “what ifs.” The specific rules of doubt depend on the question and are studied by a fiqh specialist."
+    },
+    {
+      "id": "faith_intrusive_thoughts_015",
+      "type": "mainText",
+      "title": "Routine check and compulsion",
+      "text": "One intelligent check can correct a real error. The compulsion is repeated to reduce anxiety, requires increasing precision, and rarely provides lasting peace. The boundary is assessed by function, frequency and impact on life."
+    },
+    {
+      "id": "faith_intrusive_thoughts_016",
+      "type": "mainText",
+      "title": "Helpful question and seeking reassurance",
+      "text": "A useful question receives a rule, after which the person applies it. Reassurance seeking asks the same question to different people or in different formulations in an attempt to achieve a feeling of complete security. The answer makes it easier for a short time, but maintains the cycle."
+    },
+    {
+      "id": "faith_intrusive_thoughts_017",
+      "type": "mainText",
+      "title": "Religious explanation and treatment",
+      "text": "The scientist explains the norm and helps not to attribute unnecessary responsibilities to religion. A clinical specialist assesses OCD, anxiety, depression and risk using professional methods. One should not portray the competence of the other."
+    },
+    {
+      "id": "faith_intrusive_thoughts_018",
+      "type": "section",
+      "title": "What the Qur’an says"
+    },
+    {
+      "id": "faith_intrusive_thoughts_019",
+      "type": "quranEvidence",
+      "title": "Seeking protection",
+      "text": "Allah said that if an instigation from the shaitan touches a person, one should seek protection from Allah, Who hears and knows (Al-Araf, 7:200; semantic translation). Seeking protection is a short worship, not a requirement to repeat the formula many times until the anxiety disappears. After it, the person returns to the correct action."
+    },
+    {
+      "id": "faith_intrusive_thoughts_020",
+      "type": "quranEvidence",
+      "title": "Reading the Qur’an and protection from Satan",
+      "text": "Allah commanded that when reading the Qur’an, seek His protection from the damned Shaitan (An-Nakhl, 16:98; semantic translation). The verse establishes a clear practice. He does not teach to check the sincerity of the utterance dozens of times or to start reading again because of one feeling of imperfection."
+    },
+    {
+      "id": "faith_intrusive_thoughts_021",
+      "type": "quranEvidence",
+      "title": "Surah about the one who inspires",
+      "text": "In Surah An-Nas, the believer asks the Lord of people for protection from the evil of the apostate instigator, who inspires in the breasts of people (An-Nas, 114: 1-6; semantic translation). The Surah acknowledges the reality of the guidance and directs one to Allah, but does not require examining every thought and establishing its exact origin."
+    },
+    {
+      "id": "faith_intrusive_thoughts_022",
+      "type": "quranEvidence",
+      "title": "Practical responsibility",
+      "text": "Allah does not impose on the soul beyond its capabilities (Al-Baqarah, 2:286; semantic translation). This general principle cannot be used to abolish duties on one's own, but it does guard against the idea that religion requires control of every involuntary thought. Relief and specific standards are clarified with the scientist."
+    },
+    {
+      "id": "faith_intrusive_thoughts_023",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "faith_intrusive_thoughts_024",
+      "type": "hadithEvidence",
+      "title": "Aversion to instigation and clear faith",
+      "text": "Some companions reported to the Prophet ﷺ thoughts that they considered too difficult to utter. He asked if they really discovered this and said: “This is a clear belief” (Sahih Muslim, no. 132a; semantic translation). Scientists explain: we are not talking about the good content of a thought, but about the believer’s aversion to it and his refusal to accept it."
+    },
+    {
+      "id": "faith_intrusive_thoughts_025",
+      "type": "hadithEvidence",
+      "title": "Forgiveness of involuntary thoughts",
+      "text": "The Prophet ﷺ reported that Allah forgave his community for what arises within until a person utters it or commits an act (Sahih al-Bukhari, No. 5269; Sahih Muslim, No. 127; semantic translation). The hadith separates internal involuntary emergence from chosen speech and action. It does not abolish liability for a consciously developed intention to cause harm."
+    },
+    {
+      "id": "faith_intrusive_thoughts_026",
+      "type": "hadithEvidence",
+      "title": "Seek protection and stop",
+      "text": "The Prophet ﷺ explained that a person can be asked probing questions one after another; when they reach the unacceptable, one should seek protection from Allah and stop continuing (Sahih al-Bukhari, no. 3276; Sahih Muslim, no. 134a; semantic translation). The practical point is not to enter into an endless argument, which is fueled by the demand for an absolute answer to every “what if.”"
+    },
+    {
+      "id": "faith_intrusive_thoughts_027",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "faith_intrusive_thoughts_028",
+      "type": "mainText",
+      "text": "Commentators on the hadith about “clear faith” explain that faith was manifested in the strong aversion of the companions to unsolicited content and in their reluctance to accept it. For publication, the exact wording should be checked with Sharh Sahih Muslim by Imam al-Nawawi, commentary on hadith No. 132. This lesson conveys the general meaning without passing off a paraphrase as a verbatim quote."
+    },
+    {
+      "id": "faith_intrusive_thoughts_029",
+      "type": "mainText",
+      "text": "The rule that certainty is not eliminated by doubt occupies an important place in fiqh. Its practical application depends on the area: ablution, number of rak'ahs, words of divorce and other issues. It is especially important for a person with chronic waswasa to obtain one consistent clarification from a competent Hanafi scholar and not to collect new answers every time anxiety requires an exception."
+    },
+    {
+      "id": "faith_intrusive_thoughts_030",
+      "type": "mainText",
+      "text": "Modern clinical practice views obsessions as intrusive unwanted thoughts, images, or impulses, and compulsions as actions or mental rituals performed to reduce anxiety. The diagnosis is made by a qualified specialist. Evidence-based treatments for OCD include cognitive behavioral therapy with exposure and ritual prevention; drug treatment is discussed with a doctor. This text does not prescribe individual treatment."
+    },
+    {
+      "id": "faith_intrusive_thoughts_031",
+      "type": "section",
+      "title": "How the intrusive-thought cycle works"
+    },
+    {
+      "id": "faith_intrusive_thoughts_032",
+      "type": "mainText",
+      "title": "Trigger",
+      "text": "A word, a religious text, a prayer, a mistake, fatigue or a random image triggers a thought. The trigger is not always successful and does not always need to be completely eliminated."
+    },
+    {
+      "id": "faith_intrusive_thoughts_033",
+      "type": "mainText",
+      "title": "Obsessive thought",
+      "text": "A frightening “what if” appears: have I lost faith, have I spoken correctly, was there an intention, have I repented enough. The thought is perceived as an urgent threat."
+    },
+    {
+      "id": "faith_intrusive_thoughts_034",
+      "type": "mainText",
+      "title": "Anxiety and the search for meaning",
+      "text": "A person tries to determine why the thought came and what it says about him. The more he analyzes, the more important and dangerous the thought seems."
+    },
+    {
+      "id": "faith_intrusive_thoughts_035",
+      "type": "mainText",
+      "title": "Ritual or assurance",
+      "text": "He repeats the shahada, ablution, question, dua, reviewing the recording or internal analysis. Anxiety is temporarily reduced."
+    },
+    {
+      "id": "faith_intrusive_thoughts_036",
+      "type": "mainText",
+      "title": "Brief relief",
+      "text": "The brain associates ritual with safety. Next time, anxiety demands that you repeat it faster and more accurately."
+    },
+    {
+      "id": "faith_intrusive_thoughts_037",
+      "type": "mainText",
+      "title": "Return of doubt",
+      "text": "A new exception appears: “what if the answer did not apply to me” or “what if I did it insincerely.” The cycle begins again."
+    },
+    {
+      "id": "faith_intrusive_thoughts_038",
+      "type": "mainText",
+      "title": "Changing reaction",
+      "text": "Help is not aimed at ensuring the absence of every thought, but at abandoning unnecessary ritual, enduring temporary anxiety and returning to meaningful action. The plan is coordinated with the scientist and clinical specialist."
+    },
+    {
+      "id": "faith_intrusive_thoughts_039",
+      "type": "section",
+      "title": "Safe principles of everyday response"
+    },
+    {
+      "id": "faith_intrusive_thoughts_040",
+      "type": "mainText",
+      "title": "Name the thought",
+      "text": "Briefly note: “This is an unwanted intrusive thought” or “This is a doubt, not an established fact.” Do not add a detailed analysis of the content."
+    },
+    {
+      "id": "faith_intrusive_thoughts_041",
+      "type": "mainText",
+      "title": "Seek protection once",
+      "text": "Make an established appeal for protection without requiring you to feel particularly confident. Repeating because of one doubt can become a ritual."
+    },
+    {
+      "id": "faith_intrusive_thoughts_042",
+      "type": "mainText",
+      "title": "Do not conduct internal court",
+      "text": "Don't endlessly check what you \"really\" felt at a particular second. Hidden intention is not determined by the feeling of anxiety after the event."
+    },
+    {
+      "id": "faith_intrusive_thoughts_043",
+      "type": "mainText",
+      "title": "Follow the learned rule",
+      "text": "If you already have a competent rule for a repeating situation, apply it. Don't change the answer every time because of a new form of the same doubt."
+    },
+    {
+      "id": "faith_intrusive_thoughts_044",
+      "type": "mainText",
+      "title": "Continue action",
+      "text": "Return to prayer, work, conversation or rest, even if the anxiety has not completely disappeared. The goal is the right action, not the immediate ideal feeling."
+    },
+    {
+      "id": "faith_intrusive_thoughts_045",
+      "type": "mainText",
+      "title": "Limit search",
+      "text": "Don't look through dozens of fatwas and forums looking for an absolute guarantee. Choose a reliable scientist and specialist, agree on a procedure and stick to it."
+    },
+    {
+      "id": "faith_intrusive_thoughts_046",
+      "type": "mainText",
+      "title": "Consider the condition of the body",
+      "text": "Lack of sleep, hunger, caffeine and overload can increase anxiety. Maintaining routine does not cure OCD on its own, but it does support the ability to follow a treatment plan."
+    },
+    {
+      "id": "faith_intrusive_thoughts_047",
+      "type": "mainText",
+      "title": "Ask for help",
+      "text": "If symptoms take a long time, cause great distress, or interfere with worship or life, professional evaluation is needed. If there is a risk of self-harm or harm to others, urgent help is required."
+    },
+    {
+      "id": "faith_intrusive_thoughts_048",
+      "type": "section",
+      "title": "Life situations"
+    },
+    {
+      "id": "faith_intrusive_thoughts_049",
+      "type": "mainText",
+      "title": "1. A scary phrase about faith",
+      "text": "Situation. During prayer, a blasphemous phrase that one hates appears in the mind.\n\nDangerous reaction. He decides that he automatically said it with his heart, stops the prayer and repeats the Shahada many times.\n\nSafe direction. Separate an involuntary thought from an accepted belief, seek protection once, do not repeat rituals because of one doubt, and continue prayer according to the learned rule."
+    },
+    {
+      "id": "faith_intrusive_thoughts_050",
+      "type": "mainText",
+      "title": "2. Repeating ablution",
+      "text": "Situation. After leaving the bathroom, a person feels: “perhaps ablution was broken,” but does not know the fact.\n\nDangerous reaction. He returns and repeats the ablution until his skin becomes irritated and he is late for prayer.\n\nSafe direction. Apply the rule of certainty and doubt received from the scientist, do not repeat without an established reason, and discuss the stable cycle with a specialist."
+    },
+    {
+      "id": "faith_intrusive_thoughts_051",
+      "type": "mainText",
+      "title": "3. Intention before prayer",
+      "text": "Situation. A person tries to feel the ideal intention and starts the prayer again if the feeling seems insufficient.\n\nDangerous reaction. It turns the intention into a separate emotional ritual and loses the simplicity of the chosen action.\n\nSafe direction. Understand that knowledge of the prayer being performed is the basis of intention; follow the scientist's explanation and do not check the feeling after it begins."
+    },
+    {
+      "id": "faith_intrusive_thoughts_052",
+      "type": "mainText",
+      "title": "4. Doubt about the number of rakats",
+      "text": "Situation. The same person doubts how many rakats he has performed in almost every prayer.\n\nDangerous reaction. Each time he looks for a new fatwa and chooses the option that reduces his anxiety for a minute.\n\nSafe direction. Obtain an individual rule of chronic doubt from a Hanafi specialist and apply it consistently without seeking reassurance again."
+    },
+    {
+      "id": "faith_intrusive_thoughts_053",
+      "type": "mainText",
+      "title": "5. Obsessive repentance",
+      "text": "Situation. A person repeats words of repentance hundreds of times, fearing that he was not sincere even once.\n\nDangerous reaction. Trying to prove sincerity by sensation maintains doubt and exhausts a person.\n\nSafe direction. Conduct repentance once under clear conditions, correct the real harm and do not repeat it because of one disturbing feeling."
+    },
+    {
+      "id": "faith_intrusive_thoughts_054",
+      "type": "mainText",
+      "title": "6. Reading religious forums at night",
+      "text": "Situation. The user spends hours comparing answers about disbelief and faith, finding increasingly rare exceptions.\n\nDangerous reaction. Lack of sleep increases anxiety, and each new answer creates another question.\n\nSafe direction. Limit your search, keep one consistent source, restore sleep, and consult a specialist."
+    },
+    {
+      "id": "faith_intrusive_thoughts_055",
+      "type": "mainText",
+      "title": "7. A relative constantly reassures",
+      "text": "Situation. A family member answers the same question every day: “Am I sure I’m a Muslim?”\n\nDangerous reaction. Brief relief teaches anxiety to demand new reassurance and drains the family.\n\nSafe direction. With the consent of the treating specialist, respond according to the established plan: remind the rule, do not participate in the ritual and support the request for help."
+    },
+    {
+      "id": "faith_intrusive_thoughts_056",
+      "type": "mainText",
+      "title": "8. Intrusive images of harm",
+      "text": "Situation. The parent is frightened by the sudden image of harm to the child that he does not want.\n\nDangerous reaction. He avoids the child and considers the image itself to have a hidden agenda.\n\nSafe direction. Do not make a diagnosis yourself; assess real intention, control and risk with a specialist. In the absence of a chosen intention, an intrusive image does not equal an action; If there is a security threat, urgent assistance is needed."
+    },
+    {
+      "id": "faith_intrusive_thoughts_057",
+      "type": "mainText",
+      "title": "9. Pronunciation error",
+      "text": "Situation. Because of the accent, a person considers every inaccuracy as a way out of religion.\n\nDangerous reaction. He records his voice, compares hundreds of times and avoids worship.\n\nSafe direction. Learn pronunciation within reason from a teacher, do not infer decisions about faith from an anxious feeling, and get clinical help for compulsive testing."
+    },
+    {
+      "id": "faith_intrusive_thoughts_058",
+      "type": "mainText",
+      "title": "10. Dream with scary content",
+      "text": "Situation. After sleep, a person feels guilty for words and images that he did not choose.\n\nDangerous reaction. He attributes sin to himself and seeks a hidden interpretation of every detail.\n\nSafe direction. Remember that a dream is not a chosen action, do not base decisions of faith on it and do not spread frightening interpretations without knowledge."
+    },
+    {
+      "id": "faith_intrusive_thoughts_059",
+      "type": "mainText",
+      "title": "11. Emotional insensitivity",
+      "text": "Situation. During depression, a person does not feel the usual warmth when reading the Quran.\n\nDangerous reaction. He decides that lack of feeling proves unbelief.\n\nSafe direction. Maintain feasible responsibilities, do not measure belief solely by emotion, get help for depression, and discuss religious issues without samotakfir."
+    },
+    {
+      "id": "faith_intrusive_thoughts_060",
+      "type": "mainText",
+      "title": "12. Fear of offending a shrine with a random movement",
+      "text": "Situation. A person avoids books and mosques for fear of making a disrespectful move.\n\nDangerous reaction. The avoidance expands and deprives him of learning and community.\n\nSafe direction. Clarify the real rules of adab once, then gradually return to normal actions according to the therapy plan, without creating new prohibitions."
+    },
+    {
+      "id": "faith_intrusive_thoughts_061",
+      "type": "mainText",
+      "title": "13. Multiple checks of publications",
+      "text": "Situation. The editor rereads the religious text dozens of times, afraid of any possible error.\n\nDangerous reaction. A responsible review turns into an inability to complete the job.\n\nSafe direction. Use a final checklist and a second editor, set the number of checks, then complete the material as pending instead of looking for absolute error-freeness."
+    },
+    {
+      "id": "faith_intrusive_thoughts_062",
+      "type": "mainText",
+      "title": "14. Thought when tired",
+      "text": "Situation. After a sleepless night, doubts intensify, and the person concludes that there is a sharp drop in faith.\n\nDangerous reaction. Physical condition is mistakenly interpreted as the final spiritual verdict.\n\nSafe direction. Restore sleep, reduce unnecessary exercise, maintain a core of worship, and evaluate persistent symptoms with your doctor."
+    },
+    {
+      "id": "faith_intrusive_thoughts_063",
+      "type": "section",
+      "title": "How to provide support to loved ones"
+    },
+    {
+      "id": "faith_intrusive_thoughts_064",
+      "type": "mainText",
+      "title": "Support the person, not the alarm",
+      "text": "It is important for a loved one to first listen to the suffering without ridiculing the content of the thought or turning the conversation into a theological interrogation. A useful phrase acknowledges the difficulty: “I see that you are very anxious,” but does not confirm the dangerous conclusion: “then the thought really speaks of your faith.” Sympathy and agreement with the interpretation of anxiety are two different things."
+    },
+    {
+      "id": "faith_intrusive_thoughts_065",
+      "type": "mainText",
+      "title": "Don't support compulsion",
+      "text": "The family often becomes a participant in the ritual: answering one question dozens of times, checking the ablution, listening to the repeated shahadah, or assuring that the sin has definitely been forgiven. Abruptly stopping help without a plan can also be difficult. It is better to determine, together with a clinical specialist, which responses support treatment: recall the already known rule, withstand the anxiety nearby and switch to the usual action."
+    },
+    {
+      "id": "faith_intrusive_thoughts_066",
+      "type": "mainText",
+      "title": "Don't become a self-appointed therapist",
+      "text": "A person should not be forced to perform exposure exercises, create provocations, or take away religious objects without agreed upon treatment. Exposure and prevention rituals are built gradually, taking into account risks, values ​​and the person's ability to withstand the load. The role of the loved one is to follow the specialist’s plan, and not to carry out therapy on their own."
+    },
+    {
+      "id": "faith_intrusive_thoughts_067",
+      "type": "mainText",
+      "title": "Coordinated assistance",
+      "text": "A spiritual director is most helpful when he or she understands the mechanics of OCD and collaborates with a treatment professional with the person's consent. He can give one clear rule, do not open endless exceptions, do not require repetitions, and explain that the treatment is not a disadvantage of tawakkul. Confidentiality is maintained within the limits of law and security requirements."
+    },
+    {
+      "id": "faith_intrusive_thoughts_068",
+      "type": "mainText",
+      "title": "Realistic signs of progress",
+      "text": "Progress is measured not by whether all thoughts have disappeared, but by how much time a person has regained, whether rituals have decreased, and whether he is able to act according to values ​​in the presence of anxiety. A temporary increase in discomfort when the habitual reaction changes is possible; it is discussed with a specialist. If the condition worsens rapidly, with intent to self-harm, psychotic symptoms or inability to function, urgent medical assessment is required."
+    },
+    {
+      "id": "faith_intrusive_thoughts_069",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "faith_intrusive_thoughts_070",
+      "type": "commonMistake",
+      "text": "Consider the occurrence of an unwanted thought as an accepted belief."
+    },
+    {
+      "id": "faith_intrusive_thoughts_071",
+      "type": "commonMistake",
+      "text": "Repeat the shahada, ablution or prayer until you feel absolutely confident."
+    },
+    {
+      "id": "faith_intrusive_thoughts_072",
+      "type": "commonMistake",
+      "text": "Asking one question to many scientists in search of the most reassuring answer."
+    },
+    {
+      "id": "faith_intrusive_thoughts_073",
+      "type": "commonMistake",
+      "text": "Discuss the content of the obsession for hours instead of changing the reaction to it."
+    },
+    {
+      "id": "faith_intrusive_thoughts_074",
+      "type": "commonMistake",
+      "text": "Shame a person with words about weak faith."
+    },
+    {
+      "id": "faith_intrusive_thoughts_075",
+      "type": "commonMistake",
+      "text": "Call any doubt OCD without professional evaluation."
+    },
+    {
+      "id": "faith_intrusive_thoughts_076",
+      "type": "commonMistake",
+      "text": "Ignore symptoms that take a long time and disrupt your life."
+    },
+    {
+      "id": "faith_intrusive_thoughts_077",
+      "type": "commonMistake",
+      "text": "Withhold treatment only on the basis of lay religious advice."
+    },
+    {
+      "id": "faith_intrusive_thoughts_078",
+      "type": "commonMistake",
+      "text": "Require constant reassurances from relatives."
+    },
+    {
+      "id": "faith_intrusive_thoughts_079",
+      "type": "commonMistake",
+      "text": "Avoid all religious texts instead of an agreed upon gradual return."
+    },
+    {
+      "id": "faith_intrusive_thoughts_080",
+      "type": "commonMistake",
+      "text": "Confusing a real threat of harm with an undesirable image without assessing the risk."
+    },
+    {
+      "id": "faith_intrusive_thoughts_081",
+      "type": "commonMistake",
+      "text": "Search for the hidden meaning of every dream, impulse and emotional change."
+    },
+    {
+      "id": "faith_intrusive_thoughts_082",
+      "type": "commonMistake",
+      "text": "Create your own inhibitions to prevent anxiety."
+    },
+    {
+      "id": "faith_intrusive_thoughts_083",
+      "type": "commonMistake",
+      "text": "Consider a temporary increase in anxiety as evidence of incorrect treatment."
+    },
+    {
+      "id": "faith_intrusive_thoughts_084",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "faith_intrusive_thoughts_085",
+      "type": "questions",
+      "title": "Self-test questions",
+      "items": [
+        "Do I distinguish a sudden thought from an accepted belief?",
+        "Do I repeat worship just to relieve anxiety?",
+        "Have I asked the same question to different people?",
+        "How long do checks and rituals take each day?",
+        "Do the symptoms interfere with sleep, work, school, family, or prayer?",
+        "Do I have one clear religious rule for a recurring situation?",
+        "Am I able to continue the action without waiting for the anxiety to completely disappear?",
+        "Are relatives involved in my reassurance cycle?",
+        "Have I received professional evaluation if symptoms persist?",
+        "Is there a risk of self-harm, harm to others, or inability to care for oneself?",
+        "What is one extra ritual I will discuss with a specialist?",
+        "Who will I turn to for coordinated religious and clinical care?"
+      ]
+    },
+    {
+      "id": "faith_intrusive_thoughts_086",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "faith_intrusive_thoughts_087",
+      "type": "practice",
+      "title": "Safe 7-Day Monitoring Plan",
+      "items": [
+        "Day 1: Write down the trigger, thought, anxiety, ritual and duration without analyzing the content in detail.",
+        "Day 2: choose with a scientist one rule for the most common religious doubts.",
+        "Day 3: Notice one search for reassurance and, instead of a new question, apply the rule already obtained.",
+        "Day 4: Restore one element of sleep, nutrition, or routine that supports treatment.",
+        "Day 5: Make a list of symptoms and their impact to talk to your doctor or psychologist.",
+        "Day 6: Discuss with your loved one how to be supportive without engaging in repeated reassurances.",
+        "Day 7: evaluate not the absence of thoughts, but the number of cases when you managed not to perform an unnecessary ritual and return to business."
+      ]
+    },
+    {
+      "id": "faith_intrusive_thoughts_088",
+      "type": "section",
+      "title": "When urgent help is needed"
+    },
+    {
+      "id": "faith_intrusive_thoughts_089",
+      "type": "mainText",
+      "text": "If a person intends to harm themselves or others, has a plan and access to resources, is losing the ability to control their actions, is unable to take care of basic needs, or is experiencing a severe mental health condition, the topic should not be limited to reading or a routine consultation. You should immediately contact local emergency services, crisis services, or the nearest medical facility and do not leave the person alone if there is an immediate threat. An intrusive unwanted image in itself does not equal intention, but the assessment of the real risk is carried out by a qualified specialist."
+    },
+    {
+      "id": "faith_intrusive_thoughts_090",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "faith_intrusive_thoughts_091",
+      "type": "summary",
+      "title": "Brief conclusion",
+      "text": "An involuntary obsessive thought is not the same as a belief, intention, word or action. Islamic texts teach to seek protection from Allah, to stop the endless continuation of doubt and not to be responsible for what is not chosen and not embodied. With a repeating cycle of anxiety and ritual, consistent religious practice and professional help are needed. The goal is not to ensure that every thought is absent, but to respond correctly, maintain worship, abandon unnecessary rituals and return to a fulfilling life."
+    },
+    {
+      "id": "faith_intrusive_thoughts_092",
+      "type": "list",
+      "title": "Remember",
+      "items": [
+        "Thought is not the same as belief.",
+        "An undesirable image does not equal an intention to act.",
+        "Confidence is not destroyed by doubt alone.",
+        "Constant reassurance can maintain the cycle.",
+        "Religious and clinical care complement each other.",
+        "Treatment is not a sign of weak faith.",
+        "If there is a security threat, immediate assistance is required."
+      ]
+    }
+  ]
+}

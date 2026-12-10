@@ -1,0 +1,236 @@
+{
+  "lessonId": "topic_life_inheritance",
+  "title": "Inheritance",
+  "subtitle": "Knowing the general principles of inheritance helps prevent injustice, preserve family ties, and fulfill the rights of both the deceased and the living.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_inheritance_1",
+      "type": "section",
+      "title": "Inheritance"
+    },
+    {
+      "id": "life_inheritance_2",
+      "type": "mainText",
+      "text": "Inheritance is the property that passes to a person's heirs after their death according to the rules established by Allah. Before the inheritance is distributed, the obligations connected to the deceased's estate must be fulfilled: their debts must be paid, any valid will within the limits permitted by the Shariah must be carried out, and only then should the inheritance be distributed among the lawful heirs. A will and inheritance are two separate matters and must not be confused with one another."
+    },
+    {
+      "id": "life_inheritance_3",
+      "type": "mainText",
+      "text": "Problems arise when relatives conceal property, deliberately deprive heirs of their rights, begin dividing the estate before debts have been settled, or allow worldly interests to lead to disputes."
+    },
+    {
+      "id": "life_inheritance_4",
+      "type": "mainText",
+      "text": "The solution is to keep an honest record of the estate, respect the rights of all heirs, preserve important documents, discuss issues calmly, and follow the rulings established by Allah."
+    },
+    {
+      "id": "life_inheritance_5",
+      "type": "section",
+      "title": "Why it is important to study this topic"
+    },
+    {
+      "id": "life_inheritance_6",
+      "type": "introduction",
+      "text": "Knowing the general principles of inheritance helps prevent injustice, preserve family ties, and fulfill the rights of both the deceased and the living."
+    },
+    {
+      "id": "life_inheritance_7",
+      "type": "section",
+      "title": "The main message"
+    },
+    {
+      "id": "life_inheritance_8",
+      "type": "mainText",
+      "text": "A believer does not take what rightfully belongs to others and accepts the system of inheritance established by Allah with submission and justice."
+    },
+    {
+      "id": "life_inheritance_9",
+      "type": "section",
+      "title": "What the Qur'an says"
+    },
+    {
+      "id": "life_inheritance_10",
+      "type": "quranEvidence",
+      "text": "Allah says:\n“Allah instructs you concerning your children...”\nSurah An-Nisa, 4:11.",
+      "_closed": true
+    },
+    {
+      "id": "life_inheritance_11",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“...After the fulfillment of any bequest that has been made or the payment of a debt...”\nSurah An-Nisa, 4:12.",
+      "_closed": true
+    },
+    {
+      "id": "life_inheritance_12",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n“These are the limits set by Allah...”\nSurah An-Nisa, 4:13.",
+      "_closed": true
+    },
+    {
+      "id": "life_inheritance_13",
+      "type": "mainText",
+      "text": "These verses emphasize the obligation to follow the order established by Allah and the necessity of settling debts and carrying out any lawful will before distributing the inheritance."
+    },
+    {
+      "id": "life_inheritance_14",
+      "type": "section",
+      "title": "What the authentic Sunnah says"
+    },
+    {
+      "id": "life_inheritance_15",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abdullah ibn Abbas رضي الله عنهما that the Messenger of Allah ﷺ said:\n“Give the prescribed shares of inheritance to those who are entitled to them. Whatever remains belongs to the nearest male relative.”\nSahih al-Bukhari (6732); Sahih Muslim (1615).",
+      "_closed": true
+    },
+    {
+      "id": "life_inheritance_16",
+      "type": "hadithEvidence",
+      "text": "It is narrated from Abu Hurayrah رضي الله عنه that the Prophet ﷺ said:\n“The soul of the believer remains held back by his debt until it is paid.”\nSunan al-Tirmidhi (1078). The hadith is authentic.",
+      "_closed": true
+    },
+    {
+      "id": "life_inheritance_17",
+      "type": "section",
+      "title": "How the Companions understood this"
+    },
+    {
+      "id": "life_inheritance_18",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ carefully observed the inheritance rights established by Allah, fulfilled the debts of the deceased, and did not consider it permissible to take another person's rightful share."
+    },
+    {
+      "id": "life_inheritance_19",
+      "type": "section",
+      "title": "How the scholars explained it"
+    },
+    {
+      "id": "life_inheritance_20",
+      "type": "mainText",
+      "text": "Imam an-Nawawi explained the importance of settling the deceased's debts and observing the rights established by the Shariah. See: Sharh Sahih Muslim, commentary on Hadith no. 1615."
+    },
+    {
+      "id": "life_inheritance_21",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqalani discussed in detail the hadiths concerning the order of inheritance and the rights of heirs. See: Fath al-Bari, commentary on Hadith no. 6732."
+    },
+    {
+      "id": "life_inheritance_22",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "life_inheritance_23",
+      "type": "mainText",
+      "text": "After a person's death, the relatives should calmly gather the relevant documents, determine the contents of the estate, establish whether there are outstanding debts and a valid will, and only then proceed to matters of inheritance. If disagreements arise, or if the estate involves a business, real estate, or other complex obligations, disputed decisions should not be made independently."
+    },
+    {
+      "id": "life_inheritance_24",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "life_inheritance_25",
+      "type": "commonMistake",
+      "text": "Dividing the estate before settling debts."
+    },
+    {
+      "id": "life_inheritance_26",
+      "type": "commonMistake",
+      "text": "Depriving a lawful heir of their rightful share."
+    },
+    {
+      "id": "life_inheritance_27",
+      "type": "commonMistake",
+      "text": "Confusing a will with inheritance."
+    },
+    {
+      "id": "life_inheritance_28",
+      "type": "commonMistake",
+      "text": "Concealing property or documents."
+    },
+    {
+      "id": "life_inheritance_29",
+      "type": "commonMistake",
+      "text": "Resolving complex disputes without knowledge or proper consultation."
+    },
+    {
+      "id": "life_inheritance_30",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "life_inheritance_31",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Do I respect the rights of the other heirs?",
+        "Do I understand the difference between a will and inheritance?",
+        "Am I prepared to resolve property matters calmly and fairly?"
+      ]
+    },
+    {
+      "id": "life_inheritance_32",
+      "type": "section",
+      "title": "Practice for this week"
+    },
+    {
+      "id": "life_inheritance_33",
+      "type": "mainText",
+      "text": "✔ Study the general principles of inheritance in Islam."
+    },
+    {
+      "id": "life_inheritance_34",
+      "type": "mainText",
+      "text": "✔ Check that important property documents are organized and accessible."
+    },
+    {
+      "id": "life_inheritance_35",
+      "type": "mainText",
+      "text": "✔ If your family has unresolved property matters, discuss them calmly and respectfully."
+    },
+    {
+      "id": "life_inheritance_36",
+      "type": "mainText",
+      "text": "✔ Ask Allah to grant your family justice and harmony."
+    },
+    {
+      "id": "life_inheritance_37",
+      "type": "section",
+      "title": "Brief conclusion"
+    },
+    {
+      "id": "life_inheritance_38",
+      "type": "mainText",
+      "text": "Inheritance is a right established by Allah and must be distributed in accordance with the Shariah after debts have been settled and any valid will has been carried out. A believer respects the rights of all heirs, does not violate the established order, and strives to preserve peace within the family. Every specific case involving the identification of heirs, calculation of inheritance shares, wills, debts, documents, businesses, real estate, or property disputes requires consultation with a trustworthy and knowledgeable scholar as well as an appropriately qualified lawyer."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "lessonId": "topic_worship_dhikr",
+  "title": "Remembering Allah Throughout the Day",
+  "subtitle": "Dhikr is remembrance of Allah by heart and tongue through established or otherwise lawful words. Allah commands frequent remembrance (Al-Ahzab 33:41–42) and links hearts’ tranquillity to His remembrance (Ar-Ra‘d 13:28).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_dhikr_1",
+      "type": "introduction",
+      "text": "Dhikr is remembrance of Allah by heart and tongue through established or otherwise lawful words. Allah commands frequent remembrance (Al-Ahzab 33:41–42) and links hearts’ tranquillity to His remembrance (Ar-Ra‘d 13:28)."
+    },
+    {
+      "id": "worship_dhikr_2",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ compared one who remembers the Lord and one who does not to the living and dead (Sahih al-Bukhari, no. 6407). No special number, merit, or guaranteed worldly outcome should be asserted without evidence. Dhikr does not replace duties or treatment."
+    }
+  ]
+}

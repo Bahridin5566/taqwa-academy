@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_inheritance",
+  "title": "Meros",
+  "subtitle": "Meros — bu inson vafotidan keyin Alloh belgilagan qoidalarga muvofiq merosxo‘rlarga o‘tadigan mol-mulkdir. Meros taqsimlanishidan oldin marhumning mol-mulki bilan bog‘liq majburiyatlar ado etilishi lozim: uning qarzlari to‘lanadi, shar’an joiz doirada haqiqiy vasiyati bajariladi va shundan keyingina meros qonuniy merosxo‘rlar o‘rtasida taqsimlanadi. Vasiyat va meros ikki alohida masala bo‘lib, ularni bir-biriga aralashtirish mumkin emas.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_inheritance_1",
+      "type": "introduction",
+      "text": "Meros — bu inson vafotidan keyin Alloh belgilagan qoidalarga muvofiq merosxo‘rlarga o‘tadigan mol-mulkdir. Meros taqsimlanishidan oldin marhumning mol-mulki bilan bog‘liq majburiyatlar ado etilishi lozim: uning qarzlari to‘lanadi, shar’an joiz doirada haqiqiy vasiyati bajariladi va shundan keyingina meros qonuniy merosxo‘rlar o‘rtasida taqsimlanadi. Vasiyat va meros ikki alohida masala bo‘lib, ularni bir-biriga aralashtirish mumkin emas."
+    },
+    {
+      "id": "life_inheritance_2",
+      "type": "introduction",
+      "text": "Muammolar qarindoshlar mol-mulkni yashirganda, merosxo‘rlarni ataylab o‘z haqlaridan mahrum qilganda, qarzlar uzilmasidan oldin mol-mulkni bo‘lishni boshlaganda yoki dunyoviy manfaatlar sababli janjallashganda yuzaga keladi."
+    },
+    {
+      "id": "life_inheritance_3",
+      "type": "introduction",
+      "text": "Yechim mol-mulkni halol va aniq hisobga olish, barcha merosxo‘rlarning huquqlarini hurmat qilish, hujjatlarni saqlash, yuzaga kelgan masalalarni xotirjam muhokama qilish va Allohning hukmlariga amal qilishdir."
+    },
+    {
+      "id": "life_inheritance_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_inheritance_5",
+      "type": "introduction",
+      "text": "Merosning umumiy qoidalarini bilish adolatsizlikning oldini olishga, qarindoshlik rishtalarini saqlashga hamda marhum va tiriklarning haqlarini ado etishga yordam beradi."
+    },
+    {
+      "id": "life_inheritance_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_inheritance_7",
+      "type": "mainText",
+      "text": "Mo‘min o‘ziga tegishli bo‘lmagan haqni o‘zlashtirmaydi va Alloh belgilagan meros tartibini itoat va adolat bilan qabul qiladi."
+    },
+    {
+      "id": "life_inheritance_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_inheritance_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Alloh sizlarga farzandlaringiz haqida vasiyat qiladi...»\n«An-Niso» surasi, 4:11.",
+      "_closed": true
+    },
+    {
+      "id": "life_inheritance_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Qoldirgan vasiyati bajarilgandan yoki qarzi to‘langandan keyin...»\n«An-Niso» surasi, 4:12.",
+      "_closed": true
+    },
+    {
+      "id": "life_inheritance_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Bular Allohning belgilagan chegaralaridir...»\n«An-Niso» surasi, 4:13.",
+      "_closed": true
+    },
+    {
+      "id": "life_inheritance_12",
+      "type": "mainText",
+      "text": "Bu oyatlar Alloh belgilagan tartibga rioya qilish, merosni taqsimlashdan oldin qarzlarni va shar’an joiz vasiyatni bajarish zarurligini ko‘rsatadi."
+    },
+    {
+      "id": "life_inheritance_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_inheritance_14",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنهما rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Merosning belgilangan ulushlarini ularga haqli bo‘lganlarga beringlar. Qolgan qismi esa eng yaqin erkak qarindoshga tegishlidir.»\nSahih al-Buxoriy (6732); Sahih Muslim (1615).",
+      "_closed": true
+    },
+    {
+      "id": "life_inheritance_15",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qilganlar, Payg‘ambar ﷺ dedilar:\n«Mo‘minning ruhi uning qarzi to‘lanmagunicha qarzi sababli ushlab turiladi.»\nSunan at-Termiziy (1078). Hadis sahih.",
+      "_closed": true
+    },
+    {
+      "id": "life_inheritance_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_inheritance_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari Alloh belgilagan merosxo‘rlar huquqlariga sinchkovlik bilan rioya qilganlar, marhumning qarzlarini ado etganlar va boshqaning ulushini o‘zlashtirishni joiz deb bilmaganlar."
+    },
+    {
+      "id": "life_inheritance_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_inheritance_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy marhumning qarzlarini ado etish va belgilangan huquqlarga rioya qilish muhimligini tushuntirgan. Qarang: «Sharh Sahih Muslim», 1615-hadis sharhi."
+    },
+    {
+      "id": "life_inheritance_20",
+      "type": "mainText",
+      "text": "Ibn Hajar al-Asqaloniy meros tartibi va merosxo‘rlarning huquqlariga oid hadislarni batafsil sharhlagan. Qarang: «Fath al-Bari», 6732-hadis sharhi."
+    },
+    {
+      "id": "life_inheritance_21",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_inheritance_22",
+      "type": "mainText",
+      "text": "Inson vafot etganidan so‘ng qarindoshlar xotirjamlik bilan hujjatlarni yig‘ishlari, mol-mulk tarkibini aniqlashlari, qarzlar va haqiqiy vasiyat mavjudligini tekshirishlari, shundan keyingina meros masalalariga o‘tishlari kerak. Agar kelishmovchiliklar yuzaga kelsa yoki mol-mulk biznes, ko‘chmas mulk yoki murakkab majburiyatlar bilan bog‘liq bo‘lsa, bahsli qarorlarni mustaqil ravishda qabul qilmaslik lozim."
+    },
+    {
+      "id": "life_inheritance_23",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_inheritance_24",
+      "type": "commonMistake",
+      "text": "Qarzlar to‘lanishidan oldin mol-mulkni taqsimlash."
+    },
+    {
+      "id": "life_inheritance_25",
+      "type": "commonMistake",
+      "text": "Qonuniy merosxo‘rni o‘z haqidan mahrum qilish."
+    },
+    {
+      "id": "life_inheritance_26",
+      "type": "commonMistake",
+      "text": "Vasiyatni meros bilan aralashtirish."
+    },
+    {
+      "id": "life_inheritance_27",
+      "type": "commonMistake",
+      "text": "Mol-mulk yoki hujjatlarni yashirish."
+    },
+    {
+      "id": "life_inheritance_28",
+      "type": "commonMistake",
+      "text": "Murakkab nizolarni bilim va maslahat olmasdan hal qilish."
+    },
+    {
+      "id": "life_inheritance_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_inheritance_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_inheritance_31",
+      "type": "section",
+      "title": "Boshqa merosxo‘rlarning huquqlarini hurmat qilamanmi?"
+    },
+    {
+      "id": "life_inheritance_32",
+      "type": "section",
+      "title": "Vasiyat bilan meros o‘rtasidagi farqni tushunamanmi?"
+    },
+    {
+      "id": "life_inheritance_33",
+      "type": "section",
+      "title": "Mol-mulkka oid masalalarni xotirjam va adolat bilan hal qilishga tayyormanmi?"
+    },
+    {
+      "id": "life_inheritance_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_inheritance_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Islomdagi merosning umumiy qoidalarini o‘rganing.",
+        "Muhim mulkiy hujjatlar tartibda ekanini tekshiring.",
+        "Agar oilada hal qilinmagan mulkiy masalalar bo‘lsa, ularni xotirjam va hurmat bilan muhokama qiling.",
+        "Allohdan oilangizga adolat va totuvlik ato etishini so‘rang."
+      ]
+    },
+    {
+      "id": "life_inheritance_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_inheritance_37",
+      "type": "mainText",
+      "text": "Meros — Alloh belgilagan haq bo‘lib, u qarzlar ado etilib, haqiqiy vasiyat bajarilgandan keyin Shariat qoidalariga muvofiq taqsimlanishi kerak. Mo‘min barcha merosxo‘rlarning huquqlarini hurmat qiladi, belgilangan tartibni buzmaydi va oilada tinchlikni saqlashga intiladi. Merosxo‘rlarni aniqlash, ulushlarni hisoblash, vasiyat, qarzlar, hujjatlar, biznes, ko‘chmas mulk va mulkiy nizolarga oid har bir aniq holat ishonchli, ilmli olim hamda tegishli malakali yuristga murojaat qilishni talab qiladi."
+    }
+  ]
+}

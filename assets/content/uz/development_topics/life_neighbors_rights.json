@@ -1,0 +1,233 @@
+{
+  "lessonId": "topic_life_neighbors_rights",
+  "title": "Qo‘shnilarning huquqlari",
+  "subtitle": "Qo‘shnilar bilan yaxshi munosabat jamiyatda ishonch, xotirjamlik va xavfsizlikni mustahkamlaydi, shuningdek, insonga kundalik hayotda Islomning go‘zal axloqini namoyon etishga yordam beradi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_neighbors_rights_1",
+      "type": "section",
+      "title": "Qo‘shnilarning huquqlari"
+    },
+    {
+      "id": "life_neighbors_rights_2",
+      "type": "mainText",
+      "text": "Inson ibodatga juda katta e’tibor berishi mumkin, ammo shu bilan birga qo‘shnilariga so‘zi, shovqini, axlati, hurmatsizligi yoki beparvoligi bilan noqulaylik tug‘dirishi mumkin. Boshqalar esa qo‘shnilar bilan yaxshi munosabat din bilan bog‘liq emas, deb hisoblaydilar. Islom esa boshqacha ta’lim beradi: qo‘shni millati, moddiy ahvoli yoki dinidan qat’i nazar, o‘z huquqlariga ega."
+    },
+    {
+      "id": "life_neighbors_rights_3",
+      "type": "mainText",
+      "text": "Yechim shundaki, qo‘shnilarga zarar yetkazmaslik, ularga yaxshi muomala qilish, shaxsiy hayotini hurmat qilish, imkon qadar yordam berish va yuzaga kelgan kelishmovchiliklarni tinch yo‘l bilan hal etishga intilish kerak."
+    },
+    {
+      "id": "life_neighbors_rights_4",
+      "type": "section",
+      "title": "Nima uchun bu mavzuni o‘rganish muhim"
+    },
+    {
+      "id": "life_neighbors_rights_5",
+      "type": "introduction",
+      "text": "Qo‘shnilar bilan yaxshi munosabat jamiyatda ishonch, xotirjamlik va xavfsizlikni mustahkamlaydi, shuningdek, insonga kundalik hayotda Islomning go‘zal axloqini namoyon etishga yordam beradi."
+    },
+    {
+      "id": "life_neighbors_rights_6",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_neighbors_rights_7",
+      "type": "mainText",
+      "text": "Mo‘min qo‘shnilari uchun bezovtalik manbai emas, balki xotirjamlik manbai bo‘lishga intiladi."
+    },
+    {
+      "id": "life_neighbors_rights_8",
+      "type": "section",
+      "title": "Qur’on nima deydi"
+    },
+    {
+      "id": "life_neighbors_rights_9",
+      "type": "quranEvidence",
+      "text": "Alloh aytdi:\n«Allohga ibodat qiling va Unga hech narsani sherik qilmang. Ota-onaga, qarindoshlarga, yetimlarga, miskinlarga, qarindosh bo‘lgan qo‘shniga va qarindosh bo‘lmagan qo‘shniga yaxshilik qiling...»\n«An-Niso» surasi, 4:36.",
+      "_closed": true
+    },
+    {
+      "id": "life_neighbors_rights_10",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«...Odamlarga yaxshi so‘z ayting.»\n«Al-Baqara» surasi, 2:83.",
+      "_closed": true
+    },
+    {
+      "id": "life_neighbors_rights_11",
+      "type": "quranEvidence",
+      "text": "Shuningdek, Alloh aytdi:\n«Albatta, Alloh adolat qilishni va yaxshilik qilishni buyuradi...»\n«An-Nahl» surasi, 16:90.",
+      "_closed": true
+    },
+    {
+      "id": "life_neighbors_rights_12",
+      "type": "mainText",
+      "text": "Bu oyatlar odamlarga, jumladan qo‘shnilarga nisbatan yaxshilik, adolat va hurmat ko‘rsatishga undaydi."
+    },
+    {
+      "id": "life_neighbors_rights_13",
+      "type": "section",
+      "title": "Ishonchli Sunnat nima deydi"
+    },
+    {
+      "id": "life_neighbors_rights_14",
+      "type": "hadithEvidence",
+      "text": "Abu Shurayh رضي الله عنه rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Allohga qasamki, imon keltirmagan! Allohga qasamki, imon keltirmagan! Allohga qasamki, imon keltirmagan!» Undan so‘rashdi: «Kim, ey Allohning Rasuli?» U zot dedilar: «Qo‘shnisi uning zararidan omonda bo‘lmagan kishi.»\nSahih al-Buxoriy (6016); Sahih Muslim (46).",
+      "_closed": true
+    },
+    {
+      "id": "life_neighbors_rights_15",
+      "type": "hadithEvidence",
+      "text": "Oisha رضي الله عنها rivoyat qilganlar, Rasululloh ﷺ dedilar:\n«Jabroil menga qo‘shniga yaxshilik qilishni shunchalik ko‘p tavsiya qildiki, hatto uni merosxo‘rlardan biri qilib qo‘yadi, deb o‘yladim.»\nSahih al-Buxoriy (6014); Sahih Muslim (2625).",
+      "_closed": true
+    },
+    {
+      "id": "life_neighbors_rights_16",
+      "type": "section",
+      "title": "Buni Rasululloh ﷺning sahobalari qanday tushunganlar"
+    },
+    {
+      "id": "life_neighbors_rights_17",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari qo‘shnilarning huquqlariga jiddiy munosabatda bo‘lganlar, ularga zarar yetkazmaslikka harakat qilganlar, yaxshi qo‘shnichilik munosabatlarini saqlaganlar va go‘zal xulq faqat masjidda emas, balki kundalik hayotda ham namoyon bo‘lishini tushunganlar."
+    },
+    {
+      "id": "life_neighbors_rights_18",
+      "type": "section",
+      "title": "Olimlar qanday izoh berganlar"
+    },
+    {
+      "id": "life_neighbors_rights_19",
+      "type": "mainText",
+      "text": "Imom an-Navaviy qo‘shni haqidagi hadislarni sharhlar ekan, qo‘shniga so‘z bilan, amal bilan yoki har qanday nohaqlik orqali zarar yetkazish harom ekanini tushuntirgan. Ibn Hajar al-Asqaloniy esa qo‘shniga yaxshi munosabat yordam berish, ochiq chehralik, sabr va zarar yetkazishdan tiyilishni o‘z ichiga olishini ta’kidlagan. Qarang: «Sharh Sahih Muslim», 46 va 2625-raqamli hadislar sharhi; «Fath al-Bari», 6014 va 6016-raqamli hadislar sharhi."
+    },
+    {
+      "id": "life_neighbors_rights_20",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_neighbors_rights_21",
+      "type": "mainText",
+      "text": "Qo‘shnining huquqlari faqat janjal qilmaslik bilan cheklanmaydi. Bu uning tinchligi va shaxsiy hayotini hurmat qilish, tozalikni saqlash, xushmuomalalik, joiz ishlarda yordam berishga tayyor bo‘lish hamda kelishmovchiliklarni xotirjam va adolatli tarzda hal etishga intilishdir. Agar qo‘shni musulmon bo‘lmasa ham, bu uning yaxshi muomala va zarardan himoyalanish huquqini bekor qilmaydi."
+    },
+    {
+      "id": "life_neighbors_rights_22",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_neighbors_rights_23",
+      "type": "mainText",
+      "text": "Bir kishi kechqurun qo‘shnilarni bezovta qilmaslik uchun shovqinni kamaytiradi. Bir oila keksa qo‘shnisiga og‘ir xaridlarini ko‘tarib borishga yordam beradi. Avtoturargoh sababli kelib chiqqan bahsda qo‘shnilar bir-birini haqorat qilish o‘rniga muammoni xotirjam muhokama qilib, adolatli yechim topishga harakat qiladilar."
+    },
+    {
+      "id": "life_neighbors_rights_24",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_neighbors_rights_25",
+      "type": "commonMistake",
+      "text": "Yaxshi munosabat faqat musulmon qo‘shnilar bilan bo‘lishi shart, deb hisoblash."
+    },
+    {
+      "id": "life_neighbors_rights_26",
+      "type": "commonMistake",
+      "text": "Noqulaylik tug‘dirib, buni ahamiyatsiz deb bilish."
+    },
+    {
+      "id": "life_neighbors_rights_27",
+      "type": "commonMistake",
+      "text": "Qo‘shnilarning shaxsiy hayotiga aralashish."
+    },
+    {
+      "id": "life_neighbors_rights_28",
+      "type": "commonMistake",
+      "text": "Mojaroga tinch yechim izlash o‘rniga qo‘pollik bilan javob berish."
+    },
+    {
+      "id": "life_neighbors_rights_29",
+      "type": "section",
+      "title": "O‘zingizni tekshirib ko‘ring"
+    },
+    {
+      "id": "life_neighbors_rights_30",
+      "type": "questions",
+      "title": "O‘zingizni tekshirib ko‘ring",
+      "items": []
+    },
+    {
+      "id": "life_neighbors_rights_31",
+      "type": "section",
+      "title": "Qo‘shnilarim mening yonimda o‘zlarini xavfsiz his qiladilarmi?"
+    },
+    {
+      "id": "life_neighbors_rights_32",
+      "type": "section",
+      "title": "So‘zim yoki xatti-harakatim bilan ularga noqulaylik tug‘dirmayapmanmi?"
+    },
+    {
+      "id": "life_neighbors_rights_33",
+      "type": "section",
+      "title": "Kelishmovchilik bo‘lsa ham hurmat va tinchlikni saqlashga intilayapmanmi?"
+    },
+    {
+      "id": "life_neighbors_rights_34",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_neighbors_rights_35",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "items": [
+        "Qo‘shnilaringiz bilan salomlashing va ularga yaxshi muomala ko‘rsating.",
+        "Atrofdagilarga ortiqcha shovqin yoki boshqa noqulayliklar tug‘dirmayotganingizni tekshiring.",
+        "Imkon bo‘lsa, qo‘shningizga kichik bir joiz yordam ko‘rsating.",
+        "Agar hal qilinmagan mojaro bo‘lsa, uni xotirjam muhokama qilib, adolatli yechim topishga harakat qiling."
+      ]
+    },
+    {
+      "id": "life_neighbors_rights_36",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_neighbors_rights_37",
+      "type": "mainText",
+      "text": "Islom har bir qo‘shnining huquqlarini hurmat qilishni o‘rgatadi. Mo‘min zarar yetkazmaydi, yaxshi muomala qiladi, boshqalarning shaxsiy hayotini hurmat qiladi, imkon qadar yordam beradi va kelishmovchiliklarni tinch yo‘l bilan hal etishga intiladi. Bunday xulq odamlar o‘rtasidagi ishonchni mustahkamlaydi va Islomning go‘zal axloqining bir qismidir."
+    }
+  ]
+}

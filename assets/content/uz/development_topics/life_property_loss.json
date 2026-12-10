@@ -1,0 +1,123 @@
+{
+  "lessonId": "topic_life_property_loss",
+  "title": "Mol-mulkni yo‘qotish",
+  "subtitle": "«Mol-mulkni yo‘qotish» mavzusi bilimni, Alloh huzuridagi rostgo‘ylikni va odamlar haqqiga ehtiyotkor munosabatni talab qiladi. Uni shiorga, bitta iqtibosga yoki boshqalarning qalbini baholashga qisqartirib bo‘lmaydi. Material e’tiqod, niyat, amal va oqibat orasidagi bog‘lanishni ko‘rsatadi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_property_loss_1",
+      "type": "section",
+      "title": "Mavzu nega muhim"
+    },
+    {
+      "id": "life_property_loss_2",
+      "type": "introduction",
+      "text": "«Mol-mulkni yo‘qotish» mavzusi bilimni, Alloh huzuridagi rostgo‘ylikni va odamlar haqqiga ehtiyotkor munosabatni talab qiladi. Uni shiorga, bitta iqtibosga yoki boshqalarning qalbini baholashga qisqartirib bo‘lmaydi. Material e’tiqod, niyat, amal va oqibat orasidagi bog‘lanishni ko‘rsatadi."
+    },
+    {
+      "id": "life_property_loss_3",
+      "type": "section",
+      "title": "O‘rganish maqsadi"
+    },
+    {
+      "id": "life_property_loss_4",
+      "type": "mainText",
+      "text": "«Mol-mulkni yo‘qotish» mavzusida: O‘quvchi asosiy ma’naviy tamoyilni tushunishi, ikki chekkani tanishi, kichik va bajariladigan qadamni tanlashi hamda qachon olim, shifokor, psixolog, huquqshunos yoki boshqa mutaxassis kerakligini bilishi lozim."
+    },
+    {
+      "id": "life_property_loss_5",
+      "type": "section",
+      "title": "Qur’on va Sunnatdagi tayanch tamoyillar"
+    },
+    {
+      "id": "life_property_loss_6",
+      "type": "mainText",
+      "text": "«Mol-mulkni yo‘qotish» mavzusida: Qur’on adolat va ehsonni buyuradi (16:90), bilimsiz gapirishdan qaytaradi (17:36), o‘zini hisob-kitob qilishga chaqiradi (59:18) va o‘zgarishni insonning ichki islohiga bog‘laydi (13:11). Sunnat amallarni niyatga bog‘laydi (Buxoriy, №1; Muslim, №1907), boshqaga yaxshilik tilashni o‘rgatadi (Buxoriy, №13; Muslim, №45) va zarar yetkazishni rad etadi (Ibn Moja, №2340; daraja va kontekst tahrirda tekshiriladi)."
+    },
+    {
+      "id": "life_property_loss_7",
+      "type": "section",
+      "title": "Mavzuni qanday tushunish kerak"
+    },
+    {
+      "id": "life_property_loss_8",
+      "type": "mainText",
+      "text": "«Mol-mulkni yo‘qotish» mavzusida: Sinov joiz sabablarni qo‘llash majburiyatini bekor qilmaydi. Ruhiy ko‘mak davolanish, ish izlash, moliyaviy reja, huquqiy himoya va jamiyat yordamini to‘ldiradi, ularning o‘rnini bosmaydi. Qayg‘u, qo‘rquv va charchoq insoniy kechinmalardir; hayot uzoq buzilsa, professional yordam kerak."
+    },
+    {
+      "id": "life_property_loss_9",
+      "type": "section",
+      "title": "Amaliy tatbiq"
+    },
+    {
+      "id": "life_property_loss_10",
+      "type": "mainText",
+      "text": "«Mol-mulkni yo‘qotish» mavzusida: O‘zini oqlamasdan va tahqirlamasdan muhasaba qiling: fakt, niyat, boshqa insonning haqqi va ehtimoliy zararni yozing. So‘ng joiz qadam, muddat va yordam beradigan kishini belgilang. Taloq, mol-mulk, sog‘liq yoki xavfsizlik masalasida faqat ushbu o‘quv matniga tayanmang."
+    },
+    {
+      "id": "life_property_loss_11",
+      "type": "section",
+      "title": "Saqlanish kerak bo‘lgan xatolar"
+    },
+    {
+      "id": "life_property_loss_12",
+      "type": "mainText",
+      "text": "«Mol-mulkni yo‘qotish» mavzusida: Boshqalarning yashirin niyatini hukm qilmaslik; ruhiy nasihatni tibbiy tashxisga aylantirmaslik; bir fiqhiy qarashni yagona yo‘l deb ko‘rsatmaslik; diniy so‘zlarni nazorat, zo‘ravonlik yoki haqqni tortib olish uchun ishlatmaslik; manba va kontekstni tekshirmasdan iqtibos keltirmaslik."
+    },
+    {
+      "id": "life_property_loss_13",
+      "type": "section",
+      "title": "O‘zini tekshirish savollari"
+    },
+    {
+      "id": "life_property_loss_14",
+      "type": "questions",
+      "title": "O‘zini tekshirish savollari",
+      "items": [
+        "«Mol-mulkni yo‘qotish» mavzusida: 1. Qarorim asosida qaysi e’tiqod turibdi?",
+        "Kimning haqqiga ta’sir qiladi?",
+        "Tekshirilgan dalil bormi?",
+        "Bugun qaysi kichik qadamni tashlayman?",
+        "Mutaxassis maslahati kerakmi?"
+      ]
+    },
+    {
+      "id": "life_property_loss_15",
+      "type": "section",
+      "title": "Qisqa xulosa"
+    },
+    {
+      "id": "life_property_loss_16",
+      "type": "mainText",
+      "text": "«Mol-mulkni yo‘qotish» mavzusini to‘g‘ri o‘rganish ixlos, bilim, amal va mas’uliyatni birlashtiradi. Maqsad boshqalarni shoshma hukm qilish emas, Allohga ibodat va o‘zini isloh qilishdir."
+    }
+  ]
+}

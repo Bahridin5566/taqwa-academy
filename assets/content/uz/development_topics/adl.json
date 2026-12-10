@@ -1,0 +1,460 @@
+{
+  "lessonId": "topic_character_adl",
+  "title": "Adolat",
+  "subtitle": "Adolat — har bir kishiga uning huquqini berish va haqiqatni shaxsiy manfaatdan ustun qo‘yish.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Nahl 16:90; Al-Ma'idah 5:8; An-Nisa 4:135",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Muslim 1827; Al-Bukhari 2447; Muslim 2578",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "adl_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "adl_why_1",
+      "type": "introduction",
+      "text": "Ikki hakamni tasavvur qiling."
+    },
+    {
+      "id": "adl_why_2",
+      "type": "introduction",
+      "text": "Ulardan biri qarorlarini o‘zining xohishi, manfaati yoki qo‘rquvi asosida chiqaradi."
+    },
+    {
+      "id": "adl_why_3",
+      "type": "introduction",
+      "text": "Ikkinchisi esa o‘z manfaatiga, qarindoshlari yoki do‘stlariga qarshi bo‘lsa ham, doimo adolat bilan hukm qiladi."
+    },
+    {
+      "id": "adl_why_4",
+      "type": "introduction",
+      "text": "Odamlar qaysi biriga ko‘proq ishonadilar?"
+    },
+    {
+      "id": "adl_why_5",
+      "type": "introduction",
+      "text": "Alloh qaysi birini yaxshi ko‘radi?"
+    },
+    {
+      "id": "adl_why_6",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "adl_why_7",
+      "type": "introduction",
+      "text": "Aynan adolat Islomning eng buyuk asoslaridan biridir."
+    },
+    {
+      "id": "adl_why_8",
+      "type": "introduction",
+      "text": "Oilalar, jamiyatlar, davlatlar va insonlar o‘rtasidagi munosabatlar aynan adolat ustiga quriladi."
+    },
+    {
+      "id": "adl_why_9",
+      "type": "introduction",
+      "text": "Adolatsiz tinchlikni, ishonchni va insonlarning huquqlarini saqlab bo‘lmaydi."
+    },
+    {
+      "id": "adl_why_10",
+      "type": "introduction",
+      "text": "Adolat faqat qozilar va rahbarlarning vazifasi emas."
+    },
+    {
+      "id": "adl_why_11",
+      "type": "introduction",
+      "text": "Har bir musulmon oilasida, ishida, savdosida, do‘stligi, tortishuvlari va hatto o‘ziga nisbatan ham adolatli bo‘lishi shart."
+    },
+    {
+      "id": "adl_why_12",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida eng go‘zal tarzda namoyon bo‘lgan."
+    },
+    {
+      "id": "adl_why_13",
+      "type": "introduction",
+      "text": "U zot eng yaqin insonlari haqida gap ketganda ham adolatdan chekinmaganlar."
+    },
+    {
+      "id": "adl_why_14",
+      "type": "introduction",
+      "text": "Shuning uchun Islom adolat shaxsiy manfaat, hissiyot va insoniy moyilliklardan ustun turishi kerakligini o‘rgatadi."
+    },
+    {
+      "id": "adl_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Islomda adolat nimani anglatishini;",
+        "nima uchun Alloh har doim adolatli bo‘lishni buyurganini;",
+        "adolat kundalik hayotda qanday namoyon bo‘lishini;",
+        "nima uchun adolatsizlik eng og‘ir gunohlardan biri ekanini;",
+        "o‘zingizda adolatli munosabatni qanday tarbiyalashni."
+      ]
+    },
+    {
+      "id": "adl_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "adl_main_1",
+      "type": "mainText",
+      "text": "Adolat — bu inson har bir kishiga o‘z haq-huquqini beradigan, Alloh belgilagan chegaralarni buzmaydigan va qarorlarini nafs istaklari emas, balki haqiqat asosida qabul qiladigan fazilatdir. Adolat jamiyatni mustahkamlaydi, insonlarning huquqlarini himoya qiladi va insonni Allohning roziligiga yaqinlashtiradi."
+    },
+    {
+      "id": "adl_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "adl_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Albatta, Alloh adolatni, yaxshilik qilishni va qarindoshlarga yaxshilik ko‘rsatishni buyuradi. U fahsh ishlardan, munkardan va zulmdan qaytaradi.\"\n\"An-Nahl\" surasi, 16:90."
+    },
+    {
+      "id": "adl_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nAlloh ushbu ulug‘ oyatni aynan adolat buyrug‘i bilan boshlaydi. Bu adolat inson va jamiyat hayotining eng muhim poydevorlaridan biri ekanini ko‘rsatadi."
+    },
+    {
+      "id": "adl_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey iymon keltirganlar! Alloh uchun qat'iy turib, adolat bilan guvohlik bering. Biror qavmga bo‘lgan nafratingiz sizni adolatsizlik qilishga undamasin. Adolat qilinglar! Bu taqvoga yaqinroqdir.\"\n\"Al-Moida\" surasi, 5:8."
+    },
+    {
+      "id": "adl_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMusulmon hatto o‘zi yoqtirmaydigan kishilarga nisbatan ham adolatli bo‘lishi shart. Shaxsiy hissiyotlar hech qachon adolatsizlikka sabab bo‘lmasligi kerak."
+    },
+    {
+      "id": "adl_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ey iymon keltirganlar! Alloh uchun adolatni mahkam tuting va guvohlik bering, garchi bu o‘zingizga, ota-onangizga yoki yaqin qarindoshlaringizga qarshi bo‘lsa ham.\"\n\"An-Niso\" surasi, 4:135."
+    },
+    {
+      "id": "adl_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nHaqiqiy adolat insonning o‘ziga zarar bo‘lgan paytda sinovdan o‘tadi. Mo‘min haqiqatni o‘z manfaatidan ustun qo‘yishi lozim."
+    },
+    {
+      "id": "adl_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "adl_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Amr رضي الله عنهما rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Adolatli kishilar Alloh huzurida Rahmonning o‘ng tomonida nurdan bo‘lgan minbarlarda bo‘ladilar. Ular hukmlarida, oilalariga nisbatan va o‘zlariga ishonib topshirilgan barcha ishlarda adolat qilgan kishilardir.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", Hadis №1827."
+    },
+    {
+      "id": "adl_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nAlloh adolatli insonlar uchun ulug‘ mukofot tayyorlagan. Adolat faqat rahbarlar va qozilardan emas, balki har bir insondan o‘z zimmasidagi barcha mas'uliyatlarda talab qilinadi."
+    },
+    {
+      "id": "adl_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Zulmdan saqlaninglar, chunki zulm Qiyomat kunida zulmatlarga aylanadi.\"\nRivoyat qilgan:\nImom al-Buxoriy, \"Sahih\", Hadis №2447.\nImom Muslim, \"Sahih\", Hadis №2578."
+    },
+    {
+      "id": "adl_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nHar qanday adolatsizlik — katta bo‘ladimi yoki kichik — og‘ir oqibatlarga ega. Mo‘min boshqalarning haq-huquqlarini poymol qilishdan qo‘rqishi va doimo adolatni saqlashga intilishi kerak."
+    },
+    {
+      "id": "adl_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "adl_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه aytganlar:\n\"Adolatsiz boshqaruvda hech qanday yaxshilik yo‘q.\"\nBu mashhur hikmat Umar رضي الله عنهning odamlarni boshqarish haqidagi qarashlarini aks ettiradi va Islom tarixi hamda axloqiga oid kitoblarda ko‘p keltirilgan."
+    },
+    {
+      "id": "adl_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar adolat har qanday tartibning poydevori ekanini yaxshi tushunganlar. Adolat yo‘qolgan joyda zulm, adovat va jamiyatning buzilishi boshlanadi."
+    },
+    {
+      "id": "adl_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه aytganlar:\n\"Adolat ko‘plab nafl ibodatlardan afzaldir.\"\nManba:\nBu Ibn Mas'ud رضي الله عنهning mashhur hikmatli so‘zi bo‘lib, ilk asarlar to‘plamlarida va Islom axloqiga oid kitoblarda keltirilgan."
+    },
+    {
+      "id": "adl_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nBa'zi insonlar ko‘plab nafl amallarni bajarishga harakat qiladilar, ammo boshqalarga nisbatan adolatsizlik qiladilar. Holbuki, adolat har bir musulmonning farz mas'uliyati bo‘lib, u ko‘plab qo‘shimcha ibodatlardan ustun turadi."
+    },
+    {
+      "id": "adl_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "adl_scholars_1",
+      "type": "mainText",
+      "text": "Imom an-Navaviy رحمه الله yozganlar:"
+    },
+    {
+      "id": "adl_scholars_2",
+      "type": "quote",
+      "text": "\"Adolat — bu har bir kishiga uning haqini berish va zulm hamda tarafkashlikdan uzoq bo‘lishdir.\""
+    },
+    {
+      "id": "adl_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Sharh Sahih Muslim\"* (adolat haqidagi hadislarga sharhlari)."
+    },
+    {
+      "id": "adl_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar adolat xolislikni talab qilishini eslatadi."
+    },
+    {
+      "id": "adl_scholars_5",
+      "type": "mainText",
+      "text": "Inson muhabbat, nafrat yoki shaxsiy manfaat tufayli haqiqatdan chekinmasligi kerak."
+    },
+    {
+      "id": "adl_scholars_6",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "adl_scholars_7",
+      "type": "quote",
+      "text": "\"Osmonlar va yer adolat ustida barpo bo‘lgan.\""
+    },
+    {
+      "id": "adl_scholars_8",
+      "type": "mainText",
+      "text": "Manba: *\"At-Turuq al-Hukmiyya\".*"
+    },
+    {
+      "id": "adl_scholars_9",
+      "type": "mainText",
+      "text": "Bu so‘zlar adolatning naqadar ulug‘ ekanini ko‘rsatadi."
+    },
+    {
+      "id": "adl_scholars_10",
+      "type": "mainText",
+      "text": "Alloh uni insonlar hayoti tayanadigan eng buyuk qonunlardan biri qilib qo‘ygan."
+    },
+    {
+      "id": "adl_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "adl_simple_1",
+      "type": "mainText",
+      "text": "Adolat (al-'adl, العدل) — bu qarindoshlik, boylik, martaba, millat yoki shaxsiy manfaat sababli hech kimga yon bosmasdan, haqiqatni saqlash va har bir insonga uning haqini berishdir."
+    },
+    {
+      "id": "adl_simple_2",
+      "type": "mainText",
+      "text": "Adolatli inson:"
+    },
+    {
+      "id": "adl_simple_3",
+      "type": "mainText",
+      "text": "haqiqatni aytadi, hatto bu qiyin bo‘lsa ham;"
+    },
+    {
+      "id": "adl_simple_4",
+      "type": "mainText",
+      "text": "odamlarning mavqeidan qat'i nazar ularga teng munosabatda bo‘ladi;"
+    },
+    {
+      "id": "adl_simple_5",
+      "type": "mainText",
+      "text": "hech kimga zulm qilmaydi;"
+    },
+    {
+      "id": "adl_simple_6",
+      "type": "mainText",
+      "text": "savdo va ishda halol bo‘ladi;"
+    },
+    {
+      "id": "adl_simple_7",
+      "type": "mainText",
+      "text": "va'dalariga vafo qiladi;"
+    },
+    {
+      "id": "adl_simple_8",
+      "type": "mainText",
+      "text": "xatolarini tan oladi va ularni tuzatadi."
+    },
+    {
+      "id": "adl_simple_9",
+      "type": "mainText",
+      "text": "Haqiqiy adolat kuchli fe'l-atvorni talab qiladi."
+    },
+    {
+      "id": "adl_simple_10",
+      "type": "mainText",
+      "text": "Manfaatga mos kelganda adolatli bo‘lish oson."
+    },
+    {
+      "id": "adl_simple_11",
+      "type": "mainText",
+      "text": "Ammo haqiqiy adolat inson haqiqat yo‘lida o‘z manfaatidan voz kecha olganida namoyon bo‘ladi."
+    },
+    {
+      "id": "adl_simple_12",
+      "type": "mainText",
+      "text": "Tarozini tasavvur qiling."
+    },
+    {
+      "id": "adl_simple_13",
+      "type": "mainText",
+      "text": "Agar uning ikkala pallasi teng bo‘lsa, u to‘g‘ri natijani ko‘rsatadi."
+    },
+    {
+      "id": "adl_simple_14",
+      "type": "mainText",
+      "text": "Ammo bir tomonga ozgina ortiqcha yuk qo‘yilsa, natija noto‘g‘ri bo‘ladi."
+    },
+    {
+      "id": "adl_simple_15",
+      "type": "mainText",
+      "text": "Adolat ham xuddi shunday."
+    },
+    {
+      "id": "adl_simple_16",
+      "type": "mainText",
+      "text": "Inson his-tuyg‘ulari, manfaati yoki do‘stligiga qarorlariga ta'sir qilishiga yo‘l qo‘ysa, muvozanat buziladi."
+    },
+    {
+      "id": "adl_simple_17",
+      "type": "mainText",
+      "text": "Adolat insondan odamga emas, haqiqatga qarashni talab qiladi."
+    },
+    {
+      "id": "adl_simple_18",
+      "type": "mainText",
+      "text": "Shuning uchun u odamlar o‘rtasidagi ishonchning asosidir."
+    },
+    {
+      "id": "adl_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "adl_life_examples",
+      "type": "list",
+      "items": [
+        "Agar uning ikkala pallasi teng bo‘lsa, u to‘g‘ri natijani ko‘rsatadi.",
+        "Ammo bir tomonga ozgina ortiqcha yuk qo‘yilsa, natija noto‘g‘ri bo‘ladi.",
+        "Inson his-tuyg‘ulari, manfaati yoki do‘stligiga qarorlariga ta'sir qilishiga yo‘l qo‘ysa, muvozanat buziladi."
+      ]
+    },
+    {
+      "id": "adl_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "adl_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"Faqat menga yaxshi munosabatda bo‘lgan odamlarga nisbatan adolatli bo‘lishim kerak.\" Yo‘q. Islom hatto yoqtirmaydigan odamlarga nisbatan ham adolatli bo‘lishni buyuradi."
+    },
+    {
+      "id": "adl_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Agar u mening qarindoshim yoki do‘stim bo‘lsa, u nohaq bo‘lsa ham uni himoya qilishim mumkin.\" Yo‘q. Qarindoshlik va do‘stlik adolatni buzishga sabab bo‘la olmaydi. Haqiqat har doim shaxsiy munosabatlardan ustun turishi kerak."
+    },
+    {
+      "id": "adl_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Kichik adolatsizlikning zarari yo‘q.\" Yo‘q. Har qanday zulm va boshqalarning haqqini poymol qilish Qiyomat kuni uchun javobgarlikni keltirib chiqaradi. Hatto eng kichik adolatsizlik ham Alloh huzurida xavflidir."
+    },
+    {
+      "id": "adl_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Adolat faqat qozilar va rahbarlarning vazifasidir.\" Yo‘q. Har bir inson har kuni qarorlar qabul qiladi: oilasida, ishida, savdosida, farzand tarbiyasida va odamlar bilan munosabatlarida. Bu holatlarning barchasida u adolatli bo‘lishga majburdir."
+    },
+    {
+      "id": "adl_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "adl_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men haqiqatni doimo aytamanmi, hatto u o‘zimga qarshi bo‘lsa ham?",
+        "Odamlarning boyligi yoki mavqeidan qat'i nazar, ularga teng munosabatda bo‘lamanmi?",
+        "Yaqinlarimning xatolarini faqat ular menga yaqin bo‘lgani uchun oqlamaymanmi?",
+        "Ishimda, savdomda va zimmamdagi vazifalarda halolmanmi?",
+        "Shaxsiy manfaatim uchun boshqalarning haq-huquqlarini buzmaymanmi?"
+      ]
+    },
+    {
+      "id": "adl_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "adl_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Har bir muhim qarordan oldin o‘zingizga shunday savol bering: \"Bu Alloh huzurida adolatlimi?\"",
+        "Agar biror kishiga nisbatan adolatsizlik qilganingizni anglasangiz, darhol xatoyingizni tuzating va zarur bo‘lsa, undan uzr so‘rang.",
+        "Har kuni kechqurun ilovaga shaxsiy his-tuyg‘ularingiz yoki manfaatingizga qaramay adolatli qaror qabul qilgan bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "adl_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "adl_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Adolat Islomning eng buyuk asoslaridan biridir.",
+        "U haqiqatni his-tuyg‘ular, qarindoshlik va shaxsiy manfaatlardan ustun qo‘yishni talab qiladi.",
+        "Alloh adolatli insonlarni sevadi va ular uchun ulkan mukofot tayyorlagan.",
+        "Adolatsizlik Qiyomat kunidagi azob sabablaridan biridir.",
+        "Rasululloh ﷺ hayotning barcha sohalarida adolatning eng mukammal namunasi edilar.",
+        "Inson boshqalarga nisbatan qanchalik adolatli bo‘lsa, Allohning roziligiga shunchalik yaqin bo‘ladi."
+      ]
+    }
+  ]
+}

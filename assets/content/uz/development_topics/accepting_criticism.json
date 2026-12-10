@@ -1,0 +1,625 @@
+{
+  "lessonId": "topic_character_accepting_criticism",
+  "title": "Tanqidni qanday qabul qilish kerak",
+  "subtitle": "Tanqidni to‘g‘ri qabul qilish — tanbehlarni xotirjam tinglash, ulardagi haqiqatni izlash va xatolarni tuzatishdir; mo‘min kibrning o‘sishga to‘sqinlik qilishiga yo‘l qo‘ymaydi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Al-Furqan 25:73; Az-Zariyat 51:55; Az-Zumar 39:18",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim",
+      "reference": "Muslim 91; Muslim 49",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; ash-Shafii",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "accepting_criticism_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "accepting_criticism_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "accepting_criticism_why_2",
+      "type": "introduction",
+      "text": "Birinchi odam har qanday tanqidni juda og‘ir qabul qiladi."
+    },
+    {
+      "id": "accepting_criticism_why_3",
+      "type": "introduction",
+      "text": "Kimdir uning xatosini ko‘rsatishi bilan u darhol o‘zini oqlashni boshlaydi."
+    },
+    {
+      "id": "accepting_criticism_why_4",
+      "type": "introduction",
+      "text": "U suhbatdoshining so‘zini bo‘ladi, jahli chiqadi, javoban boshqaning xatosini topishga harakat qiladi va uni tahqirlamoqchi bo‘lishyapti, deb o‘ylaydi."
+    },
+    {
+      "id": "accepting_criticism_why_5",
+      "type": "introduction",
+      "text": "Hatto tanqid adolatli bo‘lsa ham, uni qabul qilishni istamaydi."
+    },
+    {
+      "id": "accepting_criticism_why_6",
+      "type": "introduction",
+      "text": "Natijada u bir xil xatolarni qayta-qayta takrorlaydi."
+    },
+    {
+      "id": "accepting_criticism_why_7",
+      "type": "introduction",
+      "text": "Ikkinchi odam ham tanqidni eshitishni yoqtirmaydi."
+    },
+    {
+      "id": "accepting_criticism_why_8",
+      "type": "introduction",
+      "text": "Ammo u o‘zini boshqara oladi."
+    },
+    {
+      "id": "accepting_criticism_why_9",
+      "type": "introduction",
+      "text": "Avval xotirjam tinglaydi."
+    },
+    {
+      "id": "accepting_criticism_why_10",
+      "type": "introduction",
+      "text": "Keyin aytilgan gaplar haqida o‘ylaydi."
+    },
+    {
+      "id": "accepting_criticism_why_11",
+      "type": "introduction",
+      "text": "Agar tanqid haqli bo‘lsa, nasihat qilgan kishiga minnatdorchilik bildiradi va o‘zini tuzatishga harakat qiladi."
+    },
+    {
+      "id": "accepting_criticism_why_12",
+      "type": "introduction",
+      "text": "Agar tanqid adolatsiz bo‘lsa, qo‘pollik bilan javob bermaydi, balki xotirjamlik va qadr-qimmatini saqlab qoladi."
+    },
+    {
+      "id": "accepting_criticism_why_13",
+      "type": "introduction",
+      "text": "Vaqt o‘tishi bilan bunday inson donoroq, tajribaliroq va xarakter jihatidan kuchliroq bo‘ladi."
+    },
+    {
+      "id": "accepting_criticism_why_14",
+      "type": "introduction",
+      "text": "Qaysi biri tezroq rivojlanadi?"
+    },
+    {
+      "id": "accepting_criticism_why_15",
+      "type": "introduction",
+      "text": "Alloh qaysi biriga o‘zini tuzatish yo‘lini osonroq ochadi?"
+    },
+    {
+      "id": "accepting_criticism_why_16",
+      "type": "introduction",
+      "text": "Javob aniq."
+    },
+    {
+      "id": "accepting_criticism_why_17",
+      "type": "introduction",
+      "text": "Aynan tanqidni to‘g‘ri qabul qila olish kamtarlik, donolik va go‘zal Islomiy axloqning muhim belgilaridan biridir."
+    },
+    {
+      "id": "accepting_criticism_why_18",
+      "type": "introduction",
+      "text": "To‘g‘ri qabul qilingan tanqid insonga o‘z kamchiliklarini ko‘rishga, xatolarini tuzatishga va yaxshiroq bo‘lishga yordam beradi."
+    },
+    {
+      "id": "accepting_criticism_why_19",
+      "type": "introduction",
+      "text": "Tanqidga noto‘g‘ri munosabat esa insonning rivojlanish yo‘lini to‘sadi."
+    },
+    {
+      "id": "accepting_criticism_why_20",
+      "type": "introduction",
+      "text": "Kibr insonni o‘zini oqlashga majbur qiladi."
+    },
+    {
+      "id": "accepting_criticism_why_21",
+      "type": "introduction",
+      "text": "Manmanlik esa o‘z xatosini tan olishga to‘sqinlik qiladi."
+    },
+    {
+      "id": "accepting_criticism_why_22",
+      "type": "introduction",
+      "text": "G‘azab esa xotirjam o‘ylash imkoniyatini yo‘qotadi."
+    },
+    {
+      "id": "accepting_criticism_why_23",
+      "type": "introduction",
+      "text": "Ko‘pincha muammo tanqidning o‘zida emas, balki insonning unga bo‘lgan munosabatidadir."
+    },
+    {
+      "id": "accepting_criticism_why_24",
+      "type": "introduction",
+      "text": "Hatto yoqimsiz tanqid ham inson undan foyda chiqara olsa, katta yaxshilikka sabab bo‘lishi mumkin."
+    },
+    {
+      "id": "accepting_criticism_why_25",
+      "type": "introduction",
+      "text": "Barcha payg‘ambarlar haqiqatni uni kim aytganidan qat'i nazar qabul qilganlar."
+    },
+    {
+      "id": "accepting_criticism_why_26",
+      "type": "introduction",
+      "text": "Ular o‘z ummatlariga haqiqatni o‘z nafsidan ko‘ra ko‘proq sevishni o‘rgatganlar."
+    },
+    {
+      "id": "accepting_criticism_why_27",
+      "type": "introduction",
+      "text": "Bu fazilat Rasululloh ﷺning hayotlarida ayniqsa yaqqol namoyon bo‘lgan."
+    },
+    {
+      "id": "accepting_criticism_why_28",
+      "type": "introduction",
+      "text": "U zotga haqiqatga mos keladigan gap aytilganida, uni donolik bilan qabul qilganlar va musulmonlarga o‘z fikrlarini haqiqatdan ustun qo‘ymaslikni o‘rgatganlar."
+    },
+    {
+      "id": "accepting_criticism_why_29",
+      "type": "introduction",
+      "text": "Shuning uchun Islom insonni nafaqat nasihat berishga, balki tanqid va tanbehni munosib qabul qilishga ham tarbiyalaydi."
+    },
+    {
+      "id": "accepting_criticism_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "nima uchun adolatli tanqidni qabul qilish kuchli xarakterning belgisi ekanini;",
+        "Qur'on va Sunnat tanqid va tanbehlarga qanday munosabatda bo‘lishni o‘rgatishini;",
+        "qaysi xatolar foydali tanqidni qabul qilishga to‘sqinlik qilishini;",
+        "foydali tanqidni adolatsiz ayblovdan qanday ajratishni;",
+        "qanday qilib tanqidni Allohning roziligiga yaqinlashtiradigan tarzda qabul qilishni."
+      ]
+    },
+    {
+      "id": "accepting_criticism_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "accepting_criticism_main_1",
+      "type": "mainText",
+      "text": "Tanqidni to‘g‘ri qabul qilish — bu tanbehlarni xotirjam tinglash, ulardagi haqiqatni samimiy izlash, o‘z xatolarini tuzatish va kibrning ma'naviy hamda axloqiy o‘sishga to‘sqinlik qilishiga yo‘l qo‘ymaslikdir."
+    },
+    {
+      "id": "accepting_criticism_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "accepting_criticism_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Taqvodor kishilarga Parvardigorining oyatlari eslatilganda, ular ularga ko‘r va kar bo‘lib yuz o‘girmaydilar.\"\n\"Al-Furqon\" surasi, 25:73."
+    },
+    {
+      "id": "accepting_criticism_quran_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nMo‘min foydali eslatmani rad etmaydi. U haqiqatga e'tibor beradi va undan foyda olishga harakat qiladi."
+    },
+    {
+      "id": "accepting_criticism_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Eslatib tur, albatta eslatma mo‘minlarga foyda beradi.\"\n\"Az-Zoriyot\" surasi, 51:55."
+    },
+    {
+      "id": "accepting_criticism_quran_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nTanbeh va eslatmalar o‘zini tuzatishni istagan insonga foyda beradi."
+    },
+    {
+      "id": "accepting_criticism_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n\"Ular so‘zni diqqat bilan tinglaydilar va uning eng yaxshisiga ergashadilar. Ana o‘shalarni Alloh hidoyat qilgan va ana o‘shalar aql egalaridir.\"\n\"Az-Zumar\" surasi, 39:18."
+    },
+    {
+      "id": "accepting_criticism_quran_3_explanation",
+      "type": "mainText",
+      "text": "Ushbu oyatdan nimani tushunamiz?\n\nDono inson avval diqqat bilan tinglaydi, keyin haqiqatni tanlaydi va unga ergashadi."
+    },
+    {
+      "id": "accepting_criticism_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "accepting_criticism_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abu Hurayra رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Kibr — bu haqiqatni rad etish va odamlarni mensimaslikdir.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №91."
+    },
+    {
+      "id": "accepting_criticism_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nKibr tufayli haqli tanqidni rad etish manmanlikning belgilaridan biridir. Mo‘min haqiqatni uni kim aytganidan qat'i nazar qabul qiladi."
+    },
+    {
+      "id": "accepting_criticism_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abu Sa'id al-Xudriy رضي الله عنه rivoyat qiladilar:\nRasululloh ﷺ dedilar:\n\"Sizlardan kim bir munkarni ko‘rsa, uni qo‘li bilan o‘zgartirsin. Agar bunga qodir bo‘lmasa, tili bilan. Agar bunga ham qodir bo‘lmasa, qalbi bilan (uni yomon ko‘rsin). Bu esa iymonning eng zaif darajasidir.\"\nRivoyat qilgan:\nImom Muslim, \"Sahih\", hadis №49."
+    },
+    {
+      "id": "accepting_criticism_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu hadisdan nimani tushunamiz?\n\nIslom insonni eslatma va tanbehlarni qabul qilishga hamda o‘z xatolarini tuzatishga undaydi. Agar tanqid insonni noto‘g‘ri ishdan qaytishga yordam bersa, u ma'naviy o‘sish va Allohning roziligiga yaqinlashish sababiga aylanadi."
+    },
+    {
+      "id": "accepting_criticism_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "accepting_criticism_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn al-Xattob رضي الله عنه aytganlar:\n\"Alloh mening kamchiliklarimni menga ko‘rsatgan kishiga rahmat qilsin.\"\nManba:\nBu Umar رضي الله عنهning mashhur hikmatli so‘zlaridan bo‘lib, Islom axloqi va roshid xalifalar hayoti haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "accepting_criticism_companion_1_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nSahobalar tanqidni tahqir deb emas, balki o‘z kamchiliklarini tuzatish imkoniyati deb bilganlar. Ular o‘z xatolarini samimiyat bilan ko‘rsatgan kishilarga minnatdor bo‘lganlar."
+    },
+    {
+      "id": "accepting_criticism_companion_2",
+      "type": "hadithEvidence",
+      "text": "Ali ibn Abu Tolib رضي الله عنه aytganlar:\n\"Kim aytayotganiga emas, nima aytilayotganiga qarang.\"\nManba:\nBu Ali رضي الله عنهning mashhur hikmatli so‘zlaridan bo‘lib, Islom hikmati haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "accepting_criticism_companion_2_explanation",
+      "type": "mainText",
+      "text": "Ushbu so‘zlardan nimani tushunamiz?\n\nDono inson gapirayotgan odamning shaxsiga emas, uning so‘zlarining haqiqatiga baho beradi. Hatto tanqid bizga yoqmaydigan insondan kelgan bo‘lsa ham, unda haqiqat bo‘lishi mumkin."
+    },
+    {
+      "id": "accepting_criticism_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "accepting_criticism_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله yozganlar:"
+    },
+    {
+      "id": "accepting_criticism_scholars_2",
+      "type": "quote",
+      "text": "\"Baxtli inson — o‘z kamchiliklari uni boshqalarning ayblarini qidirishdan chalg‘itadigan kishidir.\""
+    },
+    {
+      "id": "accepting_criticism_scholars_3",
+      "type": "mainText",
+      "text": "Manba: *\"Al-Favoid\".*"
+    },
+    {
+      "id": "accepting_criticism_scholars_4",
+      "type": "mainText",
+      "text": "Bu so‘zlar inson avvalo o‘zini isloh qilish bilan mashg‘ul bo‘lishi, boshqalarning xatolarini qidirishga berilmasligi kerakligini eslatadi."
+    },
+    {
+      "id": "accepting_criticism_scholars_5",
+      "type": "mainText",
+      "text": "Imom ash-Shofi'iy رحمه الله aytganlar:"
+    },
+    {
+      "id": "accepting_criticism_scholars_6",
+      "type": "quote",
+      "text": "\"Men hech qachon biror kishi bilan haqiqat mening tilimdan yoki uning tilidan ayon bo‘lishini istamasdan bahslashmaganman.\""
+    },
+    {
+      "id": "accepting_criticism_scholars_7",
+      "type": "mainText",
+      "text": "Bu so‘z Imom ash-Shofi'iyning hayoti va axloqi haqidagi kitoblarda keltirilgan."
+    },
+    {
+      "id": "accepting_criticism_scholars_8",
+      "type": "mainText",
+      "text": "Bu bizga haqiqatni o‘zimizning haq bo‘lib chiqish istagimizdan ko‘ra ko‘proq sevishni o‘rgatadi."
+    },
+    {
+      "id": "accepting_criticism_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "accepting_criticism_simple_1",
+      "type": "mainText",
+      "text": "Islomda tanqidni qabul qilish haqiqat oldida kamtarlikdan boshlanadi."
+    },
+    {
+      "id": "accepting_criticism_simple_2",
+      "type": "mainText",
+      "text": "Mo‘min har bir inson xato qilishi mumkinligini biladi."
+    },
+    {
+      "id": "accepting_criticism_simple_3",
+      "type": "mainText",
+      "text": "Shuning uchun u o‘zini tanbeh va tanqiddan ustun deb hisoblamaydi."
+    },
+    {
+      "id": "accepting_criticism_simple_4",
+      "type": "mainText",
+      "text": "Agar kimdir uning xatosini ko‘rsatsa, avvalo aytilgan gap haqmi yoki yo‘qligini tushunishga harakat qiladi."
+    },
+    {
+      "id": "accepting_criticism_simple_5",
+      "type": "mainText",
+      "text": "Agar tanqid haqli bo‘lsa, o‘zini tuzatish imkonini bergani uchun Allohga shukr qiladi."
+    },
+    {
+      "id": "accepting_criticism_simple_6",
+      "type": "mainText",
+      "text": "Agar tanqid adolatsiz bo‘lsa, xotirjamligini saqlaydi va adolatsizlikka adolatsizlik bilan javob bermaydi."
+    },
+    {
+      "id": "accepting_criticism_simple_7",
+      "type": "mainText",
+      "text": "Tanqidni qabul qilish har qanday ayblovni tan olish degani emas."
+    },
+    {
+      "id": "accepting_criticism_simple_8",
+      "type": "mainText",
+      "text": "Bu Alloh huzurida o‘zini halol tekshirish va agar haqiqat mavjud bo‘lsa, uni qabul qilishni anglatadi."
+    },
+    {
+      "id": "accepting_criticism_simple_9",
+      "type": "mainText",
+      "text": "Tanqidga to‘g‘ri munosabat quyidagilarni o‘z ichiga oladi:"
+    },
+    {
+      "id": "accepting_criticism_simple_10",
+      "type": "mainText",
+      "text": "kamtarlik;"
+    },
+    {
+      "id": "accepting_criticism_simple_11",
+      "type": "mainText",
+      "text": "xotirjamlik;"
+    },
+    {
+      "id": "accepting_criticism_simple_12",
+      "type": "mainText",
+      "text": "haqiqatni izlash istagi;"
+    },
+    {
+      "id": "accepting_criticism_simple_13",
+      "type": "mainText",
+      "text": "xatolarini tan olishga tayyorlik;"
+    },
+    {
+      "id": "accepting_criticism_simple_14",
+      "type": "mainText",
+      "text": "foydali tanqid uchun minnatdorlik;"
+    },
+    {
+      "id": "accepting_criticism_simple_15",
+      "type": "mainText",
+      "text": "o‘zini tuzatishga intilish;"
+    },
+    {
+      "id": "accepting_criticism_simple_16",
+      "type": "mainText",
+      "text": "sabr."
+    },
+    {
+      "id": "accepting_criticism_simple_17",
+      "type": "mainText",
+      "text": "Noto‘g‘ri munosabat turli ko‘rinishlarda namoyon bo‘ladi:"
+    },
+    {
+      "id": "accepting_criticism_simple_18",
+      "type": "mainText",
+      "text": "darhol o‘zini oqlash;"
+    },
+    {
+      "id": "accepting_criticism_simple_19",
+      "type": "mainText",
+      "text": "g‘azab;"
+    },
+    {
+      "id": "accepting_criticism_simple_20",
+      "type": "mainText",
+      "text": "aniq xatolarni inkor etish;"
+    },
+    {
+      "id": "accepting_criticism_simple_21",
+      "type": "mainText",
+      "text": "javoban boshqalarning xatolarini qidirish;"
+    },
+    {
+      "id": "accepting_criticism_simple_22",
+      "type": "mainText",
+      "text": "kibr;"
+    },
+    {
+      "id": "accepting_criticism_simple_23",
+      "type": "mainText",
+      "text": "haqiqatni tan olishdan bosh tortish;"
+    },
+    {
+      "id": "accepting_criticism_simple_24",
+      "type": "mainText",
+      "text": "har qanday yo‘l bilan bahsda g‘alaba qozonishga urinish."
+    },
+    {
+      "id": "accepting_criticism_simple_25",
+      "type": "mainText",
+      "text": "Mo‘min:"
+    },
+    {
+      "id": "accepting_criticism_simple_26",
+      "type": "mainText",
+      "text": "tanqidni xotirjam tinglaydi;"
+    },
+    {
+      "id": "accepting_criticism_simple_27",
+      "type": "mainText",
+      "text": "uni adolat bilan baholaydi;"
+    },
+    {
+      "id": "accepting_criticism_simple_28",
+      "type": "mainText",
+      "text": "haqiqatni uni kim aytganidan qat'i nazar qabul qiladi;"
+    },
+    {
+      "id": "accepting_criticism_simple_29",
+      "type": "mainText",
+      "text": "o‘z xatolarini tuzatadi;"
+    },
+    {
+      "id": "accepting_criticism_simple_30",
+      "type": "mainText",
+      "text": "kibrning o‘z xulqini boshqarishiga yo‘l qo‘ymaydi."
+    },
+    {
+      "id": "accepting_criticism_simple_31",
+      "type": "mainText",
+      "text": "Dono inson tanqidni yaxshiroq bo‘lish imkoniyati sifatida qabul qiladi."
+    },
+    {
+      "id": "accepting_criticism_simple_32",
+      "type": "mainText",
+      "text": "Mag‘rur inson esa uni shaxsiy haqorat deb hisoblaydi."
+    },
+    {
+      "id": "accepting_criticism_simple_33",
+      "type": "mainText",
+      "text": "Ko‘zguni tasavvur qiling."
+    },
+    {
+      "id": "accepting_criticism_simple_34",
+      "type": "mainText",
+      "text": "Inson unga qarab yuzidagi kirni ko‘rsa, ko‘zgudan jahli chiqmaydi."
+    },
+    {
+      "id": "accepting_criticism_simple_35",
+      "type": "mainText",
+      "text": "Aksincha, tuzatish mumkin bo‘lgan kamchilikni ko‘rsatgani uchun undan minnatdor bo‘ladi."
+    },
+    {
+      "id": "accepting_criticism_simple_36",
+      "type": "mainText",
+      "text": "Tanqid ham xuddi shunday bo‘lishi mumkin."
+    },
+    {
+      "id": "accepting_criticism_simple_37",
+      "type": "mainText",
+      "text": "Agar tanqid haqli bo‘lsa, u insonning o‘zi sezmagan kamchiligini ko‘rsatadi."
+    },
+    {
+      "id": "accepting_criticism_simple_38",
+      "type": "mainText",
+      "text": "Uni tuzatganidan keyin esa inson yaxshiroq bo‘ladi."
+    },
+    {
+      "id": "accepting_criticism_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "accepting_criticism_life_examples",
+      "type": "list",
+      "items": [
+        "Inson unga qarab yuzidagi kirni ko‘rsa, ko‘zgudan jahli chiqmaydi.",
+        "Aksincha, tuzatish mumkin bo‘lgan kamchilikni ko‘rsatgani uchun undan minnatdor bo‘ladi.",
+        "Agar tanqid haqli bo‘lsa, u insonning o‘zi sezmagan kamchiligini ko‘rsatadi."
+      ]
+    },
+    {
+      "id": "accepting_criticism_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "accepting_criticism_mistake_1",
+      "type": "commonMistake",
+      "text": "Xato 1. \"U meni tanqid qilishga haqli emas.\" Hatto tanqid qilayotgan insonning o‘zi mukammal bo‘lmasa ham, uning tanqidi to‘g‘ri bo‘lishi mumkin. Avval aytilgan gapni baholash kerak, uni aytayotgan odamni emas."
+    },
+    {
+      "id": "accepting_criticism_mistake_2",
+      "type": "commonMistake",
+      "text": "Xato 2. \"Agar meni tanqid qilishsa, demak meni hurmat qilishmayapti.\" Har bir tanqid dushmanlik belgisi emas. Samimiy tanqid ko‘pincha g‘amxo‘rlikning ifodasidir."
+    },
+    {
+      "id": "accepting_criticism_mistake_3",
+      "type": "commonMistake",
+      "text": "Xato 3. \"Men darhol o‘zimni oqlashni boshlayman.\" Shoshilib o‘zini oqlash tanqidni xotirjam baholashga xalaqit beradi. Avval oxirigacha tinglash va keyin o‘ylab ko‘rish yaxshiroq."
+    },
+    {
+      "id": "accepting_criticism_mistake_4",
+      "type": "commonMistake",
+      "text": "Xato 4. \"Javoban uning xatolarini eslataman.\" Boshqalarning xatolari bizning xatolarimizni to‘g‘ri qilib qo‘ymaydi. Bunday javob faqat bahsni kuchaytiradi va tuzalishga yordam bermaydi."
+    },
+    {
+      "id": "accepting_criticism_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "accepting_criticism_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "O‘zingizga samimiy javob bering:",
+      "items": [
+        "Men tanqidni xotirjam qabul qilamanmi?",
+        "Darhol o‘zimni oqlashni boshlamaymanmi?",
+        "Agar haqiqatan ham xato qilgan bo‘lsam, uni tan olishga tayyormanmi?",
+        "Foydali tanqid uchun odamlarga minnatdorchilik bildiramanmi?",
+        "Tanqid tufayli yaxshilanamanmi yoki faqat undan ranjiymanmi?"
+      ]
+    },
+    {
+      "id": "accepting_criticism_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "accepting_criticism_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni:",
+      "items": [
+        "Agar kimdir sizni tanqid qilsa, avval uni oxirigacha diqqat bilan tinglang va gapini bo‘lmang.",
+        "Javob berishdan oldin o‘zingizdan so‘rang: \"Bu gaplarda men qabul qilishim kerak bo‘lgan hech bo‘lmaganda bir qism haqiqat bormi?\"",
+        "Har kuni kechqurun ilovaga tanqid sizga xatongizni ko‘rishga, xulqingizni tuzatishga yoki foydali bir saboq olishga yordam bergan bitta holatni yozib boring."
+      ]
+    },
+    {
+      "id": "accepting_criticism_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "accepting_criticism_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Esda tuting:",
+      "items": [
+        "Tanqidni to‘g‘ri qabul qilish — bu undagi haqiqatni xotirjam izlash va undan o‘zingizni tuzatish uchun foydalanishdir.",
+        "Islom haqiqatni kibr va manmanlikdan ustun qo‘yishni o‘rgatadi.",
+        "Foydali tanqid insonning o‘sishiga, xatolarini tuzatishiga va xarakterini mustahkamlashiga yordam beradi.",
+        "Mo‘min tanqid qilgan insonning shaxsiga emas, tanqidning adolatli yoki adolatsiz ekaniga baho beradi.",
+        "Rasululloh ﷺ haqiqatni kibr sababli rad etmaslikni va doimo o‘zini isloh qilishga intilishni o‘rgatganlar.",
+        "Inson Allohning roziligi uchun kibrdan qanchalik uzoqlashsa, o‘z xatolarini halol tan olsa va foydali tanqidni minnatdorlik bilan qabul qilsa, uning qalbi shunchalik poklanadi, axloqi yanada go‘zallashadi va u Parvardigorining rahmati hamda roziligiga yanada yaqinlashadi."
+      ]
+    }
+  ]
+}

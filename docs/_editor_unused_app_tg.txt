@@ -1,0 +1,141 @@
+# Неистифода дар код (115 калид) — барои муҳаррир лозим нест
+
+
+## common (53)
+
+activeGoalSection	Ҳадафи ҷорӣ
+activePathSection	Роҳи фаъол
+alreadyMarkedToday	Имрӯз аллакай қайд шудааст
+appSlogan	Дониш барои имон ва зиндагӣ
+availableGoalsSection	Ҳадафҳои дастрас
+chapterReadyToContinue	Ман хондам ва омодаам идома диҳам
+chooseGoal	Ҳадаф интихоб кунед
+completedPathDays	{marked} аз {total} рӯз қайд шуд
+completedPathsCount	{count} роҳи анҷомёфта
+continueFrom	Аз «{title}»
+continueLastPosition	Боби охирин: {title}
+continueLearningTitle	Омӯзишро идома диҳед
+continuePath	Роҳро идома диҳед
+continueReading	Идома диҳед
+continueToPractice	Ба худсанҷӣ гузариш
+currentGoalLabel	Ҳадафи ҷорӣ
+draftSaved	Нусхаи хом нигоҳ дошта шуд
+editNote	Таҳрир
+finishReflection	Анҷом додан
+nextQuestion	Баъдӣ
+nextStepLabel	Қадами навбатӣ
+noActiveGoalTitle	Шумо ҳанӯз роҳи рушдро интихоб накардаед
+noActivePractice	Машқ интихоб нашудааст
+noCompletedPaths	Роҳҳои анҷомёфта ҳанӯз нест
+noCompletedPathsMessage	Роҳҳои анҷомёфта дар ин ҷо нигоҳ дошта мешаванд.
+noCompletedPathsTitle	Ҳанӯз роҳҳои анҷомёфта нест
+noResults	Чизе ёфт нашуд
+notesEmpty	Ҳанӯз заметка нест
+open	Кушодан
+openDailyPractice	Машқи ҳаррӯзаро кушодан
+openPathSummary	Хулосаро кушодан
+openSabrChapter	Боби сабрро кушодан
+pausePath	Танаффус
+previousQuestion	Бозгашт
+proceedToFinalReview	Ба хулосаи ниҳоӣ гузариш
+questionOf	Савол {current} аз {total}
+resumePath	Идома
+selfReflectionTitle	Ёддошти шахсӣ
+startFinalReview	Оғози хулосаи ниҳоӣ
+startLearning	Омӯзишро оғоз кунед
+startLearningSubtitle	Энсиклопедияи ахлоқи исломӣ
+startSelfReflection	Оғози худсанҷӣ
+todayContinueCourse	Курсро идома диҳед
+todayForYou	Имрӯз барои шумо
+todayMarkHabit	Одатро қайд кунед
+todayPracticeTask	Вазифаи амалиро иҷро кунед
+todayRepeatLesson	Дарси анҷомёфтаро такрор кунед
+todaySavedMaterial	Маводи нигоҳдошташударо хонед
+todaySuggestion	Боби нави ахлоқро оғоз кунед
+todayTitle	Имрӯз
+viewPathSummary	Дидани хулоса
+yourPathQuestion	Шумо чӣ гуна одам мехоҳед шавед?
+yourPathTitle	Роҳи шумо
+
+## development (23)
+
+devContinueStudying	Идомаи омӯзиш
+devTopicMarkedStudied	Мавзӯъ ҳамчун омӯхташуда қайд шуд
+devTopicsStudiedCount	Мавзӯъҳои омӯхташуда: {count}
+developmentSubtitle	Роҳ ба сӯи имон, ибодат ва хулқи нек
+developmentTitle	Мавзӯъҳо
+pathPausedMessage	Роҳ дар танаффус аст. Ҳар вақт идома додан мумкин аст.
+pathProgress	Пешрафти роҳ: {current} аз {total}
+patiencePathBenefits	Шумо сабрро беҳтар мефаҳмед, реаксияҳои худро мушоҳида мекунед ва дар давоми 7 рӯз ҷавоби одатиро тағйир медиҳед.
+patiencePathDuration	Муддат: 7 рӯз
+patiencePathInfoBlock	Ин роҳ имони шуморо намесанҷад. Он ба мушоҳидаи худ ва кор бар рӯи реаксияи одатӣ кӯмак мекунад.
+patiencePracticesHint	Хондан, машқ ва худсанҷиро дар бар мегирад
+patienceProgressAwarenessDone	Худароҳбинӣ пур шуд
+patienceProgressChapterRead	Боб хонда шуд
+patienceProgressFinalDone	Ҷавобҳои ниҳоӣ нигоҳ дошта шуданд
+patienceProgressPracticeSelected	Машқ интихоб шуд
+patienceProgressTitle	Пешрафти шумо
+patienceReadingFocusTitle	Ба чӣ диққат диҳед
+patienceReadingTakeawayText	Сабр — хомӯшӣ пеши ноинсофӣ нест, балки қобилияти интихоби реаксияи дуруст ва таваккул ба Аллоҳ аст.
+patienceReadingTakeawayTitle	Аз хондан чӣ бардошт кунед
+patienceReadingWhyText	Боб ба шумо кӯмак мекунад, ки сабрро на ҳамчун сабркунии пассивӣ, балки ҳамчун амали огоҳона дар вазъиятҳои душвор бифаҳмед.
+patienceReadingWhyTitle	Чаро ин бобро хонед
+practiceCompleted	Машқ иҷро шуд
+practiceMarkedSuccess	Барои имрӯз қайд шуд
+
+## favorites (3)
+
+favoritesBookmarks	Хатчӯбҳо
+favoritesMaterials	Материалҳо
+favoritesNotes	Заметкаҳо
+
+## home (10)
+
+homeMarkedDays	Қайд шудааст: {count} рӯз
+homeOpenGoal	Кушодани ҳадаф
+homePathStage	Марҳала: {stage}
+homeSectionsTitle	Бахшҳо
+sectionCharacterDesc	Тарбияи нафс ва ахлоқи нек
+sectionDuasDesc	Дуоҳо ва азкори ҳаррӯза
+sectionHubTitle	Раздел
+sectionToolsDesc	Ҳисобҳо ва ёварҳои амалӣ
+sectionWorshipDesc	Намоз, рӯза, закот ва дигар асосҳо
+welcomeGreeting	Ассалому алайкум
+
+## learning (7)
+
+bookCompleted	Китоб хонда шуд
+bookCompletedSubtitle	Феҳристро кушоед ё аз нав бихонед
+bookToc	Феҳристи китоб
+learningDuas	Дуоҳо
+learningSearchHint	Ҷустуҷӯи материалҳо...
+learningTools	Воситаҳо
+lessonLabel	Дарс
+
+## nav (1)
+
+navFavorites	Интихобшуда
+
+## prayer (2)
+
+fiveDailyPrayersComingSoon	Қисми муфассал дар бораи панҷ намоз, тартиби ракатҳо ва маводҳои марбут ба зудӣ дар ин ҷо пайдо мешавад.
+fiveDailyPrayersTitle	Панҷ намози ҳаррӯза
+
+## profile (16)
+
+languageEn	English
+languageRu	Русский
+languageTg	Тоҷикӣ
+languageUz	O‘zbekcha
+myComingSoon	Ба зудӣ
+myCompleted	Роҳҳои анҷомёфта
+myCurrentGoals	Ҳадафҳои ҷорӣ
+myFavorites	Интихобшуда
+myGoalStage	Марҳала: {stage}
+myHabits	Одатҳо
+myHistory	Таърих
+myPracticeDays	Рӯзи {current} аз {total}
+myPractices	Машқҳо
+settingsLanguageDesc	Забони интерфейс
+settingsTheme	Мавзӯъ
+settingsThemeDesc	Ба зудӣ

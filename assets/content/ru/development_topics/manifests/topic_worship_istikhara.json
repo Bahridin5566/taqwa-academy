@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "topic_worship_istikhara",
+  "type": "topic",
+  "area": "worship",
+  "title": "Истихара: когда и как её совершать",
+  "language": "ru",
+  "authoringStatus": "reviewed",
+  "contentReviewStatus": "reviewed",
+  "religiousReviewStatus": "pending",
+  "translationStatus": "reviewed",
+  "publicationStatus": "published",
+  "fiqhSchool": "hanafi",
+  "sortOrder": 30,
+  "contentFile": "worship_istikhara",
+  "lessons": [],
+  "quizzes": [],
+  "practices": [],
+  "relatedResourceIds": [],
+  "metadata": {
+    "encyclopediaChapterId": null,
+    "readingTimeMinutes": null
+  }
+}

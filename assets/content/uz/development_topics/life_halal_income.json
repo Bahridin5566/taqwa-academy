@@ -1,0 +1,506 @@
+{
+  "lessonId": "topic_life_halal_income",
+  "title": "Halol daromad",
+  "subtitle": "Daromad manbasiga juda ko‘p narsa bog‘liq. Inson topgan puli bilan oziq-ovqat, kiyim-kechak sotib oladi, uy-joy xarajatlarini to‘laydi, farzandlarini tarbiyalaydi, qarindoshlariga yordam beradi va mablag‘ini yaxshi ishlarga sarflaydi. Agar inson daromadining halolligiga e’tibor bermasa, bu muammo nafaqat uning o‘ziga, balki butun oilasiga ham ta’sir qiladi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-23"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "life_halal_income_1",
+      "type": "section",
+      "title": "Halol daromad"
+    },
+    {
+      "id": "life_halal_income_2",
+      "type": "mainText",
+      "text": "Har bir inson yashashi uchun mablag‘ga muhtoj. Biz o‘zimizni, ota-onamizni, turmush o‘rtog‘imizni, farzandlarimizni ta’minlash, muhtojlarga yordam berish va odamlarga qaram bo‘lmaslik uchun mehnat qilamiz. Biroq Islom inson qancha daromad topayotganiga emas, balki mol-mulkini qanday yo‘l bilan topayotganiga ham e’tibor qaratadi."
+    },
+    {
+      "id": "life_halal_income_3",
+      "type": "mainText",
+      "text": "Ba’zan inson eng muhimi — yuqori daromad, deb o‘ylaydi. Boshqasi esa: «Niyatim yaxshi bo‘lsa, pulning manbai unchalik muhim emas», deb hisoblaydi. Yana kimdir o‘zini: «Hozirgi zamonda boshqacha bo‘lishi mumkin emas», deb ishontiradi. Bularning barchasi asta-sekin Alloh oldidagi mas’uliyat tuyg‘usini susaytiradi va insonni natijaga qarab, unga qanday yo‘l bilan erishilganini unutishga olib keladi."
+    },
+    {
+      "id": "life_halal_income_4",
+      "type": "mainText",
+      "text": "Shuning uchun har bir musulmon halol daromad nima ekanini, nega halol daromad Allohga ibodatning bir qismi ekanini va mol-mulkining pokligini qanday saqlashni tushunishi foydalidir."
+    },
+    {
+      "id": "life_halal_income_5",
+      "type": "section",
+      "title": "Nega bu mavzuni o‘rganish muhim?"
+    },
+    {
+      "id": "life_halal_income_6",
+      "type": "introduction",
+      "text": "Daromad manbasiga juda ko‘p narsa bog‘liq. Inson topgan puli bilan oziq-ovqat, kiyim-kechak sotib oladi, uy-joy xarajatlarini to‘laydi, farzandlarini tarbiyalaydi, qarindoshlariga yordam beradi va mablag‘ini yaxshi ishlarga sarflaydi. Agar inson daromadining halolligiga e’tibor bermasa, bu muammo nafaqat uning o‘ziga, balki butun oilasiga ham ta’sir qiladi."
+    },
+    {
+      "id": "life_halal_income_7",
+      "type": "introduction",
+      "text": "Bu mavzuni o‘rganish nafaqat ochiq-oydin harom ishlardan saqlanishga yordam beradi, balki halollikni, mas’uliyatni, odamlarning ishonchini, boshqalarning huquqlariga hurmatni va Alloh har bir amalimizni kuzatib turishini anglashni ham tarbiyalaydi."
+    },
+    {
+      "id": "life_halal_income_8",
+      "type": "introduction",
+      "text": "Bu bilim, shuningdek, haqiqatan ham harom bo‘lgan narsalarni ba’zi odamlar faqat mish-mishlar, shaxsiy fikrlar yoki madaniy urf-odatlarga asoslanib harom deb e’lon qiladigan narsalardan ajratishga yordam beradi."
+    },
+    {
+      "id": "life_halal_income_9",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "life_halal_income_10",
+      "type": "mainText",
+      "text": "Halol daromad — bu Islom ruxsat bergan yo‘l bilan, odamlarning huquqlarini buzmasdan va Alloh harom qilgan ishlarni qilmasdan topilgan mol-mulkdir."
+    },
+    {
+      "id": "life_halal_income_11",
+      "type": "mainText",
+      "text": "Faqat yaxshi obro‘ga ega kasbni tanlashning o‘zi yetarli emas. Daromad topish usulining o‘zi ham halol, halol mehnatga asoslangan va Shariat me’yorlariga muvofiq bo‘lishi muhimdir."
+    },
+    {
+      "id": "life_halal_income_12",
+      "type": "mainText",
+      "text": "Ba’zan kasbning o‘zi joiz bo‘ladi, ammo uning ichidagi ayrim amallar gunohga sabab bo‘ladi."
+    },
+    {
+      "id": "life_halal_income_13",
+      "type": "mainText",
+      "text": "Masalan, savdo-sotiqning o‘zi joizdir. Ammo xaridorga yolg‘on gapirish, mahsulotdagi nuqsonlarni yashirish, firibgarlik qilish, shartnomani buzish, tarozida aldash yoki boshqalarning pulini o‘zlashtirish ayrim savdo bitimlarini haromga aylantiradi."
+    },
+    {
+      "id": "life_halal_income_14",
+      "type": "mainText",
+      "text": "Boshqa tomondan, ayrim faoliyat turlari o‘z mohiyatiga ko‘ra Islom harom qilgan narsalarga asoslangan bo‘ladi. Bunday hollarda muammo faqat insonning xatti-harakatida emas, balki daromadning o‘z manbaidadir."
+    },
+    {
+      "id": "life_halal_income_15",
+      "type": "mainText",
+      "text": "Shuning uchun uch narsani bir-biridan farqlash foydalidir."
+    },
+    {
+      "id": "life_halal_income_16",
+      "type": "mainText",
+      "text": "Birinchisi — kasb yoki faoliyatning o‘zi."
+    },
+    {
+      "id": "life_halal_income_17",
+      "type": "mainText",
+      "text": "Ikkinchisi — inson aynan shu faoliyat doirasida pulni qanday yo‘l bilan topayotgani."
+    },
+    {
+      "id": "life_halal_income_18",
+      "type": "mainText",
+      "text": "Uchinchisi — hatto joiz ishda ham sodir bo‘lishi mumkin bo‘lgan alohida harom amallar."
+    },
+    {
+      "id": "life_halal_income_19",
+      "type": "mainText",
+      "text": "Bunday farqlash vaziyatga adolat bilan qarashga yordam beradi: joiz narsani harom deb e’lon qilmaslikka va ochiq-oydin xatoni: «Hamma shunday qiladi», degan gap bilan oqlamaslikka o‘rgatadi."
+    },
+    {
+      "id": "life_halal_income_20",
+      "type": "mainText",
+      "text": "Halol va pok mehnat, agar u joiz bo‘lsa va odamlarga foyda keltirsa, qanday turda bo‘lishidan qat’i nazar, Islomda sharafli o‘rin egallaydi. Insonni Alloh huzurida kasbining nufuzi emas, balki taqvosi, halolligi va Alloh belgilagan chegaralarga rioya qilishi yuksaltiradi."
+    },
+    {
+      "id": "life_halal_income_21",
+      "type": "section",
+      "title": "Qur’on nima deydi?"
+    },
+    {
+      "id": "life_halal_income_22",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n«Ey insonlar! Yer yuzidagi halol va pok narsalardan yenglar hamda shaytonning izidan ergashmanglar. Albatta, u sizlar uchun ochiq dushmandir.»\n«Al-Baqara» surasi, 2:168.",
+      "_closed": true
+    },
+    {
+      "id": "life_halal_income_23",
+      "type": "mainText",
+      "text": "Bu oyat musulmon faqat iste’mol qilayotgan narsasiga emas, balki uni qanday mablag‘ evaziga sotib olganining halolligiga ham e’tibor berishi kerakligini eslatadi."
+    },
+    {
+      "id": "life_halal_income_24",
+      "type": "quranEvidence",
+      "text": "Alloh yana marhamat qiladi:\n«Ey iymon keltirganlar! Bir-biringizning mol-mulkingizni nohaq yo‘l bilan yemanglar. Faqat o‘zaro rozilik asosidagi savdo bundan mustasno.»\n«An-Niso» surasi, 4:29.",
+      "_closed": true
+    },
+    {
+      "id": "life_halal_income_25",
+      "type": "mainText",
+      "text": "Alloh taolo moliyaviy munosabatlarning umumiy qoidasini belgilagan: odamlarning mol-mulki daxlsizdir va uni qo‘lga kiritish adolatli hamda qonuniy yo‘l bilan bo‘lishi kerak."
+    },
+    {
+      "id": "life_halal_income_26",
+      "type": "quranEvidence",
+      "text": "Alloh yana marhamat qiladi:\n«Namoz tugagach, yer yuziga tarqalinglar, Allohning fazlini izlanglar va Allohni ko‘p zikr qilinglar, shoyad najot topsangizlar.»\n«Al-Jumu’a» surasi, 62:10.",
+      "_closed": true
+    },
+    {
+      "id": "life_halal_income_27",
+      "type": "mainText",
+      "text": "Islom ibodat bilan mehnatni bir-biriga qarama-qarshi qo‘ymaydi. Alloh oldidagi burchini ado etganidan keyin insonga rizq izlashga ruxsat berilgan. Bunda u Parvardigori bilan bog‘liqligini saqlaydi va ibodatni unutmaydi."
+    },
+    {
+      "id": "life_halal_income_28",
+      "type": "section",
+      "title": "Sahih Sunnat nima deydi?"
+    },
+    {
+      "id": "life_halal_income_29",
+      "type": "hadithEvidence",
+      "text": "Rasululloh ﷺ dedilar:\n«Albatta, Alloh Pokdir va faqat pok narsani qabul qiladi.»\nSahih Muslim (1015).",
+      "_closed": true
+    },
+    {
+      "id": "life_halal_income_30",
+      "type": "mainText",
+      "text": "Bu hadis daromadning pokligi nafaqat dunyoviy hayot, balki Allohga ibodat bilan ham bog‘liq ekanini eslatadi."
+    },
+    {
+      "id": "life_halal_income_31",
+      "type": "hadithEvidence",
+      "text": "Shuningdek, Rasululloh ﷺ dedilar:\n«Hech kim o‘z qo‘li mehnati bilan topgan rizqidan yaxshiroq taom yemagan. Allohning payg‘ambari Dovud (alayhissalom) ham o‘z qo‘li mehnati bilan topgan narsadan yerdilar.»\nSahih al-Buxoriy (2072).",
+      "_closed": true
+    },
+    {
+      "id": "life_halal_income_32",
+      "type": "mainText",
+      "text": "Bu hadis halol mehnatning ulug‘ fazilatini ko‘rsatadi. Kasb qanday bo‘lishidan qat’i nazar, agar u joiz bo‘lsa va inson vijdonan mehnat qilsa, bunday daromad sharaflidir."
+    },
+    {
+      "id": "life_halal_income_33",
+      "type": "hadithEvidence",
+      "text": "Yana bir sahih hadisda Rasululloh ﷺ dedilar:\n«Sotuvchi ham, xaridor ham ajralib ketmaguncha tanlash huquqiga egadirlar. Agar ular rostgo‘y bo‘lib, hamma narsani ochiq bayon qilsalar, savdolariga baraka beriladi. Ammo agar yashirsalar va yolg‘on gapirsalar, savdolarining barakasi yo‘q qilinadi.»\nSahih al-Buxoriy (2079); Sahih Muslim (1532).",
+      "_closed": true
+    },
+    {
+      "id": "life_halal_income_34",
+      "type": "mainText",
+      "text": "Shunday qilib, Islom halol daromadni nafaqat faoliyat turi bilan, balki rostgo‘ylik, ochiqlik va boshqalarning huquqlariga rioya qilish bilan ham bog‘laydi."
+    },
+    {
+      "id": "life_halal_income_35",
+      "type": "mainText",
+      "text": "Agar zamonaviy shartnomalar, investitsiyalar, moliya, korporativ faoliyat, soliqqa oid masalalar yoki huquqiy majburiyatlarga bog‘liq murakkab savollar yuzaga kelsa, ishonchli va ilmli olim hamda tegishli malakali mutaxassisga murojaat qilish lozim."
+    },
+    {
+      "id": "life_halal_income_36",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar"
+    },
+    {
+      "id": "life_halal_income_37",
+      "type": "mainText",
+      "text": "Rasululloh ﷺning sahobalari mol-mulklari va daromadlari pok bo‘lishiga katta e’tibor berar edilar. Ular halol rizq ibodatga, oila tarbiyasiga va qalbning holatiga ta’sir qilishini yaxshi tushunganlar."
+    },
+    {
+      "id": "life_halal_income_38",
+      "type": "mainText",
+      "text": "Rivoyat qilinishicha, Abu Bakr رضي الله عنه bir kuni kelib chiqishi haqida shubha uyg‘otgan taomni yeganini bilgach, tanasida qolishi lozim bo‘lmagan narsani saqlab qolishdan qo‘rqib, undan xalos bo‘lishga harakat qilganlar. Bu mashhur rivoyat Imom al-Buxoriyning «Sahih»ida keltirilgan. U inson o‘zini haddan tashqari qiynashi kerakligini emas, balki sahobalarning halol va harom masalasidagi yuksak taqvosini ko‘rsatadi."
+    },
+    {
+      "id": "life_halal_income_39",
+      "type": "mainText",
+      "text": "Shuningdek, Abdulloh ibn Umar رضي الله عنه moliyaviy masalalarda ehtiyotkorligi va shubhali narsalardan saqlanishga intilishi bilan mashhur edilar. Sahobalar dinni asrash ba’zan gunohdan xavotirlanish uchun jiddiy asoslar mavjud bo‘lsa, ochiq-oydin harom bo‘lmagan ayrim narsalardan ham voz kechishni talab qilishini tushunganlar."
+    },
+    {
+      "id": "life_halal_income_40",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar"
+    },
+    {
+      "id": "life_halal_income_41",
+      "type": "mainText",
+      "text": "Turli avlod ulamolari halol daromad faqat joiz kasb emas, balki daromad topishning joiz usuli ham ekanini tushuntirganlar."
+    },
+    {
+      "id": "life_halal_income_42",
+      "type": "mainText",
+      "text": "Ular bir necha muhim tamoyillarga e’tibor qaratganlar:"
+    },
+    {
+      "id": "life_halal_income_43",
+      "type": "mainText",
+      "text": "— joiz maqsad harom vositalarni oqlamaydi;"
+    },
+    {
+      "id": "life_halal_income_44",
+      "type": "mainText",
+      "text": "— halollik savdo-sotiq, yollanma mehnat, ishlab chiqarish va har qanday boshqa faoliyatning ajralmas qismidir;"
+    },
+    {
+      "id": "life_halal_income_45",
+      "type": "mainText",
+      "text": "— inson Alloh oldida mol-mulki uchun ham, so‘zlari va amallari uchun ham javobgardir;"
+    },
+    {
+      "id": "life_halal_income_46",
+      "type": "mainText",
+      "text": "— agar masala zamonaviy murakkab shartnomalar, investitsiyalar, bank mahsulotlari, soliqlar, korporativ munosabatlar yoki qonunchilik bilan bog‘liq bo‘lsa, ishonchli va ilmli olim hamda tegishli malakali mutaxassisga murojaat qilish lozim."
+    },
+    {
+      "id": "life_halal_income_47",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "life_halal_income_48",
+      "type": "mainText",
+      "text": "Ko‘pchilik halol daromad deganda faqat «to‘g‘ri kasb»ni tanlashni tushunadi."
+    },
+    {
+      "id": "life_halal_income_49",
+      "type": "mainText",
+      "text": "Aslida esa masala bundan kengroqdir."
+    },
+    {
+      "id": "life_halal_income_50",
+      "type": "mainText",
+      "text": "Tasavvur qiling, ikki nafar sotuvchi bor."
+    },
+    {
+      "id": "life_halal_income_51",
+      "type": "mainText",
+      "text": "Ikkalasi ham bir xil halol mahsulotni sotadi."
+    },
+    {
+      "id": "life_halal_income_52",
+      "type": "mainText",
+      "text": "Birinchisi mahsulotdagi nuqsonlarni halol aytadi, xaridorni aldamaydi va va’dalariga amal qiladi."
+    },
+    {
+      "id": "life_halal_income_53",
+      "type": "mainText",
+      "text": "Ikkinchisi esa nuqsonlarni yashiradi, mahsulot xususiyatlarini bo‘rttirib ko‘rsatadi va odamlarni chalg‘itadi."
+    },
+    {
+      "id": "life_halal_income_54",
+      "type": "mainText",
+      "text": "Kasblari bir xil, ammo daromad topish usullari boshqacha."
+    },
+    {
+      "id": "life_halal_income_55",
+      "type": "mainText",
+      "text": "Yoki ikki nafar xodimni tasavvur qiling."
+    },
+    {
+      "id": "life_halal_income_56",
+      "type": "mainText",
+      "text": "Ikkalasi ham maosh oladi."
+    },
+    {
+      "id": "life_halal_income_57",
+      "type": "mainText",
+      "text": "Birinchisi ish vaqtida o‘z vazifalarini vijdonan bajaradi."
+    },
+    {
+      "id": "life_halal_income_58",
+      "type": "mainText",
+      "text": "Ikkinchisi esa muntazam ravishda ruxsatsiz ish vaqtini shaxsiy ishlarga sarflaydi, hisobotlarni soxtalashtiradi yoki bajarmagan ishi uchun haq oladi."
+    },
+    {
+      "id": "life_halal_income_59",
+      "type": "mainText",
+      "text": "Tashqi tomondan ikkalasi ham bir xil maosh oladi, ammo Alloh huzurida ularning holati bir xil emas."
+    },
+    {
+      "id": "life_halal_income_60",
+      "type": "mainText",
+      "text": "Halol daromad quyidagi savoldan boshlanadi:"
+    },
+    {
+      "id": "life_halal_income_61",
+      "type": "mainText",
+      "text": "«Men bu pulni halol yo‘l bilan topyapmanmi?»"
+    },
+    {
+      "id": "life_halal_income_62",
+      "type": "mainText",
+      "text": "Mo‘min baraka faqat daromad miqdori bilan o‘lchanmasligini tushunadi."
+    },
+    {
+      "id": "life_halal_income_63",
+      "type": "mainText",
+      "text": "Ba’zan oz bo‘lsa ham halol topilgan daromad oilaga xotirjamlik olib keladi, harom yo‘l yoki aldov orqali topilgan katta daromad esa doimiy muammolar va ichki xotirjamlikning yo‘qolishiga sabab bo‘ladi."
+    },
+    {
+      "id": "life_halal_income_64",
+      "type": "mainText",
+      "text": "Bu har bir qiyinchilik jazo, har bir moddiy farovonlik esa Allohning roziligi belgisi degani emas. Ammo musulmon, avvalo, mol-mulkining va vijdonining pok bo‘lishiga intiladi."
+    },
+    {
+      "id": "life_halal_income_65",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "life_halal_income_66",
+      "type": "mainText",
+      "text": "Bir xodim rahbari xato qilib unga ortiqcha maosh hisoblaganini payqaydi. Bundan boshqa hech kim xabardor emas. U bu xato haqida xabar beradi va ortiqcha mablag‘ni qaytaradi, chunki halollik tasodifiy foydadan muhimroq ekanini tushunadi."
+    },
+    {
+      "id": "life_halal_income_67",
+      "type": "mainText",
+      "text": "Bir tadbirkorga mahsulot haqidagi ma’lumotning bir qismini yashirish orqali foydasini oshirishni taklif qilishadi. U aldovdan voz kechadi, hatto buning oqibatida ayrim mijozlarini yo‘qotsa ham. Chunki u Allohning roziligi qisqa muddatli foydadan ustun ekanini biladi."
+    },
+    {
+      "id": "life_halal_income_68",
+      "type": "mainText",
+      "text": "Bir inson internet orqali daromad topadi: raqamli xizmatlar sotadi, dasturlash, dizayn yoki ta’lim bilan shug‘ullanadi. Agar faoliyatning o‘zi joiz bo‘lsa, hamkorlik shartlari halol bo‘lsa va boshqalarning huquqlari buzilmasa, bunday daromad oddiy ish kabi joiz bo‘lishi mumkin."
+    },
+    {
+      "id": "life_halal_income_69",
+      "type": "mainText",
+      "text": "Yana bir insonga foydali bitim taklif qilinadi, ammo shartnoma shartlari murakkab, tushunarsiz moliyaviy majburiyatlarni o‘z ichiga oladi yoki jiddiy shubhalar uyg‘otadi. Shoshilib rozi bo‘lish o‘rniga u ma’lumot to‘playdi va tushuntirish olish uchun ishonchli, ilmli olim hamda tegishli mutaxassisga murojaat qiladi."
+    },
+    {
+      "id": "life_halal_income_70",
+      "type": "section",
+      "title": "Ko‘p uchraydigan xatolar"
+    },
+    {
+      "id": "life_halal_income_71",
+      "type": "commonMistake",
+      "text": "Agar kasb joiz bo‘lsa, uning ichidagi har qanday daromad topish usuli ham avtomatik ravishda joiz bo‘ladi, deb hisoblash."
+    },
+    {
+      "id": "life_halal_income_72",
+      "type": "commonMistake",
+      "text": "Savdo yoki ishdagi kichik yolg‘onning ahamiyati yo‘q, deb o‘ylash."
+    },
+    {
+      "id": "life_halal_income_73",
+      "type": "commonMistake",
+      "text": "Harom daromad usullarini: «Hamma shunday qiladi», degan gap bilan oqlash."
+    },
+    {
+      "id": "life_halal_income_74",
+      "type": "commonMistake",
+      "text": "Daromad miqdorini muvaffaqiyatning asosiy mezoni deb bilish."
+    },
+    {
+      "id": "life_halal_income_75",
+      "type": "commonMistake",
+      "text": "Yetarli bilimga ega bo‘lmasdan murakkab moliyaviy shartnomalar haqida qat’iy diniy hukmlar chiqarish."
+    },
+    {
+      "id": "life_halal_income_76",
+      "type": "commonMistake",
+      "text": "Faoliyatining barcha holatlarini bilmasdan turib aniq odamlarni qoralash."
+    },
+    {
+      "id": "life_halal_income_77",
+      "type": "section",
+      "title": "O‘zingizni tekshiring"
+    },
+    {
+      "id": "life_halal_income_78",
+      "type": "questions",
+      "title": "O‘zingizni tekshiring",
+      "text": "Quyidagi savollar ustida o‘ylab ko‘ring.",
+      "items": []
+    },
+    {
+      "id": "life_halal_income_79",
+      "type": "section",
+      "title": "Men daromadimni halol yo‘l bilan topyapmanmi?"
+    },
+    {
+      "id": "life_halal_income_80",
+      "type": "mainText",
+      "text": "Men ish beruvchi, mijoz, hamkor yoki xaridorning huquqlarini buzmayapmanmi?"
+    },
+    {
+      "id": "life_halal_income_81",
+      "type": "section",
+      "title": "Men foyda olish uchun muhim ma’lumotni ataylab yashirmayapmanmi?"
+    },
+    {
+      "id": "life_halal_income_82",
+      "type": "section",
+      "title": "Allohning roziligi uchun shubhali daromaddan voz kechishga tayyormanmi?"
+    },
+    {
+      "id": "life_halal_income_83",
+      "type": "section",
+      "title": "Ishimga taalluqli diniy hukmlarni o‘rganishga harakat qilyapmanmi?"
+    },
+    {
+      "id": "life_halal_income_84",
+      "type": "section",
+      "title": "Murakkab moliyaviy masalalarga duch kelganimda ilmli kishilarga murojaat qilyapmanmi?"
+    },
+    {
+      "id": "life_halal_income_85",
+      "type": "section",
+      "title": "Allohdan menga halol va barakali rizq ato etishini so‘rayapmanmi?"
+    },
+    {
+      "id": "life_halal_income_86",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "life_halal_income_87",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Ushbu hafta davomida quyidagi amallarni bajarishga harakat qiling.",
+      "items": [
+        "Har kuni daromadingizning bitta manbasini tahlil qiling va o‘zingizdan so‘rang: u halollik va joizlik talablariga mos keladimi?",
+        "Agar hisob-kitoblarda, qarzlarda yoki majburiyatlarda xato topsangiz, uni imkon qadar tezroq tuzatishga harakat qiling.",
+        "Joizligiga aniq ishonchingiz bo‘lmasa, hech bo‘lmaganda bitta shubhali bitim yoki amaliyotdan voz keching.",
+        "Ishni boshlashdan oldin niyatingizni yangilang: Allohning roziligi va odamlarga foyda keltirish uchun halol mehnat qilishni niyat qiling.",
+        "Har oqshom Allohga qanday katta yoki kichik bo‘lishidan qat’i nazar, har bir halol rizq uchun shukr qiling."
+      ]
+    },
+    {
+      "id": "life_halal_income_88",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "life_halal_income_89",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Yodingizda tuting:",
+      "items": [
+        "Halol daromad — joiz yo‘l bilan topilgan joiz daromad manbaidir.",
+        "Halollik har qanday mehnat va biznesning ajralmas qismidir.",
+        "Yaxshi maqsadlar harom vositalarni oqlamaydi.",
+        "Mol-mulkning pokligi musulmonning qalbiga, ibodatiga va hayotiga ta’sir qiladi.",
+        "Murakkab moliyaviy masalalar ishonchli va ilmli olim hamda tegishli malakali mutaxassisga murojaat qilishni talab qiladi.",
+        "Mo‘min nafaqat daromadini ko‘paytirishga, balki, avvalo, uni halol va barakali qilishga intiladi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "raditu_billahi",
+  "status": "available",
+  "source": "Hadith of a servant of the Prophet ﷺ, Ahmad, no. 18967",
+  "notes": "Recite three times in the morning and three times in the evening. The repetition count follows the wording in Musnad Ahmad.",
+  "repeat": 3,
+  "entries": [
+    {
+      "arabic": "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ نَبِيًّا",
+      "transliteration": "Raditu billahi Rabban, wa bil-Islami dinan, wa bi-Muhammadin nabiyyan.",
+      "translation": "I am pleased with Allah as my Lord, Islam as my religion and Muhammad ﷺ as my Prophet."
+    }
+  ]
+}

@@ -1,0 +1,797 @@
+{
+  "lessonId": "topic_faith_fortune_telling",
+  "title": "Fortune-Telling, Magic, and Consulting Soothsayers",
+  "subtitle": "Every person wants to know what awaits them in the future. We worry about our health, our families, our children, our work, our wealth, and our future. When hardships continue and answers do not come quickly, the desire arises to find certainty by any means possible. It is precisely at such moments that many people begin seeking help where Islam has forbidden them to seek it.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-19"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Naml 27:65; Al-Anam 6:59; Al-Baqarah 2:102",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih Muslim; Sunan Abi Dawud; Jami at-Tirmidhi; Sunan Ibn Majah; Sahih al-Bukhari",
+      "reference": "Muslim 2230; Muslim 89; Abu Dawud 3904; At-Tirmidhi 135; Ibn Majah 639; Al-Bukhari 2766",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_fortune_telling_1",
+      "type": "section",
+      "title": "Why is this topic important?"
+    },
+    {
+      "id": "faith_fortune_telling_2",
+      "type": "introduction",
+      "text": "Every person wants to know what awaits them in the future. We worry about our health, our families, our children, our work, our wealth, and our future. When hardships continue and answers do not come quickly, the desire arises to find certainty by any means possible. It is precisely at such moments that many people begin seeking help where Islam has forbidden them to seek it."
+    },
+    {
+      "id": "faith_fortune_telling_3",
+      "type": "introduction",
+      "text": "Today, a person does not even have to visit someone who calls themselves a magician or a soothsayer. It is enough to open a phone, install a horoscope app, read a \"daily prediction,\" take a quiz titled \"What awaits you tomorrow?\", or consult someone who calls themselves a psychic, clairvoyant, medium, spiritual healer, or claims to know the unseen or change a person's destiny. All of this is often presented as harmless entertainment, ancient wisdom, psychological support, or modern science."
+    },
+    {
+      "id": "faith_fortune_telling_4",
+      "type": "introduction",
+      "text": "Islam teaches an entirely different path. A believer knows that knowledge of the unseen belongs to Allah alone, and that true peace of heart is attained not by seeking hidden knowledge, but through firm tawhid, sincerity, reliance upon Allah, supplication, taking lawful means, and patience."
+    },
+    {
+      "id": "faith_fortune_telling_5",
+      "type": "introduction",
+      "text": "For this reason, this topic is not limited to obvious acts of sorcery. It concerns whom a person entrusts their heart to, from whom they seek answers, and upon what they build the important decisions of their life."
+    },
+    {
+      "id": "faith_fortune_telling_6",
+      "type": "section",
+      "title": "What are fortune-telling, sorcery, and consulting soothsayers?"
+    },
+    {
+      "id": "faith_fortune_telling_7",
+      "type": "mainText",
+      "text": "Fortune-telling is the attempt to discover the unseen, the future, or hidden matters through methods that are not based on the authentic revelation of Allah and have no legitimate cause in Islam."
+    },
+    {
+      "id": "faith_fortune_telling_8",
+      "type": "mainText",
+      "text": "Fortune-telling includes many forms that existed in the past and continue to exist today:"
+    },
+    {
+      "id": "faith_fortune_telling_9",
+      "type": "mainText",
+      "text": "horoscopes and astrological predictions;"
+    },
+    {
+      "id": "faith_fortune_telling_10",
+      "type": "mainText",
+      "text": "fortune-telling with cards, runes, coffee grounds, wax, mirrors, and other objects;"
+    },
+    {
+      "id": "faith_fortune_telling_11",
+      "type": "mainText",
+      "text": "predicting the future through palm lines, birth dates, numbers, names, and similar methods;"
+    },
+    {
+      "id": "faith_fortune_telling_12",
+      "type": "mainText",
+      "text": "consulting clairvoyants, psychics, mediums, fortune-tellers, and others who claim to possess knowledge of the unseen;"
+    },
+    {
+      "id": "faith_fortune_telling_13",
+      "type": "mainText",
+      "text": "mobile applications and online services that publish daily \"destiny predictions,\" \"advice from the stars,\" or \"your future.\""
+    },
+    {
+      "id": "faith_fortune_telling_14",
+      "type": "mainText",
+      "text": "All of these practices have one thing in common: they promise people knowledge of matters that are hidden from human beings."
+    },
+    {
+      "id": "faith_fortune_telling_15",
+      "type": "mainText",
+      "text": "Sorcery (sihr) is a separate subject. From the Islamic perspective, sihr is a reality whose existence is affirmed by both the Qur'an and the Sunnah. However, this does not mean that every unusual event is the result of sorcery."
+    },
+    {
+      "id": "faith_fortune_telling_16",
+      "type": "mainText",
+      "text": "Sorcery may involve prohibited acts, deception, the involvement of devils, fraud, psychological influence, or a combination of different methods. Not everything that people call sorcery is actually sihr."
+    },
+    {
+      "id": "faith_fortune_telling_17",
+      "type": "mainText",
+      "text": "It is also necessary to distinguish between several different matters."
+    },
+    {
+      "id": "faith_fortune_telling_18",
+      "type": "mainText",
+      "text": "If someone claims to know the unseen independently of Allah, or attributes to themselves the ability to know the future, people's destinies, or hidden events without revelation, such a claim contradicts the foundations of Islamic belief."
+    },
+    {
+      "id": "faith_fortune_telling_19",
+      "type": "mainText",
+      "text": "If a person uses clever questioning, careful observation, knowledge of psychology, coincidences, or vague general statements to create the impression of possessing supernatural abilities, this is a form of deception and psychological manipulation, even if no actual sorcery is involved."
+    },
+    {
+      "id": "faith_fortune_telling_20",
+      "type": "mainText",
+      "text": "If a person suffers from anxiety disorders, depression, mental illness, neurological disorders, or any other medical condition, this alone is not evidence of sorcery. Such situations require consulting qualified medical professionals and making use of lawful means of treatment, together with supplication and recitation of the Qur'an."
+    },
+    {
+      "id": "faith_fortune_telling_21",
+      "type": "mainText",
+      "text": "Likewise, family conflicts, financial difficulties, failures at work, illnesses, or life's hardships should not automatically be explained as the result of sihr. Sometimes the cause is one's own mistakes, sometimes natural circumstances, sometimes a test from Allah, and sometimes a medical condition."
+    },
+    {
+      "id": "faith_fortune_telling_22",
+      "type": "mainText",
+      "text": "A believer is required to distinguish genuine causes from assumptions and speculation, and not build their life upon fear and conjecture."
+    },
+    {
+      "id": "faith_fortune_telling_23",
+      "type": "section",
+      "title": "Why is this dangerous?"
+    },
+    {
+      "id": "faith_fortune_telling_24",
+      "type": "mainText",
+      "text": "The greatest danger of fortune-telling and consulting soothsayers is not simply that a person receives false information. The greater danger is that their heart gradually changes."
+    },
+    {
+      "id": "faith_fortune_telling_25",
+      "type": "mainText",
+      "text": "They begin expecting answers not from Allah, but from the fortune-teller."
+    },
+    {
+      "id": "faith_fortune_telling_26",
+      "type": "mainText",
+      "text": "They begin placing their hope not in Allah, but in the next prediction."
+    },
+    {
+      "id": "faith_fortune_telling_27",
+      "type": "mainText",
+      "text": "They begin fearing not Allah, but an unfavorable forecast."
+    },
+    {
+      "id": "faith_fortune_telling_28",
+      "type": "mainText",
+      "text": "Gradually, important decisions are no longer made after careful thought, consultation, istikharah, and taking lawful means, but under the influence of horoscopes, cards, or the words of strangers."
+    },
+    {
+      "id": "faith_fortune_telling_29",
+      "type": "mainText",
+      "text": "This weakens true reliance upon Allah."
+    },
+    {
+      "id": "faith_fortune_telling_30",
+      "type": "mainText",
+      "text": "Besides harming one's faith, many other consequences follow."
+    },
+    {
+      "id": "faith_fortune_telling_31",
+      "type": "mainText",
+      "text": "A person becomes dependent upon constant predictions."
+    },
+    {
+      "id": "faith_fortune_telling_32",
+      "type": "mainText",
+      "text": "They lose their inner peace."
+    },
+    {
+      "id": "faith_fortune_telling_33",
+      "type": "mainText",
+      "text": "Every coincidence begins to appear as a sign."
+    },
+    {
+      "id": "faith_fortune_telling_34",
+      "type": "mainText",
+      "text": "Anxiety, suspicion, and fear of the future grow within them."
+    },
+    {
+      "id": "faith_fortune_telling_35",
+      "type": "mainText",
+      "text": "Many families lose large amounts of money by repeatedly turning to people who promise to remove sorcery, bring back a spouse, guarantee success in business, cure every illness, or reveal the future."
+    },
+    {
+      "id": "faith_fortune_telling_36",
+      "type": "mainText",
+      "text": "Sadly, many fraudsters exploit people's pain. They notice a person's fears, ask leading questions, speak in vague generalities, and then persuade them to pay even more money for additional \"rituals,\" \"cleansings,\" or \"protection.\" This is not genuine help—it is exploitation of another person's suffering."
+    },
+    {
+      "id": "faith_fortune_telling_37",
+      "type": "mainText",
+      "text": "A believer should remember that not everyone who calls themselves a healer is necessarily a fraud, and not every unusual event is connected to sorcery. Every situation requires caution, knowledge, and careful examination."
+    },
+    {
+      "id": "faith_fortune_telling_38",
+      "type": "mainText",
+      "text": "It is equally important to remember that the mistakes of certain individuals do not give anyone the right to accuse a particular person of sorcery without evidence or to declare a specific individual a disbeliever. Such judgments require knowledge, the fulfillment of necessary conditions, and the absence of impediments, and they are not matters for ordinary people to decide casually."
+    },
+    {
+      "id": "faith_fortune_telling_39",
+      "type": "section",
+      "title": "What does the Qur'an say about this?"
+    },
+    {
+      "id": "faith_fortune_telling_40",
+      "type": "mainText",
+      "text": "Allah repeatedly reminds us that knowledge of the unseen belongs to Him alone."
+    },
+    {
+      "id": "faith_fortune_telling_41",
+      "type": "quranEvidence",
+      "text": "\"Say: None in the heavens and the earth knows the unseen except Allah...\"\n(Surah An-Naml, 27:65)"
+    },
+    {
+      "id": "faith_fortune_telling_42",
+      "type": "mainText",
+      "text": "This verse establishes one of the most fundamental principles of Islamic belief. No human being independently knows the future, hidden events, or the destinies of people. If Allah reveals part of the unseen to His Prophets through revelation, this is an exception by His will, not an independent ability possessed by any human being."
+    },
+    {
+      "id": "faith_fortune_telling_43",
+      "type": "quranEvidence",
+      "text": "Allah also says:\n\"With Him are the keys of the unseen; none knows them except Him...\"\n(Surah Al-An'am, 6:59)"
+    },
+    {
+      "id": "faith_fortune_telling_44",
+      "type": "mainText",
+      "text": "Therefore, a Muslim does not seek knowledge of the future from people but places their trust in the Lord of all the worlds."
+    },
+    {
+      "id": "faith_fortune_telling_45",
+      "type": "quranEvidence",
+      "text": "While recounting the story of Harut and Marut, Allah informs us that people learned sorcery, which brought them harm and became a trial for them. At the same time, the two angels warned them not to fall into disbelief by engaging in it.\n(Surah Al-Baqarah, 2:102)"
+    },
+    {
+      "id": "faith_fortune_telling_46",
+      "type": "mainText",
+      "text": "This verse both confirms the reality of sihr as a trial and demonstrates that a Muslim should neither seek it, practice it, nor turn to it."
+    },
+    {
+      "id": "faith_fortune_telling_47",
+      "type": "section",
+      "title": "What does the authentic Sunnah say about this?"
+    },
+    {
+      "id": "faith_fortune_telling_48",
+      "type": "mainText",
+      "text": "The Messenger of Allah ﷺ strongly warned Muslims against consulting fortune-tellers and soothsayers."
+    },
+    {
+      "id": "faith_fortune_telling_49",
+      "type": "hadithEvidence",
+      "text": "It is authentically reported that whoever goes to a fortune-teller and asks them about anything will have the reward of their prayers withheld for forty days.\n(Sahih Muslim, no. 2230)"
+    },
+    {
+      "id": "faith_fortune_telling_50",
+      "type": "mainText",
+      "text": "This demonstrates the seriousness of merely consulting such people, even if one goes only out of curiosity."
+    },
+    {
+      "id": "faith_fortune_telling_51",
+      "type": "hadithEvidence",
+      "text": "Another authentic hadith states that whoever consults a soothsayer or fortune-teller and believes what they say commits an extremely grave sin that contradicts the guidance with which the Prophet ﷺ was sent.\n(Sunan Abu Dawud, no. 3904; Sunan al-Tirmidhi, no. 135; Sunan Ibn Majah, no. 639. The hadith was authenticated by a number of scholars, including Shaykh al-Albani.)"
+    },
+    {
+      "id": "faith_fortune_telling_52",
+      "type": "hadithEvidence",
+      "text": "The Messenger of Allah ﷺ also counted sorcery among the seven destructive major sins.\n(Sahih al-Bukhari, no. 2766; Sahih Muslim, no. 89)"
+    },
+    {
+      "id": "faith_fortune_telling_53",
+      "type": "mainText",
+      "text": "These hadiths show that Islam does not regard fortune-telling and sorcery as harmless entertainment or merely a cultural tradition. They pose a serious danger to a person's faith because they undermine tawhid, weaken reliance upon Allah, and open the door to misguidance, fear, and deception."
+    },
+    {
+      "id": "faith_fortune_telling_54",
+      "type": "section",
+      "title": "How the Companions safeguarded tawhid"
+    },
+    {
+      "id": "faith_fortune_telling_55",
+      "type": "mainText",
+      "text": "The Companions of the Messenger of Allah ﷺ understood better than anyone that knowledge of the unseen belongs to Allah alone. For this reason, they did not seek answers from fortune-tellers, nor did they base their lives upon predictions."
+    },
+    {
+      "id": "faith_fortune_telling_56",
+      "type": "mainText",
+      "text": "When they faced trials, they did not try to uncover the future. Instead, they turned to Allah in supplication, consulted one another, took lawful means, and remained patient. They understood that human beings have not been given knowledge of what tomorrow will bring, and that this is itself part of the test of faith."
+    },
+    {
+      "id": "faith_fortune_telling_57",
+      "type": "mainText",
+      "text": "They also did not rush to explain every illness, financial loss, or family problem as the result of hidden forces. They knew that trials have different causes: sometimes they are the consequence of a person's own mistakes, sometimes they arise from natural causes, sometimes they are a test from Allah, and sometimes they are matters whose wisdom people simply do not know. Therefore, they avoided baseless accusations and unsupported assumptions."
+    },
+    {
+      "id": "faith_fortune_telling_58",
+      "type": "mainText",
+      "text": "Their hearts were attached to Allah, not to people who claimed to possess knowledge of the unseen."
+    },
+    {
+      "id": "faith_fortune_telling_59",
+      "type": "section",
+      "title": "How the scholars explained this"
+    },
+    {
+      "id": "faith_fortune_telling_60",
+      "type": "mainText",
+      "text": "The scholars of Ahl al-Sunnah explained that the foundation of this subject is safeguarding tawhid."
+    },
+    {
+      "id": "faith_fortune_telling_61",
+      "type": "mainText",
+      "text": "They taught that only Allah possesses knowledge of the unseen, except for what He chooses to reveal to His Prophets through revelation."
+    },
+    {
+      "id": "faith_fortune_telling_62",
+      "type": "mainText",
+      "text": "They also explained that people may know certain things through experience, knowledge, observation, or calculation. A physician may estimate the course of an illness, an economist may forecast market trends, and a meteorologist may predict the weather based on observation and scientific data. All of these relate to studying observable causes, not to possessing knowledge of the unseen."
+    },
+    {
+      "id": "faith_fortune_telling_63",
+      "type": "mainText",
+      "text": "An entirely different matter is when someone claims to know the unseen without revelation, speaks about people's destinies, or promises to reveal hidden matters or alter destiny. Such claims contradict Islamic teaching."
+    },
+    {
+      "id": "faith_fortune_telling_64",
+      "type": "mainText",
+      "text": "The scholars also warned against two extremes."
+    },
+    {
+      "id": "faith_fortune_telling_65",
+      "type": "mainText",
+      "text": "On the one hand, it is incorrect to deny the existence of sihr, because it is affirmed by the Qur'an and the Sunnah."
+    },
+    {
+      "id": "faith_fortune_telling_66",
+      "type": "mainText",
+      "text": "On the other hand, it is equally incorrect to explain every illness, every family problem, or every hardship in life as the result of sorcery."
+    },
+    {
+      "id": "faith_fortune_telling_67",
+      "type": "mainText",
+      "text": "A Muslim is required to combine reliance upon Allah with making use of lawful means."
+    },
+    {
+      "id": "faith_fortune_telling_68",
+      "type": "section",
+      "title": "A simple explanation"
+    },
+    {
+      "id": "faith_fortune_telling_69",
+      "type": "mainText",
+      "text": "Imagine a person walking along an unfamiliar road at night."
+    },
+    {
+      "id": "faith_fortune_telling_70",
+      "type": "mainText",
+      "text": "If an experienced guide who knows the route is with them, they will calmly follow that guide."
+    },
+    {
+      "id": "faith_fortune_telling_71",
+      "type": "mainText",
+      "text": "But if a stranger approaches and says,"
+    },
+    {
+      "id": "faith_fortune_telling_72",
+      "type": "mainText",
+      "text": "\"I know everything about your future. Do only what I tell you,\""
+    },
+    {
+      "id": "faith_fortune_telling_73",
+      "type": "mainText",
+      "text": "a sensible person would never entrust their life to such an individual."
+    },
+    {
+      "id": "faith_fortune_telling_74",
+      "type": "mainText",
+      "text": "Even more so, a believer does not entrust their heart to someone who claims to know the unseen."
+    },
+    {
+      "id": "faith_fortune_telling_75",
+      "type": "mainText",
+      "text": "Allah knows everything."
+    },
+    {
+      "id": "faith_fortune_telling_76",
+      "type": "mainText",
+      "text": "Human beings know only what Allah has enabled them to know through revelation, experience, observation, and lawful means."
+    },
+    {
+      "id": "faith_fortune_telling_77",
+      "type": "mainText",
+      "text": "Therefore, a Muslim does not live in fear of predictions."
+    },
+    {
+      "id": "faith_fortune_telling_78",
+      "type": "mainText",
+      "text": "Rather, they live with hope in Allah's mercy and do everything within the bounds of lawful means."
+    },
+    {
+      "id": "faith_fortune_telling_79",
+      "type": "section",
+      "title": "Real-life examples"
+    },
+    {
+      "id": "faith_fortune_telling_80",
+      "type": "subtitle",
+      "text": "Horoscopes and daily \"predictions\""
+    },
+    {
+      "id": "faith_fortune_telling_81",
+      "type": "mainText",
+      "text": "A person opens an app every morning and reads:"
+    },
+    {
+      "id": "faith_fortune_telling_82",
+      "type": "mainText",
+      "text": "\"Today an important meeting awaits you.\""
+    },
+    {
+      "id": "faith_fortune_telling_83",
+      "type": "mainText",
+      "text": "\"Today is not a good day to begin new projects.\""
+    },
+    {
+      "id": "faith_fortune_telling_84",
+      "type": "mainText",
+      "text": "\"Today is dangerous for your zodiac sign.\""
+    },
+    {
+      "id": "faith_fortune_telling_85",
+      "type": "mainText",
+      "text": "Over time, they begin changing their plans not because circumstances require it, but because of what they have read."
+    },
+    {
+      "id": "faith_fortune_telling_86",
+      "type": "mainText",
+      "text": "The problem is not merely the text itself."
+    },
+    {
+      "id": "faith_fortune_telling_87",
+      "type": "mainText",
+      "text": "The real problem is that the heart begins seeking guidance not from Allah, but from random predictions."
+    },
+    {
+      "id": "faith_fortune_telling_88",
+      "type": "mainText",
+      "text": "It is far better for a believer to begin the day with the remembrance of Allah, supplication, and lawful planning than with such forecasts."
+    },
+    {
+      "id": "faith_fortune_telling_89",
+      "type": "subtitle",
+      "text": "Cards or coffee grounds \"just for fun\""
+    },
+    {
+      "id": "faith_fortune_telling_90",
+      "type": "subtitle",
+      "text": "Some people say,"
+    },
+    {
+      "id": "faith_fortune_telling_91",
+      "type": "mainText",
+      "text": "\"We don't believe in it—we're only doing it for entertainment.\""
+    },
+    {
+      "id": "faith_fortune_telling_92",
+      "type": "mainText",
+      "text": "Yet over time, some begin noticing coincidences, then return to these practices again, and eventually start taking them seriously."
+    },
+    {
+      "id": "faith_fortune_telling_93",
+      "type": "mainText",
+      "text": "Even if everything began as a game, the heart gradually becomes accustomed to seeking answers where it is not permissible to seek them."
+    },
+    {
+      "id": "faith_fortune_telling_94",
+      "type": "mainText",
+      "text": "For this reason, a Muslim avoids such forms of entertainment in order to protect their faith."
+    },
+    {
+      "id": "faith_fortune_telling_95",
+      "type": "subtitle",
+      "text": "Psychics and paid consultations"
+    },
+    {
+      "id": "faith_fortune_telling_96",
+      "type": "mainText",
+      "text": "A person is worried about business, marriage, or illness."
+    },
+    {
+      "id": "faith_fortune_telling_97",
+      "type": "mainText",
+      "text": "Someone promises to reveal the cause of every problem, show them the future, or change their destiny."
+    },
+    {
+      "id": "faith_fortune_telling_98",
+      "type": "mainText",
+      "text": "Sometimes these individuals speak in general terms, carefully observe the person's reactions, or ask questions in such a way that they gradually obtain the information they need."
+    },
+    {
+      "id": "faith_fortune_telling_99",
+      "type": "mainText",
+      "text": "To someone overwhelmed by fear, it begins to seem as though they are dealing with a person who truly possesses supernatural abilities."
+    },
+    {
+      "id": "faith_fortune_telling_100",
+      "type": "mainText",
+      "text": "As a result, they lose their money, their peace of mind, and become even more confused."
+    },
+    {
+      "id": "faith_fortune_telling_101",
+      "type": "mainText",
+      "text": "A believer seeks solutions through lawful means, supplication, istikharah, consultation with knowledgeable and trustworthy people, and reliance upon Allah."
+    },
+    {
+      "id": "faith_fortune_telling_102",
+      "type": "subtitle",
+      "text": "Fraudsters posing as healers"
+    },
+    {
+      "id": "faith_fortune_telling_103",
+      "type": "mainText",
+      "text": "Some people call themselves healers while using mysterious symbols, secret rituals, incomprehensible formulas, intimidation, or demanding repeated payments for additional procedures."
+    },
+    {
+      "id": "faith_fortune_telling_104",
+      "type": "mainText",
+      "text": "Islam does not approve of such methods."
+    },
+    {
+      "id": "faith_fortune_telling_105",
+      "type": "mainText",
+      "text": "If a person needs spiritual support, lawful ruqyah is based upon the Qur'an and authentic supplications, without secret rituals, incomprehensible words, or exploiting people's fears."
+    },
+    {
+      "id": "faith_fortune_telling_106",
+      "type": "mainText",
+      "text": "Any form of \"help\" that is built upon frightening people, promising complete control over their destiny, or continually demanding more money should be treated with serious caution."
+    },
+    {
+      "id": "faith_fortune_telling_107",
+      "type": "subtitle",
+      "text": "Family anxiety"
+    },
+    {
+      "id": "faith_fortune_telling_108",
+      "type": "mainText",
+      "text": "Sometimes a husband and wife begin arguing frequently."
+    },
+    {
+      "id": "faith_fortune_telling_109",
+      "type": "subtitle",
+      "text": "Someone immediately says,"
+    },
+    {
+      "id": "faith_fortune_telling_110",
+      "type": "mainText",
+      "text": "\"This must be sorcery.\""
+    },
+    {
+      "id": "faith_fortune_telling_111",
+      "type": "mainText",
+      "text": "As a result, instead of working on their relationship, communicating, correcting their mistakes, or seeking guidance from a qualified family counselor, they begin searching only for mystical explanations."
+    },
+    {
+      "id": "faith_fortune_telling_112",
+      "type": "mainText",
+      "text": "Yet sometimes the real cause is entirely different: accumulated resentment, exhaustion, lack of mutual respect, financial hardship, or poor communication."
+    },
+    {
+      "id": "faith_fortune_telling_113",
+      "type": "mainText",
+      "text": "For this reason, conclusions should never be drawn without knowledge and evidence."
+    },
+    {
+      "id": "faith_fortune_telling_114",
+      "type": "subtitle",
+      "text": "Illness and mental health"
+    },
+    {
+      "id": "faith_fortune_telling_115",
+      "type": "mainText",
+      "text": "A person develops severe anxiety, insomnia, panic attacks, intrusive thoughts, or serious depression."
+    },
+    {
+      "id": "faith_fortune_telling_116",
+      "type": "subtitle",
+      "text": "Some people immediately say,"
+    },
+    {
+      "id": "faith_fortune_telling_117",
+      "type": "mainText",
+      "text": "\"This must be sorcery.\""
+    },
+    {
+      "id": "faith_fortune_telling_118",
+      "type": "mainText",
+      "text": "Such a hasty conclusion may deprive the person of the medical care they genuinely need."
+    },
+    {
+      "id": "faith_fortune_telling_119",
+      "type": "mainText",
+      "text": "Islam encourages seeking treatment."
+    },
+    {
+      "id": "faith_fortune_telling_120",
+      "type": "mainText",
+      "text": "Therefore, whenever physical or psychological symptoms appear, one should consult a qualified physician or an appropriate mental health professional."
+    },
+    {
+      "id": "faith_fortune_telling_121",
+      "type": "mainText",
+      "text": "Reciting the Qur'an, lawful ruqyah, supplication, and the remembrance of Allah are tremendous blessings for a believer. However, they do not replace necessary medical examination or treatment when such care is required."
+    },
+    {
+      "id": "faith_fortune_telling_122",
+      "type": "mainText",
+      "text": "A believer combines spiritual means with lawful practical means."
+    },
+    {
+      "id": "faith_fortune_telling_123",
+      "type": "section",
+      "title": "Common mistakes"
+    },
+    {
+      "id": "faith_fortune_telling_124",
+      "type": "mainText",
+      "text": "Some people believe that casually reading horoscopes is insignificant."
+    },
+    {
+      "id": "faith_fortune_telling_125",
+      "type": "mainText",
+      "text": "Others begin seeing signs of sorcery in everything."
+    },
+    {
+      "id": "faith_fortune_telling_126",
+      "type": "mainText",
+      "text": "Some accuse specific people without evidence."
+    },
+    {
+      "id": "faith_fortune_telling_127",
+      "type": "mainText",
+      "text": "Others reject medical treatment altogether and search only for mystical explanations."
+    },
+    {
+      "id": "faith_fortune_telling_128",
+      "type": "mainText",
+      "text": "There are also those who spread messages such as,"
+    },
+    {
+      "id": "faith_fortune_telling_129",
+      "type": "mainText",
+      "text": "\"I was given this prediction—pass it on to everyone.\""
+    },
+    {
+      "id": "faith_fortune_telling_130",
+      "type": "mainText",
+      "text": "Such actions only increase confusion and anxiety among people."
+    },
+    {
+      "id": "faith_fortune_telling_131",
+      "type": "mainText",
+      "text": "Another mistake is thinking that lawful ruqyah and seeking medical treatment contradict one another."
+    },
+    {
+      "id": "faith_fortune_telling_132",
+      "type": "mainText",
+      "text": "In reality, Islam encourages making use of lawful means while simultaneously seeking help from Allah."
+    },
+    {
+      "id": "faith_fortune_telling_133",
+      "type": "section",
+      "title": "If someone has previously consulted a soothsayer"
+    },
+    {
+      "id": "faith_fortune_telling_134",
+      "type": "mainText",
+      "text": "If a Muslim has previously consulted a fortune-teller, psychic, or anyone claiming to know the unseen, they should not fall into despair."
+    },
+    {
+      "id": "faith_fortune_telling_135",
+      "type": "mainText",
+      "text": "The correct course is to stop consulting such people completely."
+    },
+    {
+      "id": "faith_fortune_telling_136",
+      "type": "mainText",
+      "text": "They should sincerely repent to Allah, regret what they have done, and firmly resolve never to return to it."
+    },
+    {
+      "id": "faith_fortune_telling_137",
+      "type": "mainText",
+      "text": "They should also stop repeating or spreading the predictions they were told and should no longer build their life around them."
+    },
+    {
+      "id": "faith_fortune_telling_138",
+      "type": "mainText",
+      "text": "It is beneficial to give greater attention to the obligatory prayers, recitation of the Qur'an, supplication, remembrance of Allah, and strengthening one's tawhid."
+    },
+    {
+      "id": "faith_fortune_telling_139",
+      "type": "mainText",
+      "text": "If a person is experiencing illness, anxiety, or family difficulties, they should seek lawful help by consulting physicians, psychologists, or other qualified professionals, while at the same time asking Allah for relief and healing."
+    },
+    {
+      "id": "faith_fortune_telling_140",
+      "type": "section",
+      "title": "Examine yourself"
+    },
+    {
+      "id": "faith_fortune_telling_141",
+      "type": "questions",
+      "title": "Examine yourself",
+      "items": [
+        "Does my emotional state depend on other people's predictions?",
+        "Do I read horoscopes or similar forecasts, even \"just out of curiosity\"?",
+        "Do I allow people who claim to know the unseen to influence my important decisions?",
+        "Do I explain every problem as sorcery without evidence?",
+        "Do I make use of lawful means—consulting physicians, seeking treatment, obtaining expert advice, and accepting personal responsibility—while relying upon Allah?",
+        "Do I place greater trust in Allah than in my fears about the future?"
+      ]
+    },
+    {
+      "id": "faith_fortune_telling_142",
+      "type": "section",
+      "title": "One-week practice"
+    },
+    {
+      "id": "faith_fortune_telling_143",
+      "type": "practice",
+      "title": "One-week practice",
+      "text": "During this week, try to carry out the following exercises.",
+      "items": [
+        "If you have been reading horoscopes or similar predictions, stop completely for seven days and observe how much calmer your heart becomes.",
+        "Before making every important decision, first take lawful means: reflect carefully, consult knowledgeable people, make supplication, and place your trust in Allah.",
+        "After every obligatory prayer, ask Allah to strengthen your tawhid, protect you from misguidance, and keep your heart firm upon the truth.",
+        "If you hear people discussing fortune-telling or predictions, do not help spread them. Instead, calmly guide the conversation toward something beneficial.",
+        "If you are troubled by symptoms of illness or serious emotional distress, do not delay consulting a qualified physician or specialist, while also asking Allah for healing and relief."
+      ]
+    },
+    {
+      "id": "faith_fortune_telling_144",
+      "type": "section",
+      "title": "Conclusion"
+    },
+    {
+      "id": "faith_fortune_telling_145",
+      "type": "mainText",
+      "text": "The future is hidden from people, but it is completely known to Allah."
+    },
+    {
+      "id": "faith_fortune_telling_146",
+      "type": "mainText",
+      "text": "For this reason, a believer does not attempt to lift the veil of the unseen through prohibited means. Instead, they strengthen their faith, take lawful means, turn to Allah in supplication, and continue through life with trust in their Lord."
+    },
+    {
+      "id": "faith_fortune_telling_147",
+      "type": "mainText",
+      "text": "Fortune-telling, consulting soothsayers, and believing claims to knowledge of the unseen do not bring genuine peace of mind. On the contrary, they create new fears, dependence, and doubt."
+    },
+    {
+      "id": "faith_fortune_telling_148",
+      "type": "mainText",
+      "text": "True tranquility comes when a person understands that everything happens according to Allah's decree, and that their duty is to worship their Lord sincerely, make use of every lawful means available, seek necessary medical and other lawful assistance, avoid superstition, and refuse to be deceived."
+    },
+    {
+      "id": "faith_fortune_telling_149",
+      "type": "mainText",
+      "text": "May Allah strengthen our hearts upon tawhid, protect us from open and hidden forms of misguidance, grant us beneficial knowledge, correct understanding of His religion, sincere reliance upon Him, and make us among those who follow the truth with wisdom, tranquility, and consciousness of Allah. Ameen."
+    }
+  ]
+}

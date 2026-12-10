@@ -1,0 +1,10 @@
+{
+  "id": "sleep_three_quls",
+  "type": "collection_reference",
+  "status": "available",
+  "related_collection_id": "three_quls",
+  "context": "before_sleep",
+  "sequence_repeat": 3,
+  "notes": "Before sleep, bring the palms together, blow lightly into them, recite Surahs al-Ikhlas, al-Falaq and an-Nas, then wipe the accessible parts of the body. Repeat the entire sequence three times.",
+  "context_source": "Hadith of 'A'ishah رضي الله عنها, al-Bukhari"
+}

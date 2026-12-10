@@ -1,0 +1,51 @@
+{
+  "lessonId": "topic_worship_dua_before_sleep",
+  "title": "Дуоҳои пеш аз хоб",
+  "subtitle": "Дуо ва азкори пеш аз хоб рӯзро бо зикри Аллоҳ анҷом медиҳанд. Вузӯ, хобидан ба паҳлуи рост ва дуои собит дар ҳадиси Баро ибни Озиб رضي الله عنه омадааст (Саҳеҳ Бухорӣ, №6311; Саҳеҳ Муслим, №2710).",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-21"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Authentic Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Scholars of Ahl al-Sunnah",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "worship_dua_before_sleep_1",
+      "type": "introduction",
+      "text": "Дуо ва азкори пеш аз хоб рӯзро бо зикри Аллоҳ анҷом медиҳанд. Вузӯ, хобидан ба паҳлуи рост ва дуои собит дар ҳадиси Баро ибни Озиб رضي الله عنه омадааст (Саҳеҳ Бухорӣ, №6311; Саҳеҳ Муслим, №2710)."
+    },
+    {
+      "id": "worship_dua_before_sleep_2",
+      "type": "hadithEvidence",
+      "text": "Оятулкурсӣ (Саҳеҳ Бухорӣ, №2311), ду ояти охири Ал-Бақара (Саҳеҳ Бухорӣ, №5009; Саҳеҳ Муслим, №808) ва се сураи охир (Саҳеҳ Бухорӣ, №5017) манбаъ доранд. Матни арабӣ ва тарҷума алоҳида санҷида мешаванд."
+    },
+    {
+      "id": "worship_dua_before_sleep_3",
+      "type": "mainText",
+      "text": "Азкор ҷойи беҳдошти хоб ва табобати бехобиро намегирад. Шахси нотавон аз вузӯ ё паҳлуи рост набояд ноумед шавад."
+    }
+  ]
+}

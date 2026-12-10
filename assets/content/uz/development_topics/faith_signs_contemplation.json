@@ -1,0 +1,650 @@
+{
+  "lessonId": "topic_faith_signs_contemplation",
+  "title": "Allohning oyat va alomatlari haqida tafakkur qilish",
+  "subtitle": "Allohning alomatlari haqida tafakkur qilish — Uning yaratganlari va amallarini diqqat bilan kuzatishdir. Bu insonni Allohning buyukligini tan olishga, iymonni mustahkamlashga va shukr qilishga olib keladi.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "Ali 'Imran 3:190; Adh-Dhariyat 51:20-21",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Al-Bukhari 183, 1042; Muslim 763",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "Ibn al-Qayyim; Ibn Kathir",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "faith_signs_contemplation_section_why",
+      "type": "section",
+      "title": "Bu mavzuni o‘rganish nega muhim?"
+    },
+    {
+      "id": "faith_signs_contemplation_why_1",
+      "type": "introduction",
+      "text": "Ikki kishini tasavvur qiling."
+    },
+    {
+      "id": "faith_signs_contemplation_why_2",
+      "type": "introduction",
+      "text": "Ularning ikkalasi ham osmonni, quyoshni, yomg‘irni, tog‘larni va fasllarning almashishini ko‘radi."
+    },
+    {
+      "id": "faith_signs_contemplation_why_3",
+      "type": "introduction",
+      "text": "Ikkalasi ham o‘z tanasining tuzilishini va hayotidagi voqealarni kuzatadi."
+    },
+    {
+      "id": "faith_signs_contemplation_why_4",
+      "type": "introduction",
+      "text": "Ammo birinchi kishi bularning barchasini oddiy holat deb qabul qiladi."
+    },
+    {
+      "id": "faith_signs_contemplation_why_5",
+      "type": "introduction",
+      "text": "U yaratilgan narsalarni ko‘radi, lekin Yaratuvchini kam eslaydi."
+    },
+    {
+      "id": "faith_signs_contemplation_why_6",
+      "type": "introduction",
+      "text": "Ne’matlardan foydalanadi, ammo ularni kim ato etgani haqida o‘ylamaydi."
+    },
+    {
+      "id": "faith_signs_contemplation_why_7",
+      "type": "introduction",
+      "text": "Shuning uchun ko‘rgan narsalari uning qalbiga deyarli ta’sir qilmaydi."
+    },
+    {
+      "id": "faith_signs_contemplation_why_8",
+      "type": "introduction",
+      "text": "Ikkinchi kishi esa olamga diqqat bilan qaraydi."
+    },
+    {
+      "id": "faith_signs_contemplation_why_9",
+      "type": "introduction",
+      "text": "Osmonlardagi tartib unga Allohning qudratini eslatadi."
+    },
+    {
+      "id": "faith_signs_contemplation_why_10",
+      "type": "introduction",
+      "text": "Yomg‘ir Allohning rahmatini yodiga soladi."
+    },
+    {
+      "id": "faith_signs_contemplation_why_11",
+      "type": "introduction",
+      "text": "O‘zining ojizligi esa Robbiga muhtoj ekanini anglatadi."
+    },
+    {
+      "id": "faith_signs_contemplation_why_12",
+      "type": "introduction",
+      "text": "Har bir alomat uning shukrini, kamtarligini va imonini ziyoda qiladi."
+    },
+    {
+      "id": "faith_signs_contemplation_why_13",
+      "type": "introduction",
+      "text": "Bu ikki kishidan qaysi biri Robbini yaxshiroq taniydi?"
+    },
+    {
+      "id": "faith_signs_contemplation_why_14",
+      "type": "introduction",
+      "text": "Qaysi biri Allohga ko‘proq shukr qiladi?"
+    },
+    {
+      "id": "faith_signs_contemplation_why_15",
+      "type": "introduction",
+      "text": "Qaysi biri atrofidagi olamdan qalbi uchun hidoyat topadi?"
+    },
+    {
+      "id": "faith_signs_contemplation_why_16",
+      "type": "introduction",
+      "text": "Javob ravshan."
+    },
+    {
+      "id": "faith_signs_contemplation_why_17",
+      "type": "introduction",
+      "text": "Allohning alomatlari haqida tafakkur qilish — Uning yaratganlari va ishlarini diqqat bilan kuzatib, Allohning buyukligini anglash, imonni mustahkamlash va Unga shukr qilishdir."
+    },
+    {
+      "id": "faith_signs_contemplation_why_18",
+      "type": "introduction",
+      "text": "Alloh olamni behuda yaratmagan."
+    },
+    {
+      "id": "faith_signs_contemplation_why_19",
+      "type": "introduction",
+      "text": "Osmonlar va yer Uning alomatlariga to‘la."
+    },
+    {
+      "id": "faith_signs_contemplation_why_20",
+      "type": "introduction",
+      "text": "Ular Yaratuvchining hikmati, qudrati, ilmi va rahmatiga dalolat qiladi."
+    },
+    {
+      "id": "faith_signs_contemplation_why_21",
+      "type": "introduction",
+      "text": "Ammo alomatni faqat ko‘z bilan ko‘rishning o‘zi yetarli emas."
+    },
+    {
+      "id": "faith_signs_contemplation_why_22",
+      "type": "introduction",
+      "text": "Inson uning nimaga dalolat qilishini tushunishga harakat qilishi kerak."
+    },
+    {
+      "id": "faith_signs_contemplation_why_23",
+      "type": "introduction",
+      "text": "Mo‘min behuda qiziqish uchun tafakkur qilmaydi."
+    },
+    {
+      "id": "faith_signs_contemplation_why_24",
+      "type": "introduction",
+      "text": "U Allohni yaxshiroq tanish uchun tafakkur qiladi."
+    },
+    {
+      "id": "faith_signs_contemplation_why_25",
+      "type": "introduction",
+      "text": "Uning rahmatini anglash uchun."
+    },
+    {
+      "id": "faith_signs_contemplation_why_26",
+      "type": "introduction",
+      "text": "Ishonchini mustahkamlash uchun."
+    },
+    {
+      "id": "faith_signs_contemplation_why_27",
+      "type": "introduction",
+      "text": "Hayotini isloh qilish uchun."
+    },
+    {
+      "id": "faith_signs_contemplation_why_28",
+      "type": "introduction",
+      "text": "Allohning Rasuli ﷺ odamlarga tabiat hodisalarida Allohning alomatlarini ko‘rishni va ularni xurofot bilan bog‘lamaslikni o‘rgatganlar."
+    },
+    {
+      "id": "faith_signs_contemplation_why_29",
+      "type": "introduction",
+      "text": "Payg‘ambarlar عليهم السلام odamlarning e’tiborini osmonlarga, yerga, insonning yaratilishiga va o‘tgan xalqlarning tarixiga qaratganlar."
+    },
+    {
+      "id": "faith_signs_contemplation_objectives",
+      "type": "lessonObjective",
+      "title": "Ushbu mavzuni o‘rganganingizdan so‘ng siz quyidagilarni bilib olasiz:",
+      "items": [
+        "Allohning alomatlari haqida tafakkur qilish nimani anglatadi;",
+        "qanday alomatlar insonni har kuni o‘rab turadi;",
+        "tafakkur imonni qanday mustahkamlaydi;",
+        "foydali tafakkur oddiy kuzatishdan nimasi bilan farq qiladi;",
+        "odatiy voqealarni qanday qilib Allohni eslashga aylantirish mumkin."
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_main",
+      "type": "section",
+      "title": "Asosiy g‘oya"
+    },
+    {
+      "id": "faith_signs_contemplation_main_1",
+      "type": "mainText",
+      "text": "Allohning alomatlari haqida tafakkur qilish — yaratilgan narsalarni kuzatishdan Yaratuvchini tanishga olib boradigan yo‘ldir. U Allohning hikmati, qudrati va rahmatiga bo‘lgan ishonchni mustahkamlaydi hamda insonni ongli ravishda ibodat qilishga undaydi."
+    },
+    {
+      "id": "faith_signs_contemplation_section_quran",
+      "type": "section",
+      "title": "Qur'on nima deydi?"
+    },
+    {
+      "id": "faith_signs_contemplation_quran_1",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n«Albatta, osmonlar va yerning yaratilishida, kecha bilan kunduzning almashib turishida aql egalari uchun alomatlar bordir.»\n«Oli Imron» surasi, 3:190."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_1_explanation",
+      "type": "mainText",
+      "text": "Bu oyatdan nimani tushunamiz?\n\nAlloh aql egalarini atrofdagi olamga shunchaki qarashga emas, balki uning yaratilishi va tartibi haqida tafakkur qilishga chaqiradi. Yaratilishdagi mukammal tartib Yaratuvchining buyukligi, hikmati va qudratiga dalolat qiladi."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_2",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n«Yerda qat’iy ishonuvchilar uchun alomatlar bordir.»\n«Zoriyot» surasi, 51:20."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_2_explanation",
+      "type": "mainText",
+      "text": "Bu oyatdan nimani tushunamiz?\n\nAllohning alomatlari faqat uzoq osmonlarda emas. Inson har kuni ustida yurgan yer ham Allohning hikmati va rahmatiga dalolat qiluvchi belgilar bilan to‘la."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_3",
+      "type": "quranEvidence",
+      "text": "Alloh taolo marhamat qiladi:\n«O‘zlaringizda ham alomatlar bordir. Axir ko‘rmaysizlarmi?»\n«Zoriyot» surasi, 51:21."
+    },
+    {
+      "id": "faith_signs_contemplation_quran_3_explanation",
+      "type": "mainText",
+      "text": "Bu oyatdan nimani tushunamiz?\n\nInsonning o‘zi Allohning buyuk alomatlaridan biridir. Tananing tuzilishi, aql, his-tuyg‘ular va hayot insonni Yaratuvchining qudratini tan olishga va Unga shukr qilishga undashi kerak."
+    },
+    {
+      "id": "faith_signs_contemplation_section_hadith",
+      "type": "section",
+      "title": "Allohning Rasuli ﷺ nima deganlar?"
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنهما rivoyat qiladilar:\nU zotning aytishicha, Allohning Rasuli ﷺ tunda uyg‘onib, osmonga qaradilar va «Oli Imron» surasining oxirgi oyatlarini o‘qidilar. Ular quyidagi so‘zlar bilan boshlanadi:\n«Albatta, osmonlar va yerning yaratilishida, kecha bilan kunduzning almashib turishida aql egalari uchun alomatlar bordir.»\nSo‘ng tahorat olib, tungi namozga turdilar.\nRivoyat qilgan:\nImom Buxoriy, «Sahih», 183-hadis;\nImom Muslim, «Sahih», 763-hadis."
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_1_explanation",
+      "type": "mainText",
+      "text": "Bu hadisdan nimani tushunamiz?\n\nAllohning Rasuli ﷺ yaratilish haqida tafakkur qilishni Qur’on tilovati va ibodat bilan bog‘laganlar. Haqiqiy tafakkur faqat fikr bilan tugamaydi. U insonni Allohga yaqinlashtiradi va ibodatga undaydi."
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Umar رضي الله عنهما rivoyat qiladilar:\nAllohning Rasuli ﷺ dedilar:\n«Quyosh va oy Allohning alomatlaridan ikki alomatdir. Ular biror kishining o‘limi yoki tug‘ilishi sababli tutilmaydi. Buni ko‘rganingizda namoz o‘qing.»\nRivoyat qilgan:\nImom Buxoriy, «Sahih», 1042-hadis."
+    },
+    {
+      "id": "faith_signs_contemplation_hadith_2_explanation",
+      "type": "mainText",
+      "text": "Bu hadisdan nimani tushunamiz?\n\nAllohning Rasuli ﷺ tabiat hodisalariga beriladigan xurofiy izohlarni rad etdilar. U zot ﷺ musulmonlarga bunday hodisalarda Allohning alomatini ko‘rish, Robbini eslash va ibodat bilan Unga yuzlanishni o‘rgatdilar."
+    },
+    {
+      "id": "faith_signs_contemplation_section_companions",
+      "type": "section",
+      "title": "Sahobalar buni qanday tushunganlar?"
+    },
+    {
+      "id": "faith_signs_contemplation_companion_1",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Abbos رضي الله عنهما rivoyat qiladilar:\nU zot shunday deganlar:\n«Kim Allohning yaratganlari haqida tafakkur qilsa, Uning buyukligini anglab yetadi.»\nBu mazmundagi so‘zlar tafsir kitoblari va sahobalardan rivoyat qilingan asarlarda keltirilgan."
+    },
+    {
+      "id": "faith_signs_contemplation_companion_1_explanation",
+      "type": "mainText",
+      "text": "Bu so‘zlardan nimani tushunamiz?\n\nPayg‘ambarimiz ﷺning sahobalari atrofdagi olamga tasodifiy hodisalar yig‘indisi sifatida qaramaganlar. Har bir yaratilgan narsa ularga Allohni yanada yaxshiroq tanish va imonlarini mustahkamlashga yordam bergan."
+    },
+    {
+      "id": "faith_signs_contemplation_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdulloh ibn Mas'ud رضي الله عنه rivoyat qiladilar:\nU zot shunday deganlar:\n«Qur’onni tafakkursiz o‘qishda to‘liq foyda bo‘lmaganidek, tushunmasdan qilingan ibodatda ham to‘liq foyda bo‘lmaydi.»\nBu mazmundagi so‘zlar dastlabki islom ulamolarining asarlarida keltirilgan."
+    },
+    {
+      "id": "faith_signs_contemplation_companion_2_explanation",
+      "type": "mainText",
+      "text": "Bu so‘zlardan nimani tushunamiz?\n\nTafakkur musulmon hayotida muhim o‘rin tutadi. Inson Qur’on oyatlari ustida ham, Allohning yaratilishdagi alomatlari ustida ham fikr yuritishi kerak. Aynan tafakkur bilimni jonli imonga aylantiradi va qalbga ta’sir qiladi."
+    },
+    {
+      "id": "faith_signs_contemplation_section_scholars",
+      "type": "section",
+      "title": "Ulamolar qanday tushuntirganlar?"
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_1",
+      "type": "mainText",
+      "text": "Imom Ibn al-Qayyim رحمه الله tafakkurning qalb hayotidagi ahamiyatini tushuntirib, uning insonni Allohning yaratishdagi hikmatlarini anglashga olib borishini bayon qilgan."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_2",
+      "type": "mainText",
+      "text": "Manba: «Miftah dor as-sa’oda»."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_3",
+      "type": "mainText",
+      "text": "Bu tushuntirish tafakkur faqat aqlning faoliyati emasligini ko‘rsatadi."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_4",
+      "type": "mainText",
+      "text": "U qalb ibodati bo‘lib, imonni mustahkamlaydi va Allohga bo‘lgan muhabbatni ziyoda qiladi."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_5",
+      "type": "mainText",
+      "text": "Imom Ibn Kasir رحمه الله osmonlar va yerning yaratilishi haqidagi oyatni sharhlar ekan, bu oyatlar insonlarni Allohning yaratganlari haqida fikr yuritishga chaqirishini bayon qilgan."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_6",
+      "type": "mainText",
+      "text": "Chunki yaratilishdagi tartib va mukammallik Allohning qudrati, hikmati va yagonaligiga dalolat qiladi."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_7",
+      "type": "mainText",
+      "text": "Manba: «Tafsir Ibn Kasir», «Oli Imron» surasi, 190-oyat tafsiri."
+    },
+    {
+      "id": "faith_signs_contemplation_scholars_8",
+      "type": "mainText",
+      "text": "Haqiqiy tafakkur insonni Allohning buyukligini tan olishga olib boradi."
+    },
+    {
+      "id": "faith_signs_contemplation_section_simple",
+      "type": "section",
+      "title": "Oddiy tushuntirish"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_1",
+      "type": "mainText",
+      "text": "«Alomat» so‘zi insonni ulug‘roq bir haqiqatni tushunishga yo‘naltiradigan narsani anglatadi."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_2",
+      "type": "mainText",
+      "text": "Allohning alomatlari ikki turga bo‘linadi."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_3",
+      "type": "mainText",
+      "text": "Birinchi turi — Qur’on oyatlari."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_4",
+      "type": "mainText",
+      "text": "Ular Allohning insonni hidoyat qiluvchi va haqiqatni bayon etuvchi kalomidir."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_5",
+      "type": "mainText",
+      "text": "Ikkinchi turi — yaratilishdagi alomatlar."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_6",
+      "type": "mainText",
+      "text": "Ularga quyidagilar kiradi:"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_7",
+      "type": "mainText",
+      "text": "osmonlar va yer;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_8",
+      "type": "mainText",
+      "text": "quyosh, oy va yulduzlar;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_9",
+      "type": "mainText",
+      "text": "kecha bilan kunduzning almashishi;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_10",
+      "type": "mainText",
+      "text": "yomg‘ir va o‘lik yerning qayta jonlanishi;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_11",
+      "type": "mainText",
+      "text": "tog‘lar, dengizlar, o‘simliklar va hayvonlar;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_12",
+      "type": "mainText",
+      "text": "inson tanasining tuzilishi;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_13",
+      "type": "mainText",
+      "text": "tug‘ilish, hayot, qarilik va o‘lim;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_14",
+      "type": "mainText",
+      "text": "tarixiy voqealar;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_15",
+      "type": "mainText",
+      "text": "inson hayotidagi ne’matlar va sinovlar."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_16",
+      "type": "mainText",
+      "text": "Foydali tafakkur faqat hayratlanish bilan cheklanmaydi."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_17",
+      "type": "mainText",
+      "text": "Inson o‘zidan so‘raydi:"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_18",
+      "type": "mainText",
+      "text": "Buni kim yaratdi?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_19",
+      "type": "mainText",
+      "text": "Bu qanday hikmatga dalolat qiladi?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_20",
+      "type": "mainText",
+      "text": "Bu yerda Allohning qanday rahmatini ko‘ryapman?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_21",
+      "type": "mainText",
+      "text": "Bu menga qanday saboq berishi kerak?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_22",
+      "type": "mainText",
+      "text": "Masalan, koinotdagi tartib Allohning mukammal ilmiga dalolat qiladi."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_23",
+      "type": "mainText",
+      "text": "Quruq yerning qayta jonlanishi o‘limdan keyingi tirilishni eslatadi."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_24",
+      "type": "mainText",
+      "text": "Inson tanasining ojizligi uning Robbiga muhtoj ekanini ko‘rsatadi."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_25",
+      "type": "mainText",
+      "text": "Yaratilgan narsalarning xilma-xilligi Allohning cheksiz hikmatiga dalolat qiladi."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_26",
+      "type": "mainText",
+      "text": "Bunday tafakkur:"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_27",
+      "type": "mainText",
+      "text": "ishonchni mustahkamlaydi;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_28",
+      "type": "mainText",
+      "text": "shukrni ziyoda qiladi;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_29",
+      "type": "mainText",
+      "text": "kamtarlikni rivojlantiradi;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_30",
+      "type": "mainText",
+      "text": "sinovlarga sabr qilishda yordam beradi;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_31",
+      "type": "mainText",
+      "text": "insonni g‘aflatdan saqlaydi;"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_32",
+      "type": "mainText",
+      "text": "ibodatga undaydi."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_33",
+      "type": "mainText",
+      "text": "Bir soatni tasavvur qiling."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_34",
+      "type": "mainText",
+      "text": "Inson uning murakkab mexanizmini ko‘rishi bilan uni biror usta yasaganini tushunadi."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_35",
+      "type": "mainText",
+      "text": "Hech kim soat o‘z-o‘zidan paydo bo‘lgan deb aytmaydi."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_36",
+      "type": "mainText",
+      "text": "Endi insonning ko‘ziga qarang."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_37",
+      "type": "mainText",
+      "text": "U har qanday soatdan ancha murakkabdir."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_38",
+      "type": "mainText",
+      "text": "Yurakka qarang."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_39",
+      "type": "mainText",
+      "text": "Miyaga qarang."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_40",
+      "type": "mainText",
+      "text": "Kecha bilan kunduzning almashishiga qarang."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_41",
+      "type": "mainText",
+      "text": "Millionlab yulduzlarga qarang."
+    },
+    {
+      "id": "faith_signs_contemplation_simple_42",
+      "type": "mainText",
+      "text": "Bularning barchasi Yaratuvchisiz o‘z-o‘zidan paydo bo‘lishi mumkinmi?"
+    },
+    {
+      "id": "faith_signs_contemplation_simple_43",
+      "type": "mainText",
+      "text": "Shuning uchun mo‘min yaratilgan narsalar haqida tafakkur qilgan sari Allohning borligi, qudrati va hikmatiga bo‘lgan ishonchi yanada mustahkamlanadi."
+    },
+    {
+      "id": "faith_signs_contemplation_section_examples",
+      "type": "section",
+      "title": "Hayotiy misollar"
+    },
+    {
+      "id": "faith_signs_contemplation_life_examples",
+      "type": "list",
+      "items": [
+        "Inson uning murakkab mexanizmini ko‘rishi bilan uni biror usta yasaganini tushunadi.",
+        "Hech kim soat o‘z-o‘zidan paydo bo‘lgan deb aytmaydi.",
+        "Shuning uchun mo‘min yaratilgan narsalar haqida tafakkur qilgan sari Allohning borligi, qudrati va hikmatiga bo‘lgan ishonchi yanada mustahkamlanadi."
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_mistakes",
+      "type": "section",
+      "title": "Keng tarqalgan xatolar"
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_1",
+      "type": "commonMistake",
+      "text": "1-xato. «Tafakkur qilish faqat olimlarning vazifasidir.» Yo‘q. Alloh barcha insonlarni tafakkur qilishga chaqiradi. Har bir inson osmon, yomg‘ir, o‘z tanasi va Allohning ne’matlari haqida fikr yuritishi mumkin."
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_2",
+      "type": "commonMistake",
+      "text": "2-xato. «Tabiatdan zavqlanishning o‘zi yetarli.» Yo‘q. Tabiatni tomosha qilish insonni Allohni eslashga va Unga shukr qilishga olib kelganidagina ibodatga aylanadi."
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_3",
+      "type": "commonMistake",
+      "text": "3-xato. «Barcha hodisalar tasodifan sodir bo‘ladi.» Yo‘q. Mo‘min barcha narsalar Allohning taqdiri va hikmati bilan sodir bo‘lishiga ishonadi. Hatto sinovlarda ham inson uchun saboq va foyda mavjud."
+    },
+    {
+      "id": "faith_signs_contemplation_mistake_4",
+      "type": "commonMistake",
+      "text": "4-xato. «Tafakkurning ibodat bilan aloqasi yo‘q.» Yo‘q. Haqiqiy tafakkur ibodatni kuchaytiradi. U insonni ko‘proq duo qilishga, Allohga shukr aytishga, namoz o‘qishga va gunohlardan uzoqlashishga undaydi."
+    },
+    {
+      "id": "faith_signs_contemplation_section_reflect",
+      "type": "section",
+      "title": "O‘zingizni sinab ko‘ring"
+    },
+    {
+      "id": "faith_signs_contemplation_reflection",
+      "type": "questions",
+      "title": "O‘zingizni sinab ko‘ring",
+      "text": "Quyidagi savollarga halol javob bering:",
+      "items": [
+        "Men atrofimdagi Allohning alomatlarini payqaymanmi?",
+        "Har kuni ko‘rib turgan narsalarim haqida tafakkur qilamanmi?",
+        "Hayotimdagi voqealar meni Allohga yaqinlashtiryaptimi?",
+        "Allohning ne’matlarini ko‘rganimda Unga shukr qilamanmi?",
+        "Tafakkur qilish imonimning mustahkamlanishiga sabab bo‘lyaptimi?"
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_practice",
+      "type": "section",
+      "title": "Haftalik amaliyot"
+    },
+    {
+      "id": "faith_signs_contemplation_practice",
+      "type": "practice",
+      "title": "Haftalik amaliyot",
+      "text": "Har kuni quyidagi uchta vazifani bajaring:",
+      "items": [
+        "Atrofingizdagi Allohning bir alomatini tanlang: osmon, daraxt, yomg‘ir, o‘z tanangiz yoki quyosh chiqishi. Bir necha daqiqa davomida uning Allohning qudrati, hikmati va rahmatiga qanday dalolat qilishi haqida tafakkur qiling.",
+        "Allohning yaratishi haqida so‘z yuritadigan bir oyatni o‘qing. Bu oyat bugun kuzatgan narsangiz bilan qanday bog‘liq ekanini o‘ylab ko‘ring.",
+        "Har oqshom ilovaga kun davomida payqagan Allohning bir alomatini va undan qanday saboq olganingizni yozib qo‘ying."
+      ]
+    },
+    {
+      "id": "faith_signs_contemplation_section_summary",
+      "type": "section",
+      "title": "Qisqacha xulosa"
+    },
+    {
+      "id": "faith_signs_contemplation_summary",
+      "type": "summary",
+      "title": "Qisqacha xulosa",
+      "text": "Asosiy fikrlarni eslab qoling:",
+      "items": [
+        "Atrofimizdagi butun olam Allohning alomatlariga to‘la.",
+        "Bu alomatlar haqida tafakkur qilish imonni mustahkamlaydi va insonni Robbiga yaqinlashtiradi.",
+        "Haqiqiy tafakkur shukr, kamtarlik va ibodatga olib boradi.",
+        "Payg‘ambarlar عليهم السلام, Payg‘ambarimiz ﷺning sahobalari va ulamolar insonlarni Allohning yaratganlari haqida fikr yuritishga chaqirganlar.",
+        "Mo‘min Allohning alomatlarini nafaqat tabiatda, balki o‘z hayotida ham ko‘radi.",
+        "Inson Allohning alomatlari haqida ixlos bilan qancha ko‘p tafakkur qilsa, uning imoni shuncha kuchli, Allohga bo‘lgan muhabbati shuncha ziyoda va ibodati shuncha ongli bo‘ladi."
+      ]
+    }
+  ]
+}

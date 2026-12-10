@@ -1,0 +1,460 @@
+{
+  "lessonId": "topic_character_adl",
+  "title": "Justice",
+  "subtitle": "Justice means giving everyone their due right and placing truth above personal benefit.",
+  "metadata": {
+    "authoringStatus": "reviewed",
+    "contentReviewStatus": "reviewed",
+    "religiousReviewStatus": "pending",
+    "translationStatus": "reviewed",
+    "sourceVerificationStatus": "pending",
+    "version": "1.0.0",
+    "lastUpdated": "2026-07-14"
+  },
+  "sources": [
+    {
+      "type": "quran",
+      "title": "Qur'an",
+      "reference": "An-Nahl 16:90; Al-Ma'idah 5:8; An-Nisa 4:135",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "hadith",
+      "title": "Sahih al-Bukhari; Sahih Muslim",
+      "reference": "Muslim 1827; Al-Bukhari 2447; Muslim 2578",
+      "verificationStatus": "pending"
+    },
+    {
+      "type": "commentary",
+      "title": "an-Nawawi; Ibn al-Qayyim",
+      "reference": "Sources are stated alongside the relevant passages",
+      "verificationStatus": "pending"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "adl_section_why",
+      "type": "section",
+      "title": "Why This Topic Matters"
+    },
+    {
+      "id": "adl_why_1",
+      "type": "introduction",
+      "text": "Imagine two judges."
+    },
+    {
+      "id": "adl_why_2",
+      "type": "introduction",
+      "text": "One makes decisions based on personal preference, benefit, or fear."
+    },
+    {
+      "id": "adl_why_3",
+      "type": "introduction",
+      "text": "The other judges fairly, even when the truth goes against his own interests, his relatives, or his closest friends."
+    },
+    {
+      "id": "adl_why_4",
+      "type": "introduction",
+      "text": "Which one will people trust?"
+    },
+    {
+      "id": "adl_why_5",
+      "type": "introduction",
+      "text": "Which one will Allah love?"
+    },
+    {
+      "id": "adl_why_6",
+      "type": "introduction",
+      "text": "The answer is obvious."
+    },
+    {
+      "id": "adl_why_7",
+      "type": "introduction",
+      "text": "Justice is one of the greatest foundations of Islam."
+    },
+    {
+      "id": "adl_why_8",
+      "type": "introduction",
+      "text": "Families, communities, nations, and human relationships are built upon it."
+    },
+    {
+      "id": "adl_why_9",
+      "type": "introduction",
+      "text": "Without justice, peace, trust, and people's rights cannot be preserved."
+    },
+    {
+      "id": "adl_why_10",
+      "type": "introduction",
+      "text": "Justice is not only the responsibility of judges and rulers."
+    },
+    {
+      "id": "adl_why_11",
+      "type": "introduction",
+      "text": "Every Muslim is required to be just within his family, at work, in business, in friendships, during disagreements, and even with himself."
+    },
+    {
+      "id": "adl_why_12",
+      "type": "introduction",
+      "text": "This quality was perfectly demonstrated throughout the life of the Messenger of Allah ﷺ."
+    },
+    {
+      "id": "adl_why_13",
+      "type": "introduction",
+      "text": "He never departed from justice, even when it concerned those who were closest to him."
+    },
+    {
+      "id": "adl_why_14",
+      "type": "introduction",
+      "text": "That is why Islam teaches that justice must always stand above personal benefit, emotions, and human preferences."
+    },
+    {
+      "id": "adl_objectives",
+      "type": "lessonObjective",
+      "title": "After studying this topic, you will learn:",
+      "items": [
+        "what justice means in Islam;",
+        "why Allah commands justice at all times;",
+        "how justice is practiced in everyday life;",
+        "why injustice is among the gravest sins;",
+        "how to develop a just and balanced character."
+      ]
+    },
+    {
+      "id": "adl_section_main",
+      "type": "section",
+      "title": "The Main Idea"
+    },
+    {
+      "id": "adl_main_1",
+      "type": "mainText",
+      "text": "Justice is the quality of giving every person his rightful due, respecting the limits established by Allah, and making decisions according to the truth rather than personal desires. Justice strengthens society, protects people's rights, and brings a person closer to the pleasure of Allah."
+    },
+    {
+      "id": "adl_section_quran",
+      "type": "section",
+      "title": "What the Qur'an Says"
+    },
+    {
+      "id": "adl_quran_1",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"Indeed, Allah commands justice, excellence, and giving to relatives, and He forbids immorality, wrongdoing, and oppression.\"\nSurah An-Nahl, 16:90."
+    },
+    {
+      "id": "adl_quran_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nAllah begins this great verse by commanding justice. This shows that justice is the foundation of a righteous life for both individuals and society."
+    },
+    {
+      "id": "adl_quran_2",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! Stand firmly for Allah as witnesses in justice. Do not let hatred for a people lead you to be unjust. Be just; that is closer to righteousness.\"\nSurah Al-Ma'idah, 5:8."
+    },
+    {
+      "id": "adl_quran_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nA Muslim must remain just even toward those whom he dislikes. Personal feelings must never become a reason for injustice."
+    },
+    {
+      "id": "adl_quran_3",
+      "type": "quranEvidence",
+      "text": "Allah says:\n\"O you who believe! Stand firmly for justice as witnesses for Allah, even if it is against yourselves, your parents, or your close relatives.\"\nSurah An-Nisa', 4:135."
+    },
+    {
+      "id": "adl_quran_3_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this verse?\n\nTrue justice is tested when the truth is not in our own favor. A believer must always place the truth above personal interests."
+    },
+    {
+      "id": "adl_section_hadith",
+      "type": "section",
+      "title": "What the Messenger of Allah ﷺ Said"
+    },
+    {
+      "id": "adl_hadith_1",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abdullah ibn Amr رضي الله عنهما\nThe Messenger of Allah ﷺ said:\n\"Those who are just will be seated upon pulpits of light at the right hand of the Most Merciful. They are those who act justly in their judgments, toward their families, and in everything entrusted to them.\"\nNarrated by:\nImam Muslim, Sahih, Hadith No. 1827."
+    },
+    {
+      "id": "adl_hadith_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nAllah has prepared a special reward for those who are just. Justice is required not only from rulers and judges but from every believer in every responsibility entrusted to him."
+    },
+    {
+      "id": "adl_hadith_2",
+      "type": "hadithEvidence",
+      "text": "Narrated by Abu Hurairah رضي الله عنه\nThe Messenger of Allah ﷺ said:\n\"Beware of injustice, for injustice will become layers of darkness on the Day of Resurrection.\"\nNarrated by:\nImam Al-Bukhari, Sahih, Hadith No. 2447.\nImam Muslim, Sahih, Hadith No. 2578."
+    },
+    {
+      "id": "adl_hadith_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this hadith?\n\nEvery act of injustice—whether great or small—has serious consequences. A believer should fear violating the rights of others and constantly strive to uphold justice in all matters."
+    },
+    {
+      "id": "adl_section_companions",
+      "type": "section",
+      "title": "How the Companions Understood It"
+    },
+    {
+      "id": "adl_companion_1",
+      "type": "hadithEvidence",
+      "text": "Umar ibn Al-Khattab رضي الله عنه said:\n\"There is no goodness in leadership without justice.\"\nThis well-known statement of Umar رضي الله عنه reflects his understanding of governing people and is widely mentioned in books on Islamic history and ethics."
+    },
+    {
+      "id": "adl_companion_1_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nThe Companions understood that justice is the foundation of every stable society. When justice disappears, oppression, hostility, and social corruption inevitably follow."
+    },
+    {
+      "id": "adl_companion_2",
+      "type": "hadithEvidence",
+      "text": "Abdullah ibn Mas'ud رضي الله عنه said:\n\"Justice is better than many voluntary acts of worship.\"\nSource:\nThis well-known statement of Ibn Mas'ud رضي الله عنه is recorded in early collections of narrations from the Companions and in books on Islamic ethics."
+    },
+    {
+      "id": "adl_companion_2_explanation",
+      "type": "mainText",
+      "text": "What do we learn from this statement?\n\nSome people strive to perform many voluntary good deeds while treating others unjustly. However, justice is an obligation upon every Muslim and takes precedence over many voluntary acts of worship."
+    },
+    {
+      "id": "adl_section_scholars",
+      "type": "section",
+      "title": "How the Scholars Explained It"
+    },
+    {
+      "id": "adl_scholars_1",
+      "type": "mainText",
+      "text": "Imam An-Nawawi رحمه الله wrote:"
+    },
+    {
+      "id": "adl_scholars_2",
+      "type": "quote",
+      "text": "\"Justice is giving every person his rightful due without injustice or favoritism.\""
+    },
+    {
+      "id": "adl_scholars_3",
+      "type": "importantNote",
+      "text": "Source: *Sharh Sahih Muslim* (his commentary on the hadiths concerning justice)."
+    },
+    {
+      "id": "adl_scholars_4",
+      "type": "mainText",
+      "text": "These words remind us that justice requires impartiality."
+    },
+    {
+      "id": "adl_scholars_5",
+      "type": "mainText",
+      "text": "A person must never abandon the truth because of love, hatred, or personal interest."
+    },
+    {
+      "id": "adl_scholars_6",
+      "type": "mainText",
+      "text": "Imam Ibn Al-Qayyim رحمه الله wrote:"
+    },
+    {
+      "id": "adl_scholars_7",
+      "type": "quote",
+      "text": "\"The heavens and the earth are established upon justice.\""
+    },
+    {
+      "id": "adl_scholars_8",
+      "type": "importantNote",
+      "text": "Source: *At-Turuq Al-Hukmiyyah.*"
+    },
+    {
+      "id": "adl_scholars_9",
+      "type": "mainText",
+      "text": "These words emphasize the greatness of justice."
+    },
+    {
+      "id": "adl_scholars_10",
+      "type": "mainText",
+      "text": "Allah made it one of the fundamental principles upon which human life is sustained."
+    },
+    {
+      "id": "adl_section_simple",
+      "type": "section",
+      "title": "A Simple Explanation"
+    },
+    {
+      "id": "adl_simple_1",
+      "type": "mainText",
+      "text": "Justice ('adl, العدل) is giving every person his rights without showing favoritism because of family ties, wealth, social status, nationality, or personal interest."
+    },
+    {
+      "id": "adl_simple_2",
+      "type": "mainText",
+      "text": "A just person:"
+    },
+    {
+      "id": "adl_simple_3",
+      "type": "mainText",
+      "text": "speaks the truth, even when it is difficult;"
+    },
+    {
+      "id": "adl_simple_4",
+      "type": "mainText",
+      "text": "treats people equally regardless of their status;"
+    },
+    {
+      "id": "adl_simple_5",
+      "type": "mainText",
+      "text": "oppresses no one;"
+    },
+    {
+      "id": "adl_simple_6",
+      "type": "mainText",
+      "text": "is honest in business and work;"
+    },
+    {
+      "id": "adl_simple_7",
+      "type": "mainText",
+      "text": "fulfills his promises;"
+    },
+    {
+      "id": "adl_simple_8",
+      "type": "mainText",
+      "text": "admits his mistakes and corrects them."
+    },
+    {
+      "id": "adl_simple_9",
+      "type": "mainText",
+      "text": "True justice requires strength of character."
+    },
+    {
+      "id": "adl_simple_10",
+      "type": "mainText",
+      "text": "It is easy to be just when it benefits you."
+    },
+    {
+      "id": "adl_simple_11",
+      "type": "mainText",
+      "text": "Real justice appears when a person is willing to sacrifice his own interests for the sake of the truth."
+    },
+    {
+      "id": "adl_simple_12",
+      "type": "mainText",
+      "text": "Imagine a balance scale."
+    },
+    {
+      "id": "adl_simple_13",
+      "type": "mainText",
+      "text": "When both sides are perfectly balanced, it gives the correct result."
+    },
+    {
+      "id": "adl_simple_14",
+      "type": "mainText",
+      "text": "But if even a small extra weight is placed on one side, the result becomes inaccurate."
+    },
+    {
+      "id": "adl_simple_15",
+      "type": "mainText",
+      "text": "Justice works the same way."
+    },
+    {
+      "id": "adl_simple_16",
+      "type": "mainText",
+      "text": "When a person allows emotions, personal interests, or friendships to influence his decisions, the balance is lost."
+    },
+    {
+      "id": "adl_simple_17",
+      "type": "mainText",
+      "text": "Justice requires looking at the truth rather than the person."
+    },
+    {
+      "id": "adl_simple_18",
+      "type": "mainText",
+      "text": "That is why it is the foundation of trust between people."
+    },
+    {
+      "id": "adl_section_examples",
+      "type": "section",
+      "title": "Everyday Examples"
+    },
+    {
+      "id": "adl_life_examples",
+      "type": "list",
+      "items": [
+        "When both sides are perfectly balanced, it gives the correct result.",
+        "But if even a small extra weight is placed on one side, the result becomes inaccurate.",
+        "When a person allows emotions, personal interests, or friendships to influence his decisions, the balance is lost."
+      ]
+    },
+    {
+      "id": "adl_section_mistakes",
+      "type": "section",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "adl_mistake_1",
+      "type": "commonMistake",
+      "text": "Mistake 1: \"I only have to be fair to people who treat me well.\" No. Islam commands justice even toward those whom we dislike."
+    },
+    {
+      "id": "adl_mistake_2",
+      "type": "commonMistake",
+      "text": "Mistake 2: \"If someone is my relative or close friend, I may defend him even when he is wrong.\" No. Family ties and friendship never justify abandoning justice. The truth must always come before personal relationships."
+    },
+    {
+      "id": "adl_mistake_3",
+      "type": "commonMistake",
+      "text": "Mistake 3: \"A small act of injustice is not a serious matter.\" No. Every violation of another person's rights will be accounted for on the Day of Resurrection. Even minor injustice is serious before Allah."
+    },
+    {
+      "id": "adl_mistake_4",
+      "type": "commonMistake",
+      "text": "Mistake 4: \"Justice is only the responsibility of judges and rulers.\" No. Every person makes decisions every day—in the family, at work, in business, while raising children, and in dealing with others. In all of these situations, a Muslim is required to act justly."
+    },
+    {
+      "id": "adl_section_reflect",
+      "type": "section",
+      "title": "Reflect on Yourself"
+    },
+    {
+      "id": "adl_reflection",
+      "type": "questions",
+      "title": "Reflect on Yourself",
+      "text": "Ask yourself honestly:",
+      "items": [
+        "Do I always speak the truth, even when it is against my own interests?",
+        "Do I treat people equally regardless of their wealth or social status?",
+        "Do I excuse the mistakes of those close to me simply because I love them?",
+        "Am I honest in my work, business, and responsibilities?",
+        "Do I ever violate the rights of others for my own benefit?"
+      ]
+    },
+    {
+      "id": "adl_section_practice",
+      "type": "section",
+      "title": "Practice for the Week"
+    },
+    {
+      "id": "adl_practice",
+      "type": "practice",
+      "title": "Practice for the Week",
+      "text": "Every day:",
+      "items": [
+        "Before making any important decision, ask yourself: \"Is this just in the sight of Allah?\"",
+        "If you realize that you have treated someone unjustly, correct your mistake immediately and seek forgiveness if necessary.",
+        "Every evening, write in the app one situation in which you acted justly despite your personal feelings or interests."
+      ]
+    },
+    {
+      "id": "adl_section_summary",
+      "type": "section",
+      "title": "Brief Summary"
+    },
+    {
+      "id": "adl_summary",
+      "type": "summary",
+      "title": "Brief Summary",
+      "text": "Remember these key points:",
+      "items": [
+        "Justice is one of the greatest foundations of Islam.",
+        "It requires placing the truth above emotions, family ties, and personal interests.",
+        "Allah loves those who are just and has prepared a great reward for them.",
+        "Injustice is one of the causes of punishment on the Day of Resurrection.",
+        "The Messenger of Allah ﷺ was the perfect example of justice in every aspect of life.",
+        "The more just a person is toward others, the closer he comes to earning the pleasure of Allah."
+      ]
+    }
+  ]
+}
