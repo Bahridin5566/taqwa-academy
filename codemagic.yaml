@@ -13,10 +13,11 @@ workflows:
       flutter: 3.29.3
       xcode: latest
       cocoapods: default
-      ios_signing:
-        distribution_type: app_store
-        bundle_identifier: com.taqwaacademy.app
+      groups:
+        # Секретная переменная CERTIFICATE_PRIVATE_KEY (RSA-ключ сертификата распространения)
+        - taqwa_signing
       vars:
+        BUNDLE_ID: com.taqwaacademy.app
         # ID приложения в App Store Connect («Информация о приложении» → Apple ID)
         APP_STORE_APPLE_ID: "6845533602"
     scripts:
@@ -26,8 +27,17 @@ workflows:
         script: |
           cd ios
           pod install --repo-update
-      - name: Профили подписи
-        script: xcode-project use-profiles
+      - name: Сертификат и профиль App Store
+        script: |
+          keychain initialize
+          # Создаёт (один раз) сертификат Apple Distribution на нашем ключе и профиль App Store,
+          # при следующих сборках находит уже созданные.
+          app-store-connect fetch-signing-files "$BUNDLE_ID" \
+            --type IOS_APP_STORE \
+            --certificate-key=@env:CERTIFICATE_PRIVATE_KEY \
+            --create
+          keychain add-certificates
+          xcode-project use-profiles
       - name: Сборка IPA
         script: |
           LATEST=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" 2>/dev/null || echo 1011)
