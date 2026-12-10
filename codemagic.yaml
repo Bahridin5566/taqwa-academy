@@ -29,6 +29,12 @@ workflows:
           pod install --repo-update
       - name: Сертификат и профиль App Store
         script: |
+          set -e
+          if [ -z "$CERTIFICATE_PRIVATE_KEY" ]; then
+            echo "ОШИБКА: нет переменной CERTIFICATE_PRIVATE_KEY. Codemagic → taqwa-academy → Environment variables:"
+            echo "имя CERTIFICATE_PRIVATE_KEY, группа taqwa_signing, значение — весь RSA-ключ (BEGIN…END)."
+            exit 1
+          fi
           keychain initialize
           # Создаёт (один раз) сертификат Apple Distribution на нашем ключе и профиль App Store,
           # при следующих сборках находит уже созданные.
@@ -40,6 +46,8 @@ workflows:
           xcode-project use-profiles
           echo "--- Подписи в keychain:"; security find-identity -v -p codesigning
           echo "--- Профили:"; ls -la "$HOME/Library/MobileDevice/Provisioning Profiles/" || true
+          # без сертификата и профиля дальше собирать бессмысленно
+          security find-identity -v -p codesigning | grep -q "Apple Distribution\|iPhone Distribution" || { echo "ОШИБКА: сертификат распространения не найден"; exit 1; }
       - name: Сборка IPA
         script: |
           LATEST=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" 2>/dev/null || echo 1011)
